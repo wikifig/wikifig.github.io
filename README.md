@@ -11,3 +11,5 @@
 HTML 的课程顺序、每一步的示例和测验在 `w3school/courses/html/course.json`，正文按语言保存在同目录的 `locales/`。中文和英文是原创稿，其他版本主要来自机器翻译。代码关键字和示例中的手册名称保留原文。选题参考 [W3School HTML 教程](https://www.w3school.com.cn/html/index.asp)。
 
 修改课程源文件后执行 `python3 w3school/build.py`，将生成的静态页面和源文件一起发布。课程入口 `/w3school/html/` 沿用站点语言，分享 `/w3school/zh-Hans/html/dom-tree/` 则直接打开简体中文的 DOM 树课。所有课程使用 `shared/i18n/` 中的语言选择器。
+
+项目主页 `/w3school/` 读取 `w3school/courses/*/course.json` 生成课程卡片，课时数由清单计算。规划中的课程只在 `w3school/catalog/planned.json` 登记名称；同名课程发布后，构建会自动把它从规划区移到可学习的课程列表。总览文案在 `w3school/catalog/languages.json`，与各门课程的正文分别维护。

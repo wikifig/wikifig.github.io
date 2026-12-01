@@ -1,0 +1,1252 @@
+{
+  "aa": {
+    "intro": "Qarok qariita dadal kee porograamisso angaaraw muucitte gorrisa.",
+    "available": "Geytimta baritto",
+    "planned": "Ekraarimte baritto"
+  },
+  "ab": {
+    "intro": "Аинтерактивтә диаграммақәа рыла ауеб аҿиареи апрограммаркреи ҭышәҵаа.",
+    "available": "Иҟоу акурсқәа",
+    "planned": "Иазԥхьагәаҭоу акурсқәа"
+  },
+  "ace": {
+    "intro": "Jeulajah pengembangan web ngon pemrograman lewat diagram interaktif.",
+    "available": "Kursus nyang na",
+    "planned": "Kursus nyang ka geurencana"
+  },
+  "ach": {
+    "intro": "Tem yub me web ki yubu jami kun itiyo ki cal ma ki nyutu.",
+    "available": "Kwan ma tye",
+    "planned": "Pwony ma ki yubu"
+  },
+  "af": {
+    "intro": "Verken webontwikkeling en -programmering deur interaktiewe diagramme.",
+    "available": "Beskikbare kursusse",
+    "planned": "Beplande kursusse"
+  },
+  "ak": {
+    "intro": "Hwehwɛ wɛb nkɔso ne nhyehyɛe mu denam nkitahodi mfonini ahorow so.",
+    "available": "Adesua ahorow a ɛwɔ hɔ",
+    "planned": "Adesua ahorow a wɔayɛ ho nhyehyɛe"
+  },
+  "alz": {
+    "intro": "Nen web development man programming nikadhu kud i diagrams.",
+    "available": "Ponji ma nuti",
+    "planned": "Ponji ma juyiko"
+  },
+  "am": {
+    "intro": "በይነተገናኝ ስዕላዊ መግለጫዎች የድር ልማት እና ፕሮግራሞችን ያስሱ።",
+    "available": "የሚገኙ ኮርሶች",
+    "planned": "የታቀዱ ኮርሶች"
+  },
+  "ar": {
+    "intro": "استكشف تطوير الويب والبرمجة من خلال الرسوم البيانية التفاعلية.",
+    "available": "الدورات المتاحة",
+    "planned": "الدورات المخطط لها"
+  },
+  "as": {
+    "intro": "ইন্টাৰেক্টিভ ডায়েগ্ৰামৰ জৰিয়তে ৱেব ডেভেলপমেণ্ট আৰু প্ৰগ্ৰেমিং অন্বেষণ কৰা।",
+    "available": "উপলব্ধ পাঠ্যক্ৰম",
+    "planned": "পৰিকল্পিত পাঠ্যক্ৰম"
+  },
+  "av": {
+    "intro": "Интерактивиял схемабаздалъун веб-цебетӀеялъул ва программированиялъул цӀех-рех гьабизе.",
+    "available": "Доступные курсы .",
+    "planned": "Планалда ругел курсал ."
+  },
+  "awa": {
+    "intro": "इंटरैक्टिव आरेखन के माध्यम से वेब विकास अऊर प्रोग्रामिंग का पता लगावा।",
+    "available": "उपलब्ध पाठ्यक्रम",
+    "planned": "नियोजित पाठ्यक्रम"
+  },
+  "ay": {
+    "intro": "Diagramas interactivos ukanakampiw web ukan lurawipa ukat programación ukanakat yatxataña.",
+    "available": "Cursos ukanakax utjiwa",
+    "planned": "Amtat yatichäwinaka"
+  },
+  "az": {
+    "intro": "İnteraktiv diaqramlar vasitəsilə veb inkişafı və proqramlaşdırmanı araşdırın.",
+    "available": "Available courses",
+    "planned": "Planned courses"
+  },
+  "ba": {
+    "intro": "Интерактив схемалар аша веб-үҫеш һәм программалауҙы тикшерергә.",
+    "available": "Бар курстар",
+    "planned": "Планлаштырылған курстар ."
+  },
+  "bal": {
+    "intro": "انٹرایکٹو ڈایاگرام ءِ وسیلہ ءَ ویب ءِ دیمروئی ءُ پروگرامنگ ءِ پٹ ءُ پول ءَ بکن اِت۔",
+    "available": "دستیابیں کورس",
+    "planned": "منصوبہ بندیں کورس"
+  },
+  "ban": {
+    "intro": "Jelajahin panglimbak lan pemrograman web malarapan antuk diagram interaktif.",
+    "available": "Kursus sané wénten",
+    "planned": "Kursus sané sampun karencanayang"
+  },
+  "bbc": {
+    "intro": "Jelajahi pengembangan web dohot pemrograman marhite gambar interaktif.",
+    "available": "Kursus na adong .",
+    "planned": "Kursus na direncanahon ."
+  },
+  "bci": {
+    "intro": "Nian web developpement eni programming nu desɛn me nu.",
+    "available": "Cours nga be o lɛ’n",
+    "planned": "Cours planifiés"
+  },
+  "be": {
+    "intro": "Даследуйце вэб-распрацоўку і праграмаванне праз інтэрактыўныя дыяграмы.",
+    "available": "Даступныя курсы",
+    "planned": "Планавыя курсы"
+  },
+  "bem": {
+    "intro": "Fwayeni imipangile ya webu na mapulogalamu ukupitila mufikope ifyalanshanya.",
+    "available": "Amasambililo ayasangwa",
+    "planned": "Amasambililo ayapekanishiwa"
+  },
+  "ber": {
+    "intro": "ⵙⴻⵏⵇⴻⴷ ⴰⵙⵏⴻⵔⵏⵉ ⵏ ⵡⴻⴱ ⴷ ⵓⵙⴻⵍⴽⵉⵎ ⵙ ⵢⵉⵙⵓⵔⴰ ⵉⵎⴳⴻⵔⵔⴰⴷⴻⵏ.",
+    "available": "ⵜⵉⵎⵙⵉⵔⵉⵏ ⵢⴻⵍⵍⴰⵏ",
+    "planned": "ⵜⵉⵎⵙⵉⵔⵉⵏ ⵢⴻⵜⵜⵡⴰⵀⴻⴳⴳⴰⵏ"
+  },
+  "ber-Latn": {
+    "intro": "Segzi-d asnerni n web d wahil s tfelwiyin timgerraden.",
+    "available": "Timsirin yellan",
+    "planned": "Timsirin yettwaheggan"
+  },
+  "bew": {
+    "intro": "Jelajahi pengembangan web dan pemrograman lewat diagram interaktif.",
+    "available": "Kursus yang tersedia",
+    "planned": "Kursus yang udah direncanain"
+  },
+  "bg": {
+    "intro": "Разгледайте уеб разработката и програмирането чрез интерактивни диаграми.",
+    "available": "Налични курсове",
+    "planned": "Планирани курсове"
+  },
+  "bho": {
+    "intro": "इंटरैक्टिव डायग्राम के माध्यम से वेब डेवलपमेंट आ प्रोग्रामिंग के खोज करीं।",
+    "available": "उपलब्ध कोर्स के बा",
+    "planned": "योजनाबद्ध कोर्स के बारे में बतावल गइल बा"
+  },
+  "bik": {
+    "intro": "Mag-eksplorar nin web development asin programming sa paagi nin mga interaktibong diagram.",
+    "available": "Mga makukuang kurso",
+    "planned": "Mga planong kurso"
+  },
+  "bm": {
+    "intro": "Aw ye ɛntɛrinɛti yiriwali ni porogaramuw sɛgɛsɛgɛ ja minnu bɛ kɛ ɲɔgɔn fɛ.",
+    "available": "Kalansen minnu bɛ sɔrɔ",
+    "planned": "Kalan bolodalenw"
+  },
+  "bm-Nkoo": {
+    "intro": "ߓߟߐߟߐߞߐߜߍ ߟߊߥߙߎߞߌ ߣߌ߫ ߢߍߥߟߊߦߊߟߌ ߞߎ߲߬ߠߊߞߊ߬ ߦߌ߬ߘߊ߬ߥߟߊ߫ ߢߐ߲߯ߝߞߍߣߍ߲ ߠߎ߬ ߛߌߟߊ ߝߍ߬.",
+    "available": "ߥߟߊ߬ߘߊ ߡߍ߲ ߠߎ߬ ߦߋ߫ ߓߟߏߞߘߐ߫",
+    "planned": "ߥߟߊ߬ߘߊ߬ ߝߊ߲߬ߝߘߊ߬ߦߊ߬ߣߍ߲ ߠߎ߬"
+  },
+  "bn": {
+    "intro": "ইন্টারেক্টিভ ডায়াগ্রামের মাধ্যমে ওয়েব ডেভেলপমেন্ট এবং প্রোগ্রামিং অন্বেষণ করুন।",
+    "available": "উপলব্ধ কোর্স",
+    "planned": "পরিকল্পিত কোর্স"
+  },
+  "bo": {
+    "intro": "འབྲེལ་འདྲིས་རི་མོ་བརྒྱུད་ནས་དྲ་རྒྱའི་འཕེལ་རྒྱས་དང་ལས་རིམ་འཚོལ་ཞིབ་བྱེད།",
+    "available": "སློབ་ཚན་ཡོད་པ།",
+    "planned": "འཆར་གཞི་ཡོད་པའི་སློབ་ཚན།"
+  },
+  "br": {
+    "intro": "Ergerzhout ar sevel web hag ar programmiñ dre skeudennoù etregwezhiat.",
+    "available": "Stummadurioù a c'haller kaout",
+    "planned": "Stajoù raktreset"
+  },
+  "bs": {
+    "intro": "Istražite web razvoj i programiranje kroz interaktivne dijagrame.",
+    "available": "Dostupni kursevi",
+    "planned": "Planirani kursevi"
+  },
+  "bts": {
+    "intro": "Jelajahi pengembangan pakon pemrograman web marhiteihon diagram interaktif.",
+    "available": "Kursus na adong",
+    "planned": "Kursus na dob irencanahon"
+  },
+  "btx": {
+    "intro": "Jelajahi pengembangan ras pemrograman web arah diagram interaktif.",
+    "available": "Kursus si lit .",
+    "planned": "Kursus si enggo irencanaken ."
+  },
+  "bua": {
+    "intro": "Интерактивна диаграммануудаар дамжуулан вэб хүгжөөлгэ ба программировалга шэнжэлхэ.",
+    "available": "Боломжотой курснууд",
+    "planned": "Түсэблэгдэһэн курснууд"
+  },
+  "ca": {
+    "intro": "Exploreu el desenvolupament i la programació web mitjançant diagrames interactius.",
+    "available": "Cursos disponibles",
+    "planned": "Cursos previstos"
+  },
+  "ce": {
+    "intro": "Интерактивни схеманашца веб-кхоллар а, программировани а толлуш.",
+    "available": "Долахь йолу курсаш .",
+    "planned": "Планехь йолу курсаш ."
+  },
+  "ceb": {
+    "intro": "Pag-usisa sa web development ug programming pinaagi sa mga interactive diagram.",
+    "available": "Magamit nga mga kurso",
+    "planned": "Giplano nga mga kurso"
+  },
+  "cgg": {
+    "intro": "Reeba okutunguuka kwa weebu hamwe na puroguraamu kurabira omu bishushani ebirikukwatagana.",
+    "available": "Amashomero agariho",
+    "planned": "Amashomero agatebeekanisiibwe"
+  },
+  "ch": {
+    "intro": "Eksplora i fina'tinas yan i prugraman web gi i diagram siha ni' manma'usa.",
+    "available": "Guaha na klas siha",
+    "planned": "I ma planeha na klas siha"
+  },
+  "chk": {
+    "intro": "Kopwe kutta ewe angangen forata me prokram ren ekkewe sasing mi fitikoko.",
+    "available": "Ekkewe kous mi kawor .",
+    "planned": "Ekkewe kous mi kokkot"
+  },
+  "chm": {
+    "intro": "Интерактивный схемым кучылтын, веб-разработкым да программлымашым шымлыза.",
+    "available": "Доступен курс-влак",
+    "planned": "Планироватлыме курс-влак"
+  },
+  "ckb": {
+    "intro": "لە ڕێگەی دیاگرامی کارلێکەوە پەرەپێدان و بەرنامەسازی وێب بکۆڵەرەوە.",
+    "available": "خولی بەردەست",
+    "planned": "خولی پلان بۆ داڕێژراو"
+  },
+  "cnh": {
+    "intro": "Pehtlaihnak hmanthlak hmangin web sernak le program tuahnak kha hlathlai.",
+    "available": "A ummi cawnnak hna",
+    "planned": "Timhtuahnak cawnnak"
+  },
+  "co": {
+    "intro": "Esplora u sviluppu web è a prugrammazione attraversu diagrammi interattivi.",
+    "available": "Corsi dispunibuli",
+    "planned": "I corsi previsti"
+  },
+  "crh": {
+    "intro": "Интерактив схемалар ярдымынен веб-инкишаф ве программалаштырувны огренинъиз.",
+    "available": "Мевджут курслар .",
+    "planned": "Планлаштырылгъан курслар ."
+  },
+  "crh-Latn": {
+    "intro": "İnteraktiv shemalar yardımınen veb-inkişaf ve programmalaştıruvnı ögreniñiz.",
+    "available": "Elde olğan kurslar",
+    "planned": "Planlaştırılğan kurslar"
+  },
+  "crs": {
+    "intro": "eksplor devlopman web ek progranmasyon atraver bann dyagram enteraktiv.",
+    "available": "bann kour disponib",
+    "planned": "bann kour planifye"
+  },
+  "cs": {
+    "intro": "Prozkoumejte vývoj webu a programování prostřednictvím interaktivních diagramů.",
+    "available": "Dostupné kurzy",
+    "planned": "Plánované kurzy"
+  },
+  "cv": {
+    "intro": "Интерактивлӑ схемӑсем урлӑ веб-аталанӑва тата программӑсене тӗпчесе пӗлӗр.",
+    "available": "Пур курссем",
+    "planned": "Планланӑ курссем"
+  },
+  "cy": {
+    "intro": "Archwiliwch ddatblygiad gwe a rhaglennu trwy ddiagramau rhyngweithiol.",
+    "available": "Cyrsiau sydd ar gael",
+    "planned": "Cyrsiau wedi'u cynllunio"
+  },
+  "da": {
+    "intro": "Udforsk webudvikling og programmering gennem interaktive diagrammer.",
+    "available": "Tilgængelige kurser",
+    "planned": "Planlagte kurser"
+  },
+  "de": {
+    "intro": "Entdecken Sie Webentwicklung und Programmierung anhand interaktiver Diagramme.",
+    "available": "Verfügbare Kurse",
+    "planned": "Geplante Kurse"
+  },
+  "din": {
+    "intro": "Tïŋ yïŋ de wɛbthait ku ajuɛɛr de käŋ në thuɔ̈ɔ̈r ye jam yic.",
+    "available": "Käk piööc tɔ̈u",
+    "planned": "Kä cï keek guiir ke piööc"
+  },
+  "doi": {
+    "intro": "इंटरएक्टिव आरेखें दे माध्यम कन्नै वेब विकास ते प्रोग्रामिंग दी खोज करो।",
+    "available": "उपलब्ध कोर्स",
+    "planned": "योजनाबद्ध कोर्स"
+  },
+  "dov": {
+    "intro": "Langa-langa kubamba mawebbusaiti akubamba mapulogilamu kwiinda mukubelesya mifanikisyo iikonzya kubelesegwa.",
+    "available": "ziiyo ziliwo",
+    "planned": "ziiyo zyakabambilwa"
+  },
+  "dv": {
+    "intro": "އިންޓަރެކްޓިވް ޑައިގްރާމްތަކުގެ ތެރެއިން ވެބް ޑިވެލޮޕްމަންޓާއި ޕްރޮގްރާމިންގ ތަހުގީގުކުރުން.",
+    "available": "ލިބެންހުރި ކޯސްތަކެވެ",
+    "planned": "ޕްލޭންކޮށްފައިވާ ކޯސްތަކެވެ"
+  },
+  "dyu": {
+    "intro": "Aw ye ɛntɛrinɛti yiriwali ani porogaramuw sɛgɛsɛgɛ jaaw fɛ minw be ɲɔgɔn sɔrɔ.",
+    "available": "Kalan minw be sɔrɔ",
+    "planned": "Kalan minw labɛnna"
+  },
+  "dz": {
+    "intro": "ཕན་ཚུན་འབྲེལ་བ་ཡོད་པའི་རི་མོ་ཚུ་བརྒྱུད་དེ་ ཝེབ་གོང་འཕེལ་དང་ལས་རིམ་བཟོ་ནི་ཚུ་ འཚོལ་ཞིབ་འབད།",
+    "available": "འཐོབ་ཚུགས་པའི་སློབ་ཚན།",
+    "planned": "འཆར་གཞི་ཅན་གྱི་སློབ་ཚན།"
+  },
+  "ee": {
+    "intro": "Dzro web ƒe ŋgɔyiyi kple ɖoɖowɔɖiwo me to nɔnɔmetata siwo me wowɔa nu aduadu le me.",
+    "available": "Nusɔsrɔ̃ siwo li",
+    "planned": "Nusɔsrɔ̃ siwo ŋu wowɔ ɖoɖo ɖo"
+  },
+  "el": {
+    "intro": "Εξερευνήστε την ανάπτυξη και τον προγραμματισμό ιστού μέσω διαδραστικών διαγραμμάτων.",
+    "available": "Διαθέσιμα μαθήματα",
+    "planned": "Προγραμματισμένα μαθήματα"
+  },
+  "en": {
+    "intro": "Explore web development and programming through interactive diagrams.",
+    "available": "Available courses",
+    "planned": "Planned courses"
+  },
+  "eo": {
+    "intro": "Esploru retan disvolviĝon kaj programadon per interagaj diagramoj.",
+    "available": "Disponeblaj kursoj",
+    "planned": "Planitaj kursoj"
+  },
+  "es": {
+    "intro": "Explore el desarrollo y la programación web a través de diagramas interactivos.",
+    "available": "Cursos disponibles",
+    "planned": "Cursos planificados"
+  },
+  "et": {
+    "intro": "Avastage veebiarendust ja programmeerimist interaktiivsete diagrammide kaudu.",
+    "available": "Saadaolevad kursused",
+    "planned": "Planeeritud kursused"
+  },
+  "eu": {
+    "intro": "Arakatu web garapena eta programazioa diagrama interaktiboen bidez.",
+    "available": "Eskuragarri dauden ikastaroak",
+    "planned": "Aurreikusitako ikastaroak"
+  },
+  "fa": {
+    "intro": "توسعه وب و برنامه نویسی را از طریق نمودارهای تعاملی کاوش کنید.",
+    "available": "دوره های موجود",
+    "planned": "دوره های برنامه ریزی شده"
+  },
+  "fa-AF": {
+    "intro": "توسعه و برنامه نویسی ویب را از طریق دیاگرام های تعاملی بررسی کنید.",
+    "available": "رشته های موجود",
+    "planned": "کورس های برنامه ریزی شده"
+  },
+  "ff": {
+    "intro": "Yiylo ƴellitaare web e porogaraamuuji rewrude e nate jokkondirɗe.",
+    "available": "Kursuuji ina ngoodi",
+    "planned": "Kursuuji peewnaaɗi"
+  },
+  "fi": {
+    "intro": "Tutustu verkkokehitykseen ja ohjelmointiin interaktiivisten kaavioiden avulla.",
+    "available": "Tarjolla olevat kurssit",
+    "planned": "Suunnitellut kurssit"
+  },
+  "fil": {
+    "intro": "Galugarin ang web development at programming sa pamamagitan ng mga interactive na diagram.",
+    "available": "Magagamit na mga kurso",
+    "planned": "Mga nakaplanong kurso"
+  },
+  "fj": {
+    "intro": "Vakasaqara na veivakatorocaketaki ni itukutuku kei na parokaramu ena iyaloyalo veitaratara.",
+    "available": "Na vuli e tiko",
+    "planned": "Na vuli sa tuvanaki"
+  },
+  "fo": {
+    "intro": "Kanna vevmenning og forritan gjøgnum samvirkin diagramm.",
+    "available": "Tøk skeið",
+    "planned": "Ætlað skeið"
+  },
+  "fon": {
+    "intro": "Kpɔ́n wɛn ɔ sín nukɔnyiyi kpo tutoblonunu ɔ kpo gbɔn ɖiɖe e nɔ ɖyɔ lɛ é gblamɛ.",
+    "available": "Azɔmɛ e ɖò te lɛ é",
+    "planned": "Azɔmɛ e è bló tuto na lɛ é"
+  },
+  "fr": {
+    "intro": "Explorez le développement et la programmation Web à travers des diagrammes interactifs.",
+    "available": "Cours disponibles",
+    "planned": "Cours prévus"
+  },
+  "fr-CA": {
+    "intro": "Explorez le développement et la programmation Web à l'aide de diagrammes interactifs.",
+    "available": "Cours disponibles",
+    "planned": "Cours prévus"
+  },
+  "fur": {
+    "intro": "Esplorâ il disvilup e la programmazion dal web midiant di diagrams interatîfs.",
+    "available": "Cors disponibii",
+    "planned": "Cors planificâts"
+  },
+  "fy": {
+    "intro": "Ferkenne webûntwikkeling en programmearring fia ynteraktive diagrammen.",
+    "available": "Beskikbere kursussen",
+    "planned": "Planned kursussen"
+  },
+  "ga": {
+    "intro": "Déan iniúchadh ar fhorbairt agus ríomhchlárú gréasáin trí léaráidí idirghníomhacha.",
+    "available": "Cúrsaí ar fáil",
+    "planned": "Cúrsaí pleanáilte"
+  },
+  "gaa": {
+    "intro": "Kwɛmɔ wɛb shweremɔ kɛ gbɛjianɔtoo kɛtsɔ mfonirii ni yɔɔ tsakpaa nɔ.",
+    "available": "Nikasemɔi ni yɔɔ",
+    "planned": "Nikasemɔi ni ato he gbɛjianɔ"
+  },
+  "gd": {
+    "intro": "Rannsaich leasachadh lìn agus prògramadh tro dhiagraman eadar-ghnìomhach.",
+    "available": "Cùrsaichean rim faighinn",
+    "planned": "Cùrsaichean dealbhaichte"
+  },
+  "gl": {
+    "intro": "Explora o desenvolvemento e a programación web a través de diagramas interactivos.",
+    "available": "Cursos dispoñibles",
+    "planned": "Cursos previstos"
+  },
+  "gn": {
+    "intro": "Ojehecháta web ñemoheñói ha programación diagrama interactivo rupive.",
+    "available": "Umi mbo’esyry ojeguerekóva",
+    "planned": "Umi curso oñeplanifika va’ekue"
+  },
+  "gom": {
+    "intro": "परस्पर संवादात्मक आकृतीबंधा वरवीं वेब विकास आनी प्रोग्रामिंग सोदून काडप.",
+    "available": "उपलब्ध आशिल्ले अभ्यासक्रम",
+    "planned": "नियोजीत अभ्यासक्रम"
+  },
+  "gu": {
+    "intro": "ઇન્ટરેક્ટિવ ડાયાગ્રામ દ્વારા વેબ ડેવલપમેન્ટ અને પ્રોગ્રામિંગનું અન્વેષણ કરો.",
+    "available": "ઉપલબ્ધ અભ્યાસક્રમો",
+    "planned": "આયોજિત અભ્યાસક્રમો"
+  },
+  "gv": {
+    "intro": "Screeu forsaghey web as programmey trooid diagrammyn eddyr-obbragh.",
+    "available": "Coorseyn ry gheddyn",
+    "planned": "Coorseyn plannit"
+  },
+  "ha": {
+    "intro": "Bincika ci gaban yanar gizo da shirye-shirye ta hanyar zane mai ma'amala.",
+    "available": "Akwai darussa",
+    "planned": "Darussan da aka tsara"
+  },
+  "haw": {
+    "intro": "E ʻimi i ka hoʻomohala pūnaewele a me ka hoʻolālā ʻana ma o nā kiʻi paʻi.",
+    "available": "Nā papa i loaʻa",
+    "planned": "Nā papa i hoʻolālā ʻia"
+  },
+  "he": {
+    "intro": "חקור פיתוח ותכנות אינטרנט באמצעות דיאגרמות אינטראקטיביות.",
+    "available": "קורסים זמינים",
+    "planned": "קורסים מתוכננים"
+  },
+  "hi": {
+    "intro": "इंटरैक्टिव आरेखों के माध्यम से वेब विकास और प्रोग्रामिंग का अन्वेषण करें।",
+    "available": "उपलब्ध पाठ्यक्रम",
+    "planned": "नियोजित पाठ्यक्रम"
+  },
+  "hil": {
+    "intro": "Usisaa ang paghimo sang web kag pagprograma paagi sa mga interactive diagram.",
+    "available": "Magamit nga mga kurso",
+    "planned": "Ginplano nga mga kurso"
+  },
+  "hmn": {
+    "intro": "Tshawb nrhiav kev txhim kho lub vev xaib thiab programming los ntawm cov duab sib tham sib.",
+    "available": "Muaj cov chav kawm",
+    "planned": "Cov chav kawm npaj"
+  },
+  "hr": {
+    "intro": "Istražite web razvoj i programiranje kroz interaktivne dijagrame.",
+    "available": "Dostupni tečajevi",
+    "planned": "Planirani tečajevi"
+  },
+  "hrx": {
+    "intro": "Entfërnt ti websayt entwiklung un prokramatsioon torich interaktiiwe diagramme.",
+    "available": "Kurse sin disponibel",
+    "planned": "Keplanste kurse"
+  },
+  "ht": {
+    "intro": "Eksplore devlopman entènèt ak pwogramasyon atravè dyagram entèaktif.",
+    "available": "Kou ki disponib",
+    "planned": "Kou planifye"
+  },
+  "hu": {
+    "intro": "Fedezze fel a webfejlesztést és programozást interaktív diagramokon keresztül.",
+    "available": "Rendelkezésre álló tanfolyamok",
+    "planned": "Tervezett tanfolyamok"
+  },
+  "hy": {
+    "intro": "Ուսումնասիրեք վեբ մշակումը և ծրագրավորումը ինտերակտիվ դիագրամների միջոցով:",
+    "available": "Հասանելի դասընթացներ",
+    "planned": "Պլանավորված դասընթացներ"
+  },
+  "iba": {
+    "intro": "Nelusur pemansang enggau program web nengah diagram interaktif.",
+    "available": "Kus ti bisi disediaka",
+    "planned": "Kus ti udah diperambu"
+  },
+  "id": {
+    "intro": "Jelajahi pengembangan web dan pemrograman melalui diagram interaktif.",
+    "available": "Kursus yang tersedia",
+    "planned": "Kursus yang direncanakan"
+  },
+  "ig": {
+    "intro": "Nyochaa mmepe weebụ na mmemme site na eserese mmekọrịta.",
+    "available": "Ọmụmụ ihe dị",
+    "planned": "Usoro ọmụmụ"
+  },
+  "ilo": {
+    "intro": "Sukisoken ti panagparang-ay ti web ken panagprograma babaen kadagiti interaktibo a diagrama.",
+    "available": "Dagiti magun-odan a kurso",
+    "planned": "Naiplano a kurso"
+  },
+  "is": {
+    "intro": "Kannaðu vefþróun og forritun með gagnvirkum skýringarmyndum.",
+    "available": "Námskeið í boði",
+    "planned": "Skipulögð námskeið"
+  },
+  "it": {
+    "intro": "Esplora lo sviluppo web e la programmazione attraverso diagrammi interattivi.",
+    "available": "Corsi disponibili",
+    "planned": "Corsi previsti"
+  },
+  "iu": {
+    "intro": "ᕿᓂᕐᓗᑎᑦ ᖃᕆᑕᐅᔭᒃᑯᑦ ᐱᕙᓪᓕᐊᑎᑦᑎᓂᕐᒥᒃ ᐊᒻᒪ ᐱᓕᕆᐊᒃᓴᓂᒃ ᑕᑯᒃᓴᐅᑎᑦᑎᓂᒃᑯᑦ ᑎᑎᖅᑐᒐᕐᓂᒃ.",
+    "available": "ᐊᑐᐃᓐᓇᐅᔪᑦ ᐃᓕᓐᓂᐊᒐᒃᓴᑦ",
+    "planned": "ᐸᕐᓇᒃᑕᐅᓯᒪᔪᑦ ᐃᓕᓐᓂᐊᒐᒃᓴᑦ"
+  },
+  "iu-Latn": {
+    "intro": "Qinirlutit qaritaujakkut pivalliatittinirmik amma piliriaksanik takuksautittinikkut titiqtugarnik.",
+    "available": "Atuinnaujut ilinniarutiksat",
+    "planned": "Parnaktausimajut ilinniarutiksat"
+  },
+  "ja": {
+    "intro": "インタラクティブな図を通して Web 開発とプログラミングを学びましょう。",
+    "available": "利用可能なコース",
+    "planned": "予定コース"
+  },
+  "jam": {
+    "intro": "Explore web development an programming chruu interactive diagrams.",
+    "available": "Courses weh deh deh",
+    "planned": "Planned courses"
+  },
+  "jv": {
+    "intro": "Jelajahi pangembangan lan pemrograman web liwat diagram interaktif.",
+    "available": "Kursus kasedhiya",
+    "planned": "Kursus sing direncanakake"
+  },
+  "ka": {
+    "intro": "გამოიკვლიეთ ვებ განვითარება და პროგრამირება ინტერაქტიული დიაგრამების საშუალებით.",
+    "available": "ხელმისაწვდომი კურსები",
+    "planned": "დაგეგმილი კურსები"
+  },
+  "kac": {
+    "intro": "Web galaw ai lam hte program galaw ai lam hpe shada da matut mahkai ai sumla ni hku nna sawk sagawn yu u.",
+    "available": "Lu mai ai sharin hpawng ni",
+    "planned": "Lajang da ai sharin hpawng ni"
+  },
+  "kek": {
+    "intro": "Xtz’ilb’al rix li k’uub’ank ut li programación web rik’ineb’ li diagramas interactivos.",
+    "available": "Wankeb’ li tzolok .",
+    "planned": "K’uub’anb’il tzolok"
+  },
+  "kg": {
+    "intro": "Sosa kuzaba mutindu ya kutunga web mpi kusala baprograme na nzila ya badiagrame ya ke sadisa bantu na kusolula.",
+    "available": "Malongi kele",
+    "planned": "Malongi ya bo me yidika"
+  },
+  "kha": {
+    "intro": "Pynpaw ia ka jingpynwandur ia ka web bad ka jingpynlong prokram lyngba ki dur ba iadei.",
+    "available": "Ki jinghikai ba lah ban ioh",
+    "planned": "Ki jinghikai ba la thmu"
+  },
+  "kk": {
+    "intro": "Интерактивті диаграммалар арқылы веб-әзірлеу мен бағдарламалауды зерттеңіз.",
+    "available": "Қолжетімді курстар",
+    "planned": "Жоспарланған курстар"
+  },
+  "kl": {
+    "intro": "Diagrammit ataqatigiissaarisinnaasut aqqutigalugit nittartakkamik ineriartortitsineq programmiliorneq misissoruk.",
+    "available": "Ilinniartitsissutit pissarsiarineqarsinnaasut",
+    "planned": "Ilinniartitsissutit pilersaarutaasut"
+  },
+  "km": {
+    "intro": "ស្វែងរកការអភិវឌ្ឍន៍គេហទំព័រ និងការសរសេរកម្មវិធីតាមរយៈដ្យាក្រាមអន្តរកម្ម។",
+    "available": "វគ្គសិក្សាដែលមាន",
+    "planned": "វគ្គសិក្សាដែលបានគ្រោងទុក"
+  },
+  "kn": {
+    "intro": "ಸಂವಾದಾತ್ಮಕ ರೇಖಾಚಿತ್ರಗಳ ಮೂಲಕ ವೆಬ್ ಅಭಿವೃದ್ಧಿ ಮತ್ತು ಪ್ರೋಗ್ರಾಮಿಂಗ್ ಅನ್ನು ಅನ್ವೇಷಿಸಿ.",
+    "available": "ಲಭ್ಯವಿರುವ ಕೋರ್ಸ್‌ಗಳು",
+    "planned": "ಯೋಜಿತ ಕೋರ್ಸ್‌ಗಳು"
+  },
+  "ko": {
+    "intro": "대화형 다이어그램을 통해 웹 개발 및 프로그래밍을 살펴보세요.",
+    "available": "이용 가능한 강좌",
+    "planned": "예정된 강좌"
+  },
+  "kr": {
+    "intro": "Fuwutǝ webbe-a kuru faraskǝram-a kurtəwa kǝla kǝlben kulasne.",
+    "available": "Darasəwa mbeji",
+    "planned": "Darasəwa dawartəna"
+  },
+  "kri": {
+    "intro": "Ɛksplɔrɔ wɛb divɛlɔpmɛnt ɛn programin tru intaraktiv dayagram.",
+    "available": "Kɔs dɛn we de",
+    "planned": "Kɔs dɛn we dɛn dɔn plan fɔ du"
+  },
+  "ktu": {
+    "intro": "Tala kuyela ya web mpi kusala baprograme na nzila ya bafoto ya ke solula.",
+    "available": "Malongi kele",
+    "planned": "Malongi yina bo me yidika"
+  },
+  "ku": {
+    "intro": "Pêşveçûn û bernamesazkirina malperê bi diagramên înteraktîf ve keşif bikin.",
+    "available": "Kursên berdest",
+    "planned": "Kursên plankirî"
+  },
+  "kv": {
+    "intro": "Интерактивнӧй схемаяс пыр видлавны веб-серпасалӧм да программирование.",
+    "available": "Доступнӧй курсъяс .",
+    "planned": "Планӧвӧй курсъяс ."
+  },
+  "ky": {
+    "intro": "Интерактивдүү диаграммалар аркылуу веб иштеп чыгууну жана программалоону изилдеңиз.",
+    "available": "Жеткиликтүү курстар",
+    "planned": "Пландаштырылган курстар"
+  },
+  "la": {
+    "intro": "Explorare interretialem progressionem et programmationem per diagrammata interactive.",
+    "available": "Praesto courses",
+    "planned": "Meditatum cursus"
+  },
+  "lb": {
+    "intro": "Entdeckt Webentwécklung a Programméierung duerch interaktiv Diagrammer.",
+    "available": "Verfügbar Coursen",
+    "planned": "Geplangte Coursen"
+  },
+  "lg": {
+    "intro": "Yeekenneenya enkulaakulana y’omukutu n’okukola pulogulaamu ng’oyita mu bifaananyi ebikwatagana.",
+    "available": "Emisomo egiriwo",
+    "planned": "Emisomo egyategekebwa"
+  },
+  "li": {
+    "intro": "Verkin webontwikkeling en programmere door middel vaan interactieve diagramme.",
+    "available": "Besjikbare cursusse",
+    "planned": "Geplande cursusse"
+  },
+  "lij": {
+    "intro": "Esplorâ o sviluppo e a programmaçion do web pe mezo de diagrammi interattivi.",
+    "available": "Corsci disponibili",
+    "planned": "Corsci previsti"
+  },
+  "lmo": {
+    "intro": "Esplora el svilupp e la prugramaziun web travers di diagramm interatif.",
+    "available": "Cors dispunibil",
+    "planned": "Cors planificà"
+  },
+  "ln": {
+    "intro": "Boluka développement web na programmation na nzela ya ba diagrammes interactifs.",
+    "available": "Ba cours oyo ezali",
+    "planned": "Ba cours oyo ekanamaki"
+  },
+  "lo": {
+    "intro": "ສຳຫຼວດການພັດທະນາເວັບ ແລະການຂຽນໂປຣແກຣມຜ່ານແຜນວາດແບບໂຕ້ຕອບ.",
+    "available": "ຫຼັກສູດທີ່ມີຢູ່",
+    "planned": "ຫຼັກສູດທີ່ວາງແຜນໄວ້"
+  },
+  "lt": {
+    "intro": "Naršykite žiniatinklio kūrimą ir programavimą naudodami interaktyvias diagramas.",
+    "available": "Galimi kursai",
+    "planned": "Planuojami kursai"
+  },
+  "ltg": {
+    "intro": "Izpieteit škārsteikla izstruodi i programiešonu caur interaktivom diagramom.",
+    "available": "100 doc#1281 Pīejamī kursi .",
+    "planned": "Plānuotī kursi ."
+  },
+  "lua": {
+    "intro": "Tangila dienza dia site ne dienza dia programe ku diambuluisha dia bimfuanyi bidi bienza mudimu.",
+    "available": "Malongesha adiku",
+    "planned": "Malongesha adibu balongolole"
+  },
+  "luo": {
+    "intro": "Rang dongruok mar websait kod keto program kokalo kuom piche manyalo tudruok.",
+    "available": "Kos manitie",
+    "planned": "Kos ma olosi"
+  },
+  "lus": {
+    "intro": "Interactive diagram hmangin web development leh programming te zirchiang rawh.",
+    "available": "Course awm thei te",
+    "planned": "Course ruahman fel tak tak te"
+  },
+  "lv": {
+    "intro": "Izpētiet tīmekļa izstrādi un programmēšanu, izmantojot interaktīvas diagrammas.",
+    "available": "Pieejamie kursi",
+    "planned": "Plānotie kursi"
+  },
+  "mad": {
+    "intro": "Jelajahi pengembangan bân pemrograman web lèbât diagram interaktif.",
+    "available": "Kursus sè èsediaaghi",
+    "planned": "Kursus sè èrèncanaaghi"
+  },
+  "mai": {
+    "intro": "इंटरएक्टिव आरेख कें माध्यम सं वेब विकास आ प्रोग्रामिंग कें खोज करनाय.",
+    "available": "उपलब्ध पाठ्यक्रम",
+    "planned": "नियोजित पाठ्यक्रम"
+  },
+  "mak": {
+    "intro": "Pa'pilajarang pengembangan web siagang pemrograman melalui diagram interaktif.",
+    "available": "Kursus yang tersedia",
+    "planned": "Kursus yang direncanakan"
+  },
+  "mam": {
+    "intro": "Q´onka twitza ti´j b´inchb´en ex b´inchb´il web tuk´e diagramas interactivos.",
+    "available": "Aye xnaq´tzb´il at",
+    "planned": "xnaq´tzb´il b´incha´n"
+  },
+  "mfe": {
+    "intro": "Explor devlopman ek programmasion web atraver bann diagram interaktif.",
+    "available": "Bann kour ki disponib",
+    "planned": "Bann kour ki finn planifie"
+  },
+  "mg": {
+    "intro": "Mikaroka ny fampivoarana sy ny fandaharana amin'ny tranonkala amin'ny alàlan'ny diagram interactive.",
+    "available": "cours misy",
+    "planned": "Fianarana nomanina"
+  },
+  "mh": {
+    "intro": "Etale kōmman web im kōmman būrookraam ko ikijen pija ko.",
+    "available": "Kilaaj ko rej bed",
+    "planned": "Kōj ko kar karōki"
+  },
+  "mi": {
+    "intro": "Te torotoro i te whanaketanga paetukutuku me te hotaka ma te hoahoa tauwhitiwhiti.",
+    "available": "Ko nga akoranga e waatea ana",
+    "planned": "Ko nga akoranga kua whakamaheretia"
+  },
+  "min": {
+    "intro": "Jelajahi pangambangan jo pamrograman web malalui diagram interaktif.",
+    "available": "Kursus nan tasadio",
+    "planned": "Kursus nan direncanakan"
+  },
+  "mk": {
+    "intro": "Истражете го веб-развојот и програмирањето преку интерактивни дијаграми.",
+    "available": "Достапни курсеви",
+    "planned": "Планирани курсеви"
+  },
+  "ml": {
+    "intro": "ഇൻ്ററാക്ടീവ് ഡയഗ്രാമുകളിലൂടെ വെബ് വികസനവും പ്രോഗ്രാമിംഗും പര്യവേക്ഷണം ചെയ്യുക.",
+    "available": "ലഭ്യമായ കോഴ്സുകൾ",
+    "planned": "ആസൂത്രണം ചെയ്ത കോഴ്സുകൾ"
+  },
+  "mn": {
+    "intro": "Интерактив диаграмаар дамжуулан вэб хөгжүүлэлт, програмчлалыг судлаарай.",
+    "available": "Боломжтой курсууд",
+    "planned": "Төлөвлөсөн курсууд"
+  },
+  "mni-Mtei": {
+    "intro": "ꯏꯟꯇꯔꯦꯛꯇꯤꯕ ꯗꯥꯏꯒ꯭ꯅꯣꯁ꯭ꯇꯤꯀꯁꯤꯡꯒꯤ ꯈꯨꯠꯊꯥꯡꯗꯥ ꯋꯦꯕ ꯗꯤꯕꯦꯂꯄꯃꯦꯟꯇ ꯑꯃꯁꯨꯡ ꯄ꯭ꯔꯣꯒ꯭ꯔꯥꯃꯤꯡ ꯑꯦꯛꯁꯞꯂꯣꯔ ꯇꯧꯕꯥ꯫",
+    "available": "ꯐꯪꯂꯤꯕꯥ ꯀꯣꯔꯁꯁꯤꯡ꯫",
+    "planned": "ꯄ꯭ꯂꯥꯟ ꯇꯧꯔꯕꯥ ꯀꯣꯔꯁꯁꯤꯡ꯫"
+  },
+  "mr": {
+    "intro": "इंटरएक्टिव्ह डायग्रामद्वारे वेब डेव्हलपमेंट आणि प्रोग्रामिंग एक्सप्लोर करा.",
+    "available": "उपलब्ध अभ्यासक्रम",
+    "planned": "नियोजित अभ्यासक्रम"
+  },
+  "ms": {
+    "intro": "Terokai pembangunan dan pengaturcaraan web melalui gambar rajah interaktif.",
+    "available": "Kursus yang ada",
+    "planned": "Kursus yang dirancang"
+  },
+  "ms-Arab": {
+    "intro": "منجلاجهي ڤمباڠونن دان ڤڠاتورچاراان ويب ملالوءي ڬاريسن اينتركتيف.",
+    "available": "كورسوس يڠ اد",
+    "planned": "كورسوس يڠ درانچڠ"
+  },
+  "mt": {
+    "intro": "Esplora l-iżvilupp u l-ipprogrammar tal-web permezz ta' dijagrammi interattivi.",
+    "available": "Korsijiet disponibbli",
+    "planned": "Korsijiet ippjanati"
+  },
+  "mwr": {
+    "intro": "इंटरैक्टिव आरेख रै माध्यम सूं वेब विकास अर प्रोग्रामिंग री पड़ताल करो।",
+    "available": "उपलब्ध पाठ्यक्रम",
+    "planned": "नियोजित पाठ्यक्रम"
+  },
+  "my": {
+    "intro": "အပြန်အလှန်အကျိုးပြုသည့် ပုံကြမ်းများမှတစ်ဆင့် ဝဘ်ဖွံ့ဖြိုးတိုးတက်မှုနှင့် ပရိုဂရမ်ရေးဆွဲခြင်းကို စူးစမ်းပါ။",
+    "available": "ရရှိနိုင်သောသင်တန်းများ",
+    "planned": "စီစဉ်ထားသောသင်တန်းများ"
+  },
+  "ndc-ZW": {
+    "intro": "Ongorora kuvandudzwa kwewebhu uye purogiramu kuburikidza nemifananidzo inopindirana.",
+    "available": "Zvidzidzo zvinowanikwa .",
+    "planned": "Zvidzidzo zvakarongwa ."
+  },
+  "ne": {
+    "intro": "अन्तरक्रियात्मक रेखाचित्रहरू मार्फत वेब विकास र प्रोग्रामिङ अन्वेषण गर्नुहोस्।",
+    "available": "उपलब्ध पाठ्यक्रमहरू",
+    "planned": "योजनाबद्ध पाठ्यक्रमहरू"
+  },
+  "new": {
+    "intro": "अन्तरक्रियाशील डाइग्रामया माध्यमं वेब विकास व प्रोग्रामिंगया अन्वेषण या ।",
+    "available": "दुगु पाठ्यक्रम",
+    "planned": "योजनाबद्ध पाठ्यक्रम"
+  },
+  "nhe": {
+    "intro": "Xijtemo tlachijchiuali uan tlachijchiuali tlen web ika diagramas interactivos.",
+    "available": "Tlamachtili tlen onka",
+    "planned": "Tlamachtili tlen mosentlalijtok"
+  },
+  "nl": {
+    "intro": "Ontdek webontwikkeling en programmeren via interactieve diagrammen.",
+    "available": "Beschikbare cursussen",
+    "planned": "Geplande cursussen"
+  },
+  "no": {
+    "intro": "Utforsk nettutvikling og programmering gjennom interaktive diagrammer.",
+    "available": "Tilgjengelige kurs",
+    "planned": "Planlagte kurs"
+  },
+  "nr": {
+    "intro": "Hlola ukuthuthukiswa kwewebhu nokuhlela ngokusebenzisa imidwebo esebenzisanako.",
+    "available": "Iimfundo ezitholakalako",
+    "planned": "Iimfundo ezihleliweko"
+  },
+  "nso": {
+    "intro": "Hlahloba tlhabollo ya wepe le mananeo ka diswantšho tša tirišano.",
+    "available": "Dithuto tše di lego gona",
+    "planned": "Dithuto tše di rulagantšwego"
+  },
+  "nus": {
+    "intro": "Guäc wɛb debelömɛn kɛnɛ prögi̱ra̱miŋ kɛ rɛy diagramni̱ tin ruac kɛ naath.",
+    "available": "Kɔɔthni̱ tin te thi̱n",
+    "planned": "Kɔɔrthni̱ tin ca riali̱kä"
+  },
+  "ny": {
+    "intro": "Onani kakulidwe ka intaneti ndi mapologalamu kudzera muzithunzi zolumikizana.",
+    "available": "Maphunziro omwe alipo",
+    "planned": "Maphunziro okonzedwa"
+  },
+  "oc": {
+    "intro": "Explora lo desvolopament web e la programacion a travèrs de diagramas interactius.",
+    "available": "Corses disponibles",
+    "planned": "Corses prevists"
+  },
+  "om": {
+    "intro": "Misooma weebii fi sagantaa karaa diyaagiraamii wal-qunnamtii qorachuu.",
+    "available": "Koorsii jiran",
+    "planned": "Koorsii karoorfame"
+  },
+  "or": {
+    "intro": "ଇଣ୍ଟରାକ୍ଟିଭ୍ ଚିତ୍ରଗୁଡ଼ିକ ମାଧ୍ୟମରେ ୱେବ୍ ବିକାଶ ଏବଂ ପ୍ରୋଗ୍ରାମିଂ ଏକ୍ସପ୍ଲୋର୍ କରନ୍ତୁ |",
+    "available": "ଉପଲବ୍ଧ ପାଠ୍ୟକ୍ରମ",
+    "planned": "ଯୋଜନାବଦ୍ଧ ପାଠ୍ୟକ୍ରମ |"
+  },
+  "os": {
+    "intro": "Интерактивон схемæты фæрцы раиртасут веб-размæцыд æмæ программæтæ.",
+    "available": "Уæвæг курсытæ",
+    "planned": "Пълангонд курсытæ"
+  },
+  "pa": {
+    "intro": "ਇੰਟਰਐਕਟਿਵ ਚਿੱਤਰਾਂ ਰਾਹੀਂ ਵੈੱਬ ਵਿਕਾਸ ਅਤੇ ਪ੍ਰੋਗਰਾਮਿੰਗ ਦੀ ਪੜਚੋਲ ਕਰੋ।",
+    "available": "ਉਪਲਬਧ ਕੋਰਸ",
+    "planned": "ਯੋਜਨਾਬੱਧ ਕੋਰਸ"
+  },
+  "pa-Arab": {
+    "intro": "انٹرایکٹو ڈایاگرام دے ذریعے ویب ڈویلپمنٹ تے پروگرامنگ نو دریافت کرو۔",
+    "available": "دستیاب کورسز",
+    "planned": "منصوبہ بند کورسز"
+  },
+  "pag": {
+    "intro": "Mansukimat ed web development tan programming panamegley na saray interactive diagram.",
+    "available": "Saray kurso ya wala",
+    "planned": "Saray implanon kurso"
+  },
+  "pam": {
+    "intro": "Mag explore kang web development ampo programming kapamilatan da reng interactive diagrams.",
+    "available": "Available courses",
+    "planned": "Planung kursu"
+  },
+  "pap": {
+    "intro": "Eksplorá desaroyo i programashon di wèp a traves di diagramnan interaktivo.",
+    "available": "Kursonan disponibel",
+    "planned": "Kursonan planiá"
+  },
+  "pl": {
+    "intro": "Poznaj tworzenie i programowanie stron internetowych za pomocą interaktywnych diagramów.",
+    "available": "Dostępne kursy",
+    "planned": "Planowane kursy"
+  },
+  "ps": {
+    "intro": "د متقابل ډیاګرامونو له لارې د ویب پراختیا او برنامه سپړئ.",
+    "available": "شته کورسونه",
+    "planned": "پلان شوي کورسونه"
+  },
+  "pt": {
+    "intro": "Explore o desenvolvimento e a programação web por meio de diagramas interativos.",
+    "available": "Cursos disponíveis",
+    "planned": "Cursos planejados"
+  },
+  "pt-PT": {
+    "intro": "Explore o desenvolvimento e a programação web através de diagramas interativos.",
+    "available": "Cursos disponíveis",
+    "planned": "Cursos planeados"
+  },
+  "qu": {
+    "intro": "Web ruwayta chaymanta programacionta maskay interactivo diagramakunawan.",
+    "available": "Cursokuna tarikuq",
+    "planned": "Planificasqa cursokuna"
+  },
+  "rn": {
+    "intro": "Gutohoza iterambere ry'urubuga na porogarama biciye mu bishushanyo bikorana.",
+    "available": "Amashure araboneka",
+    "planned": "Amashure yateguwe"
+  },
+  "ro": {
+    "intro": "Explorați dezvoltarea și programarea web prin diagrame interactive.",
+    "available": "Cursuri disponibile",
+    "planned": "Cursuri planificate"
+  },
+  "rom": {
+    "intro": "Xramosar o web barjaripe thaj o programiribe prekal interaktivo diagramura.",
+    "available": "Kursura save si disponibile",
+    "planned": "Planirime kursura"
+  },
+  "ru": {
+    "intro": "Изучите веб-разработку и программирование с помощью интерактивных диаграмм.",
+    "available": "Доступные курсы",
+    "planned": "Планируемые курсы"
+  },
+  "rw": {
+    "intro": "Shakisha iterambere ryurubuga na gahunda ukoresheje igishushanyo mbonera.",
+    "available": "Amasomo aboneka",
+    "planned": "Amasomo ateganijwe"
+  },
+  "sa": {
+    "intro": "अन्तरक्रियाशीलचित्रद्वारा जालविकासस्य प्रोग्रामिंगस्य च अन्वेषणं कुर्वन्तु।",
+    "available": "उपलब्धाः पाठ्यक्रमाः",
+    "planned": "नियोजितपाठ्यक्रमाः"
+  },
+  "sah": {
+    "intro": "Интерактивнай диаграммалар көмөлөрүнэн веб-сайдааһыны уонна бырагырааммалааһыны чинчий.",
+    "available": "Баар куурустар",
+    "planned": "Былааннаммыт куурустар"
+  },
+  "sat": {
+    "intro": "ᱢᱩᱲᱩᱫ ᱰᱟᱭᱜᱽᱨᱟᱢ ᱨᱮᱭᱟᱜ ᱛᱟᱞᱟᱛᱮ ᱣᱮᱵᱽ ᱩᱛᱱᱟᱹᱣ ᱟᱨ ᱯᱨᱚᱜᱽᱨᱟᱢᱤᱝ ᱯᱟᱱᱛᱮ ᱢᱮ᱾",
+    "available": "ᱢᱮᱱᱟᱜ ᱯᱟᱲᱦᱟᱣ ᱠᱚ",
+    "planned": "ᱯᱞᱟᱱ ᱠᱟᱱ ᱯᱟᱲᱦᱟᱣ ᱠᱚ"
+  },
+  "sat-Latn": {
+    "intro": "Inṭrakṭiv ḍaygram reak’ talate̱ web utnạu ar progrọming reak’ sendrae me̱.",
+    "available": "Kors ko menag aa",
+    "planned": "Plan akan kurs ko"
+  },
+  "scn": {
+    "intro": "Esplora lu sviluppu e la prugrammazzioni web attraversu diagrammi ntirattivi.",
+    "available": "Corsi dispunìbbili",
+    "planned": "Corsi chianificati"
+  },
+  "sd": {
+    "intro": "ڳولهيو ويب ڊولپمينٽ ۽ پروگرامنگ ذريعي انٽرايڪٽو ڊراگرام.",
+    "available": "دستياب ڪورس",
+    "planned": "منصوبابندي ڪيل ڪورس"
+  },
+  "se": {
+    "intro": "Guorahallat neahttaovddideami ja prográmmerema interaktiiva diagrámmaid bokte.",
+    "available": "Gávdnomis oahput",
+    "planned": "Plánejuvvon kurssat"
+  },
+  "sg": {
+    "intro": "Gi ti hinga ye na ndo ti lekengo a-web nga na aprogramme na lege ti adessin so ayeke sara kua na popo ti azo.",
+    "available": "A-cours so ayeke dä .",
+    "planned": "A leke a-étude ."
+  },
+  "shn": {
+    "intro": "လဵပ်ႈႁဵၼ်းတူၺ်း လွင်ႈၶိုၼ်ႈယႂ်ႇ ဝႅပ်ႉသၢႆႉ လႄႈ လွင်ႈႁဵတ်းပရူဝ်ႇၵရႅမ်ႇ လူၺ်ႈ ႁၢင်ႈၽၢင် ဢၼ်ၸၢင်ႊ ၵပ်းသိုပ်ႇၵၼ်လႆႈ။",
+    "available": "ပၢင်သွၼ်ဢၼ်မီး",
+    "planned": "ပၢင်သွၼ်ဢၼ်ဝၢင်းၽႅၼ်ဝႆႉ"
+  },
+  "si": {
+    "intro": "අන්තර්ක්‍රියාකාරී රූප සටහන් හරහා වෙබ් සංවර්ධනය සහ ක්‍රමලේඛනය ගවේෂණය කරන්න.",
+    "available": "පවතින පාඨමාලා",
+    "planned": "සැලසුම්ගත පාඨමාලා"
+  },
+  "sk": {
+    "intro": "Preskúmajte vývoj webu a programovanie prostredníctvom interaktívnych diagramov.",
+    "available": "Dostupné kurzy",
+    "planned": "Plánované kurzy"
+  },
+  "sl": {
+    "intro": "Raziščite spletni razvoj in programiranje prek interaktivnih diagramov.",
+    "available": "Razpoložljivi tečaji",
+    "planned": "Načrtovani tečaji"
+  },
+  "sm": {
+    "intro": "Su'esu'e le atina'eina o upegatafa'ilagi ma polokalame e ala i ata feso'ota'i.",
+    "available": "Kosi avanoa",
+    "planned": "Kosi fuafuaina"
+  },
+  "sn": {
+    "intro": "Ongorora kuvandudzwa kwewebhu uye hurongwa kuburikidza nemadhayagiramu anodyidzana.",
+    "available": "Makosi aripo",
+    "planned": "Zvidzidzo zvakarongwa"
+  },
+  "so": {
+    "intro": "Ku baadh horumarinta webka iyo barnaamijka adiga oo isticmaalaya jaantusyo is dhexgal ah.",
+    "available": "Koorasyada la heli karo",
+    "planned": "Koorsooyin la qorsheeyay"
+  },
+  "sq": {
+    "intro": "Eksploroni zhvillimin dhe programimin e uebit përmes diagrameve interaktive.",
+    "available": "Kurse në dispozicion",
+    "planned": "Kurse të planifikuara"
+  },
+  "sr": {
+    "intro": "Истражите развој веба и програмирање кроз интерактивне дијаграме.",
+    "available": "Доступни курсеви",
+    "planned": "Планирани курсеви"
+  },
+  "sr-Latn": {
+    "intro": "Istražite razvoj veba i programiranje kroz interaktivne dijagrame.",
+    "available": "Dostupni kursevi",
+    "planned": "Planirani kursevi"
+  },
+  "ss": {
+    "intro": "Hlola kutfutfukiswa kwewebhu kanye nekuhlela ngekusebentisa imidvwebo lesebentisanako.",
+    "available": "Tifundvo letikhona",
+    "planned": "Tifundvo letihleliwe"
+  },
+  "st": {
+    "intro": "Lekola nts'etsopele ea marang-rang le mananeo ka litšoantšo tse sebetsanang.",
+    "available": "Lithuto tse teng",
+    "planned": "Lithuto tse reriloeng"
+  },
+  "su": {
+    "intro": "Jelajahi pamekaran wéb sareng program ngaliwatan diagram interaktif.",
+    "available": "kursus sadia",
+    "planned": "Kursus-kursus anu direncanakeun"
+  },
+  "sus": {
+    "intro": "Web developpement nun programming matofe diagram interactive saabui ra.",
+    "available": "Kursi naxan na",
+    "planned": "Kursi naxan nafalaxi"
+  },
+  "sv": {
+    "intro": "Utforska webbutveckling och programmering genom interaktiva diagram.",
+    "available": "Tillgängliga kurser",
+    "planned": "Planerade kurser"
+  },
+  "sw": {
+    "intro": "Gundua ukuzaji wa wavuti na upangaji kupitia michoro ingiliani.",
+    "available": "Kozi zinazopatikana",
+    "planned": "Kozi zilizopangwa"
+  },
+  "szl": {
+    "intro": "Przebadaj rozrost i programowanie netu bez interaktywne diagramy.",
+    "available": "Dostympne kursy",
+    "planned": "Zaplanowane kursy"
+  },
+  "ta": {
+    "intro": "ஊடாடும் வரைபடங்கள் மூலம் இணைய மேம்பாடு மற்றும் நிரலாக்கத்தை ஆராயுங்கள்.",
+    "available": "கிடைக்கும் படிப்புகள்",
+    "planned": "திட்டமிடப்பட்ட படிப்புகள்"
+  },
+  "tcy": {
+    "intro": "ಪರಸ್ಪರ ರೇಖಾಚಿತ್ರೊಲೆನ ಮೂಲಕ ವೆಬ್ ಅಭಿವೃದ್ಧಿ ಬೊಕ್ಕ ಪ್ರೋಗ್ರಾಮಿಂಗ್ ನ್ ಅನ್ವೇಷಣೆ ಮಲ್ಪುಲೆ.",
+    "available": "ಲಭ್ಯವಾಯಿನ ಕೋರ್ಸ್ ಲು",
+    "planned": "ಯೋಜಿತ ಕೋರ್ಸ್ ಲು"
+  },
+  "te": {
+    "intro": "ఇంటరాక్టివ్ రేఖాచిత్రాల ద్వారా వెబ్ అభివృద్ధి మరియు ప్రోగ్రామింగ్‌ను అన్వేషించండి.",
+    "available": "అందుబాటులో ఉన్న కోర్సులు",
+    "planned": "ప్రణాళికాబద్ధమైన కోర్సులు"
+  },
+  "tet": {
+    "intro": "Esplora dezenvolvimentu web no programasaun liuhosi diagrama interativu sira.",
+    "available": "Kursu sira ne'ebé disponivel",
+    "planned": "Kursu sira ne'ebé planeia ona"
+  },
+  "tg": {
+    "intro": "Таҳия ва барномасозии вебро тавассути диаграммаҳои интерактивӣ омӯзед.",
+    "available": "Курсҳои дастрас",
+    "planned": "Курсҳои ба нақша гирифташуда"
+  },
+  "th": {
+    "intro": "สำรวจการพัฒนาเว็บไซต์และการเขียนโปรแกรมผ่านไดอะแกรมเชิงโต้ตอบ",
+    "available": "หลักสูตรที่เปิดสอน",
+    "planned": "หลักสูตรที่วางแผนไว้"
+  },
+  "ti": {
+    "intro": "ምምዕባል መርበብ ሓበሬታን ፕሮግራሚንግን ብመተሓባበሪ ስእላዊ ስእሊ ኣቢልካ ምድህሳስ።",
+    "available": "ዝርከቡ ኮርሳት",
+    "planned": "ዝተወጠነ ኮርሳት"
+  },
+  "tiv": {
+    "intro": "Nenge sha mzehemen u ahumbe man porogeram sha akav a tesen akaa.",
+    "available": "Kwaghhenen u a lu yô",
+    "planned": "Kwaghhenen u i we ago iyol sha mi la"
+  },
+  "tk": {
+    "intro": "Interaktiw diagrammalar arkaly web ösüşini we programmirlemesini öwreniň.",
+    "available": "Elýeterli kurslar",
+    "planned": "Meýilleşdirilen kurslar"
+  },
+  "tn": {
+    "intro": "Batlisisa tlhabololo ya webo le go dira diporokeramo ka dithalo tse di dirisanang.",
+    "available": "Dikhoso tse di leng teng",
+    "planned": "Dikhoso tse di rulagantsweng"
+  },
+  "to": {
+    "intro": "Fakatotolo'i 'a e fakalakalaka 'o e uepi mo e polokalama 'o fakafou 'i he ngaahi fakatata fetu'utaki.",
+    "available": "Ngaahi ako 'oku ma'u",
+    "planned": "Ngaahi ako kuo palani"
+  },
+  "tpi": {
+    "intro": "Lukluk long web divelopmen na programing long rot bilong ol 'interactive diagrams'.",
+    "available": "Ol kos i stap",
+    "planned": "Ol kos we ol i plenim pinis"
+  },
+  "tr": {
+    "intro": "Etkileşimli diyagramlar aracılığıyla web geliştirme ve programlamayı keşfedin.",
+    "available": "Mevcut kurslar",
+    "planned": "Planlanan kurslar"
+  },
+  "trp": {
+    "intro": "Kwthalaijak mwkhangni bisingtwi web swnammung tei program swnammungno naidi.",
+    "available": "Manjaknai course",
+    "planned": "Plan khlaijak course"
+  },
+  "ts": {
+    "intro": "Languta nhluvukiso wa webu na minongonoko hi ku tirhisa swifaniso swa vuhlanganisi.",
+    "available": "Tikhoso leti kumekaka",
+    "planned": "Tikhoso leti kunguhatiweke"
+  },
+  "tt": {
+    "intro": "Веб үсешен һәм программалашуны интерактив схемалар аша өйрәнегез.",
+    "available": "Мөмкин булган курслар",
+    "planned": "Планлаштырылган курслар"
+  },
+  "tum": {
+    "intro": "Wonani umo webusayiti yikupangikira na kupanga mapulogiramu kwizira mu vithuzithuzi vyakudumbiskana.",
+    "available": "Masambiro agho ghalipo",
+    "planned": "Masambiro ghakunozga"
+  },
+  "ty": {
+    "intro": "A hi'opo'a i te faanahoraa e te faanahoraa i te itenati na roto i te mau hoho'a taa ê.",
+    "available": "Te mau haapiiraa e roaa mai",
+    "planned": "Te mau haapiiraa i faanahohia"
+  },
+  "tyv": {
+    "intro": "Интерактивтиг схемалар таварыштыр веб-разработканы болгаш программалаашкынны шинчилээр.",
+    "available": "Бар курстар",
+    "planned": "Планнаттынган курстар"
+  },
+  "udm": {
+    "intro": "Интерактивной диаграммаос пыр веб-разработкаез но программированиез эскерыны.",
+    "available": "Вань курсъёс",
+    "planned": "Чаклам курсъёс"
+  },
+  "ug": {
+    "intro": "ئۆز-ئارا دىئاگرامما ئارقىلىق تور ئېچىش ۋە پروگرامما تۈزۈش ئۈستىدە ئىزدىنىڭ.",
+    "available": "ئىشلەتكىلى بولىدىغان دەرسلەر",
+    "planned": "پىلانلانغان دەرسلەر"
+  },
+  "uk": {
+    "intro": "Досліджуйте веб-розробку та програмування за допомогою інтерактивних діаграм.",
+    "available": "Доступні курси",
+    "planned": "Планові курси"
+  },
+  "ur": {
+    "intro": "انٹرایکٹو خاکوں کے ذریعے ویب ڈویلپمنٹ اور پروگرامنگ کو دریافت کریں۔",
+    "available": "دستیاب کورسز",
+    "planned": "منصوبہ بند کورسز"
+  },
+  "uz": {
+    "intro": "Interfaol diagrammalar orqali veb-ishlab chiqish va dasturlashni o'rganing.",
+    "available": "Mavjud kurslar",
+    "planned": "Rejalashtirilgan kurslar"
+  },
+  "ve": {
+    "intro": "Kha vha ṱoḓisise mveledziso ya webusaithi na mbekanyamushumo nga kha dayagiramu dzi shumisanaho.",
+    "available": "Khoso dzi re hone",
+    "planned": "Khoso dzo pulaniwaho"
+  },
+  "vec": {
+    "intro": "Esplora el sviłupo web e ła programasion co diagrami interattivi.",
+    "available": "Corsi disponibiłi",
+    "planned": "Corsi pianificài"
+  },
+  "vi": {
+    "intro": "Khám phá phát triển và lập trình web thông qua sơ đồ tương tác.",
+    "available": "Các khóa học có sẵn",
+    "planned": "Các khóa học dự kiến"
+  },
+  "war": {
+    "intro": "Susiha an paghimo hin web ngan pagprograma pinaagi hin interaktibo nga mga dayagram.",
+    "available": "Makukuha nga mga kurso .",
+    "planned": "Ginplano nga mga kurso ."
+  },
+  "wo": {
+    "intro": "Saytu defar web ak prograam jaaraleko ci diagram yuy weccoo xalaat.",
+    "available": "Kuur yi jàppandi",
+    "planned": "Kuur yiñ waajal"
+  },
+  "xh": {
+    "intro": "Phonononga uphuhliso lwewebhu kunye neprogram ngokusebenzisa imizobo esebenzayo.",
+    "available": "Izifundo ezifumanekayo",
+    "planned": "Izifundo ezicwangcisiweyo"
+  },
+  "yi": {
+    "intro": "ויספאָרשן וועב אַנטוויקלונג און פּראָגראַממינג דורך ינטעראַקטיוו דייאַגראַמז.",
+    "available": "בנימצא קאָרסאַז",
+    "planned": "פּלאַננעד קאָרסאַז"
+  },
+  "yo": {
+    "intro": "Ṣawari idagbasoke wẹẹbu ati siseto nipasẹ awọn aworan atọka ibaraenisepo.",
+    "available": "Awọn iṣẹ ikẹkọ ti o wa",
+    "planned": "Eto courses"
+  },
+  "yua": {
+    "intro": "Ilawil u ma'alo'obtal yéetel u programación web yo'osal diagramas interactivos.",
+    "available": "Xook yaan",
+    "planned": "Xook planeados"
+  },
+  "yue": {
+    "intro": "透過互動圖表探索網頁開發同編程。",
+    "available": "可用嘅課程",
+    "planned": "計劃好嘅課程"
+  },
+  "zap": {
+    "intro": "Biiyaʼ modo raca desarrollar web ne modo raca programar ni pur diagrama interactivo.",
+    "available": "Ca cursu ni nuu",
+    "planned": "Ca cursu ni maʼ guca planear"
+  },
+  "zh-Hans": {
+    "intro": "用图解和动手练习学习网页开发与编程。",
+    "available": "已上线课程",
+    "planned": "规划中"
+  },
+  "zh-Hant": {
+    "intro": "透過圖解和實作練習學習網頁開發與程式設計。",
+    "available": "已上線課程",
+    "planned": "規劃中"
+  },
+  "zu": {
+    "intro": "Hlola ukuthuthukiswa kwewebhu nohlelo ngokusebenzisa imidwebo esebenzisanayo.",
+    "available": "Izifundo ezitholakalayo",
+    "planned": "Izifundo ezihleliwe"
+  }
+}

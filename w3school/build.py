@@ -7,6 +7,7 @@ from string import Template
 ROOT = Path(__file__).resolve().parent
 TEMPLATES = ROOT / 'templates'
 PAGE = Template((TEMPLATES / 'page.html').read_text())
+CATALOG = Template((TEMPLATES / 'catalog.html').read_text())
 LESSON = Template((TEMPLATES / 'lesson.html').read_text())
 PICKER = (TEMPLATES / 'picker.html').read_text()
 SITE = 'https://wikifig.github.io'
@@ -26,13 +27,13 @@ def write(route, html):
     dest.parent.mkdir(parents=True, exist_ok=True)
     dest.write_text(html)
 
-def page(tag, route, title, description, crumbs, body, lab=False):
+def page(tag, route, title, description, crumbs, body, lab=False, entry_suffix=None):
     parts = tag.split('-')
     rtl = any(part in RTL_SCRIPTS for part in parts) or parts[0] in RTL_LANGUAGES
     nav = ' <span aria-hidden="true">/</span> '.join(link(url, label) for url, label in crumbs)
     write(route, PAGE.substitute(language=tag, direction='rtl' if rtl else 'ltr',
         title=escape(title), description=escape(description), route=route, breadcrumbs=nav,
-        picker=PICKER, body=body, script='<script defer src="/w3school/assets/lab.js"></script>' if lab else ''))
+        picker=PICKER, body=body, body_attrs='' if entry_suffix is None else f' data-entry="{escape(entry_suffix)}"', script='<script defer src="/w3school/assets/lab.js"></script>' if lab else ''))
 
 def overview(course, t, base):
     lessons = course['lessons']
@@ -76,17 +77,38 @@ def lesson_page(course, num, t, base):
         download=download, question=escape(t[key+'.question']), choices=choices, paging=''.join(paging),
         model=json.dumps(model, ensure_ascii=False).replace('<',r'\u003c'))
 
-def entry(suffix):
+def course_card(course, text, url):
+    label = escape(course['label'])
+    count = len(course['lessons'])
+    return (f'<article class="course-card"><div class="catalog-cover" aria-hidden="true">'
+            f'<span class="book" dir="ltr">{label}</span></div><div class="card-copy">'
+            f'<h3>{link(url, text["title"])}</h3>'
+            f'<span class="lesson-total">{escape(text["lessons"])} · {count}</span>'
+            f'<p>{escape(text["intro"])}</p>{link(url, text["openCourse"], "cta")}</div></article>')
+
+def catalog_body(text, cards, upcoming):
+    roadmap = ''
+    if upcoming:
+        items = ''.join(f'<li><bdi>{escape(name)}</bdi></li>' for name in upcoming)
+        roadmap = f'<section class="catalog-section"><h2>{escape(text["planned"])}</h2><ul class="roadmap">{items}</ul></section>'
+    return CATALOG.substitute(intro=escape(text['intro']), available=escape(text['available']),
+                              cards=''.join(cards), roadmap=roadmap)
+
+def course_entry(course):
+    suffix = course['id'] + '/'
     target = '/w3school/en/' + suffix
-    write('/w3school/' + suffix, f'''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>W3School · WikiFig</title><link rel="stylesheet" href="/w3school/assets/course.css"><script type="module" src="/w3school/assets/navigation.js"></script></head><body data-entry="{suffix}"><main class="shell"><h1>W3School</h1><p>{link(target, "HTML", "cta")}</p></main></body></html>''')
+    write('/w3school/' + suffix, f'''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{escape(course['label'])} · WikiFig</title><link rel="stylesheet" href="/w3school/assets/course.css"><script type="module" src="/w3school/assets/navigation.js"></script></head><body data-entry="{suffix}"><main class="shell"><h1>W3School</h1><p>{link(target, course["label"], "cta")}</p></main></body></html>''')
 
 def build():
     tags = load(ROOT.parent/'shared/i18n/languages.json')
     courses = [load(p) for p in sorted((ROOT/'courses').glob('*/course.json'))]
     urls = []
-    entry('')
+    catalog_text = load(ROOT/'catalog/languages.json')
+    planned = load(ROOT/'catalog/planned.json')
+    published = {course['id'] for course in courses}
+    upcoming = [name for slug, name in planned.items() if slug not in published]
     for course in courses:
-        entry(course['id']+'/')
+        course_entry(course)
     for tag in tags:
         project = f'/w3school/{tag}/'
         crumbs = [(project, 'W3School')]
@@ -95,7 +117,7 @@ def build():
             slug = course['id']
             base = project + slug + '/'
             t = load(ROOT/'courses'/slug/'locales'/f'{tag}.json')
-            cards.append(f'<section><h2>{link(base,t["title"])}</h2><p class="lead">{escape(t["intro"])}</p>{link(base,t["openCourse"],"cta")}</section>')
+            cards.append(course_card(course, t, base))
             course_crumbs = crumbs + [(base, course['label'])]
             page(tag, base, t['title'], t['intro'], course_crumbs, overview(course,t,base))
             urls.append(base)
@@ -104,8 +126,13 @@ def build():
                 route = base + key + '/'
                 page(tag,route,t[key],t[key+'.1.note'],course_crumbs+[(route,t[key])],lesson_page(course,num,t,base),True)
                 urls.append(route)
-        body = f'<div class="spread"><div><h1>W3School</h1><div class="project-courses">{"".join(cards)}</div></div>{PLATE}</div>'
-        page(tag,project,'W3School',t['allCourses'],crumbs,body)
+        copy = catalog_text[tag]
+        body = catalog_body(copy, cards, upcoming)
+        hub_crumbs = [('/', 'WikiFig'), (project, 'W3School')]
+        page(tag, project, 'W3School', copy['intro'], hub_crumbs, body)
+        if tag == 'en':
+            page(tag, '/w3school/', 'W3School', copy['intro'], hub_crumbs, body, entry_suffix='')
+            urls.append('/w3school/')
         urls.append(project)
     (ROOT/'sitemap.xml').write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+''.join(f'<url><loc>{SITE}{u}</loc></url>\n' for u in urls)+'</urlset>\n')
     print(f'Generated {len(urls)} localized pages for {len(tags)} locales.')
