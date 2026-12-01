@@ -1,6 +1,6 @@
 const canvas = document.querySelector('canvas');
 const ctx = canvas.getContext('2d');
-const button = document.querySelector('button');
+const button = document.querySelector('.controls button');
 const motion = matchMedia('(prefers-reduced-motion: reduce)');
 const radius = 168;
 const tilt = -23.4 * Math.PI / 180;
@@ -147,14 +147,7 @@ function chart() {
     ctx.stroke();
     ctx.lineWidth = 1;
   }
-  ctx.fillStyle = '#ffce8a';
-  ctx.font = '16px sans-serif';
-  ctx.fillText(canvas.dataset.sun, 40, 246, 114);
-  for (const y of [258, 269, 280]) {
-    strokeLine(40, y, 142, y, '#d2a571');
-    strokeLine(137, y - 3, 142, y, '#d2a571');
-    strokeLine(137, y + 3, 142, y, '#d2a571');
-  }
+
 }
 
 function tick(time) {
@@ -202,7 +195,6 @@ button.hidden = false;
 button.addEventListener('click', () => { playing = !playing; refresh(); });
 motion.addEventListener('change', () => { playing = !motion.matches; refresh(); });
 document.addEventListener('visibilitychange', refresh);
-document.addEventListener('wikifig-language', chart);
 window.addEventListener('resize', resize);
 resize();
 refresh();

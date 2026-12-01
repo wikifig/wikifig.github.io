@@ -17,10 +17,19 @@
       <span class="brand" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</span>
       <div class="header-tools">
         <span class="mast">Visual encyclopedia</span>
-        <label class="language" hidden>
-          <span class="sr-only">Choose a language</span>
-          <select id="language" dir="auto"></select>
-        </label>
+        <div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
       </div>
     </header>
     <main>
@@ -29,7 +38,7 @@
         <p>Explore the world in pictures, starting with a rotating Earth.</p>
       </section>
       <figure>
-        <canvas width="640" height="540" role="img" dir="ltr" aria-label="The orange dot on the equator moves between sunlight and darkness as Earth rotates." data-sun="Sunlight"></canvas>
+        <canvas width="640" height="540" role="img" dir="ltr" aria-label="The orange dot on the equator moves between sunlight and darkness as Earth rotates."></canvas>
         <div class="controls">
           <button type="button" hidden data-pause="Pause" data-play="Play animation"><span aria-hidden="true" class="icon"></span><span class="action">Pause</span></button>
         </div>
