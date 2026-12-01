@@ -12,6 +12,7 @@ CATALOG = Template((TEMPLATES / 'catalog.html').read_text())
 LESSON = Template((TEMPLATES / 'lesson.html').read_text())
 PICKER = (TEMPLATES / 'picker.html').read_text()
 SITE = 'https://wikifig.github.io'
+ADSENSE_META = '<meta name="google-adsense-account" content="ca-pub-7821784469210490">'
 SOURCE = 'https://www.w3school.com.cn/html/index.asp'
 RTL_SCRIPTS = {'Arab', 'Hebr', 'Nkoo', 'Thaa', 'Adlm', 'Rohg', 'Syrc'}
 RTL_LANGUAGES = {'ar', 'ckb', 'dv', 'fa', 'he', 'ps', 'sd', 'ug', 'ur', 'yi', 'bal'}
@@ -32,7 +33,7 @@ def page(tag, route, title, description, crumbs, body, lab=False, entry_suffix=N
     parts = tag.split('-')
     rtl = any(part in RTL_SCRIPTS for part in parts) or parts[0] in RTL_LANGUAGES
     nav = ' <span aria-hidden="true">/</span> '.join(link(url, label) for url, label in crumbs)
-    write(route, PAGE.substitute(language=tag, direction='rtl' if rtl else 'ltr',
+    write(route, PAGE.substitute(adsense_meta=ADSENSE_META, language=tag, direction='rtl' if rtl else 'ltr',
         title=escape(title), description=escape(description), route=route, breadcrumbs=nav,
         picker=PICKER, body=body, body_attrs='' if entry_suffix is None else f' data-entry="{escape(entry_suffix)}"', script='<script defer src="/w3school/assets/lab.js"></script>' if lab else ''))
 
@@ -109,7 +110,7 @@ def catalog_body(text, cards, upcoming):
 def course_entry(course):
     suffix = course['id'] + '/'
     target = '/w3school/en/' + suffix
-    write('/w3school/' + suffix, f'''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{escape(course['label'])} · WikiFig</title><link rel="stylesheet" href="/w3school/assets/course.css"><script type="module" src="/w3school/assets/navigation.js"></script></head><body data-entry="{suffix}"><main class="shell"><h1>W3School</h1><p>{link(target, course["label"], "cta")}</p></main></body></html>''')
+    write('/w3school/' + suffix, f'''<!doctype html><html lang="en"><head><meta charset="utf-8">{ADSENSE_META}<meta name="viewport" content="width=device-width,initial-scale=1"><title>{escape(course['label'])} · WikiFig</title><link rel="stylesheet" href="/w3school/assets/course.css"><script type="module" src="/w3school/assets/navigation.js"></script></head><body data-entry="{suffix}"><main class="shell"><h1>W3School</h1><p>{link(target, course["label"], "cta")}</p></main></body></html>''')
 
 XML = '<?xml version="1.0" encoding="UTF-8"?>\n'
 SITEMAP_NS = 'http://www.sitemaps.org/schemas/sitemap/0.9'
