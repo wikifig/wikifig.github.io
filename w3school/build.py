@@ -60,7 +60,7 @@ def course_layout(course, t, base, body, active=None):
     return (f'<div class="course-layout"><details class="course-sidebar" open>'
             f'<summary title="{title}"><i class="sidebar-icon" aria-hidden="true"></i><span>{title}</span></summary>'
             f'<nav aria-label="{title}">{"".join(sections)}</nav></details>'
-            f'<main class="course-content">{body}</main></div>')
+            f'<main class="course-content">{body}</main><div class="course-ad-slot"></div></div>')
 
 def lesson_page(course, num, t, base):
     lessons = course['lessons']

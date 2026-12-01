@@ -43,11 +43,18 @@ h2 {font-size:clamp(1.25rem,2vw,1.65rem);line-height:1.3}
 @media(max-width:420px){.plate code{font-size:.76rem;padding:.45rem}.plate ul{margin-left:.75rem;padding-left:.75rem}.plate li:before{left:-.75rem;width:.75rem}.plate li:after{left:-.75rem}.plate ul:before{left:-.75rem;width:.75rem}}
 .course-layout {
   display:grid;
-  grid-template-columns:clamp(14rem,20vw,18.5rem) minmax(0,1fr);
+  --menu-width:clamp(14rem,17vw,16rem);
+  grid-template-columns:var(--menu-width) minmax(0,1fr);
   align-items:start;
-  gap:clamp(1.25rem,3vw,3rem);
+  gap:clamp(1rem,1.5vw,1.5rem);
 }
-.course-layout:has(.course-sidebar:not([open])) {grid-template-columns:3rem minmax(0,1fr)}
+.course-layout:has(.course-sidebar:not([open])) {--menu-width:3rem}
+.course-ad-slot {display:none}
+@media(min-width:1280px){
+  .course-layout {--ad-width:160px;grid-template-columns:var(--menu-width) minmax(0,1fr) var(--ad-width)}
+  .course-ad-slot {display:block;min-width:0}
+}
+@media(min-width:1500px){.course-layout {--ad-width:300px}}
 .course-content h1 {text-wrap:balance}
 .course-content {min-width:0;container-type:inline-size}
 .course-sidebar {
@@ -75,13 +82,14 @@ h2 {font-size:clamp(1.25rem,2vw,1.65rem);line-height:1.3}
 [dir="rtl"] .lesson-link[aria-current="page"] {box-shadow:inset -3px 0 #177460}
 .ordinal {flex:none;white-space:nowrap;font:.78rem monospace;color:var(--sub);font-variant-numeric:tabular-nums}
 @media(min-width:901px){
+  .shell:has(> .course-layout) {width:auto;margin-inline:16px}
   .course-sidebar[open] summary::after {content:"";margin-inline-start:auto;flex:none;width:.4rem;height:.4rem;border-inline-start:1.5px solid;border-block-end:1.5px solid;transform:rotate(45deg)}
   [dir="rtl"] .course-sidebar[open] summary::after {transform:rotate(-45deg)}
   .course-sidebar:not([open]) summary {justify-content:center;padding-inline:0}
   .course-sidebar:not([open]) summary span {position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
 }
 @media(max-width:900px){
-  .course-layout,.course-layout:has(.course-sidebar:not([open])) {grid-template-columns:minmax(0,1fr);gap:1rem}
+  .course-layout {grid-template-columns:minmax(0,1fr);gap:1rem}
   .course-sidebar {position:static;max-height:none}
   .course-sidebar summary::after {content:"";margin-inline-start:auto;width:.45rem;height:.45rem;border:solid currentColor;border-width:0 1.5px 1.5px 0;transform:rotate(45deg)}
   .course-sidebar[open] summary::after {transform:rotate(225deg)}
