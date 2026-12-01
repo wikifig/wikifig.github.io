@@ -4,7 +4,10 @@ const button = document.querySelector('button');
 const motion = matchMedia('(prefers-reduced-motion: reduce)');
 const radius = 168;
 const tilt = -23.4 * Math.PI / 180;
-const rad = Math.PI / 180;
+const tau = 2 * Math.PI;
+let texture;
+let earth;
+let lastPaint;
 let angle = -0.64;
 let playing = !motion.matches;
 let frame = 0;
@@ -27,6 +30,70 @@ function strokeLine(x1, y1, x2, y2, color) {
   ctx.lineTo(x2, y2);
   ctx.strokeStyle = color;
   ctx.stroke();
+}
+
+// For an orthographic view, each screen pixel always has the same visible
+// latitude and lighting. Only the longitude offset changes during rotation.
+function prepareEarth(size) {
+  const surface = document.createElement('canvas');
+  surface.width = surface.height = size;
+  const surfaceCtx = surface.getContext('2d');
+  const pixels = surfaceCtx.createImageData(size, size);
+  const texels = new Uint32Array(texture.data.buffer);
+  const output = new Uint32Array(pixels.data.buffer);
+  const columns = new Uint16Array(size * size);
+  const rows = new Uint32Array(size * size);
+  const spans = [];
+  const shade = document.createElement('canvas');
+  shade.width = shade.height = size;
+  const shadeCtx = shade.getContext('2d');
+  const lighting = shadeCtx.createImageData(size, size);
+
+  for (let y = 0; y < size; y++) {
+    const ny = (2 * y + 1) / size - 1;
+    const halfWidth = Math.sqrt(1 - ny * ny) * size / 2;
+    const left = Math.ceil(size / 2 - halfWidth - .5);
+    const right = Math.floor(size / 2 + halfWidth - .5);
+    spans.push([y * size + left, y * size + right]);
+    for (let x = left; x <= right; x++) {
+      const i = y * size + x;
+      const nx = (2 * x + 1) / size - 1;
+      const nz = Math.sqrt(Math.max(0, 1 - nx * nx - ny * ny));
+      const east = nx * Math.cos(tilt) + ny * Math.sin(tilt);
+      const north = nx * Math.sin(tilt) - ny * Math.cos(tilt);
+      const u = .5 + Math.atan2(east, nz) / tau;
+      const v = .5 - Math.asin(Math.max(-1, Math.min(1, north))) / Math.PI;
+      columns[i] = Math.floor(u * texture.width) % texture.width;
+      rows[i] = Math.min(texture.height - 1, Math.floor(v * texture.height)) * texture.width;
+
+      // Sunlight comes from the left and slightly toward the observer.
+      const sun = -.86 * nx - .12 * ny + .49 * nz;
+      const daylight = Math.sqrt(Math.max(0, sun + .045));
+      const shadow = Math.max(0, .96 - daylight);
+      const haze = Math.pow(1 - nz, 3.5) * (.17 + .65 * daylight);
+      const opacity = haze + (1 - haze) * shadow;
+      const blue = opacity ? haze / opacity : 0;
+      lighting.data[4 * i] = 5 + 106 * blue;
+      lighting.data[4 * i + 1] = 12 + 172 * blue;
+      lighting.data[4 * i + 2] = 28 + 219 * blue;
+      lighting.data[4 * i + 3] = opacity * 255;
+    }
+  }
+  shadeCtx.putImageData(lighting, 0, 0);
+  return function drawEarth(rotation) {
+    const width = texture.width;
+    const offset = (width - Math.round(rotation / tau * width) % width) % width;
+    for (const [start, end] of spans) {
+      for (let i = start; i <= end; i++) {
+        let column = columns[i] + offset;
+        if (column >= width) column -= width;
+        output[i] = texels[rows[i] + column];
+      }
+    }
+    surfaceCtx.putImageData(pixels, 0, 0);
+    surfaceCtx.drawImage(shade, 0, 0);
+    ctx.drawImage(surface, 345 - radius, 261 - radius, radius * 2, radius * 2);
+  };
 }
 
 function chart() {
@@ -53,33 +120,22 @@ function chart() {
   ctx.fillText('N', -4, -237);
   ctx.restore();
 
-  const surface = ctx.createRadialGradient(236, 183, 5, 365, 270, 203);
-  surface.addColorStop(0, '#597d83');
-  surface.addColorStop(.58, '#33525e');
-  surface.addColorStop(1, '#263d50');
+  const halo = ctx.createRadialGradient(345, 261, radius - 2, 345, 261, radius + 12);
+  halo.addColorStop(0, '#7ebcf5b0');
+  halo.addColorStop(.32, '#4996d632');
+  halo.addColorStop(1, '#428bcc00');
+  ctx.fillStyle = halo;
   ctx.beginPath();
-  ctx.arc(345, 261, radius, 0, Math.PI * 2);
-  ctx.fillStyle = surface;
+  ctx.arc(345, 261, radius + 12, 0, tau);
   ctx.fill();
-
-  // With sunlight arriving from the left, the right hemisphere is in shadow.
-  ctx.beginPath();
-  ctx.arc(345, 261, radius, -Math.PI / 2, Math.PI / 2);
-  ctx.closePath();
-  ctx.fillStyle = '#132333';
-  ctx.fill();
-
-  for (let lat = -75; lat <= 75; lat += 15) {
-    drawCurve(t => project(lat * rad, t * rad), -180, 180, lat === 0 ? '#ffce8a' : '#a9c9c59c');
+  if (earth) {
+    earth(angle);
+  } else {
+    ctx.beginPath();
+    ctx.arc(345, 261, radius, 0, tau);
+    ctx.fillStyle = '#213c51';
+    ctx.fill();
   }
-  for (let lon = 0; lon < 360; lon += 15) {
-    drawCurve(t => project(t * rad, lon * rad), -90, 90, '#a9c9c58c');
-  }
-
-  ctx.beginPath();
-  ctx.arc(345, 261, radius, 0, 2 * Math.PI);
-  ctx.strokeStyle = '#c0d5ce';
-  ctx.stroke();
   const spot = project(0, 0);
   if (spot.z >= 0) {
     ctx.beginPath();
@@ -101,31 +157,20 @@ function chart() {
   }
 }
 
-function drawCurve(pointAt, start, end, color) {
-  ctx.beginPath();
-  let visible = false;
-  for (let t = start; t <= end; t += 2) {
-    const point = pointAt(t);
-    if (point.z >= 0) {
-      if (visible) ctx.lineTo(point.x, point.y);
-      else ctx.moveTo(point.x, point.y);
-    }
-    visible = point.z >= 0;
-  }
-  ctx.strokeStyle = color;
-  ctx.stroke();
-}
-
 function tick(time) {
   if (lastTime !== undefined) angle = (angle + Math.min(time - lastTime, 100) * 0.00034) % (2 * Math.PI);
   lastTime = time;
-  chart();
+  if (lastPaint === undefined || time - lastPaint >= 32) {
+    chart();
+    lastPaint = time;
+  }
   frame = requestAnimationFrame(tick);
 }
 
 function refresh() {
   cancelAnimationFrame(frame);
   lastTime = undefined;
+  lastPaint = undefined;
   button.classList.toggle('paused', !playing);
   button.querySelector('.action').textContent = playing ? '暂停' : '播放';
   if (playing && !document.hidden) frame = requestAnimationFrame(tick);
@@ -136,8 +181,22 @@ function resize() {
   canvas.width = width;
   canvas.height = Math.round(width * 540 / 640);
   ctx.setTransform(width / 640, 0, 0, canvas.height / 540, 0, 0);
+  if (texture) earth = prepareEarth(Math.min(720, Math.ceil(width * radius * 2 / 640)));
   chart();
 }
+
+const map = new Image();
+map.onload = () => {
+  const source = document.createElement('canvas');
+  source.width = map.naturalWidth;
+  source.height = map.naturalHeight;
+  const sourceCtx = source.getContext('2d');
+  sourceCtx.drawImage(map, 0, 0);
+  texture = sourceCtx.getImageData(0, 0, source.width, source.height);
+  resize();
+  refresh();
+};
+map.src = './assets/blue-marble.webp';
 
 button.hidden = false;
 button.addEventListener('click', () => { playing = !playing; refresh(); });

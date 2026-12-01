@@ -6,6 +6,7 @@
   <meta name="theme-color" content="#101722">
   <title>Hello, World! · WikiFig 图解百科</title>
   <meta name="description" content="WikiFig 图解百科的第一幅动图：看地球自转，看昼夜交替。">
+  <link rel="preload" as="image" href="./assets/blue-marble.webp">
   <link rel="stylesheet" href="./style.css">
   <script defer src="./globe.js"></script>
 </head>
@@ -19,7 +20,7 @@
       </section>
       <figure>
         <canvas width="640" height="540" aria-label="地球自转示意图。阳光从左侧照来，标记点随地球转动，依次经过白天和黑夜。">阳光照亮地球朝向太阳的一侧，地球自转使同一个地点经历昼夜。</canvas>
-        <figcaption><span><b>地球自转</b><small>跟着赤道上的橙点，看昼夜交替。</small></span>
+        <figcaption><span><b>地球自转</b><small>跟着赤道上的橙点，看昼夜交替。</small><small class="credit">卫星影像 · <a href="https://science.nasa.gov/earth/earth-observatory/the-blue-marble-true-color-global-imagery-at-1km-resolution/" lang="en">NASA Blue Marble</a></small></span>
           <button type="button" hidden><span aria-hidden="true" class="icon"></span><span class="action">暂停</span></button>
         </figcaption>
       </figure>

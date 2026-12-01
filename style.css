@@ -30,3 +30,5 @@ button.paused .icon { width: 0; height: 0; border: solid transparent; border-wid
   .intro p { margin-top: .85rem; }
   figure { width: min(100%, 490px); justify-self: center; }
 }
+.credit, .credit a { color: #9baebb; }
+.credit a { text-underline-offset: .2em; }
