@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="sq" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>API-të e shfletuesit në foto · HTML në foto · WikiFig</title>
+<meta name="description" content="Klikoni butonin. Trajtuesi ndryshon një nyje dalëse; pjesa tjetër e faqes qëndron në vend.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/sq/html/browser-apis/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/atlas.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/sq/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/sq/html/">HTML</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/sq/html/browser-apis/">API-të e shfletuesit në foto</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="Skica e kursit"><i class="sidebar-icon" aria-hidden="true"></i><span>Skica e kursit</span></summary><nav aria-label="Skica e kursit"><a class="lesson-link" href="/w3school/sq/html/"><span>Pasqyrë e kursit</span></a><section><h3>Struktura dhe teksti</h3><a class="lesson-link" href="/w3school/sq/html/first-page/"><span class="ordinal">01</span><span>Ku fillon një faqe?</span></a><a class="lesson-link" href="/w3school/sq/html/dom-tree/"><span class="ordinal">02</span><span>Si bëhen etiketat një pemë?</span></a><a class="lesson-link" href="/w3school/sq/html/text/"><span class="ordinal">03</span><span>Jepini fjalëve një hierarki</span></a><a class="lesson-link" href="/w3school/sq/html/lists/"><span class="ordinal">04</span><span>Kur ka rëndësi porosia?</span></a></section><section><h3>Lidhjet dhe të dhënat</h3><a class="lesson-link" href="/w3school/sq/html/links/"><span class="ordinal">05</span><span>Si e gjen një lidhje objektivin e saj?</span></a><a class="lesson-link" href="/w3school/sq/html/images/"><span class="ordinal">06</span><span>Çfarë ndodh nëse një imazh mungon?</span></a><a class="lesson-link" href="/w3school/sq/html/tables/"><span class="ordinal">07</span><span>Lexoni një tabelë për rresht dhe kolonë</span></a><a class="lesson-link" href="/w3school/sq/html/styles/"><span class="ordinal">08</span><span>Cilët elementë ndajnë një stil?</span></a></section><section><h3>Paraqitja dhe ndërveprimi</h3><a class="lesson-link" href="/w3school/sq/html/landmarks/"><span class="ordinal">09</span><span>Jepini faqes një hartë</span></a><a class="lesson-link" href="/w3school/sq/html/forms/"><span class="ordinal">10</span><span>Lidhni një etiketë me një fushë</span></a><a class="lesson-link" href="/w3school/sq/html/details/"><span class="ordinal">11</span><span>Zbuloni një vëzhgim të fshehur</span></a><a class="lesson-link" href="/w3school/sq/html/field-guide/"><span class="ordinal">12</span><span>Ndërtoni udhëzuesin tuaj në terren</span></a></section><section><h3>Kapituj të ilustruar</h3><a class="lesson-link" href="/w3school/sq/html/markup/"><span class="ordinal">13</span><span>Skedarët, elementët dhe atributet</span></a><a class="lesson-link" href="/w3school/sq/html/reading/"><span class="ordinal">14</span><span>Teksti, citate dhe karaktere</span></a><a class="lesson-link" href="/w3school/sq/html/type-and-color/"><span class="ordinal">15</span><span>Lloji i leximit dhe përzierja e ngjyrave</span></a><a class="lesson-link" href="/w3school/sq/html/paint/"><span class="ordinal">16</span><span>Ngjyra dhe CSS</span></a><a class="lesson-link" href="/w3school/sq/html/paths/"><span class="ordinal">17</span><span>Lidhjet, shtigjet dhe faqet e ngulitura</span></a><a class="lesson-link" href="/w3school/sq/html/image-tools/"><span class="ordinal">18</span><span>Imazhet dhe burimet e përgjegjshme</span></a><a class="lesson-link" href="/w3school/sq/html/table-lab/"><span class="ordinal">19</span><span>Anatomia e një tavoline</span></a><a class="lesson-link" href="/w3school/sq/html/page-layout/"><span class="ordinal">20</span><span>Layout dhe dizajn i përgjegjshëm</span></a><a class="lesson-link" href="/w3school/sq/html/form-controls/"><span class="ordinal">21</span><span>Zgjedhja e një kontrolli të formës</span></a><a class="lesson-link" href="/w3school/sq/html/input-reference/"><span class="ordinal">22</span><span>Llojet e hyrjes dhe detajet e paraqitjes</span></a><a class="lesson-link" href="/w3school/sq/html/dialogs/"><span class="ordinal">23</span><span>Butonat, dialogët dhe fokusi</span></a><a class="lesson-link" href="/w3school/sq/html/vector-media/"><span class="ordinal">24</span><span>Grafikë, video dhe zë</span></a><a class="lesson-link" href="/w3school/sq/html/inclusive/"><span class="ordinal">25</span><span>Aksesueshmëria nga ndërveprimi</span></a><a class="lesson-link" href="/w3school/sq/html/browser-apis/" aria-current="page"><span class="ordinal">26</span><span>API-të e shfletuesit në foto</span></a><div class="topic-links" role="group" aria-label="Temat në këtë kapitull"><a class="" href="#javascript">Markup, ngjarje, përditësim</a><a class="" href="#geolocation">Gjeolokimi dhe leja</a><a class="" href="#drag">Zvarrit dhe lësho</a><a class="" href="#popover">Hapja dhe heqja e një popover</a><a class="" href="#storage">Ruajtja lokale dhe e sesioneve</a><a class="" href="#worker">Lëvizja e punës nga filli kryesor</a><a class="" href="#events">Ngjarjet e dërguara nga serveri</a></div><a class="lesson-link" href="/w3school/sq/html/publishing/"><span class="ordinal">27</span><span>Performanca dhe zbulimi</span></a></section><section><h3>Projektet dhe referenca</h3><a class="lesson-link" href="/w3school/sq/html/mini-projects/"><span class="ordinal">28</span><span>Tetë projekte vizuale</span></a><a class="lesson-link" href="/w3school/sq/html/field-reference/"><span class="ordinal">29</span><span>Referencë vizuale HTML</span></a><a class="lesson-link" href="/w3school/sq/html/reference-map/"><span class="ordinal">30</span><span>Nga pyetja në referencë</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>API-të e shfletuesit në foto</h1></header><section class="topic-card" id="javascript">
+  <h2>Markup, ngjarje, përditësim</h2>
+  <p>Klikoni butonin. Trajtuesi ndryshon një nyje dalëse; pjesa tjetër e faqes qëndron në vend.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Burimi HTML</h3><pre dir="ltr"><code>&lt;button id=&quot;add&quot;&gt;+1&lt;/button&gt; &lt;output id=&quot;n&quot;&gt;0&lt;/output&gt;
+&lt;script&gt;add.onclick = () =&gt; { n.value = Number(n.value) + 1 };&lt;/script&gt;</code></pre><div class="topic-editor" hidden data-edit="Redakto HTML" data-run="Trego rezultatin" data-retry="Provo sërish"><textarea aria-label="Redakto HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Redakto HTML</button><button type="button" data-reset-topic>Rivendos</button></div></div>
+    <div class="topic-result"><h3>Pamja paraprake e shfletuesit</h3><iframe title="Markup, ngjarje, përditësim · Pamja paraprake e shfletuesit" src="/w3school/assets/demos/html/browser-apis/javascript.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="geolocation">
+  <h2>Gjeolokimi dhe leja</h2>
+  <p>Shfletuesi kërkon leje përpara se të kthejë koordinatat. Këto koordinata të mostrës ilustrojnë një përgjigje suksesi.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>JavaScript</h3><pre dir="ltr"><code>navigator.geolocation.getCurrentPosition(
+  p =&gt; draw(p.coords.latitude, p.coords.longitude),
+  e =&gt; showError(e.code)
+);</code></pre></div>
+    <div class="topic-result"><h3>Diagrami</h3><iframe title="Gjeolokimi dhe leja · Diagrami" src="/w3school/assets/demos/html/browser-apis/geolocation.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="drag">
+  <h2>Zvarrit dhe lësho</h2>
+  <p>Tërhiqni yllin në objektiv ose zgjidhni atë duke klikuar. Objektivi i rënies anulon dragoverin në mënyrë që të pranojë rënien.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Burimi HTML</h3><pre dir="ltr"><code>&lt;button draggable=&quot;true&quot; id=&quot;star&quot;&gt;★&lt;/button&gt;
+&lt;button id=&quot;zone&quot;&gt;▢&lt;/button&gt;
+&lt;script&gt;
+star.ondragstart = e =&gt; e.dataTransfer.setData(&quot;text/plain&quot;,&quot;★&quot;);
+zone.ondragover = e =&gt; e.preventDefault();
+zone.ondrop = e =&gt; { e.preventDefault(); zone.textContent=e.dataTransfer.getData(&quot;text/plain&quot;); };
+star.onclick = () =&gt; zone.focus(); zone.onclick = () =&gt; zone.textContent=&quot;★&quot;;
+&lt;/script&gt;</code></pre><div class="topic-editor" hidden data-edit="Redakto HTML" data-run="Trego rezultatin" data-retry="Provo sërish"><textarea aria-label="Redakto HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Redakto HTML</button><button type="button" data-reset-topic>Rivendos</button></div></div>
+    <div class="topic-result"><h3>Pamja paraprake e shfletuesit</h3><iframe title="Zvarrit dhe lësho · Pamja paraprake e shfletuesit" src="/w3school/assets/demos/html/browser-apis/drag.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="popover">
+  <h2>Hapja dhe heqja e një popover</h2>
+  <p>Hapni shënimin, më pas shtypni Escape ose klikoni jashtë. Një popover mund të hiqet pa një mbajtës të personalizuar të ngjarjeve.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Burimi HTML</h3><pre dir="ltr"><code>&lt;button popovertarget=&quot;note&quot;&gt;☾ ?&lt;/button&gt;
+&lt;div popover id=&quot;note&quot;&gt;☾　21:00 UTC&lt;/div&gt;</code></pre><div class="topic-editor" hidden data-edit="Redakto HTML" data-run="Trego rezultatin" data-retry="Provo sërish"><textarea aria-label="Redakto HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Redakto HTML</button><button type="button" data-reset-topic>Rivendos</button></div></div>
+    <div class="topic-result"><h3>Pamja paraprake e shfletuesit</h3><iframe title="Hapja dhe heqja e një popover · Pamja paraprake e shfletuesit" src="/w3school/assets/demos/html/browser-apis/popover.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="storage">
+  <h2>Ruajtja lokale dhe e sesioneve</h2>
+  <p>Të dy ruajnë vargjet për çelës. Ruajtja lokale mund të jetë më e gjatë se skeda; ruajtja e sesionit i përket asaj sesioni skedash. Kutitë tregojnë një çelës të ruajtur dhe vlerën e tij të kthyer.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>JavaScript</h3><pre dir="ltr"><code>localStorage.setItem(&quot;sky&quot;,&quot;Moon&quot;);
+localStorage.getItem(&quot;sky&quot;); // &quot;Moon&quot;
+sessionStorage.setItem(&quot;step&quot;,&quot;2&quot;);</code></pre></div>
+    <div class="topic-result"><h3>Diagrami</h3><iframe title="Ruajtja lokale dhe e sesioneve · Diagrami" src="/w3school/assets/demos/html/browser-apis/storage.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="worker">
+  <h2>Lëvizja e punës nga filli kryesor</h2>
+  <p>Dërgoni një numër një punonjësi dhe merrni rezultatin si mesazh. Punëtori nuk mund ta përditësojë dokumentin drejtpërdrejt.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>JavaScript</h3><pre dir="ltr"><code>// main.js
+const w = new Worker(&quot;double.js&quot;);
+w.onmessage = e =&gt; display(e.data);
+w.postMessage(21);
+// double.js
+onmessage = e =&gt; postMessage(e.data * 2);</code></pre></div>
+    <div class="topic-result"><h3>Diagrami</h3><iframe title="Lëvizja e punës nga filli kryesor · Diagrami" src="/w3school/assets/demos/html/browser-apis/worker.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="events">
+  <h2>Ngjarjet e dërguara nga serveri</h2>
+  <p>Një lidhje e vazhdueshme mbart ngjarje të shumta nga serveri në shfletues. Klikoni shigjetën për të kaluar nëpër një ilustrim lokal të transmetimit.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>JavaScript</h3><pre dir="ltr"><code>const stream = new EventSource(&quot;/sky-stream&quot;);
+stream.onmessage = e =&gt; display(e.data);
+// server: text/event-stream
+// data: 21:01 followed by a blank line</code></pre></div>
+    <div class="topic-result"><h3>Diagrami</h3><iframe title="Ngjarjet e dërguara nga serveri · Diagrami" src="/w3school/assets/demos/html/browser-apis/events.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<nav class="paging"><a href="/w3school/sq/html/inclusive/"><small>Mësimi i mëparshëm</small>Aksesueshmëria nga ndërveprimi</a><a href="/w3school/sq/html/publishing/"><small>Mësimi tjetër</small>Performanca dhe zbulimi</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

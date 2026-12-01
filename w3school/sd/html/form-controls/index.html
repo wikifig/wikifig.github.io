@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="sd" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>هڪ فارم ڪنٽرول چونڊڻ · HTML تصويرن ۾ · WikiFig</title>
+<meta name="description" content="ساڳي نالي سان ريڊيو بٽڻ ھڪڙي پسند کي حصيداري ڪريو. چيڪ بڪس ٻئي چونڊجي سگھجن ٿا.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/sd/html/form-controls/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/atlas.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/sd/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/sd/html/">HTML</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/sd/html/form-controls/">هڪ فارم ڪنٽرول چونڊڻ</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="ڪورس جو خاڪو"><i class="sidebar-icon" aria-hidden="true"></i><span>ڪورس جو خاڪو</span></summary><nav aria-label="ڪورس جو خاڪو"><a class="lesson-link" href="/w3school/sd/html/"><span>ڪورس جو جائزو</span></a><section><h3>ساخت ۽ متن</h3><a class="lesson-link" href="/w3school/sd/html/first-page/"><span class="ordinal">01</span><span>هڪ صفحو ڪٿي شروع ٿئي ٿو؟</span></a><a class="lesson-link" href="/w3school/sd/html/dom-tree/"><span class="ordinal">02</span><span>ٽيگ ڪيئن وڻ بڻجي ويندا آهن؟</span></a><a class="lesson-link" href="/w3school/sd/html/text/"><span class="ordinal">03</span><span>لفظن کي هڪ ترتيب ڏيو</span></a><a class="lesson-link" href="/w3school/sd/html/lists/"><span class="ordinal">04</span><span>جڏهن آرڊر اهم آهي؟</span></a></section><section><h3>لنڪس ۽ ڊيٽا</h3><a class="lesson-link" href="/w3school/sd/html/links/"><span class="ordinal">05</span><span>هڪ لنڪ ڪيئن پنهنجو مقصد ڳولي ٿو؟</span></a><a class="lesson-link" href="/w3school/sd/html/images/"><span class="ordinal">06</span><span>ڇا ٿيندو جيڪڏهن هڪ تصوير غائب آهي؟</span></a><a class="lesson-link" href="/w3school/sd/html/tables/"><span class="ordinal">07</span><span>قطار ۽ ڪالمن طرفان ٽيبل پڙهو</span></a><a class="lesson-link" href="/w3school/sd/html/styles/"><span class="ordinal">08</span><span>ڪهڙا عنصر هڪ انداز سان حصيداري ڪندا آهن؟</span></a></section><section><h3>ترتيب ۽ تعامل</h3><a class="lesson-link" href="/w3school/sd/html/landmarks/"><span class="ordinal">09</span><span>صفحي کي نقشو ڏيو</span></a><a class="lesson-link" href="/w3school/sd/html/forms/"><span class="ordinal">10</span><span>هڪ ليبل کي فيلڊ سان ڳنڍيو</span></a><a class="lesson-link" href="/w3school/sd/html/details/"><span class="ordinal">11</span><span>لڪيل مشاهدو ظاهر ڪريو</span></a><a class="lesson-link" href="/w3school/sd/html/field-guide/"><span class="ordinal">12</span><span>پنھنجي پنھنجي فيلڊ گائيڊ ٺاھيو</span></a></section><section><h3>واضح ڪيل باب</h3><a class="lesson-link" href="/w3school/sd/html/markup/"><span class="ordinal">13</span><span>فائلون، عناصر ۽ خاصيتون</span></a><a class="lesson-link" href="/w3school/sd/html/reading/"><span class="ordinal">14</span><span>متن، حوالا ۽ ڪردار</span></a><a class="lesson-link" href="/w3school/sd/html/type-and-color/"><span class="ordinal">15</span><span>پڙهڻ جو قسم ۽ رنگ ملائڻ</span></a><a class="lesson-link" href="/w3school/sd/html/paint/"><span class="ordinal">16</span><span>رنگ ۽ CSS</span></a><a class="lesson-link" href="/w3school/sd/html/paths/"><span class="ordinal">17</span><span>ڪڙيون، رستا ۽ شامل ڪيل صفحا</span></a><a class="lesson-link" href="/w3school/sd/html/image-tools/"><span class="ordinal">18</span><span>تصويرون ۽ جوابدار ذريعن</span></a><a class="lesson-link" href="/w3school/sd/html/table-lab/"><span class="ordinal">19</span><span>ٽيبل جي اناتومي</span></a><a class="lesson-link" href="/w3school/sd/html/page-layout/"><span class="ordinal">20</span><span>ترتيب ۽ جوابي ڊيزائن</span></a><a class="lesson-link" href="/w3school/sd/html/form-controls/" aria-current="page"><span class="ordinal">21</span><span>هڪ فارم ڪنٽرول چونڊڻ</span></a><div class="topic-links" role="group" aria-label="هن باب ۾ موضوع"><a class="" href="#choices">ريڊيو بٽڻ ۽ چيڪ بڪس</a><a class="" href="#types">ان پٽ جا قسم</a><a class="" href="#fields">منتخب ڪريو, datalist ۽ textarea</a><a class="" href="#fieldset">گروپن سان لاڳاپيل شعبا</a><a class="" href="#validation">گهربل، حد ۽ ڊگھائي</a><a class="" href="#attributes">قابل تدوين، صرف پڙهڻ لاءِ ۽ معذور</a><a class="" href="#submission">عمل، طريقو ۽ فارم اوور رائڊز</a><a class="" href="#button">بٽڻ جا قسم</a></div><a class="lesson-link" href="/w3school/sd/html/input-reference/"><span class="ordinal">22</span><span>ان پٽ جا قسم ۽ جمع ڪرائڻ جا تفصيل</span></a><a class="lesson-link" href="/w3school/sd/html/dialogs/"><span class="ordinal">23</span><span>بٽڻ، ڊائلاگ ۽ ڌيان</span></a><a class="lesson-link" href="/w3school/sd/html/vector-media/"><span class="ordinal">24</span><span>گرافڪس، وڊيو ۽ آواز</span></a><a class="lesson-link" href="/w3school/sd/html/inclusive/"><span class="ordinal">25</span><span>رابطي ذريعي رسائي</span></a><a class="lesson-link" href="/w3school/sd/html/browser-apis/"><span class="ordinal">26</span><span>تصويرن ۾ برائوزر APIs</span></a><a class="lesson-link" href="/w3school/sd/html/publishing/"><span class="ordinal">27</span><span>ڪارڪردگي ۽ دريافت</span></a></section><section><h3>منصوبا ۽ حوالا</h3><a class="lesson-link" href="/w3school/sd/html/mini-projects/"><span class="ordinal">28</span><span>اٺ بصري منصوبا</span></a><a class="lesson-link" href="/w3school/sd/html/field-reference/"><span class="ordinal">29</span><span>بصري HTML حوالو</span></a><a class="lesson-link" href="/w3school/sd/html/reference-map/"><span class="ordinal">30</span><span>سوال کان حوالو تائين</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>هڪ فارم ڪنٽرول چونڊڻ</h1></header><section class="topic-card" id="choices">
+  <h2>ريڊيو بٽڻ ۽ چيڪ بڪس</h2>
+  <p>ساڳي نالي سان ريڊيو بٽڻ ھڪڙي پسند کي حصيداري ڪريو. چيڪ بڪس ٻئي چونڊجي سگھجن ٿا.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML ذريعو</h3><pre dir="ltr"><code>&lt;label&gt;&lt;input type=&quot;radio&quot; name=&quot;sky&quot; checked&gt; N&lt;/label&gt;
+&lt;label&gt;&lt;input type=&quot;radio&quot; name=&quot;sky&quot;&gt; S&lt;/label&gt;&lt;hr&gt;
+&lt;label&gt;&lt;input type=&quot;checkbox&quot;&gt; A&lt;/label&gt;
+&lt;label&gt;&lt;input type=&quot;checkbox&quot;&gt; B&lt;/label&gt;</code></pre><div class="topic-editor" hidden data-edit="HTML ۾ ترميم ڪريو" data-run="نتيجو ڏيکاريو" data-retry="ٻيهر ڪوشش ڪريو"><textarea aria-label="HTML ۾ ترميم ڪريو" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTML ۾ ترميم ڪريو</button><button type="button" data-reset-topic>ري سيٽ ڪريو</button></div></div>
+    <div class="topic-result"><h3>برائوزر جو ڏيک</h3><iframe title="ريڊيو بٽڻ ۽ چيڪ بڪس · برائوزر جو ڏيک" src="/w3school/assets/demos/html/form-controls/choices.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="types">
+  <h2>ان پٽ جا قسم</h2>
+  <p>تاريخ، نمبر، حد ۽ رنگ هر هڪ برائوزر کي مختلف ڪنٽرول ڏئي ٿو. هر قدر تبديل ڪرڻ جي ڪوشش ڪريو.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML ذريعو</h3><pre dir="ltr"><code>&lt;input type=&quot;date&quot; aria-label=&quot;Date&quot;&gt;
+&lt;input type=&quot;number&quot; min=&quot;0&quot; value=&quot;3&quot; aria-label=&quot;Count&quot;&gt;
+&lt;input type=&quot;range&quot; aria-label=&quot;Angle&quot;&gt;
+&lt;input type=&quot;color&quot; value=&quot;#19786b&quot; aria-label=&quot;Color&quot;&gt;</code></pre><div class="topic-editor" hidden data-edit="HTML ۾ ترميم ڪريو" data-run="نتيجو ڏيکاريو" data-retry="ٻيهر ڪوشش ڪريو"><textarea aria-label="HTML ۾ ترميم ڪريو" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTML ۾ ترميم ڪريو</button><button type="button" data-reset-topic>ري سيٽ ڪريو</button></div></div>
+    <div class="topic-result"><h3>برائوزر جو ڏيک</h3><iframe title="ان پٽ جا قسم · برائوزر جو ڏيک" src="/w3school/assets/demos/html/form-controls/types.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="fields">
+  <h2>منتخب ڪريو, datalist ۽ textarea</h2>
+  <p>هڪ چونڊ چونڊ کي محدود ڪري ٿو. هڪ ڊيٽاسٽ قدر پيش ڪري ٿو پر ٻيو متن قبول ڪري ٿو. هڪ ٽيڪسٽريا لائن برڪ کي محفوظ ڪري ٿو.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML ذريعو</h3><pre dir="ltr"><code>&lt;select aria-label=&quot;Sky&quot;&gt;&lt;option&gt;Moon&lt;/option&gt;&lt;option&gt;Mars&lt;/option&gt;&lt;/select&gt;
+&lt;input aria-label=&quot;Sky search&quot; list=&quot;sky&quot;&gt;&lt;datalist id=&quot;sky&quot;&gt;&lt;option value=&quot;Moon&quot;&gt;&lt;/datalist&gt;
+&lt;textarea aria-label=&quot;Notes&quot;&gt;21:00
+Moonrise&lt;/textarea&gt;</code></pre><div class="topic-editor" hidden data-edit="HTML ۾ ترميم ڪريو" data-run="نتيجو ڏيکاريو" data-retry="ٻيهر ڪوشش ڪريو"><textarea aria-label="HTML ۾ ترميم ڪريو" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTML ۾ ترميم ڪريو</button><button type="button" data-reset-topic>ري سيٽ ڪريو</button></div></div>
+    <div class="topic-result"><h3>برائوزر جو ڏيک</h3><iframe title="منتخب ڪريو, datalist ۽ textarea · برائوزر جو ڏيک" src="/w3school/assets/demos/html/form-controls/fields.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="fieldset">
+  <h2>گروپن سان لاڳاپيل شعبا</h2>
+  <p>هڪ فيلڊ سيٽ سان لاڳاپيل ڪنٽرول شامل ڪري ٿو. ان جي ڏند ڪٿا جو نالو مجموعي طور تي گروپ.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML ذريعو</h3><pre dir="ltr"><code>&lt;fieldset&gt;&lt;legend&gt;UTC&lt;/legend&gt;
+&lt;label&gt;Start &lt;input type=&quot;time&quot;&gt;&lt;/label&gt;
+&lt;label&gt;End &lt;input type=&quot;time&quot;&gt;&lt;/label&gt;&lt;/fieldset&gt;</code></pre><div class="topic-editor" hidden data-edit="HTML ۾ ترميم ڪريو" data-run="نتيجو ڏيکاريو" data-retry="ٻيهر ڪوشش ڪريو"><textarea aria-label="HTML ۾ ترميم ڪريو" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTML ۾ ترميم ڪريو</button><button type="button" data-reset-topic>ري سيٽ ڪريو</button></div></div>
+    <div class="topic-result"><h3>برائوزر جو ڏيک</h3><iframe title="گروپن سان لاڳاپيل شعبا · برائوزر جو ڏيک" src="/w3school/assets/demos/html/form-controls/fieldset.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="validation">
+  <h2>گهربل، حد ۽ ڊگھائي</h2>
+  <p>هڪ خالي قيمت جمع ڪريو ۽ پوء هڪ قدر حد کان ٻاهر. برائوزر جي تصديق ٻنهي کي روڪي ٿي.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML ذريعو</h3><pre dir="ltr"><code>&lt;form&gt;&lt;label&gt;1–9 &lt;input type=&quot;number&quot; required min=&quot;1&quot; max=&quot;9&quot;&gt;&lt;/label&gt;
+&lt;button&gt;✓&lt;/button&gt;&lt;/form&gt;</code></pre><div class="topic-editor" hidden data-edit="HTML ۾ ترميم ڪريو" data-run="نتيجو ڏيکاريو" data-retry="ٻيهر ڪوشش ڪريو"><textarea aria-label="HTML ۾ ترميم ڪريو" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTML ۾ ترميم ڪريو</button><button type="button" data-reset-topic>ري سيٽ ڪريو</button></div></div>
+    <div class="topic-result"><h3>برائوزر جو ڏيک</h3><iframe title="گهربل، حد ۽ ڊگھائي · برائوزر جو ڏيک" src="/w3school/assets/demos/html/form-controls/validation.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="attributes">
+  <h2>قابل تدوين، صرف پڙهڻ لاءِ ۽ معذور</h2>
+  <p>صرف پهرين فيلڊ کي تبديل ڪري سگھجي ٿو. ھڪڙو پڙھڻ وارو ميدان پيش ڪيو ويو آھي؛ هڪ معذور فيلڊ کي ختم ڪيو ويو آهي.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML ذريعو</h3><pre dir="ltr"><code>&lt;input aria-label=&quot;A&quot; name=&quot;a&quot; value=&quot;A&quot;&gt;
+&lt;input aria-label=&quot;B&quot; name=&quot;b&quot; value=&quot;B&quot; readonly&gt;
+&lt;input aria-label=&quot;C&quot; name=&quot;c&quot; value=&quot;C&quot; disabled&gt;</code></pre><div class="topic-editor" hidden data-edit="HTML ۾ ترميم ڪريو" data-run="نتيجو ڏيکاريو" data-retry="ٻيهر ڪوشش ڪريو"><textarea aria-label="HTML ۾ ترميم ڪريو" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTML ۾ ترميم ڪريو</button><button type="button" data-reset-topic>ري سيٽ ڪريو</button></div></div>
+    <div class="topic-result"><h3>برائوزر جو ڏيک</h3><iframe title="قابل تدوين، صرف پڙهڻ لاءِ ۽ معذور · برائوزر جو ڏيک" src="/w3school/assets/demos/html/form-controls/attributes.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="submission">
+  <h2>عمل، طريقو ۽ فارم اوور رائڊز</h2>
+  <p>عمل منزل چونڊيندو آهي. جمع ڪرايو بٽڻ اوور رائڊ ڪري سگھي ٿو فارم جو طريقو ۽ منزل صرف ھڪڙي جمع ڪرائڻ لاءِ.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML ذريعو</h3><pre dir="ltr"><code>&lt;form action=&quot;/search&quot; method=&quot;get&quot;&gt;
+ &lt;input name=&quot;q&quot; value=&quot;moon&quot;&gt;
+ &lt;button&gt;GET&lt;/button&gt;
+ &lt;button formaction=&quot;/save&quot; formmethod=&quot;post&quot;&gt;POST&lt;/button&gt;
+&lt;/form&gt;</code></pre></div>
+    <div class="topic-result"><h3>خاڪو</h3><iframe title="عمل، طريقو ۽ فارم اوور رائڊز · خاڪو" src="/w3school/assets/demos/html/form-controls/submission.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="button">
+  <h2>بٽڻ جا قسم</h2>
+  <p>فيلڊ ۾ ٽائيپ ڪريو، پوء ري سيٽ ڪريو. ٽائيپ جي بٽڻ جو ڪو به بلٽ ان جمع ٿيل عمل ناهي.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML ذريعو</h3><pre dir="ltr"><code>&lt;form&gt;&lt;input aria-label=&quot;Name&quot; value=&quot;Io&quot;&gt;
+&lt;button type=&quot;reset&quot;&gt;Reset&lt;/button&gt;
+&lt;button type=&quot;button&quot;&gt;Button&lt;/button&gt;&lt;/form&gt;</code></pre><div class="topic-editor" hidden data-edit="HTML ۾ ترميم ڪريو" data-run="نتيجو ڏيکاريو" data-retry="ٻيهر ڪوشش ڪريو"><textarea aria-label="HTML ۾ ترميم ڪريو" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTML ۾ ترميم ڪريو</button><button type="button" data-reset-topic>ري سيٽ ڪريو</button></div></div>
+    <div class="topic-result"><h3>برائوزر جو ڏيک</h3><iframe title="بٽڻ جا قسم · برائوزر جو ڏيک" src="/w3school/assets/demos/html/form-controls/button.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<nav class="paging"><a href="/w3school/sd/html/page-layout/"><small>اڳيون سبق</small>ترتيب ۽ جوابي ڊيزائن</a><a href="/w3school/sd/html/input-reference/"><small>ايندڙ سبق</small>ان پٽ جا قسم ۽ جمع ڪرائڻ جا تفصيل</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

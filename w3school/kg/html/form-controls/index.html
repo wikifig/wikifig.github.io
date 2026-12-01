@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="kg" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>Kupona formilere ya kulandila · HTML na bifwanisu · WikiFig</title>
+<meta name="description" content="Babuto ya radio yina kele ti zina mosi ke kabulaka nsola mosi. Bo lenda pona bisika yonso zole.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/kg/html/form-controls/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/atlas.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/kg/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/kg/html/">HTML</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/kg/html/form-controls/">Kupona formilere ya kulandila</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="Plan ya malongi"><i class="sidebar-icon" aria-hidden="true"></i><span>Plan ya malongi</span></summary><nav aria-label="Plan ya malongi"><a class="lesson-link" href="/w3school/kg/html/"><span>Bunkufi ya malongi</span></a><section><h3>Lupangu mpi masonama</h3><a class="lesson-link" href="/w3school/kg/html/first-page/"><span class="ordinal">01</span><span>Lutiti mosi ke yantikaka na wapi?</span></a><a class="lesson-link" href="/w3school/kg/html/dom-tree/"><span class="ordinal">02</span><span>Inki mutindu ba tag ke kumaka nti?</span></a><a class="lesson-link" href="/w3school/kg/html/text/"><span class="ordinal">03</span><span>Pesa bangogo ndonga</span></a><a class="lesson-link" href="/w3school/kg/html/lists/"><span class="ordinal">04</span><span>Nkia ntangwa e ndonga ina mfunu?</span></a></section><section><h3>Banzila mpi bansangu</h3><a class="lesson-link" href="/w3school/kg/html/links/"><span class="ordinal">05</span><span>Inki mutindu lien ke zwaka lukanu na yo?</span></a><a class="lesson-link" href="/w3school/kg/html/images/"><span class="ordinal">06</span><span>Adieyi divangamanga kele vo e fwaniswa ke kina ko?</span></a><a class="lesson-link" href="/w3school/kg/html/tables/"><span class="ordinal">07</span><span>Tanga mesa na ndonga mpi na ndonga</span></a><a class="lesson-link" href="/w3school/kg/html/styles/"><span class="ordinal">08</span><span>Inki bima ke kabulaka style mosi?</span></a></section><section><h3>Mutindu ya kuyidika mpi kusala mambu</h3><a class="lesson-link" href="/w3school/kg/html/landmarks/"><span class="ordinal">09</span><span>Pesa lutiti karte</span></a><a class="lesson-link" href="/w3school/kg/html/forms/"><span class="ordinal">10</span><span>Kuvukisa kidimbu na kisika mosi</span></a><a class="lesson-link" href="/w3school/kg/html/details/"><span class="ordinal">11</span><span>Monisa mambu ya kubumbana</span></a><a class="lesson-link" href="/w3school/kg/html/field-guide/"><span class="ordinal">12</span><span>Tunga nzila na nge mosi ya bilanga</span></a></section><section><h3>Bakapu ya kele ti bifwanisu</h3><a class="lesson-link" href="/w3school/kg/html/markup/"><span class="ordinal">13</span><span>Bafichier, bima mpi bikalulu</span></a><a class="lesson-link" href="/w3school/kg/html/reading/"><span class="ordinal">14</span><span>Masonuku, bangogo ya bo me vutukila mpi bisono</span></a><a class="lesson-link" href="/w3school/kg/html/type-and-color/"><span class="ordinal">15</span><span>Mutindu ya kutanga mpi kuvukisa mikubu</span></a><a class="lesson-link" href="/w3school/kg/html/paint/"><span class="ordinal">16</span><span>Mukubu mpi CSS</span></a><a class="lesson-link" href="/w3school/kg/html/paths/"><span class="ordinal">17</span><span>Banzila, banzila mpi balutiti ya bo me kotisa</span></a><a class="lesson-link" href="/w3school/kg/html/image-tools/"><span class="ordinal">18</span><span>Bifwanisu mpi bisika yina bo me pesa mvutu</span></a><a class="lesson-link" href="/w3school/kg/html/table-lab/"><span class="ordinal">19</span><span>Anatomie ya mesa</span></a><a class="lesson-link" href="/w3school/kg/html/page-layout/"><span class="ordinal">20</span><span>Mutindu ya kuyidika mpi mutindu ya kuyidika mambu</span></a><a class="lesson-link" href="/w3school/kg/html/form-controls/" aria-current="page"><span class="ordinal">21</span><span>Kupona formilere ya kulandila</span></a><div class="topic-links" role="group" aria-label="Masolo ya kele na kapu yai ."><a class="" href="#choices">Ba bouton ya radio mpi ba cadre</a><a class="" href="#types">Mitindu ya kukotisa</a><a class="" href="#fields">Pona, liste ya bansangu mpi kisika ya masonama</a><a class="" href="#fieldset">Kuvukisa bisika ya ke wakana</a><a class="" href="#validation">Yo ke lomba, kiteso mpi nda</a><a class="" href="#attributes">Bo lenda soba, kutanga kaka mpi kukanga</a><a class="" href="#submission">Kisalu, metode mpi mutindu ya kuyidika mambu</a><a class="" href="#button">Mitindu ya buto</a></div><a class="lesson-link" href="/w3school/kg/html/input-reference/"><span class="ordinal">22</span><span>Mingi ya kukotisa mpi bansangu ya kutinda</span></a><a class="lesson-link" href="/w3school/kg/html/dialogs/"><span class="ordinal">23</span><span>Babuton, masolo mpi dikebi</span></a><a class="lesson-link" href="/w3school/kg/html/vector-media/"><span class="ordinal">24</span><span>Bifwanisu, video mpi makelele</span></a><a class="lesson-link" href="/w3school/kg/html/inclusive/"><span class="ordinal">25</span><span>Kukota na nzila ya kusala mambu</span></a><a class="lesson-link" href="/w3school/kg/html/browser-apis/"><span class="ordinal">26</span><span>Ba API ya navigateur na bifwanisu</span></a><a class="lesson-link" href="/w3school/kg/html/publishing/"><span class="ordinal">27</span><span>Kusala mpi kusengumuna</span></a></section><section><h3>Bisalu mpi ba referansi</h3><a class="lesson-link" href="/w3school/kg/html/mini-projects/"><span class="ordinal">28</span><span>Bisalu nana ya kumona</span></a><a class="lesson-link" href="/w3school/kg/html/field-reference/"><span class="ordinal">29</span><span>Referansi ya HTML ya ke monana</span></a><a class="lesson-link" href="/w3school/kg/html/reference-map/"><span class="ordinal">30</span><span>Tuka na ngiufula tii na referansi</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>Kupona formilere ya kulandila</h1></header><section class="topic-card" id="choices">
+  <h2>Ba bouton ya radio mpi ba cadre</h2>
+  <p>Babuto ya radio yina kele ti zina mosi ke kabulaka nsola mosi. Bo lenda pona bisika yonso zole.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Kisina ya HTML</h3><pre dir="ltr"><code>&lt;label&gt;&lt;input type=&quot;radio&quot; name=&quot;sky&quot; checked&gt; N&lt;/label&gt;
+&lt;label&gt;&lt;input type=&quot;radio&quot; name=&quot;sky&quot;&gt; S&lt;/label&gt;&lt;hr&gt;
+&lt;label&gt;&lt;input type=&quot;checkbox&quot;&gt; A&lt;/label&gt;
+&lt;label&gt;&lt;input type=&quot;checkbox&quot;&gt; B&lt;/label&gt;</code></pre><div class="topic-editor" hidden data-edit="Soba HTML" data-run="Monisa mvutu" data-retry="Meka diaka"><textarea aria-label="Soba HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Soba HTML</button><button type="button" data-reset-topic>Kuvutula</button></div></div>
+    <div class="topic-result"><h3>Kumona na ntwala ya navigateur</h3><iframe title="Ba bouton ya radio mpi ba cadre · Kumona na ntwala ya navigateur" src="/w3school/assets/demos/html/form-controls/choices.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="types">
+  <h2>Mitindu ya kukotisa</h2>
+  <p>Date, nimero, kisika mpi mukubu konso kima ke pesaka navigateur kiyeka ya kuswaswana. Meka kusoba konso ntalu.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Kisina ya HTML</h3><pre dir="ltr"><code>&lt;input type=&quot;date&quot; aria-label=&quot;Date&quot;&gt;
+&lt;input type=&quot;number&quot; min=&quot;0&quot; value=&quot;3&quot; aria-label=&quot;Count&quot;&gt;
+&lt;input type=&quot;range&quot; aria-label=&quot;Angle&quot;&gt;
+&lt;input type=&quot;color&quot; value=&quot;#19786b&quot; aria-label=&quot;Color&quot;&gt;</code></pre><div class="topic-editor" hidden data-edit="Soba HTML" data-run="Monisa mvutu" data-retry="Meka diaka"><textarea aria-label="Soba HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Soba HTML</button><button type="button" data-reset-topic>Kuvutula</button></div></div>
+    <div class="topic-result"><h3>Kumona na ntwala ya navigateur</h3><iframe title="Mitindu ya kukotisa · Kumona na ntwala ya navigateur" src="/w3school/assets/demos/html/form-controls/types.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="fields">
+  <h2>Pona, liste ya bansangu mpi kisika ya masonama</h2>
+  <p>A select ke kangaka nzila na kupona. Liste ya ba nsangu ke pesa ba ntalu kansi ke ndima masonama ya nkaka. Textearea mosi ke taninaka banzila ya kuzenga.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Kisina ya HTML</h3><pre dir="ltr"><code>&lt;select aria-label=&quot;Sky&quot;&gt;&lt;option&gt;Moon&lt;/option&gt;&lt;option&gt;Mars&lt;/option&gt;&lt;/select&gt;
+&lt;input aria-label=&quot;Sky search&quot; list=&quot;sky&quot;&gt;&lt;datalist id=&quot;sky&quot;&gt;&lt;option value=&quot;Moon&quot;&gt;&lt;/datalist&gt;
+&lt;textarea aria-label=&quot;Notes&quot;&gt;21:00
+Moonrise&lt;/textarea&gt;</code></pre><div class="topic-editor" hidden data-edit="Soba HTML" data-run="Monisa mvutu" data-retry="Meka diaka"><textarea aria-label="Soba HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Soba HTML</button><button type="button" data-reset-topic>Kuvutula</button></div></div>
+    <div class="topic-result"><h3>Kumona na ntwala ya navigateur</h3><iframe title="Pona, liste ya bansangu mpi kisika ya masonama · Kumona na ntwala ya navigateur" src="/w3school/assets/demos/html/form-controls/fields.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="fieldset">
+  <h2>Kuvukisa bisika ya ke wakana</h2>
+  <p>Fieldset ke kangaka bima yina ke wakana ti yo. Disolo na yo ke pesa zina ya kimvuka yina ya mvimba.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Kisina ya HTML</h3><pre dir="ltr"><code>&lt;fieldset&gt;&lt;legend&gt;UTC&lt;/legend&gt;
+&lt;label&gt;Start &lt;input type=&quot;time&quot;&gt;&lt;/label&gt;
+&lt;label&gt;End &lt;input type=&quot;time&quot;&gt;&lt;/label&gt;&lt;/fieldset&gt;</code></pre><div class="topic-editor" hidden data-edit="Soba HTML" data-run="Monisa mvutu" data-retry="Meka diaka"><textarea aria-label="Soba HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Soba HTML</button><button type="button" data-reset-topic>Kuvutula</button></div></div>
+    <div class="topic-result"><h3>Kumona na ntwala ya navigateur</h3><iframe title="Kuvukisa bisika ya ke wakana · Kumona na ntwala ya navigateur" src="/w3school/assets/demos/html/form-controls/fieldset.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="validation">
+  <h2>Yo ke lomba, kiteso mpi nda</h2>
+  <p>Tinda ntalu ya mpamba mpi na nima ntalu na nganda ya bandilu. Kundimisa ya navigateur ke kangaka mambu yonso zole.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Kisina ya HTML</h3><pre dir="ltr"><code>&lt;form&gt;&lt;label&gt;1–9 &lt;input type=&quot;number&quot; required min=&quot;1&quot; max=&quot;9&quot;&gt;&lt;/label&gt;
+&lt;button&gt;✓&lt;/button&gt;&lt;/form&gt;</code></pre><div class="topic-editor" hidden data-edit="Soba HTML" data-run="Monisa mvutu" data-retry="Meka diaka"><textarea aria-label="Soba HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Soba HTML</button><button type="button" data-reset-topic>Kuvutula</button></div></div>
+    <div class="topic-result"><h3>Kumona na ntwala ya navigateur</h3><iframe title="Yo ke lomba, kiteso mpi nda · Kumona na ntwala ya navigateur" src="/w3school/assets/demos/html/form-controls/validation.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="attributes">
+  <h2>Bo lenda soba, kutanga kaka mpi kukanga</h2>
+  <p>Kaka kisika ya ntete lenda soba. Kisika ya kutanga mpamba ke pesamaka; kisika mosi ya bo me kangaka me katuka.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Kisina ya HTML</h3><pre dir="ltr"><code>&lt;input aria-label=&quot;A&quot; name=&quot;a&quot; value=&quot;A&quot;&gt;
+&lt;input aria-label=&quot;B&quot; name=&quot;b&quot; value=&quot;B&quot; readonly&gt;
+&lt;input aria-label=&quot;C&quot; name=&quot;c&quot; value=&quot;C&quot; disabled&gt;</code></pre><div class="topic-editor" hidden data-edit="Soba HTML" data-run="Monisa mvutu" data-retry="Meka diaka"><textarea aria-label="Soba HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Soba HTML</button><button type="button" data-reset-topic>Kuvutula</button></div></div>
+    <div class="topic-result"><h3>Kumona na ntwala ya navigateur</h3><iframe title="Bo lenda soba, kutanga kaka mpi kukanga · Kumona na ntwala ya navigateur" src="/w3school/assets/demos/html/form-controls/attributes.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="submission">
+  <h2>Kisalu, metode mpi mutindu ya kuyidika mambu</h2>
+  <p>Kisalu ke ponaka kisika ya kukwenda. Buton ya kutinda lenda katula metode ya formilere mpi kisika ya kutinda sambu na kutinda kima mosi mpamba.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Kisina ya HTML</h3><pre dir="ltr"><code>&lt;form action=&quot;/search&quot; method=&quot;get&quot;&gt;
+ &lt;input name=&quot;q&quot; value=&quot;moon&quot;&gt;
+ &lt;button&gt;GET&lt;/button&gt;
+ &lt;button formaction=&quot;/save&quot; formmethod=&quot;post&quot;&gt;POST&lt;/button&gt;
+&lt;/form&gt;</code></pre></div>
+    <div class="topic-result"><h3>Kifwanisu</h3><iframe title="Kisalu, metode mpi mutindu ya kuyidika mambu · Kifwanisu" src="/w3school/assets/demos/html/form-controls/submission.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="button">
+  <h2>Mitindu ya buto</h2>
+  <p>Sonika na kisika yina, na nima vutula yo. Buton ya buton ya mutindu kele ve ti kisalu ya kutinda ya kutungama.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Kisina ya HTML</h3><pre dir="ltr"><code>&lt;form&gt;&lt;input aria-label=&quot;Name&quot; value=&quot;Io&quot;&gt;
+&lt;button type=&quot;reset&quot;&gt;Reset&lt;/button&gt;
+&lt;button type=&quot;button&quot;&gt;Button&lt;/button&gt;&lt;/form&gt;</code></pre><div class="topic-editor" hidden data-edit="Soba HTML" data-run="Monisa mvutu" data-retry="Meka diaka"><textarea aria-label="Soba HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Soba HTML</button><button type="button" data-reset-topic>Kuvutula</button></div></div>
+    <div class="topic-result"><h3>Kumona na ntwala ya navigateur</h3><iframe title="Mitindu ya buto · Kumona na ntwala ya navigateur" src="/w3school/assets/demos/html/form-controls/button.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<nav class="paging"><a href="/w3school/kg/html/page-layout/"><small>Dilongi ya ntete</small>Mutindu ya kuyidika mpi mutindu ya kuyidika mambu</a><a href="/w3school/kg/html/input-reference/"><small>Dilongi ya ke landa</small>Mingi ya kukotisa mpi bansangu ya kutinda</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

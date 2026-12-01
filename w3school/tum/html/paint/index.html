@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="tum" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>Mtundu na CSS · HTML mu vithuzithuzi · WikiFig</title>
+<meta name="description" content="Ni chinthu pera icho chili na sitayelo icho chikusintha mtundu.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/tum/html/paint/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/atlas.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/tum/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/tum/html/">HTML</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/tum/html/paint/">Mtundu na CSS</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="Autilaini ya masambiro"><i class="sidebar-icon" aria-hidden="true"></i><span>Autilaini ya masambiro</span></summary><nav aria-label="Autilaini ya masambiro"><a class="lesson-link" href="/w3school/tum/html/"><span>Kuwonekera kwa masambiro</span></a><section><h3>Kapangidwe na mazgu</h3><a class="lesson-link" href="/w3school/tum/html/first-page/"><span class="ordinal">01</span><span>Kasi hamba likuyamba nkhu?</span></a><a class="lesson-link" href="/w3school/tum/html/dom-tree/"><span class="ordinal">02</span><span>Kasi ma tag ghakuŵa wuli khuni?</span></a><a class="lesson-link" href="/w3school/tum/html/text/"><span class="ordinal">03</span><span>Kupereka mazgu mu ndondomeko</span></a><a class="lesson-link" href="/w3school/tum/html/lists/"><span class="ordinal">04</span><span>Kasi ni nyengo wuli apo ndondomeko njakuzirwa?</span></a></section><section><h3>Malinki na data</h3><a class="lesson-link" href="/w3school/tum/html/links/"><span class="ordinal">05</span><span>Kasi linki yikusanga wuli chilato chake?</span></a><a class="lesson-link" href="/w3school/tum/html/images/"><span class="ordinal">06</span><span>Kasi nchivici ico cikucitika usange cikozgo cikusoŵa?</span></a><a class="lesson-link" href="/w3school/tum/html/tables/"><span class="ordinal">07</span><span>Ŵazgani thebulu na mzere na mzere</span></a><a class="lesson-link" href="/w3school/tum/html/styles/"><span class="ordinal">08</span><span>Kasi ni vinthu wuli ivyo vikugaŵana sitayelo?</span></a></section><section><h3>Kapangilo na kuchezga</h3><a class="lesson-link" href="/w3school/tum/html/landmarks/"><span class="ordinal">09</span><span>Mupeleke mapu pa hamba</span></a><a class="lesson-link" href="/w3school/tum/html/forms/"><span class="ordinal">10</span><span>Lumikizani chimanyikwiro ku munda</span></a><a class="lesson-link" href="/w3school/tum/html/details/"><span class="ordinal">11</span><span>Kuvumbula ivyo mwawona mwakubisika</span></a><a class="lesson-link" href="/w3school/tum/html/field-guide/"><span class="ordinal">12</span><span>Pangani buku linu lakulongozgera</span></a></section><section><h3>Machaputala ghakulongosora</h3><a class="lesson-link" href="/w3school/tum/html/markup/"><span class="ordinal">13</span><span>Mafayilo, vinthu na vinthu</span></a><a class="lesson-link" href="/w3school/tum/html/reading/"><span class="ordinal">14</span><span>Malemba, mazgu ghakuyowoyeka na malembo</span></a><a class="lesson-link" href="/w3school/tum/html/type-and-color/"><span class="ordinal">15</span><span>Mtundu wa kuŵazga na kusakanizga mitundu</span></a><a class="lesson-link" href="/w3school/tum/html/paint/" aria-current="page"><span class="ordinal">16</span><span>Mtundu na CSS</span></a><div class="topic-links" role="group" aria-label="Mitu ya mu mutu uwu ."><a class="" href="#inline">Masitayilo gha mu mzere</a><a class="" href="#color">RGB, HEX na HSL</a><a class="" href="#alpha">Opacity na nthowa za mitundu</a><a class="" href="#sheets">CSS ya mukati na kuwaro</a><a class="" href="#classes">Makilasi na ma ID</a><a class="" href="#link-state">Kulumikizana kwa mitundu na maboma</a></div><a class="lesson-link" href="/w3school/tum/html/paths/"><span class="ordinal">17</span><span>Malinki, nthowa na masamba ghakuŵikika</span></a><a class="lesson-link" href="/w3school/tum/html/image-tools/"><span class="ordinal">18</span><span>Vithuzithuzi na malo ghakuzgora</span></a><a class="lesson-link" href="/w3school/tum/html/table-lab/"><span class="ordinal">19</span><span>Kapangidwe ka thebulu</span></a><a class="lesson-link" href="/w3school/tum/html/page-layout/"><span class="ordinal">20</span><span>Kapangilo na kapangidwe kakuzgora</span></a><a class="lesson-link" href="/w3school/tum/html/form-controls/"><span class="ordinal">21</span><span>Kusankha fomu yakulongozgera</span></a><a class="lesson-link" href="/w3school/tum/html/input-reference/"><span class="ordinal">22</span><span>Mitundu ya vyakuŵikamo na ivyo vikutumizgika</span></a><a class="lesson-link" href="/w3school/tum/html/dialogs/"><span class="ordinal">23</span><span>Mabatani, vyakudumbiskana na kuŵikapo mtima</span></a><a class="lesson-link" href="/w3school/tum/html/vector-media/"><span class="ordinal">24</span><span>Vithuzithuzi, vidiyo na mazgu</span></a><a class="lesson-link" href="/w3school/tum/html/inclusive/"><span class="ordinal">25</span><span>Kusangika mwa kuchezga</span></a><a class="lesson-link" href="/w3school/tum/html/browser-apis/"><span class="ordinal">26</span><span>Ma API ya browser mu vithuzithuzi</span></a><a class="lesson-link" href="/w3school/tum/html/publishing/"><span class="ordinal">27</span><span>Kuchita na kusanga</span></a></section><section><h3>Mapulojekiti na vyakulongosora</h3><a class="lesson-link" href="/w3school/tum/html/mini-projects/"><span class="ordinal">28</span><span>Mapulojekiti 8 ghakuwoneka</span></a><a class="lesson-link" href="/w3school/tum/html/field-reference/"><span class="ordinal">29</span><span>Mawonekero gha HTML</span></a><a class="lesson-link" href="/w3school/tum/html/reference-map/"><span class="ordinal">30</span><span>Kufuma pa fumbo kuya pa fundo</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>Mtundu na CSS</h1></header><section class="topic-card" id="inline">
+  <h2>Masitayilo gha mu mzere</h2>
+  <p>Ni chinthu pera icho chili na sitayelo icho chikusintha mtundu.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML kufuma</h3><pre dir="ltr"><code>&lt;b&gt;Moon&lt;/b&gt; · &lt;b style=&quot;color:teal&quot;&gt;Moon&lt;/b&gt;</code></pre><div class="topic-editor" hidden data-edit="Sinthani HTML" data-run="Longorani vyakufumapo" data-retry="Yezgaso"><textarea aria-label="Sinthani HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Sinthani HTML</button><button type="button" data-reset-topic>Kuŵikaso</button></div></div>
+    <div class="topic-result"><h3>Kuwona dankha bulauza</h3><iframe title="Masitayilo gha mu mzere · Kuwona dankha bulauza" src="/w3school/assets/demos/html/paint/inline.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="color">
+  <h2>RGB, HEX na HSL</h2>
+  <p>Mazgu ghatatu ghakulongosora teal yimoza pera. Mu RGB, nthowa ziŵiri zakumasinda zikupereka mwakuyana waka.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML kufuma</h3><pre dir="ltr"><code>&lt;b style=&quot;background:rgb(0,128,128)&quot;&gt;RGB&lt;/b&gt;
+&lt;b style=&quot;background:#008080&quot;&gt;HEX&lt;/b&gt;
+&lt;b style=&quot;background:hsl(180 100% 25%)&quot;&gt;HSL&lt;/b&gt;</code></pre></div>
+    <div class="topic-result"><h3>Chithuzithuzi</h3><iframe title="RGB, HEX na HSL · Chithuzithuzi" src="/w3school/assets/demos/html/paint/color.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="alpha">
+  <h2>Opacity na nthowa za mitundu</h2>
+  <p>Gwirani mtundu nyengo zose. Kuwonjezera alpha kukupangiska kuti vichoko waka vya m’manyuma viwoneke.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML kufuma</h3><pre dir="ltr"><code>&lt;div style=&quot;background:rgb(0 128 128 / .2)&quot;&gt;20%&lt;/div&gt;
+&lt;div style=&quot;background:rgb(0 128 128 / .5)&quot;&gt;50%&lt;/div&gt;
+&lt;div style=&quot;background:rgb(0 128 128 / 1)&quot;&gt;100%&lt;/div&gt;</code></pre><div class="topic-editor" hidden data-edit="Sinthani HTML" data-run="Longorani vyakufumapo" data-retry="Yezgaso"><textarea aria-label="Sinthani HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Sinthani HTML</button><button type="button" data-reset-topic>Kuŵikaso</button></div></div>
+    <div class="topic-result"><h3>Kuwona dankha bulauza</h3><iframe title="Opacity na nthowa za mitundu · Kuwona dankha bulauza" src="/w3school/assets/demos/html/paint/alpha.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="sheets">
+  <h2>CSS ya mukati na kuwaro</h2>
+  <p>Chinthu cha sitayelo chikukhala mu chikalata chimoza. Stylesheet yakukolerana yingapangiska kuti masamba ghanandi ghawonekenge mwakuyana waka.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML kufuma</h3><pre dir="ltr"><code>&lt;link rel=&quot;stylesheet&quot; href=&quot;atlas.css&quot;&gt;
+&lt;style&gt;p { color: teal }&lt;/style&gt;</code></pre></div>
+    <div class="topic-result"><h3>Chithuzithuzi</h3><iframe title="CSS ya mukati na kuwaro · Chithuzithuzi" src="/w3school/assets/demos/html/paint/sheets.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="classes">
+  <h2>Makilasi na ma ID</h2>
+  <p>Kalasi lingaŵika vinthu vinandi mu magulu. ID yikumanyiska chinthu chimoza mukati mwa hamba.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML kufuma</h3><pre dir="ltr"><code>&lt;style&gt;.star{color:teal} #pole{border:2px solid}&lt;/style&gt;
+&lt;b class=&quot;star&quot;&gt;A&lt;/b&gt; &lt;b class=&quot;star&quot; id=&quot;pole&quot;&gt;B&lt;/b&gt;</code></pre><div class="topic-editor" hidden data-edit="Sinthani HTML" data-run="Longorani vyakufumapo" data-retry="Yezgaso"><textarea aria-label="Sinthani HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Sinthani HTML</button><button type="button" data-reset-topic>Kuŵikaso</button></div></div>
+    <div class="topic-result"><h3>Kuwona dankha bulauza</h3><iframe title="Makilasi na ma ID · Kuwona dankha bulauza" src="/w3school/assets/demos/html/paint/classes.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="link-state">
+  <h2>Kulumikizana kwa mitundu na maboma</h2>
+  <p>Lembani pa linki panji ŵikanipo mtima pakugwiriskira ncito Tab kuti muwone kusintha kwa boma.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML kufuma</h3><pre dir="ltr"><code>&lt;style&gt;a{color:teal} a:hover,a:focus{color:tomato}&lt;/style&gt;
+&lt;a href=&quot;#moon&quot;&gt;Moon ↓&lt;/a&gt;&lt;p id=&quot;moon&quot;&gt;☾&lt;/p&gt;</code></pre><div class="topic-editor" hidden data-edit="Sinthani HTML" data-run="Longorani vyakufumapo" data-retry="Yezgaso"><textarea aria-label="Sinthani HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Sinthani HTML</button><button type="button" data-reset-topic>Kuŵikaso</button></div></div>
+    <div class="topic-result"><h3>Kuwona dankha bulauza</h3><iframe title="Kulumikizana kwa mitundu na maboma · Kuwona dankha bulauza" src="/w3school/assets/demos/html/paint/link-state.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<nav class="paging"><a href="/w3school/tum/html/type-and-color/"><small>Sambiro lakumanyuma</small>Mtundu wa kuŵazga na kusakanizga mitundu</a><a href="/w3school/tum/html/paths/"><small>Sambiro lakulondezgapo</small>Malinki, nthowa na masamba ghakuŵikika</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="sa" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>पाठः, उद्धरणं, वर्णाः च · चित्रेषु HTML · WikiFig</title>
+<meta name="description" content="समानस्थानैः सह साधारणपाठस्य तुलनां कुर्वन्तु तथा च pre इत्यस्य अन्तः रेखाविच्छेदं कुर्वन्तु।">
+<link rel="canonical" href="https://wikifig.github.io/w3school/sa/html/reading/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/atlas.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/sa/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/sa/html/">HTML</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/sa/html/reading/">पाठः, उद्धरणं, वर्णाः च</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="पाठ्यक्रमस्य रूपरेखा"><i class="sidebar-icon" aria-hidden="true"></i><span>पाठ्यक्रमस्य रूपरेखा</span></summary><nav aria-label="पाठ्यक्रमस्य रूपरेखा"><a class="lesson-link" href="/w3school/sa/html/"><span>पाठ्यक्रमस्य अवलोकनम्</span></a><section><h3>संरचना पाठश्च</h3><a class="lesson-link" href="/w3school/sa/html/first-page/"><span class="ordinal">01</span><span>पृष्ठस्य आरम्भः कुतः भवति ?</span></a><a class="lesson-link" href="/w3school/sa/html/dom-tree/"><span class="ordinal">02</span><span>टैग्स् कथं वृक्षः भवन्ति ?</span></a><a class="lesson-link" href="/w3school/sa/html/text/"><span class="ordinal">03</span><span>शब्दान् श्रेणीक्रमं ददातु</span></a><a class="lesson-link" href="/w3school/sa/html/lists/"><span class="ordinal">04</span><span>क्रमस्य कदा महत्त्वं भवति ?</span></a></section><section><h3>लिङ्क्स् तथा डाटा</h3><a class="lesson-link" href="/w3school/sa/html/links/"><span class="ordinal">05</span><span>कथं लिङ्कः स्वस्य लक्ष्यं प्राप्नोति ?</span></a><a class="lesson-link" href="/w3school/sa/html/images/"><span class="ordinal">06</span><span>यदि कश्चन प्रतिबिम्बः लुप्तः भवति तर्हि किं भवति ?</span></a><a class="lesson-link" href="/w3school/sa/html/tables/"><span class="ordinal">07</span><span>एकं सारणीं पङ्क्तिबद्धं स्तम्भं च पठन्तु</span></a><a class="lesson-link" href="/w3school/sa/html/styles/"><span class="ordinal">08</span><span>के तत्त्वानि शैलीं साझां कुर्वन्ति ?</span></a></section><section><h3>विन्यासः अन्तरक्रिया च</h3><a class="lesson-link" href="/w3school/sa/html/landmarks/"><span class="ordinal">09</span><span>पृष्ठं नक्शां ददातु</span></a><a class="lesson-link" href="/w3school/sa/html/forms/"><span class="ordinal">10</span><span>एकं लेबलं क्षेत्रेण सह संयोजयन्तु</span></a><a class="lesson-link" href="/w3school/sa/html/details/"><span class="ordinal">11</span><span>एकं गुप्तं अवलोकनं प्रकाशयन्तु</span></a><a class="lesson-link" href="/w3school/sa/html/field-guide/"><span class="ordinal">12</span><span>स्वस्य क्षेत्रमार्गदर्शकं निर्मायताम्</span></a></section><section><h3>सचित्र अध्याय</h3><a class="lesson-link" href="/w3school/sa/html/markup/"><span class="ordinal">13</span><span>सञ्चिकाः, तत्त्वानि, विशेषताः च</span></a><a class="lesson-link" href="/w3school/sa/html/reading/" aria-current="page"><span class="ordinal">14</span><span>पाठः, उद्धरणं, वर्णाः च</span></a><div class="topic-links" role="group" aria-label="अस्मिन् अध्याये विषयाः"><a class="" href="#paragraphs">अनुच्छेदः, विरामः, पूर्वस्वरूपितः पाठः च</a><a class="" href="#format">अर्थ एवं स्वरूपण</a><a class="" href="#quotes">लघु दीर्घ उद्धरण</a><a class="" href="#computer-code">इनपुट्, कोड् तथा आउटपुट्</a><a class="" href="#entities">सत्ताः प्रतीकाः च</a><a class="" href="#utf8">एन्कोडिंग् तथा इमोजी</a></div><a class="lesson-link" href="/w3school/sa/html/type-and-color/"><span class="ordinal">15</span><span>पठनप्रकारः वर्णानाम् मिश्रणं च</span></a><a class="lesson-link" href="/w3school/sa/html/paint/"><span class="ordinal">16</span><span>वर्णः तथा CSS</span></a><a class="lesson-link" href="/w3school/sa/html/paths/"><span class="ordinal">17</span><span>लिङ्काः, मार्गाः, एम्बेडेड् पृष्ठानि च</span></a><a class="lesson-link" href="/w3school/sa/html/image-tools/"><span class="ordinal">18</span><span>चित्राणि प्रतिक्रियाशीलाः स्रोताः च</span></a><a class="lesson-link" href="/w3school/sa/html/table-lab/"><span class="ordinal">19</span><span>एकस्य सारणीयाः शरीररचनाशास्त्रम्</span></a><a class="lesson-link" href="/w3school/sa/html/page-layout/"><span class="ordinal">20</span><span>विन्यासः प्रतिक्रियाशीलः डिजाइनः च</span></a><a class="lesson-link" href="/w3school/sa/html/form-controls/"><span class="ordinal">21</span><span>रूपनियन्त्रणं चिन्वन्</span></a><a class="lesson-link" href="/w3school/sa/html/input-reference/"><span class="ordinal">22</span><span>निवेशप्रकाराः प्रस्तुतीकरणविवरणं च</span></a><a class="lesson-link" href="/w3school/sa/html/dialogs/"><span class="ordinal">23</span><span>बटन्, संवादः, फोकस च</span></a><a class="lesson-link" href="/w3school/sa/html/vector-media/"><span class="ordinal">24</span><span>ग्राफिक्स्, विडियो तथा ध्वनि</span></a><a class="lesson-link" href="/w3school/sa/html/inclusive/"><span class="ordinal">25</span><span>अन्तरक्रियाद्वारा सुलभता</span></a><a class="lesson-link" href="/w3school/sa/html/browser-apis/"><span class="ordinal">26</span><span>चित्रेषु ब्राउजर् एपिआइ</span></a><a class="lesson-link" href="/w3school/sa/html/publishing/"><span class="ordinal">27</span><span>कार्यप्रदर्शनम् आविष्कारः च</span></a></section><section><h3>परियोजना तथा सन्दर्भ</h3><a class="lesson-link" href="/w3school/sa/html/mini-projects/"><span class="ordinal">28</span><span>अष्टौ दृश्यप्रकल्पाः</span></a><a class="lesson-link" href="/w3school/sa/html/field-reference/"><span class="ordinal">29</span><span>दृश्य एचटीएमएल सन्दर्भ</span></a><a class="lesson-link" href="/w3school/sa/html/reference-map/"><span class="ordinal">30</span><span>प्रश्नात् सन्दर्भपर्यन्तं</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>पाठः, उद्धरणं, वर्णाः च</h1></header><section class="topic-card" id="paragraphs">
+  <h2>अनुच्छेदः, विरामः, पूर्वस्वरूपितः पाठः च</h2>
+  <p>समानस्थानैः सह साधारणपाठस्य तुलनां कुर्वन्तु तथा च pre इत्यस्य अन्तः रेखाविच्छेदं कुर्वन्तु।</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML स्रोतः</h3><pre dir="ltr"><code>&lt;p&gt;A    B
+C    D&lt;/p&gt;
+&lt;pre&gt;A    B
+C    D&lt;/pre&gt;</code></pre><div class="topic-editor" hidden data-edit="एचटीएमएल सम्पादयतु" data-run="परिणामं दर्शयतु" data-retry="पुनः प्रयासं कुरुत"><textarea aria-label="एचटीएमएल सम्पादयतु" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>एचटीएमएल सम्पादयतु</button><button type="button" data-reset-topic>पुनः सेट् करें</button></div></div>
+    <div class="topic-result"><h3>ब्राउज़र पूर्वावलोकनम्</h3><iframe title="अनुच्छेदः, विरामः, पूर्वस्वरूपितः पाठः च · ब्राउज़र पूर्वावलोकनम्" src="/w3school/assets/demos/html/reading/paragraphs.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="format">
+  <h2>अर्थ एवं स्वरूपण</h2>
+  <p>उपलिपिः आधाररेखायाः अधः उपविशति, तस्य उपरि घातांकः च उपविशति । दृढं च एम् महत्त्वं, बलं च बोधयन्ति।</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML स्रोतः</h3><pre dir="ltr"><code>&lt;p&gt;H&lt;sub&gt;2&lt;/sub&gt;O · 2&lt;sup&gt;3&lt;/sup&gt;&lt;/p&gt;
+&lt;strong&gt;Alert&lt;/strong&gt; &lt;em&gt;now&lt;/em&gt; &lt;mark&gt;12:30&lt;/mark&gt;
+&lt;del&gt;3&lt;/del&gt; &lt;ins&gt;4&lt;/ins&gt; &lt;small&gt;km&lt;/small&gt;</code></pre><div class="topic-editor" hidden data-edit="एचटीएमएल सम्पादयतु" data-run="परिणामं दर्शयतु" data-retry="पुनः प्रयासं कुरुत"><textarea aria-label="एचटीएमएल सम्पादयतु" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>एचटीएमएल सम्पादयतु</button><button type="button" data-reset-topic>पुनः सेट् करें</button></div></div>
+    <div class="topic-result"><h3>ब्राउज़र पूर्वावलोकनम्</h3><iframe title="अर्थ एवं स्वरूपण · ब्राउज़र पूर्वावलोकनम्" src="/w3school/assets/demos/html/reading/format.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="quotes">
+  <h2>लघु दीर्घ उद्धरण</h2>
+  <p>लघु उद्धरणं रेखायां तिष्ठति। खण्ड उद्धरणं पृथक् खण्डं आरभते; नामानि उद्धृत्य कृतिः ।</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML स्रोतः</h3><pre dir="ltr"><code>&lt;p&gt;&lt;q&gt;Look up.&lt;/q&gt; — &lt;cite&gt;Night Atlas&lt;/cite&gt;&lt;/p&gt;
+&lt;blockquote&gt;One lamp, two shadows.&lt;/blockquote&gt;</code></pre><div class="topic-editor" hidden data-edit="एचटीएमएल सम्पादयतु" data-run="परिणामं दर्शयतु" data-retry="पुनः प्रयासं कुरुत"><textarea aria-label="एचटीएमएल सम्पादयतु" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>एचटीएमएल सम्पादयतु</button><button type="button" data-reset-topic>पुनः सेट् करें</button></div></div>
+    <div class="topic-result"><h3>ब्राउज़र पूर्वावलोकनम्</h3><iframe title="लघु दीर्घ उद्धरण · ब्राउज़र पूर्वावलोकनम्" src="/w3school/assets/demos/html/reading/quotes.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="computer-code">
+  <h2>इनपुट्, कोड् तथा आउटपुट्</h2>
+  <p>एकस्य कीलस्य, कार्यक्रमस्य खण्डस्य, परिणामस्य च भिन्नाः भूमिकाः भवन्ति यद्यपि तेषां टङ्कणपत्राणि समानानि दृश्यन्ते ।</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML स्रोतः</h3><pre dir="ltr"><code>&lt;kbd&gt;Enter&lt;/kbd&gt; → &lt;code&gt;2 + 3&lt;/code&gt; → &lt;samp&gt;5&lt;/samp&gt;</code></pre><div class="topic-editor" hidden data-edit="एचटीएमएल सम्पादयतु" data-run="परिणामं दर्शयतु" data-retry="पुनः प्रयासं कुरुत"><textarea aria-label="एचटीएमएल सम्पादयतु" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>एचटीएमएल सम्पादयतु</button><button type="button" data-reset-topic>पुनः सेट् करें</button></div></div>
+    <div class="topic-result"><h3>ब्राउज़र पूर्वावलोकनम्</h3><iframe title="इनपुट्, कोड् तथा आउटपुट् · ब्राउज़र पूर्वावलोकनम्" src="/w3school/assets/demos/html/reading/computer-code.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="entities">
+  <h2>सत्ताः प्रतीकाः च</h2>
+  <p>पलायितं न्यून-अपेक्षया चिह्नं पाठरूपेण प्रदर्शयति । संख्यात्मकः सन्दर्भः अक्षरशः तारकः च समानं वर्णं प्रदर्शयन्ति ।</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML स्रोतः</h3><pre dir="ltr"><code>&lt;p&gt;&amp;lt;h1&amp;gt; · &amp;amp; · &amp;copy;&lt;/p&gt;
+&lt;p&gt;&amp;#9733; = ★&lt;/p&gt;</code></pre><div class="topic-editor" hidden data-edit="एचटीएमएल सम्पादयतु" data-run="परिणामं दर्शयतु" data-retry="पुनः प्रयासं कुरुत"><textarea aria-label="एचटीएमएल सम्पादयतु" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>एचटीएमएल सम्पादयतु</button><button type="button" data-reset-topic>पुनः सेट् करें</button></div></div>
+    <div class="topic-result"><h3>ब्राउज़र पूर्वावलोकनम्</h3><iframe title="सत्ताः प्रतीकाः च · ब्राउज़र पूर्वावलोकनम्" src="/w3school/assets/demos/html/reading/entities.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="utf8">
+  <h2>एन्कोडिंग् तथा इमोजी</h2>
+  <p>UTF-8 एकेन वा अधिकेन बाइट्-युक्तं वर्णं प्रतिनिधियति । चन्द्रः चत्वारि बाइट् उपयुङ्क्ते ।</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML स्रोतः</h3><pre dir="ltr"><code>&lt;meta charset=&quot;utf-8&quot;&gt;
+&lt;p&gt;🌙&lt;/p&gt;</code></pre></div>
+    <div class="topic-result"><h3>चित्रम्</h3><iframe title="एन्कोडिंग् तथा इमोजी · चित्रम्" src="/w3school/assets/demos/html/reading/utf8.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+<a class="topic-reference" href="https://www.w3schools.com/tags/ref_charactersets.asp">W3Schools · एन्कोडिंग् तथा इमोजी</a></section>
+<nav class="paging"><a href="/w3school/sa/html/markup/"><small>पूर्वपाठः</small>सञ्चिकाः, तत्त्वानि, विशेषताः च</a><a href="/w3school/sa/html/type-and-color/"><small>अग्रिमः पाठः</small>पठनप्रकारः वर्णानाम् मिश्रणं च</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

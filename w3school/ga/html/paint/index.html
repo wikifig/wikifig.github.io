@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="ga" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>Dath agus CSS · Html i pictiúir · WikiFig</title>
+<meta name="description" content="Ní athraíonn dath ach an eilimint a iompraíonn an tréith stíle.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/ga/html/paint/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/atlas.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/ga/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/ga/html/">HTML</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/ga/html/paint/">Dath agus CSS</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="Imlíne an chúrsa"><i class="sidebar-icon" aria-hidden="true"></i><span>Imlíne an chúrsa</span></summary><nav aria-label="Imlíne an chúrsa"><a class="lesson-link" href="/w3school/ga/html/"><span>Forbhreathnú ar an gcúrsa</span></a><section><h3>Struchtúr agus téacs</h3><a class="lesson-link" href="/w3school/ga/html/first-page/"><span class="ordinal">01</span><span>Cá dtosaíonn leathanach?</span></a><a class="lesson-link" href="/w3school/ga/html/dom-tree/"><span class="ordinal">02</span><span>Conas a dhéantar clibeanna mar chrann?</span></a><a class="lesson-link" href="/w3school/ga/html/text/"><span class="ordinal">03</span><span>Tabhair ordlathas do na focail</span></a><a class="lesson-link" href="/w3school/ga/html/lists/"><span class="ordinal">04</span><span>Cathain a bhíonn an t-ordú tábhachtach?</span></a></section><section><h3>Naisc agus sonraí</h3><a class="lesson-link" href="/w3school/ga/html/links/"><span class="ordinal">05</span><span>Conas a aimsíonn nasc a sprioc?</span></a><a class="lesson-link" href="/w3school/ga/html/images/"><span class="ordinal">06</span><span>Cad a tharlaíonn má bhíonn íomhá ar iarraidh?</span></a><a class="lesson-link" href="/w3school/ga/html/tables/"><span class="ordinal">07</span><span>Léigh tábla de réir a chéile agus colúin</span></a><a class="lesson-link" href="/w3school/ga/html/styles/"><span class="ordinal">08</span><span>Cé na heilimintí a roinneann stíl?</span></a></section><section><h3>Leagan amach agus idirghníomhú</h3><a class="lesson-link" href="/w3school/ga/html/landmarks/"><span class="ordinal">09</span><span>Tabhair léarscáil don leathanach</span></a><a class="lesson-link" href="/w3school/ga/html/forms/"><span class="ordinal">10</span><span>Ceangail lipéad le réimse</span></a><a class="lesson-link" href="/w3school/ga/html/details/"><span class="ordinal">11</span><span>Nocht breathnóireacht i bhfolach</span></a><a class="lesson-link" href="/w3school/ga/html/field-guide/"><span class="ordinal">12</span><span>Tóg do threoir réimse féin</span></a></section><section><h3>Caibidlí léirithe</h3><a class="lesson-link" href="/w3school/ga/html/markup/"><span class="ordinal">13</span><span>Comhaid, gnéithe agus tréithe</span></a><a class="lesson-link" href="/w3school/ga/html/reading/"><span class="ordinal">14</span><span>Téacs, athfhriotail agus carachtair</span></a><a class="lesson-link" href="/w3school/ga/html/type-and-color/"><span class="ordinal">15</span><span>Cineál a léamh agus dathanna a mheascadh</span></a><a class="lesson-link" href="/w3school/ga/html/paint/" aria-current="page"><span class="ordinal">16</span><span>Dath agus CSS</span></a><div class="topic-links" role="group" aria-label="Ábhair sa chaibidil seo"><a class="" href="#inline">Stíleanna inlíne</a><a class="" href="#color">RGB, HEX agus HSL</a><a class="" href="#alpha">Teimhneacht agus bealaí datha</a><a class="" href="#sheets">CSS inmheánacha agus seachtracha</a><a class="" href="#classes">Ranganna agus IDs</a><a class="" href="#link-state">Nasc dathanna agus stáit</a></div><a class="lesson-link" href="/w3school/ga/html/paths/"><span class="ordinal">17</span><span>Naisc, cosáin agus leathanaigh leabaithe</span></a><a class="lesson-link" href="/w3school/ga/html/image-tools/"><span class="ordinal">18</span><span>Íomhánna agus foinsí sofhreagracha</span></a><a class="lesson-link" href="/w3school/ga/html/table-lab/"><span class="ordinal">19</span><span>Anatamaíocht tábla</span></a><a class="lesson-link" href="/w3school/ga/html/page-layout/"><span class="ordinal">20</span><span>Leagan amach agus dearadh sofhreagrach</span></a><a class="lesson-link" href="/w3school/ga/html/form-controls/"><span class="ordinal">21</span><span>Rialú foirm a roghnú</span></a><a class="lesson-link" href="/w3school/ga/html/input-reference/"><span class="ordinal">22</span><span>Cineálacha ionchuir agus sonraí aighneachta</span></a><a class="lesson-link" href="/w3school/ga/html/dialogs/"><span class="ordinal">23</span><span>Cnaipí, dialóga agus fócas</span></a><a class="lesson-link" href="/w3school/ga/html/vector-media/"><span class="ordinal">24</span><span>Grafaicí, físeáin agus fuaim</span></a><a class="lesson-link" href="/w3school/ga/html/inclusive/"><span class="ordinal">25</span><span>Inrochtaineacht trí idirghníomhú</span></a><a class="lesson-link" href="/w3school/ga/html/browser-apis/"><span class="ordinal">26</span><span>APIs brabhsálaí i pictiúir</span></a><a class="lesson-link" href="/w3school/ga/html/publishing/"><span class="ordinal">27</span><span>Feidhmíocht agus fionnachtain</span></a></section><section><h3>Tionscadail agus tagairt</h3><a class="lesson-link" href="/w3school/ga/html/mini-projects/"><span class="ordinal">28</span><span>Ocht dtionscadal amhairc</span></a><a class="lesson-link" href="/w3school/ga/html/field-reference/"><span class="ordinal">29</span><span>Tagairt HTML amhairc</span></a><a class="lesson-link" href="/w3school/ga/html/reference-map/"><span class="ordinal">30</span><span>Ó cheist go tagairt</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>Dath agus CSS</h1></header><section class="topic-card" id="inline">
+  <h2>Stíleanna inlíne</h2>
+  <p>Ní athraíonn dath ach an eilimint a iompraíonn an tréith stíle.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Foinse HTML</h3><pre dir="ltr"><code>&lt;b&gt;Moon&lt;/b&gt; · &lt;b style=&quot;color:teal&quot;&gt;Moon&lt;/b&gt;</code></pre><div class="topic-editor" hidden data-edit="Cuir HTML in eagar" data-run="Taispeáin toradh" data-retry="Bain triail eile as"><textarea aria-label="Cuir HTML in eagar" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Cuir HTML in eagar</button><button type="button" data-reset-topic>Athshocraigh</button></div></div>
+    <div class="topic-result"><h3>Réamhamharc brabhsálaí</h3><iframe title="Stíleanna inlíne · Réamhamharc brabhsálaí" src="/w3school/assets/demos/html/paint/inline.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="color">
+  <h2>RGB, HEX agus HSL</h2>
+  <p>Déanann trí nodaireacht cur síos go díreach ar an téad céanna. In RGB, cuireann an dá chainéal deiridh go cothrom.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Foinse HTML</h3><pre dir="ltr"><code>&lt;b style=&quot;background:rgb(0,128,128)&quot;&gt;RGB&lt;/b&gt;
+&lt;b style=&quot;background:#008080&quot;&gt;HEX&lt;/b&gt;
+&lt;b style=&quot;background:hsl(180 100% 25%)&quot;&gt;HSL&lt;/b&gt;</code></pre></div>
+    <div class="topic-result"><h3>Léaráid</h3><iframe title="RGB, HEX agus HSL · Léaráid" src="/w3school/assets/demos/html/paint/color.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="alpha">
+  <h2>Teimhneacht agus bealaí datha</h2>
+  <p>Coinnigh an dath tairiseach. Ligeann méadú ar alfa níos lú den chúlra a thaispeáint tríd.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Foinse HTML</h3><pre dir="ltr"><code>&lt;div style=&quot;background:rgb(0 128 128 / .2)&quot;&gt;20%&lt;/div&gt;
+&lt;div style=&quot;background:rgb(0 128 128 / .5)&quot;&gt;50%&lt;/div&gt;
+&lt;div style=&quot;background:rgb(0 128 128 / 1)&quot;&gt;100%&lt;/div&gt;</code></pre><div class="topic-editor" hidden data-edit="Cuir HTML in eagar" data-run="Taispeáin toradh" data-retry="Bain triail eile as"><textarea aria-label="Cuir HTML in eagar" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Cuir HTML in eagar</button><button type="button" data-reset-topic>Athshocraigh</button></div></div>
+    <div class="topic-result"><h3>Réamhamharc brabhsálaí</h3><iframe title="Teimhneacht agus bealaí datha · Réamhamharc brabhsálaí" src="/w3school/assets/demos/html/paint/alpha.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="sheets">
+  <h2>CSS inmheánacha agus seachtracha</h2>
+  <p>Tá gné stíle ina chónaí in aon doiciméad amháin. Féadann stílbhileog nasctha an chuma chéanna a thabhairt do go leor leathanach.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Foinse HTML</h3><pre dir="ltr"><code>&lt;link rel=&quot;stylesheet&quot; href=&quot;atlas.css&quot;&gt;
+&lt;style&gt;p { color: teal }&lt;/style&gt;</code></pre></div>
+    <div class="topic-result"><h3>Léaráid</h3><iframe title="CSS inmheánacha agus seachtracha · Léaráid" src="/w3school/assets/demos/html/paint/sheets.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="classes">
+  <h2>Ranganna agus IDs</h2>
+  <p>Is féidir le rang roinnt gnéithe a ghrúpáil. Aithníonn ID eilimint amháin laistigh den leathanach.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Foinse HTML</h3><pre dir="ltr"><code>&lt;style&gt;.star{color:teal} #pole{border:2px solid}&lt;/style&gt;
+&lt;b class=&quot;star&quot;&gt;A&lt;/b&gt; &lt;b class=&quot;star&quot; id=&quot;pole&quot;&gt;B&lt;/b&gt;</code></pre><div class="topic-editor" hidden data-edit="Cuir HTML in eagar" data-run="Taispeáin toradh" data-retry="Bain triail eile as"><textarea aria-label="Cuir HTML in eagar" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Cuir HTML in eagar</button><button type="button" data-reset-topic>Athshocraigh</button></div></div>
+    <div class="topic-result"><h3>Réamhamharc brabhsálaí</h3><iframe title="Ranganna agus IDs · Réamhamharc brabhsálaí" src="/w3school/assets/demos/html/paint/classes.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="link-state">
+  <h2>Nasc dathanna agus stáit</h2>
+  <p>Ainligh thar an nasc nó dírigh é le Cluaisín chun an t-athrú staide a fheiceáil.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Foinse HTML</h3><pre dir="ltr"><code>&lt;style&gt;a{color:teal} a:hover,a:focus{color:tomato}&lt;/style&gt;
+&lt;a href=&quot;#moon&quot;&gt;Moon ↓&lt;/a&gt;&lt;p id=&quot;moon&quot;&gt;☾&lt;/p&gt;</code></pre><div class="topic-editor" hidden data-edit="Cuir HTML in eagar" data-run="Taispeáin toradh" data-retry="Bain triail eile as"><textarea aria-label="Cuir HTML in eagar" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Cuir HTML in eagar</button><button type="button" data-reset-topic>Athshocraigh</button></div></div>
+    <div class="topic-result"><h3>Réamhamharc brabhsálaí</h3><iframe title="Nasc dathanna agus stáit · Réamhamharc brabhsálaí" src="/w3school/assets/demos/html/paint/link-state.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<nav class="paging"><a href="/w3school/ga/html/type-and-color/"><small>Ceacht roimhe seo</small>Cineál a léamh agus dathanna a mheascadh</a><a href="/w3school/ga/html/paths/"><small>An chéad cheacht eile</small>Naisc, cosáin agus leathanaigh leabaithe</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

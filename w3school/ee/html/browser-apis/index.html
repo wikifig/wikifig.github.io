@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="ee" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>Browser API siwo le nɔnɔmetatawo me · HTML le nɔnɔmetatawo me · WikiFig</title>
+<meta name="description" content="Zi dzesi si le edzi la dzi. Handler la trɔa output node ɖeka; axaa ƒe akpa mamlɛa nɔa teƒe si wòle.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/ee/html/browser-apis/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/atlas.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/ee/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/ee/html/">HTML</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/ee/html/browser-apis/">Browser API siwo le nɔnɔmetatawo me</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="Nusɔsrɔ̃a ƒe ɖoɖowɔɖi"><i class="sidebar-icon" aria-hidden="true"></i><span>Nusɔsrɔ̃a ƒe ɖoɖowɔɖi</span></summary><nav aria-label="Nusɔsrɔ̃a ƒe ɖoɖowɔɖi"><a class="lesson-link" href="/w3school/ee/html/"><span>Nusɔsrɔ̃a ƒe wɔwɔfia</span></a><section><h3>Dɔwɔɖoɖo kple nuŋɔŋlɔ</h3><a class="lesson-link" href="/w3school/ee/html/first-page/"><span class="ordinal">01</span><span>Afikae axa aɖe dzea egɔme tsoe?</span></a><a class="lesson-link" href="/w3school/ee/html/dom-tree/"><span class="ordinal">02</span><span>Aleke tagbatsuwo va zua ati?</span></a><a class="lesson-link" href="/w3school/ee/html/text/"><span class="ordinal">03</span><span>Na nyawo nanye ɖoɖo si nu wole</span></a><a class="lesson-link" href="/w3school/ee/html/lists/"><span class="ordinal">04</span><span>Ɣekaɣie ɖoɖowɔwɔ le vevie?</span></a></section><section><h3>Kadodowo kple nyatakakawo</h3><a class="lesson-link" href="/w3school/ee/html/links/"><span class="ordinal">05</span><span>Aleke kadodo aɖe wɔa ake ɖe eƒe taɖodzinu ŋu?</span></a><a class="lesson-link" href="/w3school/ee/html/images/"><span class="ordinal">06</span><span>Nukae dzɔna ne nɔnɔmetata aɖe bu?</span></a><a class="lesson-link" href="/w3school/ee/html/tables/"><span class="ordinal">07</span><span>Xlẽ kplɔ̃ aɖe ɖe fli kple sɔti nu</span></a><a class="lesson-link" href="/w3school/ee/html/styles/"><span class="ordinal">08</span><span>Nu kawoe wɔ ɖeka kple atsyã ɖeka?</span></a></section><section><h3>Ðoɖowɔwɔ kple nuwɔwɔ aduadu</h3><a class="lesson-link" href="/w3school/ee/html/landmarks/"><span class="ordinal">09</span><span>Na anyigbatata axaa</span></a><a class="lesson-link" href="/w3school/ee/html/forms/"><span class="ordinal">10</span><span>Do ka kple dzesidenu aɖe ɖe agble aɖe ŋu</span></a><a class="lesson-link" href="/w3school/ee/html/details/"><span class="ordinal">11</span><span>Ðe ŋkuléleɖenuŋu ɣaɣla aɖe fia</span></a><a class="lesson-link" href="/w3school/ee/html/field-guide/"><span class="ordinal">12</span><span>Tu wò ŋutɔ wò gbeadzimɔfiala</span></a></section><section><h3>Ta siwo me nɔnɔmetatawo le</h3><a class="lesson-link" href="/w3school/ee/html/markup/"><span class="ordinal">13</span><span>Failwo, nusiwo le eme kple nɔnɔmewo</span></a><a class="lesson-link" href="/w3school/ee/html/reading/"><span class="ordinal">14</span><span>Nuŋɔŋlɔ, nyayɔyɔwo kple ŋɔŋlɔdzesiwo</span></a><a class="lesson-link" href="/w3school/ee/html/type-and-color/"><span class="ordinal">15</span><span>Nuxexlẽ ƒe ƒomevi kple amadedewo tsakatsaka</span></a><a class="lesson-link" href="/w3school/ee/html/paint/"><span class="ordinal">16</span><span>Amadede kple CSS</span></a><a class="lesson-link" href="/w3school/ee/html/paths/"><span class="ordinal">17</span><span>Kadodowo, mɔwo kple axa siwo wotsɔ de eme</span></a><a class="lesson-link" href="/w3school/ee/html/image-tools/"><span class="ordinal">18</span><span>Nɔnɔmetatawo kple dzɔtsoƒe siwo ɖoa nya ŋu</span></a><a class="lesson-link" href="/w3school/ee/html/table-lab/"><span class="ordinal">19</span><span>Tabla aɖe ƒe ŋutilã ƒe wɔwɔme</span></a><a class="lesson-link" href="/w3school/ee/html/page-layout/"><span class="ordinal">20</span><span>Ðoɖowɔwɔ kple aɖaŋu si wɔa dɔ nyuie</span></a><a class="lesson-link" href="/w3school/ee/html/form-controls/"><span class="ordinal">21</span><span>Tiatia si woatsɔ akpɔ agbalẽvia dzi</span></a><a class="lesson-link" href="/w3school/ee/html/input-reference/"><span class="ordinal">22</span><span>Input ƒomeviwo kple dɔdɔ ŋuti nyatakakawo</span></a><a class="lesson-link" href="/w3school/ee/html/dialogs/"><span class="ordinal">23</span><span>Buttons, dzeɖonyawo kple susu</span></a><a class="lesson-link" href="/w3school/ee/html/vector-media/"><span class="ordinal">24</span><span>Nɔnɔmetatawo, video kple gbeɖiɖi</span></a><a class="lesson-link" href="/w3school/ee/html/inclusive/"><span class="ordinal">25</span><span>Mɔnukpɔkpɔ to nuwɔwɔ aduadu me</span></a><a class="lesson-link" href="/w3school/ee/html/browser-apis/" aria-current="page"><span class="ordinal">26</span><span>Browser API siwo le nɔnɔmetatawo me</span></a><div class="topic-links" role="group" aria-label="Nyati siwo le ta sia me"><a class="" href="#javascript">Markup, nudzɔdzɔ, yeyewɔwɔ</a><a class="" href="#geolocation">Anyigba ƒe teƒe si wole kple mɔɖeɖe</a><a class="" href="#drag">Hee eye nàtsɔe aƒu gbe</a><a class="" href="#popover">Popover aɖe ʋuʋu kple eɖeɖe le eŋu</a><a class="" href="#storage">Nutoa me kple session ƒe nudzraɖoƒe</a><a class="" href="#worker">Dɔ ʋuʋu tso ka vevitɔa dzi</a><a class="" href="#events">Nudzɔdzɔ siwo server-dɔ ɖa</a></div><a class="lesson-link" href="/w3school/ee/html/publishing/"><span class="ordinal">27</span><span>Dɔwɔwɔ kple nusiwo ŋu woke ɖo</span></a></section><section><h3>Dɔwɔnawo kple nufiame</h3><a class="lesson-link" href="/w3school/ee/html/mini-projects/"><span class="ordinal">28</span><span>Nukpɔkpɔ ƒe dɔ enyi</span></a><a class="lesson-link" href="/w3school/ee/html/field-reference/"><span class="ordinal">29</span><span>HTML ƒe nufiame si wokpɔna</span></a><a class="lesson-link" href="/w3school/ee/html/reference-map/"><span class="ordinal">30</span><span>Tso biabia dzi yi nusi ŋu woƒo nu tsoe dzi</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>Browser API siwo le nɔnɔmetatawo me</h1></header><section class="topic-card" id="javascript">
+  <h2>Markup, nudzɔdzɔ, yeyewɔwɔ</h2>
+  <p>Zi dzesi si le edzi la dzi. Handler la trɔa output node ɖeka; axaa ƒe akpa mamlɛa nɔa teƒe si wòle.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML dzɔtsoƒe</h3><pre dir="ltr"><code>&lt;button id=&quot;add&quot;&gt;+1&lt;/button&gt; &lt;output id=&quot;n&quot;&gt;0&lt;/output&gt;
+&lt;script&gt;add.onclick = () =&gt; { n.value = Number(n.value) + 1 };&lt;/script&gt;</code></pre><div class="topic-editor" hidden data-edit="Trɔ asi le HTML ŋu" data-run="Fia emetsonua" data-retry="Gadze agbagba ake"><textarea aria-label="Trɔ asi le HTML ŋu" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Trɔ asi le HTML ŋu</button><button type="button" data-reset-topic>Gbugbɔ ɖoe</button></div></div>
+    <div class="topic-result"><h3>Browser ƒe ŋgɔdonya</h3><iframe title="Markup, nudzɔdzɔ, yeyewɔwɔ · Browser ƒe ŋgɔdonya" src="/w3school/assets/demos/html/browser-apis/javascript.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="geolocation">
+  <h2>Anyigba ƒe teƒe si wole kple mɔɖeɖe</h2>
+  <p>Browser la biaa mɔ hafi trɔa coordinates. Kpɔɖeŋu ƒe nɔnɔmetata siawo ɖe dzidzedzekpɔkpɔ ƒe ŋuɖoɖo fia.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>JavaScript</h3><pre dir="ltr"><code>navigator.geolocation.getCurrentPosition(
+  p =&gt; draw(p.coords.latitude, p.coords.longitude),
+  e =&gt; showError(e.code)
+);</code></pre></div>
+    <div class="topic-result"><h3>Nɔnɔmetata</h3><iframe title="Anyigba ƒe teƒe si wole kple mɔɖeɖe · Nɔnɔmetata" src="/w3school/assets/demos/html/browser-apis/geolocation.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="drag">
+  <h2>Hee eye nàtsɔe aƒu gbe</h2>
+  <p>He ɣletivi la yi taɖodzinua gbɔ alo tiae to asiƒoƒo dzi. Taɖodzinu si nye drop la tea fli ɖe dragover me ale be wòateŋu axɔ drop la.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML dzɔtsoƒe</h3><pre dir="ltr"><code>&lt;button draggable=&quot;true&quot; id=&quot;star&quot;&gt;★&lt;/button&gt;
+&lt;button id=&quot;zone&quot;&gt;▢&lt;/button&gt;
+&lt;script&gt;
+star.ondragstart = e =&gt; e.dataTransfer.setData(&quot;text/plain&quot;,&quot;★&quot;);
+zone.ondragover = e =&gt; e.preventDefault();
+zone.ondrop = e =&gt; { e.preventDefault(); zone.textContent=e.dataTransfer.getData(&quot;text/plain&quot;); };
+star.onclick = () =&gt; zone.focus(); zone.onclick = () =&gt; zone.textContent=&quot;★&quot;;
+&lt;/script&gt;</code></pre><div class="topic-editor" hidden data-edit="Trɔ asi le HTML ŋu" data-run="Fia emetsonua" data-retry="Gadze agbagba ake"><textarea aria-label="Trɔ asi le HTML ŋu" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Trɔ asi le HTML ŋu</button><button type="button" data-reset-topic>Gbugbɔ ɖoe</button></div></div>
+    <div class="topic-result"><h3>Browser ƒe ŋgɔdonya</h3><iframe title="Hee eye nàtsɔe aƒu gbe · Browser ƒe ŋgɔdonya" src="/w3school/assets/demos/html/browser-apis/drag.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="popover">
+  <h2>Popover aɖe ʋuʋu kple eɖeɖe le eŋu</h2>
+  <p>Ʋu nuŋlɔɖia, emegbe nàzi Escape dzi alo nàzi gota dzi. Woateŋu aɖe popover ɖa nudzɔdzɔwo dzikpɔla si wowɔ ɖe ɖoɖo nu manɔmee.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML dzɔtsoƒe</h3><pre dir="ltr"><code>&lt;button popovertarget=&quot;note&quot;&gt;☾ ?&lt;/button&gt;
+&lt;div popover id=&quot;note&quot;&gt;☾　21:00 UTC&lt;/div&gt;</code></pre><div class="topic-editor" hidden data-edit="Trɔ asi le HTML ŋu" data-run="Fia emetsonua" data-retry="Gadze agbagba ake"><textarea aria-label="Trɔ asi le HTML ŋu" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Trɔ asi le HTML ŋu</button><button type="button" data-reset-topic>Gbugbɔ ɖoe</button></div></div>
+    <div class="topic-result"><h3>Browser ƒe ŋgɔdonya</h3><iframe title="Popover aɖe ʋuʋu kple eɖeɖe le eŋu · Browser ƒe ŋgɔdonya" src="/w3school/assets/demos/html/browser-apis/popover.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="storage">
+  <h2>Nutoa me kple session ƒe nudzraɖoƒe</h2>
+  <p>Wo ame evea siaa dzraa kawo ɖo ɖe safui nu. Nudzraɖoƒe si le nutoa me ate ŋu anɔ anyi didi wu tab la; session storage nye tab session ma tɔ. Aɖakaawo ɖe safui si wodzra ɖo kple eƒe asixɔxɔ si wogbugbɔ ɖo la fia.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>JavaScript</h3><pre dir="ltr"><code>localStorage.setItem(&quot;sky&quot;,&quot;Moon&quot;);
+localStorage.getItem(&quot;sky&quot;); // &quot;Moon&quot;
+sessionStorage.setItem(&quot;step&quot;,&quot;2&quot;);</code></pre></div>
+    <div class="topic-result"><h3>Nɔnɔmetata</h3><iframe title="Nutoa me kple session ƒe nudzraɖoƒe · Nɔnɔmetata" src="/w3school/assets/demos/html/browser-apis/storage.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="worker">
+  <h2>Dɔ ʋuʋu tso ka vevitɔa dzi</h2>
+  <p>Ðo xexlẽdzesi ɖe dɔwɔla aɖe eye nàxɔ emetsonua abe gbedasi ene. Dɔwɔla mate ŋu awɔ nuŋlɔɖia yeyee tẽ o.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>JavaScript</h3><pre dir="ltr"><code>// main.js
+const w = new Worker(&quot;double.js&quot;);
+w.onmessage = e =&gt; display(e.data);
+w.postMessage(21);
+// double.js
+onmessage = e =&gt; postMessage(e.data * 2);</code></pre></div>
+    <div class="topic-result"><h3>Nɔnɔmetata</h3><iframe title="Dɔ ʋuʋu tso ka vevitɔa dzi · Nɔnɔmetata" src="/w3school/assets/demos/html/browser-apis/worker.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="events">
+  <h2>Nudzɔdzɔ siwo server-dɔ ɖa</h2>
+  <p>Kadodo ɖeka si nɔa anyi ɖaa tsɔa nudzɔdzɔ geɖe tso server yi browser dzi. Zi aŋutsrɔea dzi be nàto tɔsisia ƒe nɔnɔmetata si le mia gbɔ la me.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>JavaScript</h3><pre dir="ltr"><code>const stream = new EventSource(&quot;/sky-stream&quot;);
+stream.onmessage = e =&gt; display(e.data);
+// server: text/event-stream
+// data: 21:01 followed by a blank line</code></pre></div>
+    <div class="topic-result"><h3>Nɔnɔmetata</h3><iframe title="Nudzɔdzɔ siwo server-dɔ ɖa · Nɔnɔmetata" src="/w3school/assets/demos/html/browser-apis/events.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<nav class="paging"><a href="/w3school/ee/html/inclusive/"><small>Nusɔsrɔ̃ si do ŋgɔ</small>Mɔnukpɔkpɔ to nuwɔwɔ aduadu me</a><a href="/w3school/ee/html/publishing/"><small>Nusɔsrɔ̃ si kplɔe ɖo</small>Dɔwɔwɔ kple nusiwo ŋu woke ɖo</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

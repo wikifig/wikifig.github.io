@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="tyv" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>Өң болгаш CSS · HTML чуруктарда · WikiFig</title>
+<meta name="description" content="Чүгле стиль атрибуттуг элементи өңүн өскертип турар.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/tyv/html/paint/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/atlas.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/tyv/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/tyv/html/">HTML</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/tyv/html/paint/">Өң болгаш CSS</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="Курстуң планы"><i class="sidebar-icon" aria-hidden="true"></i><span>Курстуң планы</span></summary><nav aria-label="Курстуң планы"><a class="lesson-link" href="/w3school/tyv/html/"><span>Курстуң ниити көрүжү</span></a><section><h3>Тургузуу болгаш сөзүглели</h3><a class="lesson-link" href="/w3school/tyv/html/first-page/"><span class="ordinal">01</span><span>Арын кайыын эгелээрил?</span></a><a class="lesson-link" href="/w3school/tyv/html/dom-tree/"><span class="ordinal">02</span><span>Тегтер канчап ыяш апаарыл?</span></a><a class="lesson-link" href="/w3school/tyv/html/text/"><span class="ordinal">03</span><span>Сөстерге иерархияны бээр</span></a><a class="lesson-link" href="/w3school/tyv/html/lists/"><span class="ordinal">04</span><span>Дужаал кажан чугула?</span></a></section><section><h3>Ссылкалар болгаш данныйлар</h3><a class="lesson-link" href="/w3school/tyv/html/links/"><span class="ordinal">05</span><span>Ссылка бодунуң сорулгазын канчаар тып турарыл?</span></a><a class="lesson-link" href="/w3school/tyv/html/images/"><span class="ordinal">06</span><span>Бир эвес чурук чок болза чүү болурул?</span></a><a class="lesson-link" href="/w3school/tyv/html/tables/"><span class="ordinal">07</span><span>Таблицаны одуруглар болгаш столбецтер аайы-биле номчуур</span></a><a class="lesson-link" href="/w3school/tyv/html/styles/"><span class="ordinal">08</span><span>Кайы элементилер чаңгыс стильди үлежип турарыл?</span></a></section><section><h3>Хереглел болгаш харылзаа</h3><a class="lesson-link" href="/w3school/tyv/html/landmarks/"><span class="ordinal">09</span><span>Арынга картаны бериңер</span></a><a class="lesson-link" href="/w3school/tyv/html/forms/"><span class="ordinal">10</span><span>Демдекти шөлге кожуп алыңар</span></a><a class="lesson-link" href="/w3school/tyv/html/details/"><span class="ordinal">11</span><span>Чажыт хайгааралды ажыдар</span></a><a class="lesson-link" href="/w3school/tyv/html/field-guide/"><span class="ordinal">12</span><span>Бодуңарның арга-дуржулгаңарны тургузуп алыңар</span></a></section><section><h3>Чуруктарлыг эгелер</h3><a class="lesson-link" href="/w3school/tyv/html/markup/"><span class="ordinal">13</span><span>Файлдар, элементилер болгаш шынарлар</span></a><a class="lesson-link" href="/w3school/tyv/html/reading/"><span class="ordinal">14</span><span>Сөзүглел, цитаталар болгаш маадырлар</span></a><a class="lesson-link" href="/w3school/tyv/html/type-and-color/"><span class="ordinal">15</span><span>Номчулга хевири болгаш өңнерни холуур</span></a><a class="lesson-link" href="/w3school/tyv/html/paint/" aria-current="page"><span class="ordinal">16</span><span>Өң болгаш CSS</span></a><div class="topic-links" role="group" aria-label="Бо эгениң темалары"><a class="" href="#inline">Иштики стильдер</a><a class="" href="#color">RGB, HEX болгаш HSL</a><a class="" href="#alpha">Непрозрачность болгаш өңнүг каналдар</a><a class="" href="#sheets">Иштики болгаш даштыкы CSS</a><a class="" href="#classes">Класстар болгаш ID-лер</a><a class="" href="#link-state">Өңнер болгаш байдалдарның холбаалары</a></div><a class="lesson-link" href="/w3school/tyv/html/paths/"><span class="ordinal">17</span><span>Ссылкалар, оруктар болгаш сиңниккен арыннар</span></a><a class="lesson-link" href="/w3school/tyv/html/image-tools/"><span class="ordinal">18</span><span>Чуруктар болгаш харыылыг үндезиннер</span></a><a class="lesson-link" href="/w3school/tyv/html/table-lab/"><span class="ordinal">19</span><span>Столдуң анатомиязы</span></a><a class="lesson-link" href="/w3school/tyv/html/page-layout/"><span class="ordinal">20</span><span>Макет болгаш харыысалгалыг дизайн</span></a><a class="lesson-link" href="/w3school/tyv/html/form-controls/"><span class="ordinal">21</span><span>Форманың башкарылгазын шилип алыры</span></a><a class="lesson-link" href="/w3school/tyv/html/input-reference/"><span class="ordinal">22</span><span>Киирилде хевирлери болгаш киирген чүүлдерниң дугайында медээлер</span></a><a class="lesson-link" href="/w3school/tyv/html/dialogs/"><span class="ordinal">23</span><span>Кнопкалар, диалогтар болгаш фокус</span></a><a class="lesson-link" href="/w3school/tyv/html/vector-media/"><span class="ordinal">24</span><span>Графика, видео болгаш үн</span></a><a class="lesson-link" href="/w3school/tyv/html/inclusive/"><span class="ordinal">25</span><span>Харылзаа дамчыштыр чедип алыры</span></a><a class="lesson-link" href="/w3school/tyv/html/browser-apis/"><span class="ordinal">26</span><span>Чуруктарда браузерниң API-лери</span></a><a class="lesson-link" href="/w3school/tyv/html/publishing/"><span class="ordinal">27</span><span>Күүселде болгаш ажыдыышкын</span></a></section><section><h3>Төлевилелдер болгаш ажыглал</h3><a class="lesson-link" href="/w3school/tyv/html/mini-projects/"><span class="ordinal">28</span><span>Сес көргүзүг төлевилелдери</span></a><a class="lesson-link" href="/w3school/tyv/html/field-reference/"><span class="ordinal">29</span><span>Көрүнчүк HTML ссылказы</span></a><a class="lesson-link" href="/w3school/tyv/html/reference-map/"><span class="ordinal">30</span><span>Айтырыгдан эгелээш, ажыглалче</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>Өң болгаш CSS</h1></header><section class="topic-card" id="inline">
+  <h2>Иштики стильдер</h2>
+  <p>Чүгле стиль атрибуттуг элементи өңүн өскертип турар.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML үндезини</h3><pre dir="ltr"><code>&lt;b&gt;Moon&lt;/b&gt; · &lt;b style=&quot;color:teal&quot;&gt;Moon&lt;/b&gt;</code></pre><div class="topic-editor" hidden data-edit="HTML-ти өскертир" data-run="Түңнелди көргүзер" data-retry="Катап шенеп көрүңер"><textarea aria-label="HTML-ти өскертир" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTML-ти өскертир</button><button type="button" data-reset-topic>Эгидер</button></div></div>
+    <div class="topic-result"><h3>Браузерниң мурнады көрүжү</h3><iframe title="Иштики стильдер · Браузерниң мурнады көрүжү" src="/w3school/assets/demos/html/paint/inline.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="color">
+  <h2>RGB, HEX болгаш HSL</h2>
+  <p>Үш демдеглелдер дөмей-ле өңнүг өңнү тайылбырлап турар. RGB-де сөөлгү ийи канал деңге үлүг-хуузун киирип турар.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML үндезини</h3><pre dir="ltr"><code>&lt;b style=&quot;background:rgb(0,128,128)&quot;&gt;RGB&lt;/b&gt;
+&lt;b style=&quot;background:#008080&quot;&gt;HEX&lt;/b&gt;
+&lt;b style=&quot;background:hsl(180 100% 25%)&quot;&gt;HSL&lt;/b&gt;</code></pre></div>
+    <div class="topic-result"><h3>Диаграмма</h3><iframe title="RGB, HEX болгаш HSL · Диаграмма" src="/w3school/assets/demos/html/paint/color.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="alpha">
+  <h2>Непрозрачность болгаш өңнүг каналдар</h2>
+  <p>Өңнү доктаамал тудар. Альфаны көвүдедири арынның эвээш кезиин көргүзер.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML үндезини</h3><pre dir="ltr"><code>&lt;div style=&quot;background:rgb(0 128 128 / .2)&quot;&gt;20%&lt;/div&gt;
+&lt;div style=&quot;background:rgb(0 128 128 / .5)&quot;&gt;50%&lt;/div&gt;
+&lt;div style=&quot;background:rgb(0 128 128 / 1)&quot;&gt;100%&lt;/div&gt;</code></pre><div class="topic-editor" hidden data-edit="HTML-ти өскертир" data-run="Түңнелди көргүзер" data-retry="Катап шенеп көрүңер"><textarea aria-label="HTML-ти өскертир" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTML-ти өскертир</button><button type="button" data-reset-topic>Эгидер</button></div></div>
+    <div class="topic-result"><h3>Браузерниң мурнады көрүжү</h3><iframe title="Непрозрачность болгаш өңнүг каналдар · Браузерниң мурнады көрүжү" src="/w3school/assets/demos/html/paint/alpha.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="sheets">
+  <h2>Иштики болгаш даштыкы CSS</h2>
+  <p>Стиль элементизи чаңгыс документиде чурттап турар. Холбаалыг стильдер таблицазы хөй арыннарга дөмей хевирни берип болур.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML үндезини</h3><pre dir="ltr"><code>&lt;link rel=&quot;stylesheet&quot; href=&quot;atlas.css&quot;&gt;
+&lt;style&gt;p { color: teal }&lt;/style&gt;</code></pre></div>
+    <div class="topic-result"><h3>Диаграмма</h3><iframe title="Иштики болгаш даштыкы CSS · Диаграмма" src="/w3school/assets/demos/html/paint/sheets.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="classes">
+  <h2>Класстар болгаш ID-лер</h2>
+  <p>Класс элээн каш элементилерни бөлүктеп болур. Идентификатор арынның бир элементизин тодарадыр.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML үндезини</h3><pre dir="ltr"><code>&lt;style&gt;.star{color:teal} #pole{border:2px solid}&lt;/style&gt;
+&lt;b class=&quot;star&quot;&gt;A&lt;/b&gt; &lt;b class=&quot;star&quot; id=&quot;pole&quot;&gt;B&lt;/b&gt;</code></pre><div class="topic-editor" hidden data-edit="HTML-ти өскертир" data-run="Түңнелди көргүзер" data-retry="Катап шенеп көрүңер"><textarea aria-label="HTML-ти өскертир" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTML-ти өскертир</button><button type="button" data-reset-topic>Эгидер</button></div></div>
+    <div class="topic-result"><h3>Браузерниң мурнады көрүжү</h3><iframe title="Класстар болгаш ID-лер · Браузерниң мурнады көрүжү" src="/w3school/assets/demos/html/paint/classes.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="link-state">
+  <h2>Өңнер болгаш байдалдарның холбаалары</h2>
+  <p>Күрүнениң өскерлиишкинин көөр дизе, ссылканың кырынче курсорну салыңар азы Tab-ты ажыглап тургаш, ону фокустадып алыңар.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML үндезини</h3><pre dir="ltr"><code>&lt;style&gt;a{color:teal} a:hover,a:focus{color:tomato}&lt;/style&gt;
+&lt;a href=&quot;#moon&quot;&gt;Moon ↓&lt;/a&gt;&lt;p id=&quot;moon&quot;&gt;☾&lt;/p&gt;</code></pre><div class="topic-editor" hidden data-edit="HTML-ти өскертир" data-run="Түңнелди көргүзер" data-retry="Катап шенеп көрүңер"><textarea aria-label="HTML-ти өскертир" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTML-ти өскертир</button><button type="button" data-reset-topic>Эгидер</button></div></div>
+    <div class="topic-result"><h3>Браузерниң мурнады көрүжү</h3><iframe title="Өңнер болгаш байдалдарның холбаалары · Браузерниң мурнады көрүжү" src="/w3school/assets/demos/html/paint/link-state.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<nav class="paging"><a href="/w3school/tyv/html/type-and-color/"><small>Эрткен кичээл</small>Номчулга хевири болгаш өңнерни холуур</a><a href="/w3school/tyv/html/paths/"><small>Дараазында кичээл</small>Ссылкалар, оруктар болгаш сиңниккен арыннар</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

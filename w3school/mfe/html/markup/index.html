@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="mfe" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>Fisie, eleman ek atribut · HTML dan bann zimaz · WikiFig</title>
+<meta name="description" content="Anrezistre text sinp kouma index.html. Kan ouver fisie-la, li rann so markup.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/mfe/html/markup/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/atlas.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/mfe/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/mfe/html/">HTML</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/mfe/html/markup/">Fisie, eleman ek atribut</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="Plan kour-la"><i class="sidebar-icon" aria-hidden="true"></i><span>Plan kour-la</span></summary><nav aria-label="Plan kour-la"><a class="lesson-link" href="/w3school/mfe/html/"><span>Apersi lor kour-la</span></a><section><h3>Striktir ek text</h3><a class="lesson-link" href="/w3school/mfe/html/first-page/"><span class="ordinal">01</span><span>Kot enn paz koumanse?</span></a><a class="lesson-link" href="/w3school/mfe/html/dom-tree/"><span class="ordinal">02</span><span>Kouma bann tag vinn enn pie?</span></a><a class="lesson-link" href="/w3school/mfe/html/text/"><span class="ordinal">03</span><span>Donn bann mo enn yerarsi</span></a><a class="lesson-link" href="/w3school/mfe/html/lists/"><span class="ordinal">04</span><span>Kan eski lord inportan?</span></a></section><section><h3>Bann lien ek bann done</h3><a class="lesson-link" href="/w3school/mfe/html/links/"><span class="ordinal">05</span><span>Kouma enn lien trouv so sib?</span></a><a class="lesson-link" href="/w3school/mfe/html/images/"><span class="ordinal">06</span><span>Ki arive si enn zimaz manke?</span></a><a class="lesson-link" href="/w3school/mfe/html/tables/"><span class="ordinal">07</span><span>Lir enn tablo par ranze ek kolonn</span></a><a class="lesson-link" href="/w3school/mfe/html/styles/"><span class="ordinal">08</span><span>Ki bann eleman partaz enn stil?</span></a></section><section><h3>Laranzman ek interaksion</h3><a class="lesson-link" href="/w3school/mfe/html/landmarks/"><span class="ordinal">09</span><span>Donn paz-la enn map</span></a><a class="lesson-link" href="/w3school/mfe/html/forms/"><span class="ordinal">10</span><span>Konekte enn etiket a enn domenn</span></a><a class="lesson-link" href="/w3school/mfe/html/details/"><span class="ordinal">11</span><span>Revwal enn observasion kasiet</span></a><a class="lesson-link" href="/w3school/mfe/html/field-guide/"><span class="ordinal">12</span><span>Konstrir ou prop gid teren</span></a></section><section><h3>Bann sapit ki ena bann zimaz</h3><a class="lesson-link" href="/w3school/mfe/html/markup/" aria-current="page"><span class="ordinal">13</span><span>Fisie, eleman ek atribut</span></a><div class="topic-links" role="group" aria-label="Bann size dan sa sapit-la"><a class="" href="#editor">Depi editer ziska navigater</a><a class="" href="#document">Skeleton dokiman-la</a><a class="" href="#element">Tag louvertir, konteni, tag fermtir</a><a class="" href="#attributes">Bann nom ek bann valer</a><a class="" href="#comments">Bann komanter ek text vizib</a><a class="" href="#style-guide">Markup lizib</a></div><a class="lesson-link" href="/w3school/mfe/html/reading/"><span class="ordinal">14</span><span>Text, sitasion ek personaz</span></a><a class="lesson-link" href="/w3school/mfe/html/type-and-color/"><span class="ordinal">15</span><span>Tip lektir ek melanz bann kouler</span></a><a class="lesson-link" href="/w3school/mfe/html/paint/"><span class="ordinal">16</span><span>Kouler ek CSS</span></a><a class="lesson-link" href="/w3school/mfe/html/paths/"><span class="ordinal">17</span><span>Bann lien, bann sime ek bann paz inkorpore</span></a><a class="lesson-link" href="/w3school/mfe/html/image-tools/"><span class="ordinal">18</span><span>Bann zimaz ek bann sours ki reponn</span></a><a class="lesson-link" href="/w3school/mfe/html/table-lab/"><span class="ordinal">19</span><span>Anatomi enn latab</span></a><a class="lesson-link" href="/w3school/mfe/html/page-layout/"><span class="ordinal">20</span><span>Laranzman ek konsepsion responsif</span></a><a class="lesson-link" href="/w3school/mfe/html/form-controls/"><span class="ordinal">21</span><span>Swazir enn kontrol form</span></a><a class="lesson-link" href="/w3school/mfe/html/input-reference/"><span class="ordinal">22</span><span>Bann tip kontribision ek detay soumision</span></a><a class="lesson-link" href="/w3school/mfe/html/dialogs/"><span class="ordinal">23</span><span>Bouton, dialog ek konsantrasion</span></a><a class="lesson-link" href="/w3school/mfe/html/vector-media/"><span class="ordinal">24</span><span>Grafik, video ek son</span></a><a class="lesson-link" href="/w3school/mfe/html/inclusive/"><span class="ordinal">25</span><span>Aksesibilite par interaksion</span></a><a class="lesson-link" href="/w3school/mfe/html/browser-apis/"><span class="ordinal">26</span><span>Bann API navigater dan bann zimaz</span></a><a class="lesson-link" href="/w3school/mfe/html/publishing/"><span class="ordinal">27</span><span>Performans ek dekouvert</span></a></section><section><h3>Bann proze ek referans</h3><a class="lesson-link" href="/w3school/mfe/html/mini-projects/"><span class="ordinal">28</span><span>Wit proze viziel</span></a><a class="lesson-link" href="/w3school/mfe/html/field-reference/"><span class="ordinal">29</span><span>Referans HTML viziel</span></a><a class="lesson-link" href="/w3school/mfe/html/reference-map/"><span class="ordinal">30</span><span>Depi kestion ziska referans</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>Fisie, eleman ek atribut</h1></header><section class="topic-card" id="editor">
+  <h2>Depi editer ziska navigater</h2>
+  <p>Anrezistre text sinp kouma index.html. Kan ouver fisie-la, li rann so markup.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Sours HTML</h3><pre dir="ltr"><code>&lt;h1&gt;Atlas&lt;/h1&gt;</code></pre></div>
+    <div class="topic-result"><h3>Diagram</h3><iframe title="Depi editer ziska navigater · Diagram" src="/w3school/assets/demos/html/markup/editor.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="document">
+  <h2>Skeleton dokiman-la</h2>
+  <p>Doctype-la swazir mod standar. Latet-la dekrir dokiman-la ek lekor-la gard konteni vizib.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Sours HTML</h3><pre dir="ltr"><code>&lt;!doctype html&gt;
+&lt;html lang=&quot;en&quot;&gt;
+&lt;head&gt;&lt;title&gt;Atlas&lt;/title&gt;&lt;/head&gt;
+&lt;body&gt;&lt;h1&gt;Orbit&lt;/h1&gt;&lt;/body&gt;
+&lt;/html&gt;</code></pre></div>
+    <div class="topic-result"><h3>Diagram</h3><iframe title="Skeleton dokiman-la · Diagram" src="/w3school/assets/demos/html/markup/document.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="element">
+  <h2>Tag louvertir, konteni, tag fermtir</h2>
+  <p>Bann tag louvertir ek fermtir anserkle enn eleman. Enn line break se enn eleman vid e li pena okenn tag fermetir.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Sours HTML</h3><pre dir="ltr"><code>&lt;p&gt;East&lt;br&gt;West&lt;/p&gt;</code></pre><div class="topic-editor" hidden data-edit="Modifie HTML" data-run="Montre rezilta" data-retry="Sey ankor"><textarea aria-label="Modifie HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Modifie HTML</button><button type="button" data-reset-topic>Reset</button></div></div>
+    <div class="topic-result"><h3>Apersi lor navigater</h3><iframe title="Tag louvertir, konteni, tag fermtir · Apersi lor navigater" src="/w3school/assets/demos/html/markup/element.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="attributes">
+  <h2>Bann nom ek bann valer</h2>
+  <p>Sanz valer max sanz lanpler. Toulede bar ena mem valer.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Sours HTML</h3><pre dir="ltr"><code>3 / 4 &lt;progress value=&quot;3&quot; max=&quot;4&quot;&gt;&lt;/progress&gt;&lt;br&gt;
+3 / 8 &lt;progress value=&quot;3&quot; max=&quot;8&quot;&gt;&lt;/progress&gt;</code></pre><div class="topic-editor" hidden data-edit="Modifie HTML" data-run="Montre rezilta" data-retry="Sey ankor"><textarea aria-label="Modifie HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Modifie HTML</button><button type="button" data-reset-topic>Reset</button></div></div>
+    <div class="topic-result"><h3>Apersi lor navigater</h3><iframe title="Bann nom ek bann valer · Apersi lor navigater" src="/w3school/assets/demos/html/markup/attributes.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="comments">
+  <h2>Bann komanter ek text vizib</h2>
+  <p>Navigater-la gard enn komanter dan dokiman-la me li penn zis de mo vizib.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Sours HTML</h3><pre dir="ltr"><code>&lt;p&gt;North &lt;!-- working note --&gt; Star&lt;/p&gt;</code></pre><div class="topic-editor" hidden data-edit="Modifie HTML" data-run="Montre rezilta" data-retry="Sey ankor"><textarea aria-label="Modifie HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Modifie HTML</button><button type="button" data-reset-topic>Reset</button></div></div>
+    <div class="topic-result"><h3>Apersi lor navigater</h3><iframe title="Bann komanter ek text vizib · Apersi lor navigater" src="/w3school/assets/demos/html/markup/comments.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="style-guide">
+  <h2>Markup lizib</h2>
+  <p>Indent sak zanfan andan so paran ek sit bann valer atribut. Indantasion-la fer li fasil pou trouv sa de nivo-la.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Sours HTML</h3><pre dir="ltr"><code>&lt;article lang=&quot;en&quot;&gt;
+  &lt;h2&gt;Moon&lt;/h2&gt;
+  &lt;p&gt;Orbit 01&lt;/p&gt;
+&lt;/article&gt;</code></pre><div class="topic-editor" hidden data-edit="Modifie HTML" data-run="Montre rezilta" data-retry="Sey ankor"><textarea aria-label="Modifie HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Modifie HTML</button><button type="button" data-reset-topic>Reset</button></div></div>
+    <div class="topic-result"><h3>Apersi lor navigater</h3><iframe title="Markup lizib · Apersi lor navigater" src="/w3school/assets/demos/html/markup/style-guide.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<nav class="paging"><a href="/w3school/mfe/html/field-guide/"><small>Leson avan</small>Konstrir ou prop gid teren</a><a href="/w3school/mfe/html/reading/"><small>Prosin leson</small>Text, sitasion ek personaz</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

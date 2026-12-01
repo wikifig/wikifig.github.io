@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="ta" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>படங்களில் உலாவி APIகள் · படங்களில் HTML · WikiFig</title>
+<meta name="description" content="பொத்தானை கிளிக் செய்யவும். கையாளுபவர் ஒரு வெளியீட்டு முனையை மாற்றுகிறார்; மீதமுள்ள பக்கம் அப்படியே இருக்கும்.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/ta/html/browser-apis/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/atlas.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/ta/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/ta/html/">HTML</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/ta/html/browser-apis/">படங்களில் உலாவி APIகள்</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="பாட அவுட்லைன்"><i class="sidebar-icon" aria-hidden="true"></i><span>பாட அவுட்லைன்</span></summary><nav aria-label="பாட அவுட்லைன்"><a class="lesson-link" href="/w3school/ta/html/"><span>பாடத்தின் கண்ணோட்டம்</span></a><section><h3>அமைப்பு மற்றும் உரை</h3><a class="lesson-link" href="/w3school/ta/html/first-page/"><span class="ordinal">01</span><span>ஒரு பக்கம் எங்கிருந்து தொடங்குகிறது?</span></a><a class="lesson-link" href="/w3school/ta/html/dom-tree/"><span class="ordinal">02</span><span>குறிச்சொற்கள் எப்படி மரமாக மாறும்?</span></a><a class="lesson-link" href="/w3school/ta/html/text/"><span class="ordinal">03</span><span>வார்த்தைகளுக்கு ஒரு படிநிலையை கொடுங்கள்</span></a><a class="lesson-link" href="/w3school/ta/html/lists/"><span class="ordinal">04</span><span>ஆர்டர் எப்போது முக்கியம்?</span></a></section><section><h3>இணைப்புகள் மற்றும் தரவு</h3><a class="lesson-link" href="/w3school/ta/html/links/"><span class="ordinal">05</span><span>ஒரு இணைப்பு அதன் இலக்கை எவ்வாறு கண்டறிகிறது?</span></a><a class="lesson-link" href="/w3school/ta/html/images/"><span class="ordinal">06</span><span>ஒரு படம் விடுபட்டால் என்ன ஆகும்?</span></a><a class="lesson-link" href="/w3school/ta/html/tables/"><span class="ordinal">07</span><span>வரிசை மற்றும் நெடுவரிசை வாரியாக அட்டவணையைப் படிக்கவும்</span></a><a class="lesson-link" href="/w3school/ta/html/styles/"><span class="ordinal">08</span><span>எந்த கூறுகள் ஒரு பாணியைப் பகிர்ந்து கொள்கின்றன?</span></a></section><section><h3>தளவமைப்பு மற்றும் தொடர்பு</h3><a class="lesson-link" href="/w3school/ta/html/landmarks/"><span class="ordinal">09</span><span>பக்கத்திற்கு ஒரு வரைபடத்தைக் கொடுங்கள்</span></a><a class="lesson-link" href="/w3school/ta/html/forms/"><span class="ordinal">10</span><span>ஒரு புலத்துடன் லேபிளை இணைக்கவும்</span></a><a class="lesson-link" href="/w3school/ta/html/details/"><span class="ordinal">11</span><span>மறைக்கப்பட்ட கவனிப்பை வெளிப்படுத்துங்கள்</span></a><a class="lesson-link" href="/w3school/ta/html/field-guide/"><span class="ordinal">12</span><span>உங்கள் சொந்த கள வழிகாட்டியை உருவாக்குங்கள்</span></a></section><section><h3>விளக்கப்பட்ட அத்தியாயங்கள்</h3><a class="lesson-link" href="/w3school/ta/html/markup/"><span class="ordinal">13</span><span>கோப்புகள், கூறுகள் மற்றும் பண்புக்கூறுகள்</span></a><a class="lesson-link" href="/w3school/ta/html/reading/"><span class="ordinal">14</span><span>உரை, மேற்கோள்கள் மற்றும் எழுத்துக்கள்</span></a><a class="lesson-link" href="/w3school/ta/html/type-and-color/"><span class="ordinal">15</span><span>வாசிப்பு வகை மற்றும் வண்ணங்களை கலத்தல்</span></a><a class="lesson-link" href="/w3school/ta/html/paint/"><span class="ordinal">16</span><span>நிறம் மற்றும் CSS</span></a><a class="lesson-link" href="/w3school/ta/html/paths/"><span class="ordinal">17</span><span>இணைப்புகள், பாதைகள் மற்றும் உட்பொதிக்கப்பட்ட பக்கங்கள்</span></a><a class="lesson-link" href="/w3school/ta/html/image-tools/"><span class="ordinal">18</span><span>படங்கள் மற்றும் பதிலளிக்கக்கூடிய ஆதாரங்கள்</span></a><a class="lesson-link" href="/w3school/ta/html/table-lab/"><span class="ordinal">19</span><span>ஒரு அட்டவணையின் உடற்கூறியல்</span></a><a class="lesson-link" href="/w3school/ta/html/page-layout/"><span class="ordinal">20</span><span>தளவமைப்பு மற்றும் பதிலளிக்கக்கூடிய வடிவமைப்பு</span></a><a class="lesson-link" href="/w3school/ta/html/form-controls/"><span class="ordinal">21</span><span>படிவக் கட்டுப்பாட்டைத் தேர்ந்தெடுப்பது</span></a><a class="lesson-link" href="/w3school/ta/html/input-reference/"><span class="ordinal">22</span><span>உள்ளீட்டு வகைகள் மற்றும் சமர்ப்பிப்பு விவரங்கள்</span></a><a class="lesson-link" href="/w3school/ta/html/dialogs/"><span class="ordinal">23</span><span>பொத்தான்கள், உரையாடல்கள் மற்றும் கவனம்</span></a><a class="lesson-link" href="/w3school/ta/html/vector-media/"><span class="ordinal">24</span><span>கிராபிக்ஸ், வீடியோ மற்றும் ஒலி</span></a><a class="lesson-link" href="/w3school/ta/html/inclusive/"><span class="ordinal">25</span><span>தொடர்பு மூலம் அணுகல்</span></a><a class="lesson-link" href="/w3school/ta/html/browser-apis/" aria-current="page"><span class="ordinal">26</span><span>படங்களில் உலாவி APIகள்</span></a><div class="topic-links" role="group" aria-label="இந்த அத்தியாயத்தில் உள்ள தலைப்புகள்"><a class="" href="#javascript">மார்க்அப், நிகழ்வு, புதுப்பிப்பு</a><a class="" href="#geolocation">புவி இருப்பிடம் மற்றும் அனுமதி</a><a class="" href="#drag">இழுத்து விடுங்கள்</a><a class="" href="#popover">பாப்ஓவரைத் திறந்து நிராகரித்தல்</a><a class="" href="#storage">உள்ளூர் மற்றும் அமர்வு சேமிப்பு</a><a class="" href="#worker">முக்கிய இழையிலிருந்து வேலையை நகர்த்துதல்</a><a class="" href="#events">சர்வர் அனுப்பிய நிகழ்வுகள்</a></div><a class="lesson-link" href="/w3school/ta/html/publishing/"><span class="ordinal">27</span><span>செயல்திறன் மற்றும் கண்டுபிடிப்பு</span></a></section><section><h3>திட்டங்கள் மற்றும் குறிப்பு</h3><a class="lesson-link" href="/w3school/ta/html/mini-projects/"><span class="ordinal">28</span><span>எட்டு காட்சி திட்டங்கள்</span></a><a class="lesson-link" href="/w3school/ta/html/field-reference/"><span class="ordinal">29</span><span>காட்சி HTML குறிப்பு</span></a><a class="lesson-link" href="/w3school/ta/html/reference-map/"><span class="ordinal">30</span><span>கேள்வி முதல் குறிப்பு வரை</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>படங்களில் உலாவி APIகள்</h1></header><section class="topic-card" id="javascript">
+  <h2>மார்க்அப், நிகழ்வு, புதுப்பிப்பு</h2>
+  <p>பொத்தானை கிளிக் செய்யவும். கையாளுபவர் ஒரு வெளியீட்டு முனையை மாற்றுகிறார்; மீதமுள்ள பக்கம் அப்படியே இருக்கும்.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML மூல</h3><pre dir="ltr"><code>&lt;button id=&quot;add&quot;&gt;+1&lt;/button&gt; &lt;output id=&quot;n&quot;&gt;0&lt;/output&gt;
+&lt;script&gt;add.onclick = () =&gt; { n.value = Number(n.value) + 1 };&lt;/script&gt;</code></pre><div class="topic-editor" hidden data-edit="HTML ஐ திருத்து" data-run="முடிவைக் காட்டு" data-retry="மீண்டும் முயற்சிக்கவும்"><textarea aria-label="HTML ஐ திருத்து" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTML ஐ திருத்து</button><button type="button" data-reset-topic>மீட்டமை</button></div></div>
+    <div class="topic-result"><h3>உலாவி முன்னோட்டம்</h3><iframe title="மார்க்அப், நிகழ்வு, புதுப்பிப்பு · உலாவி முன்னோட்டம்" src="/w3school/assets/demos/html/browser-apis/javascript.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="geolocation">
+  <h2>புவி இருப்பிடம் மற்றும் அனுமதி</h2>
+  <p>ஆயங்களைத் திரும்பப் பெறுவதற்கு முன் உலாவி அனுமதி கேட்கிறது. இந்த மாதிரி ஒருங்கிணைப்புகள் வெற்றிகரமான பதிலை விளக்குகின்றன.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>JavaScript</h3><pre dir="ltr"><code>navigator.geolocation.getCurrentPosition(
+  p =&gt; draw(p.coords.latitude, p.coords.longitude),
+  e =&gt; showError(e.code)
+);</code></pre></div>
+    <div class="topic-result"><h3>வரைபடம்</h3><iframe title="புவி இருப்பிடம் மற்றும் அனுமதி · வரைபடம்" src="/w3school/assets/demos/html/browser-apis/geolocation.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="drag">
+  <h2>இழுத்து விடுங்கள்</h2>
+  <p>இலக்கை நோக்கி நட்சத்திரத்தை இழுக்கவும் அல்லது கிளிக் செய்வதன் மூலம் அதைத் தேர்ந்தெடுக்கவும். டிராப் டார்கெட் டிராகோவரை ரத்து செய்கிறது, அதனால் அது டிராப்பை ஏற்கும்.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML மூல</h3><pre dir="ltr"><code>&lt;button draggable=&quot;true&quot; id=&quot;star&quot;&gt;★&lt;/button&gt;
+&lt;button id=&quot;zone&quot;&gt;▢&lt;/button&gt;
+&lt;script&gt;
+star.ondragstart = e =&gt; e.dataTransfer.setData(&quot;text/plain&quot;,&quot;★&quot;);
+zone.ondragover = e =&gt; e.preventDefault();
+zone.ondrop = e =&gt; { e.preventDefault(); zone.textContent=e.dataTransfer.getData(&quot;text/plain&quot;); };
+star.onclick = () =&gt; zone.focus(); zone.onclick = () =&gt; zone.textContent=&quot;★&quot;;
+&lt;/script&gt;</code></pre><div class="topic-editor" hidden data-edit="HTML ஐ திருத்து" data-run="முடிவைக் காட்டு" data-retry="மீண்டும் முயற்சிக்கவும்"><textarea aria-label="HTML ஐ திருத்து" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTML ஐ திருத்து</button><button type="button" data-reset-topic>மீட்டமை</button></div></div>
+    <div class="topic-result"><h3>உலாவி முன்னோட்டம்</h3><iframe title="இழுத்து விடுங்கள் · உலாவி முன்னோட்டம்" src="/w3school/assets/demos/html/browser-apis/drag.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="popover">
+  <h2>பாப்ஓவரைத் திறந்து நிராகரித்தல்</h2>
+  <p>குறிப்பைத் திறந்து, எஸ்கேப்பை அழுத்தவும் அல்லது வெளியே கிளிக் செய்யவும். தனிப்பயன் நிகழ்வு ஹேண்ட்லர் இல்லாமலேயே பாப்ஓவரை நிராகரிக்க முடியும்.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML மூல</h3><pre dir="ltr"><code>&lt;button popovertarget=&quot;note&quot;&gt;☾ ?&lt;/button&gt;
+&lt;div popover id=&quot;note&quot;&gt;☾　21:00 UTC&lt;/div&gt;</code></pre><div class="topic-editor" hidden data-edit="HTML ஐ திருத்து" data-run="முடிவைக் காட்டு" data-retry="மீண்டும் முயற்சிக்கவும்"><textarea aria-label="HTML ஐ திருத்து" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTML ஐ திருத்து</button><button type="button" data-reset-topic>மீட்டமை</button></div></div>
+    <div class="topic-result"><h3>உலாவி முன்னோட்டம்</h3><iframe title="பாப்ஓவரைத் திறந்து நிராகரித்தல் · உலாவி முன்னோட்டம்" src="/w3school/assets/demos/html/browser-apis/popover.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="storage">
+  <h2>உள்ளூர் மற்றும் அமர்வு சேமிப்பு</h2>
+  <p>இரண்டு சரங்களையும் விசை மூலம் சேமிக்கவும். உள்ளூர் சேமிப்பகம் தாவலை விட அதிகமாக இருக்கும்; அமர்வு சேமிப்பு அந்த தாவல் அமர்வுக்கு சொந்தமானது. பெட்டிகள் சேமிக்கப்பட்ட விசையையும் அதன் திரும்பிய மதிப்பையும் காட்டுகின்றன.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>JavaScript</h3><pre dir="ltr"><code>localStorage.setItem(&quot;sky&quot;,&quot;Moon&quot;);
+localStorage.getItem(&quot;sky&quot;); // &quot;Moon&quot;
+sessionStorage.setItem(&quot;step&quot;,&quot;2&quot;);</code></pre></div>
+    <div class="topic-result"><h3>வரைபடம்</h3><iframe title="உள்ளூர் மற்றும் அமர்வு சேமிப்பு · வரைபடம்" src="/w3school/assets/demos/html/browser-apis/storage.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="worker">
+  <h2>முக்கிய இழையிலிருந்து வேலையை நகர்த்துதல்</h2>
+  <p>ஒரு தொழிலாளிக்கு எண்ணை அனுப்பி அதன் முடிவை செய்தியாகப் பெறவும். பணியாளர் நேரடியாக ஆவணத்தை புதுப்பிக்க முடியாது.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>JavaScript</h3><pre dir="ltr"><code>// main.js
+const w = new Worker(&quot;double.js&quot;);
+w.onmessage = e =&gt; display(e.data);
+w.postMessage(21);
+// double.js
+onmessage = e =&gt; postMessage(e.data * 2);</code></pre></div>
+    <div class="topic-result"><h3>வரைபடம்</h3><iframe title="முக்கிய இழையிலிருந்து வேலையை நகர்த்துதல் · வரைபடம்" src="/w3school/assets/demos/html/browser-apis/worker.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="events">
+  <h2>சர்வர் அனுப்பிய நிகழ்வுகள்</h2>
+  <p>ஒரு நிலையான இணைப்பு சேவையகத்திலிருந்து உலாவிக்கு பல நிகழ்வுகளைக் கொண்டு செல்கிறது. ஸ்ட்ரீமின் உள்ளூர் விளக்கத்தைப் பார்க்க அம்புக்குறியைக் கிளிக் செய்யவும்.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>JavaScript</h3><pre dir="ltr"><code>const stream = new EventSource(&quot;/sky-stream&quot;);
+stream.onmessage = e =&gt; display(e.data);
+// server: text/event-stream
+// data: 21:01 followed by a blank line</code></pre></div>
+    <div class="topic-result"><h3>வரைபடம்</h3><iframe title="சர்வர் அனுப்பிய நிகழ்வுகள் · வரைபடம்" src="/w3school/assets/demos/html/browser-apis/events.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<nav class="paging"><a href="/w3school/ta/html/inclusive/"><small>முந்தைய பாடம்</small>தொடர்பு மூலம் அணுகல்</a><a href="/w3school/ta/html/publishing/"><small>அடுத்த பாடம்</small>செயல்திறன் மற்றும் கண்டுபிடிப்பு</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>משאלה להתייחסות · HTML בתמונות · WikiFig</title>
+<meta name="description" content="מצא את האלמנט לפי מטרה ובדוק אילו תכונות הוא מקבל. עבור תמונה, הבדיל בין המשאב שלה לבין התיאור שלה.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/he/html/reference-map/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/atlas.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/he/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/he/html/">HTML</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/he/html/reference-map/">משאלה להתייחסות</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="מתווה הקורס"><i class="sidebar-icon" aria-hidden="true"></i><span>מתווה הקורס</span></summary><nav aria-label="מתווה הקורס"><a class="lesson-link" href="/w3school/he/html/"><span>סקירת הקורס</span></a><section><h3>מבנה וטקסט</h3><a class="lesson-link" href="/w3school/he/html/first-page/"><span class="ordinal">01</span><span>איפה מתחיל דף?</span></a><a class="lesson-link" href="/w3school/he/html/dom-tree/"><span class="ordinal">02</span><span>איך תגים הופכים לעץ?</span></a><a class="lesson-link" href="/w3school/he/html/text/"><span class="ordinal">03</span><span>תן למילים היררכיה</span></a><a class="lesson-link" href="/w3school/he/html/lists/"><span class="ordinal">04</span><span>מתי הסדר משנה?</span></a></section><section><h3>קישורים ונתונים</h3><a class="lesson-link" href="/w3school/he/html/links/"><span class="ordinal">05</span><span>איך קישור מוצא את היעד שלו?</span></a><a class="lesson-link" href="/w3school/he/html/images/"><span class="ordinal">06</span><span>מה קורה אם חסרה תמונה?</span></a><a class="lesson-link" href="/w3school/he/html/tables/"><span class="ordinal">07</span><span>קרא טבלה לפי שורה ועמודה</span></a><a class="lesson-link" href="/w3school/he/html/styles/"><span class="ordinal">08</span><span>אילו אלמנטים חולקים סגנון?</span></a></section><section><h3>פריסה ואינטראקציה</h3><a class="lesson-link" href="/w3school/he/html/landmarks/"><span class="ordinal">09</span><span>תן לדף מפה</span></a><a class="lesson-link" href="/w3school/he/html/forms/"><span class="ordinal">10</span><span>חבר תווית לשדה</span></a><a class="lesson-link" href="/w3school/he/html/details/"><span class="ordinal">11</span><span>חשוף תצפית נסתרת</span></a><a class="lesson-link" href="/w3school/he/html/field-guide/"><span class="ordinal">12</span><span>בנה מדריך שטח משלך</span></a></section><section><h3>פרקים מאוירים</h3><a class="lesson-link" href="/w3school/he/html/markup/"><span class="ordinal">13</span><span>קבצים, אלמנטים ותכונות</span></a><a class="lesson-link" href="/w3school/he/html/reading/"><span class="ordinal">14</span><span>טקסט, ציטוטים ודמויות</span></a><a class="lesson-link" href="/w3school/he/html/type-and-color/"><span class="ordinal">15</span><span>סוג קריאה וערבוב צבעים</span></a><a class="lesson-link" href="/w3school/he/html/paint/"><span class="ordinal">16</span><span>צבע ו-CSS</span></a><a class="lesson-link" href="/w3school/he/html/paths/"><span class="ordinal">17</span><span>קישורים, נתיבים ודפים משובצים</span></a><a class="lesson-link" href="/w3school/he/html/image-tools/"><span class="ordinal">18</span><span>תמונות ומקורות רספונסיביים</span></a><a class="lesson-link" href="/w3school/he/html/table-lab/"><span class="ordinal">19</span><span>אנטומיה של שולחן</span></a><a class="lesson-link" href="/w3school/he/html/page-layout/"><span class="ordinal">20</span><span>פריסה ועיצוב רספונסיבי</span></a><a class="lesson-link" href="/w3school/he/html/form-controls/"><span class="ordinal">21</span><span>בחירת פקד טופס</span></a><a class="lesson-link" href="/w3school/he/html/input-reference/"><span class="ordinal">22</span><span>סוגי קלט ופרטי הגשה</span></a><a class="lesson-link" href="/w3school/he/html/dialogs/"><span class="ordinal">23</span><span>כפתורים, דיאלוגים ומיקוד</span></a><a class="lesson-link" href="/w3school/he/html/vector-media/"><span class="ordinal">24</span><span>גרפיקה, וידאו וסאונד</span></a><a class="lesson-link" href="/w3school/he/html/inclusive/"><span class="ordinal">25</span><span>נגישות על ידי אינטראקציה</span></a><a class="lesson-link" href="/w3school/he/html/browser-apis/"><span class="ordinal">26</span><span>ממשקי API של דפדפן בתמונות</span></a><a class="lesson-link" href="/w3school/he/html/publishing/"><span class="ordinal">27</span><span>ביצועים וגילוי</span></a></section><section><h3>פרויקטים והתייחסות</h3><a class="lesson-link" href="/w3school/he/html/mini-projects/"><span class="ordinal">28</span><span>שמונה פרויקטים ויזואליים</span></a><a class="lesson-link" href="/w3school/he/html/field-reference/"><span class="ordinal">29</span><span>הפניה ל-HTML ויזואלית</span></a><a class="lesson-link" href="/w3school/he/html/reference-map/" aria-current="page"><span class="ordinal">30</span><span>משאלה להתייחסות</span></a><div class="topic-links" role="group" aria-label="נושאים בפרק זה"><a class="" href="#tag-lookup">חיפוש אלמנטים ותכונות</a><a class="" href="#graphics-lookup">קואורדינטות קנבס</a><a class="" href="#media-lookup">ציר זמן תקשורתי</a><a class="" href="#methods">קבל ופרסם בטופס</a><a class="" href="#codes">קודי שפה ומדינה</a></div></section></nav></details><main class="course-content"><header class="lesson-head"><h1>משאלה להתייחסות</h1></header><section class="topic-card" id="tag-lookup">
+  <h2>חיפוש אלמנטים ותכונות</h2>
+  <p>מצא את האלמנט לפי מטרה ובדוק אילו תכונות הוא מקבל. עבור תמונה, הבדיל בין המשאב שלה לבין התיאור שלה.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>מקור HTML</h3><pre dir="ltr"><code>&lt;img src=&quot;/pages/home/blue-marble.webp&quot; alt=&quot;Earth&quot; width=&quot;120&quot;&gt;</code></pre></div>
+    <div class="topic-result"><h3>תרשים</h3><iframe title="חיפוש אלמנטים ותכונות · תרשים" src="/w3school/assets/demos/html/reference-map/tag-lookup.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+<a class="topic-reference" href="https://www.w3schools.com/tags/ref_attributes.asp">W3Schools · חיפוש אלמנטים ותכונות</a></section>
+<section class="topic-card" id="graphics-lookup">
+  <h2>קואורדינטות קנבס</h2>
+  <p>הזז את הנקודה ימינה על ידי הגדלת x ולמטה על ידי הגדלת y. המקור נמצא בצד שמאל למעלה.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>מקור HTML</h3><pre dir="ltr"><code>&lt;canvas id=&quot;plot&quot; width=&quot;150&quot; height=&quot;75&quot;&gt;&lt;/canvas&gt;&lt;script&gt;const c=plot.getContext(&quot;2d&quot;);c.strokeRect(1,1,148,73);c.fillStyle=&quot;teal&quot;;c.fillRect(70,35,6,6);c.fillText(&quot;(70,35)&quot;,82,42)&lt;/script&gt;</code></pre><div class="topic-editor" hidden data-edit="ערוך HTML" data-run="הצג תוצאה" data-retry="נסה שוב"><textarea aria-label="ערוך HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>ערוך HTML</button><button type="button" data-reset-topic>אפס</button></div></div>
+    <div class="topic-result"><h3>תצוגה מקדימה של הדפדפן</h3><iframe title="קואורדינטות קנבס · תצוגה מקדימה של הדפדפן" src="/w3school/assets/demos/html/reference-map/graphics-lookup.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+<a class="topic-reference" href="https://www.w3schools.com/tags/ref_canvas.asp">W3Schools · קואורדינטות קנבס</a></section>
+<section class="topic-card" id="media-lookup">
+  <h2>ציר זמן תקשורתי</h2>
+  <p>הפעל את האודיו וצפה בהתקדמות השעה הנוכחית בשניות. משך נותן את האורך הכולל לאחר טעינת המטא נתונים.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>מקור HTML</h3><pre dir="ltr"><code>&lt;audio id=&quot;sound&quot; controls src=&quot;/w3school/assets/media/orbit.wav&quot;&gt;&lt;/audio&gt;
+&lt;output id=&quot;sec&quot;&gt;0 s&lt;/output&gt;&lt;script&gt;sound.ontimeupdate=()=&gt;sec.value=sound.currentTime.toFixed(1)+&quot; s&quot;&lt;/script&gt;</code></pre><div class="topic-editor" hidden data-edit="ערוך HTML" data-run="הצג תוצאה" data-retry="נסה שוב"><textarea aria-label="ערוך HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>ערוך HTML</button><button type="button" data-reset-topic>אפס</button></div></div>
+    <div class="topic-result"><h3>תצוגה מקדימה של הדפדפן</h3><iframe title="ציר זמן תקשורתי · תצוגה מקדימה של הדפדפן" src="/w3school/assets/demos/html/reference-map/media-lookup.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+<a class="topic-reference" href="https://www.w3schools.com/tags/ref_av_dom.asp">W3Schools · ציר זמן תקשורתי</a></section>
+<section class="topic-card" id="methods">
+  <h2>קבל ופרסם בטופס</h2>
+  <p>טופס GET שם את השדות שלו במחרוזת השאילתה. טופס POST שולח את השדות שלו בגוף הבקשה.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>מקור HTML</h3><pre dir="ltr"><code>&lt;form method=&quot;get&quot; action=&quot;/sky&quot;&gt;&lt;input name=&quot;q&quot; value=&quot;Io&quot;&gt;&lt;/form&gt;</code></pre></div>
+    <div class="topic-result"><h3>תרשים</h3><iframe title="קבל ופרסם בטופס · תרשים" src="/w3school/assets/demos/html/reference-map/methods.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+<a class="topic-reference" href="https://www.w3schools.com/tags/ref_httpmethods.asp">W3Schools · קבל ופרסם בטופס</a></section>
+<section class="topic-card" id="codes">
+  <h2>קודי שפה ומדינה</h2>
+  <p>לאותה שפה יכולות להיות גרסאות אזוריות. ניתן לשייך את אותו אזור למספר שפות.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>מקור HTML</h3><pre dir="ltr"><code>&lt;span lang=&quot;fr-CA&quot;&gt;Lune&lt;/span&gt; · &lt;span lang=&quot;en-CA&quot;&gt;Moon&lt;/span&gt;</code></pre></div>
+    <div class="topic-result"><h3>תרשים</h3><iframe title="קודי שפה ומדינה · תרשים" src="/w3school/assets/demos/html/reference-map/codes.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+<a class="topic-reference" href="https://www.w3schools.com/tags/ref_country_codes.asp">W3Schools · קודי שפה ומדינה</a></section>
+<nav class="paging"><a href="/w3school/he/html/field-reference/"><small>שיעור קודם</small>הפניה ל-HTML ויזואלית</a><a class="" href="/w3school/he/html/">סקירת הקורס</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

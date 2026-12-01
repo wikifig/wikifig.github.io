@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="fur" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>Lis API dal navigadôr in imagjins · HTML in imagjins · WikiFig</title>
+<meta name="description" content="Clicâ sul botôn. Il gjestôr al cambie un grop di jesside; il rest de pagjine al reste al so puest.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/fur/html/browser-apis/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/atlas.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/fur/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/fur/html/">HTML</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/fur/html/browser-apis/">Lis API dal navigadôr in imagjins</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="Scheme dal cors"><i class="sidebar-icon" aria-hidden="true"></i><span>Scheme dal cors</span></summary><nav aria-label="Scheme dal cors"><a class="lesson-link" href="/w3school/fur/html/"><span>Panoramiche dal cors</span></a><section><h3>Struture e test</h3><a class="lesson-link" href="/w3school/fur/html/first-page/"><span class="ordinal">01</span><span>Di dulà che e scomence une pagjine?</span></a><a class="lesson-link" href="/w3school/fur/html/dom-tree/"><span class="ordinal">02</span><span>Cuant che lis etichetis a deventin un arbul?</span></a><a class="lesson-link" href="/w3school/fur/html/text/"><span class="ordinal">03</span><span>Dî aes peraulis une jerarchie</span></a><a class="lesson-link" href="/w3school/fur/html/lists/"><span class="ordinal">04</span><span>Cuant che al conte l’ordin?</span></a></section><section><h3>Colegaments e dâts</h3><a class="lesson-link" href="/w3school/fur/html/links/"><span class="ordinal">05</span><span>Cussì un leam al cjate il so bersai?</span></a><a class="lesson-link" href="/w3school/fur/html/images/"><span class="ordinal">06</span><span>Cje al sucêt se e mancje une imagjin?</span></a><a class="lesson-link" href="/w3school/fur/html/tables/"><span class="ordinal">07</span><span>Ledi une tabele par rie e colone</span></a><a class="lesson-link" href="/w3school/fur/html/styles/"><span class="ordinal">08</span><span>Cuai elements a condividin un stîl?</span></a></section><section><h3>Layout e interazion</h3><a class="lesson-link" href="/w3school/fur/html/landmarks/"><span class="ordinal">09</span><span>Dî une mape ae pagjine</span></a><a class="lesson-link" href="/w3school/fur/html/forms/"><span class="ordinal">10</span><span>Conetî une etichete a un cjamp</span></a><a class="lesson-link" href="/w3school/fur/html/details/"><span class="ordinal">11</span><span>Rivelâ une osservazion scuindûde</span></a><a class="lesson-link" href="/w3school/fur/html/field-guide/"><span class="ordinal">12</span><span>Costruî la tô proprie guide sul cjamp</span></a></section><section><h3>Cjapitui ilustrâts</h3><a class="lesson-link" href="/w3school/fur/html/markup/"><span class="ordinal">13</span><span>File, elements e caratars</span></a><a class="lesson-link" href="/w3school/fur/html/reading/"><span class="ordinal">14</span><span>Test, citazions e caratars</span></a><a class="lesson-link" href="/w3school/fur/html/type-and-color/"><span class="ordinal">15</span><span>Tip di leture e messedâ i colôrs</span></a><a class="lesson-link" href="/w3school/fur/html/paint/"><span class="ordinal">16</span><span>Colôr e CSS</span></a><a class="lesson-link" href="/w3school/fur/html/paths/"><span class="ordinal">17</span><span>Colegaments, percors e pagjinis incorporadis</span></a><a class="lesson-link" href="/w3school/fur/html/image-tools/"><span class="ordinal">18</span><span>Imagjins e fonts che a rispuindin</span></a><a class="lesson-link" href="/w3school/fur/html/table-lab/"><span class="ordinal">19</span><span>Anatomie di une taule</span></a><a class="lesson-link" href="/w3school/fur/html/page-layout/"><span class="ordinal">20</span><span>Layout e dissen rispuendint</span></a><a class="lesson-link" href="/w3school/fur/html/form-controls/"><span class="ordinal">21</span><span>Sielzi un control dal formul</span></a><a class="lesson-link" href="/w3school/fur/html/input-reference/"><span class="ordinal">22</span><span>Tips di input e detais di inviodût</span></a><a class="lesson-link" href="/w3school/fur/html/dialogs/"><span class="ordinal">23</span><span>Botons, dialics e concentrazion</span></a><a class="lesson-link" href="/w3school/fur/html/vector-media/"><span class="ordinal">24</span><span>Grafiche, video e sun</span></a><a class="lesson-link" href="/w3school/fur/html/inclusive/"><span class="ordinal">25</span><span>Acessibilitât midiant de interazion</span></a><a class="lesson-link" href="/w3school/fur/html/browser-apis/" aria-current="page"><span class="ordinal">26</span><span>Lis API dal navigadôr in imagjins</span></a><div class="topic-links" role="group" aria-label="Argoments in chest cjapitul"><a class="" href="#javascript">Marcjadure, event, agjiornament</a><a class="" href="#geolocation">Gjeolocalizazion e permès</a><a class="" href="#drag">Sburtâ e lassâ jù</a><a class="" href="#popover">Viert e scartâ un popover</a><a class="" href="#storage">Archiviazion locâl e di session</a><a class="" href="#worker">Spostâ il lavôr fûr dal fil principâl</a><a class="" href="#events">Events mandâts dal servidôr</a></div><a class="lesson-link" href="/w3school/fur/html/publishing/"><span class="ordinal">27</span><span>Prestazion e scuvierte</span></a></section><section><h3>Progjets e riferiments</h3><a class="lesson-link" href="/w3school/fur/html/mini-projects/"><span class="ordinal">28</span><span>Otu progjets visîfs</span></a><a class="lesson-link" href="/w3school/fur/html/field-reference/"><span class="ordinal">29</span><span>Riferiment HTML visîf</span></a><a class="lesson-link" href="/w3school/fur/html/reference-map/"><span class="ordinal">30</span><span>De domande a riferiment</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>Lis API dal navigadôr in imagjins</h1></header><section class="topic-card" id="javascript">
+  <h2>Marcjadure, event, agjiornament</h2>
+  <p>Clicâ sul botôn. Il gjestôr al cambie un grop di jesside; il rest de pagjine al reste al so puest.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Font HTML</h3><pre dir="ltr"><code>&lt;button id=&quot;add&quot;&gt;+1&lt;/button&gt; &lt;output id=&quot;n&quot;&gt;0&lt;/output&gt;
+&lt;script&gt;add.onclick = () =&gt; { n.value = Number(n.value) + 1 };&lt;/script&gt;</code></pre><div class="topic-editor" hidden data-edit="Modificâ l&#x27;HTML" data-run="Mostra il risultât" data-retry="Prove di gnûf"><textarea aria-label="Modificâ l&#x27;HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Modificâ l&#x27;HTML</button><button type="button" data-reset-topic>Azerâ</button></div></div>
+    <div class="topic-result"><h3>Anteprime dal navigadôr</h3><iframe title="Marcjadure, event, agjiornament · Anteprime dal navigadôr" src="/w3school/assets/demos/html/browser-apis/javascript.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="geolocation">
+  <h2>Gjeolocalizazion e permès</h2>
+  <p>Il navigadôr al domande il permès prin di tornâ lis coordenadis. Chestis coordenadis di esempli a mostrin une rispueste di sucès.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>JavaScript</h3><pre dir="ltr"><code>navigator.geolocation.getCurrentPosition(
+  p =&gt; draw(p.coords.latitude, p.coords.longitude),
+  e =&gt; showError(e.code)
+);</code></pre></div>
+    <div class="topic-result"><h3>Diagram</h3><iframe title="Gjeolocalizazion e permès · Diagram" src="/w3school/assets/demos/html/browser-apis/geolocation.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="drag">
+  <h2>Sburtâ e lassâ jù</h2>
+  <p>Sburtâ la stele viers il bersai o selezionâle clicant. Il bersai di cadute al cancele il dragover cussì al pues acetâ la cadute.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Font HTML</h3><pre dir="ltr"><code>&lt;button draggable=&quot;true&quot; id=&quot;star&quot;&gt;★&lt;/button&gt;
+&lt;button id=&quot;zone&quot;&gt;▢&lt;/button&gt;
+&lt;script&gt;
+star.ondragstart = e =&gt; e.dataTransfer.setData(&quot;text/plain&quot;,&quot;★&quot;);
+zone.ondragover = e =&gt; e.preventDefault();
+zone.ondrop = e =&gt; { e.preventDefault(); zone.textContent=e.dataTransfer.getData(&quot;text/plain&quot;); };
+star.onclick = () =&gt; zone.focus(); zone.onclick = () =&gt; zone.textContent=&quot;★&quot;;
+&lt;/script&gt;</code></pre><div class="topic-editor" hidden data-edit="Modificâ l&#x27;HTML" data-run="Mostra il risultât" data-retry="Prove di gnûf"><textarea aria-label="Modificâ l&#x27;HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Modificâ l&#x27;HTML</button><button type="button" data-reset-topic>Azerâ</button></div></div>
+    <div class="topic-result"><h3>Anteprime dal navigadôr</h3><iframe title="Sburtâ e lassâ jù · Anteprime dal navigadôr" src="/w3school/assets/demos/html/browser-apis/drag.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="popover">
+  <h2>Viert e scartâ un popover</h2>
+  <p>Viert la note, daspò cjalcjâ Scapâ o clicâ fûr. Un popover al pues jessi scartât cence un gjestôr di events personalizât.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Font HTML</h3><pre dir="ltr"><code>&lt;button popovertarget=&quot;note&quot;&gt;☾ ?&lt;/button&gt;
+&lt;div popover id=&quot;note&quot;&gt;☾　21:00 UTC&lt;/div&gt;</code></pre><div class="topic-editor" hidden data-edit="Modificâ l&#x27;HTML" data-run="Mostra il risultât" data-retry="Prove di gnûf"><textarea aria-label="Modificâ l&#x27;HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Modificâ l&#x27;HTML</button><button type="button" data-reset-topic>Azerâ</button></div></div>
+    <div class="topic-result"><h3>Anteprime dal navigadôr</h3><iframe title="Viert e scartâ un popover · Anteprime dal navigadôr" src="/w3school/assets/demos/html/browser-apis/popover.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="storage">
+  <h2>Archiviazion locâl e di session</h2>
+  <p>Ducj i doi a conservin lis stringhis par clâf. La archiviazion locâl e pues sorevivi la schede; archiviazion de session e aparten a chê session de schede. Lis cuadris a mostrin une clâf salvade e il so valôr retornât.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>JavaScript</h3><pre dir="ltr"><code>localStorage.setItem(&quot;sky&quot;,&quot;Moon&quot;);
+localStorage.getItem(&quot;sky&quot;); // &quot;Moon&quot;
+sessionStorage.setItem(&quot;step&quot;,&quot;2&quot;);</code></pre></div>
+    <div class="topic-result"><h3>Diagram</h3><iframe title="Archiviazion locâl e di session · Diagram" src="/w3school/assets/demos/html/browser-apis/storage.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="worker">
+  <h2>Spostâ il lavôr fûr dal fil principâl</h2>
+  <p>Manda un numar a un lavoradôr e ricevi il risultât come messaç. Il lavoradôr nol pues agjiornâ il document in mût diret.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>JavaScript</h3><pre dir="ltr"><code>// main.js
+const w = new Worker(&quot;double.js&quot;);
+w.onmessage = e =&gt; display(e.data);
+w.postMessage(21);
+// double.js
+onmessage = e =&gt; postMessage(e.data * 2);</code></pre></div>
+    <div class="topic-result"><h3>Diagram</h3><iframe title="Spostâ il lavôr fûr dal fil principâl · Diagram" src="/w3school/assets/demos/html/browser-apis/worker.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="events">
+  <h2>Events mandâts dal servidôr</h2>
+  <p>Une conession persistente e puarte plui events dal servidôr al navigadôr. Clicâ su la frece par passâ traviers di une ilustrazion locâl dal flus.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>JavaScript</h3><pre dir="ltr"><code>const stream = new EventSource(&quot;/sky-stream&quot;);
+stream.onmessage = e =&gt; display(e.data);
+// server: text/event-stream
+// data: 21:01 followed by a blank line</code></pre></div>
+    <div class="topic-result"><h3>Diagram</h3><iframe title="Events mandâts dal servidôr · Diagram" src="/w3school/assets/demos/html/browser-apis/events.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<nav class="paging"><a href="/w3school/fur/html/inclusive/"><small>Lezion precedent</small>Acessibilitât midiant de interazion</a><a href="/w3school/fur/html/publishing/"><small>La prossime lezion</small>Prestazion e scuvierte</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

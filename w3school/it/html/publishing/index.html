@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="it" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>Performance e scoperta · HTML nelle immagini · WikiFig</title>
+<meta name="description" content="Il caricamento lento consente al browser di rinviare un&#x27;immagine fuori schermo. Prenota le sue dimensioni in modo che il testo rimanga inserito.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/it/html/publishing/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/atlas.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/it/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/it/html/">HTML</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/it/html/publishing/">Performance e scoperta</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="Schema del corso"><i class="sidebar-icon" aria-hidden="true"></i><span>Schema del corso</span></summary><nav aria-label="Schema del corso"><a class="lesson-link" href="/w3school/it/html/"><span>Panoramica del corso</span></a><section><h3>Struttura e testo</h3><a class="lesson-link" href="/w3school/it/html/first-page/"><span class="ordinal">01</span><span>Dove inizia una pagina?</span></a><a class="lesson-link" href="/w3school/it/html/dom-tree/"><span class="ordinal">02</span><span>Come fanno i tag a diventare un albero?</span></a><a class="lesson-link" href="/w3school/it/html/text/"><span class="ordinal">03</span><span>Dai alle parole una gerarchia</span></a><a class="lesson-link" href="/w3school/it/html/lists/"><span class="ordinal">04</span><span>Quando conta l&#x27;ordine?</span></a></section><section><h3>Collegamenti e dati</h3><a class="lesson-link" href="/w3school/it/html/links/"><span class="ordinal">05</span><span>Come fa un collegamento a trovare il suo target?</span></a><a class="lesson-link" href="/w3school/it/html/images/"><span class="ordinal">06</span><span>Cosa succede se manca un&#x27;immagine?</span></a><a class="lesson-link" href="/w3school/it/html/tables/"><span class="ordinal">07</span><span>Leggere una tabella per riga e colonna</span></a><a class="lesson-link" href="/w3school/it/html/styles/"><span class="ordinal">08</span><span>Quali elementi condividono uno stile?</span></a></section><section><h3>Layout e interazione</h3><a class="lesson-link" href="/w3school/it/html/landmarks/"><span class="ordinal">09</span><span>Dai alla pagina una mappa</span></a><a class="lesson-link" href="/w3school/it/html/forms/"><span class="ordinal">10</span><span>Collega un&#x27;etichetta a un campo</span></a><a class="lesson-link" href="/w3school/it/html/details/"><span class="ordinal">11</span><span>Rivela un&#x27;osservazione nascosta</span></a><a class="lesson-link" href="/w3school/it/html/field-guide/"><span class="ordinal">12</span><span>Costruisci la tua guida sul campo</span></a></section><section><h3>Capitoli illustrati</h3><a class="lesson-link" href="/w3school/it/html/markup/"><span class="ordinal">13</span><span>File, elementi e attributi</span></a><a class="lesson-link" href="/w3school/it/html/reading/"><span class="ordinal">14</span><span>Testo, citazioni e caratteri</span></a><a class="lesson-link" href="/w3school/it/html/type-and-color/"><span class="ordinal">15</span><span>Tipo di lettura e miscelazione dei colori</span></a><a class="lesson-link" href="/w3school/it/html/paint/"><span class="ordinal">16</span><span>Colore e CSS</span></a><a class="lesson-link" href="/w3school/it/html/paths/"><span class="ordinal">17</span><span>Collegamenti, percorsi e pagine incorporate</span></a><a class="lesson-link" href="/w3school/it/html/image-tools/"><span class="ordinal">18</span><span>Immagini e fonti responsive</span></a><a class="lesson-link" href="/w3school/it/html/table-lab/"><span class="ordinal">19</span><span>Anatomia di un tavolo</span></a><a class="lesson-link" href="/w3school/it/html/page-layout/"><span class="ordinal">20</span><span>Layout e design reattivo</span></a><a class="lesson-link" href="/w3school/it/html/form-controls/"><span class="ordinal">21</span><span>Scelta di un controllo del modulo</span></a><a class="lesson-link" href="/w3school/it/html/input-reference/"><span class="ordinal">22</span><span>Tipi di input e dettagli di invio</span></a><a class="lesson-link" href="/w3school/it/html/dialogs/"><span class="ordinal">23</span><span>Pulsanti, finestre di dialogo e focus</span></a><a class="lesson-link" href="/w3school/it/html/vector-media/"><span class="ordinal">24</span><span>Grafica, video e suono</span></a><a class="lesson-link" href="/w3school/it/html/inclusive/"><span class="ordinal">25</span><span>Accessibilità tramite interazione</span></a><a class="lesson-link" href="/w3school/it/html/browser-apis/"><span class="ordinal">26</span><span>API del browser nelle immagini</span></a><a class="lesson-link" href="/w3school/it/html/publishing/" aria-current="page"><span class="ordinal">27</span><span>Performance e scoperta</span></a><div class="topic-links" role="group" aria-label="Argomenti in questo capitolo"><a class="" href="#loading">Carica ora o più tardi</a><a class="" href="#search">Una pagina nei risultati di ricerca</a><a class="" href="#language">Lingua, scrittura e regione</a><a class="" href="#http">Richieste, modalità e stato</a><a class="" href="#units">Conversione di pixel ed em</a></div></section><section><h3>Progetti e riferimenti</h3><a class="lesson-link" href="/w3school/it/html/mini-projects/"><span class="ordinal">28</span><span>Otto progetti visivi</span></a><a class="lesson-link" href="/w3school/it/html/field-reference/"><span class="ordinal">29</span><span>Riferimento HTML visivo</span></a><a class="lesson-link" href="/w3school/it/html/reference-map/"><span class="ordinal">30</span><span>Dalla domanda al riferimento</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>Performance e scoperta</h1></header><section class="topic-card" id="loading">
+  <h2>Carica ora o più tardi</h2>
+  <p>Il caricamento lento consente al browser di rinviare un&#x27;immagine fuori schermo. Prenota le sue dimensioni in modo che il testo rimanga inserito.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Sorgente HTML</h3><pre dir="ltr"><code>&lt;img src=&quot;moon.webp&quot; alt=&quot;Moon&quot;
+ width=&quot;320&quot; height=&quot;160&quot; loading=&quot;lazy&quot;&gt;</code></pre></div>
+    <div class="topic-result"><h3>Diagramma</h3><iframe title="Carica ora o più tardi · Diagramma" src="/w3school/assets/demos/html/publishing/loading.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="search">
+  <h2>Una pagina nei risultati di ricerca</h2>
+  <p>Un titolo descrittivo e un riassunto aiutano il lettore a riconoscere l&#x27;argomento. L&#x27;esempio mostra un possibile snippet di ricerca.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Sorgente HTML</h3><pre dir="ltr"><code>&lt;title&gt;Moonrise map · Atlas&lt;/title&gt;
+&lt;meta name=&quot;description&quot; content=&quot;Find the Moon at 21:00 UTC.&quot;&gt;</code></pre></div>
+    <div class="topic-result"><h3>Diagramma</h3><iframe title="Una pagina nei risultati di ricerca · Diagramma" src="/w3school/assets/demos/html/publishing/search.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="language">
+  <h2>Lingua, scrittura e regione</h2>
+  <p>Il primo sottotag identifica la lingua. Uno script o una regione facoltativa rendono il tag più specifico. Contrassegnare separatamente la direzione del testo.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Sorgente HTML</h3><pre dir="ltr"><code>&lt;p lang=&quot;zh-Hant&quot;&gt;月亮&lt;/p&gt;
+&lt;p lang=&quot;en-GB&quot;&gt;Moon&lt;/p&gt;
+&lt;p lang=&quot;ar&quot; dir=&quot;rtl&quot;&gt;القمر&lt;/p&gt;</code></pre><div class="topic-editor" hidden data-edit="Modifica HTML" data-run="Mostra risultato" data-retry="Riprova"><textarea aria-label="Modifica HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Modifica HTML</button><button type="button" data-reset-topic>Ripristina</button></div></div>
+    <div class="topic-result"><h3>Anteprima del browser</h3><iframe title="Lingua, scrittura e regione · Anteprima del browser" src="/w3school/assets/demos/html/publishing/language.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+<a class="topic-reference" href="https://www.w3schools.com/tags/ref_language_codes.asp">W3Schools · Lingua, scrittura e regione</a></section>
+<section class="topic-card" id="http">
+  <h2>Richieste, modalità e stato</h2>
+  <p>GET recupera una risorsa. POST invia i dati per l&#x27;elaborazione. La risposta ha uno stato; confrontare il successo, il reindirizzamento e la risorsa mancante.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTTP</h3><pre dir="ltr"><code>GET /moon.html HTTP/1.1
+Host: atlas.example</code></pre></div>
+    <div class="topic-result"><h3>Diagramma</h3><iframe title="Richieste, modalità e stato · Diagramma" src="/w3school/assets/demos/html/publishing/http.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+<a class="topic-reference" href="https://www.w3schools.com/tags/ref_httpmessages.asp">W3Schools · Richieste, modalità e stato</a></section>
+<section class="topic-card" id="units">
+  <h2>Conversione di pixel ed em</h2>
+  <p>Per la dimensione del carattere, em utilizza la dimensione del carattere principale. Cambia la dimensione principale e osserva che lo stesso fattore fornisce un risultato in pixel diverso.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Sorgente HTML</h3><pre dir="ltr"><code>&lt;div style=&quot;font-size:16px&quot;&gt;&lt;b style=&quot;font-size:1.5em&quot;&gt;Aa&lt;/b&gt;&lt;/div&gt;</code></pre></div>
+    <div class="topic-result"><h3>Diagramma</h3><iframe title="Conversione di pixel ed em · Diagramma" src="/w3school/assets/demos/html/publishing/units.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+<a class="topic-reference" href="https://www.w3schools.com/tags/ref_pxtoemconversion.asp">W3Schools · Conversione di pixel ed em</a></section>
+<nav class="paging"><a href="/w3school/it/html/browser-apis/"><small>Lezione precedente</small>API del browser nelle immagini</a><a href="/w3school/it/html/mini-projects/"><small>Prossima lezione</small>Otto progetti visivi</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

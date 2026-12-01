@@ -1,0 +1,30 @@
+{
+  "id": "inclusive",
+  "topics": [
+    {
+      "id": "names",
+      "code": "<button aria-label=\"Play audio\">▶</button>",
+      "demo": "<div class=\"flow\"><b>▶</b><i>→</i><b>aria-label</b><i>→</i><b>Play audio</b></div>"
+    },
+    {
+      "id": "state",
+      "code": "<details><summary>☾ Moon</summary><p>21:00 UTC</p></details>"
+    },
+    {
+      "id": "focus",
+      "code": "<button>A</button> <span tabindex=\"0\">B</span> <button>C</button>"
+    },
+    {
+      "id": "skip",
+      "code": "<a href=\"#story\">↓ Main</a><nav>A · B · C</nav>\n<main id=\"story\" tabindex=\"-1\">☾ Moon</main>"
+    },
+    {
+      "id": "contrast",
+      "code": "<p style=\"color:#aaa;background:white\">Aa · 21:00</p>\n<p style=\"color:#243934;background:white\">Aa · 21:00</p>"
+    },
+    {
+      "id": "landmarks",
+      "code": "<nav aria-label=\"Courses\">HTML · CSS</nav>\n<main>☾ Moon</main>\n<nav aria-label=\"Chapters\">01 · 02</nav>"
+    }
+  ]
+}

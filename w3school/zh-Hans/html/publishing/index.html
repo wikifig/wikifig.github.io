@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="zh-Hans" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>加载速度与搜索发现 · HTML 图解教程 · WikiFig</title>
+<meta name="description" content="屏幕外的图片可用 lazy 延后加载。先写出宽高，图片出现时正文就不会被突然推开。">
+<link rel="canonical" href="https://wikifig.github.io/w3school/zh-Hans/html/publishing/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/atlas.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/zh-Hans/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/zh-Hans/html/">HTML</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/zh-Hans/html/publishing/">加载速度与搜索发现</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="课程目录"><i class="sidebar-icon" aria-hidden="true"></i><span>课程目录</span></summary><nav aria-label="课程目录"><a class="lesson-link" href="/w3school/zh-Hans/html/"><span>课程概览</span></a><section><h3>结构与文字</h3><a class="lesson-link" href="/w3school/zh-Hans/html/first-page/"><span class="ordinal">01</span><span>第一个 HTML 页面怎么写？</span></a><a class="lesson-link" href="/w3school/zh-Hans/html/dom-tree/"><span class="ordinal">02</span><span>什么是 DOM 树？看懂标签嵌套</span></a><a class="lesson-link" href="/w3school/zh-Hans/html/text/"><span class="ordinal">03</span><span>标题和段落怎样区分？</span></a><a class="lesson-link" href="/w3school/zh-Hans/html/lists/"><span class="ordinal">04</span><span>有序列表和无序列表怎么选？</span></a></section><section><h3>链接与数据</h3><a class="lesson-link" href="/w3school/zh-Hans/html/links/"><span class="ordinal">05</span><span>链接怎样跳到指定位置？</span></a><a class="lesson-link" href="/w3school/zh-Hans/html/images/"><span class="ordinal">06</span><span>图片加载失败时，alt 有什么用？</span></a><a class="lesson-link" href="/w3school/zh-Hans/html/tables/"><span class="ordinal">07</span><span>怎样用行和列表达表格数据？</span></a><a class="lesson-link" href="/w3school/zh-Hans/html/styles/"><span class="ordinal">08</span><span>CSS 怎样选中一组元素？</span></a></section><section><h3>布局与交互</h3><a class="lesson-link" href="/w3school/zh-Hans/html/landmarks/"><span class="ordinal">09</span><span>怎样用语义标签划分页面？</span></a><a class="lesson-link" href="/w3school/zh-Hans/html/forms/"><span class="ordinal">10</span><span>怎样把 label 和输入框关联起来？</span></a><a class="lesson-link" href="/w3school/zh-Hans/html/details/"><span class="ordinal">11</span><span>怎样用 details 展开和收起内容？</span></a><a class="lesson-link" href="/w3school/zh-Hans/html/field-guide/"><span class="ordinal">12</span><span>用 HTML 做一份星空观测手册</span></a></section><section><h3>知识点图解</h3><a class="lesson-link" href="/w3school/zh-Hans/html/markup/"><span class="ordinal">13</span><span>文件、元素与属性</span></a><a class="lesson-link" href="/w3school/zh-Hans/html/reading/"><span class="ordinal">14</span><span>文字、引用与字符</span></a><a class="lesson-link" href="/w3school/zh-Hans/html/type-and-color/"><span class="ordinal">15</span><span>文字层级与颜色调配</span></a><a class="lesson-link" href="/w3school/zh-Hans/html/paint/"><span class="ordinal">16</span><span>颜色与样式</span></a><a class="lesson-link" href="/w3school/zh-Hans/html/paths/"><span class="ordinal">17</span><span>链接、路径与嵌入页面</span></a><a class="lesson-link" href="/w3school/zh-Hans/html/image-tools/"><span class="ordinal">18</span><span>图片选取与热点</span></a><a class="lesson-link" href="/w3school/zh-Hans/html/table-lab/"><span class="ordinal">19</span><span>表格的结构与外观</span></a><a class="lesson-link" href="/w3school/zh-Hans/html/page-layout/"><span class="ordinal">20</span><span>布局与响应式设计</span></a><a class="lesson-link" href="/w3school/zh-Hans/html/form-controls/"><span class="ordinal">21</span><span>选择表单控件</span></a><a class="lesson-link" href="/w3school/zh-Hans/html/input-reference/"><span class="ordinal">22</span><span>输入类型与提交细节</span></a><a class="lesson-link" href="/w3school/zh-Hans/html/dialogs/"><span class="ordinal">23</span><span>按钮、对话框与焦点</span></a><a class="lesson-link" href="/w3school/zh-Hans/html/vector-media/"><span class="ordinal">24</span><span>图形、视频与音频</span></a><a class="lesson-link" href="/w3school/zh-Hans/html/inclusive/"><span class="ordinal">25</span><span>无障碍交互</span></a><a class="lesson-link" href="/w3school/zh-Hans/html/browser-apis/"><span class="ordinal">26</span><span>浏览器 API 图解</span></a><a class="lesson-link" href="/w3school/zh-Hans/html/publishing/" aria-current="page"><span class="ordinal">27</span><span>加载速度与搜索发现</span></a><div class="topic-links" role="group" aria-label="本章知识点"><a class="" href="#loading">立即加载还是稍后加载</a><a class="" href="#search">从页面到搜索结果</a><a class="" href="#language">语言、文字与地区代码</a><a class="" href="#http">HTTP 请求、方法与状态</a><a class="" href="#units">像素与 em 换算</a></div></section><section><h3>实作与速查</h3><a class="lesson-link" href="/w3school/zh-Hans/html/mini-projects/"><span class="ordinal">28</span><span>八个图解小项目</span></a><a class="lesson-link" href="/w3school/zh-Hans/html/field-reference/"><span class="ordinal">29</span><span>HTML 图解速查</span></a><a class="lesson-link" href="/w3school/zh-Hans/html/reference-map/"><span class="ordinal">30</span><span>从问题找到参考资料</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>加载速度与搜索发现</h1></header><section class="topic-card" id="loading">
+  <h2>立即加载还是稍后加载</h2>
+  <p>屏幕外的图片可用 lazy 延后加载。先写出宽高，图片出现时正文就不会被突然推开。</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML 源码</h3><pre dir="ltr"><code>&lt;img src=&quot;moon.webp&quot; alt=&quot;Moon&quot;
+ width=&quot;320&quot; height=&quot;160&quot; loading=&quot;lazy&quot;&gt;</code></pre></div>
+    <div class="topic-result"><h3>原理示意</h3><iframe title="立即加载还是稍后加载 · 原理示意" src="/w3school/assets/demos/html/publishing/loading.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="search">
+  <h2>从页面到搜索结果</h2>
+  <p>标题和摘要说明页面能回答什么问题。右图是搜索摘要的示意，搜索引擎可能改写它。</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML 源码</h3><pre dir="ltr"><code>&lt;title&gt;Moonrise map · Atlas&lt;/title&gt;
+&lt;meta name=&quot;description&quot; content=&quot;Find the Moon at 21:00 UTC.&quot;&gt;</code></pre></div>
+    <div class="topic-result"><h3>原理示意</h3><iframe title="从页面到搜索结果 · 原理示意" src="/w3school/assets/demos/html/publishing/search.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="language">
+  <h2>语言、文字与地区代码</h2>
+  <p>开头是语言代码，之后可用文字或地区代码细分。文字方向用 dir 单独指定。</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML 源码</h3><pre dir="ltr"><code>&lt;p lang=&quot;zh-Hant&quot;&gt;月亮&lt;/p&gt;
+&lt;p lang=&quot;en-GB&quot;&gt;Moon&lt;/p&gt;
+&lt;p lang=&quot;ar&quot; dir=&quot;rtl&quot;&gt;القمر&lt;/p&gt;</code></pre><div class="topic-editor" hidden data-edit="编辑 HTML" data-run="查看效果" data-retry="再试一次"><textarea aria-label="编辑 HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>编辑 HTML</button><button type="button" data-reset-topic>重置</button></div></div>
+    <div class="topic-result"><h3>浏览器预览</h3><iframe title="语言、文字与地区代码 · 浏览器预览" src="/w3school/assets/demos/html/publishing/language.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+<a class="topic-reference" href="https://www.w3schools.com/tags/ref_language_codes.asp">W3Schools · 语言、文字与地区代码</a></section>
+<section class="topic-card" id="http">
+  <h2>HTTP 请求、方法与状态</h2>
+  <p>GET 获取资源，POST 提交数据。响应带有状态码，例如成功、重定向和资源不存在。</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTTP</h3><pre dir="ltr"><code>GET /moon.html HTTP/1.1
+Host: atlas.example</code></pre></div>
+    <div class="topic-result"><h3>原理示意</h3><iframe title="HTTP 请求、方法与状态 · 原理示意" src="/w3school/assets/demos/html/publishing/http.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+<a class="topic-reference" href="https://www.w3schools.com/tags/ref_httpmessages.asp">W3Schools · HTTP 请求、方法与状态</a></section>
+<section class="topic-card" id="units">
+  <h2>像素与 em 换算</h2>
+  <p>设置字号时，em 以父元素字号为基准。调节父字号，观察同样的 1.5em 对应多少像素。</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML 源码</h3><pre dir="ltr"><code>&lt;div style=&quot;font-size:16px&quot;&gt;&lt;b style=&quot;font-size:1.5em&quot;&gt;Aa&lt;/b&gt;&lt;/div&gt;</code></pre></div>
+    <div class="topic-result"><h3>原理示意</h3><iframe title="像素与 em 换算 · 原理示意" src="/w3school/assets/demos/html/publishing/units.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+<a class="topic-reference" href="https://www.w3schools.com/tags/ref_pxtoemconversion.asp">W3Schools · 像素与 em 换算</a></section>
+<nav class="paging"><a href="/w3school/zh-Hans/html/browser-apis/"><small>上一课</small>浏览器 API 图解</a><a href="/w3school/zh-Hans/html/mini-projects/"><small>下一课</small>八个图解小项目</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

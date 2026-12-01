@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="sr" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>Дугмад, дијалози и фокус · ХТМЛ у сликама · WikiFig</title>
+<meta name="description" content="Отворите дијалог. Док је модалан, фокус остаје унутра; дугме за затварање или Есцапе вас враћа на страницу.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/sr/html/dialogs/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/atlas.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/sr/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/sr/html/">HTML</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/sr/html/dialogs/">Дугмад, дијалози и фокус</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="Преглед курса"><i class="sidebar-icon" aria-hidden="true"></i><span>Преглед курса</span></summary><nav aria-label="Преглед курса"><a class="lesson-link" href="/w3school/sr/html/"><span>Преглед курса</span></a><section><h3>Структура и текст</h3><a class="lesson-link" href="/w3school/sr/html/first-page/"><span class="ordinal">01</span><span>Где почиње страница?</span></a><a class="lesson-link" href="/w3school/sr/html/dom-tree/"><span class="ordinal">02</span><span>Како ознаке постају дрво?</span></a><a class="lesson-link" href="/w3school/sr/html/text/"><span class="ordinal">03</span><span>Дајте речима хијерархију</span></a><a class="lesson-link" href="/w3school/sr/html/lists/"><span class="ordinal">04</span><span>Када је ред битан?</span></a></section><section><h3>Везе и подаци</h3><a class="lesson-link" href="/w3school/sr/html/links/"><span class="ordinal">05</span><span>Како веза проналази своју мету?</span></a><a class="lesson-link" href="/w3school/sr/html/images/"><span class="ordinal">06</span><span>Шта се дешава ако слика недостаје?</span></a><a class="lesson-link" href="/w3school/sr/html/tables/"><span class="ordinal">07</span><span>Прочитајте табелу по ред и колону</span></a><a class="lesson-link" href="/w3school/sr/html/styles/"><span class="ordinal">08</span><span>Који елементи деле стил?</span></a></section><section><h3>Распоред и интеракција</h3><a class="lesson-link" href="/w3school/sr/html/landmarks/"><span class="ordinal">09</span><span>Дајте страници мапу</span></a><a class="lesson-link" href="/w3school/sr/html/forms/"><span class="ordinal">10</span><span>Повежите ознаку са пољем</span></a><a class="lesson-link" href="/w3school/sr/html/details/"><span class="ordinal">11</span><span>Откријте скривено запажање</span></a><a class="lesson-link" href="/w3school/sr/html/field-guide/"><span class="ordinal">12</span><span>Направите сопствени водич на терену</span></a></section><section><h3>Илустрована поглавља</h3><a class="lesson-link" href="/w3school/sr/html/markup/"><span class="ordinal">13</span><span>Фајлови, елементи и атрибути</span></a><a class="lesson-link" href="/w3school/sr/html/reading/"><span class="ordinal">14</span><span>Текст, цитати и ликови</span></a><a class="lesson-link" href="/w3school/sr/html/type-and-color/"><span class="ordinal">15</span><span>Врста читања и мешање боја</span></a><a class="lesson-link" href="/w3school/sr/html/paint/"><span class="ordinal">16</span><span>Боја и ЦСС</span></a><a class="lesson-link" href="/w3school/sr/html/paths/"><span class="ordinal">17</span><span>Везе, путање и уграђене странице</span></a><a class="lesson-link" href="/w3school/sr/html/image-tools/"><span class="ordinal">18</span><span>Слике и респонзивни извори</span></a><a class="lesson-link" href="/w3school/sr/html/table-lab/"><span class="ordinal">19</span><span>Анатомија стола</span></a><a class="lesson-link" href="/w3school/sr/html/page-layout/"><span class="ordinal">20</span><span>Распоред и прилагодљив дизајн</span></a><a class="lesson-link" href="/w3school/sr/html/form-controls/"><span class="ordinal">21</span><span>Избор контроле обрасца</span></a><a class="lesson-link" href="/w3school/sr/html/input-reference/"><span class="ordinal">22</span><span>Типови уноса и детаљи подношења</span></a><a class="lesson-link" href="/w3school/sr/html/dialogs/" aria-current="page"><span class="ordinal">23</span><span>Дугмад, дијалози и фокус</span></a><div class="topic-links" role="group" aria-label="Теме у овом поглављу"><a class="" href="#dialog">Модални дијалози</a><a class="" href="#progress">Напредак и мерење</a><a class="" href="#output">Од улаза до излаза</a></div><a class="lesson-link" href="/w3school/sr/html/vector-media/"><span class="ordinal">24</span><span>Графика, видео и звук</span></a><a class="lesson-link" href="/w3school/sr/html/inclusive/"><span class="ordinal">25</span><span>Приступачност путем интеракције</span></a><a class="lesson-link" href="/w3school/sr/html/browser-apis/"><span class="ordinal">26</span><span>АПИ-ји претраживача на сликама</span></a><a class="lesson-link" href="/w3school/sr/html/publishing/"><span class="ordinal">27</span><span>Перформансе и откриће</span></a></section><section><h3>Пројекти и референце</h3><a class="lesson-link" href="/w3school/sr/html/mini-projects/"><span class="ordinal">28</span><span>Осам визуелних пројеката</span></a><a class="lesson-link" href="/w3school/sr/html/field-reference/"><span class="ordinal">29</span><span>Визуелна ХТМЛ референца</span></a><a class="lesson-link" href="/w3school/sr/html/reference-map/"><span class="ordinal">30</span><span>Од питања до референце</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>Дугмад, дијалози и фокус</h1></header><section class="topic-card" id="dialog">
+  <h2>Модални дијалози</h2>
+  <p>Отворите дијалог. Док је модалан, фокус остаје унутра; дугме за затварање или Есцапе вас враћа на страницу.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>ХТМЛ извор</h3><pre dir="ltr"><code>&lt;button id=&quot;show&quot;&gt;☾ …&lt;/button&gt;
+&lt;dialog id=&quot;info&quot;&gt;&lt;p&gt;Moon · 21:00&lt;/p&gt;&lt;form method=&quot;dialog&quot;&gt;&lt;button&gt;×&lt;/button&gt;&lt;/form&gt;&lt;/dialog&gt;
+&lt;script&gt;show.onclick = () =&gt; info.showModal();&lt;/script&gt;</code></pre><div class="topic-editor" hidden data-edit="Уредите ХТМЛ" data-run="Прикажи резултат" data-retry="Покушајте поново"><textarea aria-label="Уредите ХТМЛ" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Уредите ХТМЛ</button><button type="button" data-reset-topic>Ресетуј</button></div></div>
+    <div class="topic-result"><h3>Преглед претраживача</h3><iframe title="Модални дијалози · Преглед претраживача" src="/w3school/assets/demos/html/dialogs/dialog.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="progress">
+  <h2>Напредак и мерење</h2>
+  <p>Напредак прати завршетак. Мерач мери вредност унутар познатог опсега, као што је видљивост.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>ХТМЛ извор</h3><pre dir="ltr"><code>&lt;label&gt;3/5 &lt;progress max=&quot;5&quot; value=&quot;3&quot;&gt;&lt;/progress&gt;&lt;/label&gt;&lt;br&gt;
+&lt;label&gt;7/10 &lt;meter min=&quot;0&quot; max=&quot;10&quot; value=&quot;7&quot;&gt;&lt;/meter&gt;&lt;/label&gt;</code></pre><div class="topic-editor" hidden data-edit="Уредите ХТМЛ" data-run="Прикажи резултат" data-retry="Покушајте поново"><textarea aria-label="Уредите ХТМЛ" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Уредите ХТМЛ</button><button type="button" data-reset-topic>Ресетуј</button></div></div>
+    <div class="topic-result"><h3>Преглед претраживача</h3><iframe title="Напредак и мерење · Преглед претраживача" src="/w3school/assets/demos/html/dialogs/progress.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="output">
+  <h2>Од улаза до излаза</h2>
+  <p>Померите клизач. Сваки улазни догађај копира нову вредност у излаз.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>ХТМЛ извор</h3><pre dir="ltr"><code>&lt;input id=&quot;angle&quot; aria-label=&quot;Angle&quot; type=&quot;range&quot; min=&quot;0&quot; max=&quot;90&quot; value=&quot;30&quot;&gt;
+&lt;output id=&quot;deg&quot; for=&quot;angle&quot;&gt;30°&lt;/output&gt;
+&lt;script&gt;angle.oninput = () =&gt; deg.value = angle.value + &quot;°&quot;;&lt;/script&gt;</code></pre><div class="topic-editor" hidden data-edit="Уредите ХТМЛ" data-run="Прикажи резултат" data-retry="Покушајте поново"><textarea aria-label="Уредите ХТМЛ" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Уредите ХТМЛ</button><button type="button" data-reset-topic>Ресетуј</button></div></div>
+    <div class="topic-result"><h3>Преглед претраживача</h3><iframe title="Од улаза до излаза · Преглед претраживача" src="/w3school/assets/demos/html/dialogs/output.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<nav class="paging"><a href="/w3school/sr/html/input-reference/"><small>Претходна лекција</small>Типови уноса и детаљи подношења</a><a href="/w3school/sr/html/vector-media/"><small>Следећа лекција</small>Графика, видео и звук</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

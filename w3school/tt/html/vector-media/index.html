@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="tt" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>Графика, видео һәм тавыш · Рәсемнәрдә HTML · WikiFig</title>
+<meta name="description" content="Сызык, түгәрәк һәм текст һәрберсе үз төенен һәм масштабын ViewBox белән саклый.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/tt/html/vector-media/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/atlas.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/tt/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/tt/html/">HTML</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/tt/html/vector-media/">Графика, видео һәм тавыш</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="Курс планы"><i class="sidebar-icon" aria-hidden="true"></i><span>Курс планы</span></summary><nav aria-label="Курс планы"><a class="lesson-link" href="/w3school/tt/html/"><span>Курс турында гомуми күзәтү</span></a><section><h3>Структурасы һәм текст</h3><a class="lesson-link" href="/w3school/tt/html/first-page/"><span class="ordinal">01</span><span>Бит кайдан башлана?</span></a><a class="lesson-link" href="/w3school/tt/html/dom-tree/"><span class="ordinal">02</span><span>Тэглар ничек агачка әйләнәләр?</span></a><a class="lesson-link" href="/w3school/tt/html/text/"><span class="ordinal">03</span><span>Иерархия сүзләрен бирегез</span></a><a class="lesson-link" href="/w3school/tt/html/lists/"><span class="ordinal">04</span><span>Заказ кайчан мөһим?</span></a></section><section><h3>Сылтамалар һәм мәгълүматлар</h3><a class="lesson-link" href="/w3school/tt/html/links/"><span class="ordinal">05</span><span>Ссылка үз максатын ничек таба?</span></a><a class="lesson-link" href="/w3school/tt/html/images/"><span class="ordinal">06</span><span>Рәсем җитмәсә нәрсә була?</span></a><a class="lesson-link" href="/w3school/tt/html/tables/"><span class="ordinal">07</span><span>Таблицаны рәт һәм багана буенча укыгыз</span></a><a class="lesson-link" href="/w3school/tt/html/styles/"><span class="ordinal">08</span><span>Кайсы элементлар стиль белән уртаклашалар?</span></a></section><section><h3>Таблицалар һәм үзара бәйләнеш</h3><a class="lesson-link" href="/w3school/tt/html/landmarks/"><span class="ordinal">09</span><span>Битне карта бирегез</span></a><a class="lesson-link" href="/w3school/tt/html/forms/"><span class="ordinal">10</span><span>Ярлыкны кырга тоташтырыгыз</span></a><a class="lesson-link" href="/w3school/tt/html/details/"><span class="ordinal">11</span><span>Яшерен күзәтү ач</span></a><a class="lesson-link" href="/w3school/tt/html/field-guide/"><span class="ordinal">12</span><span>Fieldзегезнең белешмәлекне төзегез</span></a></section><section><h3>Рәсемле бүлекләр</h3><a class="lesson-link" href="/w3school/tt/html/markup/"><span class="ordinal">13</span><span>Файллар, элементлар һәм атрибутлар</span></a><a class="lesson-link" href="/w3school/tt/html/reading/"><span class="ordinal">14</span><span>Текст, өземтәләр һәм персонажлар</span></a><a class="lesson-link" href="/w3school/tt/html/type-and-color/"><span class="ordinal">15</span><span>Уку төре һәм төсләрне катнаштыру</span></a><a class="lesson-link" href="/w3school/tt/html/paint/"><span class="ordinal">16</span><span>Төс һәм CSS</span></a><a class="lesson-link" href="/w3school/tt/html/paths/"><span class="ordinal">17</span><span>Сылтамалар, юллар һәм урнаштырылган битләр</span></a><a class="lesson-link" href="/w3school/tt/html/image-tools/"><span class="ordinal">18</span><span>Рәсемнәр һәм җаваплы чыганаклар</span></a><a class="lesson-link" href="/w3school/tt/html/table-lab/"><span class="ordinal">19</span><span>Таблицаның анатомиясе</span></a><a class="lesson-link" href="/w3school/tt/html/page-layout/"><span class="ordinal">20</span><span>Таблицасы һәм җаваплы дизайны</span></a><a class="lesson-link" href="/w3school/tt/html/form-controls/"><span class="ordinal">21</span><span>Форма контролен сайлау</span></a><a class="lesson-link" href="/w3school/tt/html/input-reference/"><span class="ordinal">22</span><span>Керү төрләре һәм тапшыру детальләре</span></a><a class="lesson-link" href="/w3school/tt/html/dialogs/"><span class="ordinal">23</span><span>Кнопкалар, диалоглар һәм фокус</span></a><a class="lesson-link" href="/w3school/tt/html/vector-media/" aria-current="page"><span class="ordinal">24</span><span>Графика, видео һәм тавыш</span></a><div class="topic-links" role="group" aria-label="Бу бүлектәге темалар"><a class="" href="#svg">SVG - форма агачы</a><a class="" href="#canvas">Canvas пиксель буяды</a><a class="" href="#video">Видео, плакат һәм контроль</a><a class="" href="#audio">Тавыш һәм медиа форматлары</a><a class="" href="#tracks">Язулар һәм альтернатив чыганаклар</a></div><a class="lesson-link" href="/w3school/tt/html/inclusive/"><span class="ordinal">25</span><span>Interзара бәйләнеш буенча мөмкинлек</span></a><a class="lesson-link" href="/w3school/tt/html/browser-apis/"><span class="ordinal">26</span><span>Рәсемнәрдә браузер API</span></a><a class="lesson-link" href="/w3school/tt/html/publishing/"><span class="ordinal">27</span><span>Спектакль һәм ачыш</span></a></section><section><h3>Проектлар һәм белешмәлек</h3><a class="lesson-link" href="/w3school/tt/html/mini-projects/"><span class="ordinal">28</span><span>Сигез визуаль проект</span></a><a class="lesson-link" href="/w3school/tt/html/field-reference/"><span class="ordinal">29</span><span>Визуаль HTML сылтамасы</span></a><a class="lesson-link" href="/w3school/tt/html/reference-map/"><span class="ordinal">30</span><span>Сораудан белешмәгә</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>Графика, видео һәм тавыш</h1></header><section class="topic-card" id="svg">
+  <h2>SVG - форма агачы</h2>
+  <p>Сызык, түгәрәк һәм текст һәрберсе үз төенен һәм масштабын ViewBox белән саклый.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML чыганагы</h3><pre dir="ltr"><code>&lt;svg viewBox=&quot;0 0 160 50&quot; width=&quot;160&quot; role=&quot;img&quot; aria-label=&quot;Orbit&quot;&gt;&lt;path d=&quot;M0 25H160&quot; stroke=&quot;teal&quot;/&gt;&lt;circle cx=&quot;70&quot; cy=&quot;25&quot; r=&quot;16&quot; fill=&quot;#e9a657&quot;/&gt;&lt;text x=&quot;95&quot; y=&quot;30&quot;&gt;Io&lt;/text&gt;&lt;/svg&gt;</code></pre><div class="topic-editor" hidden data-edit="HTML үзгәртү" data-run="Нәтиҗә күрсәт" data-retry="Кабатлап карагыз"><textarea aria-label="HTML үзгәртү" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTML үзгәртү</button><button type="button" data-reset-topic>Бетерү</button></div></div>
+    <div class="topic-result"><h3>Браузерны алдан карау</h3><iframe title="SVG - форма агачы · Браузерны алдан карау" src="/w3school/assets/demos/html/vector-media/svg.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="canvas">
+  <h2>Canvas пиксель буяды</h2>
+  <p>Сценарий битма картасында бер турыпочмаклы буяу. Турыпочмаклык аерым HTML элементы түгел.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML чыганагы</h3><pre dir="ltr"><code>&lt;canvas id=&quot;sky&quot; width=&quot;140&quot; height=&quot;65&quot;&gt;&lt;/canvas&gt;
+&lt;script&gt;const ctx = sky.getContext(&quot;2d&quot;);
+ctx.fillStyle = &quot;teal&quot;;
+ctx.fillRect(15, 10, 90, 40);&lt;/script&gt;</code></pre><div class="topic-editor" hidden data-edit="HTML үзгәртү" data-run="Нәтиҗә күрсәт" data-retry="Кабатлап карагыз"><textarea aria-label="HTML үзгәртү" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTML үзгәртү</button><button type="button" data-reset-topic>Бетерү</button></div></div>
+    <div class="topic-result"><h3>Браузерны алдан карау</h3><iframe title="Canvas пиксель буяды · Браузерны алдан карау" src="/w3school/assets/demos/html/vector-media/canvas.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="video">
+  <h2>Видео, плакат һәм контроль</h2>
+  <p>Планетаның хәрәкәтләнүен күрү өчен уйнагыз. Плакат уйнау башланганчы пәйда була.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML чыганагы</h3><pre dir="ltr"><code>&lt;video controls playsinline width=&quot;180&quot; poster=&quot;/pages/home/blue-marble.webp&quot; src=&quot;/w3school/assets/media/orbit.webm&quot;&gt;&lt;/video&gt;</code></pre><div class="topic-editor" hidden data-edit="HTML үзгәртү" data-run="Нәтиҗә күрсәт" data-retry="Кабатлап карагыз"><textarea aria-label="HTML үзгәртү" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTML үзгәртү</button><button type="button" data-reset-topic>Бетерү</button></div></div>
+    <div class="topic-result"><h3>Браузерны алдан карау</h3><iframe title="Видео, плакат һәм контроль · Браузерны алдан карау" src="/w3school/assets/demos/html/vector-media/video.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="audio">
+  <h2>Тавыш һәм медиа форматлары</h2>
+  <p>Ике төрле язуны ишетү өчен уйнагыз. Чыганак браузерга аудио йөкләнгәнче файл төрен әйтә.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML чыганагы</h3><pre dir="ltr"><code>&lt;audio controls&gt;&lt;source src=&quot;/w3school/assets/media/orbit.wav&quot; type=&quot;audio/wav&quot;&gt;&lt;/audio&gt;</code></pre><div class="topic-editor" hidden data-edit="HTML үзгәртү" data-run="Нәтиҗә күрсәт" data-retry="Кабатлап карагыз"><textarea aria-label="HTML үзгәртү" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTML үзгәртү</button><button type="button" data-reset-topic>Бетерү</button></div></div>
+    <div class="topic-result"><h3>Браузерны алдан карау</h3><iframe title="Тавыш һәм медиа форматлары · Браузерны алдан карау" src="/w3school/assets/demos/html/vector-media/audio.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="tracks">
+  <h2>Язулар һәм альтернатив чыганаклар</h2>
+  <p>Хәзерге уйнау вакыты язу юлын сайлый. Берничә чыганак элементлары уйнаучыга формат сайларга мөмкинлек бирә.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML чыганагы</h3><pre dir="ltr"><code>&lt;video controls&gt;&lt;source src=&quot;orbit.webm&quot; type=&quot;video/webm&quot;&gt;
+&lt;source src=&quot;orbit.mp4&quot; type=&quot;video/mp4&quot;&gt;
+&lt;track kind=&quot;captions&quot; src=&quot;sky.vtt&quot; srclang=&quot;en&quot; label=&quot;English&quot;&gt;&lt;/video&gt;</code></pre></div>
+    <div class="topic-result"><h3>Диаграмма</h3><iframe title="Язулар һәм альтернатив чыганаклар · Диаграмма" src="/w3school/assets/demos/html/vector-media/tracks.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<nav class="paging"><a href="/w3school/tt/html/dialogs/"><small>Алдагы дәрес</small>Кнопкалар, диалоглар һәм фокус</a><a href="/w3school/tt/html/inclusive/"><small>Киләсе дәрес</small>Interзара бәйләнеш буенча мөмкинлек</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

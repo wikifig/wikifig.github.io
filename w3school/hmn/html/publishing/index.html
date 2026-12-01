@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="hmn" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>Kev ua tau zoo thiab kev tshawb pom · HTML hauv cov duab · WikiFig</title>
+<meta name="description" content="Lazy loading cia tus browser ncua ib daim duab offscreen. Khaws nws qhov ntev kom cov ntawv nyob twj ywm tso.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/hmn/html/publishing/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/atlas.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/hmn/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/hmn/html/">HTML</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/hmn/html/publishing/">Kev ua tau zoo thiab kev tshawb pom</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="Cov txheej txheem ntawm chav kawm"><i class="sidebar-icon" aria-hidden="true"></i><span>Cov txheej txheem ntawm chav kawm</span></summary><nav aria-label="Cov txheej txheem ntawm chav kawm"><a class="lesson-link" href="/w3school/hmn/html/"><span>Cov ntsiab lus ntawm chav kawm</span></a><section><h3>Qauv thiab ntawv</h3><a class="lesson-link" href="/w3school/hmn/html/first-page/"><span class="ordinal">01</span><span>Nplooj pib qhov twg?</span></a><a class="lesson-link" href="/w3school/hmn/html/dom-tree/"><span class="ordinal">02</span><span>Yuav ua li cas tag ua tsob ntoo?</span></a><a class="lesson-link" href="/w3school/hmn/html/text/"><span class="ordinal">03</span><span>Muab cov lus ua hierarchy</span></a><a class="lesson-link" href="/w3school/hmn/html/lists/"><span class="ordinal">04</span><span>Thaum twg qhov kev txiav txim tseem ceeb?</span></a></section><section><h3>Txuas thiab cov ntaub ntawv</h3><a class="lesson-link" href="/w3school/hmn/html/links/"><span class="ordinal">05</span><span>Ib qhov txuas nrhiav nws lub hom phiaj li cas?</span></a><a class="lesson-link" href="/w3school/hmn/html/images/"><span class="ordinal">06</span><span>Yuav ua li cas yog tias daim duab ploj lawm?</span></a><a class="lesson-link" href="/w3school/hmn/html/tables/"><span class="ordinal">07</span><span>Nyeem ib lub rooj los ntawm kab thiab kab</span></a><a class="lesson-link" href="/w3school/hmn/html/styles/"><span class="ordinal">08</span><span>Cov ntsiab lus twg muab cov style?</span></a></section><section><h3>Layout thiab kev sib tham</h3><a class="lesson-link" href="/w3school/hmn/html/landmarks/"><span class="ordinal">09</span><span>Muab daim ntawv qhia rau nplooj ntawv</span></a><a class="lesson-link" href="/w3school/hmn/html/forms/"><span class="ordinal">10</span><span>Txuas daim ntawv lo rau ib daim teb</span></a><a class="lesson-link" href="/w3school/hmn/html/details/"><span class="ordinal">11</span><span>Qhia qhov kev soj ntsuam zais cia</span></a><a class="lesson-link" href="/w3school/hmn/html/field-guide/"><span class="ordinal">12</span><span>Tsim koj tus kheej daim ntawv qhia</span></a></section><section><h3>Daim duab tshooj</h3><a class="lesson-link" href="/w3school/hmn/html/markup/"><span class="ordinal">13</span><span>Cov ntaub ntawv, cov ntsiab lus thiab cov cwj pwm</span></a><a class="lesson-link" href="/w3school/hmn/html/reading/"><span class="ordinal">14</span><span>Cov ntawv nyeem, cov lus hais thiab cov cim</span></a><a class="lesson-link" href="/w3school/hmn/html/type-and-color/"><span class="ordinal">15</span><span>Nyeem hom thiab sib xyaw xim</span></a><a class="lesson-link" href="/w3school/hmn/html/paint/"><span class="ordinal">16</span><span>Xim thiab CSS</span></a><a class="lesson-link" href="/w3school/hmn/html/paths/"><span class="ordinal">17</span><span>Kev sib txuas, kab thiab cov nplooj ntawv embedded</span></a><a class="lesson-link" href="/w3school/hmn/html/image-tools/"><span class="ordinal">18</span><span>Duab thiab teb qhov chaw</span></a><a class="lesson-link" href="/w3school/hmn/html/table-lab/"><span class="ordinal">19</span><span>Anatomy ntawm lub rooj</span></a><a class="lesson-link" href="/w3school/hmn/html/page-layout/"><span class="ordinal">20</span><span>Layout thiab teb tsim</span></a><a class="lesson-link" href="/w3school/hmn/html/form-controls/"><span class="ordinal">21</span><span>Xaiv ib daim ntawv tswj</span></a><a class="lesson-link" href="/w3school/hmn/html/input-reference/"><span class="ordinal">22</span><span>Input hom thiab xa cov ntsiab lus</span></a><a class="lesson-link" href="/w3school/hmn/html/dialogs/"><span class="ordinal">23</span><span>Nyees khawm, dialogs thiab tsom</span></a><a class="lesson-link" href="/w3school/hmn/html/vector-media/"><span class="ordinal">24</span><span>Graphics, video thiab suab</span></a><a class="lesson-link" href="/w3school/hmn/html/inclusive/"><span class="ordinal">25</span><span>Kev nkag mus tau los ntawm kev sib tham</span></a><a class="lesson-link" href="/w3school/hmn/html/browser-apis/"><span class="ordinal">26</span><span>Browser APIs hauv cov duab</span></a><a class="lesson-link" href="/w3school/hmn/html/publishing/" aria-current="page"><span class="ordinal">27</span><span>Kev ua tau zoo thiab kev tshawb pom</span></a><div class="topic-links" role="group" aria-label="Cov ntsiab lus hauv tshooj no"><a class="" href="#loading">Load tam sim no lossis tom qab ntawd</a><a class="" href="#search">Ib nplooj ntawv tshawb fawb</a><a class="" href="#language">Lus, tsab ntawv thiab cheeb tsam</a><a class="" href="#http">Kev thov, cov txheej txheem thiab cov xwm txheej</a><a class="" href="#units">Hloov pixels thiab ems</a></div></section><section><h3>Tej yaam num thiab siv</h3><a class="lesson-link" href="/w3school/hmn/html/mini-projects/"><span class="ordinal">28</span><span>Yim qhov ua haujlwm pom</span></a><a class="lesson-link" href="/w3school/hmn/html/field-reference/"><span class="ordinal">29</span><span>Visual HTML siv</span></a><a class="lesson-link" href="/w3school/hmn/html/reference-map/"><span class="ordinal">30</span><span>Los ntawm cov lus nug mus rau kev siv</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>Kev ua tau zoo thiab kev tshawb pom</h1></header><section class="topic-card" id="loading">
+  <h2>Load tam sim no lossis tom qab ntawd</h2>
+  <p>Lazy loading cia tus browser ncua ib daim duab offscreen. Khaws nws qhov ntev kom cov ntawv nyob twj ywm tso.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML qhov chaw</h3><pre dir="ltr"><code>&lt;img src=&quot;moon.webp&quot; alt=&quot;Moon&quot;
+ width=&quot;320&quot; height=&quot;160&quot; loading=&quot;lazy&quot;&gt;</code></pre></div>
+    <div class="topic-result"><h3>Daim duab</h3><iframe title="Load tam sim no lossis tom qab ntawd · Daim duab" src="/w3school/assets/demos/html/publishing/loading.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="search">
+  <h2>Ib nplooj ntawv tshawb fawb</h2>
+  <p>Lub npe piav qhia thiab cov ntsiab lus pab tus nyeem ntawv paub txog qhov kev kawm. Qhov piv txwv qhia tau ib qho kev tshawb nrhiav tau.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML qhov chaw</h3><pre dir="ltr"><code>&lt;title&gt;Moonrise map · Atlas&lt;/title&gt;
+&lt;meta name=&quot;description&quot; content=&quot;Find the Moon at 21:00 UTC.&quot;&gt;</code></pre></div>
+    <div class="topic-result"><h3>Daim duab</h3><iframe title="Ib nplooj ntawv tshawb fawb · Daim duab" src="/w3school/assets/demos/html/publishing/search.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="language">
+  <h2>Lus, tsab ntawv thiab cheeb tsam</h2>
+  <p>Thawj subtag qhia cov lus. Ib tsab ntawv xaiv los yog cheeb tsam ua rau lub cim tshwj xeeb. Kos cov ntawv qhia kev sib cais.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML qhov chaw</h3><pre dir="ltr"><code>&lt;p lang=&quot;zh-Hant&quot;&gt;月亮&lt;/p&gt;
+&lt;p lang=&quot;en-GB&quot;&gt;Moon&lt;/p&gt;
+&lt;p lang=&quot;ar&quot; dir=&quot;rtl&quot;&gt;القمر&lt;/p&gt;</code></pre><div class="topic-editor" hidden data-edit="Kho kom raug HTML" data-run="Qhia qhov tshwm sim" data-retry="Sim dua"><textarea aria-label="Kho kom raug HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Kho kom raug HTML</button><button type="button" data-reset-topic>Rov pib dua</button></div></div>
+    <div class="topic-result"><h3>Browser saib ua ntej</h3><iframe title="Lus, tsab ntawv thiab cheeb tsam · Browser saib ua ntej" src="/w3school/assets/demos/html/publishing/language.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+<a class="topic-reference" href="https://www.w3schools.com/tags/ref_language_codes.asp">W3Schools · Lus, tsab ntawv thiab cheeb tsam</a></section>
+<section class="topic-card" id="http">
+  <h2>Kev thov, cov txheej txheem thiab cov xwm txheej</h2>
+  <p>TAU retrieves ib qhov chaw. POST xa cov ntaub ntawv rau kev ua haujlwm. Cov lus teb muaj xwm txheej; piv kev vam meej, redirect thiab tsis muaj peev txheej.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTTP</h3><pre dir="ltr"><code>GET /moon.html HTTP/1.1
+Host: atlas.example</code></pre></div>
+    <div class="topic-result"><h3>Daim duab</h3><iframe title="Kev thov, cov txheej txheem thiab cov xwm txheej · Daim duab" src="/w3school/assets/demos/html/publishing/http.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+<a class="topic-reference" href="https://www.w3schools.com/tags/ref_httpmessages.asp">W3Schools · Kev thov, cov txheej txheem thiab cov xwm txheej</a></section>
+<section class="topic-card" id="units">
+  <h2>Hloov pixels thiab ems</h2>
+  <p>Rau font loj, em siv niam txiv font loj. Hloov qhov loj ntawm niam txiv thiab saib tib yam ua rau qhov sib txawv pixel tshwm sim.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML qhov chaw</h3><pre dir="ltr"><code>&lt;div style=&quot;font-size:16px&quot;&gt;&lt;b style=&quot;font-size:1.5em&quot;&gt;Aa&lt;/b&gt;&lt;/div&gt;</code></pre></div>
+    <div class="topic-result"><h3>Daim duab</h3><iframe title="Hloov pixels thiab ems · Daim duab" src="/w3school/assets/demos/html/publishing/units.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+<a class="topic-reference" href="https://www.w3schools.com/tags/ref_pxtoemconversion.asp">W3Schools · Hloov pixels thiab ems</a></section>
+<nav class="paging"><a href="/w3school/hmn/html/browser-apis/"><small>Yav dhau los zaj lus qhia</small>Browser APIs hauv cov duab</a><a href="/w3school/hmn/html/mini-projects/"><small>Tom ntej no zaj lus qhia</small>Yim qhov ua haujlwm pom</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

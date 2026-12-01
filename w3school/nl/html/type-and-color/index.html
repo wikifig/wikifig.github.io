@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="nl" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>Type lezen en kleuren mengen · HTML in afbeeldingen · WikiFig</title>
+<meta name="description" content="Gebruik niveaus om nesten uit te drukken. Een paginatitel kan secties bevatten, en elke sectie kan subsecties bevatten.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/nl/html/type-and-color/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/atlas.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/nl/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/nl/html/">HTML</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/nl/html/type-and-color/">Type lezen en kleuren mengen</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="Cursusoverzicht"><i class="sidebar-icon" aria-hidden="true"></i><span>Cursusoverzicht</span></summary><nav aria-label="Cursusoverzicht"><a class="lesson-link" href="/w3school/nl/html/"><span>Cursusoverzicht</span></a><section><h3>Structuur en tekst</h3><a class="lesson-link" href="/w3school/nl/html/first-page/"><span class="ordinal">01</span><span>Waar begint een pagina?</span></a><a class="lesson-link" href="/w3school/nl/html/dom-tree/"><span class="ordinal">02</span><span>Hoe worden tags een boom?</span></a><a class="lesson-link" href="/w3school/nl/html/text/"><span class="ordinal">03</span><span>Geef woorden een hiërarchie</span></a><a class="lesson-link" href="/w3school/nl/html/lists/"><span class="ordinal">04</span><span>Wanneer is de volgorde van belang?</span></a></section><section><h3>Koppelingen en gegevens</h3><a class="lesson-link" href="/w3school/nl/html/links/"><span class="ordinal">05</span><span>Hoe vindt een link zijn doel?</span></a><a class="lesson-link" href="/w3school/nl/html/images/"><span class="ordinal">06</span><span>Wat gebeurt er als een afbeelding ontbreekt?</span></a><a class="lesson-link" href="/w3school/nl/html/tables/"><span class="ordinal">07</span><span>Lees een tabel per rij en kolom</span></a><a class="lesson-link" href="/w3school/nl/html/styles/"><span class="ordinal">08</span><span>Welke elementen delen een stijl?</span></a></section><section><h3>Indeling en interactie</h3><a class="lesson-link" href="/w3school/nl/html/landmarks/"><span class="ordinal">09</span><span>Geef de pagina een kaart</span></a><a class="lesson-link" href="/w3school/nl/html/forms/"><span class="ordinal">10</span><span>Verbind een label aan een veld</span></a><a class="lesson-link" href="/w3school/nl/html/details/"><span class="ordinal">11</span><span>Onthul een verborgen observatie</span></a><a class="lesson-link" href="/w3school/nl/html/field-guide/"><span class="ordinal">12</span><span>Bouw je eigen veldgids</span></a></section><section><h3>Geïllustreerde hoofdstukken</h3><a class="lesson-link" href="/w3school/nl/html/markup/"><span class="ordinal">13</span><span>Bestanden, elementen en attributen</span></a><a class="lesson-link" href="/w3school/nl/html/reading/"><span class="ordinal">14</span><span>Tekst, citaten en karakters</span></a><a class="lesson-link" href="/w3school/nl/html/type-and-color/" aria-current="page"><span class="ordinal">15</span><span>Type lezen en kleuren mengen</span></a><div class="topic-links" role="group" aria-label="Onderwerpen in dit hoofdstuk"><a class="" href="#headings">Kopniveaus</a><a class="" href="#rgb">Meng drie lichtkanalen</a><a class="" href="#hex">Hexadecimale paren</a><a class="" href="#hsl">Draai aan de tintknop</a><a class="" href="#text-elements">Afkortingen en tekstrichting</a><a class="" href="#ordered">Een lijst starten en nesten</a></div><a class="lesson-link" href="/w3school/nl/html/paint/"><span class="ordinal">16</span><span>Kleur en CSS</span></a><a class="lesson-link" href="/w3school/nl/html/paths/"><span class="ordinal">17</span><span>Links, paden en ingesloten pagina&#x27;s</span></a><a class="lesson-link" href="/w3school/nl/html/image-tools/"><span class="ordinal">18</span><span>Afbeeldingen en responsieve bronnen</span></a><a class="lesson-link" href="/w3school/nl/html/table-lab/"><span class="ordinal">19</span><span>Anatomie van een tafel</span></a><a class="lesson-link" href="/w3school/nl/html/page-layout/"><span class="ordinal">20</span><span>Lay-out en responsief ontwerp</span></a><a class="lesson-link" href="/w3school/nl/html/form-controls/"><span class="ordinal">21</span><span>Een formulierbesturingselement kiezen</span></a><a class="lesson-link" href="/w3school/nl/html/input-reference/"><span class="ordinal">22</span><span>Invoertypen en inzendingsdetails</span></a><a class="lesson-link" href="/w3school/nl/html/dialogs/"><span class="ordinal">23</span><span>Knoppen, dialoogvensters en focus</span></a><a class="lesson-link" href="/w3school/nl/html/vector-media/"><span class="ordinal">24</span><span>Grafisch, video en geluid</span></a><a class="lesson-link" href="/w3school/nl/html/inclusive/"><span class="ordinal">25</span><span>Bereikbaarheid door interactie</span></a><a class="lesson-link" href="/w3school/nl/html/browser-apis/"><span class="ordinal">26</span><span>Browser-API&#x27;s in afbeeldingen</span></a><a class="lesson-link" href="/w3school/nl/html/publishing/"><span class="ordinal">27</span><span>Prestaties en ontdekking</span></a></section><section><h3>Projecten en referentie</h3><a class="lesson-link" href="/w3school/nl/html/mini-projects/"><span class="ordinal">28</span><span>Acht visuele projecten</span></a><a class="lesson-link" href="/w3school/nl/html/field-reference/"><span class="ordinal">29</span><span>Visuele HTML-referentie</span></a><a class="lesson-link" href="/w3school/nl/html/reference-map/"><span class="ordinal">30</span><span>Van vraag naar referentie</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>Type lezen en kleuren mengen</h1></header><section class="topic-card" id="headings">
+  <h2>Kopniveaus</h2>
+  <p>Gebruik niveaus om nesten uit te drukken. Een paginatitel kan secties bevatten, en elke sectie kan subsecties bevatten.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML-bron</h3><pre dir="ltr"><code>&lt;h1&gt;Atlas&lt;/h1&gt;&lt;h2&gt;Moon&lt;/h2&gt;&lt;h3&gt;Orbit&lt;/h3&gt;</code></pre></div>
+    <div class="topic-result"><h3>Diagram</h3><iframe title="Kopniveaus · Diagram" src="/w3school/assets/demos/html/type-and-color/headings.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="rgb">
+  <h2>Meng drie lichtkanalen</h2>
+  <p>Verander het rode kanaal terwijl u groen en blauw constant houdt. Het staal en de RGB-waarde worden samen bijgewerkt.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML-bron</h3><pre dir="ltr"><code>&lt;input id=&quot;red&quot; aria-label=&quot;Red&quot; type=&quot;range&quot; min=&quot;0&quot; max=&quot;255&quot; value=&quot;30&quot;&gt;
+&lt;output id=&quot;rgb&quot;&gt;&lt;/output&gt;
+&lt;script&gt;function paint(){const v=&quot;rgb(&quot;+red.value+&quot;, 128, 128)&quot;;rgb.style.borderBottom=&quot;16px solid &quot;+v;rgb.value=v} red.oninput=paint;paint()&lt;/script&gt;</code></pre><div class="topic-editor" hidden data-edit="HTML bewerken" data-run="Resultaat weergeven" data-retry="Probeer het opnieuw"><textarea aria-label="HTML bewerken" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTML bewerken</button><button type="button" data-reset-topic>Opnieuw instellen</button></div></div>
+    <div class="topic-result"><h3>Browservoorbeeld</h3><iframe title="Meng drie lichtkanalen · Browservoorbeeld" src="/w3school/assets/demos/html/type-and-color/rgb.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="hex">
+  <h2>Hexadecimale paren</h2>
+  <p>Lees de zes cijfers in paren. Het eerste paar controleert rood, het tweede groen en het derde blauw.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML-bron</h3><pre dir="ltr"><code>&lt;b style=&quot;color:#ff0000&quot;&gt;FF&lt;/b&gt;
+&lt;b style=&quot;color:#008000&quot;&gt;80&lt;/b&gt;
+&lt;b style=&quot;color:#0000ff&quot;&gt;00&lt;/b&gt;</code></pre></div>
+    <div class="topic-result"><h3>Diagram</h3><iframe title="Hexadecimale paren · Diagram" src="/w3school/assets/demos/html/type-and-color/hex.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="hsl">
+  <h2>Draai aan de tintknop</h2>
+  <p>Hue beweegt zich rond een cirkel. Verzadiging en lichtheid blijven onveranderd terwijl deze regelaar de tint roteert.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML-bron</h3><pre dir="ltr"><code>&lt;input id=&quot;hue&quot; aria-label=&quot;Hue&quot; type=&quot;range&quot; min=&quot;0&quot; max=&quot;360&quot; value=&quot;165&quot;&gt;
+&lt;output id=&quot;sw&quot;&gt;&lt;/output&gt;&lt;script&gt;function paint(){sw.value=hue.value+&quot;°&quot;;sw.style.borderBottom=&quot;18px solid hsl(&quot;+hue.value+&quot; 70% 45%)&quot;}hue.oninput=paint;paint()&lt;/script&gt;</code></pre><div class="topic-editor" hidden data-edit="HTML bewerken" data-run="Resultaat weergeven" data-retry="Probeer het opnieuw"><textarea aria-label="HTML bewerken" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTML bewerken</button><button type="button" data-reset-topic>Opnieuw instellen</button></div></div>
+    <div class="topic-result"><h3>Browservoorbeeld</h3><iframe title="Draai aan de tintknop · Browservoorbeeld" src="/w3school/assets/demos/html/type-and-color/hsl.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="text-elements">
+  <h2>Afkortingen en tekstrichting</h2>
+  <p>Beweeg over de afkorting om de uitbreiding ervan te lezen. Vergelijk dezelfde letters in tegengestelde richtingen eronder.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML-bron</h3><pre dir="ltr"><code>&lt;abbr title=&quot;Coordinated Universal Time&quot;&gt;UTC&lt;/abbr&gt;
+&lt;p&gt;ABC · &lt;bdo dir=&quot;rtl&quot;&gt;ABC&lt;/bdo&gt;&lt;/p&gt;</code></pre><div class="topic-editor" hidden data-edit="HTML bewerken" data-run="Resultaat weergeven" data-retry="Probeer het opnieuw"><textarea aria-label="HTML bewerken" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTML bewerken</button><button type="button" data-reset-topic>Opnieuw instellen</button></div></div>
+    <div class="topic-result"><h3>Browservoorbeeld</h3><iframe title="Afkortingen en tekstrichting · Browservoorbeeld" src="/w3school/assets/demos/html/type-and-color/text-elements.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="ordered">
+  <h2>Een lijst starten en nesten</h2>
+  <p>Stel het nummerbegin in op drie. Het geneste opsommingsteken hoort bij het eerste genummerde item.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML-bron</h3><pre dir="ltr"><code>&lt;ol start=&quot;3&quot;&gt;&lt;li&gt;Moon&lt;ul&gt;&lt;li&gt;UTC&lt;/li&gt;&lt;/ul&gt;&lt;/li&gt;&lt;li&gt;Mars&lt;/li&gt;&lt;/ol&gt;</code></pre><div class="topic-editor" hidden data-edit="HTML bewerken" data-run="Resultaat weergeven" data-retry="Probeer het opnieuw"><textarea aria-label="HTML bewerken" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTML bewerken</button><button type="button" data-reset-topic>Opnieuw instellen</button></div></div>
+    <div class="topic-result"><h3>Browservoorbeeld</h3><iframe title="Een lijst starten en nesten · Browservoorbeeld" src="/w3school/assets/demos/html/type-and-color/ordered.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<nav class="paging"><a href="/w3school/nl/html/reading/"><small>Vorige les</small>Tekst, citaten en karakters</a><a href="/w3school/nl/html/paint/"><small>Volgende les</small>Kleur en CSS</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="cs" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>Osm vizuálních projektů · HTML v obrázcích · WikiFig</title>
+<meta name="description" content="Dejte kartě nadpis a označte čas pozorování. Porovnejte titul a jeho podpůrné detaily.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/cs/html/mini-projects/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/atlas.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/cs/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/cs/html/">HTML</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/cs/html/mini-projects/">Osm vizuálních projektů</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="Osnova kurzu"><i class="sidebar-icon" aria-hidden="true"></i><span>Osnova kurzu</span></summary><nav aria-label="Osnova kurzu"><a class="lesson-link" href="/w3school/cs/html/"><span>Přehled kurzu</span></a><section><h3>Struktura a text</h3><a class="lesson-link" href="/w3school/cs/html/first-page/"><span class="ordinal">01</span><span>Kde začíná stránka?</span></a><a class="lesson-link" href="/w3school/cs/html/dom-tree/"><span class="ordinal">02</span><span>Jak se z tagů stane strom?</span></a><a class="lesson-link" href="/w3school/cs/html/text/"><span class="ordinal">03</span><span>Dejte slovům hierarchii</span></a><a class="lesson-link" href="/w3school/cs/html/lists/"><span class="ordinal">04</span><span>Kdy na pořadí záleží?</span></a></section><section><h3>Odkazy a data</h3><a class="lesson-link" href="/w3school/cs/html/links/"><span class="ordinal">05</span><span>Jak odkaz najde svůj cíl?</span></a><a class="lesson-link" href="/w3school/cs/html/images/"><span class="ordinal">06</span><span>Co se stane, když obrázek chybí?</span></a><a class="lesson-link" href="/w3school/cs/html/tables/"><span class="ordinal">07</span><span>Přečtěte si tabulku po řádcích a sloupcích</span></a><a class="lesson-link" href="/w3school/cs/html/styles/"><span class="ordinal">08</span><span>Které prvky sdílejí styl?</span></a></section><section><h3>Rozložení a interakce</h3><a class="lesson-link" href="/w3school/cs/html/landmarks/"><span class="ordinal">09</span><span>Dejte stránce mapu</span></a><a class="lesson-link" href="/w3school/cs/html/forms/"><span class="ordinal">10</span><span>Připojte štítek k poli</span></a><a class="lesson-link" href="/w3school/cs/html/details/"><span class="ordinal">11</span><span>Odhalte skryté pozorování</span></a><a class="lesson-link" href="/w3school/cs/html/field-guide/"><span class="ordinal">12</span><span>Sestavte si svého vlastního terénního průvodce</span></a></section><section><h3>Ilustrované kapitoly</h3><a class="lesson-link" href="/w3school/cs/html/markup/"><span class="ordinal">13</span><span>Soubory, prvky a atributy</span></a><a class="lesson-link" href="/w3school/cs/html/reading/"><span class="ordinal">14</span><span>Text, citace a znaky</span></a><a class="lesson-link" href="/w3school/cs/html/type-and-color/"><span class="ordinal">15</span><span>Čtení typu a míchání barev</span></a><a class="lesson-link" href="/w3school/cs/html/paint/"><span class="ordinal">16</span><span>Barva a CSS</span></a><a class="lesson-link" href="/w3school/cs/html/paths/"><span class="ordinal">17</span><span>Odkazy, cesty a vložené stránky</span></a><a class="lesson-link" href="/w3school/cs/html/image-tools/"><span class="ordinal">18</span><span>Obrázky a responzivní zdroje</span></a><a class="lesson-link" href="/w3school/cs/html/table-lab/"><span class="ordinal">19</span><span>Anatomie stolu</span></a><a class="lesson-link" href="/w3school/cs/html/page-layout/"><span class="ordinal">20</span><span>Rozložení a responzivní design</span></a><a class="lesson-link" href="/w3school/cs/html/form-controls/"><span class="ordinal">21</span><span>Výběr ovládacího prvku formuláře</span></a><a class="lesson-link" href="/w3school/cs/html/input-reference/"><span class="ordinal">22</span><span>Typy vstupů a podrobnosti odeslání</span></a><a class="lesson-link" href="/w3school/cs/html/dialogs/"><span class="ordinal">23</span><span>Tlačítka, dialogy a zaměření</span></a><a class="lesson-link" href="/w3school/cs/html/vector-media/"><span class="ordinal">24</span><span>Grafika, video a zvuk</span></a><a class="lesson-link" href="/w3school/cs/html/inclusive/"><span class="ordinal">25</span><span>Přístupnost interakcí</span></a><a class="lesson-link" href="/w3school/cs/html/browser-apis/"><span class="ordinal">26</span><span>Rozhraní API prohlížeče v obrázcích</span></a><a class="lesson-link" href="/w3school/cs/html/publishing/"><span class="ordinal">27</span><span>Výkon a objevování</span></a></section><section><h3>Projekty a reference</h3><a class="lesson-link" href="/w3school/cs/html/mini-projects/" aria-current="page"><span class="ordinal">28</span><span>Osm vizuálních projektů</span></a><div class="topic-links" role="group" aria-label="Témata v této kapitole"><a class="" href="#profile">Karta pozorovatele</a><a class="" href="#badge">Barevně označený stav</a><a class="" href="#log">Kompaktní pozorovací deník</a><a class="" href="#contents">Propojený notebook</a><a class="" href="#cards">Flexibilní galerie</a><a class="" href="#article">Přístupný článek</a><a class="" href="#booking">Rezervační formulář</a><a class="" href="#player">Zvuková pohlednice</a></div><a class="lesson-link" href="/w3school/cs/html/field-reference/"><span class="ordinal">29</span><span>Vizuální HTML reference</span></a><a class="lesson-link" href="/w3school/cs/html/reference-map/"><span class="ordinal">30</span><span>Od otázky k referenci</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>Osm vizuálních projektů</h1></header><section class="topic-card" id="profile">
+  <h2>Karta pozorovatele</h2>
+  <p>Dejte kartě nadpis a označte čas pozorování. Porovnejte titul a jeho podpůrné detaily.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>zdroj HTML</h3><pre dir="ltr"><code>&lt;article&gt;&lt;h2&gt;Lin&lt;/h2&gt;&lt;p&gt;☾ &lt;time datetime=&quot;21:00&quot;&gt;21:00 UTC&lt;/time&gt;&lt;/p&gt;&lt;/article&gt;</code></pre><div class="topic-editor" hidden data-edit="Upravit HTML" data-run="Zobrazit výsledek" data-retry="Zkuste to znovu"><textarea aria-label="Upravit HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Upravit HTML</button><button type="button" data-reset-topic>Resetovat</button></div></div>
+    <div class="topic-result"><h3>Náhled prohlížeče</h3><iframe title="Karta pozorovatele · Náhled prohlížeče" src="/w3school/assets/demos/html/mini-projects/profile.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="badge">
+  <h2>Barevně označený stav</h2>
+  <p>Použijte symbol i slovo, aby význam přežil i bez barvy.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>zdroj HTML</h3><pre dir="ltr"><code>&lt;b style=&quot;color:#156049;background:#deeedf;padding:6px&quot;&gt;✓ Ready&lt;/b&gt;
+&lt;b style=&quot;color:#744716;background:#fff0cc;padding:6px&quot;&gt;… Wait&lt;/b&gt;</code></pre><div class="topic-editor" hidden data-edit="Upravit HTML" data-run="Zobrazit výsledek" data-retry="Zkuste to znovu"><textarea aria-label="Upravit HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Upravit HTML</button><button type="button" data-reset-topic>Resetovat</button></div></div>
+    <div class="topic-result"><h3>Náhled prohlížeče</h3><iframe title="Barevně označený stav · Náhled prohlížeče" src="/w3school/assets/demos/html/mini-projects/badge.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="log">
+  <h2>Kompaktní pozorovací deník</h2>
+  <p>Pomocí záhlaví sloupců vyhledejte čas a cíl pro každý záznam.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>zdroj HTML</h3><pre dir="ltr"><code>&lt;table&gt;&lt;caption&gt;UTC&lt;/caption&gt;&lt;tr&gt;&lt;th&gt;Time&lt;/th&gt;&lt;th&gt;Target&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;20:10&lt;/td&gt;&lt;td&gt;Io&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;21:00&lt;/td&gt;&lt;td&gt;Moon&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</code></pre><div class="topic-editor" hidden data-edit="Upravit HTML" data-run="Zobrazit výsledek" data-retry="Zkuste to znovu"><textarea aria-label="Upravit HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Upravit HTML</button><button type="button" data-reset-topic>Resetovat</button></div></div>
+    <div class="topic-result"><h3>Náhled prohlížeče</h3><iframe title="Kompaktní pozorovací deník · Náhled prohlížeče" src="/w3school/assets/demos/html/mini-projects/log.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="contents">
+  <h2>Propojený notebook</h2>
+  <p>Přejít z obsahu na odpovídající ID sekce. Cíl je zvýrazněn.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>zdroj HTML</h3><pre dir="ltr"><code>&lt;nav&gt;&lt;a href=&quot;#io&quot;&gt;Io&lt;/a&gt; · &lt;a href=&quot;#eu&quot;&gt;Europa&lt;/a&gt;&lt;/nav&gt;
+&lt;p id=&quot;io&quot;&gt;Io · 1.77 d&lt;/p&gt;&lt;p id=&quot;eu&quot;&gt;Europa · 3.55 d&lt;/p&gt;</code></pre><div class="topic-editor" hidden data-edit="Upravit HTML" data-run="Zobrazit výsledek" data-retry="Zkuste to znovu"><textarea aria-label="Upravit HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Upravit HTML</button><button type="button" data-reset-topic>Resetovat</button></div></div>
+    <div class="topic-result"><h3>Náhled prohlížeče</h3><iframe title="Propojený notebook · Náhled prohlížeče" src="/w3school/assets/demos/html/mini-projects/contents.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="cards">
+  <h2>Flexibilní galerie</h2>
+  <p>Flex wrap umožňuje galerii přesunout další karty do nového řádku. Změňte velikost krabice pomocí posuvníku.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>zdroj HTML</h3><pre dir="ltr"><code>&lt;input type=&quot;range&quot; aria-label=&quot;Width&quot; min=&quot;80&quot; max=&quot;250&quot; value=&quot;170&quot; oninput=&quot;cards.style.width=this.value+&#x27;px&#x27;&quot;&gt;
+&lt;div id=&quot;cards&quot; style=&quot;display:flex;flex-wrap:wrap;width:170px;gap:4px&quot;&gt;&lt;b&gt;☾ Moon&lt;/b&gt;&lt;b&gt;✦ Vega&lt;/b&gt;&lt;b&gt;◎ Mars&lt;/b&gt;&lt;/div&gt;</code></pre><div class="topic-editor" hidden data-edit="Upravit HTML" data-run="Zobrazit výsledek" data-retry="Zkuste to znovu"><textarea aria-label="Upravit HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Upravit HTML</button><button type="button" data-reset-topic>Resetovat</button></div></div>
+    <div class="topic-result"><h3>Náhled prohlížeče</h3><iframe title="Flexibilní galerie · Náhled prohlížeče" src="/w3school/assets/demos/html/mini-projects/cards.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="article">
+  <h2>Přístupný článek</h2>
+  <p>Postupujte podle pořadí orientačních bodů. Popisný nadpis stránky pojmenovává článek před jeho poznámkami.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>zdroj HTML</h3><pre dir="ltr"><code>&lt;header&gt;Atlas&lt;/header&gt;&lt;main&gt;&lt;article&gt;&lt;h2&gt;Moonrise&lt;/h2&gt;&lt;p&gt;21:00 · East&lt;/p&gt;&lt;/article&gt;&lt;/main&gt;&lt;footer&gt;Lin&lt;/footer&gt;</code></pre><div class="topic-editor" hidden data-edit="Upravit HTML" data-run="Zobrazit výsledek" data-retry="Zkuste to znovu"><textarea aria-label="Upravit HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Upravit HTML</button><button type="button" data-reset-topic>Resetovat</button></div></div>
+    <div class="topic-result"><h3>Náhled prohlížeče</h3><iframe title="Přístupný článek · Náhled prohlížeče" src="/w3school/assets/demos/html/mini-projects/article.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="booking">
+  <h2>Rezervační formulář</h2>
+  <p>Vyberte datum pozorování a cíl. Požadované datum zabraňuje prázdnému odeslání.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>zdroj HTML</h3><pre dir="ltr"><code>&lt;form&gt;&lt;label&gt;UTC &lt;input type=&quot;date&quot; required&gt;&lt;/label&gt;&lt;br&gt;&lt;label&gt;☾ &lt;select name=&quot;target&quot;&gt;&lt;option&gt;Moon&lt;/option&gt;&lt;option&gt;Io&lt;/option&gt;&lt;/select&gt;&lt;/label&gt; &lt;button&gt;✓&lt;/button&gt;&lt;/form&gt;</code></pre><div class="topic-editor" hidden data-edit="Upravit HTML" data-run="Zobrazit výsledek" data-retry="Zkuste to znovu"><textarea aria-label="Upravit HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Upravit HTML</button><button type="button" data-reset-topic>Resetovat</button></div></div>
+    <div class="topic-result"><h3>Náhled prohlížeče</h3><iframe title="Rezervační formulář · Náhled prohlížeče" src="/w3school/assets/demos/html/mini-projects/booking.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="player">
+  <h2>Zvuková pohlednice</h2>
+  <p>Spárujte obrázek s titulkem s krátkým zvukem. Divák si vybere, kdy začne přehrávání.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>zdroj HTML</h3><pre dir="ltr"><code>&lt;figure&gt;&lt;img src=&quot;/pages/home/blue-marble.webp&quot; alt=&quot;Earth&quot; width=&quot;110&quot;&gt;&lt;figcaption&gt;Earth · 01&lt;/figcaption&gt;&lt;/figure&gt;
+&lt;audio controls src=&quot;/w3school/assets/media/orbit.wav&quot;&gt;&lt;/audio&gt;</code></pre><div class="topic-editor" hidden data-edit="Upravit HTML" data-run="Zobrazit výsledek" data-retry="Zkuste to znovu"><textarea aria-label="Upravit HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Upravit HTML</button><button type="button" data-reset-topic>Resetovat</button></div></div>
+    <div class="topic-result"><h3>Náhled prohlížeče</h3><iframe title="Zvuková pohlednice · Náhled prohlížeče" src="/w3school/assets/demos/html/mini-projects/player.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<nav class="paging"><a href="/w3school/cs/html/publishing/"><small>Předchozí lekce</small>Výkon a objevování</a><a href="/w3school/cs/html/field-reference/"><small>Další lekce</small>Vizuální HTML reference</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

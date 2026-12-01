@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="no" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>Bilder og responsive kilder · HTML i bilder · WikiFig</title>
+<meta name="description" content="Klikk på venstre eller høyre område av det samme bildet. Hvert rektangel peker på et annet fragment.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/no/html/image-tools/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/atlas.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/no/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/no/html/">HTML</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/no/html/image-tools/">Bilder og responsive kilder</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="Kursoversikt"><i class="sidebar-icon" aria-hidden="true"></i><span>Kursoversikt</span></summary><nav aria-label="Kursoversikt"><a class="lesson-link" href="/w3school/no/html/"><span>Kursoversikt</span></a><section><h3>Struktur og tekst</h3><a class="lesson-link" href="/w3school/no/html/first-page/"><span class="ordinal">01</span><span>Hvor begynner en side?</span></a><a class="lesson-link" href="/w3school/no/html/dom-tree/"><span class="ordinal">02</span><span>Hvordan blir tagger til et tre?</span></a><a class="lesson-link" href="/w3school/no/html/text/"><span class="ordinal">03</span><span>Gi ordene et hierarki</span></a><a class="lesson-link" href="/w3school/no/html/lists/"><span class="ordinal">04</span><span>Når er rekkefølgen viktig?</span></a></section><section><h3>Lenker og data</h3><a class="lesson-link" href="/w3school/no/html/links/"><span class="ordinal">05</span><span>Hvordan finner en lenke målet sitt?</span></a><a class="lesson-link" href="/w3school/no/html/images/"><span class="ordinal">06</span><span>Hva skjer hvis et bilde mangler?</span></a><a class="lesson-link" href="/w3school/no/html/tables/"><span class="ordinal">07</span><span>Les en tabell for rad og kolonne</span></a><a class="lesson-link" href="/w3school/no/html/styles/"><span class="ordinal">08</span><span>Hvilke elementer deler en stil?</span></a></section><section><h3>Layout og samhandling</h3><a class="lesson-link" href="/w3school/no/html/landmarks/"><span class="ordinal">09</span><span>Gi siden et kart</span></a><a class="lesson-link" href="/w3school/no/html/forms/"><span class="ordinal">10</span><span>Koble en etikett til et felt</span></a><a class="lesson-link" href="/w3school/no/html/details/"><span class="ordinal">11</span><span>Avslør en skjult observasjon</span></a><a class="lesson-link" href="/w3school/no/html/field-guide/"><span class="ordinal">12</span><span>Bygg din egen feltguide</span></a></section><section><h3>Illustrerte kapitler</h3><a class="lesson-link" href="/w3school/no/html/markup/"><span class="ordinal">13</span><span>Filer, elementer og attributter</span></a><a class="lesson-link" href="/w3school/no/html/reading/"><span class="ordinal">14</span><span>Tekst, sitater og tegn</span></a><a class="lesson-link" href="/w3school/no/html/type-and-color/"><span class="ordinal">15</span><span>Lesetype og blandingsfarger</span></a><a class="lesson-link" href="/w3school/no/html/paint/"><span class="ordinal">16</span><span>Farge og CSS</span></a><a class="lesson-link" href="/w3school/no/html/paths/"><span class="ordinal">17</span><span>Lenker, stier og innebygde sider</span></a><a class="lesson-link" href="/w3school/no/html/image-tools/" aria-current="page"><span class="ordinal">18</span><span>Bilder og responsive kilder</span></a><div class="topic-links" role="group" aria-label="Emner i dette kapittelet"><a class="" href="#map">Bildekart</a><a class="" href="#background">Bakgrunnsbilder</a><a class="" href="#picture">Art direction med bilde</a><a class="" href="#resolution">Oppløsning og reservert plass</a></div><a class="lesson-link" href="/w3school/no/html/table-lab/"><span class="ordinal">19</span><span>Anatomi av et bord</span></a><a class="lesson-link" href="/w3school/no/html/page-layout/"><span class="ordinal">20</span><span>Layout og responsivt design</span></a><a class="lesson-link" href="/w3school/no/html/form-controls/"><span class="ordinal">21</span><span>Velge en skjemakontroll</span></a><a class="lesson-link" href="/w3school/no/html/input-reference/"><span class="ordinal">22</span><span>Inndatatyper og innsendingsdetaljer</span></a><a class="lesson-link" href="/w3school/no/html/dialogs/"><span class="ordinal">23</span><span>Knapper, dialoger og fokus</span></a><a class="lesson-link" href="/w3school/no/html/vector-media/"><span class="ordinal">24</span><span>Grafikk, video og lyd</span></a><a class="lesson-link" href="/w3school/no/html/inclusive/"><span class="ordinal">25</span><span>Tilgjengelighet ved interaksjon</span></a><a class="lesson-link" href="/w3school/no/html/browser-apis/"><span class="ordinal">26</span><span>Nettleser-API-er i bilder</span></a><a class="lesson-link" href="/w3school/no/html/publishing/"><span class="ordinal">27</span><span>Ytelse og oppdagelse</span></a></section><section><h3>Prosjekter og referanse</h3><a class="lesson-link" href="/w3school/no/html/mini-projects/"><span class="ordinal">28</span><span>Åtte visuelle prosjekter</span></a><a class="lesson-link" href="/w3school/no/html/field-reference/"><span class="ordinal">29</span><span>Visuell HTML-referanse</span></a><a class="lesson-link" href="/w3school/no/html/reference-map/"><span class="ordinal">30</span><span>Fra spørsmål til referanse</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>Bilder og responsive kilder</h1></header><section class="topic-card" id="map">
+  <h2>Bildekart</h2>
+  <p>Klikk på venstre eller høyre område av det samme bildet. Hvert rektangel peker på et annet fragment.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML-kilde</h3><pre dir="ltr"><code>&lt;img src=&quot;/pages/home/blue-marble.webp&quot; width=&quot;180&quot; height=&quot;64&quot; usemap=&quot;#sky&quot; alt=&quot;Earth&quot;&gt;
+&lt;map name=&quot;sky&quot;&gt;
+ &lt;area shape=&quot;rect&quot; coords=&quot;0,0,90,64&quot; href=&quot;#W&quot; alt=&quot;West&quot;&gt;
+ &lt;area shape=&quot;rect&quot; coords=&quot;91,0,180,64&quot; href=&quot;#E&quot; alt=&quot;East&quot;&gt;
+&lt;/map&gt;
+&lt;span id=&quot;W&quot;&gt;West&lt;/span&gt; · &lt;span id=&quot;E&quot;&gt;East&lt;/span&gt;</code></pre><div class="topic-editor" hidden data-edit="Rediger HTML" data-run="Vis resultat" data-retry="Prøv igjen"><textarea aria-label="Rediger HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Rediger HTML</button><button type="button" data-reset-topic>Tilbakestill</button></div></div>
+    <div class="topic-result"><h3>Forhåndsvisning av nettleser</h3><iframe title="Bildekart · Forhåndsvisning av nettleser" src="/w3school/assets/demos/html/image-tools/map.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="background">
+  <h2>Bakgrunnsbilder</h2>
+  <p>En bakgrunn kan dekke en boks bak teksten. Legg meningsfulle bilder i img slik at de kan ha alternativ tekst.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML-kilde</h3><pre dir="ltr"><code>&lt;div style=&quot;padding:24px;color:white;background:linear-gradient(#0007,#0007),url(/pages/home/blue-marble.webp) center/cover&quot;&gt;Earth&lt;/div&gt;</code></pre><div class="topic-editor" hidden data-edit="Rediger HTML" data-run="Vis resultat" data-retry="Prøv igjen"><textarea aria-label="Rediger HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Rediger HTML</button><button type="button" data-reset-topic>Tilbakestill</button></div></div>
+    <div class="topic-result"><h3>Forhåndsvisning av nettleser</h3><iframe title="Bakgrunnsbilder · Forhåndsvisning av nettleser" src="/w3school/assets/demos/html/image-tools/background.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="picture">
+  <h2>Art direction med bilde</h2>
+  <p>Den første matchende kilden vinner. Det siste bildet gir reserveteksten og den alternative teksten.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML-kilde</h3><pre dir="ltr"><code>&lt;picture&gt;
+ &lt;source media=&quot;(min-width: 700px)&quot; srcset=&quot;wide.jpg&quot;&gt;
+ &lt;img src=&quot;crop.jpg&quot; alt=&quot;Moon&quot;&gt;
+&lt;/picture&gt;</code></pre></div>
+    <div class="topic-result"><h3>Diagram</h3><iframe title="Art direction med bilde · Diagram" src="/w3school/assets/demos/html/image-tools/picture.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="resolution">
+  <h2>Oppløsning og reservert plass</h2>
+  <p>To bildekandidater kan oppta samme CSS-bredde. Bredde og høyde reserverer sideforholdet før lasting.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML-kilde</h3><pre dir="ltr"><code>&lt;img src=&quot;moon.png&quot; srcset=&quot;moon.png 1x, moon-2x.png 2x&quot;
+ width=&quot;80&quot; height=&quot;40&quot; alt=&quot;Moon&quot;&gt;</code></pre></div>
+    <div class="topic-result"><h3>Diagram</h3><iframe title="Oppløsning og reservert plass · Diagram" src="/w3school/assets/demos/html/image-tools/resolution.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<nav class="paging"><a href="/w3school/no/html/paths/"><small>Forrige leksjon</small>Lenker, stier og innebygde sider</a><a href="/w3school/no/html/table-lab/"><small>Neste leksjon</small>Anatomi av et bord</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

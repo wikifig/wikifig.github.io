@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="yue" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>揀緊個表格控制項 · 圖片入面嘅 HTML · WikiFig</title>
+<meta name="description" content="同名嘅圓形掣共用一個選擇。兩個都可以揀選框。">
+<link rel="canonical" href="https://wikifig.github.io/w3school/yue/html/form-controls/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/atlas.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/yue/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/yue/html/">HTML</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/yue/html/form-controls/">揀緊個表格控制項</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="課程大綱"><i class="sidebar-icon" aria-hidden="true"></i><span>課程大綱</span></summary><nav aria-label="課程大綱"><a class="lesson-link" href="/w3school/yue/html/"><span>課程概覽</span></a><section><h3>結構同文字</h3><a class="lesson-link" href="/w3school/yue/html/first-page/"><span class="ordinal">01</span><span>頁面由邊度開始？</span></a><a class="lesson-link" href="/w3school/yue/html/dom-tree/"><span class="ordinal">02</span><span>標籤點樣變成樹？</span></a><a class="lesson-link" href="/w3school/yue/html/text/"><span class="ordinal">03</span><span>畀啲字有個層級</span></a><a class="lesson-link" href="/w3school/yue/html/lists/"><span class="ordinal">04</span><span>訂單幾時重要？</span></a></section><section><h3>連結同數據</h3><a class="lesson-link" href="/w3school/yue/html/links/"><span class="ordinal">05</span><span>連結點樣搵到佢嘅目標？</span></a><a class="lesson-link" href="/w3school/yue/html/images/"><span class="ordinal">06</span><span>如果圖片唔見咗會點？</span></a><a class="lesson-link" href="/w3school/yue/html/tables/"><span class="ordinal">07</span><span>按行同欄讀取表格</span></a><a class="lesson-link" href="/w3school/yue/html/styles/"><span class="ordinal">08</span><span>邊啲元素有共同嘅風格？</span></a></section><section><h3>版面配置同互動</h3><a class="lesson-link" href="/w3school/yue/html/landmarks/"><span class="ordinal">09</span><span>畀張地圖個頁面</span></a><a class="lesson-link" href="/w3school/yue/html/forms/"><span class="ordinal">10</span><span>將標籤連接去欄位</span></a><a class="lesson-link" href="/w3school/yue/html/details/"><span class="ordinal">11</span><span>透露一個隱藏嘅觀察</span></a><a class="lesson-link" href="/w3school/yue/html/field-guide/"><span class="ordinal">12</span><span>建立你自己嘅實地指南</span></a></section><section><h3>插圖章節</h3><a class="lesson-link" href="/w3school/yue/html/markup/"><span class="ordinal">13</span><span>檔案、元素同屬性</span></a><a class="lesson-link" href="/w3school/yue/html/reading/"><span class="ordinal">14</span><span>文字、引文同字元</span></a><a class="lesson-link" href="/w3school/yue/html/type-and-color/"><span class="ordinal">15</span><span>閱讀類型同混合顏色</span></a><a class="lesson-link" href="/w3school/yue/html/paint/"><span class="ordinal">16</span><span>顏色同 CSS</span></a><a class="lesson-link" href="/w3school/yue/html/paths/"><span class="ordinal">17</span><span>連結、路徑同埋嵌入式頁面</span></a><a class="lesson-link" href="/w3school/yue/html/image-tools/"><span class="ordinal">18</span><span>圖片同埋回應來源</span></a><a class="lesson-link" href="/w3school/yue/html/table-lab/"><span class="ordinal">19</span><span>表格嘅解剖學</span></a><a class="lesson-link" href="/w3school/yue/html/page-layout/"><span class="ordinal">20</span><span>版面配置同埋回應式設計</span></a><a class="lesson-link" href="/w3school/yue/html/form-controls/" aria-current="page"><span class="ordinal">21</span><span>揀緊個表格控制項</span></a><div class="topic-links" role="group" aria-label="呢章嘅主題"><a class="" href="#choices">圓形掣同選框</a><a class="" href="#types">輸入類型</a><a class="" href="#fields">選取，資料清單同文字區域</a><a class="" href="#fieldset">將相關嘅欄位分組</a><a class="" href="#validation">必填、範圍同長度</a><a class="" href="#attributes">可編輯、唯讀同停用</a><a class="" href="#submission">動作、方法同形式覆寫</a><a class="" href="#button">掣類型</a></div><a class="lesson-link" href="/w3school/yue/html/input-reference/"><span class="ordinal">22</span><span>輸入類型同提交詳情</span></a><a class="lesson-link" href="/w3school/yue/html/dialogs/"><span class="ordinal">23</span><span>掣、對話框同對焦</span></a><a class="lesson-link" href="/w3school/yue/html/vector-media/"><span class="ordinal">24</span><span>圖像、影片同聲音</span></a><a class="lesson-link" href="/w3school/yue/html/inclusive/"><span class="ordinal">25</span><span>互動嘅冇障礙性</span></a><a class="lesson-link" href="/w3school/yue/html/browser-apis/"><span class="ordinal">26</span><span>圖片入面嘅瀏覽器 API</span></a><a class="lesson-link" href="/w3school/yue/html/publishing/"><span class="ordinal">27</span><span>表現同發現</span></a></section><section><h3>項目同參考</h3><a class="lesson-link" href="/w3school/yue/html/mini-projects/"><span class="ordinal">28</span><span>Eight visual projects</span></a><a class="lesson-link" href="/w3school/yue/html/field-reference/"><span class="ordinal">29</span><span>可視化 HTML 參考</span></a><a class="lesson-link" href="/w3school/yue/html/reference-map/"><span class="ordinal">30</span><span>由問題到參考</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>揀緊個表格控制項</h1></header><section class="topic-card" id="choices">
+  <h2>圓形掣同選框</h2>
+  <p>同名嘅圓形掣共用一個選擇。兩個都可以揀選框。</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML 來源</h3><pre dir="ltr"><code>&lt;label&gt;&lt;input type=&quot;radio&quot; name=&quot;sky&quot; checked&gt; N&lt;/label&gt;
+&lt;label&gt;&lt;input type=&quot;radio&quot; name=&quot;sky&quot;&gt; S&lt;/label&gt;&lt;hr&gt;
+&lt;label&gt;&lt;input type=&quot;checkbox&quot;&gt; A&lt;/label&gt;
+&lt;label&gt;&lt;input type=&quot;checkbox&quot;&gt; B&lt;/label&gt;</code></pre><div class="topic-editor" hidden data-edit="編輯 HTML" data-run="顯示結果" data-retry="再試多次"><textarea aria-label="編輯 HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>編輯 HTML</button><button type="button" data-reset-topic>重設</button></div></div>
+    <div class="topic-result"><h3>瀏覽器預覽</h3><iframe title="圓形掣同選框 · 瀏覽器預覽" src="/w3school/assets/demos/html/form-controls/choices.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="types">
+  <h2>輸入類型</h2>
+  <p>日期、數字、範圍同顏色每個都會畀瀏覽器唔同嘅控制權。試下改每個值。</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML 來源</h3><pre dir="ltr"><code>&lt;input type=&quot;date&quot; aria-label=&quot;Date&quot;&gt;
+&lt;input type=&quot;number&quot; min=&quot;0&quot; value=&quot;3&quot; aria-label=&quot;Count&quot;&gt;
+&lt;input type=&quot;range&quot; aria-label=&quot;Angle&quot;&gt;
+&lt;input type=&quot;color&quot; value=&quot;#19786b&quot; aria-label=&quot;Color&quot;&gt;</code></pre><div class="topic-editor" hidden data-edit="編輯 HTML" data-run="顯示結果" data-retry="再試多次"><textarea aria-label="編輯 HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>編輯 HTML</button><button type="button" data-reset-topic>重設</button></div></div>
+    <div class="topic-result"><h3>瀏覽器預覽</h3><iframe title="輸入類型 · 瀏覽器預覽" src="/w3school/assets/demos/html/form-controls/types.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="fields">
+  <h2>選取，資料清單同文字區域</h2>
+  <p>選擇會限制選擇。數據清單會建議值，但係接受其他文字。文字區域會保留分行。</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML 來源</h3><pre dir="ltr"><code>&lt;select aria-label=&quot;Sky&quot;&gt;&lt;option&gt;Moon&lt;/option&gt;&lt;option&gt;Mars&lt;/option&gt;&lt;/select&gt;
+&lt;input aria-label=&quot;Sky search&quot; list=&quot;sky&quot;&gt;&lt;datalist id=&quot;sky&quot;&gt;&lt;option value=&quot;Moon&quot;&gt;&lt;/datalist&gt;
+&lt;textarea aria-label=&quot;Notes&quot;&gt;21:00
+Moonrise&lt;/textarea&gt;</code></pre><div class="topic-editor" hidden data-edit="編輯 HTML" data-run="顯示結果" data-retry="再試多次"><textarea aria-label="編輯 HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>編輯 HTML</button><button type="button" data-reset-topic>重設</button></div></div>
+    <div class="topic-result"><h3>瀏覽器預覽</h3><iframe title="選取，資料清單同文字區域 · 瀏覽器預覽" src="/w3school/assets/demos/html/form-controls/fields.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="fieldset">
+  <h2>將相關嘅欄位分組</h2>
+  <p>欄位集包含相關嘅控制項。佢嘅傳說將呢個組織命名為一個整體。</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML 來源</h3><pre dir="ltr"><code>&lt;fieldset&gt;&lt;legend&gt;UTC&lt;/legend&gt;
+&lt;label&gt;Start &lt;input type=&quot;time&quot;&gt;&lt;/label&gt;
+&lt;label&gt;End &lt;input type=&quot;time&quot;&gt;&lt;/label&gt;&lt;/fieldset&gt;</code></pre><div class="topic-editor" hidden data-edit="編輯 HTML" data-run="顯示結果" data-retry="再試多次"><textarea aria-label="編輯 HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>編輯 HTML</button><button type="button" data-reset-topic>重設</button></div></div>
+    <div class="topic-result"><h3>瀏覽器預覽</h3><iframe title="將相關嘅欄位分組 · 瀏覽器預覽" src="/w3school/assets/demos/html/form-controls/fieldset.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="validation">
+  <h2>必填、範圍同長度</h2>
+  <p>提交一個空值，然後提交一個超出限制嘅值。瀏覽器驗證會停止兩者。</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML 來源</h3><pre dir="ltr"><code>&lt;form&gt;&lt;label&gt;1–9 &lt;input type=&quot;number&quot; required min=&quot;1&quot; max=&quot;9&quot;&gt;&lt;/label&gt;
+&lt;button&gt;✓&lt;/button&gt;&lt;/form&gt;</code></pre><div class="topic-editor" hidden data-edit="編輯 HTML" data-run="顯示結果" data-retry="再試多次"><textarea aria-label="編輯 HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>編輯 HTML</button><button type="button" data-reset-topic>重設</button></div></div>
+    <div class="topic-result"><h3>瀏覽器預覽</h3><iframe title="必填、範圍同長度 · 瀏覽器預覽" src="/w3school/assets/demos/html/form-controls/validation.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="attributes">
+  <h2>可編輯、唯讀同停用</h2>
+  <p>只可以編輯第一個欄位。提交咗個只讀欄位；省略咗個停用咗嘅欄位。</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML 來源</h3><pre dir="ltr"><code>&lt;input aria-label=&quot;A&quot; name=&quot;a&quot; value=&quot;A&quot;&gt;
+&lt;input aria-label=&quot;B&quot; name=&quot;b&quot; value=&quot;B&quot; readonly&gt;
+&lt;input aria-label=&quot;C&quot; name=&quot;c&quot; value=&quot;C&quot; disabled&gt;</code></pre><div class="topic-editor" hidden data-edit="編輯 HTML" data-run="顯示結果" data-retry="再試多次"><textarea aria-label="編輯 HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>編輯 HTML</button><button type="button" data-reset-topic>重設</button></div></div>
+    <div class="topic-result"><h3>瀏覽器預覽</h3><iframe title="可編輯、唯讀同停用 · 瀏覽器預覽" src="/w3school/assets/demos/html/form-controls/attributes.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="submission">
+  <h2>動作、方法同形式覆寫</h2>
+  <p>動作會選擇目的地。提交掣只可以覆寫一次提交嘅表格方法同目的地。</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML 來源</h3><pre dir="ltr"><code>&lt;form action=&quot;/search&quot; method=&quot;get&quot;&gt;
+ &lt;input name=&quot;q&quot; value=&quot;moon&quot;&gt;
+ &lt;button&gt;GET&lt;/button&gt;
+ &lt;button formaction=&quot;/save&quot; formmethod=&quot;post&quot;&gt;POST&lt;/button&gt;
+&lt;/form&gt;</code></pre></div>
+    <div class="topic-result"><h3>圖表</h3><iframe title="動作、方法同形式覆寫 · 圖表" src="/w3school/assets/demos/html/form-controls/submission.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="button">
+  <h2>掣類型</h2>
+  <p>喺欄位入面輸入，然後重設。類型嘅掣冇內置提交動作。</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML 來源</h3><pre dir="ltr"><code>&lt;form&gt;&lt;input aria-label=&quot;Name&quot; value=&quot;Io&quot;&gt;
+&lt;button type=&quot;reset&quot;&gt;Reset&lt;/button&gt;
+&lt;button type=&quot;button&quot;&gt;Button&lt;/button&gt;&lt;/form&gt;</code></pre><div class="topic-editor" hidden data-edit="編輯 HTML" data-run="顯示結果" data-retry="再試多次"><textarea aria-label="編輯 HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>編輯 HTML</button><button type="button" data-reset-topic>重設</button></div></div>
+    <div class="topic-result"><h3>瀏覽器預覽</h3><iframe title="掣類型 · 瀏覽器預覽" src="/w3school/assets/demos/html/form-controls/button.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<nav class="paging"><a href="/w3school/yue/html/page-layout/"><small>上一堂課</small>版面配置同埋回應式設計</a><a href="/w3school/yue/html/input-reference/"><small>下一堂課</small>輸入類型同提交詳情</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

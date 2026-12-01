@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="trp" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>Brawser ni APIs mangpilio · HTML ni mangpili · WikiFig</title>
+<meta name="description" content="Buton no click khai di. Handler kaisa wngwi thangmani node no swlaiwi rwkha; bachajak page ni jagao tongnai.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/trp/html/browser-apis/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/atlas.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/trp/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/trp/html/">HTML</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/trp/html/browser-apis/">Brawser ni APIs mangpilio</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="Course ni bwkhak"><i class="sidebar-icon" aria-hidden="true"></i><span>Course ni bwkhak</span></summary><nav aria-label="Course ni bwkhak"><a class="lesson-link" href="/w3school/trp/html/"><span>Course ni naimung</span></a><section><h3>Swnammung tei swijakma</h3><a class="lesson-link" href="/w3school/trp/html/first-page/"><span class="ordinal">01</span><span>Kaisa page bahai khe swkang wngnai?</span></a><a class="lesson-link" href="/w3school/trp/html/dom-tree/"><span class="ordinal">02</span><span>Tags bahai khe buphang wngwi mano?</span></a><a class="lesson-link" href="/w3school/trp/html/text/"><span class="ordinal">03</span><span>Kokthairokno kaisa swlaimung rwdi</span></a><a class="lesson-link" href="/w3school/trp/html/lists/"><span class="ordinal">04</span><span>Order ni kok tamo?</span></a></section><section><h3>Kwthalaimung tei data</h3><a class="lesson-link" href="/w3school/trp/html/links/"><span class="ordinal">05</span><span>Link ni target no bahai khe mannai?</span></a><a class="lesson-link" href="/w3school/trp/html/images/"><span class="ordinal">06</span><span>Image kwrwi khe tamo wngnai?</span></a><a class="lesson-link" href="/w3school/trp/html/tables/"><span class="ordinal">07</span><span>Table no row tei column bai poriwi naidi</span></a><a class="lesson-link" href="/w3school/trp/html/styles/"><span class="ordinal">08</span><span>Borok style no share khlaio?</span></a></section><section><h3>Layout tei kok salaimung</h3><a class="lesson-link" href="/w3school/trp/html/landmarks/"><span class="ordinal">09</span><span>page no kaisa map rwdi</span></a><a class="lesson-link" href="/w3school/trp/html/forms/"><span class="ordinal">10</span><span>Kaisa kheto bai label no swlai di</span></a><a class="lesson-link" href="/w3school/trp/html/details/"><span class="ordinal">11</span><span>Kaisa nukjakmani phunukdi</span></a><a class="lesson-link" href="/w3school/trp/html/field-guide/"><span class="ordinal">12</span><span>Nini sakni kheto ni guide swnamdi</span></a></section><section><h3>Sinijak chapter</h3><a class="lesson-link" href="/w3school/trp/html/markup/"><span class="ordinal">13</span><span>File, manwirok tei mungwi</span></a><a class="lesson-link" href="/w3school/trp/html/reading/"><span class="ordinal">14</span><span>Kok, kok sanani tei swijak</span></a><a class="lesson-link" href="/w3school/trp/html/type-and-color/"><span class="ordinal">15</span><span>Porimani type tei rangrokno chapmani</span></a><a class="lesson-link" href="/w3school/trp/html/paint/"><span class="ordinal">16</span><span>Rang tei CSS</span></a><a class="lesson-link" href="/w3school/trp/html/paths/"><span class="ordinal">17</span><span>Link, lama tei swnamjak page</span></a><a class="lesson-link" href="/w3school/trp/html/image-tools/"><span class="ordinal">18</span><span>Chini mangpili tei jawab rwnai</span></a><a class="lesson-link" href="/w3school/trp/html/table-lab/"><span class="ordinal">19</span><span>Meja ni bwsak</span></a><a class="lesson-link" href="/w3school/trp/html/page-layout/"><span class="ordinal">20</span><span>Layout tei jawab rwnai design</span></a><a class="lesson-link" href="/w3school/trp/html/form-controls/"><span class="ordinal">21</span><span>Form narwkmani chongmani</span></a><a class="lesson-link" href="/w3school/trp/html/input-reference/"><span class="ordinal">22</span><span>Input mung tei rohormani koktwma</span></a><a class="lesson-link" href="/w3school/trp/html/dialogs/"><span class="ordinal">23</span><span>Buton, kok salaimung tei bwkha</span></a><a class="lesson-link" href="/w3school/trp/html/vector-media/"><span class="ordinal">24</span><span>Graphics, vidio tei khorang</span></a><a class="lesson-link" href="/w3school/trp/html/inclusive/"><span class="ordinal">25</span><span>Kwthar kok salaimani bisingtwi manma</span></a><a class="lesson-link" href="/w3school/trp/html/browser-apis/" aria-current="page"><span class="ordinal">26</span><span>Brawser ni APIs mangpilio</span></a><div class="topic-links" role="group" aria-label="O chapter ni koktwma"><a class="" href="#javascript">Markup, samung, kwtal</a><a class="" href="#geolocation">Hayungni jaga tei rwngthoma</a><a class="" href="#drag">Drag khaiwi khibi di</a><a class="" href="#popover">Popover khulokmani tei rwkhlaimani</a><a class="" href="#storage">Swkangni tei jorani mwthangwi tonmani</a><a class="" href="#worker">Samung kotor thread ni yakni swkakjak</a><a class="" href="#events">Server rohorjak samungrok</a></div><a class="lesson-link" href="/w3school/trp/html/publishing/"><span class="ordinal">27</span><span>Samung tei manma</span></a></section><section><h3>Samungrok tei rwngthoma</h3><a class="lesson-link" href="/w3school/trp/html/mini-projects/"><span class="ordinal">28</span><span>Khorokchi nukjaknai samung</span></a><a class="lesson-link" href="/w3school/trp/html/field-reference/"><span class="ordinal">29</span><span>HTML ni nukjakmani koktwma</span></a><a class="lesson-link" href="/w3school/trp/html/reference-map/"><span class="ordinal">30</span><span>Swngmungni simi swrwngmung jora</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>Brawser ni APIs mangpilio</h1></header><section class="topic-card" id="javascript">
+  <h2>Markup, samung, kwtal</h2>
+  <p>Buton no click khai di. Handler kaisa wngwi thangmani node no swlaiwi rwkha; bachajak page ni jagao tongnai.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML ni jaga</h3><pre dir="ltr"><code>&lt;button id=&quot;add&quot;&gt;+1&lt;/button&gt; &lt;output id=&quot;n&quot;&gt;0&lt;/output&gt;
+&lt;script&gt;add.onclick = () =&gt; { n.value = Number(n.value) + 1 };&lt;/script&gt;</code></pre><div class="topic-editor" hidden data-edit="HTML swlaidi" data-run="Result phunukdi" data-retry="Teisa try khaidi"><textarea aria-label="HTML swlaidi" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTML swlaidi</button><button type="button" data-reset-topic>Reset</button></div></div>
+    <div class="topic-result"><h3>Brawser ni swkangni nukmung</h3><iframe title="Markup, samung, kwtal · Brawser ni swkangni nukmung" src="/w3school/assets/demos/html/browser-apis/javascript.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="geolocation">
+  <h2>Hayungni jaga tei rwngthoma</h2>
+  <p>Browser kiphilwi phaimani swkang rwngthoma sankha. O nukmungni coordinaterok kaisa thwngmungni jawabno phunukgo.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>JavaScript</h3><pre dir="ltr"><code>navigator.geolocation.getCurrentPosition(
+  p =&gt; draw(p.coords.latitude, p.coords.longitude),
+  e =&gt; showError(e.code)
+);</code></pre></div>
+    <div class="topic-result"><h3>Mwtai</h3><iframe title="Hayungni jaga tei rwngthoma · Mwtai" src="/w3school/assets/demos/html/browser-apis/geolocation.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="drag">
+  <h2>Drag khaiwi khibi di</h2>
+  <p>Target ni thani star no drag khai di eba click khaiwi select khai di. Drop ni target wngkha dragover no cancel khaimani bagwi bo drop no yachaknai.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML ni jaga</h3><pre dir="ltr"><code>&lt;button draggable=&quot;true&quot; id=&quot;star&quot;&gt;★&lt;/button&gt;
+&lt;button id=&quot;zone&quot;&gt;▢&lt;/button&gt;
+&lt;script&gt;
+star.ondragstart = e =&gt; e.dataTransfer.setData(&quot;text/plain&quot;,&quot;★&quot;);
+zone.ondragover = e =&gt; e.preventDefault();
+zone.ondrop = e =&gt; { e.preventDefault(); zone.textContent=e.dataTransfer.getData(&quot;text/plain&quot;); };
+star.onclick = () =&gt; zone.focus(); zone.onclick = () =&gt; zone.textContent=&quot;★&quot;;
+&lt;/script&gt;</code></pre><div class="topic-editor" hidden data-edit="HTML swlaidi" data-run="Result phunukdi" data-retry="Teisa try khaidi"><textarea aria-label="HTML swlaidi" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTML swlaidi</button><button type="button" data-reset-topic>Reset</button></div></div>
+    <div class="topic-result"><h3>Brawser ni swkangni nukmung</h3><iframe title="Drag khaiwi khibi di · Brawser ni swkangni nukmung" src="/w3school/assets/demos/html/browser-apis/drag.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="popover">
+  <h2>Popover khulokmani tei rwkhlaimani</h2>
+  <p>Note no kholokdi, aboni ulo Escape no click khai di eba phatar o click khai di. Kaisa popover no swnamjaknai wngwi mano.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML ni jaga</h3><pre dir="ltr"><code>&lt;button popovertarget=&quot;note&quot;&gt;☾ ?&lt;/button&gt;
+&lt;div popover id=&quot;note&quot;&gt;☾　21:00 UTC&lt;/div&gt;</code></pre><div class="topic-editor" hidden data-edit="HTML swlaidi" data-run="Result phunukdi" data-retry="Teisa try khaidi"><textarea aria-label="HTML swlaidi" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTML swlaidi</button><button type="button" data-reset-topic>Reset</button></div></div>
+    <div class="topic-result"><h3>Brawser ni swkangni nukmung</h3><iframe title="Popover khulokmani tei rwkhlaimani · Brawser ni swkangni nukmung" src="/w3school/assets/demos/html/browser-apis/popover.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="storage">
+  <h2>Swkangni tei jorani mwthangwi tonmani</h2>
+  <p>Bohrok chabi bai string swngwi tongo. Local storage tab ni slai kwbang wngwi mano; session swngmani abo tab session ni se. Box rok o save wngmani key tei bini rang rwjakmani rang no phunukjak.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>JavaScript</h3><pre dir="ltr"><code>localStorage.setItem(&quot;sky&quot;,&quot;Moon&quot;);
+localStorage.getItem(&quot;sky&quot;); // &quot;Moon&quot;
+sessionStorage.setItem(&quot;step&quot;,&quot;2&quot;);</code></pre></div>
+    <div class="topic-result"><h3>Mwtai</h3><iframe title="Swkangni tei jorani mwthangwi tonmani · Mwtai" src="/w3school/assets/demos/html/browser-apis/storage.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="worker">
+  <h2>Samung kotor thread ni yakni swkakjak</h2>
+  <p>Samung tangnai khoroksano number rohordi tei aboni result no message wngwi mannai. Samung tangnai borok direct khe document update khwlaiwi mano.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>JavaScript</h3><pre dir="ltr"><code>// main.js
+const w = new Worker(&quot;double.js&quot;);
+w.onmessage = e =&gt; display(e.data);
+w.postMessage(21);
+// double.js
+onmessage = e =&gt; postMessage(e.data * 2);</code></pre></div>
+    <div class="topic-result"><h3>Mwtai</h3><iframe title="Samung kotor thread ni yakni swkakjak · Mwtai" src="/w3school/assets/demos/html/browser-apis/worker.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="events">
+  <h2>Server rohorjak samungrok</h2>
+  <p>Kaisa kwthalaijak kwthalaimung server ni simi browser jora kwbangma samung no tubuo. Stream ni kaisa swngcharni phunukmung ni bisingtwi himna bagwi arrow no click khaidi.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>JavaScript</h3><pre dir="ltr"><code>const stream = new EventSource(&quot;/sky-stream&quot;);
+stream.onmessage = e =&gt; display(e.data);
+// server: text/event-stream
+// data: 21:01 followed by a blank line</code></pre></div>
+    <div class="topic-result"><h3>Mwtai</h3><iframe title="Server rohorjak samungrok · Mwtai" src="/w3school/assets/demos/html/browser-apis/events.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<nav class="paging"><a href="/w3school/trp/html/inclusive/"><small>Swkangni swrwngmung</small>Kwthar kok salaimani bisingtwi manma</a><a href="/w3school/trp/html/publishing/"><small>Tei swkangni phwrwngmung</small>Samung tei manma</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

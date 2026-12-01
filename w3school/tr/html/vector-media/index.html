@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="tr" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>Grafik, video ve ses · Resimlerdeki HTML · WikiFig</title>
+<meta name="description" content="Bir çizgi, daire ve metnin her biri viewBox ile kendi düğümünü ve ölçeğini korur.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/tr/html/vector-media/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/atlas.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/tr/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/tr/html/">HTML</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/tr/html/vector-media/">Grafik, video ve ses</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="Kurs taslağı"><i class="sidebar-icon" aria-hidden="true"></i><span>Kurs taslağı</span></summary><nav aria-label="Kurs taslağı"><a class="lesson-link" href="/w3school/tr/html/"><span>Kursa genel bakış</span></a><section><h3>Yapı ve metin</h3><a class="lesson-link" href="/w3school/tr/html/first-page/"><span class="ordinal">01</span><span>Bir sayfa nerede başlar?</span></a><a class="lesson-link" href="/w3school/tr/html/dom-tree/"><span class="ordinal">02</span><span>Etiketler nasıl ağaca dönüşür?</span></a><a class="lesson-link" href="/w3school/tr/html/text/"><span class="ordinal">03</span><span>Kelimelere bir hiyerarşi verin</span></a><a class="lesson-link" href="/w3school/tr/html/lists/"><span class="ordinal">04</span><span>Sipariş ne zaman önemlidir?</span></a></section><section><h3>Bağlantılar ve veriler</h3><a class="lesson-link" href="/w3school/tr/html/links/"><span class="ordinal">05</span><span>Bir bağlantı hedefini nasıl bulur?</span></a><a class="lesson-link" href="/w3school/tr/html/images/"><span class="ordinal">06</span><span>Bir resim eksikse ne olur?</span></a><a class="lesson-link" href="/w3school/tr/html/tables/"><span class="ordinal">07</span><span>Bir tabloyu satır ve sütuna göre okuma</span></a><a class="lesson-link" href="/w3school/tr/html/styles/"><span class="ordinal">08</span><span>Hangi öğeler bir stili paylaşıyor?</span></a></section><section><h3>Düzen ve etkileşim</h3><a class="lesson-link" href="/w3school/tr/html/landmarks/"><span class="ordinal">09</span><span>Sayfaya bir harita verin</span></a><a class="lesson-link" href="/w3school/tr/html/forms/"><span class="ordinal">10</span><span>Bir alana etiket bağlama</span></a><a class="lesson-link" href="/w3school/tr/html/details/"><span class="ordinal">11</span><span>Gizli bir gözlemi açığa çıkarın</span></a><a class="lesson-link" href="/w3school/tr/html/field-guide/"><span class="ordinal">12</span><span>Kendi saha rehberinizi oluşturun</span></a></section><section><h3>Resimli bölümler</h3><a class="lesson-link" href="/w3school/tr/html/markup/"><span class="ordinal">13</span><span>Dosyalar, öğeler ve nitelikler</span></a><a class="lesson-link" href="/w3school/tr/html/reading/"><span class="ordinal">14</span><span>Metin, alıntılar ve karakterler</span></a><a class="lesson-link" href="/w3school/tr/html/type-and-color/"><span class="ordinal">15</span><span>Yazı tipini okuma ve renkleri karıştırma</span></a><a class="lesson-link" href="/w3school/tr/html/paint/"><span class="ordinal">16</span><span>Renk ve CSS</span></a><a class="lesson-link" href="/w3school/tr/html/paths/"><span class="ordinal">17</span><span>Bağlantılar, yollar ve gömülü sayfalar</span></a><a class="lesson-link" href="/w3school/tr/html/image-tools/"><span class="ordinal">18</span><span>Resimler ve duyarlı kaynaklar</span></a><a class="lesson-link" href="/w3school/tr/html/table-lab/"><span class="ordinal">19</span><span>Bir tablonun anatomisi</span></a><a class="lesson-link" href="/w3school/tr/html/page-layout/"><span class="ordinal">20</span><span>Düzen ve duyarlı tasarım</span></a><a class="lesson-link" href="/w3school/tr/html/form-controls/"><span class="ordinal">21</span><span>Form kontrolü seçme</span></a><a class="lesson-link" href="/w3school/tr/html/input-reference/"><span class="ordinal">22</span><span>Giriş türleri ve gönderim ayrıntıları</span></a><a class="lesson-link" href="/w3school/tr/html/dialogs/"><span class="ordinal">23</span><span>Düğmeler, diyaloglar ve odak</span></a><a class="lesson-link" href="/w3school/tr/html/vector-media/" aria-current="page"><span class="ordinal">24</span><span>Grafik, video ve ses</span></a><div class="topic-links" role="group" aria-label="Bu bölümdeki konular"><a class="" href="#svg">SVG bir şekiller ağacıdır</a><a class="" href="#canvas">Tuval pikselleri boyar</a><a class="" href="#video">Video, poster ve kontroller</a><a class="" href="#audio">Ses ve medya formatları</a><a class="" href="#tracks">Altyazılar ve alternatif kaynaklar</a></div><a class="lesson-link" href="/w3school/tr/html/inclusive/"><span class="ordinal">25</span><span>Etkileşim yoluyla erişilebilirlik</span></a><a class="lesson-link" href="/w3school/tr/html/browser-apis/"><span class="ordinal">26</span><span>Resimlerdeki tarayıcı API&#x27;leri</span></a><a class="lesson-link" href="/w3school/tr/html/publishing/"><span class="ordinal">27</span><span>Performans ve keşif</span></a></section><section><h3>Projeler ve referans</h3><a class="lesson-link" href="/w3school/tr/html/mini-projects/"><span class="ordinal">28</span><span>Sekiz görsel proje</span></a><a class="lesson-link" href="/w3school/tr/html/field-reference/"><span class="ordinal">29</span><span>Görsel HTML referansı</span></a><a class="lesson-link" href="/w3school/tr/html/reference-map/"><span class="ordinal">30</span><span>Sorudan referansa</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>Grafik, video ve ses</h1></header><section class="topic-card" id="svg">
+  <h2>SVG bir şekiller ağacıdır</h2>
+  <p>Bir çizgi, daire ve metnin her biri viewBox ile kendi düğümünü ve ölçeğini korur.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML kaynağı</h3><pre dir="ltr"><code>&lt;svg viewBox=&quot;0 0 160 50&quot; width=&quot;160&quot; role=&quot;img&quot; aria-label=&quot;Orbit&quot;&gt;&lt;path d=&quot;M0 25H160&quot; stroke=&quot;teal&quot;/&gt;&lt;circle cx=&quot;70&quot; cy=&quot;25&quot; r=&quot;16&quot; fill=&quot;#e9a657&quot;/&gt;&lt;text x=&quot;95&quot; y=&quot;30&quot;&gt;Io&lt;/text&gt;&lt;/svg&gt;</code></pre><div class="topic-editor" hidden data-edit="HTML&#x27;yi düzenle" data-run="Sonucu göster" data-retry="Tekrar dene"><textarea aria-label="HTML&#x27;yi düzenle" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTML&#x27;yi düzenle</button><button type="button" data-reset-topic>Sıfırla</button></div></div>
+    <div class="topic-result"><h3>Tarayıcı önizlemesi</h3><iframe title="SVG bir şekiller ağacıdır · Tarayıcı önizlemesi" src="/w3school/assets/demos/html/vector-media/svg.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="canvas">
+  <h2>Tuval pikselleri boyar</h2>
+  <p>Komut dosyası bir bitmapte bir dikdörtgeni boyar. Dikdörtgen ayrı bir HTML öğesi değildir.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML kaynağı</h3><pre dir="ltr"><code>&lt;canvas id=&quot;sky&quot; width=&quot;140&quot; height=&quot;65&quot;&gt;&lt;/canvas&gt;
+&lt;script&gt;const ctx = sky.getContext(&quot;2d&quot;);
+ctx.fillStyle = &quot;teal&quot;;
+ctx.fillRect(15, 10, 90, 40);&lt;/script&gt;</code></pre><div class="topic-editor" hidden data-edit="HTML&#x27;yi düzenle" data-run="Sonucu göster" data-retry="Tekrar dene"><textarea aria-label="HTML&#x27;yi düzenle" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTML&#x27;yi düzenle</button><button type="button" data-reset-topic>Sıfırla</button></div></div>
+    <div class="topic-result"><h3>Tarayıcı önizlemesi</h3><iframe title="Tuval pikselleri boyar · Tarayıcı önizlemesi" src="/w3school/assets/demos/html/vector-media/canvas.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="video">
+  <h2>Video, poster ve kontroller</h2>
+  <p>Gezegenin hareketini görmek için oynat tuşuna basın. Poster, oynatma başlamadan önce görüntülenir.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML kaynağı</h3><pre dir="ltr"><code>&lt;video controls playsinline width=&quot;180&quot; poster=&quot;/pages/home/blue-marble.webp&quot; src=&quot;/w3school/assets/media/orbit.webm&quot;&gt;&lt;/video&gt;</code></pre><div class="topic-editor" hidden data-edit="HTML&#x27;yi düzenle" data-run="Sonucu göster" data-retry="Tekrar dene"><textarea aria-label="HTML&#x27;yi düzenle" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTML&#x27;yi düzenle</button><button type="button" data-reset-topic>Sıfırla</button></div></div>
+    <div class="topic-result"><h3>Tarayıcı önizlemesi</h3><iframe title="Video, poster ve kontroller · Tarayıcı önizlemesi" src="/w3school/assets/demos/html/vector-media/video.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="audio">
+  <h2>Ses ve medya formatları</h2>
+  <p>İki farklı notayı duymak için oynat tuşuna basın. Kaynak, sesi yüklemeden önce tarayıcıya dosya türünü bildirir.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML kaynağı</h3><pre dir="ltr"><code>&lt;audio controls&gt;&lt;source src=&quot;/w3school/assets/media/orbit.wav&quot; type=&quot;audio/wav&quot;&gt;&lt;/audio&gt;</code></pre><div class="topic-editor" hidden data-edit="HTML&#x27;yi düzenle" data-run="Sonucu göster" data-retry="Tekrar dene"><textarea aria-label="HTML&#x27;yi düzenle" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTML&#x27;yi düzenle</button><button type="button" data-reset-topic>Sıfırla</button></div></div>
+    <div class="topic-result"><h3>Tarayıcı önizlemesi</h3><iframe title="Ses ve medya formatları · Tarayıcı önizlemesi" src="/w3school/assets/demos/html/vector-media/audio.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="tracks">
+  <h2>Altyazılar ve alternatif kaynaklar</h2>
+  <p>Geçerli oynatma süresi bir altyazı ipucunu seçer. Çoklu kaynak öğeleri, oyuncunun desteklenen bir formatı seçmesine olanak tanır.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML kaynağı</h3><pre dir="ltr"><code>&lt;video controls&gt;&lt;source src=&quot;orbit.webm&quot; type=&quot;video/webm&quot;&gt;
+&lt;source src=&quot;orbit.mp4&quot; type=&quot;video/mp4&quot;&gt;
+&lt;track kind=&quot;captions&quot; src=&quot;sky.vtt&quot; srclang=&quot;en&quot; label=&quot;English&quot;&gt;&lt;/video&gt;</code></pre></div>
+    <div class="topic-result"><h3>Diyagram</h3><iframe title="Altyazılar ve alternatif kaynaklar · Diyagram" src="/w3school/assets/demos/html/vector-media/tracks.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<nav class="paging"><a href="/w3school/tr/html/dialogs/"><small>Önceki ders</small>Düğmeler, diyaloglar ve odak</a><a href="/w3school/tr/html/inclusive/"><small>Sonraki ders</small>Etkileşim yoluyla erişilebilirlik</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

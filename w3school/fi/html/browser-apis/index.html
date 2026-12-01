@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="fi" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>Selainsovellusliittymät kuvissa · HTML kuvissa · WikiFig</title>
+<meta name="description" content="Napsauta painiketta. Käsittelijä vaihtaa yhden lähtösolmun; sivun loppuosa pysyy paikallaan.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/fi/html/browser-apis/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/atlas.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/fi/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/fi/html/">HTML</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/fi/html/browser-apis/">Selainsovellusliittymät kuvissa</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="Kurssin hahmotelma"><i class="sidebar-icon" aria-hidden="true"></i><span>Kurssin hahmotelma</span></summary><nav aria-label="Kurssin hahmotelma"><a class="lesson-link" href="/w3school/fi/html/"><span>Kurssin yleiskatsaus</span></a><section><h3>Rakenne ja teksti</h3><a class="lesson-link" href="/w3school/fi/html/first-page/"><span class="ordinal">01</span><span>Mistä sivu alkaa?</span></a><a class="lesson-link" href="/w3school/fi/html/dom-tree/"><span class="ordinal">02</span><span>Miten tunnisteista tulee puu?</span></a><a class="lesson-link" href="/w3school/fi/html/text/"><span class="ordinal">03</span><span>Anna sanoille hierarkia</span></a><a class="lesson-link" href="/w3school/fi/html/lists/"><span class="ordinal">04</span><span>Milloin järjestyksellä on väliä?</span></a></section><section><h3>Linkkejä ja dataa</h3><a class="lesson-link" href="/w3school/fi/html/links/"><span class="ordinal">05</span><span>Miten linkki löytää kohteensa?</span></a><a class="lesson-link" href="/w3school/fi/html/images/"><span class="ordinal">06</span><span>Mitä tapahtuu, jos kuva puuttuu?</span></a><a class="lesson-link" href="/w3school/fi/html/tables/"><span class="ordinal">07</span><span>Lue taulukko riviltä ja sarakkeelta</span></a><a class="lesson-link" href="/w3school/fi/html/styles/"><span class="ordinal">08</span><span>Millä elementeillä on yhteinen tyyli?</span></a></section><section><h3>Asettelu ja vuorovaikutus</h3><a class="lesson-link" href="/w3school/fi/html/landmarks/"><span class="ordinal">09</span><span>Anna sivulle kartta</span></a><a class="lesson-link" href="/w3school/fi/html/forms/"><span class="ordinal">10</span><span>Yhdistä tarra kenttään</span></a><a class="lesson-link" href="/w3school/fi/html/details/"><span class="ordinal">11</span><span>Paljasta piilotettu havainto</span></a><a class="lesson-link" href="/w3school/fi/html/field-guide/"><span class="ordinal">12</span><span>Rakenna oma kenttäopas</span></a></section><section><h3>Kuvitetut luvut</h3><a class="lesson-link" href="/w3school/fi/html/markup/"><span class="ordinal">13</span><span>Tiedostot, elementit ja attribuutit</span></a><a class="lesson-link" href="/w3school/fi/html/reading/"><span class="ordinal">14</span><span>Tekstiä, lainauksia ja hahmoja</span></a><a class="lesson-link" href="/w3school/fi/html/type-and-color/"><span class="ordinal">15</span><span>Lukutyyppi ja värien sekoitus</span></a><a class="lesson-link" href="/w3school/fi/html/paint/"><span class="ordinal">16</span><span>Väri ja CSS</span></a><a class="lesson-link" href="/w3school/fi/html/paths/"><span class="ordinal">17</span><span>Linkit, polut ja upotetut sivut</span></a><a class="lesson-link" href="/w3school/fi/html/image-tools/"><span class="ordinal">18</span><span>Kuvat ja reagoivat lähteet</span></a><a class="lesson-link" href="/w3school/fi/html/table-lab/"><span class="ordinal">19</span><span>Pöydän anatomia</span></a><a class="lesson-link" href="/w3school/fi/html/page-layout/"><span class="ordinal">20</span><span>Ulkoasu ja responsiivinen suunnittelu</span></a><a class="lesson-link" href="/w3school/fi/html/form-controls/"><span class="ordinal">21</span><span>Lomakkeen ohjausobjektin valinta</span></a><a class="lesson-link" href="/w3school/fi/html/input-reference/"><span class="ordinal">22</span><span>Syöttötyypit ja lähetyksen tiedot</span></a><a class="lesson-link" href="/w3school/fi/html/dialogs/"><span class="ordinal">23</span><span>Painikkeet, valintaikkunat ja tarkennus</span></a><a class="lesson-link" href="/w3school/fi/html/vector-media/"><span class="ordinal">24</span><span>Grafiikka, video ja ääni</span></a><a class="lesson-link" href="/w3school/fi/html/inclusive/"><span class="ordinal">25</span><span>Saavutettavuus vuorovaikutuksen kautta</span></a><a class="lesson-link" href="/w3school/fi/html/browser-apis/" aria-current="page"><span class="ordinal">26</span><span>Selainsovellusliittymät kuvissa</span></a><div class="topic-links" role="group" aria-label="Aiheet tässä luvussa"><a class="" href="#javascript">Merkintä, tapahtuma, päivitys</a><a class="" href="#geolocation">Maantieteellinen sijainti ja lupa</a><a class="" href="#drag">Vedä ja pudota</a><a class="" href="#popover">Ponnahdusikkunan avaaminen ja hylkääminen</a><a class="" href="#storage">Paikallinen ja istuntotallennus</a><a class="" href="#worker">Työ siirretään pois päälangasta</a><a class="" href="#events">Palvelimen lähettämät tapahtumat</a></div><a class="lesson-link" href="/w3school/fi/html/publishing/"><span class="ordinal">27</span><span>Suorituskyky ja löytö</span></a></section><section><h3>Projektit ja referenssit</h3><a class="lesson-link" href="/w3school/fi/html/mini-projects/"><span class="ordinal">28</span><span>Kahdeksan visuaalista projektia</span></a><a class="lesson-link" href="/w3school/fi/html/field-reference/"><span class="ordinal">29</span><span>Visuaalinen HTML-viittaus</span></a><a class="lesson-link" href="/w3school/fi/html/reference-map/"><span class="ordinal">30</span><span>Kysymyksestä viittaukseen</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>Selainsovellusliittymät kuvissa</h1></header><section class="topic-card" id="javascript">
+  <h2>Merkintä, tapahtuma, päivitys</h2>
+  <p>Napsauta painiketta. Käsittelijä vaihtaa yhden lähtösolmun; sivun loppuosa pysyy paikallaan.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML-lähde</h3><pre dir="ltr"><code>&lt;button id=&quot;add&quot;&gt;+1&lt;/button&gt; &lt;output id=&quot;n&quot;&gt;0&lt;/output&gt;
+&lt;script&gt;add.onclick = () =&gt; { n.value = Number(n.value) + 1 };&lt;/script&gt;</code></pre><div class="topic-editor" hidden data-edit="Muokkaa HTML-koodia" data-run="Näytä tulos" data-retry="Yritä uudelleen"><textarea aria-label="Muokkaa HTML-koodia" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Muokkaa HTML-koodia</button><button type="button" data-reset-topic>Nollaa</button></div></div>
+    <div class="topic-result"><h3>Selaimen esikatselu</h3><iframe title="Merkintä, tapahtuma, päivitys · Selaimen esikatselu" src="/w3school/assets/demos/html/browser-apis/javascript.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="geolocation">
+  <h2>Maantieteellinen sijainti ja lupa</h2>
+  <p>Selain pyytää lupaa ennen koordinaattien palauttamista. Nämä esimerkkikoordinaatit havainnollistavat onnistunutta vastausta.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>JavaScript</h3><pre dir="ltr"><code>navigator.geolocation.getCurrentPosition(
+  p =&gt; draw(p.coords.latitude, p.coords.longitude),
+  e =&gt; showError(e.code)
+);</code></pre></div>
+    <div class="topic-result"><h3>Kaavio</h3><iframe title="Maantieteellinen sijainti ja lupa · Kaavio" src="/w3school/assets/demos/html/browser-apis/geolocation.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="drag">
+  <h2>Vedä ja pudota</h2>
+  <p>Vedä tähti kohteeseen tai valitse se napsauttamalla. Pudotuskohde peruuttaa vedon, jotta se voi hyväksyä pudotuksen.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML-lähde</h3><pre dir="ltr"><code>&lt;button draggable=&quot;true&quot; id=&quot;star&quot;&gt;★&lt;/button&gt;
+&lt;button id=&quot;zone&quot;&gt;▢&lt;/button&gt;
+&lt;script&gt;
+star.ondragstart = e =&gt; e.dataTransfer.setData(&quot;text/plain&quot;,&quot;★&quot;);
+zone.ondragover = e =&gt; e.preventDefault();
+zone.ondrop = e =&gt; { e.preventDefault(); zone.textContent=e.dataTransfer.getData(&quot;text/plain&quot;); };
+star.onclick = () =&gt; zone.focus(); zone.onclick = () =&gt; zone.textContent=&quot;★&quot;;
+&lt;/script&gt;</code></pre><div class="topic-editor" hidden data-edit="Muokkaa HTML-koodia" data-run="Näytä tulos" data-retry="Yritä uudelleen"><textarea aria-label="Muokkaa HTML-koodia" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Muokkaa HTML-koodia</button><button type="button" data-reset-topic>Nollaa</button></div></div>
+    <div class="topic-result"><h3>Selaimen esikatselu</h3><iframe title="Vedä ja pudota · Selaimen esikatselu" src="/w3school/assets/demos/html/browser-apis/drag.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="popover">
+  <h2>Ponnahdusikkunan avaaminen ja hylkääminen</h2>
+  <p>Avaa muistiinpano ja paina sitten Esc-näppäintä tai napsauta ulkopuolella. Ponnahdusikkuna voidaan hylätä ilman mukautettua tapahtumakäsittelijää.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML-lähde</h3><pre dir="ltr"><code>&lt;button popovertarget=&quot;note&quot;&gt;☾ ?&lt;/button&gt;
+&lt;div popover id=&quot;note&quot;&gt;☾　21:00 UTC&lt;/div&gt;</code></pre><div class="topic-editor" hidden data-edit="Muokkaa HTML-koodia" data-run="Näytä tulos" data-retry="Yritä uudelleen"><textarea aria-label="Muokkaa HTML-koodia" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Muokkaa HTML-koodia</button><button type="button" data-reset-topic>Nollaa</button></div></div>
+    <div class="topic-result"><h3>Selaimen esikatselu</h3><iframe title="Ponnahdusikkunan avaaminen ja hylkääminen · Selaimen esikatselu" src="/w3school/assets/demos/html/browser-apis/popover.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="storage">
+  <h2>Paikallinen ja istuntotallennus</h2>
+  <p>Molemmat tallentavat merkkijonoja avaimella. Paikallinen tallennustila voi kestää välilehden kauemmin; istunnon tallennustila kuuluu kyseiseen välilehden istuntoon. Laatikot näyttävät tallennetun avaimen ja sen palautetun arvon.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>JavaScript</h3><pre dir="ltr"><code>localStorage.setItem(&quot;sky&quot;,&quot;Moon&quot;);
+localStorage.getItem(&quot;sky&quot;); // &quot;Moon&quot;
+sessionStorage.setItem(&quot;step&quot;,&quot;2&quot;);</code></pre></div>
+    <div class="topic-result"><h3>Kaavio</h3><iframe title="Paikallinen ja istuntotallennus · Kaavio" src="/w3school/assets/demos/html/browser-apis/storage.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="worker">
+  <h2>Työ siirretään pois päälangasta</h2>
+  <p>Lähetä numero työntekijälle ja vastaanota tulos viestinä. Työntekijä ei voi päivittää asiakirjaa suoraan.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>JavaScript</h3><pre dir="ltr"><code>// main.js
+const w = new Worker(&quot;double.js&quot;);
+w.onmessage = e =&gt; display(e.data);
+w.postMessage(21);
+// double.js
+onmessage = e =&gt; postMessage(e.data * 2);</code></pre></div>
+    <div class="topic-result"><h3>Kaavio</h3><iframe title="Työ siirretään pois päälangasta · Kaavio" src="/w3school/assets/demos/html/browser-apis/worker.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="events">
+  <h2>Palvelimen lähettämät tapahtumat</h2>
+  <p>Yksi jatkuva yhteys kuljettaa useita tapahtumia palvelimelta selaimeen. Napsauta nuolta siirtyäksesi streamin paikallisen kuvan läpi.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>JavaScript</h3><pre dir="ltr"><code>const stream = new EventSource(&quot;/sky-stream&quot;);
+stream.onmessage = e =&gt; display(e.data);
+// server: text/event-stream
+// data: 21:01 followed by a blank line</code></pre></div>
+    <div class="topic-result"><h3>Kaavio</h3><iframe title="Palvelimen lähettämät tapahtumat · Kaavio" src="/w3school/assets/demos/html/browser-apis/events.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<nav class="paging"><a href="/w3school/fi/html/inclusive/"><small>Edellinen oppitunti</small>Saavutettavuus vuorovaikutuksen kautta</a><a href="/w3school/fi/html/publishing/"><small>Seuraava oppitunti</small>Suorituskyky ja löytö</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

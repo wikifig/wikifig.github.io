@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="hi" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>पढ़ने का प्रकार और रंगों का मिश्रण · चित्रों में HTML · WikiFig</title>
+<meta name="description" content="नेस्टिंग को व्यक्त करने के लिए स्तरों का उपयोग करें। एक पृष्ठ शीर्षक में अनुभाग हो सकते हैं, और प्रत्येक अनुभाग में उपखंड हो सकते हैं।">
+<link rel="canonical" href="https://wikifig.github.io/w3school/hi/html/type-and-color/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/atlas.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/hi/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/hi/html/">HTML</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/hi/html/type-and-color/">पढ़ने का प्रकार और रंगों का मिश्रण</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="पाठ्यक्रम की रूपरेखा"><i class="sidebar-icon" aria-hidden="true"></i><span>पाठ्यक्रम की रूपरेखा</span></summary><nav aria-label="पाठ्यक्रम की रूपरेखा"><a class="lesson-link" href="/w3school/hi/html/"><span>पाठ्यक्रम सिंहावलोकन</span></a><section><h3>संरचना और पाठ</h3><a class="lesson-link" href="/w3school/hi/html/first-page/"><span class="ordinal">01</span><span>पेज कहाँ से शुरू होता है?</span></a><a class="lesson-link" href="/w3school/hi/html/dom-tree/"><span class="ordinal">02</span><span>टैग एक पेड़ कैसे बनते हैं?</span></a><a class="lesson-link" href="/w3school/hi/html/text/"><span class="ordinal">03</span><span>शब्दों को एक पदानुक्रम दें</span></a><a class="lesson-link" href="/w3school/hi/html/lists/"><span class="ordinal">04</span><span>ऑर्डर कब मायने रखता है?</span></a></section><section><h3>लिंक और डेटा</h3><a class="lesson-link" href="/w3school/hi/html/links/"><span class="ordinal">05</span><span>कोई लिंक अपना लक्ष्य कैसे ढूंढता है?</span></a><a class="lesson-link" href="/w3school/hi/html/images/"><span class="ordinal">06</span><span>यदि कोई छवि गायब है तो क्या होगा?</span></a><a class="lesson-link" href="/w3school/hi/html/tables/"><span class="ordinal">07</span><span>किसी तालिका को पंक्ति और स्तंभ के अनुसार पढ़ें</span></a><a class="lesson-link" href="/w3school/hi/html/styles/"><span class="ordinal">08</span><span>कौन से तत्व एक शैली साझा करते हैं?</span></a></section><section><h3>लेआउट और इंटरैक्शन</h3><a class="lesson-link" href="/w3school/hi/html/landmarks/"><span class="ordinal">09</span><span>पृष्ठ को एक मानचित्र दें</span></a><a class="lesson-link" href="/w3school/hi/html/forms/"><span class="ordinal">10</span><span>किसी लेबल को फ़ील्ड से कनेक्ट करें</span></a><a class="lesson-link" href="/w3school/hi/html/details/"><span class="ordinal">11</span><span>छुपे हुए अवलोकन को प्रकट करें</span></a><a class="lesson-link" href="/w3school/hi/html/field-guide/"><span class="ordinal">12</span><span>अपनी खुद की फील्ड गाइड बनाएं</span></a></section><section><h3>सचित्र अध्याय</h3><a class="lesson-link" href="/w3school/hi/html/markup/"><span class="ordinal">13</span><span>फ़ाइलें, तत्व और विशेषताएँ</span></a><a class="lesson-link" href="/w3school/hi/html/reading/"><span class="ordinal">14</span><span>पाठ, उद्धरण और पात्र</span></a><a class="lesson-link" href="/w3school/hi/html/type-and-color/" aria-current="page"><span class="ordinal">15</span><span>पढ़ने का प्रकार और रंगों का मिश्रण</span></a><div class="topic-links" role="group" aria-label="इस अध्याय में विषय"><a class="" href="#headings">शीर्षक स्तर</a><a class="" href="#rgb">तीन प्रकाश चैनल मिलाएं</a><a class="" href="#hex">हेक्साडेसिमल जोड़े</a><a class="" href="#hsl">ह्यू डायल चालू करें</a><a class="" href="#text-elements">संक्षिप्ताक्षर और पाठ दिशा</a><a class="" href="#ordered">एक सूची प्रारंभ करना और उसे नेस्ट करना</a></div><a class="lesson-link" href="/w3school/hi/html/paint/"><span class="ordinal">16</span><span>रंग और सीएसएस</span></a><a class="lesson-link" href="/w3school/hi/html/paths/"><span class="ordinal">17</span><span>लिंक, पथ और एम्बेडेड पृष्ठ</span></a><a class="lesson-link" href="/w3school/hi/html/image-tools/"><span class="ordinal">18</span><span>छवियाँ और प्रतिक्रियाशील स्रोत</span></a><a class="lesson-link" href="/w3school/hi/html/table-lab/"><span class="ordinal">19</span><span>एक मेज की शारीरिक रचना</span></a><a class="lesson-link" href="/w3school/hi/html/page-layout/"><span class="ordinal">20</span><span>लेआउट और प्रतिक्रियाशील डिज़ाइन</span></a><a class="lesson-link" href="/w3school/hi/html/form-controls/"><span class="ordinal">21</span><span>प्रपत्र नियंत्रण चुनना</span></a><a class="lesson-link" href="/w3school/hi/html/input-reference/"><span class="ordinal">22</span><span>इनपुट प्रकार और सबमिशन विवरण</span></a><a class="lesson-link" href="/w3school/hi/html/dialogs/"><span class="ordinal">23</span><span>बटन, संवाद और फोकस</span></a><a class="lesson-link" href="/w3school/hi/html/vector-media/"><span class="ordinal">24</span><span>ग्राफ़िक्स, वीडियो और ध्वनि</span></a><a class="lesson-link" href="/w3school/hi/html/inclusive/"><span class="ordinal">25</span><span>अंतःक्रिया द्वारा पहुंच</span></a><a class="lesson-link" href="/w3school/hi/html/browser-apis/"><span class="ordinal">26</span><span>चित्रों में ब्राउज़र एपीआई</span></a><a class="lesson-link" href="/w3school/hi/html/publishing/"><span class="ordinal">27</span><span>प्रदर्शन और खोज</span></a></section><section><h3>परियोजनाएं और संदर्भ</h3><a class="lesson-link" href="/w3school/hi/html/mini-projects/"><span class="ordinal">28</span><span>आठ दृश्य परियोजनाएँ</span></a><a class="lesson-link" href="/w3school/hi/html/field-reference/"><span class="ordinal">29</span><span>दृश्य HTML संदर्भ</span></a><a class="lesson-link" href="/w3school/hi/html/reference-map/"><span class="ordinal">30</span><span>प्रश्न से संदर्भ तक</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>पढ़ने का प्रकार और रंगों का मिश्रण</h1></header><section class="topic-card" id="headings">
+  <h2>शीर्षक स्तर</h2>
+  <p>नेस्टिंग को व्यक्त करने के लिए स्तरों का उपयोग करें। एक पृष्ठ शीर्षक में अनुभाग हो सकते हैं, और प्रत्येक अनुभाग में उपखंड हो सकते हैं।</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML स्रोत</h3><pre dir="ltr"><code>&lt;h1&gt;Atlas&lt;/h1&gt;&lt;h2&gt;Moon&lt;/h2&gt;&lt;h3&gt;Orbit&lt;/h3&gt;</code></pre></div>
+    <div class="topic-result"><h3>आरेख</h3><iframe title="शीर्षक स्तर · आरेख" src="/w3school/assets/demos/html/type-and-color/headings.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="rgb">
+  <h2>तीन प्रकाश चैनल मिलाएं</h2>
+  <p>हरा और नीला स्थिरांक रखते हुए लाल चैनल बदलें। स्वैच और RGB मान एक साथ अपडेट होते हैं।</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML स्रोत</h3><pre dir="ltr"><code>&lt;input id=&quot;red&quot; aria-label=&quot;Red&quot; type=&quot;range&quot; min=&quot;0&quot; max=&quot;255&quot; value=&quot;30&quot;&gt;
+&lt;output id=&quot;rgb&quot;&gt;&lt;/output&gt;
+&lt;script&gt;function paint(){const v=&quot;rgb(&quot;+red.value+&quot;, 128, 128)&quot;;rgb.style.borderBottom=&quot;16px solid &quot;+v;rgb.value=v} red.oninput=paint;paint()&lt;/script&gt;</code></pre><div class="topic-editor" hidden data-edit="HTML संपादित करें" data-run="परिणाम दिखाएँ" data-retry="पुनः प्रयास करें"><textarea aria-label="HTML संपादित करें" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTML संपादित करें</button><button type="button" data-reset-topic>रीसेट करें</button></div></div>
+    <div class="topic-result"><h3>ब्राउज़र पूर्वावलोकन</h3><iframe title="तीन प्रकाश चैनल मिलाएं · ब्राउज़र पूर्वावलोकन" src="/w3school/assets/demos/html/type-and-color/rgb.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="hex">
+  <h2>हेक्साडेसिमल जोड़े</h2>
+  <p>छह अंकों को जोड़े में पढ़ें। पहला जोड़ा लाल, दूसरा हरा और तीसरा नीला नियंत्रित करता है।</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML स्रोत</h3><pre dir="ltr"><code>&lt;b style=&quot;color:#ff0000&quot;&gt;FF&lt;/b&gt;
+&lt;b style=&quot;color:#008000&quot;&gt;80&lt;/b&gt;
+&lt;b style=&quot;color:#0000ff&quot;&gt;00&lt;/b&gt;</code></pre></div>
+    <div class="topic-result"><h3>आरेख</h3><iframe title="हेक्साडेसिमल जोड़े · आरेख" src="/w3school/assets/demos/html/type-and-color/hex.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="hsl">
+  <h2>ह्यू डायल चालू करें</h2>
+  <p>ह्यू एक वृत्त के चारों ओर घूमता है। संतृप्ति और हल्कापन स्थिर रहता है जबकि यह नियंत्रण रंग को घुमाता है।</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML स्रोत</h3><pre dir="ltr"><code>&lt;input id=&quot;hue&quot; aria-label=&quot;Hue&quot; type=&quot;range&quot; min=&quot;0&quot; max=&quot;360&quot; value=&quot;165&quot;&gt;
+&lt;output id=&quot;sw&quot;&gt;&lt;/output&gt;&lt;script&gt;function paint(){sw.value=hue.value+&quot;°&quot;;sw.style.borderBottom=&quot;18px solid hsl(&quot;+hue.value+&quot; 70% 45%)&quot;}hue.oninput=paint;paint()&lt;/script&gt;</code></pre><div class="topic-editor" hidden data-edit="HTML संपादित करें" data-run="परिणाम दिखाएँ" data-retry="पुनः प्रयास करें"><textarea aria-label="HTML संपादित करें" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTML संपादित करें</button><button type="button" data-reset-topic>रीसेट करें</button></div></div>
+    <div class="topic-result"><h3>ब्राउज़र पूर्वावलोकन</h3><iframe title="ह्यू डायल चालू करें · ब्राउज़र पूर्वावलोकन" src="/w3school/assets/demos/html/type-and-color/hsl.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="text-elements">
+  <h2>संक्षिप्ताक्षर और पाठ दिशा</h2>
+  <p>इसके विस्तार को पढ़ने के लिए संक्षिप्त नाम पर होवर करें। इसके नीचे विपरीत दिशाओं में समान अक्षरों की तुलना करें।</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML स्रोत</h3><pre dir="ltr"><code>&lt;abbr title=&quot;Coordinated Universal Time&quot;&gt;UTC&lt;/abbr&gt;
+&lt;p&gt;ABC · &lt;bdo dir=&quot;rtl&quot;&gt;ABC&lt;/bdo&gt;&lt;/p&gt;</code></pre><div class="topic-editor" hidden data-edit="HTML संपादित करें" data-run="परिणाम दिखाएँ" data-retry="पुनः प्रयास करें"><textarea aria-label="HTML संपादित करें" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTML संपादित करें</button><button type="button" data-reset-topic>रीसेट करें</button></div></div>
+    <div class="topic-result"><h3>ब्राउज़र पूर्वावलोकन</h3><iframe title="संक्षिप्ताक्षर और पाठ दिशा · ब्राउज़र पूर्वावलोकन" src="/w3school/assets/demos/html/type-and-color/text-elements.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="ordered">
+  <h2>एक सूची प्रारंभ करना और उसे नेस्ट करना</h2>
+  <p>क्रमांकन प्रारंभ को तीन पर सेट करें. नेस्टेड बुलेट पहले क्रमांकित आइटम से संबंधित है।</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML स्रोत</h3><pre dir="ltr"><code>&lt;ol start=&quot;3&quot;&gt;&lt;li&gt;Moon&lt;ul&gt;&lt;li&gt;UTC&lt;/li&gt;&lt;/ul&gt;&lt;/li&gt;&lt;li&gt;Mars&lt;/li&gt;&lt;/ol&gt;</code></pre><div class="topic-editor" hidden data-edit="HTML संपादित करें" data-run="परिणाम दिखाएँ" data-retry="पुनः प्रयास करें"><textarea aria-label="HTML संपादित करें" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTML संपादित करें</button><button type="button" data-reset-topic>रीसेट करें</button></div></div>
+    <div class="topic-result"><h3>ब्राउज़र पूर्वावलोकन</h3><iframe title="एक सूची प्रारंभ करना और उसे नेस्ट करना · ब्राउज़र पूर्वावलोकन" src="/w3school/assets/demos/html/type-and-color/ordered.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<nav class="paging"><a href="/w3school/hi/html/reading/"><small>पिछला पाठ</small>पाठ, उद्धरण और पात्र</a><a href="/w3school/hi/html/paint/"><small>अगला पाठ</small>रंग और सीएसएस</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

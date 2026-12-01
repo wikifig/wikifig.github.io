@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="th" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>เบราว์เซอร์ API ในรูปภาพ · HTML ในภาพ · WikiFig</title>
+<meta name="description" content="คลิกปุ่ม ตัวจัดการเปลี่ยนหนึ่งโหนดเอาต์พุต ส่วนที่เหลือของหน้ายังคงอยู่ที่เดิม">
+<link rel="canonical" href="https://wikifig.github.io/w3school/th/html/browser-apis/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/atlas.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/th/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/th/html/">HTML</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/th/html/browser-apis/">เบราว์เซอร์ API ในรูปภาพ</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="โครงร่างหลักสูตร"><i class="sidebar-icon" aria-hidden="true"></i><span>โครงร่างหลักสูตร</span></summary><nav aria-label="โครงร่างหลักสูตร"><a class="lesson-link" href="/w3school/th/html/"><span>ภาพรวมหลักสูตร</span></a><section><h3>โครงสร้างและข้อความ</h3><a class="lesson-link" href="/w3school/th/html/first-page/"><span class="ordinal">01</span><span>เพจเริ่มต้นที่ไหน?</span></a><a class="lesson-link" href="/w3school/th/html/dom-tree/"><span class="ordinal">02</span><span>แท็กจะกลายเป็นต้นไม้ได้อย่างไร</span></a><a class="lesson-link" href="/w3school/th/html/text/"><span class="ordinal">03</span><span>ให้คำมีลำดับชั้น</span></a><a class="lesson-link" href="/w3school/th/html/lists/"><span class="ordinal">04</span><span>คำสั่งซื้อมีความสำคัญเมื่อใด?</span></a></section><section><h3>ลิงค์และข้อมูล</h3><a class="lesson-link" href="/w3school/th/html/links/"><span class="ordinal">05</span><span>ลิงค์ค้นหาเป้าหมายได้อย่างไร?</span></a><a class="lesson-link" href="/w3school/th/html/images/"><span class="ordinal">06</span><span>จะเกิดอะไรขึ้นหากภาพหายไป?</span></a><a class="lesson-link" href="/w3school/th/html/tables/"><span class="ordinal">07</span><span>อ่านตารางทีละแถวและคอลัมน์</span></a><a class="lesson-link" href="/w3school/th/html/styles/"><span class="ordinal">08</span><span>องค์ประกอบใดมีสไตล์เหมือนกัน?</span></a></section><section><h3>เค้าโครงและการโต้ตอบ</h3><a class="lesson-link" href="/w3school/th/html/landmarks/"><span class="ordinal">09</span><span>มอบแผนที่ให้กับเพจ</span></a><a class="lesson-link" href="/w3school/th/html/forms/"><span class="ordinal">10</span><span>เชื่อมต่อป้ายกำกับกับฟิลด์</span></a><a class="lesson-link" href="/w3school/th/html/details/"><span class="ordinal">11</span><span>เผยข้อสังเกตที่ซ่อนอยู่</span></a><a class="lesson-link" href="/w3school/th/html/field-guide/"><span class="ordinal">12</span><span>สร้างคู่มือภาคสนามของคุณเอง</span></a></section><section><h3>บทที่มีภาพประกอบ</h3><a class="lesson-link" href="/w3school/th/html/markup/"><span class="ordinal">13</span><span>ไฟล์ องค์ประกอบ และคุณลักษณะ</span></a><a class="lesson-link" href="/w3school/th/html/reading/"><span class="ordinal">14</span><span>ข้อความ คำพูด และตัวอักษร</span></a><a class="lesson-link" href="/w3school/th/html/type-and-color/"><span class="ordinal">15</span><span>ประเภทการอ่านและการผสมสี</span></a><a class="lesson-link" href="/w3school/th/html/paint/"><span class="ordinal">16</span><span>สีและ CSS</span></a><a class="lesson-link" href="/w3school/th/html/paths/"><span class="ordinal">17</span><span>ลิงก์ เส้นทาง และหน้าที่ฝังไว้</span></a><a class="lesson-link" href="/w3school/th/html/image-tools/"><span class="ordinal">18</span><span>รูปภาพและแหล่งที่มาที่ตอบสนอง</span></a><a class="lesson-link" href="/w3school/th/html/table-lab/"><span class="ordinal">19</span><span>กายวิภาคของตาราง</span></a><a class="lesson-link" href="/w3school/th/html/page-layout/"><span class="ordinal">20</span><span>เค้าโครงและการออกแบบที่ตอบสนอง</span></a><a class="lesson-link" href="/w3school/th/html/form-controls/"><span class="ordinal">21</span><span>การเลือกตัวควบคุมแบบฟอร์ม</span></a><a class="lesson-link" href="/w3school/th/html/input-reference/"><span class="ordinal">22</span><span>ประเภทอินพุตและรายละเอียดการส่ง</span></a><a class="lesson-link" href="/w3school/th/html/dialogs/"><span class="ordinal">23</span><span>ปุ่ม กล่องโต้ตอบ และโฟกัส</span></a><a class="lesson-link" href="/w3school/th/html/vector-media/"><span class="ordinal">24</span><span>กราฟิก วิดีโอ และเสียง</span></a><a class="lesson-link" href="/w3school/th/html/inclusive/"><span class="ordinal">25</span><span>การเข้าถึงโดยการโต้ตอบ</span></a><a class="lesson-link" href="/w3school/th/html/browser-apis/" aria-current="page"><span class="ordinal">26</span><span>เบราว์เซอร์ API ในรูปภาพ</span></a><div class="topic-links" role="group" aria-label="หัวข้อในบทนี้"><a class="" href="#javascript">มาร์กอัป กิจกรรม อัปเดต</a><a class="" href="#geolocation">ตำแหน่งทางภูมิศาสตร์และการอนุญาต</a><a class="" href="#drag">ลากและวาง</a><a class="" href="#popover">การเปิดและการยกเลิกป๊อปโอเวอร์</a><a class="" href="#storage">ที่เก็บข้อมูลในเครื่องและเซสชัน</a><a class="" href="#worker">ย้ายงานออกจากกระทู้หลัก</a><a class="" href="#events">เหตุการณ์ที่เซิร์ฟเวอร์ส่ง</a></div><a class="lesson-link" href="/w3school/th/html/publishing/"><span class="ordinal">27</span><span>ประสิทธิภาพและการค้นพบ</span></a></section><section><h3>โครงการและการอ้างอิง</h3><a class="lesson-link" href="/w3school/th/html/mini-projects/"><span class="ordinal">28</span><span>แปดโครงการภาพ</span></a><a class="lesson-link" href="/w3school/th/html/field-reference/"><span class="ordinal">29</span><span>การอ้างอิง HTML แบบวิชวล</span></a><a class="lesson-link" href="/w3school/th/html/reference-map/"><span class="ordinal">30</span><span>จากคำถามสู่การอ้างอิง</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>เบราว์เซอร์ API ในรูปภาพ</h1></header><section class="topic-card" id="javascript">
+  <h2>มาร์กอัป กิจกรรม อัปเดต</h2>
+  <p>คลิกปุ่ม ตัวจัดการเปลี่ยนหนึ่งโหนดเอาต์พุต ส่วนที่เหลือของหน้ายังคงอยู่ที่เดิม</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>แหล่งที่มา HTML</h3><pre dir="ltr"><code>&lt;button id=&quot;add&quot;&gt;+1&lt;/button&gt; &lt;output id=&quot;n&quot;&gt;0&lt;/output&gt;
+&lt;script&gt;add.onclick = () =&gt; { n.value = Number(n.value) + 1 };&lt;/script&gt;</code></pre><div class="topic-editor" hidden data-edit="แก้ไข HTML" data-run="แสดงผล" data-retry="ลองอีกครั้ง"><textarea aria-label="แก้ไข HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>แก้ไข HTML</button><button type="button" data-reset-topic>รีเซ็ต</button></div></div>
+    <div class="topic-result"><h3>การแสดงตัวอย่างเบราว์เซอร์</h3><iframe title="มาร์กอัป กิจกรรม อัปเดต · การแสดงตัวอย่างเบราว์เซอร์" src="/w3school/assets/demos/html/browser-apis/javascript.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="geolocation">
+  <h2>ตำแหน่งทางภูมิศาสตร์และการอนุญาต</h2>
+  <p>เบราว์เซอร์ขออนุญาตก่อนที่จะส่งคืนพิกัด พิกัดตัวอย่างเหล่านี้แสดงให้เห็นถึงการตอบสนองที่สำเร็จ</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>JavaScript</h3><pre dir="ltr"><code>navigator.geolocation.getCurrentPosition(
+  p =&gt; draw(p.coords.latitude, p.coords.longitude),
+  e =&gt; showError(e.code)
+);</code></pre></div>
+    <div class="topic-result"><h3>แผนภาพ</h3><iframe title="ตำแหน่งทางภูมิศาสตร์และการอนุญาต · แผนภาพ" src="/w3school/assets/demos/html/browser-apis/geolocation.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="drag">
+  <h2>ลากและวาง</h2>
+  <p>ลากดาวไปยังเป้าหมายหรือเลือกโดยคลิก เป้าหมายการดรอปจะยกเลิกการลากโอเวอร์เพื่อให้สามารถยอมรับการดรอปได้</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>แหล่งที่มา HTML</h3><pre dir="ltr"><code>&lt;button draggable=&quot;true&quot; id=&quot;star&quot;&gt;★&lt;/button&gt;
+&lt;button id=&quot;zone&quot;&gt;▢&lt;/button&gt;
+&lt;script&gt;
+star.ondragstart = e =&gt; e.dataTransfer.setData(&quot;text/plain&quot;,&quot;★&quot;);
+zone.ondragover = e =&gt; e.preventDefault();
+zone.ondrop = e =&gt; { e.preventDefault(); zone.textContent=e.dataTransfer.getData(&quot;text/plain&quot;); };
+star.onclick = () =&gt; zone.focus(); zone.onclick = () =&gt; zone.textContent=&quot;★&quot;;
+&lt;/script&gt;</code></pre><div class="topic-editor" hidden data-edit="แก้ไข HTML" data-run="แสดงผล" data-retry="ลองอีกครั้ง"><textarea aria-label="แก้ไข HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>แก้ไข HTML</button><button type="button" data-reset-topic>รีเซ็ต</button></div></div>
+    <div class="topic-result"><h3>การแสดงตัวอย่างเบราว์เซอร์</h3><iframe title="ลากและวาง · การแสดงตัวอย่างเบราว์เซอร์" src="/w3school/assets/demos/html/browser-apis/drag.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="popover">
+  <h2>การเปิดและการยกเลิกป๊อปโอเวอร์</h2>
+  <p>เปิดโน้ต จากนั้นกด Escape หรือคลิกด้านนอก ป๊อปโอเวอร์สามารถยกเลิกได้โดยไม่ต้องใช้ตัวจัดการเหตุการณ์แบบกำหนดเอง</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>แหล่งที่มา HTML</h3><pre dir="ltr"><code>&lt;button popovertarget=&quot;note&quot;&gt;☾ ?&lt;/button&gt;
+&lt;div popover id=&quot;note&quot;&gt;☾　21:00 UTC&lt;/div&gt;</code></pre><div class="topic-editor" hidden data-edit="แก้ไข HTML" data-run="แสดงผล" data-retry="ลองอีกครั้ง"><textarea aria-label="แก้ไข HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>แก้ไข HTML</button><button type="button" data-reset-topic>รีเซ็ต</button></div></div>
+    <div class="topic-result"><h3>การแสดงตัวอย่างเบราว์เซอร์</h3><iframe title="การเปิดและการยกเลิกป๊อปโอเวอร์ · การแสดงตัวอย่างเบราว์เซอร์" src="/w3school/assets/demos/html/browser-apis/popover.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="storage">
+  <h2>ที่เก็บข้อมูลในเครื่องและเซสชัน</h2>
+  <p>ทั้งสองเก็บสตริงตามคีย์ ที่เก็บข้อมูลในเครื่องสามารถอยู่ได้นานกว่าแท็บ ที่เก็บข้อมูลเซสชันเป็นของเซสชันแท็บนั้น กล่องต่างๆ จะแสดงคีย์ที่บันทึกไว้และค่าที่ส่งคืน</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>JavaScript</h3><pre dir="ltr"><code>localStorage.setItem(&quot;sky&quot;,&quot;Moon&quot;);
+localStorage.getItem(&quot;sky&quot;); // &quot;Moon&quot;
+sessionStorage.setItem(&quot;step&quot;,&quot;2&quot;);</code></pre></div>
+    <div class="topic-result"><h3>แผนภาพ</h3><iframe title="ที่เก็บข้อมูลในเครื่องและเซสชัน · แผนภาพ" src="/w3school/assets/demos/html/browser-apis/storage.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="worker">
+  <h2>ย้ายงานออกจากกระทู้หลัก</h2>
+  <p>ส่งหมายเลขให้พนักงานและรับผลลัพธ์เป็นข้อความ ผู้ปฏิบัติงานไม่สามารถอัปเดตเอกสารได้โดยตรง</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>JavaScript</h3><pre dir="ltr"><code>// main.js
+const w = new Worker(&quot;double.js&quot;);
+w.onmessage = e =&gt; display(e.data);
+w.postMessage(21);
+// double.js
+onmessage = e =&gt; postMessage(e.data * 2);</code></pre></div>
+    <div class="topic-result"><h3>แผนภาพ</h3><iframe title="ย้ายงานออกจากกระทู้หลัก · แผนภาพ" src="/w3school/assets/demos/html/browser-apis/worker.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="events">
+  <h2>เหตุการณ์ที่เซิร์ฟเวอร์ส่ง</h2>
+  <p>การเชื่อมต่อแบบถาวรหนึ่งครั้งจะดำเนินเหตุการณ์หลายอย่างจากเซิร์ฟเวอร์หนึ่งไปยังอีกเบราว์เซอร์หนึ่ง คลิกลูกศรเพื่อดูภาพประกอบสตรีมในเครื่อง</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>JavaScript</h3><pre dir="ltr"><code>const stream = new EventSource(&quot;/sky-stream&quot;);
+stream.onmessage = e =&gt; display(e.data);
+// server: text/event-stream
+// data: 21:01 followed by a blank line</code></pre></div>
+    <div class="topic-result"><h3>แผนภาพ</h3><iframe title="เหตุการณ์ที่เซิร์ฟเวอร์ส่ง · แผนภาพ" src="/w3school/assets/demos/html/browser-apis/events.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<nav class="paging"><a href="/w3school/th/html/inclusive/"><small>บทเรียนก่อนหน้า</small>การเข้าถึงโดยการโต้ตอบ</a><a href="/w3school/th/html/publishing/"><small>บทเรียนถัดไป</small>ประสิทธิภาพและการค้นพบ</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

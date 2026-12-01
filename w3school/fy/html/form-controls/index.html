@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="fy" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>Kieze in formulier kontrôle · HTML yn ôfbyldings · WikiFig</title>
+<meta name="description" content="Radioknoppen mei deselde namme diele ien kar. Checkboxes kinne beide wurde selektearre.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/fy/html/form-controls/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/atlas.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/fy/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/fy/html/">HTML</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/fy/html/form-controls/">Kieze in formulier kontrôle</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="Kursus oersjoch"><i class="sidebar-icon" aria-hidden="true"></i><span>Kursus oersjoch</span></summary><nav aria-label="Kursus oersjoch"><a class="lesson-link" href="/w3school/fy/html/"><span>Kursus oersjoch</span></a><section><h3>Struktuer en tekst</h3><a class="lesson-link" href="/w3school/fy/html/first-page/"><span class="ordinal">01</span><span>Wêr begjint in side?</span></a><a class="lesson-link" href="/w3school/fy/html/dom-tree/"><span class="ordinal">02</span><span>Hoe wurde tags in beam?</span></a><a class="lesson-link" href="/w3school/fy/html/text/"><span class="ordinal">03</span><span>Jou wurden in hiërargy</span></a><a class="lesson-link" href="/w3school/fy/html/lists/"><span class="ordinal">04</span><span>Wannear docht oarder?</span></a></section><section><h3>Links en gegevens</h3><a class="lesson-link" href="/w3school/fy/html/links/"><span class="ordinal">05</span><span>Hoe fynt in keppeling syn doel?</span></a><a class="lesson-link" href="/w3school/fy/html/images/"><span class="ordinal">06</span><span>Wat bart der as in ôfbylding ûntbrekt?</span></a><a class="lesson-link" href="/w3school/fy/html/tables/"><span class="ordinal">07</span><span>Lês in tabel foar rige en kolom</span></a><a class="lesson-link" href="/w3school/fy/html/styles/"><span class="ordinal">08</span><span>Hokker eleminten diele in styl?</span></a></section><section><h3>Yndieling en ynteraksje</h3><a class="lesson-link" href="/w3school/fy/html/landmarks/"><span class="ordinal">09</span><span>Jou de side in kaart</span></a><a class="lesson-link" href="/w3school/fy/html/forms/"><span class="ordinal">10</span><span>Ferbine in label oan in fjild</span></a><a class="lesson-link" href="/w3school/fy/html/details/"><span class="ordinal">11</span><span>Iepenje in ferburgen observaasje</span></a><a class="lesson-link" href="/w3school/fy/html/field-guide/"><span class="ordinal">12</span><span>Bou jo eigen fjildgids</span></a></section><section><h3>Yllustrearre haadstikken</h3><a class="lesson-link" href="/w3school/fy/html/markup/"><span class="ordinal">13</span><span>Triemmen, eleminten en attributen</span></a><a class="lesson-link" href="/w3school/fy/html/reading/"><span class="ordinal">14</span><span>Tekst, sitaten en karakters</span></a><a class="lesson-link" href="/w3school/fy/html/type-and-color/"><span class="ordinal">15</span><span>Lêzen type en mingde kleuren</span></a><a class="lesson-link" href="/w3school/fy/html/paint/"><span class="ordinal">16</span><span>Kleur en CSS</span></a><a class="lesson-link" href="/w3school/fy/html/paths/"><span class="ordinal">17</span><span>Keppelings, paden en ynbêde siden</span></a><a class="lesson-link" href="/w3school/fy/html/image-tools/"><span class="ordinal">18</span><span>Ofbyldings en responsive boarnen</span></a><a class="lesson-link" href="/w3school/fy/html/table-lab/"><span class="ordinal">19</span><span>Anatomy fan in tafel</span></a><a class="lesson-link" href="/w3school/fy/html/page-layout/"><span class="ordinal">20</span><span>Layout en responsyf ûntwerp</span></a><a class="lesson-link" href="/w3school/fy/html/form-controls/" aria-current="page"><span class="ordinal">21</span><span>Kieze in formulier kontrôle</span></a><div class="topic-links" role="group" aria-label="Underwerpen yn dit haadstik"><a class="" href="#choices">Radioknoppen en karfakjes</a><a class="" href="#types">Ynput typen</a><a class="" href="#fields">Selektearje, datalist en tekstgebiet</a><a class="" href="#fieldset">Groepearje relatearre fjilden</a><a class="" href="#validation">Required, berik en lingte</a><a class="" href="#attributes">Bewurkber, allinich lêzen en útskeakele</a><a class="" href="#submission">Aksje, metoade en foarm oerskriuwe</a><a class="" href="#button">Soarten knop</a></div><a class="lesson-link" href="/w3school/fy/html/input-reference/"><span class="ordinal">22</span><span>Ynput soarten en yntsjinjen details</span></a><a class="lesson-link" href="/w3school/fy/html/dialogs/"><span class="ordinal">23</span><span>Knoppen, dialogen en fokus</span></a><a class="lesson-link" href="/w3school/fy/html/vector-media/"><span class="ordinal">24</span><span>Grafiken, fideo en lûd</span></a><a class="lesson-link" href="/w3school/fy/html/inclusive/"><span class="ordinal">25</span><span>Tagonklikheid troch ynteraksje</span></a><a class="lesson-link" href="/w3school/fy/html/browser-apis/"><span class="ordinal">26</span><span>Browser API&#x27;s yn ôfbyldings</span></a><a class="lesson-link" href="/w3school/fy/html/publishing/"><span class="ordinal">27</span><span>Prestaasje en ûntdekking</span></a></section><section><h3>Projekten en referinsje</h3><a class="lesson-link" href="/w3school/fy/html/mini-projects/"><span class="ordinal">28</span><span>Acht fisuele projekten</span></a><a class="lesson-link" href="/w3school/fy/html/field-reference/"><span class="ordinal">29</span><span>Visual HTML referinsje</span></a><a class="lesson-link" href="/w3school/fy/html/reference-map/"><span class="ordinal">30</span><span>Fan fraach nei referinsje</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>Kieze in formulier kontrôle</h1></header><section class="topic-card" id="choices">
+  <h2>Radioknoppen en karfakjes</h2>
+  <p>Radioknoppen mei deselde namme diele ien kar. Checkboxes kinne beide wurde selektearre.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML boarne</h3><pre dir="ltr"><code>&lt;label&gt;&lt;input type=&quot;radio&quot; name=&quot;sky&quot; checked&gt; N&lt;/label&gt;
+&lt;label&gt;&lt;input type=&quot;radio&quot; name=&quot;sky&quot;&gt; S&lt;/label&gt;&lt;hr&gt;
+&lt;label&gt;&lt;input type=&quot;checkbox&quot;&gt; A&lt;/label&gt;
+&lt;label&gt;&lt;input type=&quot;checkbox&quot;&gt; B&lt;/label&gt;</code></pre><div class="topic-editor" hidden data-edit="HTML bewurkje" data-run="Resultaten sjen litte" data-retry="Besykje it nochris"><textarea aria-label="HTML bewurkje" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTML bewurkje</button><button type="button" data-reset-topic>Weromsette</button></div></div>
+    <div class="topic-result"><h3>Browserfoarbyld</h3><iframe title="Radioknoppen en karfakjes · Browserfoarbyld" src="/w3school/assets/demos/html/form-controls/choices.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="types">
+  <h2>Ynput typen</h2>
+  <p>Datum, nûmer, berik en kleur jouwe de browser elk in oare kontrôle. Besykje elke wearde te feroarjen.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML boarne</h3><pre dir="ltr"><code>&lt;input type=&quot;date&quot; aria-label=&quot;Date&quot;&gt;
+&lt;input type=&quot;number&quot; min=&quot;0&quot; value=&quot;3&quot; aria-label=&quot;Count&quot;&gt;
+&lt;input type=&quot;range&quot; aria-label=&quot;Angle&quot;&gt;
+&lt;input type=&quot;color&quot; value=&quot;#19786b&quot; aria-label=&quot;Color&quot;&gt;</code></pre><div class="topic-editor" hidden data-edit="HTML bewurkje" data-run="Resultaten sjen litte" data-retry="Besykje it nochris"><textarea aria-label="HTML bewurkje" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTML bewurkje</button><button type="button" data-reset-topic>Weromsette</button></div></div>
+    <div class="topic-result"><h3>Browserfoarbyld</h3><iframe title="Ynput typen · Browserfoarbyld" src="/w3school/assets/demos/html/form-controls/types.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="fields">
+  <h2>Selektearje, datalist en tekstgebiet</h2>
+  <p>In seleksje beheint de kar. In datalist suggerearret wearden mar akseptearret oare tekst. In tekstgebiet behâldt line-ôfbrekken.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML boarne</h3><pre dir="ltr"><code>&lt;select aria-label=&quot;Sky&quot;&gt;&lt;option&gt;Moon&lt;/option&gt;&lt;option&gt;Mars&lt;/option&gt;&lt;/select&gt;
+&lt;input aria-label=&quot;Sky search&quot; list=&quot;sky&quot;&gt;&lt;datalist id=&quot;sky&quot;&gt;&lt;option value=&quot;Moon&quot;&gt;&lt;/datalist&gt;
+&lt;textarea aria-label=&quot;Notes&quot;&gt;21:00
+Moonrise&lt;/textarea&gt;</code></pre><div class="topic-editor" hidden data-edit="HTML bewurkje" data-run="Resultaten sjen litte" data-retry="Besykje it nochris"><textarea aria-label="HTML bewurkje" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTML bewurkje</button><button type="button" data-reset-topic>Weromsette</button></div></div>
+    <div class="topic-result"><h3>Browserfoarbyld</h3><iframe title="Selektearje, datalist en tekstgebiet · Browserfoarbyld" src="/w3school/assets/demos/html/form-controls/fields.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="fieldset">
+  <h2>Groepearje relatearre fjilden</h2>
+  <p>In fjildset omfettet relatearre kontrôles. Syn leginde neamt de groep as gehiel.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML boarne</h3><pre dir="ltr"><code>&lt;fieldset&gt;&lt;legend&gt;UTC&lt;/legend&gt;
+&lt;label&gt;Start &lt;input type=&quot;time&quot;&gt;&lt;/label&gt;
+&lt;label&gt;End &lt;input type=&quot;time&quot;&gt;&lt;/label&gt;&lt;/fieldset&gt;</code></pre><div class="topic-editor" hidden data-edit="HTML bewurkje" data-run="Resultaten sjen litte" data-retry="Besykje it nochris"><textarea aria-label="HTML bewurkje" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTML bewurkje</button><button type="button" data-reset-topic>Weromsette</button></div></div>
+    <div class="topic-result"><h3>Browserfoarbyld</h3><iframe title="Groepearje relatearre fjilden · Browserfoarbyld" src="/w3school/assets/demos/html/form-controls/fieldset.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="validation">
+  <h2>Required, berik en lingte</h2>
+  <p>Dien in lege wearde yn en dan in wearde bûten de grinzen. Browser-validaasje stopt beide.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML boarne</h3><pre dir="ltr"><code>&lt;form&gt;&lt;label&gt;1–9 &lt;input type=&quot;number&quot; required min=&quot;1&quot; max=&quot;9&quot;&gt;&lt;/label&gt;
+&lt;button&gt;✓&lt;/button&gt;&lt;/form&gt;</code></pre><div class="topic-editor" hidden data-edit="HTML bewurkje" data-run="Resultaten sjen litte" data-retry="Besykje it nochris"><textarea aria-label="HTML bewurkje" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTML bewurkje</button><button type="button" data-reset-topic>Weromsette</button></div></div>
+    <div class="topic-result"><h3>Browserfoarbyld</h3><iframe title="Required, berik en lingte · Browserfoarbyld" src="/w3school/assets/demos/html/form-controls/validation.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="attributes">
+  <h2>Bewurkber, allinich lêzen en útskeakele</h2>
+  <p>Allinnich it earste fjild kin bewurke wurde. In read-allinnich fjild wurdt yntsjinne; in útskeakele fjild wurdt weilitten.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML boarne</h3><pre dir="ltr"><code>&lt;input aria-label=&quot;A&quot; name=&quot;a&quot; value=&quot;A&quot;&gt;
+&lt;input aria-label=&quot;B&quot; name=&quot;b&quot; value=&quot;B&quot; readonly&gt;
+&lt;input aria-label=&quot;C&quot; name=&quot;c&quot; value=&quot;C&quot; disabled&gt;</code></pre><div class="topic-editor" hidden data-edit="HTML bewurkje" data-run="Resultaten sjen litte" data-retry="Besykje it nochris"><textarea aria-label="HTML bewurkje" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTML bewurkje</button><button type="button" data-reset-topic>Weromsette</button></div></div>
+    <div class="topic-result"><h3>Browserfoarbyld</h3><iframe title="Bewurkber, allinich lêzen en útskeakele · Browserfoarbyld" src="/w3school/assets/demos/html/form-controls/attributes.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="submission">
+  <h2>Aksje, metoade en foarm oerskriuwe</h2>
+  <p>Aksje kiest de bestimming. De knop yntsjinje kin de formuliermetoade en bestimming foar mar ien yntsjinje oerskriuwe.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML boarne</h3><pre dir="ltr"><code>&lt;form action=&quot;/search&quot; method=&quot;get&quot;&gt;
+ &lt;input name=&quot;q&quot; value=&quot;moon&quot;&gt;
+ &lt;button&gt;GET&lt;/button&gt;
+ &lt;button formaction=&quot;/save&quot; formmethod=&quot;post&quot;&gt;POST&lt;/button&gt;
+&lt;/form&gt;</code></pre></div>
+    <div class="topic-result"><h3>Diagram</h3><iframe title="Aksje, metoade en foarm oerskriuwe · Diagram" src="/w3school/assets/demos/html/form-controls/submission.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="button">
+  <h2>Soarten knop</h2>
+  <p>Typ yn it fjild, dan weromsette. In knop fan type knop hat gjin ynboude submit aksje.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML boarne</h3><pre dir="ltr"><code>&lt;form&gt;&lt;input aria-label=&quot;Name&quot; value=&quot;Io&quot;&gt;
+&lt;button type=&quot;reset&quot;&gt;Reset&lt;/button&gt;
+&lt;button type=&quot;button&quot;&gt;Button&lt;/button&gt;&lt;/form&gt;</code></pre><div class="topic-editor" hidden data-edit="HTML bewurkje" data-run="Resultaten sjen litte" data-retry="Besykje it nochris"><textarea aria-label="HTML bewurkje" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTML bewurkje</button><button type="button" data-reset-topic>Weromsette</button></div></div>
+    <div class="topic-result"><h3>Browserfoarbyld</h3><iframe title="Soarten knop · Browserfoarbyld" src="/w3school/assets/demos/html/form-controls/button.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<nav class="paging"><a href="/w3school/fy/html/page-layout/"><small>Foarige les</small>Layout en responsyf ûntwerp</a><a href="/w3school/fy/html/input-reference/"><small>Folgjende les</small>Ynput soarten en yntsjinjen details</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

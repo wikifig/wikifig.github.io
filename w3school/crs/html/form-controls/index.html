@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="crs" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>swazir en kontrol form · HTML dan portre · WikiFig</title>
+<meta name="description" content="bann bouton radyo avek menm non i partaz en swa. bann bwat tyek i kapab ganny selekte.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/crs/html/form-controls/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/atlas.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/crs/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/crs/html/">HTML</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/crs/html/form-controls/">swazir en kontrol form</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="plan kour"><i class="sidebar-icon" aria-hidden="true"></i><span>plan kour</span></summary><nav aria-label="plan kour"><a class="lesson-link" href="/w3school/crs/html/"><span>apersi kour</span></a><section><h3>striktir ek teks</h3><a class="lesson-link" href="/w3school/crs/html/first-page/"><span class="ordinal">01</span><span>kote en paz i komanse?</span></a><a class="lesson-link" href="/w3school/crs/html/dom-tree/"><span class="ordinal">02</span><span>ki mannyer bann tag i vin en pye dibwa?</span></a><a class="lesson-link" href="/w3school/crs/html/text/"><span class="ordinal">03</span><span>donn bann mo en yerarsi</span></a><a class="lesson-link" href="/w3school/crs/html/lists/"><span class="ordinal">04</span><span>kan ki lord i enportan?</span></a></section><section><h3>bann lyen ek lenformasyon</h3><a class="lesson-link" href="/w3school/crs/html/links/"><span class="ordinal">05</span><span>ki mannyer en lyen i trouv son target?</span></a><a class="lesson-link" href="/w3school/crs/html/images/"><span class="ordinal">06</span><span>ki arive si en zimaz i manke?</span></a><a class="lesson-link" href="/w3school/crs/html/tables/"><span class="ordinal">07</span><span>lir en latab par ranze ek kolonn</span></a><a class="lesson-link" href="/w3school/crs/html/styles/"><span class="ordinal">08</span><span>ki bann eleman i partaz en stil?</span></a></section><section><h3>laranzman ek enteraksyon</h3><a class="lesson-link" href="/w3school/crs/html/landmarks/"><span class="ordinal">09</span><span>donn sa paz en map</span></a><a class="lesson-link" href="/w3school/crs/html/forms/"><span class="ordinal">10</span><span>konekte en labek avek en domenn</span></a><a class="lesson-link" href="/w3school/crs/html/details/"><span class="ordinal">11</span><span>devwal en lobzervasyon kasyet</span></a><a class="lesson-link" href="/w3school/crs/html/field-guide/"><span class="ordinal">12</span><span>konstrir ou prop gid lo teren</span></a></section><section><h3>bann sapit ilistre</h3><a class="lesson-link" href="/w3school/crs/html/markup/"><span class="ordinal">13</span><span>bann dosye, eleman ek atribut</span></a><a class="lesson-link" href="/w3school/crs/html/reading/"><span class="ordinal">14</span><span>Teks, sitasyon ek karakter</span></a><a class="lesson-link" href="/w3school/crs/html/type-and-color/"><span class="ordinal">15</span><span>kalite lektir e melanz kouler</span></a><a class="lesson-link" href="/w3school/crs/html/paint/"><span class="ordinal">16</span><span>kouler ek CSS</span></a><a class="lesson-link" href="/w3school/crs/html/paths/"><span class="ordinal">17</span><span>bann lyen, semen ek paz entegre</span></a><a class="lesson-link" href="/w3school/crs/html/image-tools/"><span class="ordinal">18</span><span>bann zimaz ek sours ki reponn</span></a><a class="lesson-link" href="/w3school/crs/html/table-lab/"><span class="ordinal">19</span><span>anatomi en latab</span></a><a class="lesson-link" href="/w3school/crs/html/page-layout/"><span class="ordinal">20</span><span>laranzman ek konsepsyon responsiv</span></a><a class="lesson-link" href="/w3school/crs/html/form-controls/" aria-current="page"><span class="ordinal">21</span><span>swazir en kontrol form</span></a><div class="topic-links" role="group" aria-label="bann topik dan sa sapit"><a class="" href="#choices">bouton radyo ek bwat tyeke</a><a class="" href="#types">bann kalite antre</a><a class="" href="#fields">selekte, lalis lenformasyon ek textarea</a><a class="" href="#fieldset">groupman bann domenn relye</a><a class="" href="#validation">neseser, ranze ek longer</a><a class="" href="#attributes">edite, lir-selman e dezaktive</a><a class="" href="#submission">aksyon, metod ek form i ranplase</a><a class="" href="#button">bann kalite bouton</a></div><a class="lesson-link" href="/w3school/crs/html/input-reference/"><span class="ordinal">22</span><span>bann kalite kontribisyon ek detay soumisyon</span></a><a class="lesson-link" href="/w3school/crs/html/dialogs/"><span class="ordinal">23</span><span>bouton, dyalog ek konsantrasyon</span></a><a class="lesson-link" href="/w3school/crs/html/vector-media/"><span class="ordinal">24</span><span>grafik, video ek son</span></a><a class="lesson-link" href="/w3school/crs/html/inclusive/"><span class="ordinal">25</span><span>aksesibilite par enteraksyon</span></a><a class="lesson-link" href="/w3school/crs/html/browser-apis/"><span class="ordinal">26</span><span>API browser dan portre</span></a><a class="lesson-link" href="/w3school/crs/html/publishing/"><span class="ordinal">27</span><span>Performans ek dekouvert</span></a></section><section><h3>bann proze ek referans</h3><a class="lesson-link" href="/w3school/crs/html/mini-projects/"><span class="ordinal">28</span><span>wit proze vizyel</span></a><a class="lesson-link" href="/w3school/crs/html/field-reference/"><span class="ordinal">29</span><span>referans HTML vizyel</span></a><a class="lesson-link" href="/w3school/crs/html/reference-map/"><span class="ordinal">30</span><span>depi kestyon ziska referans</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>swazir en kontrol form</h1></header><section class="topic-card" id="choices">
+  <h2>bouton radyo ek bwat tyeke</h2>
+  <p>bann bouton radyo avek menm non i partaz en swa. bann bwat tyek i kapab ganny selekte.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>sours HTML</h3><pre dir="ltr"><code>&lt;label&gt;&lt;input type=&quot;radio&quot; name=&quot;sky&quot; checked&gt; N&lt;/label&gt;
+&lt;label&gt;&lt;input type=&quot;radio&quot; name=&quot;sky&quot;&gt; S&lt;/label&gt;&lt;hr&gt;
+&lt;label&gt;&lt;input type=&quot;checkbox&quot;&gt; A&lt;/label&gt;
+&lt;label&gt;&lt;input type=&quot;checkbox&quot;&gt; B&lt;/label&gt;</code></pre><div class="topic-editor" hidden data-edit="edit HTML" data-run="montre rezilta" data-retry="esey ankor"><textarea aria-label="edit HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>edit HTML</button><button type="button" data-reset-topic>reset</button></div></div>
+    <div class="topic-result"><h3>previ browser</h3><iframe title="bouton radyo ek bwat tyeke · previ browser" src="/w3school/assets/demos/html/form-controls/choices.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="types">
+  <h2>bann kalite antre</h2>
+  <p>dat, nimero, ranze ek kouler sakenn i donn browser en diferan kontrol. esey sanz sak valer.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>sours HTML</h3><pre dir="ltr"><code>&lt;input type=&quot;date&quot; aria-label=&quot;Date&quot;&gt;
+&lt;input type=&quot;number&quot; min=&quot;0&quot; value=&quot;3&quot; aria-label=&quot;Count&quot;&gt;
+&lt;input type=&quot;range&quot; aria-label=&quot;Angle&quot;&gt;
+&lt;input type=&quot;color&quot; value=&quot;#19786b&quot; aria-label=&quot;Color&quot;&gt;</code></pre><div class="topic-editor" hidden data-edit="edit HTML" data-run="montre rezilta" data-retry="esey ankor"><textarea aria-label="edit HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>edit HTML</button><button type="button" data-reset-topic>reset</button></div></div>
+    <div class="topic-result"><h3>previ browser</h3><iframe title="bann kalite antre · previ browser" src="/w3school/assets/demos/html/form-controls/types.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="fields">
+  <h2>selekte, lalis lenformasyon ek textarea</h2>
+  <p>en seleksyon i restrikte swa. en lalis lenformasyon i sizer bann valer me i aksepte lezot teks. en textarea i prezerv bann kas laliny.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>sours HTML</h3><pre dir="ltr"><code>&lt;select aria-label=&quot;Sky&quot;&gt;&lt;option&gt;Moon&lt;/option&gt;&lt;option&gt;Mars&lt;/option&gt;&lt;/select&gt;
+&lt;input aria-label=&quot;Sky search&quot; list=&quot;sky&quot;&gt;&lt;datalist id=&quot;sky&quot;&gt;&lt;option value=&quot;Moon&quot;&gt;&lt;/datalist&gt;
+&lt;textarea aria-label=&quot;Notes&quot;&gt;21:00
+Moonrise&lt;/textarea&gt;</code></pre><div class="topic-editor" hidden data-edit="edit HTML" data-run="montre rezilta" data-retry="esey ankor"><textarea aria-label="edit HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>edit HTML</button><button type="button" data-reset-topic>reset</button></div></div>
+    <div class="topic-result"><h3>previ browser</h3><iframe title="selekte, lalis lenformasyon ek textarea · previ browser" src="/w3school/assets/demos/html/form-controls/fields.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="fieldset">
+  <h2>groupman bann domenn relye</h2>
+  <p>en fieldset i anserkle bann kontrol relye. son lezann i nonm sa group an antye.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>sours HTML</h3><pre dir="ltr"><code>&lt;fieldset&gt;&lt;legend&gt;UTC&lt;/legend&gt;
+&lt;label&gt;Start &lt;input type=&quot;time&quot;&gt;&lt;/label&gt;
+&lt;label&gt;End &lt;input type=&quot;time&quot;&gt;&lt;/label&gt;&lt;/fieldset&gt;</code></pre><div class="topic-editor" hidden data-edit="edit HTML" data-run="montre rezilta" data-retry="esey ankor"><textarea aria-label="edit HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>edit HTML</button><button type="button" data-reset-topic>reset</button></div></div>
+    <div class="topic-result"><h3>previ browser</h3><iframe title="groupman bann domenn relye · previ browser" src="/w3school/assets/demos/html/form-controls/fieldset.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="validation">
+  <h2>neseser, ranze ek longer</h2>
+  <p>soumet en valer vid e apre en valer an deor bann limit. validasyon browser i aret tou lede.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>sours HTML</h3><pre dir="ltr"><code>&lt;form&gt;&lt;label&gt;1–9 &lt;input type=&quot;number&quot; required min=&quot;1&quot; max=&quot;9&quot;&gt;&lt;/label&gt;
+&lt;button&gt;✓&lt;/button&gt;&lt;/form&gt;</code></pre><div class="topic-editor" hidden data-edit="edit HTML" data-run="montre rezilta" data-retry="esey ankor"><textarea aria-label="edit HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>edit HTML</button><button type="button" data-reset-topic>reset</button></div></div>
+    <div class="topic-result"><h3>previ browser</h3><iframe title="neseser, ranze ek longer · previ browser" src="/w3school/assets/demos/html/form-controls/validation.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="attributes">
+  <h2>edite, lir-selman e dezaktive</h2>
+  <p>zis premye domenn ki kapab ganny edite. en domenn lir selman i ganny soumet; en domenn dezabilite i ganny omet.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>sours HTML</h3><pre dir="ltr"><code>&lt;input aria-label=&quot;A&quot; name=&quot;a&quot; value=&quot;A&quot;&gt;
+&lt;input aria-label=&quot;B&quot; name=&quot;b&quot; value=&quot;B&quot; readonly&gt;
+&lt;input aria-label=&quot;C&quot; name=&quot;c&quot; value=&quot;C&quot; disabled&gt;</code></pre><div class="topic-editor" hidden data-edit="edit HTML" data-run="montre rezilta" data-retry="esey ankor"><textarea aria-label="edit HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>edit HTML</button><button type="button" data-reset-topic>reset</button></div></div>
+    <div class="topic-result"><h3>previ browser</h3><iframe title="edite, lir-selman e dezaktive · previ browser" src="/w3school/assets/demos/html/form-controls/attributes.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="submission">
+  <h2>aksyon, metod ek form i ranplase</h2>
+  <p>aksyon i swazir destinasyon. bouton soumet i kapab ranplas metod ek destinasyon form pou zis en soumisyon.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>sours HTML</h3><pre dir="ltr"><code>&lt;form action=&quot;/search&quot; method=&quot;get&quot;&gt;
+ &lt;input name=&quot;q&quot; value=&quot;moon&quot;&gt;
+ &lt;button&gt;GET&lt;/button&gt;
+ &lt;button formaction=&quot;/save&quot; formmethod=&quot;post&quot;&gt;POST&lt;/button&gt;
+&lt;/form&gt;</code></pre></div>
+    <div class="topic-result"><h3>dyagram</h3><iframe title="aksyon, metod ek form i ranplase · dyagram" src="/w3school/assets/demos/html/form-controls/submission.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="button">
+  <h2>bann kalite bouton</h2>
+  <p>tip dan sa domenn, apre reset. en bouton kalite bouton napa okenn aksyon soumet.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>sours HTML</h3><pre dir="ltr"><code>&lt;form&gt;&lt;input aria-label=&quot;Name&quot; value=&quot;Io&quot;&gt;
+&lt;button type=&quot;reset&quot;&gt;Reset&lt;/button&gt;
+&lt;button type=&quot;button&quot;&gt;Button&lt;/button&gt;&lt;/form&gt;</code></pre><div class="topic-editor" hidden data-edit="edit HTML" data-run="montre rezilta" data-retry="esey ankor"><textarea aria-label="edit HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>edit HTML</button><button type="button" data-reset-topic>reset</button></div></div>
+    <div class="topic-result"><h3>previ browser</h3><iframe title="bann kalite bouton · previ browser" src="/w3school/assets/demos/html/form-controls/button.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<nav class="paging"><a href="/w3school/crs/html/page-layout/"><small>leson presedan</small>laranzman ek konsepsyon responsiv</a><a href="/w3school/crs/html/input-reference/"><small>prosen leson</small>bann kalite kontribisyon ek detay soumisyon</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

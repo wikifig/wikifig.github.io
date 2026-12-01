@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="tiv" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>API mba keren akaa ken ufoto · HTML ken ufoto . · WikiFig</title>
+<meta name="description" content="Kpo u eren kwagh ne. Or u nan lu eren tom la ka nan gema node u duen kwagh môm; peeji u a shi her la cii ngu her.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/tiv/html/browser-apis/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/atlas.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/tiv/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/tiv/html/">HTML</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/tiv/html/browser-apis/">API mba keren akaa ken ufoto</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="Kwagh u tesen kwaghhenen"><i class="sidebar-icon" aria-hidden="true"></i><span>Kwagh u tesen kwaghhenen</span></summary><nav aria-label="Kwagh u tesen kwaghhenen"><a class="lesson-link" href="/w3school/tiv/html/"><span>Mnenge u kwaghhenen</span></a><section><h3>Mlu u kwaghngeren man kwaghngeren</h3><a class="lesson-link" href="/w3school/tiv/html/first-page/"><span class="ordinal">01</span><span>Ka han peeji ugen a hii?</span></a><a class="lesson-link" href="/w3school/tiv/html/dom-tree/"><span class="ordinal">02</span><span>Tag ka a hingir kon nena?</span></a><a class="lesson-link" href="/w3school/tiv/html/text/"><span class="ordinal">03</span><span>Na asember mlu u sha inja .</span></a><a class="lesson-link" href="/w3school/tiv/html/lists/"><span class="ordinal">04</span><span>Ka hanma shighe nahan kwagh a gbe sha mi?</span></a></section><section><h3>Links man data</h3><a class="lesson-link" href="/w3school/tiv/html/links/"><span class="ordinal">05</span><span>Link ka a zua a kwagh u a soo u eren la nena?</span></a><a class="lesson-link" href="/w3school/tiv/html/images/"><span class="ordinal">06</span><span>Aluer ma foto ngu ga yô, ka nyi ia ere?</span></a><a class="lesson-link" href="/w3school/tiv/html/tables/"><span class="ordinal">07</span><span>Ôr tebul sha ityough ki takerada man sha ityough ki takerada .</span></a><a class="lesson-link" href="/w3school/tiv/html/styles/"><span class="ordinal">08</span><span>Ka akaa a nyi nahan a lu kwagh môm?</span></a></section><section><h3>Mlu u akaa man mzough</h3><a class="lesson-link" href="/w3school/tiv/html/landmarks/"><span class="ordinal">09</span><span>Na peeji la mape .</span></a><a class="lesson-link" href="/w3school/tiv/html/forms/"><span class="ordinal">10</span><span>Kohol ikyav sha sule .</span></a><a class="lesson-link" href="/w3school/tiv/html/details/"><span class="ordinal">11</span><span>Pase kwagh u i nenge ken myer yô .</span></a><a class="lesson-link" href="/w3school/tiv/html/field-guide/"><span class="ordinal">12</span><span>Maa ikyav you i tesen we kwagh u ú er la .</span></a></section><section><h3>Ityough ki sha ufoto .</h3><a class="lesson-link" href="/w3school/tiv/html/markup/"><span class="ordinal">13</span><span>Fayili, akaa man aeren</span></a><a class="lesson-link" href="/w3school/tiv/html/reading/"><span class="ordinal">14</span><span>Kwaghngeren, akaaôron man akav</span></a><a class="lesson-link" href="/w3school/tiv/html/type-and-color/"><span class="ordinal">15</span><span>Ikyav i ôron man u nungwan kala .</span></a><a class="lesson-link" href="/w3school/tiv/html/paint/"><span class="ordinal">16</span><span>Kala man CSS .</span></a><a class="lesson-link" href="/w3school/tiv/html/paths/"><span class="ordinal">17</span><span>Links, igbenda man peeji mba i we ker la</span></a><a class="lesson-link" href="/w3school/tiv/html/image-tools/"><span class="ordinal">18</span><span>Ufoto man ajiir a nan mlumun</span></a><a class="lesson-link" href="/w3school/tiv/html/table-lab/"><span class="ordinal">19</span><span>Anatomy u tebul .</span></a><a class="lesson-link" href="/w3school/tiv/html/page-layout/"><span class="ordinal">20</span><span>Mlu u akaa man mlu u eren kwagh sha inja</span></a><a class="lesson-link" href="/w3school/tiv/html/form-controls/"><span class="ordinal">21</span><span>U tsuan kwagh u u soo u eren yô</span></a><a class="lesson-link" href="/w3school/tiv/html/input-reference/"><span class="ordinal">22</span><span>Anzaakaa a ngeren man akaa a tindin a mi vighe vighe</span></a><a class="lesson-link" href="/w3school/tiv/html/dialogs/"><span class="ordinal">23</span><span>Mbamkombo, iliam man kwagh u veren ishima sha mi</span></a><a class="lesson-link" href="/w3school/tiv/html/vector-media/"><span class="ordinal">24</span><span>Ikyav mbi tomov, vidio man imo</span></a><a class="lesson-link" href="/w3school/tiv/html/inclusive/"><span class="ordinal">25</span><span>U zuan a kwagh sha u lamen a ior</span></a><a class="lesson-link" href="/w3school/tiv/html/browser-apis/" aria-current="page"><span class="ordinal">26</span><span>API mba keren akaa ken ufoto</span></a><div class="topic-links" role="group" aria-label="Itinekwagh i ken ityough kin ."><a class="" href="#javascript">Markup, kwagh u a er, u hiden sôron</a><a class="" href="#geolocation">Ijiir man ian</a><a class="" href="#drag">Drag man drop .</a><a class="" href="#popover">U bughun shi dughun popover kera .</a><a class="" href="#storage">Ijiir i koson akaa man shighe u mkombo</a><a class="" href="#worker">U moughon a tom sha ityough ki vesen la</a><a class="" href="#events">Akaa a i tindi sha server</a></div><a class="lesson-link" href="/w3school/tiv/html/publishing/"><span class="ordinal">27</span><span>Ieren man kwagh u i zua a mi la .</span></a></section><section><h3>Tom man akaa a tesen</h3><a class="lesson-link" href="/w3school/tiv/html/mini-projects/"><span class="ordinal">28</span><span>Akaa a nengen a mi anigheni</span></a><a class="lesson-link" href="/w3school/tiv/html/field-reference/"><span class="ordinal">29</span><span>Kwagh u HTML u nengen a mi</span></a><a class="lesson-link" href="/w3school/tiv/html/reference-map/"><span class="ordinal">30</span><span>Hii sha mpin zan zan ar sha kwagh u i nger la</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>API mba keren akaa ken ufoto</h1></header><section class="topic-card" id="javascript">
+  <h2>Markup, kwagh u a er, u hiden sôron</h2>
+  <p>Kpo u eren kwagh ne. Or u nan lu eren tom la ka nan gema node u duen kwagh môm; peeji u a shi her la cii ngu her.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Ijiir i HTML</h3><pre dir="ltr"><code>&lt;button id=&quot;add&quot;&gt;+1&lt;/button&gt; &lt;output id=&quot;n&quot;&gt;0&lt;/output&gt;
+&lt;script&gt;add.onclick = () =&gt; { n.value = Number(n.value) + 1 };&lt;/script&gt;</code></pre><div class="topic-editor" hidden data-edit="Sor HTML" data-run="Tese kwagh u a dugh ker la" data-retry="Hide nôngo ."><textarea aria-label="Sor HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Sor HTML</button><button type="button" data-reset-topic>Hide sôr</button></div></div>
+    <div class="topic-result"><h3>Mnenge u sha kwagh u browser</h3><iframe title="Markup, kwagh u a er, u hiden sôron · Mnenge u sha kwagh u browser" src="/w3school/assets/demos/html/browser-apis/javascript.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="geolocation">
+  <h2>Ijiir man ian</h2>
+  <p>Browser la ka a pine ian cii ve a hide a coordinates ye. Ikyav i tesen i akaa ne tese mlumun u a zough sha kwagh ne yô.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>JavaScript</h3><pre dir="ltr"><code>navigator.geolocation.getCurrentPosition(
+  p =&gt; draw(p.coords.latitude, p.coords.longitude),
+  e =&gt; showError(e.code)
+);</code></pre></div>
+    <div class="topic-result"><h3>Ikyav i tesen</h3><iframe title="Ijiir man ian · Ikyav i tesen" src="/w3school/assets/demos/html/browser-apis/geolocation.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="drag">
+  <h2>Drag man drop .</h2>
+  <p>Drag ishan la sha kwagh u u soo u eren la shin tsua un sha u kighir. Target u drop la ka a cancel dragover sha er una lumun drop la yô.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Ijiir i HTML</h3><pre dir="ltr"><code>&lt;button draggable=&quot;true&quot; id=&quot;star&quot;&gt;★&lt;/button&gt;
+&lt;button id=&quot;zone&quot;&gt;▢&lt;/button&gt;
+&lt;script&gt;
+star.ondragstart = e =&gt; e.dataTransfer.setData(&quot;text/plain&quot;,&quot;★&quot;);
+zone.ondragover = e =&gt; e.preventDefault();
+zone.ondrop = e =&gt; { e.preventDefault(); zone.textContent=e.dataTransfer.getData(&quot;text/plain&quot;); };
+star.onclick = () =&gt; zone.focus(); zone.onclick = () =&gt; zone.textContent=&quot;★&quot;;
+&lt;/script&gt;</code></pre><div class="topic-editor" hidden data-edit="Sor HTML" data-run="Tese kwagh u a dugh ker la" data-retry="Hide nôngo ."><textarea aria-label="Sor HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Sor HTML</button><button type="button" data-reset-topic>Hide sôr</button></div></div>
+    <div class="topic-result"><h3>Mnenge u sha kwagh u browser</h3><iframe title="Drag man drop . · Mnenge u sha kwagh u browser" src="/w3school/assets/demos/html/browser-apis/drag.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="popover">
+  <h2>U bughun shi dughun popover kera .</h2>
+  <p>Bugh note la, maa kighir Escape shin kighir ken won. Ior vea fatyo u dughun popover kera a kwagh u eren tom a mi u i yer ér event handler la shio.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Ijiir i HTML</h3><pre dir="ltr"><code>&lt;button popovertarget=&quot;note&quot;&gt;☾ ?&lt;/button&gt;
+&lt;div popover id=&quot;note&quot;&gt;☾　21:00 UTC&lt;/div&gt;</code></pre><div class="topic-editor" hidden data-edit="Sor HTML" data-run="Tese kwagh u a dugh ker la" data-retry="Hide nôngo ."><textarea aria-label="Sor HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Sor HTML</button><button type="button" data-reset-topic>Hide sôr</button></div></div>
+    <div class="topic-result"><h3>Mnenge u sha kwagh u browser</h3><iframe title="U bughun shi dughun popover kera . · Mnenge u sha kwagh u browser" src="/w3school/assets/demos/html/browser-apis/popover.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="storage">
+  <h2>Ijiir i koson akaa man shighe u mkombo</h2>
+  <p>Ve cii ve koso ikyav sha key. Ijiir i koson akaa i hen ijiir la ia hemba lun a tab; session u koson akaa la ka kwagh u session u tab la. Akaa a i nger ker la tese kwagh u i koso la man mlu u i hide a mi la.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>JavaScript</h3><pre dir="ltr"><code>localStorage.setItem(&quot;sky&quot;,&quot;Moon&quot;);
+localStorage.getItem(&quot;sky&quot;); // &quot;Moon&quot;
+sessionStorage.setItem(&quot;step&quot;,&quot;2&quot;);</code></pre></div>
+    <div class="topic-result"><h3>Ikyav i tesen</h3><iframe title="Ijiir i koson akaa man shighe u mkombo · Ikyav i tesen" src="/w3school/assets/demos/html/browser-apis/storage.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="worker">
+  <h2>U moughon a tom sha ityough ki vesen la</h2>
+  <p>Tindi namba hen ortom nahan u ngohol kwagh u a dugh ker la er ka loho nahan. Ortom la nana kera fatyo u sôron takerada la jighilii ga.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>JavaScript</h3><pre dir="ltr"><code>// main.js
+const w = new Worker(&quot;double.js&quot;);
+w.onmessage = e =&gt; display(e.data);
+w.postMessage(21);
+// double.js
+onmessage = e =&gt; postMessage(e.data * 2);</code></pre></div>
+    <div class="topic-result"><h3>Ikyav i tesen</h3><iframe title="U moughon a tom sha ityough ki vesen la · Ikyav i tesen" src="/w3school/assets/demos/html/browser-apis/worker.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="events">
+  <h2>Akaa a i tindi sha server</h2>
+  <p>Mzough môm u a lu her gbem la ka a tôô akaa kpishi a hii hen server a yem hen browser. Kighir ikyav la sha er u nenge a ikyav i hen ijiir you i mngerem ma shin kpezegemnger la yô.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>JavaScript</h3><pre dir="ltr"><code>const stream = new EventSource(&quot;/sky-stream&quot;);
+stream.onmessage = e =&gt; display(e.data);
+// server: text/event-stream
+// data: 21:01 followed by a blank line</code></pre></div>
+    <div class="topic-result"><h3>Ikyav i tesen</h3><iframe title="Akaa a i tindi sha server · Ikyav i tesen" src="/w3school/assets/demos/html/browser-apis/events.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<nav class="paging"><a href="/w3school/tiv/html/inclusive/"><small>Ityesen i i kar la</small>U zuan a kwagh sha u lamen a ior</a><a href="/w3school/tiv/html/publishing/"><small>Ityesen i dondon</small>Ieren man kwagh u i zua a mi la .</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

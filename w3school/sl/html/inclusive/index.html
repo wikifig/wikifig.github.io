@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="sl" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>Dostopnost z interakcijo · HTML v slikah · WikiFig</title>
+<meta name="description" content="Sama ikona bralniku zaslona malo pove. Dostopno ime označuje njegovo dejanje. Raje izvorne kontrole.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/sl/html/inclusive/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/atlas.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/sl/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/sl/html/">HTML</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/sl/html/inclusive/">Dostopnost z interakcijo</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="Oris tečaja"><i class="sidebar-icon" aria-hidden="true"></i><span>Oris tečaja</span></summary><nav aria-label="Oris tečaja"><a class="lesson-link" href="/w3school/sl/html/"><span>Pregled tečaja</span></a><section><h3>Struktura in besedilo</h3><a class="lesson-link" href="/w3school/sl/html/first-page/"><span class="ordinal">01</span><span>Kje se začne stran?</span></a><a class="lesson-link" href="/w3school/sl/html/dom-tree/"><span class="ordinal">02</span><span>Kako oznake postanejo drevo?</span></a><a class="lesson-link" href="/w3school/sl/html/text/"><span class="ordinal">03</span><span>Daj besedam hierarhijo</span></a><a class="lesson-link" href="/w3school/sl/html/lists/"><span class="ordinal">04</span><span>Kdaj je vrstni red pomemben?</span></a></section><section><h3>Povezave in podatki</h3><a class="lesson-link" href="/w3school/sl/html/links/"><span class="ordinal">05</span><span>Kako povezava najde svoj cilj?</span></a><a class="lesson-link" href="/w3school/sl/html/images/"><span class="ordinal">06</span><span>Kaj se zgodi, če manjka slika?</span></a><a class="lesson-link" href="/w3school/sl/html/tables/"><span class="ordinal">07</span><span>Preberi tabelo po vrsticah in stolpcih</span></a><a class="lesson-link" href="/w3school/sl/html/styles/"><span class="ordinal">08</span><span>Kateri elementi imajo enak slog?</span></a></section><section><h3>Postavitev in interakcija</h3><a class="lesson-link" href="/w3school/sl/html/landmarks/"><span class="ordinal">09</span><span>Dajte strani zemljevid</span></a><a class="lesson-link" href="/w3school/sl/html/forms/"><span class="ordinal">10</span><span>Povežite oznako s poljem</span></a><a class="lesson-link" href="/w3school/sl/html/details/"><span class="ordinal">11</span><span>Razkrijte skrito opažanje</span></a><a class="lesson-link" href="/w3school/sl/html/field-guide/"><span class="ordinal">12</span><span>Sestavite si lastnega terenskega vodnika</span></a></section><section><h3>Ilustrirana poglavja</h3><a class="lesson-link" href="/w3school/sl/html/markup/"><span class="ordinal">13</span><span>Datoteke, elementi in atributi</span></a><a class="lesson-link" href="/w3school/sl/html/reading/"><span class="ordinal">14</span><span>Besedilo, citati in znaki</span></a><a class="lesson-link" href="/w3school/sl/html/type-and-color/"><span class="ordinal">15</span><span>Vrsta branja in mešanje barv</span></a><a class="lesson-link" href="/w3school/sl/html/paint/"><span class="ordinal">16</span><span>Barva in CSS</span></a><a class="lesson-link" href="/w3school/sl/html/paths/"><span class="ordinal">17</span><span>Povezave, poti in vdelane strani</span></a><a class="lesson-link" href="/w3school/sl/html/image-tools/"><span class="ordinal">18</span><span>Slike in odzivni viri</span></a><a class="lesson-link" href="/w3school/sl/html/table-lab/"><span class="ordinal">19</span><span>Anatomija mize</span></a><a class="lesson-link" href="/w3school/sl/html/page-layout/"><span class="ordinal">20</span><span>Postavitev in odziven dizajn</span></a><a class="lesson-link" href="/w3school/sl/html/form-controls/"><span class="ordinal">21</span><span>Izbira kontrolnika obrazca</span></a><a class="lesson-link" href="/w3school/sl/html/input-reference/"><span class="ordinal">22</span><span>Vrste vnosa in podrobnosti oddaje</span></a><a class="lesson-link" href="/w3school/sl/html/dialogs/"><span class="ordinal">23</span><span>Gumbi, pogovorna okna in fokus</span></a><a class="lesson-link" href="/w3school/sl/html/vector-media/"><span class="ordinal">24</span><span>Grafika, video in zvok</span></a><a class="lesson-link" href="/w3school/sl/html/inclusive/" aria-current="page"><span class="ordinal">25</span><span>Dostopnost z interakcijo</span></a><div class="topic-links" role="group" aria-label="Teme v tem poglavju"><a class="" href="#names">Dostopna imena in ARIA</a><a class="" href="#state">Navedite in razširite vsebino</a><a class="" href="#focus">Fokus tipkovnice in tabulator</a><a class="" href="#skip">Preskoči navigacijo</a><a class="" href="#contrast">Kontrast lahko vidite</a><a class="" href="#landmarks">Točke za navigacijo</a></div><a class="lesson-link" href="/w3school/sl/html/browser-apis/"><span class="ordinal">26</span><span>API-ji brskalnika v slikah</span></a><a class="lesson-link" href="/w3school/sl/html/publishing/"><span class="ordinal">27</span><span>Učinkovitost in odkritje</span></a></section><section><h3>Projekti in reference</h3><a class="lesson-link" href="/w3school/sl/html/mini-projects/"><span class="ordinal">28</span><span>Osem vizualnih projektov</span></a><a class="lesson-link" href="/w3school/sl/html/field-reference/"><span class="ordinal">29</span><span>Vizualna referenca HTML</span></a><a class="lesson-link" href="/w3school/sl/html/reference-map/"><span class="ordinal">30</span><span>Od vprašanja do reference</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>Dostopnost z interakcijo</h1></header><section class="topic-card" id="names">
+  <h2>Dostopna imena in ARIA</h2>
+  <p>Sama ikona bralniku zaslona malo pove. Dostopno ime označuje njegovo dejanje. Raje izvorne kontrole.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>vir HTML</h3><pre dir="ltr"><code>&lt;button aria-label=&quot;Play audio&quot;&gt;▶&lt;/button&gt;</code></pre></div>
+    <div class="topic-result"><h3>Diagram</h3><iframe title="Dostopna imena in ARIA · Diagram" src="/w3school/assets/demos/html/inclusive/names.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="state">
+  <h2>Navedite in razširite vsebino</h2>
+  <p>Pritisnite razkritje. Izvorni povzetek podpira aktivacijo tipkovnice in poroča, ali je razširjen.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>vir HTML</h3><pre dir="ltr"><code>&lt;details&gt;&lt;summary&gt;☾ Moon&lt;/summary&gt;&lt;p&gt;21:00 UTC&lt;/p&gt;&lt;/details&gt;</code></pre><div class="topic-editor" hidden data-edit="Uredi HTML" data-run="Pokaži rezultat" data-retry="poskusi ponovno"><textarea aria-label="Uredi HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Uredi HTML</button><button type="button" data-reset-topic>Ponastavi</button></div></div>
+    <div class="topic-result"><h3>Predogled brskalnika</h3><iframe title="Navedite in razširite vsebino · Predogled brskalnika" src="/w3school/assets/demos/html/inclusive/state.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="focus">
+  <h2>Fokus tipkovnice in tabulator</h2>
+  <p>Tabulatorka se premika po teh kontrolnikih v vrstnem redu dokumenta. Ničelni tabulator zaporedju doda element po meri.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>vir HTML</h3><pre dir="ltr"><code>&lt;button&gt;A&lt;/button&gt; &lt;span tabindex=&quot;0&quot;&gt;B&lt;/span&gt; &lt;button&gt;C&lt;/button&gt;</code></pre><div class="topic-editor" hidden data-edit="Uredi HTML" data-run="Pokaži rezultat" data-retry="poskusi ponovno"><textarea aria-label="Uredi HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Uredi HTML</button><button type="button" data-reset-topic>Ponastavi</button></div></div>
+    <div class="topic-result"><h3>Predogled brskalnika</h3><iframe title="Fokus tipkovnice in tabulator · Predogled brskalnika" src="/w3school/assets/demos/html/inclusive/focus.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="skip">
+  <h2>Preskoči navigacijo</h2>
+  <p>Preskočna povezava kaže na glavno. Aktivirajte ga, da premaknete fokus mimo navigacije.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>vir HTML</h3><pre dir="ltr"><code>&lt;a href=&quot;#story&quot;&gt;↓ Main&lt;/a&gt;&lt;nav&gt;A · B · C&lt;/nav&gt;
+&lt;main id=&quot;story&quot; tabindex=&quot;-1&quot;&gt;☾ Moon&lt;/main&gt;</code></pre><div class="topic-editor" hidden data-edit="Uredi HTML" data-run="Pokaži rezultat" data-retry="poskusi ponovno"><textarea aria-label="Uredi HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Uredi HTML</button><button type="button" data-reset-topic>Ponastavi</button></div></div>
+    <div class="topic-result"><h3>Predogled brskalnika</h3><iframe title="Preskoči navigacijo · Predogled brskalnika" src="/w3school/assets/demos/html/inclusive/skip.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="contrast">
+  <h2>Kontrast lahko vidite</h2>
+  <p>Primerjajte isto besedilo na belem. Temnejše črnilo je lažje razlikovati.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>vir HTML</h3><pre dir="ltr"><code>&lt;p style=&quot;color:#aaa;background:white&quot;&gt;Aa · 21:00&lt;/p&gt;
+&lt;p style=&quot;color:#243934;background:white&quot;&gt;Aa · 21:00&lt;/p&gt;</code></pre><div class="topic-editor" hidden data-edit="Uredi HTML" data-run="Pokaži rezultat" data-retry="poskusi ponovno"><textarea aria-label="Uredi HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Uredi HTML</button><button type="button" data-reset-topic>Ponastavi</button></div></div>
+    <div class="topic-result"><h3>Predogled brskalnika</h3><iframe title="Kontrast lahko vidite · Predogled brskalnika" src="/w3school/assets/demos/html/inclusive/contrast.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="landmarks">
+  <h2>Točke za navigacijo</h2>
+  <p>Dve navigacijski točki potrebujeta različna imena. Glavni mejnik je tarča skoka za podporno tehnologijo.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>vir HTML</h3><pre dir="ltr"><code>&lt;nav aria-label=&quot;Courses&quot;&gt;HTML · CSS&lt;/nav&gt;
+&lt;main&gt;☾ Moon&lt;/main&gt;
+&lt;nav aria-label=&quot;Chapters&quot;&gt;01 · 02&lt;/nav&gt;</code></pre><div class="topic-editor" hidden data-edit="Uredi HTML" data-run="Pokaži rezultat" data-retry="poskusi ponovno"><textarea aria-label="Uredi HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Uredi HTML</button><button type="button" data-reset-topic>Ponastavi</button></div></div>
+    <div class="topic-result"><h3>Predogled brskalnika</h3><iframe title="Točke za navigacijo · Predogled brskalnika" src="/w3school/assets/demos/html/inclusive/landmarks.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<nav class="paging"><a href="/w3school/sl/html/vector-media/"><small>Prejšnja lekcija</small>Grafika, video in zvok</a><a href="/w3school/sl/html/browser-apis/"><small>Naslednja lekcija</small>API-ji brskalnika v slikah</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

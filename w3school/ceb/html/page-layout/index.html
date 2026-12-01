@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="ceb" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>Layout ug responsive nga disenyo · HTML sa mga hulagway · WikiFig</title>
+<meta name="description" content="Ang mga dibisyon magsugod sa bag-ong mga linya pinaagi sa default. Ang mga spans nag-ambit og linya sa ilang mga silingan.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/ceb/html/page-layout/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/atlas.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/ceb/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/ceb/html/">HTML</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/ceb/html/page-layout/">Layout ug responsive nga disenyo</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="Outline sa kurso"><i class="sidebar-icon" aria-hidden="true"></i><span>Outline sa kurso</span></summary><nav aria-label="Outline sa kurso"><a class="lesson-link" href="/w3school/ceb/html/"><span>Overview sa kurso</span></a><section><h3>Istruktura ug teksto</h3><a class="lesson-link" href="/w3school/ceb/html/first-page/"><span class="ordinal">01</span><span>Asa magsugod ang usa ka panid?</span></a><a class="lesson-link" href="/w3school/ceb/html/dom-tree/"><span class="ordinal">02</span><span>Sa unsang paagi ang mga tag mahimong usa ka kahoy?</span></a><a class="lesson-link" href="/w3school/ceb/html/text/"><span class="ordinal">03</span><span>Hatagi ang mga pulong og hierarchy</span></a><a class="lesson-link" href="/w3school/ceb/html/lists/"><span class="ordinal">04</span><span>Kanus-a importante ang order?</span></a></section><section><h3>Mga link ug datos</h3><a class="lesson-link" href="/w3school/ceb/html/links/"><span class="ordinal">05</span><span>Giunsa pagpangita sa usa ka link ang target niini?</span></a><a class="lesson-link" href="/w3school/ceb/html/images/"><span class="ordinal">06</span><span>Unsa ang mahitabo kung ang usa ka imahe nawala?</span></a><a class="lesson-link" href="/w3school/ceb/html/tables/"><span class="ordinal">07</span><span>Basaha ang usa ka lamesa pinaagi sa laray ug kolum</span></a><a class="lesson-link" href="/w3school/ceb/html/styles/"><span class="ordinal">08</span><span>Unsang mga elemento ang adunay parehas nga istilo?</span></a></section><section><h3>Layout ug interaksyon</h3><a class="lesson-link" href="/w3school/ceb/html/landmarks/"><span class="ordinal">09</span><span>Hatagi ang panid og mapa</span></a><a class="lesson-link" href="/w3school/ceb/html/forms/"><span class="ordinal">10</span><span>Ikonektar ang usa ka label sa usa ka uma</span></a><a class="lesson-link" href="/w3school/ceb/html/details/"><span class="ordinal">11</span><span>Ipadayag ang usa ka tinago nga obserbasyon</span></a><a class="lesson-link" href="/w3school/ceb/html/field-guide/"><span class="ordinal">12</span><span>Paghimo og imong kaugalingong field guide</span></a></section><section><h3>Gihulagway nga mga kapitulo</h3><a class="lesson-link" href="/w3school/ceb/html/markup/"><span class="ordinal">13</span><span>Mga file, elemento ug mga hiyas</span></a><a class="lesson-link" href="/w3school/ceb/html/reading/"><span class="ordinal">14</span><span>Teksto, mga kinutlo ug mga karakter</span></a><a class="lesson-link" href="/w3school/ceb/html/type-and-color/"><span class="ordinal">15</span><span>Ang tipo sa pagbasa ug pagsagol sa mga kolor</span></a><a class="lesson-link" href="/w3school/ceb/html/paint/"><span class="ordinal">16</span><span>Kolor ug CSS</span></a><a class="lesson-link" href="/w3school/ceb/html/paths/"><span class="ordinal">17</span><span>Mga link, mga agianan ug mga panid nga naka-embed</span></a><a class="lesson-link" href="/w3school/ceb/html/image-tools/"><span class="ordinal">18</span><span>Mga hulagway ug responsive nga tinubdan</span></a><a class="lesson-link" href="/w3school/ceb/html/table-lab/"><span class="ordinal">19</span><span>Anatomy sa usa ka lamesa</span></a><a class="lesson-link" href="/w3school/ceb/html/page-layout/" aria-current="page"><span class="ordinal">20</span><span>Layout ug responsive nga disenyo</span></a><div class="topic-links" role="group" aria-label="Mga topiko niini nga kapitulo"><a class="" href="#block">Block ug inline</a><a class="" href="#float">Naglutaw-lutaw sa palibot sa usa ka imahen</a><a class="" href="#flex">Usa ka axis nga adunay flexbox</a><a class="" href="#grid">Duha ka wasay nga adunay grid</a><a class="" href="#responsive">Usa ka layout, duha ka gidak-on sa screen</a><a class="" href="#regions">Mga rehiyon sa semantiko nga panid</a></div><a class="lesson-link" href="/w3school/ceb/html/form-controls/"><span class="ordinal">21</span><span>Pagpili sa usa ka kontrol sa porma</span></a><a class="lesson-link" href="/w3school/ceb/html/input-reference/"><span class="ordinal">22</span><span>Mga tipo sa input ug mga detalye sa pagsumite</span></a><a class="lesson-link" href="/w3school/ceb/html/dialogs/"><span class="ordinal">23</span><span>Mga buton, diyalogo ug pokus</span></a><a class="lesson-link" href="/w3school/ceb/html/vector-media/"><span class="ordinal">24</span><span>Mga graphic, video ug tingog</span></a><a class="lesson-link" href="/w3school/ceb/html/inclusive/"><span class="ordinal">25</span><span>Accessibility pinaagi sa interaksyon</span></a><a class="lesson-link" href="/w3school/ceb/html/browser-apis/"><span class="ordinal">26</span><span>Mga API sa Browser sa mga litrato</span></a><a class="lesson-link" href="/w3school/ceb/html/publishing/"><span class="ordinal">27</span><span>Pagpasundayag ug pagkadiskobre</span></a></section><section><h3>Mga proyekto ug pakisayran</h3><a class="lesson-link" href="/w3school/ceb/html/mini-projects/"><span class="ordinal">28</span><span>Walo ka biswal nga proyekto</span></a><a class="lesson-link" href="/w3school/ceb/html/field-reference/"><span class="ordinal">29</span><span>Visual HTML nga pakisayran</span></a><a class="lesson-link" href="/w3school/ceb/html/reference-map/"><span class="ordinal">30</span><span>Gikan sa pangutana hangtod sa pakisayran</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>Layout ug responsive nga disenyo</h1></header><section class="topic-card" id="block">
+  <h2>Block ug inline</h2>
+  <p>Ang mga dibisyon magsugod sa bag-ong mga linya pinaagi sa default. Ang mga spans nag-ambit og linya sa ilang mga silingan.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Tinubdan sa HTML</h3><pre dir="ltr"><code>&lt;div style=&quot;background:#c5e4d3&quot;&gt;A&lt;/div&gt;
+&lt;div style=&quot;background:#f4deb3&quot;&gt;B&lt;/div&gt;
+&lt;span style=&quot;background:#c5e4d3&quot;&gt;A&lt;/span&gt; &lt;span style=&quot;background:#f4deb3&quot;&gt;B&lt;/span&gt;</code></pre><div class="topic-editor" hidden data-edit="I-edit ang HTML" data-run="Ipakita ang resulta" data-retry="Sulayi pag-usab"><textarea aria-label="I-edit ang HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>I-edit ang HTML</button><button type="button" data-reset-topic>I-reset</button></div></div>
+    <div class="topic-result"><h3>preview sa browser</h3><iframe title="Block ug inline · preview sa browser" src="/w3school/assets/demos/html/page-layout/block.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="float">
+  <h2>Naglutaw-lutaw sa palibot sa usa ka imahen</h2>
+  <p>Ang float nagpalihok sa kahon ngadto sa usa ka ngilit; ang mga musunod nga linya sa teksto giputos niini.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Tinubdan sa HTML</h3><pre dir="ltr"><code>&lt;b style=&quot;float:left;font-size:2rem;margin-right:.5rem&quot;&gt;☾&lt;/b&gt;
+&lt;p&gt;Moonrise · 20:12 · East · 4° · Horizon · 21:04 · 12°&lt;/p&gt;</code></pre><div class="topic-editor" hidden data-edit="I-edit ang HTML" data-run="Ipakita ang resulta" data-retry="Sulayi pag-usab"><textarea aria-label="I-edit ang HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>I-edit ang HTML</button><button type="button" data-reset-topic>I-reset</button></div></div>
+    <div class="topic-result"><h3>preview sa browser</h3><iframe title="Naglutaw-lutaw sa palibot sa usa ka imahen · preview sa browser" src="/w3school/assets/demos/html/page-layout/float.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="flex">
+  <h2>Usa ka axis nga adunay flexbox</h2>
+  <p>Ang Flex nag-apod-apod sa libre nga luna ubay sa laray. Ang butang sa sentro motubo aron mapuno ang kal-ang.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Tinubdan sa HTML</h3><pre dir="ltr"><code>&lt;div style=&quot;display:flex;gap:4px&quot;&gt;
+&lt;b&gt;A&lt;/b&gt;&lt;b style=&quot;flex:1;background:#b9dfcd&quot;&gt;B&lt;/b&gt;&lt;b&gt;C&lt;/b&gt;
+&lt;/div&gt;</code></pre><div class="topic-editor" hidden data-edit="I-edit ang HTML" data-run="Ipakita ang resulta" data-retry="Sulayi pag-usab"><textarea aria-label="I-edit ang HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>I-edit ang HTML</button><button type="button" data-reset-topic>I-reset</button></div></div>
+    <div class="topic-result"><h3>preview sa browser</h3><iframe title="Usa ka axis nga adunay flexbox · preview sa browser" src="/w3school/assets/demos/html/page-layout/flex.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="grid">
+  <h2>Duha ka wasay nga adunay grid</h2>
+  <p>Gisubli sa grid ang parehas nga mga track sa kolum sa matag laray. Ang ikaduha nga kolum makadawat doble sa bahin sa magamit nga luna.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Tinubdan sa HTML</h3><pre dir="ltr"><code>&lt;div style=&quot;display:grid;grid-template-columns:1fr 2fr;gap:3px;background:#cadbd2&quot;&gt;
+&lt;b&gt;A&lt;/b&gt;&lt;b&gt;B&lt;/b&gt;&lt;b&gt;C&lt;/b&gt;&lt;b&gt;D&lt;/b&gt;&lt;/div&gt;</code></pre><div class="topic-editor" hidden data-edit="I-edit ang HTML" data-run="Ipakita ang resulta" data-retry="Sulayi pag-usab"><textarea aria-label="I-edit ang HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>I-edit ang HTML</button><button type="button" data-reset-topic>I-reset</button></div></div>
+    <div class="topic-result"><h3>preview sa browser</h3><iframe title="Duha ka wasay nga adunay grid · preview sa browser" src="/w3school/assets/demos/html/page-layout/grid.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="responsive">
+  <h2>Usa ka layout, duha ka gidak-on sa screen</h2>
+  <p>Usa ka pangutana sa media nagbag-o sa ihap sa kolum kung adunay igo nga lugar. Itandi ang pig-ot ug lapad nga mga outline.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Tinubdan sa HTML</h3><pre dir="ltr"><code>&lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot;&gt;
+&lt;style&gt;.sky{display:grid}@media(min-width:600px){.sky{grid-template-columns:1fr 1fr}}&lt;/style&gt;</code></pre></div>
+    <div class="topic-result"><h3>Diagram</h3><iframe title="Usa ka layout, duha ka gidak-on sa screen · Diagram" src="/w3school/assets/demos/html/page-layout/responsive.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="regions">
+  <h2>Mga rehiyon sa semantiko nga panid</h2>
+  <p>Gipaila sa header ang panid, ang nav naghupot sa nabigasyon, nag-una nga adunay panguna nga sulud, ug ang footer nagsira sa panid.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Tinubdan sa HTML</h3><pre dir="ltr"><code>&lt;header&gt;Atlas&lt;/header&gt;&lt;nav&gt;Moon · Mars&lt;/nav&gt;
+&lt;main&gt;&lt;article&gt;☾ Moon&lt;/article&gt;&lt;/main&gt;&lt;footer&gt;© Atlas&lt;/footer&gt;</code></pre><div class="topic-editor" hidden data-edit="I-edit ang HTML" data-run="Ipakita ang resulta" data-retry="Sulayi pag-usab"><textarea aria-label="I-edit ang HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>I-edit ang HTML</button><button type="button" data-reset-topic>I-reset</button></div></div>
+    <div class="topic-result"><h3>preview sa browser</h3><iframe title="Mga rehiyon sa semantiko nga panid · preview sa browser" src="/w3school/assets/demos/html/page-layout/regions.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<nav class="paging"><a href="/w3school/ceb/html/table-lab/"><small>Miagi nga leksyon</small>Anatomy sa usa ka lamesa</a><a href="/w3school/ceb/html/form-controls/"><small>Sunod nga leksyon</small>Pagpili sa usa ka kontrol sa porma</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="ber" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>API ⵏ ⵓⵙⴻⵍⴽⵉⵎ ⴷⴻⴳ ⵜⵓⴳⵏⵉⵡⵉⵏ · HTML ⴷⴻⴳ ⵜⵓⴳⵏⵉⵡⵉⵏ · WikiFig</title>
+<meta name="description" content="ⴽⵏⴻⴷ ⵖⴻⴼ ⵜⵇⴻⴼⴼⵉⵍⵜ. ⴰⵎⵙⴻⴹⵔⵓ ⵢⴻⵜⵜⴱⴻⴷⴷⵉⵍ ⵢⵉⵡⴻⵏ ⵏ ⵓⴼⴻⵔⴷⵉⵙ ⵏ ⵓⵙⵍⵓⴳⴻⵏ; ⴰⵢⴻⵏ ⵏⵏⵉⴹⴻⵏ ⵏ ⵓⵙⴻⴱⵜⴻⵔ ⴰⴷ ⵢⴻⵇⵇⵉⵎ ⴷⴻⴳ ⵓⵎⴽⴰⵏⵉⵙ.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/ber/html/browser-apis/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/atlas.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/ber/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/ber/html/">HTML</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/ber/html/browser-apis/">API ⵏ ⵓⵙⴻⵍⴽⵉⵎ ⴷⴻⴳ ⵜⵓⴳⵏⵉⵡⵉⵏ</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="ⴰⵖⴰⵡⴰⵙ ⵏ ⵜⵉⵎⵙⵉⵔⵉⵏ"><i class="sidebar-icon" aria-hidden="true"></i><span>ⴰⵖⴰⵡⴰⵙ ⵏ ⵜⵉⵎⵙⵉⵔⵉⵏ</span></summary><nav aria-label="ⴰⵖⴰⵡⴰⵙ ⵏ ⵜⵉⵎⵙⵉⵔⵉⵏ"><a class="lesson-link" href="/w3school/ber/html/"><span>ⴰⵙⴻⴽⵛⴻⵎ ⵏ ⵜⴻⵎⵙⵉⵔⵜ</span></a><section><h3>ⵜⵓⵚⴽⵉⵡⵜ ⴷ ⵓⴹⵔⵉⵙ</h3><a class="lesson-link" href="/w3school/ber/html/first-page/"><span class="ordinal">01</span><span>ⴰⵏⴷⴰ ⵢⴻⴱⴷⴰ ⵓⵙⴻⴱⵜⴻⵔ?</span></a><a class="lesson-link" href="/w3school/ber/html/dom-tree/"><span class="ordinal">02</span><span>ⴰⵎⴻⴽ ⵜⵜⵓⵖⴰⵍⴻⵏⵜ ⵜⴰⴳⴳⴰⵢⵉⵏ ⴷ ⴰⵙⴻⴽⵍⵓ?</span></a><a class="lesson-link" href="/w3school/ber/html/text/"><span class="ordinal">03</span><span>ⴻⴼⴽⴷ ⵉ ⵡⴰⵡⴰⵍⴻⵏ ⵜⴰⵙⴻⵔⵜⵉⵜ</span></a><a class="lesson-link" href="/w3school/ber/html/lists/"><span class="ordinal">04</span><span>ⵎⴻⵍⵎⵉ ⵉ ⵢⴻⵙⵄⴰ ⴰⵣⴰⵍ ⵍⵇⴰⵏⵓⵏ?</span></a></section><section><h3>ⴰⵙⵙⴰⵖⴻⵏ ⴷ ⵉⵙⴻⴼⴽⴰ</h3><a class="lesson-link" href="/w3school/ber/html/links/"><span class="ordinal">05</span><span>ⴰⵎⴻⴽ ⴰⵔⴰ ⵢⴰⴼ ⵓⵙⵎⴻⵍ ⵉⵙⵡⵉⵉⵏⴻⵙ?</span></a><a class="lesson-link" href="/w3school/ber/html/images/"><span class="ordinal">06</span><span>ⴰⵛⵓ ⴰⵔⴰ ⴷⵢⴻⴹⵔⵓⵏ ⵎⴰ ⵢⴻⵍⵍⴰ ⵜⴻⵅⵚⴻⵔ ⵜⵓⴳⵏⴰ?</span></a><a class="lesson-link" href="/w3school/ber/html/tables/"><span class="ordinal">07</span><span>ⵖⴻⵔⵔ ⵜⴰⴼⴻⵍⵡⵉⵜ ⵙ ⵓⵙⵡⵉⵔ ⴷ ⵓⵙⵡⵉⵔ</span></a><a class="lesson-link" href="/w3school/ber/html/styles/"><span class="ordinal">08</span><span>ⴰⵏⵡⵉ ⵉⴼⴻⵔⴷⵉⵙⴻⵏ ⵉ ⵢⴻⵜⵜⵇⴰⴷⴰⵔⴻⵏ ⵢⵉⵡⴻⵏ ⵏ ⵓⵙⵡⵉⵔ?</span></a></section><section><h3>ⴰⵙⴻⵖⵣⴻⴼ ⴷ ⵓⵎⵢⴰⴳⴻⵔ</h3><a class="lesson-link" href="/w3school/ber/html/landmarks/"><span class="ordinal">09</span><span>ⴻⴼⴽ-ⴰⵙ ⵜⴰⴽⴰⵔⴹⴰ ⵉ ⵓⵙⴻⴱⵜⴻⵔ-ⵏⵏⵉ.</span></a><a class="lesson-link" href="/w3school/ber/html/forms/"><span class="ordinal">10</span><span>ⵇⵇⴻⵏ ⵜⴰⵙⴻⴽⴽⵉⵔⵜ ⵖⴻⵔ ⵢⵉⵡⴻⵏ ⵏ ⵓⵏⵏⴰⵔ</span></a><a class="lesson-link" href="/w3school/ber/html/details/"><span class="ordinal">11</span><span>ⵙⴽⴻⵏⴷ ⴰⵃⴻⵣⵣⴻⴱ ⵢⴻⴼⴼⵔⴻⵏ</span></a><a class="lesson-link" href="/w3school/ber/html/field-guide/"><span class="ordinal">12</span><span>ⴱⵏⵓ ⴰⵙⴻⵍⵎⴰⴷⵉⴽ ⵏ ⵓⵏⵏⴰⵔ</span></a></section><section><h3>ⵉⵅⴻⴼ ⵙ ⵜⵓⴳⵏⵉⵡⵉⵏ</h3><a class="lesson-link" href="/w3school/ber/html/markup/"><span class="ordinal">13</span><span>ⵉⴼⵓⵢⵍⴰ, ⵉⴼⴻⵔⴷⵉⵙⴻⵏ ⴷ ⵜⵖⴰⵡⵙⵉⵡⵉⵏ</span></a><a class="lesson-link" href="/w3school/ber/html/reading/"><span class="ordinal">14</span><span>ⴰⴹⵔⵉⵙ, ⵜⵉⵡⵍⴰⴼⵉⵏ ⴷ ⵉⵙⴻⴽⴽⵉⵍⴻⵏ</span></a><a class="lesson-link" href="/w3school/ber/html/type-and-color/"><span class="ordinal">15</span><span>ⵚⵚⴻⵏⴼ ⵏ ⵜⴻⵖⵔⵉ ⴷ ⵓⵅⵍⴰⴹ ⵏ ⵢⵉⵏⵉⵜⴻⵏ</span></a><a class="lesson-link" href="/w3school/ber/html/paint/"><span class="ordinal">16</span><span>ⵉⵏⵉ ⴷ CSS</span></a><a class="lesson-link" href="/w3school/ber/html/paths/"><span class="ordinal">17</span><span>ⴰⵙⵙⴰⵖⴻⵏ, ⵉⴱⴻⵔⴷⴰⵏ ⴷ ⵉⵙⴻⴱⵜⴰⵔ ⵉⵛⵓⴷⴷⴻⵏ</span></a><a class="lesson-link" href="/w3school/ber/html/image-tools/"><span class="ordinal">18</span><span>ⵜⵓⴳⵏⵉⵡⵉⵏ ⴷ ⵢⵉⵖⴱⵓⵍⴰ ⵏ ⵜⵔⵉⵔⵉⵜ</span></a><a class="lesson-link" href="/w3school/ber/html/table-lab/"><span class="ordinal">19</span><span>ⵜⴰⴼⴻⴽⴽⴰ ⵏ ⵟⵟⴰⴱⵍⴰ</span></a><a class="lesson-link" href="/w3school/ber/html/page-layout/"><span class="ordinal">20</span><span>ⴰⵙⴻⵖⵣⴻⴼ ⴷ ⵓⵙⵓⴳⴻⵏ ⵢⴻⵜⵜⴰⵔⵔⴰⵏ</span></a><a class="lesson-link" href="/w3school/ber/html/form-controls/"><span class="ordinal">21</span><span>ⴰⴼⵔⴰⵏ ⵏ ⵓⴹⴼⴰⵔ ⵏ ⵜⴰⵍⵖⴰ</span></a><a class="lesson-link" href="/w3school/ber/html/input-reference/"><span class="ordinal">22</span><span>ⵜⵉⵡⵙⵉⵡⵉⵏ ⵏ ⵓⵙⴻⴽⵛⴻⵎ ⴷ ⵜⵜⴼⴰⵚⵉⵍ ⵏ ⵓⵙⴻⴽⵛⴻⵎ</span></a><a class="lesson-link" href="/w3school/ber/html/dialogs/"><span class="ordinal">23</span><span>ⵜⵉⵇⴱⵓⵛⵉⵏ, ⵉⴷⵉⵡⴻⵏⵏⵉⵢⴻⵏ ⴷ ⵓⵙⴽⴰⵙⵉ</span></a><a class="lesson-link" href="/w3school/ber/html/vector-media/"><span class="ordinal">24</span><span>ⴳⵔⴰⴼⵉⴽ, vidyu ⴷ ⵚⵚⵓⵜ</span></a><a class="lesson-link" href="/w3school/ber/html/inclusive/"><span class="ordinal">25</span><span>ⵜⵉⵡⵡⵓⵔⴰ ⵙ ⵜⴻⵎⵍⵉⵍⵉⵜ</span></a><a class="lesson-link" href="/w3school/ber/html/browser-apis/" aria-current="page"><span class="ordinal">26</span><span>API ⵏ ⵓⵙⴻⵍⴽⵉⵎ ⴷⴻⴳ ⵜⵓⴳⵏⵉⵡⵉⵏ</span></a><div class="topic-links" role="group" aria-label="ⵉⵙⴻⵏⵜⴰⴰⵍⴻⵏ ⴷⴻⴳ ⵢⵉⵅⴻⴼⴰ"><a class="" href="#javascript">Markup, ⵜⴰⴷⵢⴰⵏⵜ, ⴰⵙⴻⵖⵏⴻⵡ</a><a class="" href="#geolocation">ⴰⵎⴹⵉⵇ ⵏ ⵜⵎⵓⵔⵜ ⴷ ⵜⵜⴻⵙⵔⵉⵃ</a><a class="" href="#drag">ⵙⵊⴻⵔⵔⴻⴷ ⵓ ⴹⴻⴳⴳⴻⵔ</a><a class="" href="#popover">ⵍⴻⴷⴷⵉ ⴷ ⵓⵙⴻⴽⵛⴻⵎ ⵏ ⵢⵉⵡⴻⵏ ⵏ popver</a><a class="" href="#storage">ⴰⵃⴻⵣⵣⴻⴱ ⴰⴷⵉⴳⴰⵏ ⴷ ⵜⵖⵉⵎⵉⵜ</a><a class="" href="#worker">ⴰⵙⵎⵓⵜⵜⵉ ⵏ ⵓⵅⴻⴷⴷⵉⵎ ⵙⴻⴳ ⵍⵅⵉⴹ ⴰⴳⴻⵊⴷⴰⵏ</a><a class="" href="#events">ⵜⵉⴷⵢⴰⵏⵉⵏ ⵢⴻⵜⵜⵡⴰⵣⴻⵏ ⵙⵖⵓⵔ ⴰⵇⴻⴷⴷⴰⵛ</a></div><a class="lesson-link" href="/w3school/ber/html/publishing/"><span class="ordinal">27</span><span>ⴰⵙⴻⴹⵔⵓ ⴷ ⵜⵓⴼⴼⵖⴰ</span></a></section><section><h3>ⵉⵙⴻⵏⴼⴰⵔⴻⵏ ⴷ ⵓⵙⵎⴻⴽⵜⵉ</h3><a class="lesson-link" href="/w3school/ber/html/mini-projects/"><span class="ordinal">28</span><span>ⵜⵎⴰⵏⵢⴰ ⵏ ⵢⵉⵙⴻⵏⴼⴰⵔⴻⵏ ⵏ ⵜⵎⵓⵖⵍⵉ</span></a><a class="lesson-link" href="/w3school/ber/html/field-reference/"><span class="ordinal">29</span><span>ⴰⵙⴻⵖⵡⴻⵏ HTML ⴰⵎⵥⵓⵔⴰⵏ</span></a><a class="lesson-link" href="/w3school/ber/html/reference-map/"><span class="ordinal">30</span><span>ⵙⴻⴳ ⵓⵙⵜⴻⵇⵙⵉ ⵖⴻⵔ ⵓⵙⵎⴻⴽⵜⵉ</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>API ⵏ ⵓⵙⴻⵍⴽⵉⵎ ⴷⴻⴳ ⵜⵓⴳⵏⵉⵡⵉⵏ</h1></header><section class="topic-card" id="javascript">
+  <h2>Markup, ⵜⴰⴷⵢⴰⵏⵜ, ⴰⵙⴻⵖⵏⴻⵡ</h2>
+  <p>ⴽⵏⴻⴷ ⵖⴻⴼ ⵜⵇⴻⴼⴼⵉⵍⵜ. ⴰⵎⵙⴻⴹⵔⵓ ⵢⴻⵜⵜⴱⴻⴷⴷⵉⵍ ⵢⵉⵡⴻⵏ ⵏ ⵓⴼⴻⵔⴷⵉⵙ ⵏ ⵓⵙⵍⵓⴳⴻⵏ; ⴰⵢⴻⵏ ⵏⵏⵉⴹⴻⵏ ⵏ ⵓⵙⴻⴱⵜⴻⵔ ⴰⴷ ⵢⴻⵇⵇⵉⵎ ⴷⴻⴳ ⵓⵎⴽⴰⵏⵉⵙ.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>ⴰⵖⴱⴰⵍⵓ HTML</h3><pre dir="ltr"><code>&lt;button id=&quot;add&quot;&gt;+1&lt;/button&gt; &lt;output id=&quot;n&quot;&gt;0&lt;/output&gt;
+&lt;script&gt;add.onclick = () =&gt; { n.value = Number(n.value) + 1 };&lt;/script&gt;</code></pre><div class="topic-editor" hidden data-edit="ⴱⴻⴷⴷⴻⵍ HTML" data-run="ⵙⴽⴻⵏⴷ ⴰⴳⵎⵓⴹ" data-retry="ⵄⵔⴻⴹ ⵜⵉⴽⴽⴻⵍⵜ ⵏⵏⵉⴹⴻⵏ"><textarea aria-label="ⴱⴻⴷⴷⴻⵍ HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>ⴱⴻⴷⴷⴻⵍ HTML</button><button type="button" data-reset-topic>ⴰⵙⴻⵔⵙ</button></div></div>
+    <div class="topic-result"><h3>ⴰⵙⴻⴽⵛⴻⵎ ⵏ ⵓⵙⴻⴽⴽⵉⵍ</h3><iframe title="Markup, ⵜⴰⴷⵢⴰⵏⵜ, ⴰⵙⴻⵖⵏⴻⵡ · ⴰⵙⴻⴽⵛⴻⵎ ⵏ ⵓⵙⴻⴽⴽⵉⵍ" src="/w3school/assets/demos/html/browser-apis/javascript.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="geolocation">
+  <h2>ⴰⵎⴹⵉⵇ ⵏ ⵜⵎⵓⵔⵜ ⴷ ⵜⵜⴻⵙⵔⵉⵃ</h2>
+  <p>ⴰⵙⴻⵍⴽⵉⵎ ⵢⴻⵜⵜⵙⵓⵜⵓⵔ ⵜⵜⴻⵙⵔⵉⵃ ⵙⴻⵏⴷ ⴰⴷ ⴷⵢⴻⵔⵔ ⵜⵉⴳⵏⴰⵜⵉⵏ. ⵜⵉⵙⴼⵉⴼⵉⵏⴰⴳⵉ ⵏ ⵜⵎⵓⵖⵍⵉ ⵙⵙⴻⴽⵏⴻⵏⵜⴷ ⵜⵉⵔⵉⵔⵉⵜ ⵏ ⵔⵔⴱⴻⵃ.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>JavaScript</h3><pre dir="ltr"><code>navigator.geolocation.getCurrentPosition(
+  p =&gt; draw(p.coords.latitude, p.coords.longitude),
+  e =&gt; showError(e.code)
+);</code></pre></div>
+    <div class="topic-result"><h3>ⴰⵏⴻⴳⴳⴰⵔⵓ</h3><iframe title="ⴰⵎⴹⵉⵇ ⵏ ⵜⵎⵓⵔⵜ ⴷ ⵜⵜⴻⵙⵔⵉⵃ · ⴰⵏⴻⴳⴳⴰⵔⵓ" src="/w3school/assets/demos/html/browser-apis/geolocation.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="drag">
+  <h2>ⵙⵊⴻⵔⵔⴻⴷ ⵓ ⴹⴻⴳⴳⴻⵔ</h2>
+  <p>ⵙⵙⴻⴽⵛⴻⵎ ⵉⵜⵔⵉ ⵖⴻⵔ ⵢⵉⵙⵡⵉ ⵏⴻⵖ ⴼⵔⴻⵏⵉⵜ ⵙ ⵜⵎⴻⵥⵥⵓⵖⵜ. ⵉⵙⵡⵉ ⵏ ⵜⵇⴰⵛⵓⵛⵜ ⵢⴻⵜⵜⴱⴻⵟⵟⴻⵍ dragover ⴰⴽⴽⴻⵏ ⴰⴷ ⵢⴻⵣⵎⴻⵔ ⴰⴷ ⵢⴻⵇⴱⴻⵍ ⵜⵇⴰⵛⵓⵛⵜ.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>ⴰⵖⴱⴰⵍⵓ HTML</h3><pre dir="ltr"><code>&lt;button draggable=&quot;true&quot; id=&quot;star&quot;&gt;★&lt;/button&gt;
+&lt;button id=&quot;zone&quot;&gt;▢&lt;/button&gt;
+&lt;script&gt;
+star.ondragstart = e =&gt; e.dataTransfer.setData(&quot;text/plain&quot;,&quot;★&quot;);
+zone.ondragover = e =&gt; e.preventDefault();
+zone.ondrop = e =&gt; { e.preventDefault(); zone.textContent=e.dataTransfer.getData(&quot;text/plain&quot;); };
+star.onclick = () =&gt; zone.focus(); zone.onclick = () =&gt; zone.textContent=&quot;★&quot;;
+&lt;/script&gt;</code></pre><div class="topic-editor" hidden data-edit="ⴱⴻⴷⴷⴻⵍ HTML" data-run="ⵙⴽⴻⵏⴷ ⴰⴳⵎⵓⴹ" data-retry="ⵄⵔⴻⴹ ⵜⵉⴽⴽⴻⵍⵜ ⵏⵏⵉⴹⴻⵏ"><textarea aria-label="ⴱⴻⴷⴷⴻⵍ HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>ⴱⴻⴷⴷⴻⵍ HTML</button><button type="button" data-reset-topic>ⴰⵙⴻⵔⵙ</button></div></div>
+    <div class="topic-result"><h3>ⴰⵙⴻⴽⵛⴻⵎ ⵏ ⵓⵙⴻⴽⴽⵉⵍ</h3><iframe title="ⵙⵊⴻⵔⵔⴻⴷ ⵓ ⴹⴻⴳⴳⴻⵔ · ⴰⵙⴻⴽⵛⴻⵎ ⵏ ⵓⵙⴻⴽⴽⵉⵍ" src="/w3school/assets/demos/html/browser-apis/drag.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="popover">
+  <h2>ⵍⴻⴷⴷⵉ ⴷ ⵓⵙⴻⴽⵛⴻⵎ ⵏ ⵢⵉⵡⴻⵏ ⵏ popver</h2>
+  <p>ⵍⴷⵉⴷ ⵜⴰⵣⵎⴰⵎⵜ, ⵙⵢⴻⵏ ⵜⴹⴻⴳⴳⵔⴻⴹ Escape ⵏⴻⵖ ⵜⴹⴻⴳⴳⵔⴻⴹ ⴱⴻⵔⵔⴰ. Popover ⵢⴻⵣⵎⴻⵔ ⴰⴷ ⵢⴻⵜⵜⵡⴰⵙⴼⴻⴹ ⵡⴰⵔ ⵎⴰ ⵢⴻⵍⵍⴰⴷ ⵓⵎⵙⴻⴹⵔⵓ ⵏ ⵜⴻⴷⵢⴰⵏⵉⵏ ⵏ ⵓⵙⵎⴻⵍ.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>ⴰⵖⴱⴰⵍⵓ HTML</h3><pre dir="ltr"><code>&lt;button popovertarget=&quot;note&quot;&gt;☾ ?&lt;/button&gt;
+&lt;div popover id=&quot;note&quot;&gt;☾　21:00 UTC&lt;/div&gt;</code></pre><div class="topic-editor" hidden data-edit="ⴱⴻⴷⴷⴻⵍ HTML" data-run="ⵙⴽⴻⵏⴷ ⴰⴳⵎⵓⴹ" data-retry="ⵄⵔⴻⴹ ⵜⵉⴽⴽⴻⵍⵜ ⵏⵏⵉⴹⴻⵏ"><textarea aria-label="ⴱⴻⴷⴷⴻⵍ HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>ⴱⴻⴷⴷⴻⵍ HTML</button><button type="button" data-reset-topic>ⴰⵙⴻⵔⵙ</button></div></div>
+    <div class="topic-result"><h3>ⴰⵙⴻⴽⵛⴻⵎ ⵏ ⵓⵙⴻⴽⴽⵉⵍ</h3><iframe title="ⵍⴻⴷⴷⵉ ⴷ ⵓⵙⴻⴽⵛⴻⵎ ⵏ ⵢⵉⵡⴻⵏ ⵏ popver · ⴰⵙⴻⴽⵛⴻⵎ ⵏ ⵓⵙⴻⴽⴽⵉⵍ" src="/w3school/assets/demos/html/browser-apis/popover.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="storage">
+  <h2>ⴰⵃⴻⵣⵣⴻⴱ ⴰⴷⵉⴳⴰⵏ ⴷ ⵜⵖⵉⵎⵉⵜ</h2>
+  <p>ⵉ ⵙⵉⵏ ⵜⵜⵃⴻⵔⵔⵉⵣⴻⵏ ⵉⵥⵔⴰ ⵙ ⵜⵎⴻⵥⴷⵉⵜ. ⴰⵃⴻⵣⵣⴻⴱ ⴰⴷⵉⴳⴰⵏ ⵢⴻⵣⵎⴻⵔ ⴰⴷ ⵢⵉⴷⵉⵔ ⵖⴻⴼ ⵜⴼⴻⵍⵡⵉⵜ; ⴰⵃⴻⵣⵣⴻⴱ ⵏ ⵜⵖⵉⵎⵉⵜ ⵢⴻⵜⵜⵉⵍⵉ ⴷⴻⴳ ⵜⵖⵉⵎⵉⵜⵏⵏⵉ ⵏ ⵜⴼⴻⵍⵡⵉⵜ. ⵜⵉⴼⴻⵍⵡⵉⵢⵉⵏ ⵙⵙⴻⴽⵏⴻⵏⵜⴷ ⵜⴰⵙⴰⵔⵓⵜ ⵢⴻⵜⵜⵡⴰⵃⴻⵔⵣⴻⵏ ⴷ ⵡⴰⵣⴰⵍⵉⵙ ⵉ ⴷⵢⴻⵜⵜⵡⴰⵇⵇⵏⴻⵏ.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>JavaScript</h3><pre dir="ltr"><code>localStorage.setItem(&quot;sky&quot;,&quot;Moon&quot;);
+localStorage.getItem(&quot;sky&quot;); // &quot;Moon&quot;
+sessionStorage.setItem(&quot;step&quot;,&quot;2&quot;);</code></pre></div>
+    <div class="topic-result"><h3>ⴰⵏⴻⴳⴳⴰⵔⵓ</h3><iframe title="ⴰⵃⴻⵣⵣⴻⴱ ⴰⴷⵉⴳⴰⵏ ⴷ ⵜⵖⵉⵎⵉⵜ · ⴰⵏⴻⴳⴳⴰⵔⵓ" src="/w3school/assets/demos/html/browser-apis/storage.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="worker">
+  <h2>ⴰⵙⵎⵓⵜⵜⵉ ⵏ ⵓⵅⴻⴷⴷⵉⵎ ⵙⴻⴳ ⵍⵅⵉⴹ ⴰⴳⴻⵊⴷⴰⵏ</h2>
+  <p>ⴰⵣⴻⵏⴷ ⵓⵟⵓⵏ ⵉ ⵢⵉⵡⴻⵏ ⵏ ⵓⵇⴻⴷⴷⴰⵛ ⵓ ⵙⵙⴰⵡⴹⴷ ⴰⴳⵎⵓⴹⵏⵏⵉ ⴷ ⵉⵣⴻⵏ. ⵓⵔ ⵢⴻⵣⵎⵉⵔ ⴰⵔⴰ ⵓⵇⴻⴷⴷⴰⵛ ⴰⴷ ⵢⴻⵙⵏⴻⴼⵍⵉ ⴰⴹⵔⵉⵙ ⵙⵔⵉⴷ.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>JavaScript</h3><pre dir="ltr"><code>// main.js
+const w = new Worker(&quot;double.js&quot;);
+w.onmessage = e =&gt; display(e.data);
+w.postMessage(21);
+// double.js
+onmessage = e =&gt; postMessage(e.data * 2);</code></pre></div>
+    <div class="topic-result"><h3>ⴰⵏⴻⴳⴳⴰⵔⵓ</h3><iframe title="ⴰⵙⵎⵓⵜⵜⵉ ⵏ ⵓⵅⴻⴷⴷⵉⵎ ⵙⴻⴳ ⵍⵅⵉⴹ ⴰⴳⴻⵊⴷⴰⵏ · ⴰⵏⴻⴳⴳⴰⵔⵓ" src="/w3school/assets/demos/html/browser-apis/worker.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="events">
+  <h2>ⵜⵉⴷⵢⴰⵏⵉⵏ ⵢⴻⵜⵜⵡⴰⵣⴻⵏ ⵙⵖⵓⵔ ⴰⵇⴻⴷⴷⴰⵛ</h2>
+  <p>ⵢⵉⵡⴻⵏ ⵏ ⵜⵓⵇⵇⵏⴰ ⵏ ⵜⵖⴻⵍⵍⵉⵙⵜ ⵢⴻⵜⵜⴰⵡⵉⴷ ⴰⵟⴰⵙ ⵏ ⵜⴻⴷⵢⴰⵏⵉⵏ ⵙⴻⴳ ⵓⵇⴻⴷⴷⴰⵛ ⵖⴻⵔ ⵓⵙⴻⵍⴽⵉⵎ. ⴽⵏⴻⴷ ⵖⴻⴼ ⵜⵎⴻⵥⵥⵓⵖⵜ ⴰⴽⴽⴻⵏ ⴰⴷ ⵜⴹⴻⴼⵔⴻⴹ ⴰⴹⵔⵉⵙ ⴰⴷⵉⴳⴰⵏ ⵏ ⵡⴰⵙⵉⴼ.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>JavaScript</h3><pre dir="ltr"><code>const stream = new EventSource(&quot;/sky-stream&quot;);
+stream.onmessage = e =&gt; display(e.data);
+// server: text/event-stream
+// data: 21:01 followed by a blank line</code></pre></div>
+    <div class="topic-result"><h3>ⴰⵏⴻⴳⴳⴰⵔⵓ</h3><iframe title="ⵜⵉⴷⵢⴰⵏⵉⵏ ⵢⴻⵜⵜⵡⴰⵣⴻⵏ ⵙⵖⵓⵔ ⴰⵇⴻⴷⴷⴰⵛ · ⴰⵏⴻⴳⴳⴰⵔⵓ" src="/w3school/assets/demos/html/browser-apis/events.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<nav class="paging"><a href="/w3school/ber/html/inclusive/"><small>ⵜⴰⵎⵙⵉⵔⵜ ⵢⴻⵣⵔⵉⵏ</small>ⵜⵉⵡⵡⵓⵔⴰ ⵙ ⵜⴻⵎⵍⵉⵍⵉⵜ</a><a href="/w3school/ber/html/publishing/"><small>ⵜⴰⵎⵙⵉⵔⵜ ⵉⴷ ⵉⵜⴻⴷⴷⵓⵏ</small>ⴰⵙⴻⴹⵔⵓ ⴷ ⵜⵓⴼⴼⵖⴰ</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

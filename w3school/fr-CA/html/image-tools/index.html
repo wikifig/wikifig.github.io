@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="fr-CA" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>Images et sources réactives · HTML en images · WikiFig</title>
+<meta name="description" content="Cliquez sur la région gauche ou droite de la même image. Chaque rectangle pointe vers un fragment différent.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/fr-CA/html/image-tools/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/atlas.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/fr-CA/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/fr-CA/html/">HTML</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/fr-CA/html/image-tools/">Images et sources réactives</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="Plan du cours"><i class="sidebar-icon" aria-hidden="true"></i><span>Plan du cours</span></summary><nav aria-label="Plan du cours"><a class="lesson-link" href="/w3school/fr-CA/html/"><span>Aperçu du cours</span></a><section><h3>Structure et texte</h3><a class="lesson-link" href="/w3school/fr-CA/html/first-page/"><span class="ordinal">01</span><span>Où commence une page ?</span></a><a class="lesson-link" href="/w3school/fr-CA/html/dom-tree/"><span class="ordinal">02</span><span>Comment les étiquettes deviennent-elles un arbre ?</span></a><a class="lesson-link" href="/w3school/fr-CA/html/text/"><span class="ordinal">03</span><span>Hiérarchiser les mots</span></a><a class="lesson-link" href="/w3school/fr-CA/html/lists/"><span class="ordinal">04</span><span>Quand l&#x27;ordre compte-t-il ?</span></a></section><section><h3>Liens et données</h3><a class="lesson-link" href="/w3school/fr-CA/html/links/"><span class="ordinal">05</span><span>Comment un lien trouve-t-il sa cible ?</span></a><a class="lesson-link" href="/w3school/fr-CA/html/images/"><span class="ordinal">06</span><span>Qu&#x27;arrive-t-il si une image est manquante ?</span></a><a class="lesson-link" href="/w3school/fr-CA/html/tables/"><span class="ordinal">07</span><span>Lire un tableau par ligne et colonne</span></a><a class="lesson-link" href="/w3school/fr-CA/html/styles/"><span class="ordinal">08</span><span>Quels éléments partagent un style ?</span></a></section><section><h3>Disposition et interaction</h3><a class="lesson-link" href="/w3school/fr-CA/html/landmarks/"><span class="ordinal">09</span><span>Donnez à la page une carte</span></a><a class="lesson-link" href="/w3school/fr-CA/html/forms/"><span class="ordinal">10</span><span>Connecter une étiquette à un champ</span></a><a class="lesson-link" href="/w3school/fr-CA/html/details/"><span class="ordinal">11</span><span>Révéler une observation cachée</span></a><a class="lesson-link" href="/w3school/fr-CA/html/field-guide/"><span class="ordinal">12</span><span>Créez votre propre guide de terrain</span></a></section><section><h3>Chapitres illustrés</h3><a class="lesson-link" href="/w3school/fr-CA/html/markup/"><span class="ordinal">13</span><span>Fichiers, éléments et attributs</span></a><a class="lesson-link" href="/w3school/fr-CA/html/reading/"><span class="ordinal">14</span><span>Texte, citations et personnages</span></a><a class="lesson-link" href="/w3school/fr-CA/html/type-and-color/"><span class="ordinal">15</span><span>Lecture du type et mélange des couleurs</span></a><a class="lesson-link" href="/w3school/fr-CA/html/paint/"><span class="ordinal">16</span><span>Couleur et CSS</span></a><a class="lesson-link" href="/w3school/fr-CA/html/paths/"><span class="ordinal">17</span><span>Liens, chemins et pages intégrés</span></a><a class="lesson-link" href="/w3school/fr-CA/html/image-tools/" aria-current="page"><span class="ordinal">18</span><span>Images et sources réactives</span></a><div class="topic-links" role="group" aria-label="Sujets de ce chapitre"><a class="" href="#map">Cartes d&#x27;images</a><a class="" href="#background">Images d&#x27;arrière-plan</a><a class="" href="#picture">Direction artistique avec photo</a><a class="" href="#resolution">Résolution et espace réservé</a></div><a class="lesson-link" href="/w3school/fr-CA/html/table-lab/"><span class="ordinal">19</span><span>Anatomie d&#x27;une table</span></a><a class="lesson-link" href="/w3school/fr-CA/html/page-layout/"><span class="ordinal">20</span><span>Mise en page et design réactif</span></a><a class="lesson-link" href="/w3school/fr-CA/html/form-controls/"><span class="ordinal">21</span><span>Choisir un contrôle de formulaire</span></a><a class="lesson-link" href="/w3school/fr-CA/html/input-reference/"><span class="ordinal">22</span><span>Types d&#x27;entrée et détails de soumission</span></a><a class="lesson-link" href="/w3school/fr-CA/html/dialogs/"><span class="ordinal">23</span><span>Boutons, boîtes de dialogue et focus</span></a><a class="lesson-link" href="/w3school/fr-CA/html/vector-media/"><span class="ordinal">24</span><span>Graphiques, vidéo et son</span></a><a class="lesson-link" href="/w3school/fr-CA/html/inclusive/"><span class="ordinal">25</span><span>Accessibilité par interaction</span></a><a class="lesson-link" href="/w3school/fr-CA/html/browser-apis/"><span class="ordinal">26</span><span>API du navigateur en images</span></a><a class="lesson-link" href="/w3school/fr-CA/html/publishing/"><span class="ordinal">27</span><span>Performance et découverte</span></a></section><section><h3>Projets et références</h3><a class="lesson-link" href="/w3school/fr-CA/html/mini-projects/"><span class="ordinal">28</span><span>Huit projets visuels</span></a><a class="lesson-link" href="/w3school/fr-CA/html/field-reference/"><span class="ordinal">29</span><span>Référence visuelle HTML</span></a><a class="lesson-link" href="/w3school/fr-CA/html/reference-map/"><span class="ordinal">30</span><span>De la question à la référence</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>Images et sources réactives</h1></header><section class="topic-card" id="map">
+  <h2>Cartes d&#x27;images</h2>
+  <p>Cliquez sur la région gauche ou droite de la même image. Chaque rectangle pointe vers un fragment différent.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>source HTML</h3><pre dir="ltr"><code>&lt;img src=&quot;/pages/home/blue-marble.webp&quot; width=&quot;180&quot; height=&quot;64&quot; usemap=&quot;#sky&quot; alt=&quot;Earth&quot;&gt;
+&lt;map name=&quot;sky&quot;&gt;
+ &lt;area shape=&quot;rect&quot; coords=&quot;0,0,90,64&quot; href=&quot;#W&quot; alt=&quot;West&quot;&gt;
+ &lt;area shape=&quot;rect&quot; coords=&quot;91,0,180,64&quot; href=&quot;#E&quot; alt=&quot;East&quot;&gt;
+&lt;/map&gt;
+&lt;span id=&quot;W&quot;&gt;West&lt;/span&gt; · &lt;span id=&quot;E&quot;&gt;East&lt;/span&gt;</code></pre><div class="topic-editor" hidden data-edit="Modifier le code HTML" data-run="Afficher le résultat" data-retry="Réessayez"><textarea aria-label="Modifier le code HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Modifier le code HTML</button><button type="button" data-reset-topic>Réinitialiser</button></div></div>
+    <div class="topic-result"><h3>Aperçu du navigateur</h3><iframe title="Cartes d&#x27;images · Aperçu du navigateur" src="/w3school/assets/demos/html/image-tools/map.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="background">
+  <h2>Images d&#x27;arrière-plan</h2>
+  <p>Un arrière-plan peut recouvrir une case derrière son texte. Mettez des images significatives dans img afin qu&#x27;elles puissent avoir un texte alternatif.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>source HTML</h3><pre dir="ltr"><code>&lt;div style=&quot;padding:24px;color:white;background:linear-gradient(#0007,#0007),url(/pages/home/blue-marble.webp) center/cover&quot;&gt;Earth&lt;/div&gt;</code></pre><div class="topic-editor" hidden data-edit="Modifier le code HTML" data-run="Afficher le résultat" data-retry="Réessayez"><textarea aria-label="Modifier le code HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Modifier le code HTML</button><button type="button" data-reset-topic>Réinitialiser</button></div></div>
+    <div class="topic-result"><h3>Aperçu du navigateur</h3><iframe title="Images d&#x27;arrière-plan · Aperçu du navigateur" src="/w3school/assets/demos/html/image-tools/background.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="picture">
+  <h2>Direction artistique avec photo</h2>
+  <p>La première source correspondante gagne. L&#x27;img finale fournit le texte de secours et alternatif.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>source HTML</h3><pre dir="ltr"><code>&lt;picture&gt;
+ &lt;source media=&quot;(min-width: 700px)&quot; srcset=&quot;wide.jpg&quot;&gt;
+ &lt;img src=&quot;crop.jpg&quot; alt=&quot;Moon&quot;&gt;
+&lt;/picture&gt;</code></pre></div>
+    <div class="topic-result"><h3>Diagramme</h3><iframe title="Direction artistique avec photo · Diagramme" src="/w3school/assets/demos/html/image-tools/picture.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="resolution">
+  <h2>Résolution et espace réservé</h2>
+  <p>Deux images candidates peuvent occuper la même largeur CSS. La largeur et la hauteur réservent le rapport d&#x27;aspect avant le chargement.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>source HTML</h3><pre dir="ltr"><code>&lt;img src=&quot;moon.png&quot; srcset=&quot;moon.png 1x, moon-2x.png 2x&quot;
+ width=&quot;80&quot; height=&quot;40&quot; alt=&quot;Moon&quot;&gt;</code></pre></div>
+    <div class="topic-result"><h3>Diagramme</h3><iframe title="Résolution et espace réservé · Diagramme" src="/w3school/assets/demos/html/image-tools/resolution.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<nav class="paging"><a href="/w3school/fr-CA/html/paths/"><small>Leçon précédente</small>Liens, chemins et pages intégrés</a><a href="/w3school/fr-CA/html/table-lab/"><small>Leçon suivante</small>Anatomie d&#x27;une table</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

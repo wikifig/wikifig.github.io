@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="es" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>Texto, citas y personajes. · HTML en imágenes · WikiFig</title>
+<meta name="description" content="Compare texto normal con los mismos espacios y salto de línea dentro del pre.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/es/html/reading/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/atlas.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/es/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/es/html/">HTML</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/es/html/reading/">Texto, citas y personajes.</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="Esquema del curso"><i class="sidebar-icon" aria-hidden="true"></i><span>Esquema del curso</span></summary><nav aria-label="Esquema del curso"><a class="lesson-link" href="/w3school/es/html/"><span>Resumen del curso</span></a><section><h3>Estructura y texto</h3><a class="lesson-link" href="/w3school/es/html/first-page/"><span class="ordinal">01</span><span>¿Dónde comienza una página?</span></a><a class="lesson-link" href="/w3school/es/html/dom-tree/"><span class="ordinal">02</span><span>¿Cómo se convierten las etiquetas en un árbol?</span></a><a class="lesson-link" href="/w3school/es/html/text/"><span class="ordinal">03</span><span>Darle a las palabras una jerarquía</span></a><a class="lesson-link" href="/w3school/es/html/lists/"><span class="ordinal">04</span><span>¿Cuándo importa el orden?</span></a></section><section><h3>Enlaces y datos</h3><a class="lesson-link" href="/w3school/es/html/links/"><span class="ordinal">05</span><span>¿Cómo encuentra un enlace su destino?</span></a><a class="lesson-link" href="/w3school/es/html/images/"><span class="ordinal">06</span><span>¿Qué pasa si falta una imagen?</span></a><a class="lesson-link" href="/w3school/es/html/tables/"><span class="ordinal">07</span><span>Leer una tabla por fila y columna</span></a><a class="lesson-link" href="/w3school/es/html/styles/"><span class="ordinal">08</span><span>¿Qué elementos comparten un estilo?</span></a></section><section><h3>Diseño e interacción</h3><a class="lesson-link" href="/w3school/es/html/landmarks/"><span class="ordinal">09</span><span>Dale a la página un mapa.</span></a><a class="lesson-link" href="/w3school/es/html/forms/"><span class="ordinal">10</span><span>Conectar una etiqueta a un campo</span></a><a class="lesson-link" href="/w3school/es/html/details/"><span class="ordinal">11</span><span>Revelar una observación oculta</span></a><a class="lesson-link" href="/w3school/es/html/field-guide/"><span class="ordinal">12</span><span>Crea tu propia guía de campo</span></a></section><section><h3>Capítulos ilustrados</h3><a class="lesson-link" href="/w3school/es/html/markup/"><span class="ordinal">13</span><span>Archivos, elementos y atributos.</span></a><a class="lesson-link" href="/w3school/es/html/reading/" aria-current="page"><span class="ordinal">14</span><span>Texto, citas y personajes.</span></a><div class="topic-links" role="group" aria-label="Temas de este capítulo"><a class="" href="#paragraphs">Párrafos, saltos y texto preformateado</a><a class="" href="#format">Significado y formato</a><a class="" href="#quotes">Citas cortas y largas.</a><a class="" href="#computer-code">Entrada, código y salida</a><a class="" href="#entities">Entidades y símbolos</a><a class="" href="#utf8">Codificación y emoji</a></div><a class="lesson-link" href="/w3school/es/html/type-and-color/"><span class="ordinal">15</span><span>Leer tipo y mezclar colores.</span></a><a class="lesson-link" href="/w3school/es/html/paint/"><span class="ordinal">16</span><span>Color y CSS</span></a><a class="lesson-link" href="/w3school/es/html/paths/"><span class="ordinal">17</span><span>Enlaces, rutas y páginas incrustadas</span></a><a class="lesson-link" href="/w3school/es/html/image-tools/"><span class="ordinal">18</span><span>Imágenes y fuentes responsivas</span></a><a class="lesson-link" href="/w3school/es/html/table-lab/"><span class="ordinal">19</span><span>Anatomía de una mesa.</span></a><a class="lesson-link" href="/w3school/es/html/page-layout/"><span class="ordinal">20</span><span>Maquetación y diseño responsivo.</span></a><a class="lesson-link" href="/w3school/es/html/form-controls/"><span class="ordinal">21</span><span>Elegir un control de formulario</span></a><a class="lesson-link" href="/w3school/es/html/input-reference/"><span class="ordinal">22</span><span>Tipos de entrada y detalles de envío</span></a><a class="lesson-link" href="/w3school/es/html/dialogs/"><span class="ordinal">23</span><span>Botones, cuadros de diálogo y foco.</span></a><a class="lesson-link" href="/w3school/es/html/vector-media/"><span class="ordinal">24</span><span>Gráficos, vídeo y sonido.</span></a><a class="lesson-link" href="/w3school/es/html/inclusive/"><span class="ordinal">25</span><span>Accesibilidad por interacción</span></a><a class="lesson-link" href="/w3school/es/html/browser-apis/"><span class="ordinal">26</span><span>API del navegador en imágenes</span></a><a class="lesson-link" href="/w3school/es/html/publishing/"><span class="ordinal">27</span><span>Rendimiento y descubrimiento</span></a></section><section><h3>Proyectos y referencia</h3><a class="lesson-link" href="/w3school/es/html/mini-projects/"><span class="ordinal">28</span><span>Ocho proyectos visuales</span></a><a class="lesson-link" href="/w3school/es/html/field-reference/"><span class="ordinal">29</span><span>Referencia HTML visual</span></a><a class="lesson-link" href="/w3school/es/html/reference-map/"><span class="ordinal">30</span><span>De la pregunta a la referencia</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>Texto, citas y personajes.</h1></header><section class="topic-card" id="paragraphs">
+  <h2>Párrafos, saltos y texto preformateado</h2>
+  <p>Compare texto normal con los mismos espacios y salto de línea dentro del pre.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>fuente HTML</h3><pre dir="ltr"><code>&lt;p&gt;A    B
+C    D&lt;/p&gt;
+&lt;pre&gt;A    B
+C    D&lt;/pre&gt;</code></pre><div class="topic-editor" hidden data-edit="Editar HTML" data-run="Mostrar resultado" data-retry="Inténtalo de nuevo"><textarea aria-label="Editar HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Editar HTML</button><button type="button" data-reset-topic>Reiniciar</button></div></div>
+    <div class="topic-result"><h3>Vista previa del navegador</h3><iframe title="Párrafos, saltos y texto preformateado · Vista previa del navegador" src="/w3school/assets/demos/html/reading/paragraphs.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="format">
+  <h2>Significado y formato</h2>
+  <p>El subíndice se encuentra debajo de la línea base y el exponente encima. Fuerte y em transmiten importancia y énfasis.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>fuente HTML</h3><pre dir="ltr"><code>&lt;p&gt;H&lt;sub&gt;2&lt;/sub&gt;O · 2&lt;sup&gt;3&lt;/sup&gt;&lt;/p&gt;
+&lt;strong&gt;Alert&lt;/strong&gt; &lt;em&gt;now&lt;/em&gt; &lt;mark&gt;12:30&lt;/mark&gt;
+&lt;del&gt;3&lt;/del&gt; &lt;ins&gt;4&lt;/ins&gt; &lt;small&gt;km&lt;/small&gt;</code></pre><div class="topic-editor" hidden data-edit="Editar HTML" data-run="Mostrar resultado" data-retry="Inténtalo de nuevo"><textarea aria-label="Editar HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Editar HTML</button><button type="button" data-reset-topic>Reiniciar</button></div></div>
+    <div class="topic-result"><h3>Vista previa del navegador</h3><iframe title="Significado y formato · Vista previa del navegador" src="/w3school/assets/demos/html/reading/format.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="quotes">
+  <h2>Citas cortas y largas.</h2>
+  <p>La breve cita permanece en la línea. La cita en bloque inicia un bloque separado; citar nombres de una obra.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>fuente HTML</h3><pre dir="ltr"><code>&lt;p&gt;&lt;q&gt;Look up.&lt;/q&gt; — &lt;cite&gt;Night Atlas&lt;/cite&gt;&lt;/p&gt;
+&lt;blockquote&gt;One lamp, two shadows.&lt;/blockquote&gt;</code></pre><div class="topic-editor" hidden data-edit="Editar HTML" data-run="Mostrar resultado" data-retry="Inténtalo de nuevo"><textarea aria-label="Editar HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Editar HTML</button><button type="button" data-reset-topic>Reiniciar</button></div></div>
+    <div class="topic-result"><h3>Vista previa del navegador</h3><iframe title="Citas cortas y largas. · Vista previa del navegador" src="/w3school/assets/demos/html/reading/quotes.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="computer-code">
+  <h2>Entrada, código y salida</h2>
+  <p>Una clave, un fragmento de programa y un resultado tienen funciones diferentes incluso si sus tipos de letra se parecen.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>fuente HTML</h3><pre dir="ltr"><code>&lt;kbd&gt;Enter&lt;/kbd&gt; → &lt;code&gt;2 + 3&lt;/code&gt; → &lt;samp&gt;5&lt;/samp&gt;</code></pre><div class="topic-editor" hidden data-edit="Editar HTML" data-run="Mostrar resultado" data-retry="Inténtalo de nuevo"><textarea aria-label="Editar HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Editar HTML</button><button type="button" data-reset-topic>Reiniciar</button></div></div>
+    <div class="topic-result"><h3>Vista previa del navegador</h3><iframe title="Entrada, código y salida · Vista previa del navegador" src="/w3school/assets/demos/html/reading/computer-code.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="entities">
+  <h2>Entidades y símbolos</h2>
+  <p>Un signo menor que escapado se muestra como texto. Una referencia numérica y una estrella literal muestran el mismo carácter.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>fuente HTML</h3><pre dir="ltr"><code>&lt;p&gt;&amp;lt;h1&amp;gt; · &amp;amp; · &amp;copy;&lt;/p&gt;
+&lt;p&gt;&amp;#9733; = ★&lt;/p&gt;</code></pre><div class="topic-editor" hidden data-edit="Editar HTML" data-run="Mostrar resultado" data-retry="Inténtalo de nuevo"><textarea aria-label="Editar HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Editar HTML</button><button type="button" data-reset-topic>Reiniciar</button></div></div>
+    <div class="topic-result"><h3>Vista previa del navegador</h3><iframe title="Entidades y símbolos · Vista previa del navegador" src="/w3school/assets/demos/html/reading/entities.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="utf8">
+  <h2>Codificación y emoji</h2>
+  <p>UTF-8 representa un carácter con uno o más bytes. La luna usa cuatro bytes.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>fuente HTML</h3><pre dir="ltr"><code>&lt;meta charset=&quot;utf-8&quot;&gt;
+&lt;p&gt;🌙&lt;/p&gt;</code></pre></div>
+    <div class="topic-result"><h3>Diagrama</h3><iframe title="Codificación y emoji · Diagrama" src="/w3school/assets/demos/html/reading/utf8.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+<a class="topic-reference" href="https://www.w3schools.com/tags/ref_charactersets.asp">W3Schools · Codificación y emoji</a></section>
+<nav class="paging"><a href="/w3school/es/html/markup/"><small>Lección anterior</small>Archivos, elementos y atributos.</a><a href="/w3school/es/html/type-and-color/"><small>Próxima lección</small>Leer tipo y mezclar colores.</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

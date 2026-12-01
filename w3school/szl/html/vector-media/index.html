@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="szl" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>Grafika, wideo i klang · HTML na ôbrazach · WikiFig</title>
+<meta name="description" content="Kożdy z lynije, ôkrōng i tekst zachowuje swōj włosny wynchod i skala z viewBox.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/szl/html/vector-media/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/atlas.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/szl/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/szl/html/">HTML</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/szl/html/vector-media/">Grafika, wideo i klang</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="Zarys kursu"><i class="sidebar-icon" aria-hidden="true"></i><span>Zarys kursu</span></summary><nav aria-label="Zarys kursu"><a class="lesson-link" href="/w3school/szl/html/"><span>Przeglōnd kursu</span></a><section><h3>Struktura i tekst</h3><a class="lesson-link" href="/w3school/szl/html/first-page/"><span class="ordinal">01</span><span>Skōnd zaczyno sie strōna?</span></a><a class="lesson-link" href="/w3school/szl/html/dom-tree/"><span class="ordinal">02</span><span>Jak tagi stowajōm sie drzewym?</span></a><a class="lesson-link" href="/w3school/szl/html/text/"><span class="ordinal">03</span><span>Nadaj słowōm hierarchijo</span></a><a class="lesson-link" href="/w3school/szl/html/lists/"><span class="ordinal">04</span><span>Kedy je porzōndek ważny?</span></a></section><section><h3>Ôdnośniki i dane</h3><a class="lesson-link" href="/w3school/szl/html/links/"><span class="ordinal">05</span><span>Jak połōnczynie znojduje swōj cyl?</span></a><a class="lesson-link" href="/w3school/szl/html/images/"><span class="ordinal">06</span><span>Co sie stanie, jeźli brakuje ôbrazu?</span></a><a class="lesson-link" href="/w3school/szl/html/tables/"><span class="ordinal">07</span><span>Przeczytaj tabula po wierszu i kolōnie</span></a><a class="lesson-link" href="/w3school/szl/html/styles/"><span class="ordinal">08</span><span>Ktōre elymynta majōm taki sōm styl?</span></a></section><section><h3>Ukłod i interakcyjo</h3><a class="lesson-link" href="/w3school/szl/html/landmarks/"><span class="ordinal">09</span><span>Nadaj strōnie karta</span></a><a class="lesson-link" href="/w3school/szl/html/forms/"><span class="ordinal">10</span><span>Prziłōncz etyketa z polym</span></a><a class="lesson-link" href="/w3school/szl/html/details/"><span class="ordinal">11</span><span>Ujawnij skryto ôbserwacyjo</span></a><a class="lesson-link" href="/w3school/szl/html/field-guide/"><span class="ordinal">12</span><span>Stworz swōj włosny przewodnik terynowy</span></a></section><section><h3>Zilustrowane rozdziały</h3><a class="lesson-link" href="/w3school/szl/html/markup/"><span class="ordinal">13</span><span>Pliki, elymynta i atrybuty</span></a><a class="lesson-link" href="/w3school/szl/html/reading/"><span class="ordinal">14</span><span>Tekst, cytaty i znaki</span></a><a class="lesson-link" href="/w3school/szl/html/type-and-color/"><span class="ordinal">15</span><span>Zorta ôdczytu i miynszanie farbōw</span></a><a class="lesson-link" href="/w3school/szl/html/paint/"><span class="ordinal">16</span><span>Farba i CSS</span></a><a class="lesson-link" href="/w3school/szl/html/paths/"><span class="ordinal">17</span><span>Ôdnośniki, ściyżki i wbudowane strōny</span></a><a class="lesson-link" href="/w3school/szl/html/image-tools/"><span class="ordinal">18</span><span>Ôbrazy i zdrzōdła ôdpowiedzialne</span></a><a class="lesson-link" href="/w3school/szl/html/table-lab/"><span class="ordinal">19</span><span>Anatōmijo tabule</span></a><a class="lesson-link" href="/w3school/szl/html/page-layout/"><span class="ordinal">20</span><span>Ukłod i rzechōwny projekt</span></a><a class="lesson-link" href="/w3school/szl/html/form-controls/"><span class="ordinal">21</span><span>Ôbiōr kōntrole formy</span></a><a class="lesson-link" href="/w3school/szl/html/input-reference/"><span class="ordinal">22</span><span>Zorty wejścio i szczegōły przedłożynio</span></a><a class="lesson-link" href="/w3school/szl/html/dialogs/"><span class="ordinal">23</span><span>Knopki, dialogi i skupiynie</span></a><a class="lesson-link" href="/w3school/szl/html/vector-media/" aria-current="page"><span class="ordinal">24</span><span>Grafika, wideo i klang</span></a><div class="topic-links" role="group" aria-label="Tymaty w tym rozdziale"><a class="" href="#svg">SVG to drzewo kształtōw</a><a class="" href="#canvas">Piksele malowa na płōtnie</a><a class="" href="#video">Wideo, plakat i kōntrole</a><a class="" href="#audio">Formaty źwiynkowe i multimedialne</a><a class="" href="#tracks">Podpisy i alternatywne zdrzōdła</a></div><a class="lesson-link" href="/w3school/szl/html/inclusive/"><span class="ordinal">25</span><span>Dostympność bez interakcyjo</span></a><a class="lesson-link" href="/w3school/szl/html/browser-apis/"><span class="ordinal">26</span><span>API przeglōncznika na ôbrazach</span></a><a class="lesson-link" href="/w3school/szl/html/publishing/"><span class="ordinal">27</span><span>Wykōnanie i ôdkrycie</span></a></section><section><h3>Projekty i ôdniesiynie</h3><a class="lesson-link" href="/w3school/szl/html/mini-projects/"><span class="ordinal">28</span><span>Ôziym projektōw wizualnych</span></a><a class="lesson-link" href="/w3school/szl/html/field-reference/"><span class="ordinal">29</span><span>Wizualne ôdniesiynie HTML</span></a><a class="lesson-link" href="/w3school/szl/html/reference-map/"><span class="ordinal">30</span><span>Ôd pytanio do ôdniesiynio</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>Grafika, wideo i klang</h1></header><section class="topic-card" id="svg">
+  <h2>SVG to drzewo kształtōw</h2>
+  <p>Kożdy z lynije, ôkrōng i tekst zachowuje swōj włosny wynchod i skala z viewBox.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Zdrzōdło HTML</h3><pre dir="ltr"><code>&lt;svg viewBox=&quot;0 0 160 50&quot; width=&quot;160&quot; role=&quot;img&quot; aria-label=&quot;Orbit&quot;&gt;&lt;path d=&quot;M0 25H160&quot; stroke=&quot;teal&quot;/&gt;&lt;circle cx=&quot;70&quot; cy=&quot;25&quot; r=&quot;16&quot; fill=&quot;#e9a657&quot;/&gt;&lt;text x=&quot;95&quot; y=&quot;30&quot;&gt;Io&lt;/text&gt;&lt;/svg&gt;</code></pre><div class="topic-editor" hidden data-edit="Edytuj HTML" data-run="Pokaż wynik" data-retry="Sprōbuj jeszcze raz"><textarea aria-label="Edytuj HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Edytuj HTML</button><button type="button" data-reset-topic>Reset</button></div></div>
+    <div class="topic-result"><h3>Przeglōnd przeglōncznika</h3><iframe title="SVG to drzewo kształtōw · Przeglōnd przeglōncznika" src="/w3school/assets/demos/html/vector-media/svg.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="canvas">
+  <h2>Piksele malowa na płōtnie</h2>
+  <p>Skrypt maluje jedyn prostokōnt na bitmapie. Prostokōnt niy ma ôsobnym elymyntym HTML.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Zdrzōdło HTML</h3><pre dir="ltr"><code>&lt;canvas id=&quot;sky&quot; width=&quot;140&quot; height=&quot;65&quot;&gt;&lt;/canvas&gt;
+&lt;script&gt;const ctx = sky.getContext(&quot;2d&quot;);
+ctx.fillStyle = &quot;teal&quot;;
+ctx.fillRect(15, 10, 90, 40);&lt;/script&gt;</code></pre><div class="topic-editor" hidden data-edit="Edytuj HTML" data-run="Pokaż wynik" data-retry="Sprōbuj jeszcze raz"><textarea aria-label="Edytuj HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Edytuj HTML</button><button type="button" data-reset-topic>Reset</button></div></div>
+    <div class="topic-result"><h3>Przeglōnd przeglōncznika</h3><iframe title="Piksele malowa na płōtnie · Przeglōnd przeglōncznika" src="/w3school/assets/demos/html/vector-media/canvas.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="video">
+  <h2>Wideo, plakat i kōntrole</h2>
+  <p>Naciśnij ôdtworz, coby zoboczyć, jak planeta sie poruszo. Plakat ukazuje sie przed rozpoczōntkym ôdtworzynio.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Zdrzōdło HTML</h3><pre dir="ltr"><code>&lt;video controls playsinline width=&quot;180&quot; poster=&quot;/pages/home/blue-marble.webp&quot; src=&quot;/w3school/assets/media/orbit.webm&quot;&gt;&lt;/video&gt;</code></pre><div class="topic-editor" hidden data-edit="Edytuj HTML" data-run="Pokaż wynik" data-retry="Sprōbuj jeszcze raz"><textarea aria-label="Edytuj HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Edytuj HTML</button><button type="button" data-reset-topic>Reset</button></div></div>
+    <div class="topic-result"><h3>Przeglōnd przeglōncznika</h3><iframe title="Wideo, plakat i kōntrole · Przeglōnd przeglōncznika" src="/w3school/assets/demos/html/vector-media/video.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="audio">
+  <h2>Formaty źwiynkowe i multimedialne</h2>
+  <p>Naciśnij play, coby usłyszeć dwie roztōmajte notowe. Zdrzōdło informuje przeglōndarzowi zorta pliku przed załadowaniym audio.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Zdrzōdło HTML</h3><pre dir="ltr"><code>&lt;audio controls&gt;&lt;source src=&quot;/w3school/assets/media/orbit.wav&quot; type=&quot;audio/wav&quot;&gt;&lt;/audio&gt;</code></pre><div class="topic-editor" hidden data-edit="Edytuj HTML" data-run="Pokaż wynik" data-retry="Sprōbuj jeszcze raz"><textarea aria-label="Edytuj HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Edytuj HTML</button><button type="button" data-reset-topic>Reset</button></div></div>
+    <div class="topic-result"><h3>Przeglōnd przeglōncznika</h3><iframe title="Formaty źwiynkowe i multimedialne · Przeglōnd przeglōncznika" src="/w3school/assets/demos/html/vector-media/audio.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="tracks">
+  <h2>Podpisy i alternatywne zdrzōdła</h2>
+  <p>Teroźny czas ôdtworzynio wybiyro ôdpowiydź podpisu. Moc elymyntōw zdrzōdłowych przizwolo groczowi ôbiyrać ôbsługiwany format.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Zdrzōdło HTML</h3><pre dir="ltr"><code>&lt;video controls&gt;&lt;source src=&quot;orbit.webm&quot; type=&quot;video/webm&quot;&gt;
+&lt;source src=&quot;orbit.mp4&quot; type=&quot;video/mp4&quot;&gt;
+&lt;track kind=&quot;captions&quot; src=&quot;sky.vtt&quot; srclang=&quot;en&quot; label=&quot;English&quot;&gt;&lt;/video&gt;</code></pre></div>
+    <div class="topic-result"><h3>Schema</h3><iframe title="Podpisy i alternatywne zdrzōdła · Schema" src="/w3school/assets/demos/html/vector-media/tracks.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<nav class="paging"><a href="/w3school/szl/html/dialogs/"><small>Piyrwyjszo lekcyjo</small>Knopki, dialogi i skupiynie</a><a href="/w3school/szl/html/inclusive/"><small>Dalszo lekcyjo</small>Dostympność bez interakcyjo</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

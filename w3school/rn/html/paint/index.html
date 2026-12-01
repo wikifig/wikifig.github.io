@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="rn" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>Ibara na CSS · HTML mu mashusho · WikiFig</title>
+<meta name="description" content="Ikintu conyene gifise akaranga k&#x27;uburyo gihindura ibara.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/rn/html/paint/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/atlas.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/rn/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/rn/html/">HTML</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/rn/html/paint/">Ibara na CSS</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="Insiguro y&#x27;amashure"><i class="sidebar-icon" aria-hidden="true"></i><span>Insiguro y&#x27;amashure</span></summary><nav aria-label="Insiguro y&#x27;amashure"><a class="lesson-link" href="/w3school/rn/html/"><span>Incamake y&#x27;amashure</span></a><section><h3>Imiterere n&#x27;ivyanditswe</h3><a class="lesson-link" href="/w3school/rn/html/first-page/"><span class="ordinal">01</span><span>None urupapuro rutangura hehe?</span></a><a class="lesson-link" href="/w3school/rn/html/dom-tree/"><span class="ordinal">02</span><span>None ama tags aba igiti gute?</span></a><a class="lesson-link" href="/w3school/rn/html/text/"><span class="ordinal">03</span><span>Gutanga amajambo uburongozi</span></a><a class="lesson-link" href="/w3school/rn/html/lists/"><span class="ordinal">04</span><span>Ni ryari urutonde rugira akamaro?</span></a></section><section><h3>Amahuza n&#x27;amakuru</h3><a class="lesson-link" href="/w3school/rn/html/links/"><span class="ordinal">05</span><span>Ni gute uruja n’uruza ruronka ico rushaka?</span></a><a class="lesson-link" href="/w3school/rn/html/images/"><span class="ordinal">06</span><span>None bigenda gute iyo ishusho ibuze?</span></a><a class="lesson-link" href="/w3school/rn/html/tables/"><span class="ordinal">07</span><span>Soma imbonerahamwe ku murongo n&#x27;inkingi</span></a><a class="lesson-link" href="/w3school/rn/html/styles/"><span class="ordinal">08</span><span>Ni ibihe bintu bisangiye umuco?</span></a></section><section><h3>Ubuhinga n&#x27;imigenderanire</h3><a class="lesson-link" href="/w3school/rn/html/landmarks/"><span class="ordinal">09</span><span>Ha urupapuro ikarita</span></a><a class="lesson-link" href="/w3school/rn/html/forms/"><span class="ordinal">10</span><span>Huza ikimenyetso n&#x27;umurima</span></a><a class="lesson-link" href="/w3school/rn/html/details/"><span class="ordinal">11</span><span>Guhishura ivyiyumviro vyihishije</span></a><a class="lesson-link" href="/w3school/rn/html/field-guide/"><span class="ordinal">12</span><span>Niwubake umurongozi wawe w&#x27;itongo</span></a></section><section><h3>Ibigabane vyerekanywe</h3><a class="lesson-link" href="/w3school/rn/html/markup/"><span class="ordinal">13</span><span>Dosiye, ibintu n&#x27;ibiranga</span></a><a class="lesson-link" href="/w3school/rn/html/reading/"><span class="ordinal">14</span><span>Text, quotations and characters</span></a><a class="lesson-link" href="/w3school/rn/html/type-and-color/"><span class="ordinal">15</span><span>Ubwoko bwo gusoma no kuvanga amabara</span></a><a class="lesson-link" href="/w3school/rn/html/paint/" aria-current="page"><span class="ordinal">16</span><span>Ibara na CSS</span></a><div class="topic-links" role="group" aria-label="Ingingo ziri muri iki kigabane"><a class="" href="#inline">Uburyo bwo mu murongo</a><a class="" href="#color">RGB, HEX na HSL</a><a class="" href="#alpha">Opacity and color channels</a><a class="" href="#sheets">Internal and external CSS</a><a class="" href="#classes">Amashure n&#x27;Indangamuntu</a><a class="" href="#link-state">Huza amabara n&#x27;intara</a></div><a class="lesson-link" href="/w3school/rn/html/paths/"><span class="ordinal">17</span><span>Amahuza, inzira n&#x27;amapaji ashizwemwo</span></a><a class="lesson-link" href="/w3school/rn/html/image-tools/"><span class="ordinal">18</span><span>Amashusho n&#x27;inkomoko zisubiza</span></a><a class="lesson-link" href="/w3school/rn/html/table-lab/"><span class="ordinal">19</span><span>Ubuhinga bw&#x27;umubiri bw&#x27;imeza</span></a><a class="lesson-link" href="/w3school/rn/html/page-layout/"><span class="ordinal">20</span><span>Ubuhinga n&#x27;imiterere yishura</span></a><a class="lesson-link" href="/w3school/rn/html/form-controls/"><span class="ordinal">21</span><span>Guhitamwo uburyo bwo kugenzura</span></a><a class="lesson-link" href="/w3school/rn/html/input-reference/"><span class="ordinal">22</span><span>Ubwoko bw&#x27;inyungu n&#x27;ibisobanuro vy&#x27;ivyo wohereje</span></a><a class="lesson-link" href="/w3school/rn/html/dialogs/"><span class="ordinal">23</span><span>Amabuto, ibiganiro n&#x27;ivyo kwibandako</span></a><a class="lesson-link" href="/w3school/rn/html/vector-media/"><span class="ordinal">24</span><span>Ibishushanyo, amasanamu n&#x27;ijwi</span></a><a class="lesson-link" href="/w3school/rn/html/inclusive/"><span class="ordinal">25</span><span>Ugushikira biciye mu gukorana</span></a><a class="lesson-link" href="/w3school/rn/html/browser-apis/"><span class="ordinal">26</span><span>Mucukumbuzi APIs mu mashusho</span></a><a class="lesson-link" href="/w3school/rn/html/publishing/"><span class="ordinal">27</span><span>Ibikorwa n&#x27;ukuvumbura</span></a></section><section><h3>Imigambi n&#x27;ibisobanuro</h3><a class="lesson-link" href="/w3school/rn/html/mini-projects/"><span class="ordinal">28</span><span>Imigambi umunani y&#x27;amashusho</span></a><a class="lesson-link" href="/w3school/rn/html/field-reference/"><span class="ordinal">29</span><span>Ibisobanuro vya HTML</span></a><a class="lesson-link" href="/w3school/rn/html/reference-map/"><span class="ordinal">30</span><span>Kuva ku kibazo gushika ku nsiguro</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>Ibara na CSS</h1></header><section class="topic-card" id="inline">
+  <h2>Uburyo bwo mu murongo</h2>
+  <p>Ikintu conyene gifise akaranga k&#x27;uburyo gihindura ibara.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Inkomoko ya HTML</h3><pre dir="ltr"><code>&lt;b&gt;Moon&lt;/b&gt; · &lt;b style=&quot;color:teal&quot;&gt;Moon&lt;/b&gt;</code></pre><div class="topic-editor" hidden data-edit="Guhindura HTML" data-run="Erekana igisubizo" data-retry="Gerageza kandi"><textarea aria-label="Guhindura HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Guhindura HTML</button><button type="button" data-reset-topic>Gusubiramwo</button></div></div>
+    <div class="topic-result"><h3>Imbonerahamwe y&#x27;umucukumbuzi</h3><iframe title="Uburyo bwo mu murongo · Imbonerahamwe y&#x27;umucukumbuzi" src="/w3school/assets/demos/html/paint/inline.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="color">
+  <h2>RGB, HEX na HSL</h2>
+  <p>Ivyandiko bitatu bidondora neza na neza iyo teal imwe. Mu RGB, imirongo ibiri ya nyuma iratanga umusanzu ungana.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Inkomoko ya HTML</h3><pre dir="ltr"><code>&lt;b style=&quot;background:rgb(0,128,128)&quot;&gt;RGB&lt;/b&gt;
+&lt;b style=&quot;background:#008080&quot;&gt;HEX&lt;/b&gt;
+&lt;b style=&quot;background:hsl(180 100% 25%)&quot;&gt;HSL&lt;/b&gt;</code></pre></div>
+    <div class="topic-result"><h3>Ikigereranyo</h3><iframe title="RGB, HEX na HSL · Ikigereranyo" src="/w3school/assets/demos/html/paint/color.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="alpha">
+  <h2>Opacity and color channels</h2>
+  <p>Gumana ibara ridahinduka. Kwongera alpha bituma bikeyi vy&#x27;inyuma vyerekana.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Inkomoko ya HTML</h3><pre dir="ltr"><code>&lt;div style=&quot;background:rgb(0 128 128 / .2)&quot;&gt;20%&lt;/div&gt;
+&lt;div style=&quot;background:rgb(0 128 128 / .5)&quot;&gt;50%&lt;/div&gt;
+&lt;div style=&quot;background:rgb(0 128 128 / 1)&quot;&gt;100%&lt;/div&gt;</code></pre><div class="topic-editor" hidden data-edit="Guhindura HTML" data-run="Erekana igisubizo" data-retry="Gerageza kandi"><textarea aria-label="Guhindura HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Guhindura HTML</button><button type="button" data-reset-topic>Gusubiramwo</button></div></div>
+    <div class="topic-result"><h3>Imbonerahamwe y&#x27;umucukumbuzi</h3><iframe title="Opacity and color channels · Imbonerahamwe y&#x27;umucukumbuzi" src="/w3school/assets/demos/html/paint/alpha.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="sheets">
+  <h2>Internal and external CSS</h2>
+  <p>Ikintu c&#x27;umuco kiba mu nyandiko imwe. Urupapuro rw&#x27;imiterere ruhuye rushobora gutuma amapaji menshi asa n&#x27;umwe.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Inkomoko ya HTML</h3><pre dir="ltr"><code>&lt;link rel=&quot;stylesheet&quot; href=&quot;atlas.css&quot;&gt;
+&lt;style&gt;p { color: teal }&lt;/style&gt;</code></pre></div>
+    <div class="topic-result"><h3>Ikigereranyo</h3><iframe title="Internal and external CSS · Ikigereranyo" src="/w3school/assets/demos/html/paint/sheets.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="classes">
+  <h2>Amashure n&#x27;Indangamuntu</h2>
+  <p>A class can group several elements. ID igaragaza ikintu kimwe muri paji.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Inkomoko ya HTML</h3><pre dir="ltr"><code>&lt;style&gt;.star{color:teal} #pole{border:2px solid}&lt;/style&gt;
+&lt;b class=&quot;star&quot;&gt;A&lt;/b&gt; &lt;b class=&quot;star&quot; id=&quot;pole&quot;&gt;B&lt;/b&gt;</code></pre><div class="topic-editor" hidden data-edit="Guhindura HTML" data-run="Erekana igisubizo" data-retry="Gerageza kandi"><textarea aria-label="Guhindura HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Guhindura HTML</button><button type="button" data-reset-topic>Gusubiramwo</button></div></div>
+    <div class="topic-result"><h3>Imbonerahamwe y&#x27;umucukumbuzi</h3><iframe title="Amashure n&#x27;Indangamuntu · Imbonerahamwe y&#x27;umucukumbuzi" src="/w3school/assets/demos/html/paint/classes.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="link-state">
+  <h2>Huza amabara n&#x27;intara</h2>
+  <p>Ushire urutoke hejuru y&#x27;ihuriro canke urishireko umutima ukoresheje Tab kugira ngo ubone ihinduka ry&#x27;igihugu.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Inkomoko ya HTML</h3><pre dir="ltr"><code>&lt;style&gt;a{color:teal} a:hover,a:focus{color:tomato}&lt;/style&gt;
+&lt;a href=&quot;#moon&quot;&gt;Moon ↓&lt;/a&gt;&lt;p id=&quot;moon&quot;&gt;☾&lt;/p&gt;</code></pre><div class="topic-editor" hidden data-edit="Guhindura HTML" data-run="Erekana igisubizo" data-retry="Gerageza kandi"><textarea aria-label="Guhindura HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Guhindura HTML</button><button type="button" data-reset-topic>Gusubiramwo</button></div></div>
+    <div class="topic-result"><h3>Imbonerahamwe y&#x27;umucukumbuzi</h3><iframe title="Huza amabara n&#x27;intara · Imbonerahamwe y&#x27;umucukumbuzi" src="/w3school/assets/demos/html/paint/link-state.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<nav class="paging"><a href="/w3school/rn/html/type-and-color/"><small>Icigwa c&#x27;imbere</small>Ubwoko bwo gusoma no kuvanga amabara</a><a href="/w3school/rn/html/paths/"><small>Icigwa gikurikira</small>Amahuza, inzira n&#x27;amapaji ashizwemwo</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

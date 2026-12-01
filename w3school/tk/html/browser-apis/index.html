@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="tk" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>Suratlardaky brauzer API-leri · Suratlardaky HTML · WikiFig</title>
+<meta name="description" content="Düwmä basyň. Işleýji bir çykyş düwünini üýtgedýär; sahypanyň galan bölegi ýerinde galýar.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/tk/html/browser-apis/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/atlas.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/tk/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/tk/html/">HTML</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/tk/html/browser-apis/">Suratlardaky brauzer API-leri</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="Okuw meýilnamasy"><i class="sidebar-icon" aria-hidden="true"></i><span>Okuw meýilnamasy</span></summary><nav aria-label="Okuw meýilnamasy"><a class="lesson-link" href="/w3school/tk/html/"><span>Kursyň umumy syny</span></a><section><h3>Gurluşy we teksti</h3><a class="lesson-link" href="/w3school/tk/html/first-page/"><span class="ordinal">01</span><span>Sahypa nireden başlaýar?</span></a><a class="lesson-link" href="/w3school/tk/html/dom-tree/"><span class="ordinal">02</span><span>Bellikler nädip agaja öwrülýär?</span></a><a class="lesson-link" href="/w3school/tk/html/text/"><span class="ordinal">03</span><span>Sözlere iýerarhiýa beriň</span></a><a class="lesson-link" href="/w3school/tk/html/lists/"><span class="ordinal">04</span><span>Sargyt haçan möhüm?</span></a></section><section><h3>Salgylar we maglumatlar</h3><a class="lesson-link" href="/w3school/tk/html/links/"><span class="ordinal">05</span><span>Baglanyşyk maksadyny nädip tapýar?</span></a><a class="lesson-link" href="/w3school/tk/html/images/"><span class="ordinal">06</span><span>Surat ýok bolsa näme bolýar?</span></a><a class="lesson-link" href="/w3school/tk/html/tables/"><span class="ordinal">07</span><span>Tablisa hatar we sütün boýunça okaň</span></a><a class="lesson-link" href="/w3school/tk/html/styles/"><span class="ordinal">08</span><span>Haýsy elementler stili paýlaşýarlar?</span></a></section><section><h3>Salgy we özara täsir</h3><a class="lesson-link" href="/w3school/tk/html/landmarks/"><span class="ordinal">09</span><span>Sahypa karta beriň</span></a><a class="lesson-link" href="/w3school/tk/html/forms/"><span class="ordinal">10</span><span>Bir belligi meýdana birikdiriň</span></a><a class="lesson-link" href="/w3school/tk/html/details/"><span class="ordinal">11</span><span>Gizlin syn et</span></a><a class="lesson-link" href="/w3school/tk/html/field-guide/"><span class="ordinal">12</span><span>Öz meýdan gollanmaňyzy dörediň</span></a></section><section><h3>Suratly baplar</h3><a class="lesson-link" href="/w3school/tk/html/markup/"><span class="ordinal">13</span><span>Faýllar, elementler we häsiýetler</span></a><a class="lesson-link" href="/w3school/tk/html/reading/"><span class="ordinal">14</span><span>Tekst, sitatalar we nyşanlar</span></a><a class="lesson-link" href="/w3school/tk/html/type-and-color/"><span class="ordinal">15</span><span>Okamak görnüşi we reňkleri garyşdyrmak</span></a><a class="lesson-link" href="/w3school/tk/html/paint/"><span class="ordinal">16</span><span>Reňk we CSS</span></a><a class="lesson-link" href="/w3school/tk/html/paths/"><span class="ordinal">17</span><span>Salgylar, ýollar we oturdylan sahypalar</span></a><a class="lesson-link" href="/w3school/tk/html/image-tools/"><span class="ordinal">18</span><span>Suratlar we täsirli çeşmeler</span></a><a class="lesson-link" href="/w3school/tk/html/table-lab/"><span class="ordinal">19</span><span>Stol anatomiýasy</span></a><a class="lesson-link" href="/w3school/tk/html/page-layout/"><span class="ordinal">20</span><span>Salgy we täsirli dizaýn</span></a><a class="lesson-link" href="/w3school/tk/html/form-controls/"><span class="ordinal">21</span><span>Forma gözegçiligini saýlamak</span></a><a class="lesson-link" href="/w3school/tk/html/input-reference/"><span class="ordinal">22</span><span>Giriş görnüşleri we tabşyrmagyň jikme-jiklikleri</span></a><a class="lesson-link" href="/w3school/tk/html/dialogs/"><span class="ordinal">23</span><span>Düwmeler, gepleşikler we fokus</span></a><a class="lesson-link" href="/w3school/tk/html/vector-media/"><span class="ordinal">24</span><span>Grafika, wideo we ses</span></a><a class="lesson-link" href="/w3school/tk/html/inclusive/"><span class="ordinal">25</span><span>Özara täsir etmek arkaly elýeterlilik</span></a><a class="lesson-link" href="/w3school/tk/html/browser-apis/" aria-current="page"><span class="ordinal">26</span><span>Suratlardaky brauzer API-leri</span></a><div class="topic-links" role="group" aria-label="Bu bapdaky mowzuklar"><a class="" href="#javascript">Bellik, waka, täzelenme</a><a class="" href="#geolocation">Geolokasiýa we rugsat</a><a class="" href="#drag">Süýräň we taşlaň</a><a class="" href="#popover">Açylýan ýeriň açylmagy we işden çykarylmagy</a><a class="" href="#storage">Localerli we sessiýa ammary</a><a class="" href="#worker">Esasy sapakdan işlemek</a><a class="" href="#events">Serwer tarapyndan iberilen wakalar</a></div><a class="lesson-link" href="/w3school/tk/html/publishing/"><span class="ordinal">27</span><span>Öndürijilik we açyş</span></a></section><section><h3>Taslamalar we salgylanma</h3><a class="lesson-link" href="/w3school/tk/html/mini-projects/"><span class="ordinal">28</span><span>Sekiz wizual taslama</span></a><a class="lesson-link" href="/w3school/tk/html/field-reference/"><span class="ordinal">29</span><span>Wizual HTML salgylanmasy</span></a><a class="lesson-link" href="/w3school/tk/html/reference-map/"><span class="ordinal">30</span><span>Soragdan salgylanma</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>Suratlardaky brauzer API-leri</h1></header><section class="topic-card" id="javascript">
+  <h2>Bellik, waka, täzelenme</h2>
+  <p>Düwmä basyň. Işleýji bir çykyş düwünini üýtgedýär; sahypanyň galan bölegi ýerinde galýar.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML çeşmesi</h3><pre dir="ltr"><code>&lt;button id=&quot;add&quot;&gt;+1&lt;/button&gt; &lt;output id=&quot;n&quot;&gt;0&lt;/output&gt;
+&lt;script&gt;add.onclick = () =&gt; { n.value = Number(n.value) + 1 };&lt;/script&gt;</code></pre><div class="topic-editor" hidden data-edit="HTML redaktirläň" data-run="Netijäni görkez" data-retry="Gaýtadan synanyşyň"><textarea aria-label="HTML redaktirläň" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTML redaktirläň</button><button type="button" data-reset-topic>Täzeden düzmek</button></div></div>
+    <div class="topic-result"><h3>Brauzer deslapky syn</h3><iframe title="Bellik, waka, täzelenme · Brauzer deslapky syn" src="/w3school/assets/demos/html/browser-apis/javascript.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="geolocation">
+  <h2>Geolokasiýa we rugsat</h2>
+  <p>Brauzer koordinatlary yzyna gaýtarmazdan ozal rugsat soraýar. Bu nusga koordinatlary üstünlik jogabyny görkezýär.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>JavaScript</h3><pre dir="ltr"><code>navigator.geolocation.getCurrentPosition(
+  p =&gt; draw(p.coords.latitude, p.coords.longitude),
+  e =&gt; showError(e.code)
+);</code></pre></div>
+    <div class="topic-result"><h3>Diagramma</h3><iframe title="Geolokasiýa we rugsat · Diagramma" src="/w3school/assets/demos/html/browser-apis/geolocation.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="drag">
+  <h2>Süýräň we taşlaň</h2>
+  <p>Staryldyzy nyşana süýräň ýa-da basyp saýlaň. Açylan maksat, damjany kabul edip biler ýaly, sürüjini ýatyrýar.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML çeşmesi</h3><pre dir="ltr"><code>&lt;button draggable=&quot;true&quot; id=&quot;star&quot;&gt;★&lt;/button&gt;
+&lt;button id=&quot;zone&quot;&gt;▢&lt;/button&gt;
+&lt;script&gt;
+star.ondragstart = e =&gt; e.dataTransfer.setData(&quot;text/plain&quot;,&quot;★&quot;);
+zone.ondragover = e =&gt; e.preventDefault();
+zone.ondrop = e =&gt; { e.preventDefault(); zone.textContent=e.dataTransfer.getData(&quot;text/plain&quot;); };
+star.onclick = () =&gt; zone.focus(); zone.onclick = () =&gt; zone.textContent=&quot;★&quot;;
+&lt;/script&gt;</code></pre><div class="topic-editor" hidden data-edit="HTML redaktirläň" data-run="Netijäni görkez" data-retry="Gaýtadan synanyşyň"><textarea aria-label="HTML redaktirläň" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTML redaktirläň</button><button type="button" data-reset-topic>Täzeden düzmek</button></div></div>
+    <div class="topic-result"><h3>Brauzer deslapky syn</h3><iframe title="Süýräň we taşlaň · Brauzer deslapky syn" src="/w3school/assets/demos/html/browser-apis/drag.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="popover">
+  <h2>Açylýan ýeriň açylmagy we işden çykarylmagy</h2>
+  <p>Belligi açyň, soňra Escape basyň ýa-da daşyna basyň. Aörite hadysa işleýjisiz bir popover işden çykarylyp bilner.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML çeşmesi</h3><pre dir="ltr"><code>&lt;button popovertarget=&quot;note&quot;&gt;☾ ?&lt;/button&gt;
+&lt;div popover id=&quot;note&quot;&gt;☾　21:00 UTC&lt;/div&gt;</code></pre><div class="topic-editor" hidden data-edit="HTML redaktirläň" data-run="Netijäni görkez" data-retry="Gaýtadan synanyşyň"><textarea aria-label="HTML redaktirläň" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTML redaktirläň</button><button type="button" data-reset-topic>Täzeden düzmek</button></div></div>
+    <div class="topic-result"><h3>Brauzer deslapky syn</h3><iframe title="Açylýan ýeriň açylmagy we işden çykarylmagy · Brauzer deslapky syn" src="/w3school/assets/demos/html/browser-apis/popover.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="storage">
+  <h2>Localerli we sessiýa ammary</h2>
+  <p>Iki setir hem açar bilen saklanýar. Storageerli ammar goýmadan has ýokary bolup biler; sessiýa ammary şol tab sessiýasyna degişlidir. Gutularda saklanan açary we yzyna gaýtarylan gymmaty görkezilýär.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>JavaScript</h3><pre dir="ltr"><code>localStorage.setItem(&quot;sky&quot;,&quot;Moon&quot;);
+localStorage.getItem(&quot;sky&quot;); // &quot;Moon&quot;
+sessionStorage.setItem(&quot;step&quot;,&quot;2&quot;);</code></pre></div>
+    <div class="topic-result"><h3>Diagramma</h3><iframe title="Localerli we sessiýa ammary · Diagramma" src="/w3school/assets/demos/html/browser-apis/storage.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="worker">
+  <h2>Esasy sapakdan işlemek</h2>
+  <p>Işgäre nomer iberiň we netijäni habar hökmünde alyň. Işçi resminamany gönüden-göni täzeläp bilmeýär.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>JavaScript</h3><pre dir="ltr"><code>// main.js
+const w = new Worker(&quot;double.js&quot;);
+w.onmessage = e =&gt; display(e.data);
+w.postMessage(21);
+// double.js
+onmessage = e =&gt; postMessage(e.data * 2);</code></pre></div>
+    <div class="topic-result"><h3>Diagramma</h3><iframe title="Esasy sapakdan işlemek · Diagramma" src="/w3school/assets/demos/html/browser-apis/worker.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="events">
+  <h2>Serwer tarapyndan iberilen wakalar</h2>
+  <p>Dowamly bir baglanyşyk serwerden brauzere birnäçe hadysany alyp barýar. Akymyň ýerli suratlaryndan geçmek üçin oky basyň.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>JavaScript</h3><pre dir="ltr"><code>const stream = new EventSource(&quot;/sky-stream&quot;);
+stream.onmessage = e =&gt; display(e.data);
+// server: text/event-stream
+// data: 21:01 followed by a blank line</code></pre></div>
+    <div class="topic-result"><h3>Diagramma</h3><iframe title="Serwer tarapyndan iberilen wakalar · Diagramma" src="/w3school/assets/demos/html/browser-apis/events.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<nav class="paging"><a href="/w3school/tk/html/inclusive/"><small>Öňki sapak</small>Özara täsir etmek arkaly elýeterlilik</a><a href="/w3school/tk/html/publishing/"><small>Indiki sapak</small>Öndürijilik we açyş</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="gl" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>Ficheiros, elementos e atributos · HTML en imaxes · WikiFig</title>
+<meta name="description" content="Garda texto simple como index.html. Ao abrir o ficheiro aparece o seu marcado.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/gl/html/markup/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/atlas.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/gl/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/gl/html/">HTML</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/gl/html/markup/">Ficheiros, elementos e atributos</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="Esquema do curso"><i class="sidebar-icon" aria-hidden="true"></i><span>Esquema do curso</span></summary><nav aria-label="Esquema do curso"><a class="lesson-link" href="/w3school/gl/html/"><span>Visión xeral do curso</span></a><section><h3>Estrutura e texto</h3><a class="lesson-link" href="/w3school/gl/html/first-page/"><span class="ordinal">01</span><span>Onde comeza unha páxina?</span></a><a class="lesson-link" href="/w3school/gl/html/dom-tree/"><span class="ordinal">02</span><span>Como se converten as etiquetas nunha árbore?</span></a><a class="lesson-link" href="/w3school/gl/html/text/"><span class="ordinal">03</span><span>Dálle unha xerarquía ás palabras</span></a><a class="lesson-link" href="/w3school/gl/html/lists/"><span class="ordinal">04</span><span>Cando importa a orde?</span></a></section><section><h3>Ligazóns e datos</h3><a class="lesson-link" href="/w3school/gl/html/links/"><span class="ordinal">05</span><span>Como atopa unha ligazón o seu obxectivo?</span></a><a class="lesson-link" href="/w3school/gl/html/images/"><span class="ordinal">06</span><span>Que pasa se falta unha imaxe?</span></a><a class="lesson-link" href="/w3school/gl/html/tables/"><span class="ordinal">07</span><span>Ler unha táboa por fila e columna</span></a><a class="lesson-link" href="/w3school/gl/html/styles/"><span class="ordinal">08</span><span>Que elementos comparten un estilo?</span></a></section><section><h3>Maquetación e interacción</h3><a class="lesson-link" href="/w3school/gl/html/landmarks/"><span class="ordinal">09</span><span>Dálle un mapa á páxina</span></a><a class="lesson-link" href="/w3school/gl/html/forms/"><span class="ordinal">10</span><span>Conecta unha etiqueta a un campo</span></a><a class="lesson-link" href="/w3school/gl/html/details/"><span class="ordinal">11</span><span>Revela unha observación oculta</span></a><a class="lesson-link" href="/w3school/gl/html/field-guide/"><span class="ordinal">12</span><span>Crea a túa propia guía de campo</span></a></section><section><h3>Capítulos ilustrados</h3><a class="lesson-link" href="/w3school/gl/html/markup/" aria-current="page"><span class="ordinal">13</span><span>Ficheiros, elementos e atributos</span></a><div class="topic-links" role="group" aria-label="Temas deste capítulo"><a class="" href="#editor">Do editor ao navegador</a><a class="" href="#document">O esqueleto do documento</a><a class="" href="#element">Etiqueta de apertura, contido, etiqueta de peche</a><a class="" href="#attributes">Nomes e valores</a><a class="" href="#comments">Comentarios e texto visible</a><a class="" href="#style-guide">Marcado lexible</a></div><a class="lesson-link" href="/w3school/gl/html/reading/"><span class="ordinal">14</span><span>Texto, citas e personaxes</span></a><a class="lesson-link" href="/w3school/gl/html/type-and-color/"><span class="ordinal">15</span><span>Tipo de lectura e mestura de cores</span></a><a class="lesson-link" href="/w3school/gl/html/paint/"><span class="ordinal">16</span><span>Cor e CSS</span></a><a class="lesson-link" href="/w3school/gl/html/paths/"><span class="ordinal">17</span><span>Ligazóns, camiños e páxinas incrustadas</span></a><a class="lesson-link" href="/w3school/gl/html/image-tools/"><span class="ordinal">18</span><span>Imaxes e fontes sensibles</span></a><a class="lesson-link" href="/w3school/gl/html/table-lab/"><span class="ordinal">19</span><span>Anatomía dunha táboa</span></a><a class="lesson-link" href="/w3school/gl/html/page-layout/"><span class="ordinal">20</span><span>Maquetación e deseño responsive</span></a><a class="lesson-link" href="/w3school/gl/html/form-controls/"><span class="ordinal">21</span><span>Elixir un control de formulario</span></a><a class="lesson-link" href="/w3school/gl/html/input-reference/"><span class="ordinal">22</span><span>Tipos de entrada e detalles de envío</span></a><a class="lesson-link" href="/w3school/gl/html/dialogs/"><span class="ordinal">23</span><span>Botóns, diálogos e foco</span></a><a class="lesson-link" href="/w3school/gl/html/vector-media/"><span class="ordinal">24</span><span>Gráficos, vídeo e son</span></a><a class="lesson-link" href="/w3school/gl/html/inclusive/"><span class="ordinal">25</span><span>Accesibilidade por interacción</span></a><a class="lesson-link" href="/w3school/gl/html/browser-apis/"><span class="ordinal">26</span><span>API do navegador en imaxes</span></a><a class="lesson-link" href="/w3school/gl/html/publishing/"><span class="ordinal">27</span><span>Actuación e descubrimento</span></a></section><section><h3>Proxectos e referencia</h3><a class="lesson-link" href="/w3school/gl/html/mini-projects/"><span class="ordinal">28</span><span>Oito proxectos visuais</span></a><a class="lesson-link" href="/w3school/gl/html/field-reference/"><span class="ordinal">29</span><span>Referencia HTML visual</span></a><a class="lesson-link" href="/w3school/gl/html/reference-map/"><span class="ordinal">30</span><span>Da pregunta á referencia</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>Ficheiros, elementos e atributos</h1></header><section class="topic-card" id="editor">
+  <h2>Do editor ao navegador</h2>
+  <p>Garda texto simple como index.html. Ao abrir o ficheiro aparece o seu marcado.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Fonte HTML</h3><pre dir="ltr"><code>&lt;h1&gt;Atlas&lt;/h1&gt;</code></pre></div>
+    <div class="topic-result"><h3>Diagrama</h3><iframe title="Do editor ao navegador · Diagrama" src="/w3school/assets/demos/html/markup/editor.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="document">
+  <h2>O esqueleto do documento</h2>
+  <p>O doctype selecciona o modo estándar. A cabeza describe o documento e o corpo ten contido visible.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Fonte HTML</h3><pre dir="ltr"><code>&lt;!doctype html&gt;
+&lt;html lang=&quot;en&quot;&gt;
+&lt;head&gt;&lt;title&gt;Atlas&lt;/title&gt;&lt;/head&gt;
+&lt;body&gt;&lt;h1&gt;Orbit&lt;/h1&gt;&lt;/body&gt;
+&lt;/html&gt;</code></pre></div>
+    <div class="topic-result"><h3>Diagrama</h3><iframe title="O esqueleto do documento · Diagrama" src="/w3school/assets/demos/html/markup/document.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="element">
+  <h2>Etiqueta de apertura, contido, etiqueta de peche</h2>
+  <p>As etiquetas de apertura e peche inclúen un elemento. Un salto de liña é un elemento baleiro e non ten etiqueta de peche.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Fonte HTML</h3><pre dir="ltr"><code>&lt;p&gt;East&lt;br&gt;West&lt;/p&gt;</code></pre><div class="topic-editor" hidden data-edit="Editar HTML" data-run="Mostrar resultado" data-retry="Téntao de novo"><textarea aria-label="Editar HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Editar HTML</button><button type="button" data-reset-topic>Restablecer</button></div></div>
+    <div class="topic-result"><h3>Vista previa do navegador</h3><iframe title="Etiqueta de apertura, contido, etiqueta de peche · Vista previa do navegador" src="/w3school/assets/demos/html/markup/element.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="attributes">
+  <h2>Nomes e valores</h2>
+  <p>Cambiando o valor de max cambia a escala. Ambas as barras teñen o mesmo valor.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Fonte HTML</h3><pre dir="ltr"><code>3 / 4 &lt;progress value=&quot;3&quot; max=&quot;4&quot;&gt;&lt;/progress&gt;&lt;br&gt;
+3 / 8 &lt;progress value=&quot;3&quot; max=&quot;8&quot;&gt;&lt;/progress&gt;</code></pre><div class="topic-editor" hidden data-edit="Editar HTML" data-run="Mostrar resultado" data-retry="Téntao de novo"><textarea aria-label="Editar HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Editar HTML</button><button type="button" data-reset-topic>Restablecer</button></div></div>
+    <div class="topic-result"><h3>Vista previa do navegador</h3><iframe title="Nomes e valores · Vista previa do navegador" src="/w3school/assets/demos/html/markup/attributes.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="comments">
+  <h2>Comentarios e texto visible</h2>
+  <p>O navegador mantén un comentario no documento pero só pinta as dúas palabras visibles.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Fonte HTML</h3><pre dir="ltr"><code>&lt;p&gt;North &lt;!-- working note --&gt; Star&lt;/p&gt;</code></pre><div class="topic-editor" hidden data-edit="Editar HTML" data-run="Mostrar resultado" data-retry="Téntao de novo"><textarea aria-label="Editar HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Editar HTML</button><button type="button" data-reset-topic>Restablecer</button></div></div>
+    <div class="topic-result"><h3>Vista previa do navegador</h3><iframe title="Comentarios e texto visible · Vista previa do navegador" src="/w3school/assets/demos/html/markup/comments.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="style-guide">
+  <h2>Marcado lexible</h2>
+  <p>Coloca sangría de cada fillo dentro do seu pai e cita os valores dos atributos. A sangría fai que os dous niveis sexan fáciles de atopar.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Fonte HTML</h3><pre dir="ltr"><code>&lt;article lang=&quot;en&quot;&gt;
+  &lt;h2&gt;Moon&lt;/h2&gt;
+  &lt;p&gt;Orbit 01&lt;/p&gt;
+&lt;/article&gt;</code></pre><div class="topic-editor" hidden data-edit="Editar HTML" data-run="Mostrar resultado" data-retry="Téntao de novo"><textarea aria-label="Editar HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Editar HTML</button><button type="button" data-reset-topic>Restablecer</button></div></div>
+    <div class="topic-result"><h3>Vista previa do navegador</h3><iframe title="Marcado lexible · Vista previa do navegador" src="/w3school/assets/demos/html/markup/style-guide.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<nav class="paging"><a href="/w3school/gl/html/field-guide/"><small>Lección anterior</small>Crea a túa propia guía de campo</a><a href="/w3school/gl/html/reading/"><small>Próxima lección</small>Texto, citas e personaxes</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

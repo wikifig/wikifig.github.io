@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="it" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>Layout e design reattivo · HTML nelle immagini · WikiFig</title>
+<meta name="description" content="Per impostazione predefinita, le divisioni iniziano su nuove righe. Le campate condividono una linea con i loro vicini.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/it/html/page-layout/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/atlas.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/it/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/it/html/">HTML</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/it/html/page-layout/">Layout e design reattivo</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="Schema del corso"><i class="sidebar-icon" aria-hidden="true"></i><span>Schema del corso</span></summary><nav aria-label="Schema del corso"><a class="lesson-link" href="/w3school/it/html/"><span>Panoramica del corso</span></a><section><h3>Struttura e testo</h3><a class="lesson-link" href="/w3school/it/html/first-page/"><span class="ordinal">01</span><span>Dove inizia una pagina?</span></a><a class="lesson-link" href="/w3school/it/html/dom-tree/"><span class="ordinal">02</span><span>Come fanno i tag a diventare un albero?</span></a><a class="lesson-link" href="/w3school/it/html/text/"><span class="ordinal">03</span><span>Dai alle parole una gerarchia</span></a><a class="lesson-link" href="/w3school/it/html/lists/"><span class="ordinal">04</span><span>Quando conta l&#x27;ordine?</span></a></section><section><h3>Collegamenti e dati</h3><a class="lesson-link" href="/w3school/it/html/links/"><span class="ordinal">05</span><span>Come fa un collegamento a trovare il suo target?</span></a><a class="lesson-link" href="/w3school/it/html/images/"><span class="ordinal">06</span><span>Cosa succede se manca un&#x27;immagine?</span></a><a class="lesson-link" href="/w3school/it/html/tables/"><span class="ordinal">07</span><span>Leggere una tabella per riga e colonna</span></a><a class="lesson-link" href="/w3school/it/html/styles/"><span class="ordinal">08</span><span>Quali elementi condividono uno stile?</span></a></section><section><h3>Layout e interazione</h3><a class="lesson-link" href="/w3school/it/html/landmarks/"><span class="ordinal">09</span><span>Dai alla pagina una mappa</span></a><a class="lesson-link" href="/w3school/it/html/forms/"><span class="ordinal">10</span><span>Collega un&#x27;etichetta a un campo</span></a><a class="lesson-link" href="/w3school/it/html/details/"><span class="ordinal">11</span><span>Rivela un&#x27;osservazione nascosta</span></a><a class="lesson-link" href="/w3school/it/html/field-guide/"><span class="ordinal">12</span><span>Costruisci la tua guida sul campo</span></a></section><section><h3>Capitoli illustrati</h3><a class="lesson-link" href="/w3school/it/html/markup/"><span class="ordinal">13</span><span>File, elementi e attributi</span></a><a class="lesson-link" href="/w3school/it/html/reading/"><span class="ordinal">14</span><span>Testo, citazioni e caratteri</span></a><a class="lesson-link" href="/w3school/it/html/type-and-color/"><span class="ordinal">15</span><span>Tipo di lettura e miscelazione dei colori</span></a><a class="lesson-link" href="/w3school/it/html/paint/"><span class="ordinal">16</span><span>Colore e CSS</span></a><a class="lesson-link" href="/w3school/it/html/paths/"><span class="ordinal">17</span><span>Collegamenti, percorsi e pagine incorporate</span></a><a class="lesson-link" href="/w3school/it/html/image-tools/"><span class="ordinal">18</span><span>Immagini e fonti responsive</span></a><a class="lesson-link" href="/w3school/it/html/table-lab/"><span class="ordinal">19</span><span>Anatomia di un tavolo</span></a><a class="lesson-link" href="/w3school/it/html/page-layout/" aria-current="page"><span class="ordinal">20</span><span>Layout e design reattivo</span></a><div class="topic-links" role="group" aria-label="Argomenti in questo capitolo"><a class="" href="#block">Blocca e in linea</a><a class="" href="#float">Galleggiare attorno a un&#x27;immagine</a><a class="" href="#flex">Un asse con flexbox</a><a class="" href="#grid">Due assi con griglia</a><a class="" href="#responsive">Un layout, due dimensioni dello schermo</a><a class="" href="#regions">Regioni della pagina semantica</a></div><a class="lesson-link" href="/w3school/it/html/form-controls/"><span class="ordinal">21</span><span>Scelta di un controllo del modulo</span></a><a class="lesson-link" href="/w3school/it/html/input-reference/"><span class="ordinal">22</span><span>Tipi di input e dettagli di invio</span></a><a class="lesson-link" href="/w3school/it/html/dialogs/"><span class="ordinal">23</span><span>Pulsanti, finestre di dialogo e focus</span></a><a class="lesson-link" href="/w3school/it/html/vector-media/"><span class="ordinal">24</span><span>Grafica, video e suono</span></a><a class="lesson-link" href="/w3school/it/html/inclusive/"><span class="ordinal">25</span><span>Accessibilità tramite interazione</span></a><a class="lesson-link" href="/w3school/it/html/browser-apis/"><span class="ordinal">26</span><span>API del browser nelle immagini</span></a><a class="lesson-link" href="/w3school/it/html/publishing/"><span class="ordinal">27</span><span>Performance e scoperta</span></a></section><section><h3>Progetti e riferimenti</h3><a class="lesson-link" href="/w3school/it/html/mini-projects/"><span class="ordinal">28</span><span>Otto progetti visivi</span></a><a class="lesson-link" href="/w3school/it/html/field-reference/"><span class="ordinal">29</span><span>Riferimento HTML visivo</span></a><a class="lesson-link" href="/w3school/it/html/reference-map/"><span class="ordinal">30</span><span>Dalla domanda al riferimento</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>Layout e design reattivo</h1></header><section class="topic-card" id="block">
+  <h2>Blocca e in linea</h2>
+  <p>Per impostazione predefinita, le divisioni iniziano su nuove righe. Le campate condividono una linea con i loro vicini.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Sorgente HTML</h3><pre dir="ltr"><code>&lt;div style=&quot;background:#c5e4d3&quot;&gt;A&lt;/div&gt;
+&lt;div style=&quot;background:#f4deb3&quot;&gt;B&lt;/div&gt;
+&lt;span style=&quot;background:#c5e4d3&quot;&gt;A&lt;/span&gt; &lt;span style=&quot;background:#f4deb3&quot;&gt;B&lt;/span&gt;</code></pre><div class="topic-editor" hidden data-edit="Modifica HTML" data-run="Mostra risultato" data-retry="Riprova"><textarea aria-label="Modifica HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Modifica HTML</button><button type="button" data-reset-topic>Ripristina</button></div></div>
+    <div class="topic-result"><h3>Anteprima del browser</h3><iframe title="Blocca e in linea · Anteprima del browser" src="/w3school/assets/demos/html/page-layout/block.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="float">
+  <h2>Galleggiare attorno a un&#x27;immagine</h2>
+  <p>Float sposta la casella su un bordo; le seguenti righe di testo lo avvolgono.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Sorgente HTML</h3><pre dir="ltr"><code>&lt;b style=&quot;float:left;font-size:2rem;margin-right:.5rem&quot;&gt;☾&lt;/b&gt;
+&lt;p&gt;Moonrise · 20:12 · East · 4° · Horizon · 21:04 · 12°&lt;/p&gt;</code></pre><div class="topic-editor" hidden data-edit="Modifica HTML" data-run="Mostra risultato" data-retry="Riprova"><textarea aria-label="Modifica HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Modifica HTML</button><button type="button" data-reset-topic>Ripristina</button></div></div>
+    <div class="topic-result"><h3>Anteprima del browser</h3><iframe title="Galleggiare attorno a un&#x27;immagine · Anteprima del browser" src="/w3school/assets/demos/html/page-layout/float.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="flex">
+  <h2>Un asse con flexbox</h2>
+  <p>Flex distribuisce lo spazio libero lungo la fila. L&#x27;elemento centrale cresce per colmare il divario.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Sorgente HTML</h3><pre dir="ltr"><code>&lt;div style=&quot;display:flex;gap:4px&quot;&gt;
+&lt;b&gt;A&lt;/b&gt;&lt;b style=&quot;flex:1;background:#b9dfcd&quot;&gt;B&lt;/b&gt;&lt;b&gt;C&lt;/b&gt;
+&lt;/div&gt;</code></pre><div class="topic-editor" hidden data-edit="Modifica HTML" data-run="Mostra risultato" data-retry="Riprova"><textarea aria-label="Modifica HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Modifica HTML</button><button type="button" data-reset-topic>Ripristina</button></div></div>
+    <div class="topic-result"><h3>Anteprima del browser</h3><iframe title="Un asse con flexbox · Anteprima del browser" src="/w3school/assets/demos/html/page-layout/flex.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="grid">
+  <h2>Due assi con griglia</h2>
+  <p>La griglia ripete le stesse tracce di colonna su ogni riga. La seconda colonna ottiene il doppio della quota di spazio disponibile.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Sorgente HTML</h3><pre dir="ltr"><code>&lt;div style=&quot;display:grid;grid-template-columns:1fr 2fr;gap:3px;background:#cadbd2&quot;&gt;
+&lt;b&gt;A&lt;/b&gt;&lt;b&gt;B&lt;/b&gt;&lt;b&gt;C&lt;/b&gt;&lt;b&gt;D&lt;/b&gt;&lt;/div&gt;</code></pre><div class="topic-editor" hidden data-edit="Modifica HTML" data-run="Mostra risultato" data-retry="Riprova"><textarea aria-label="Modifica HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Modifica HTML</button><button type="button" data-reset-topic>Ripristina</button></div></div>
+    <div class="topic-result"><h3>Anteprima del browser</h3><iframe title="Due assi con griglia · Anteprima del browser" src="/w3school/assets/demos/html/page-layout/grid.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="responsive">
+  <h2>Un layout, due dimensioni dello schermo</h2>
+  <p>Una query multimediale modifica il conteggio delle colonne quando c&#x27;è spazio sufficiente. Confronta i contorni stretti e larghi.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Sorgente HTML</h3><pre dir="ltr"><code>&lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot;&gt;
+&lt;style&gt;.sky{display:grid}@media(min-width:600px){.sky{grid-template-columns:1fr 1fr}}&lt;/style&gt;</code></pre></div>
+    <div class="topic-result"><h3>Diagramma</h3><iframe title="Un layout, due dimensioni dello schermo · Diagramma" src="/w3school/assets/demos/html/page-layout/responsive.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="regions">
+  <h2>Regioni della pagina semantica</h2>
+  <p>L&#x27;intestazione introduce la pagina, il nav contiene la navigazione, il main contiene il contenuto principale e il footer chiude la pagina.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Sorgente HTML</h3><pre dir="ltr"><code>&lt;header&gt;Atlas&lt;/header&gt;&lt;nav&gt;Moon · Mars&lt;/nav&gt;
+&lt;main&gt;&lt;article&gt;☾ Moon&lt;/article&gt;&lt;/main&gt;&lt;footer&gt;© Atlas&lt;/footer&gt;</code></pre><div class="topic-editor" hidden data-edit="Modifica HTML" data-run="Mostra risultato" data-retry="Riprova"><textarea aria-label="Modifica HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Modifica HTML</button><button type="button" data-reset-topic>Ripristina</button></div></div>
+    <div class="topic-result"><h3>Anteprima del browser</h3><iframe title="Regioni della pagina semantica · Anteprima del browser" src="/w3school/assets/demos/html/page-layout/regions.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<nav class="paging"><a href="/w3school/it/html/table-lab/"><small>Lezione precedente</small>Anatomia di un tavolo</a><a href="/w3school/it/html/form-controls/"><small>Prossima lezione</small>Scelta di un controllo del modulo</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

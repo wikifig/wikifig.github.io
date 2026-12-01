@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="lb" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>Wiel vun enger Form Kontroll · HTML a Biller · WikiFig</title>
+<meta name="description" content="Radio Knäppercher mam selwechten Numm deelen eng Wiel. Checkboxen kënnen souwuel ausgewielt ginn.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/lb/html/form-controls/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/atlas.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/lb/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/lb/html/">HTML</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/lb/html/form-controls/">Wiel vun enger Form Kontroll</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="Course Iwwerleeung"><i class="sidebar-icon" aria-hidden="true"></i><span>Course Iwwerleeung</span></summary><nav aria-label="Course Iwwerleeung"><a class="lesson-link" href="/w3school/lb/html/"><span>Course Iwwersiicht</span></a><section><h3>Struktur an Text</h3><a class="lesson-link" href="/w3school/lb/html/first-page/"><span class="ordinal">01</span><span>Wou fänkt eng Säit un?</span></a><a class="lesson-link" href="/w3school/lb/html/dom-tree/"><span class="ordinal">02</span><span>Wéi ginn Tags e Bam?</span></a><a class="lesson-link" href="/w3school/lb/html/text/"><span class="ordinal">03</span><span>Gitt Wierder eng Hierarchie</span></a><a class="lesson-link" href="/w3school/lb/html/lists/"><span class="ordinal">04</span><span>Wéini ass d&#x27;Uerdnung wichteg?</span></a></section><section><h3>Linken an Daten</h3><a class="lesson-link" href="/w3school/lb/html/links/"><span class="ordinal">05</span><span>Wéi fënnt e Link säin Zil?</span></a><a class="lesson-link" href="/w3school/lb/html/images/"><span class="ordinal">06</span><span>Wat geschitt wann e Bild fehlt?</span></a><a class="lesson-link" href="/w3school/lb/html/tables/"><span class="ordinal">07</span><span>Liest eng Tabell no Zeil a Kolonn</span></a><a class="lesson-link" href="/w3school/lb/html/styles/"><span class="ordinal">08</span><span>Wéi eng Elementer deelen e Stil?</span></a></section><section><h3>Layout an Interaktioun</h3><a class="lesson-link" href="/w3school/lb/html/landmarks/"><span class="ordinal">09</span><span>Gitt der Säit eng Kaart</span></a><a class="lesson-link" href="/w3school/lb/html/forms/"><span class="ordinal">10</span><span>Connect engem Label zu engem Terrain</span></a><a class="lesson-link" href="/w3school/lb/html/details/"><span class="ordinal">11</span><span>Opzeweisen eng verstoppt Observatioun</span></a><a class="lesson-link" href="/w3school/lb/html/field-guide/"><span class="ordinal">12</span><span>Baut Ären eegene Feldguide</span></a></section><section><h3>Illustréiert Kapitelen</h3><a class="lesson-link" href="/w3school/lb/html/markup/"><span class="ordinal">13</span><span>Dateien, Elementer an Attributer</span></a><a class="lesson-link" href="/w3school/lb/html/reading/"><span class="ordinal">14</span><span>Text, Zitater a Charaktere</span></a><a class="lesson-link" href="/w3school/lb/html/type-and-color/"><span class="ordinal">15</span><span>Liesen Typ a Vermëschung Faarwen</span></a><a class="lesson-link" href="/w3school/lb/html/paint/"><span class="ordinal">16</span><span>Faarf an CSS</span></a><a class="lesson-link" href="/w3school/lb/html/paths/"><span class="ordinal">17</span><span>Linken, Weeër an embedded Säiten</span></a><a class="lesson-link" href="/w3school/lb/html/image-tools/"><span class="ordinal">18</span><span>Biller a reaktiounsfäeger Quellen</span></a><a class="lesson-link" href="/w3school/lb/html/table-lab/"><span class="ordinal">19</span><span>Anatomie vun engem Dësch</span></a><a class="lesson-link" href="/w3school/lb/html/page-layout/"><span class="ordinal">20</span><span>Layout a reaktiounsfäeger Design</span></a><a class="lesson-link" href="/w3school/lb/html/form-controls/" aria-current="page"><span class="ordinal">21</span><span>Wiel vun enger Form Kontroll</span></a><div class="topic-links" role="group" aria-label="Themen an dësem Kapitel"><a class="" href="#choices">Radio Knäppercher a Checkboxen</a><a class="" href="#types">Input Zorte</a><a class="" href="#fields">Wielt, Datalist an Textberäich</a><a class="" href="#fieldset">Gruppéieren Zesummenhang Felder</a><a class="" href="#validation">Néideg, Gamme a Längt</a><a class="" href="#attributes">Editable, read-only an behënnert</a><a class="" href="#submission">Aktioun, Method a Form iwwerdribblen</a><a class="" href="#button">Knäppchen Zorte</a></div><a class="lesson-link" href="/w3school/lb/html/input-reference/"><span class="ordinal">22</span><span>Input Zorten an Soumissioun Detailer</span></a><a class="lesson-link" href="/w3school/lb/html/dialogs/"><span class="ordinal">23</span><span>Knäppercher, Dialogen a Fokus</span></a><a class="lesson-link" href="/w3school/lb/html/vector-media/"><span class="ordinal">24</span><span>Grafiken, Video an Toun</span></a><a class="lesson-link" href="/w3school/lb/html/inclusive/"><span class="ordinal">25</span><span>Accessibilitéit duerch Interaktioun</span></a><a class="lesson-link" href="/w3school/lb/html/browser-apis/"><span class="ordinal">26</span><span>Browser APIs a Biller</span></a><a class="lesson-link" href="/w3school/lb/html/publishing/"><span class="ordinal">27</span><span>Leeschtung an Entdeckung</span></a></section><section><h3>Projeten a Referenz</h3><a class="lesson-link" href="/w3school/lb/html/mini-projects/"><span class="ordinal">28</span><span>Aacht visuell Projeten</span></a><a class="lesson-link" href="/w3school/lb/html/field-reference/"><span class="ordinal">29</span><span>Visuell HTML Referenz</span></a><a class="lesson-link" href="/w3school/lb/html/reference-map/"><span class="ordinal">30</span><span>Vun der Fro op d&#x27;Referenz</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>Wiel vun enger Form Kontroll</h1></header><section class="topic-card" id="choices">
+  <h2>Radio Knäppercher a Checkboxen</h2>
+  <p>Radio Knäppercher mam selwechten Numm deelen eng Wiel. Checkboxen kënnen souwuel ausgewielt ginn.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML Quell</h3><pre dir="ltr"><code>&lt;label&gt;&lt;input type=&quot;radio&quot; name=&quot;sky&quot; checked&gt; N&lt;/label&gt;
+&lt;label&gt;&lt;input type=&quot;radio&quot; name=&quot;sky&quot;&gt; S&lt;/label&gt;&lt;hr&gt;
+&lt;label&gt;&lt;input type=&quot;checkbox&quot;&gt; A&lt;/label&gt;
+&lt;label&gt;&lt;input type=&quot;checkbox&quot;&gt; B&lt;/label&gt;</code></pre><div class="topic-editor" hidden data-edit="HTML änneren" data-run="Resultat weisen" data-retry="Probéiert nach eng Kéier"><textarea aria-label="HTML änneren" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTML änneren</button><button type="button" data-reset-topic>Zerécksetzen</button></div></div>
+    <div class="topic-result"><h3>Browser Virschau</h3><iframe title="Radio Knäppercher a Checkboxen · Browser Virschau" src="/w3school/assets/demos/html/form-controls/choices.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="types">
+  <h2>Input Zorte</h2>
+  <p>Datum, Zuel, Gamme a Faarf ginn all de Browser eng aner Kontroll. Probéiert all Wäert z&#x27;änneren.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML Quell</h3><pre dir="ltr"><code>&lt;input type=&quot;date&quot; aria-label=&quot;Date&quot;&gt;
+&lt;input type=&quot;number&quot; min=&quot;0&quot; value=&quot;3&quot; aria-label=&quot;Count&quot;&gt;
+&lt;input type=&quot;range&quot; aria-label=&quot;Angle&quot;&gt;
+&lt;input type=&quot;color&quot; value=&quot;#19786b&quot; aria-label=&quot;Color&quot;&gt;</code></pre><div class="topic-editor" hidden data-edit="HTML änneren" data-run="Resultat weisen" data-retry="Probéiert nach eng Kéier"><textarea aria-label="HTML änneren" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTML änneren</button><button type="button" data-reset-topic>Zerécksetzen</button></div></div>
+    <div class="topic-result"><h3>Browser Virschau</h3><iframe title="Input Zorte · Browser Virschau" src="/w3school/assets/demos/html/form-controls/types.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="fields">
+  <h2>Wielt, Datalist an Textberäich</h2>
+  <p>E Choix beschränkt d&#x27;Wiel. Eng Datalist proposéiert Wäerter awer akzeptéiert aner Text. En Textberäich bewahrt Zeilpausen.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML Quell</h3><pre dir="ltr"><code>&lt;select aria-label=&quot;Sky&quot;&gt;&lt;option&gt;Moon&lt;/option&gt;&lt;option&gt;Mars&lt;/option&gt;&lt;/select&gt;
+&lt;input aria-label=&quot;Sky search&quot; list=&quot;sky&quot;&gt;&lt;datalist id=&quot;sky&quot;&gt;&lt;option value=&quot;Moon&quot;&gt;&lt;/datalist&gt;
+&lt;textarea aria-label=&quot;Notes&quot;&gt;21:00
+Moonrise&lt;/textarea&gt;</code></pre><div class="topic-editor" hidden data-edit="HTML änneren" data-run="Resultat weisen" data-retry="Probéiert nach eng Kéier"><textarea aria-label="HTML änneren" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTML änneren</button><button type="button" data-reset-topic>Zerécksetzen</button></div></div>
+    <div class="topic-result"><h3>Browser Virschau</h3><iframe title="Wielt, Datalist an Textberäich · Browser Virschau" src="/w3school/assets/demos/html/form-controls/fields.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="fieldset">
+  <h2>Gruppéieren Zesummenhang Felder</h2>
+  <p>E Feldset enthält verbonne Kontrollen. Seng Legend nennt d&#x27;Grupp als Ganzt.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML Quell</h3><pre dir="ltr"><code>&lt;fieldset&gt;&lt;legend&gt;UTC&lt;/legend&gt;
+&lt;label&gt;Start &lt;input type=&quot;time&quot;&gt;&lt;/label&gt;
+&lt;label&gt;End &lt;input type=&quot;time&quot;&gt;&lt;/label&gt;&lt;/fieldset&gt;</code></pre><div class="topic-editor" hidden data-edit="HTML änneren" data-run="Resultat weisen" data-retry="Probéiert nach eng Kéier"><textarea aria-label="HTML änneren" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTML änneren</button><button type="button" data-reset-topic>Zerécksetzen</button></div></div>
+    <div class="topic-result"><h3>Browser Virschau</h3><iframe title="Gruppéieren Zesummenhang Felder · Browser Virschau" src="/w3school/assets/demos/html/form-controls/fieldset.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="validation">
+  <h2>Néideg, Gamme a Längt</h2>
+  <p>Gitt en eidele Wäert an dann e Wäert ausserhalb vun de Grenzen. Browser Validatioun stoppt souwuel.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML Quell</h3><pre dir="ltr"><code>&lt;form&gt;&lt;label&gt;1–9 &lt;input type=&quot;number&quot; required min=&quot;1&quot; max=&quot;9&quot;&gt;&lt;/label&gt;
+&lt;button&gt;✓&lt;/button&gt;&lt;/form&gt;</code></pre><div class="topic-editor" hidden data-edit="HTML änneren" data-run="Resultat weisen" data-retry="Probéiert nach eng Kéier"><textarea aria-label="HTML änneren" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTML änneren</button><button type="button" data-reset-topic>Zerécksetzen</button></div></div>
+    <div class="topic-result"><h3>Browser Virschau</h3><iframe title="Néideg, Gamme a Längt · Browser Virschau" src="/w3school/assets/demos/html/form-controls/validation.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="attributes">
+  <h2>Editable, read-only an behënnert</h2>
+  <p>Nëmmen dat éischt Feld kann geännert ginn. E read-only Feld gëtt presentéiert; e behënnert Feld gëtt ausgelooss.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML Quell</h3><pre dir="ltr"><code>&lt;input aria-label=&quot;A&quot; name=&quot;a&quot; value=&quot;A&quot;&gt;
+&lt;input aria-label=&quot;B&quot; name=&quot;b&quot; value=&quot;B&quot; readonly&gt;
+&lt;input aria-label=&quot;C&quot; name=&quot;c&quot; value=&quot;C&quot; disabled&gt;</code></pre><div class="topic-editor" hidden data-edit="HTML änneren" data-run="Resultat weisen" data-retry="Probéiert nach eng Kéier"><textarea aria-label="HTML änneren" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTML änneren</button><button type="button" data-reset-topic>Zerécksetzen</button></div></div>
+    <div class="topic-result"><h3>Browser Virschau</h3><iframe title="Editable, read-only an behënnert · Browser Virschau" src="/w3school/assets/demos/html/form-controls/attributes.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="submission">
+  <h2>Aktioun, Method a Form iwwerdribblen</h2>
+  <p>Aktioun wielt d&#x27;Destinatioun. De Submit Knäppchen kann d&#x27;Formmethod an d&#x27;Destinatioun fir nëmmen eng Soumissioun iwwerschreiden.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML Quell</h3><pre dir="ltr"><code>&lt;form action=&quot;/search&quot; method=&quot;get&quot;&gt;
+ &lt;input name=&quot;q&quot; value=&quot;moon&quot;&gt;
+ &lt;button&gt;GET&lt;/button&gt;
+ &lt;button formaction=&quot;/save&quot; formmethod=&quot;post&quot;&gt;POST&lt;/button&gt;
+&lt;/form&gt;</code></pre></div>
+    <div class="topic-result"><h3>Diagramm</h3><iframe title="Aktioun, Method a Form iwwerdribblen · Diagramm" src="/w3school/assets/demos/html/form-controls/submission.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="button">
+  <h2>Knäppchen Zorte</h2>
+  <p>Typ am Feld, dann zréckgesat. E Knäppche vum Typ Knäppche huet keng agebaute Submit-Aktioun.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML Quell</h3><pre dir="ltr"><code>&lt;form&gt;&lt;input aria-label=&quot;Name&quot; value=&quot;Io&quot;&gt;
+&lt;button type=&quot;reset&quot;&gt;Reset&lt;/button&gt;
+&lt;button type=&quot;button&quot;&gt;Button&lt;/button&gt;&lt;/form&gt;</code></pre><div class="topic-editor" hidden data-edit="HTML änneren" data-run="Resultat weisen" data-retry="Probéiert nach eng Kéier"><textarea aria-label="HTML änneren" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTML änneren</button><button type="button" data-reset-topic>Zerécksetzen</button></div></div>
+    <div class="topic-result"><h3>Browser Virschau</h3><iframe title="Knäppchen Zorte · Browser Virschau" src="/w3school/assets/demos/html/form-controls/button.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<nav class="paging"><a href="/w3school/lb/html/page-layout/"><small>Virdrun Lektioun</small>Layout a reaktiounsfäeger Design</a><a href="/w3school/lb/html/input-reference/"><small>Nächst Lektioun</small>Input Zorten an Soumissioun Detailer</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

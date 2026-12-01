@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="ts" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>Muhlovo na CSS · HTML eka swifaniso · WikiFig</title>
+<meta name="description" content="I elemente ntsena leyi rhwalelaka xihlawulekisi xa xitayili leyi cincaka muvala.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/ts/html/paint/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/atlas.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/ts/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/ts/html/">HTML</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/ts/html/paint/">Muhlovo na CSS</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="Xivumbeko xa khoso"><i class="sidebar-icon" aria-hidden="true"></i><span>Xivumbeko xa khoso</span></summary><nav aria-label="Xivumbeko xa khoso"><a class="lesson-link" href="/w3school/ts/html/"><span>Nkatsakanyo wa khoso</span></a><section><h3>Xivumbeko na tsalwa</h3><a class="lesson-link" href="/w3school/ts/html/first-page/"><span class="ordinal">01</span><span>Xana tluka ri sungula kwihi?</span></a><a class="lesson-link" href="/w3school/ts/html/dom-tree/"><span class="ordinal">02</span><span>Xana tithegi ti hundzuka njhani murhi?</span></a><a class="lesson-link" href="/w3school/ts/html/text/"><span class="ordinal">03</span><span>Nyika marito xiyimo xa le henhla</span></a><a class="lesson-link" href="/w3school/ts/html/lists/"><span class="ordinal">04</span><span>Xana ku oda i ka nkoka rini?</span></a></section><section><h3>Swihlanganisi na data</h3><a class="lesson-link" href="/w3school/ts/html/links/"><span class="ordinal">05</span><span>Xana xihlanganisi xi xi kuma njhani xikongomelo xa xona?</span></a><a class="lesson-link" href="/w3school/ts/html/images/"><span class="ordinal">06</span><span>Ku humelela yini loko xifaniso xi kayivela?</span></a><a class="lesson-link" href="/w3school/ts/html/tables/"><span class="ordinal">07</span><span>Hlaya tafula hi layini na kholomo</span></a><a class="lesson-link" href="/w3school/ts/html/styles/"><span class="ordinal">08</span><span>Hi swihi swiaki leswi avelana xitayili?</span></a></section><section><h3>Xivumbeko na ku tirhisana</h3><a class="lesson-link" href="/w3school/ts/html/landmarks/"><span class="ordinal">09</span><span>Nyika tluka mepe</span></a><a class="lesson-link" href="/w3school/ts/html/forms/"><span class="ordinal">10</span><span>Hlanganisa lebula eka nsimu</span></a><a class="lesson-link" href="/w3school/ts/html/details/"><span class="ordinal">11</span><span>Paluxa xivono lexi fihliweke</span></a><a class="lesson-link" href="/w3school/ts/html/field-guide/"><span class="ordinal">12</span><span>Aka nkongomiso wa wena wa nsimu</span></a></section><section><h3>Tindzima leti nga ni swifaniso</h3><a class="lesson-link" href="/w3school/ts/html/markup/"><span class="ordinal">13</span><span>Tifayili, swiaki na swihlawulekisi</span></a><a class="lesson-link" href="/w3school/ts/html/reading/"><span class="ordinal">14</span><span>Tsalwa, switlhokovetselo na swimunhuhatwa</span></a><a class="lesson-link" href="/w3school/ts/html/type-and-color/"><span class="ordinal">15</span><span>Muxaka wo hlaya na ku hlanganisa mihlovo</span></a><a class="lesson-link" href="/w3school/ts/html/paint/" aria-current="page"><span class="ordinal">16</span><span>Muhlovo na CSS</span></a><div class="topic-links" role="group" aria-label="Tinhloko-mhaka leti nga eka ndzima leyi"><a class="" href="#inline">Switayili swa le ndzeni ka layini</a><a class="" href="#color">RGB, HEX na HSL</a><a class="" href="#alpha">Opacity na tichannel ta mihlovo</a><a class="" href="#sheets">CSS ya le ndzeni na ya le handle</a><a class="" href="#classes">Titlilasi na ti-ID</a><a class="" href="#link-state">Hlanganisa mihlovo na swifundzha</a></div><a class="lesson-link" href="/w3school/ts/html/paths/"><span class="ordinal">17</span><span>Swihlanganisi, tindlela na matluka lama nghenisiweke</span></a><a class="lesson-link" href="/w3school/ts/html/image-tools/"><span class="ordinal">18</span><span>Swifaniso na swihlovo leswi hlamulaka</span></a><a class="lesson-link" href="/w3school/ts/html/table-lab/"><span class="ordinal">19</span><span>Anatomy ya tafula</span></a><a class="lesson-link" href="/w3school/ts/html/page-layout/"><span class="ordinal">20</span><span>Layout na dizayini leyi hlamulaka</span></a><a class="lesson-link" href="/w3school/ts/html/form-controls/"><span class="ordinal">21</span><span>Ku hlawula vulawuri bya fomo</span></a><a class="lesson-link" href="/w3school/ts/html/input-reference/"><span class="ordinal">22</span><span>Tinxaka ta swingheniso na vuxokoxoko bya ku rhumela</span></a><a class="lesson-link" href="/w3school/ts/html/dialogs/"><span class="ordinal">23</span><span>Swikoweto, ti-dialog na ku kongomisa</span></a><a class="lesson-link" href="/w3school/ts/html/vector-media/"><span class="ordinal">24</span><span>Swifaniso, vhidiyo na mpfumawulo</span></a><a class="lesson-link" href="/w3school/ts/html/inclusive/"><span class="ordinal">25</span><span>Ku fikelela hi ku tirhisana</span></a><a class="lesson-link" href="/w3school/ts/html/browser-apis/"><span class="ordinal">26</span><span>Ti-API ta browser eka swifaniso</span></a><a class="lesson-link" href="/w3school/ts/html/publishing/"><span class="ordinal">27</span><span>Ku tirha na ku tshuburiwa</span></a></section><section><h3>Tiphurojeke na xikombo</h3><a class="lesson-link" href="/w3school/ts/html/mini-projects/"><span class="ordinal">28</span><span>Tiphurojeke ta tsevu ta swivono</span></a><a class="lesson-link" href="/w3school/ts/html/field-reference/"><span class="ordinal">29</span><span>Xikombo xa HTML lexi voniwaka</span></a><a class="lesson-link" href="/w3school/ts/html/reference-map/"><span class="ordinal">30</span><span>Ku suka eka xivutiso ku ya eka xikombo</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>Muhlovo na CSS</h1></header><section class="topic-card" id="inline">
+  <h2>Switayili swa le ndzeni ka layini</h2>
+  <p>I elemente ntsena leyi rhwalelaka xihlawulekisi xa xitayili leyi cincaka muvala.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Xihlovo xa HTML</h3><pre dir="ltr"><code>&lt;b&gt;Moon&lt;/b&gt; · &lt;b style=&quot;color:teal&quot;&gt;Moon&lt;/b&gt;</code></pre><div class="topic-editor" hidden data-edit="Hlela HTML" data-run="Kombisa mbuyelo" data-retry="Ringeta nakambe"><textarea aria-label="Hlela HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Hlela HTML</button><button type="button" data-reset-topic>Seta nakambe</button></div></div>
+    <div class="topic-result"><h3>Xikombiso xa browser</h3><iframe title="Switayili swa le ndzeni ka layini · Xikombiso xa browser" src="/w3school/assets/demos/html/paint/inline.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="color">
+  <h2>RGB, HEX na HSL</h2>
+  <p>Tinotsi tinharhu ti hlamusela kahle-kahle teal leyi fanaka. Eka RGB, tichannel timbirhi to hetelela ti hoxa xandla hi ku ringana.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Xihlovo xa HTML</h3><pre dir="ltr"><code>&lt;b style=&quot;background:rgb(0,128,128)&quot;&gt;RGB&lt;/b&gt;
+&lt;b style=&quot;background:#008080&quot;&gt;HEX&lt;/b&gt;
+&lt;b style=&quot;background:hsl(180 100% 25%)&quot;&gt;HSL&lt;/b&gt;</code></pre></div>
+    <div class="topic-result"><h3>Xifaniso xa xifaniso</h3><iframe title="RGB, HEX na HSL · Xifaniso xa xifaniso" src="/w3school/assets/demos/html/paint/color.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="alpha">
+  <h2>Opacity na tichannel ta mihlovo</h2>
+  <p>Khoma muvala wu nga cinci. Ku engetela alpha swi pfumelela switsongo swa le ndzhaku swi kombisa hi ku hundza.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Xihlovo xa HTML</h3><pre dir="ltr"><code>&lt;div style=&quot;background:rgb(0 128 128 / .2)&quot;&gt;20%&lt;/div&gt;
+&lt;div style=&quot;background:rgb(0 128 128 / .5)&quot;&gt;50%&lt;/div&gt;
+&lt;div style=&quot;background:rgb(0 128 128 / 1)&quot;&gt;100%&lt;/div&gt;</code></pre><div class="topic-editor" hidden data-edit="Hlela HTML" data-run="Kombisa mbuyelo" data-retry="Ringeta nakambe"><textarea aria-label="Hlela HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Hlela HTML</button><button type="button" data-reset-topic>Seta nakambe</button></div></div>
+    <div class="topic-result"><h3>Xikombiso xa browser</h3><iframe title="Opacity na tichannel ta mihlovo · Xikombiso xa browser" src="/w3school/assets/demos/html/paint/alpha.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="sheets">
+  <h2>CSS ya le ndzeni na ya le handle</h2>
+  <p>Xiphemu xa xitayili xi hanya eka tsalwa rin’we. Xitayili lexi hlanganisiweke xi nga nyika matluka yo tala ku languteka loku fanaka.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Xihlovo xa HTML</h3><pre dir="ltr"><code>&lt;link rel=&quot;stylesheet&quot; href=&quot;atlas.css&quot;&gt;
+&lt;style&gt;p { color: teal }&lt;/style&gt;</code></pre></div>
+    <div class="topic-result"><h3>Xifaniso xa xifaniso</h3><iframe title="CSS ya le ndzeni na ya le handle · Xifaniso xa xifaniso" src="/w3school/assets/demos/html/paint/sheets.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="classes">
+  <h2>Titlilasi na ti-ID</h2>
+  <p>Tlilasi yi nga hlengeleta swiaki swo hlayanyana. ID yi tiveka elemente yin’we endzeni ka pheji.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Xihlovo xa HTML</h3><pre dir="ltr"><code>&lt;style&gt;.star{color:teal} #pole{border:2px solid}&lt;/style&gt;
+&lt;b class=&quot;star&quot;&gt;A&lt;/b&gt; &lt;b class=&quot;star&quot; id=&quot;pole&quot;&gt;B&lt;/b&gt;</code></pre><div class="topic-editor" hidden data-edit="Hlela HTML" data-run="Kombisa mbuyelo" data-retry="Ringeta nakambe"><textarea aria-label="Hlela HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Hlela HTML</button><button type="button" data-reset-topic>Seta nakambe</button></div></div>
+    <div class="topic-result"><h3>Xikombiso xa browser</h3><iframe title="Titlilasi na ti-ID · Xikombiso xa browser" src="/w3school/assets/demos/html/paint/classes.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="link-state">
+  <h2>Hlanganisa mihlovo na swifundzha</h2>
+  <p>Hover ehenhla ka link kutani u yi focus hi ku tirhisa Tab ku vona ku cinca ka xiyimo.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Xihlovo xa HTML</h3><pre dir="ltr"><code>&lt;style&gt;a{color:teal} a:hover,a:focus{color:tomato}&lt;/style&gt;
+&lt;a href=&quot;#moon&quot;&gt;Moon ↓&lt;/a&gt;&lt;p id=&quot;moon&quot;&gt;☾&lt;/p&gt;</code></pre><div class="topic-editor" hidden data-edit="Hlela HTML" data-run="Kombisa mbuyelo" data-retry="Ringeta nakambe"><textarea aria-label="Hlela HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Hlela HTML</button><button type="button" data-reset-topic>Seta nakambe</button></div></div>
+    <div class="topic-result"><h3>Xikombiso xa browser</h3><iframe title="Hlanganisa mihlovo na swifundzha · Xikombiso xa browser" src="/w3school/assets/demos/html/paint/link-state.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<nav class="paging"><a href="/w3school/ts/html/type-and-color/"><small>Dyondzo leyi hundzeke</small>Muxaka wo hlaya na ku hlanganisa mihlovo</a><a href="/w3school/ts/html/paths/"><small>Dyondzo leyi landzelaka</small>Swihlanganisi, tindlela na matluka lama nghenisiweke</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

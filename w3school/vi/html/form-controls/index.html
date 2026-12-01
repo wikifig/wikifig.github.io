@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="vi" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>Chọn điều khiển biểu mẫu · HTML trong hình ảnh · WikiFig</title>
+<meta name="description" content="Các nút radio có cùng tên chia sẻ một lựa chọn. Cả hai hộp kiểm đều có thể được chọn.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/vi/html/form-controls/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/atlas.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/vi/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/vi/html/">HTML</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/vi/html/form-controls/">Chọn điều khiển biểu mẫu</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="Đề cương khóa học"><i class="sidebar-icon" aria-hidden="true"></i><span>Đề cương khóa học</span></summary><nav aria-label="Đề cương khóa học"><a class="lesson-link" href="/w3school/vi/html/"><span>Tổng quan về khóa học</span></a><section><h3>Cấu trúc và văn bản</h3><a class="lesson-link" href="/w3school/vi/html/first-page/"><span class="ordinal">01</span><span>Một trang bắt đầu từ đâu?</span></a><a class="lesson-link" href="/w3school/vi/html/dom-tree/"><span class="ordinal">02</span><span>Làm thế nào để thẻ trở thành một cái cây?</span></a><a class="lesson-link" href="/w3school/vi/html/text/"><span class="ordinal">03</span><span>Cung cấp cho các từ một hệ thống phân cấp</span></a><a class="lesson-link" href="/w3school/vi/html/lists/"><span class="ordinal">04</span><span>Khi nào thì trật tự quan trọng?</span></a></section><section><h3>Liên kết và dữ liệu</h3><a class="lesson-link" href="/w3school/vi/html/links/"><span class="ordinal">05</span><span>Làm thế nào để một liên kết tìm thấy mục tiêu của nó?</span></a><a class="lesson-link" href="/w3school/vi/html/images/"><span class="ordinal">06</span><span>Điều gì xảy ra nếu một hình ảnh bị thiếu?</span></a><a class="lesson-link" href="/w3school/vi/html/tables/"><span class="ordinal">07</span><span>Đọc bảng theo hàng và cột</span></a><a class="lesson-link" href="/w3school/vi/html/styles/"><span class="ordinal">08</span><span>Những yếu tố nào chia sẻ một phong cách?</span></a></section><section><h3>Bố cục và tương tác</h3><a class="lesson-link" href="/w3school/vi/html/landmarks/"><span class="ordinal">09</span><span>Cung cấp cho trang một bản đồ</span></a><a class="lesson-link" href="/w3school/vi/html/forms/"><span class="ordinal">10</span><span>Kết nối nhãn với một trường</span></a><a class="lesson-link" href="/w3school/vi/html/details/"><span class="ordinal">11</span><span>Tiết lộ một quan sát ẩn</span></a><a class="lesson-link" href="/w3school/vi/html/field-guide/"><span class="ordinal">12</span><span>Xây dựng hướng dẫn lĩnh vực của riêng bạn</span></a></section><section><h3>Chương minh họa</h3><a class="lesson-link" href="/w3school/vi/html/markup/"><span class="ordinal">13</span><span>Tệp, phần tử và thuộc tính</span></a><a class="lesson-link" href="/w3school/vi/html/reading/"><span class="ordinal">14</span><span>Văn bản, trích dẫn và ký tự</span></a><a class="lesson-link" href="/w3school/vi/html/type-and-color/"><span class="ordinal">15</span><span>Kiểu đọc và trộn màu</span></a><a class="lesson-link" href="/w3school/vi/html/paint/"><span class="ordinal">16</span><span>Màu sắc và CSS</span></a><a class="lesson-link" href="/w3school/vi/html/paths/"><span class="ordinal">17</span><span>Liên kết, đường dẫn và trang nhúng</span></a><a class="lesson-link" href="/w3school/vi/html/image-tools/"><span class="ordinal">18</span><span>Hình ảnh và nguồn phản hồi</span></a><a class="lesson-link" href="/w3school/vi/html/table-lab/"><span class="ordinal">19</span><span>Giải phẫu của một cái bàn</span></a><a class="lesson-link" href="/w3school/vi/html/page-layout/"><span class="ordinal">20</span><span>Bố cục và thiết kế đáp ứng</span></a><a class="lesson-link" href="/w3school/vi/html/form-controls/" aria-current="page"><span class="ordinal">21</span><span>Chọn điều khiển biểu mẫu</span></a><div class="topic-links" role="group" aria-label="Các chủ đề trong chương này"><a class="" href="#choices">Nút radio và hộp kiểm</a><a class="" href="#types">Các loại đầu vào</a><a class="" href="#fields">Chọn, nhà dữ liệu và vùng văn bản</a><a class="" href="#fieldset">Nhóm các trường liên quan</a><a class="" href="#validation">Bắt buộc, phạm vi và độ dài</a><a class="" href="#attributes">Có thể chỉnh sửa, chỉ đọc và bị vô hiệu hóa</a><a class="" href="#submission">Ghi đè hành động, phương thức và biểu mẫu</a><a class="" href="#button">Các loại nút</a></div><a class="lesson-link" href="/w3school/vi/html/input-reference/"><span class="ordinal">22</span><span>Các loại đầu vào và chi tiết gửi</span></a><a class="lesson-link" href="/w3school/vi/html/dialogs/"><span class="ordinal">23</span><span>Các nút, hộp thoại và tiêu điểm</span></a><a class="lesson-link" href="/w3school/vi/html/vector-media/"><span class="ordinal">24</span><span>Đồ họa, video và âm thanh</span></a><a class="lesson-link" href="/w3school/vi/html/inclusive/"><span class="ordinal">25</span><span>Khả năng truy cập bằng cách tương tác</span></a><a class="lesson-link" href="/w3school/vi/html/browser-apis/"><span class="ordinal">26</span><span>API trình duyệt bằng hình ảnh</span></a><a class="lesson-link" href="/w3school/vi/html/publishing/"><span class="ordinal">27</span><span>Hiệu suất và khám phá</span></a></section><section><h3>Dự án và tài liệu tham khảo</h3><a class="lesson-link" href="/w3school/vi/html/mini-projects/"><span class="ordinal">28</span><span>Tám dự án trực quan</span></a><a class="lesson-link" href="/w3school/vi/html/field-reference/"><span class="ordinal">29</span><span>Tham chiếu HTML trực quan</span></a><a class="lesson-link" href="/w3school/vi/html/reference-map/"><span class="ordinal">30</span><span>Từ câu hỏi đến tài liệu tham khảo</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>Chọn điều khiển biểu mẫu</h1></header><section class="topic-card" id="choices">
+  <h2>Nút radio và hộp kiểm</h2>
+  <p>Các nút radio có cùng tên chia sẻ một lựa chọn. Cả hai hộp kiểm đều có thể được chọn.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Nguồn HTML</h3><pre dir="ltr"><code>&lt;label&gt;&lt;input type=&quot;radio&quot; name=&quot;sky&quot; checked&gt; N&lt;/label&gt;
+&lt;label&gt;&lt;input type=&quot;radio&quot; name=&quot;sky&quot;&gt; S&lt;/label&gt;&lt;hr&gt;
+&lt;label&gt;&lt;input type=&quot;checkbox&quot;&gt; A&lt;/label&gt;
+&lt;label&gt;&lt;input type=&quot;checkbox&quot;&gt; B&lt;/label&gt;</code></pre><div class="topic-editor" hidden data-edit="Chỉnh sửa HTML" data-run="Hiển thị kết quả" data-retry="Thử lại"><textarea aria-label="Chỉnh sửa HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Chỉnh sửa HTML</button><button type="button" data-reset-topic>Đặt lại</button></div></div>
+    <div class="topic-result"><h3>Xem trước trình duyệt</h3><iframe title="Nút radio và hộp kiểm · Xem trước trình duyệt" src="/w3school/assets/demos/html/form-controls/choices.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="types">
+  <h2>Các loại đầu vào</h2>
+  <p>Ngày, số, phạm vi và màu sắc đều cung cấp cho trình duyệt một quyền kiểm soát khác nhau. Hãy thử thay đổi từng giá trị.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Nguồn HTML</h3><pre dir="ltr"><code>&lt;input type=&quot;date&quot; aria-label=&quot;Date&quot;&gt;
+&lt;input type=&quot;number&quot; min=&quot;0&quot; value=&quot;3&quot; aria-label=&quot;Count&quot;&gt;
+&lt;input type=&quot;range&quot; aria-label=&quot;Angle&quot;&gt;
+&lt;input type=&quot;color&quot; value=&quot;#19786b&quot; aria-label=&quot;Color&quot;&gt;</code></pre><div class="topic-editor" hidden data-edit="Chỉnh sửa HTML" data-run="Hiển thị kết quả" data-retry="Thử lại"><textarea aria-label="Chỉnh sửa HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Chỉnh sửa HTML</button><button type="button" data-reset-topic>Đặt lại</button></div></div>
+    <div class="topic-result"><h3>Xem trước trình duyệt</h3><iframe title="Các loại đầu vào · Xem trước trình duyệt" src="/w3school/assets/demos/html/form-controls/types.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="fields">
+  <h2>Chọn, nhà dữ liệu và vùng văn bản</h2>
+  <p>Một lựa chọn hạn chế sự lựa chọn. Nhà dữ liệu đề xuất các giá trị nhưng chấp nhận văn bản khác. Vùng văn bản giữ nguyên ngắt dòng.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Nguồn HTML</h3><pre dir="ltr"><code>&lt;select aria-label=&quot;Sky&quot;&gt;&lt;option&gt;Moon&lt;/option&gt;&lt;option&gt;Mars&lt;/option&gt;&lt;/select&gt;
+&lt;input aria-label=&quot;Sky search&quot; list=&quot;sky&quot;&gt;&lt;datalist id=&quot;sky&quot;&gt;&lt;option value=&quot;Moon&quot;&gt;&lt;/datalist&gt;
+&lt;textarea aria-label=&quot;Notes&quot;&gt;21:00
+Moonrise&lt;/textarea&gt;</code></pre><div class="topic-editor" hidden data-edit="Chỉnh sửa HTML" data-run="Hiển thị kết quả" data-retry="Thử lại"><textarea aria-label="Chỉnh sửa HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Chỉnh sửa HTML</button><button type="button" data-reset-topic>Đặt lại</button></div></div>
+    <div class="topic-result"><h3>Xem trước trình duyệt</h3><iframe title="Chọn, nhà dữ liệu và vùng văn bản · Xem trước trình duyệt" src="/w3school/assets/demos/html/form-controls/fields.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="fieldset">
+  <h2>Nhóm các trường liên quan</h2>
+  <p>Một fieldset bao gồm các điều khiển liên quan. Truyền thuyết của nó đặt tên cho toàn bộ nhóm.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Nguồn HTML</h3><pre dir="ltr"><code>&lt;fieldset&gt;&lt;legend&gt;UTC&lt;/legend&gt;
+&lt;label&gt;Start &lt;input type=&quot;time&quot;&gt;&lt;/label&gt;
+&lt;label&gt;End &lt;input type=&quot;time&quot;&gt;&lt;/label&gt;&lt;/fieldset&gt;</code></pre><div class="topic-editor" hidden data-edit="Chỉnh sửa HTML" data-run="Hiển thị kết quả" data-retry="Thử lại"><textarea aria-label="Chỉnh sửa HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Chỉnh sửa HTML</button><button type="button" data-reset-topic>Đặt lại</button></div></div>
+    <div class="topic-result"><h3>Xem trước trình duyệt</h3><iframe title="Nhóm các trường liên quan · Xem trước trình duyệt" src="/w3school/assets/demos/html/form-controls/fieldset.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="validation">
+  <h2>Bắt buộc, phạm vi và độ dài</h2>
+  <p>Gửi một giá trị trống và sau đó là một giá trị nằm ngoài giới hạn. Xác thực trình duyệt dừng cả hai.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Nguồn HTML</h3><pre dir="ltr"><code>&lt;form&gt;&lt;label&gt;1–9 &lt;input type=&quot;number&quot; required min=&quot;1&quot; max=&quot;9&quot;&gt;&lt;/label&gt;
+&lt;button&gt;✓&lt;/button&gt;&lt;/form&gt;</code></pre><div class="topic-editor" hidden data-edit="Chỉnh sửa HTML" data-run="Hiển thị kết quả" data-retry="Thử lại"><textarea aria-label="Chỉnh sửa HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Chỉnh sửa HTML</button><button type="button" data-reset-topic>Đặt lại</button></div></div>
+    <div class="topic-result"><h3>Xem trước trình duyệt</h3><iframe title="Bắt buộc, phạm vi và độ dài · Xem trước trình duyệt" src="/w3school/assets/demos/html/form-controls/validation.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="attributes">
+  <h2>Có thể chỉnh sửa, chỉ đọc và bị vô hiệu hóa</h2>
+  <p>Chỉ có thể chỉnh sửa trường đầu tiên. Một trường chỉ đọc được gửi; một trường bị vô hiệu hóa bị bỏ qua.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Nguồn HTML</h3><pre dir="ltr"><code>&lt;input aria-label=&quot;A&quot; name=&quot;a&quot; value=&quot;A&quot;&gt;
+&lt;input aria-label=&quot;B&quot; name=&quot;b&quot; value=&quot;B&quot; readonly&gt;
+&lt;input aria-label=&quot;C&quot; name=&quot;c&quot; value=&quot;C&quot; disabled&gt;</code></pre><div class="topic-editor" hidden data-edit="Chỉnh sửa HTML" data-run="Hiển thị kết quả" data-retry="Thử lại"><textarea aria-label="Chỉnh sửa HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Chỉnh sửa HTML</button><button type="button" data-reset-topic>Đặt lại</button></div></div>
+    <div class="topic-result"><h3>Xem trước trình duyệt</h3><iframe title="Có thể chỉnh sửa, chỉ đọc và bị vô hiệu hóa · Xem trước trình duyệt" src="/w3school/assets/demos/html/form-controls/attributes.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="submission">
+  <h2>Ghi đè hành động, phương thức và biểu mẫu</h2>
+  <p>Hành động chọn đích đến. Nút gửi có thể ghi đè phương thức biểu mẫu và đích đến chỉ cho một lần gửi.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Nguồn HTML</h3><pre dir="ltr"><code>&lt;form action=&quot;/search&quot; method=&quot;get&quot;&gt;
+ &lt;input name=&quot;q&quot; value=&quot;moon&quot;&gt;
+ &lt;button&gt;GET&lt;/button&gt;
+ &lt;button formaction=&quot;/save&quot; formmethod=&quot;post&quot;&gt;POST&lt;/button&gt;
+&lt;/form&gt;</code></pre></div>
+    <div class="topic-result"><h3>Sơ đồ</h3><iframe title="Ghi đè hành động, phương thức và biểu mẫu · Sơ đồ" src="/w3school/assets/demos/html/form-controls/submission.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="button">
+  <h2>Các loại nút</h2>
+  <p>Nhập vào trường này, sau đó đặt lại. Nút loại nút không có hành động gửi tích hợp.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Nguồn HTML</h3><pre dir="ltr"><code>&lt;form&gt;&lt;input aria-label=&quot;Name&quot; value=&quot;Io&quot;&gt;
+&lt;button type=&quot;reset&quot;&gt;Reset&lt;/button&gt;
+&lt;button type=&quot;button&quot;&gt;Button&lt;/button&gt;&lt;/form&gt;</code></pre><div class="topic-editor" hidden data-edit="Chỉnh sửa HTML" data-run="Hiển thị kết quả" data-retry="Thử lại"><textarea aria-label="Chỉnh sửa HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Chỉnh sửa HTML</button><button type="button" data-reset-topic>Đặt lại</button></div></div>
+    <div class="topic-result"><h3>Xem trước trình duyệt</h3><iframe title="Các loại nút · Xem trước trình duyệt" src="/w3school/assets/demos/html/form-controls/button.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<nav class="paging"><a href="/w3school/vi/html/page-layout/"><small>Bài học trước</small>Bố cục và thiết kế đáp ứng</a><a href="/w3school/vi/html/input-reference/"><small>Bài học tiếp theo</small>Các loại đầu vào và chi tiết gửi</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

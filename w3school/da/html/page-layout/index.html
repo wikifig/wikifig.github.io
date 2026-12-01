@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="da" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>Layout og responsivt design · HTML i billeder · WikiFig</title>
+<meta name="description" content="Divisioner starter på nye linjer som standard. Spans deler en linje med deres naboer.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/da/html/page-layout/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/atlas.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/da/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/da/html/">HTML</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/da/html/page-layout/">Layout og responsivt design</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="Kursusoversigt"><i class="sidebar-icon" aria-hidden="true"></i><span>Kursusoversigt</span></summary><nav aria-label="Kursusoversigt"><a class="lesson-link" href="/w3school/da/html/"><span>Kursusoversigt</span></a><section><h3>Struktur og tekst</h3><a class="lesson-link" href="/w3school/da/html/first-page/"><span class="ordinal">01</span><span>Hvor begynder en side?</span></a><a class="lesson-link" href="/w3school/da/html/dom-tree/"><span class="ordinal">02</span><span>Hvordan bliver tags til et træ?</span></a><a class="lesson-link" href="/w3school/da/html/text/"><span class="ordinal">03</span><span>Giv ordene et hierarki</span></a><a class="lesson-link" href="/w3school/da/html/lists/"><span class="ordinal">04</span><span>Hvornår betyder rækkefølgen noget?</span></a></section><section><h3>Links og data</h3><a class="lesson-link" href="/w3school/da/html/links/"><span class="ordinal">05</span><span>Hvordan finder et link sit mål?</span></a><a class="lesson-link" href="/w3school/da/html/images/"><span class="ordinal">06</span><span>Hvad sker der, hvis et billede mangler?</span></a><a class="lesson-link" href="/w3school/da/html/tables/"><span class="ordinal">07</span><span>Læs en tabel for række og kolonne</span></a><a class="lesson-link" href="/w3school/da/html/styles/"><span class="ordinal">08</span><span>Hvilke elementer deler en stil?</span></a></section><section><h3>Layout og interaktion</h3><a class="lesson-link" href="/w3school/da/html/landmarks/"><span class="ordinal">09</span><span>Giv siden et kort</span></a><a class="lesson-link" href="/w3school/da/html/forms/"><span class="ordinal">10</span><span>Tilslut en etiket til et felt</span></a><a class="lesson-link" href="/w3school/da/html/details/"><span class="ordinal">11</span><span>Afslør en skjult observation</span></a><a class="lesson-link" href="/w3school/da/html/field-guide/"><span class="ordinal">12</span><span>Byg din egen feltguide</span></a></section><section><h3>Illustrerede kapitler</h3><a class="lesson-link" href="/w3school/da/html/markup/"><span class="ordinal">13</span><span>Filer, elementer og attributter</span></a><a class="lesson-link" href="/w3school/da/html/reading/"><span class="ordinal">14</span><span>Tekst, citater og karakterer</span></a><a class="lesson-link" href="/w3school/da/html/type-and-color/"><span class="ordinal">15</span><span>Læsetype og blanding af farver</span></a><a class="lesson-link" href="/w3school/da/html/paint/"><span class="ordinal">16</span><span>Farve og CSS</span></a><a class="lesson-link" href="/w3school/da/html/paths/"><span class="ordinal">17</span><span>Links, stier og indlejrede sider</span></a><a class="lesson-link" href="/w3school/da/html/image-tools/"><span class="ordinal">18</span><span>Billeder og responsive kilder</span></a><a class="lesson-link" href="/w3school/da/html/table-lab/"><span class="ordinal">19</span><span>Anatomi af et bord</span></a><a class="lesson-link" href="/w3school/da/html/page-layout/" aria-current="page"><span class="ordinal">20</span><span>Layout og responsivt design</span></a><div class="topic-links" role="group" aria-label="Emner i dette kapitel"><a class="" href="#block">Bloker og inline</a><a class="" href="#float">Flyder rundt på et billede</a><a class="" href="#flex">En akse med flexbox</a><a class="" href="#grid">To akser med gitter</a><a class="" href="#responsive">Et layout, to skærmstørrelser</a><a class="" href="#regions">Semantiske sideområder</a></div><a class="lesson-link" href="/w3school/da/html/form-controls/"><span class="ordinal">21</span><span>Valg af en formularkontrol</span></a><a class="lesson-link" href="/w3school/da/html/input-reference/"><span class="ordinal">22</span><span>Inputtyper og indsendelsesdetaljer</span></a><a class="lesson-link" href="/w3school/da/html/dialogs/"><span class="ordinal">23</span><span>Knapper, dialoger og fokus</span></a><a class="lesson-link" href="/w3school/da/html/vector-media/"><span class="ordinal">24</span><span>Grafik, video og lyd</span></a><a class="lesson-link" href="/w3school/da/html/inclusive/"><span class="ordinal">25</span><span>Tilgængelighed ved interaktion</span></a><a class="lesson-link" href="/w3school/da/html/browser-apis/"><span class="ordinal">26</span><span>Browser API&#x27;er i billeder</span></a><a class="lesson-link" href="/w3school/da/html/publishing/"><span class="ordinal">27</span><span>Ydeevne og opdagelse</span></a></section><section><h3>Projekter og reference</h3><a class="lesson-link" href="/w3school/da/html/mini-projects/"><span class="ordinal">28</span><span>Otte visuelle projekter</span></a><a class="lesson-link" href="/w3school/da/html/field-reference/"><span class="ordinal">29</span><span>Visuel HTML-reference</span></a><a class="lesson-link" href="/w3school/da/html/reference-map/"><span class="ordinal">30</span><span>Fra spørgsmål til reference</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>Layout og responsivt design</h1></header><section class="topic-card" id="block">
+  <h2>Bloker og inline</h2>
+  <p>Divisioner starter på nye linjer som standard. Spans deler en linje med deres naboer.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML-kilde</h3><pre dir="ltr"><code>&lt;div style=&quot;background:#c5e4d3&quot;&gt;A&lt;/div&gt;
+&lt;div style=&quot;background:#f4deb3&quot;&gt;B&lt;/div&gt;
+&lt;span style=&quot;background:#c5e4d3&quot;&gt;A&lt;/span&gt; &lt;span style=&quot;background:#f4deb3&quot;&gt;B&lt;/span&gt;</code></pre><div class="topic-editor" hidden data-edit="Rediger HTML" data-run="Vis resultat" data-retry="Prøv igen"><textarea aria-label="Rediger HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Rediger HTML</button><button type="button" data-reset-topic>Nulstil</button></div></div>
+    <div class="topic-result"><h3>Browser forhåndsvisning</h3><iframe title="Bloker og inline · Browser forhåndsvisning" src="/w3school/assets/demos/html/page-layout/block.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="float">
+  <h2>Flyder rundt på et billede</h2>
+  <p>Float flytter kassen til en kant; de følgende tekstlinjer ombrydes.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML-kilde</h3><pre dir="ltr"><code>&lt;b style=&quot;float:left;font-size:2rem;margin-right:.5rem&quot;&gt;☾&lt;/b&gt;
+&lt;p&gt;Moonrise · 20:12 · East · 4° · Horizon · 21:04 · 12°&lt;/p&gt;</code></pre><div class="topic-editor" hidden data-edit="Rediger HTML" data-run="Vis resultat" data-retry="Prøv igen"><textarea aria-label="Rediger HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Rediger HTML</button><button type="button" data-reset-topic>Nulstil</button></div></div>
+    <div class="topic-result"><h3>Browser forhåndsvisning</h3><iframe title="Flyder rundt på et billede · Browser forhåndsvisning" src="/w3school/assets/demos/html/page-layout/float.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="flex">
+  <h2>En akse med flexbox</h2>
+  <p>Flex fordeler ledig plads langs rækken. Det midterste element vokser for at udfylde hullet.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML-kilde</h3><pre dir="ltr"><code>&lt;div style=&quot;display:flex;gap:4px&quot;&gt;
+&lt;b&gt;A&lt;/b&gt;&lt;b style=&quot;flex:1;background:#b9dfcd&quot;&gt;B&lt;/b&gt;&lt;b&gt;C&lt;/b&gt;
+&lt;/div&gt;</code></pre><div class="topic-editor" hidden data-edit="Rediger HTML" data-run="Vis resultat" data-retry="Prøv igen"><textarea aria-label="Rediger HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Rediger HTML</button><button type="button" data-reset-topic>Nulstil</button></div></div>
+    <div class="topic-result"><h3>Browser forhåndsvisning</h3><iframe title="En akse med flexbox · Browser forhåndsvisning" src="/w3school/assets/demos/html/page-layout/flex.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="grid">
+  <h2>To akser med gitter</h2>
+  <p>Gitter gentager de samme kolonnespor på hver række. Den anden kolonne får dobbelt så stor andel af tilgængelig plads.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML-kilde</h3><pre dir="ltr"><code>&lt;div style=&quot;display:grid;grid-template-columns:1fr 2fr;gap:3px;background:#cadbd2&quot;&gt;
+&lt;b&gt;A&lt;/b&gt;&lt;b&gt;B&lt;/b&gt;&lt;b&gt;C&lt;/b&gt;&lt;b&gt;D&lt;/b&gt;&lt;/div&gt;</code></pre><div class="topic-editor" hidden data-edit="Rediger HTML" data-run="Vis resultat" data-retry="Prøv igen"><textarea aria-label="Rediger HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Rediger HTML</button><button type="button" data-reset-topic>Nulstil</button></div></div>
+    <div class="topic-result"><h3>Browser forhåndsvisning</h3><iframe title="To akser med gitter · Browser forhåndsvisning" src="/w3school/assets/demos/html/page-layout/grid.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="responsive">
+  <h2>Et layout, to skærmstørrelser</h2>
+  <p>En medieforespørgsel ændrer kolonneantallet, når der er plads nok. Sammenlign de smalle og brede konturer.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML-kilde</h3><pre dir="ltr"><code>&lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot;&gt;
+&lt;style&gt;.sky{display:grid}@media(min-width:600px){.sky{grid-template-columns:1fr 1fr}}&lt;/style&gt;</code></pre></div>
+    <div class="topic-result"><h3>Diagram</h3><iframe title="Et layout, to skærmstørrelser · Diagram" src="/w3school/assets/demos/html/page-layout/responsive.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="regions">
+  <h2>Semantiske sideområder</h2>
+  <p>Sidehoved introducerer siden, nav holder navigation, hoved indeholder det primære indhold, og sidefod lukker siden.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML-kilde</h3><pre dir="ltr"><code>&lt;header&gt;Atlas&lt;/header&gt;&lt;nav&gt;Moon · Mars&lt;/nav&gt;
+&lt;main&gt;&lt;article&gt;☾ Moon&lt;/article&gt;&lt;/main&gt;&lt;footer&gt;© Atlas&lt;/footer&gt;</code></pre><div class="topic-editor" hidden data-edit="Rediger HTML" data-run="Vis resultat" data-retry="Prøv igen"><textarea aria-label="Rediger HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Rediger HTML</button><button type="button" data-reset-topic>Nulstil</button></div></div>
+    <div class="topic-result"><h3>Browser forhåndsvisning</h3><iframe title="Semantiske sideområder · Browser forhåndsvisning" src="/w3school/assets/demos/html/page-layout/regions.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<nav class="paging"><a href="/w3school/da/html/table-lab/"><small>Forrige lektion</small>Anatomi af et bord</a><a href="/w3school/da/html/form-controls/"><small>Næste lektion</small>Valg af en formularkontrol</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

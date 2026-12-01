@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="pl" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>Dostępność poprzez interakcję · HTML na zdjęciach · WikiFig</title>
+<meta name="description" content="Sama ikona niewiele mówi czytnikowi ekranu. Dostępna nazwa określa jego działanie. Preferuj natywne kontrole.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/pl/html/inclusive/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/atlas.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/pl/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/pl/html/">HTML</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/pl/html/inclusive/">Dostępność poprzez interakcję</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="Zarys kursu"><i class="sidebar-icon" aria-hidden="true"></i><span>Zarys kursu</span></summary><nav aria-label="Zarys kursu"><a class="lesson-link" href="/w3school/pl/html/"><span>Przegląd kursu</span></a><section><h3>Struktura i tekst</h3><a class="lesson-link" href="/w3school/pl/html/first-page/"><span class="ordinal">01</span><span>Gdzie zaczyna się strona?</span></a><a class="lesson-link" href="/w3school/pl/html/dom-tree/"><span class="ordinal">02</span><span>Jak tagi stają się drzewem?</span></a><a class="lesson-link" href="/w3school/pl/html/text/"><span class="ordinal">03</span><span>Nadaj słowom hierarchię</span></a><a class="lesson-link" href="/w3school/pl/html/lists/"><span class="ordinal">04</span><span>Kiedy kolejność ma znaczenie?</span></a></section><section><h3>Linki i dane</h3><a class="lesson-link" href="/w3school/pl/html/links/"><span class="ordinal">05</span><span>W jaki sposób link znajduje swój cel?</span></a><a class="lesson-link" href="/w3school/pl/html/images/"><span class="ordinal">06</span><span>Co się stanie, jeśli brakuje obrazu?</span></a><a class="lesson-link" href="/w3school/pl/html/tables/"><span class="ordinal">07</span><span>Przeczytaj tabelę według wierszy i kolumn</span></a><a class="lesson-link" href="/w3school/pl/html/styles/"><span class="ordinal">08</span><span>Które elementy mają wspólny styl?</span></a></section><section><h3>Układ i interakcja</h3><a class="lesson-link" href="/w3school/pl/html/landmarks/"><span class="ordinal">09</span><span>Daj stronie mapę</span></a><a class="lesson-link" href="/w3school/pl/html/forms/"><span class="ordinal">10</span><span>Połącz etykietę z polem</span></a><a class="lesson-link" href="/w3school/pl/html/details/"><span class="ordinal">11</span><span>Odkryj ukrytą obserwację</span></a><a class="lesson-link" href="/w3school/pl/html/field-guide/"><span class="ordinal">12</span><span>Zbuduj swój własny przewodnik terenowy</span></a></section><section><h3>Ilustrowane rozdziały</h3><a class="lesson-link" href="/w3school/pl/html/markup/"><span class="ordinal">13</span><span>Pliki, elementy i atrybuty</span></a><a class="lesson-link" href="/w3school/pl/html/reading/"><span class="ordinal">14</span><span>Tekst, cytaty i znaki</span></a><a class="lesson-link" href="/w3school/pl/html/type-and-color/"><span class="ordinal">15</span><span>Czytanie typu i mieszanie kolorów</span></a><a class="lesson-link" href="/w3school/pl/html/paint/"><span class="ordinal">16</span><span>Kolor i CSS</span></a><a class="lesson-link" href="/w3school/pl/html/paths/"><span class="ordinal">17</span><span>Linki, ścieżki i osadzone strony</span></a><a class="lesson-link" href="/w3school/pl/html/image-tools/"><span class="ordinal">18</span><span>Obrazy i responsywne źródła</span></a><a class="lesson-link" href="/w3school/pl/html/table-lab/"><span class="ordinal">19</span><span>Anatomia stołu</span></a><a class="lesson-link" href="/w3school/pl/html/page-layout/"><span class="ordinal">20</span><span>Układ i responsywny projekt</span></a><a class="lesson-link" href="/w3school/pl/html/form-controls/"><span class="ordinal">21</span><span>Wybór kontrolki formularza</span></a><a class="lesson-link" href="/w3school/pl/html/input-reference/"><span class="ordinal">22</span><span>Rodzaje danych wejściowych i szczegóły przesyłania</span></a><a class="lesson-link" href="/w3school/pl/html/dialogs/"><span class="ordinal">23</span><span>Przyciski, okna dialogowe i fokus</span></a><a class="lesson-link" href="/w3school/pl/html/vector-media/"><span class="ordinal">24</span><span>Grafika, wideo i dźwięk</span></a><a class="lesson-link" href="/w3school/pl/html/inclusive/" aria-current="page"><span class="ordinal">25</span><span>Dostępność poprzez interakcję</span></a><div class="topic-links" role="group" aria-label="Tematy w tym rozdziale"><a class="" href="#names">Dostępne nazwy i ARIA</a><a class="" href="#state">Stan i rozwinięta treść</a><a class="" href="#focus">Fokus klawiatury i tabindex</a><a class="" href="#skip">Pomiń nawigację</a><a class="" href="#contrast">Kontrast, który widać</a><a class="" href="#landmarks">Punkty orientacyjne dla nawigacji</a></div><a class="lesson-link" href="/w3school/pl/html/browser-apis/"><span class="ordinal">26</span><span>Interfejsy API przeglądarki na zdjęciach</span></a><a class="lesson-link" href="/w3school/pl/html/publishing/"><span class="ordinal">27</span><span>Wydajność i odkrycie</span></a></section><section><h3>Projekty i referencje</h3><a class="lesson-link" href="/w3school/pl/html/mini-projects/"><span class="ordinal">28</span><span>Osiem projektów wizualnych</span></a><a class="lesson-link" href="/w3school/pl/html/field-reference/"><span class="ordinal">29</span><span>Wizualne odniesienie HTML</span></a><a class="lesson-link" href="/w3school/pl/html/reference-map/"><span class="ordinal">30</span><span>Od pytania do odniesienia</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>Dostępność poprzez interakcję</h1></header><section class="topic-card" id="names">
+  <h2>Dostępne nazwy i ARIA</h2>
+  <p>Sama ikona niewiele mówi czytnikowi ekranu. Dostępna nazwa określa jego działanie. Preferuj natywne kontrole.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Źródło HTML</h3><pre dir="ltr"><code>&lt;button aria-label=&quot;Play audio&quot;&gt;▶&lt;/button&gt;</code></pre></div>
+    <div class="topic-result"><h3>Schemat</h3><iframe title="Dostępne nazwy i ARIA · Schemat" src="/w3school/assets/demos/html/inclusive/names.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="state">
+  <h2>Stan i rozwinięta treść</h2>
+  <p>Naciśnij ujawnienie. Natywne podsumowanie obsługuje aktywację klawiatury i raportuje, czy jest rozwinięte.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Źródło HTML</h3><pre dir="ltr"><code>&lt;details&gt;&lt;summary&gt;☾ Moon&lt;/summary&gt;&lt;p&gt;21:00 UTC&lt;/p&gt;&lt;/details&gt;</code></pre><div class="topic-editor" hidden data-edit="Edytuj HTML" data-run="Pokaż wynik" data-retry="Spróbuj ponownie"><textarea aria-label="Edytuj HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Edytuj HTML</button><button type="button" data-reset-topic>Zresetuj</button></div></div>
+    <div class="topic-result"><h3>Podgląd przeglądarki</h3><iframe title="Stan i rozwinięta treść · Podgląd przeglądarki" src="/w3school/assets/demos/html/inclusive/state.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="focus">
+  <h2>Fokus klawiatury i tabindex</h2>
+  <p>Karta umożliwia poruszanie się po tych elementach sterujących w kolejności dokumentu. Zerowy tabindex dodaje element niestandardowy do sekwencji.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Źródło HTML</h3><pre dir="ltr"><code>&lt;button&gt;A&lt;/button&gt; &lt;span tabindex=&quot;0&quot;&gt;B&lt;/span&gt; &lt;button&gt;C&lt;/button&gt;</code></pre><div class="topic-editor" hidden data-edit="Edytuj HTML" data-run="Pokaż wynik" data-retry="Spróbuj ponownie"><textarea aria-label="Edytuj HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Edytuj HTML</button><button type="button" data-reset-topic>Zresetuj</button></div></div>
+    <div class="topic-result"><h3>Podgląd przeglądarki</h3><iframe title="Fokus klawiatury i tabindex · Podgląd przeglądarki" src="/w3school/assets/demos/html/inclusive/focus.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="skip">
+  <h2>Pomiń nawigację</h2>
+  <p>Link pomijania wskazuje na main. Aktywuj, aby przenieść fokus poza nawigację.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Źródło HTML</h3><pre dir="ltr"><code>&lt;a href=&quot;#story&quot;&gt;↓ Main&lt;/a&gt;&lt;nav&gt;A · B · C&lt;/nav&gt;
+&lt;main id=&quot;story&quot; tabindex=&quot;-1&quot;&gt;☾ Moon&lt;/main&gt;</code></pre><div class="topic-editor" hidden data-edit="Edytuj HTML" data-run="Pokaż wynik" data-retry="Spróbuj ponownie"><textarea aria-label="Edytuj HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Edytuj HTML</button><button type="button" data-reset-topic>Zresetuj</button></div></div>
+    <div class="topic-result"><h3>Podgląd przeglądarki</h3><iframe title="Pomiń nawigację · Podgląd przeglądarki" src="/w3school/assets/demos/html/inclusive/skip.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="contrast">
+  <h2>Kontrast, który widać</h2>
+  <p>Porównaj ten sam tekst na białym tle. Ciemniejszy atrament jest łatwiejszy do odróżnienia.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Źródło HTML</h3><pre dir="ltr"><code>&lt;p style=&quot;color:#aaa;background:white&quot;&gt;Aa · 21:00&lt;/p&gt;
+&lt;p style=&quot;color:#243934;background:white&quot;&gt;Aa · 21:00&lt;/p&gt;</code></pre><div class="topic-editor" hidden data-edit="Edytuj HTML" data-run="Pokaż wynik" data-retry="Spróbuj ponownie"><textarea aria-label="Edytuj HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Edytuj HTML</button><button type="button" data-reset-topic>Zresetuj</button></div></div>
+    <div class="topic-result"><h3>Podgląd przeglądarki</h3><iframe title="Kontrast, który widać · Podgląd przeglądarki" src="/w3school/assets/demos/html/inclusive/contrast.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="landmarks">
+  <h2>Punkty orientacyjne dla nawigacji</h2>
+  <p>Dwa punkty orientacyjne nawigacyjne wymagają odrębnych nazw. Główny punkt orientacyjny stanowi punkt odniesienia dla technologii wspomagających.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Źródło HTML</h3><pre dir="ltr"><code>&lt;nav aria-label=&quot;Courses&quot;&gt;HTML · CSS&lt;/nav&gt;
+&lt;main&gt;☾ Moon&lt;/main&gt;
+&lt;nav aria-label=&quot;Chapters&quot;&gt;01 · 02&lt;/nav&gt;</code></pre><div class="topic-editor" hidden data-edit="Edytuj HTML" data-run="Pokaż wynik" data-retry="Spróbuj ponownie"><textarea aria-label="Edytuj HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Edytuj HTML</button><button type="button" data-reset-topic>Zresetuj</button></div></div>
+    <div class="topic-result"><h3>Podgląd przeglądarki</h3><iframe title="Punkty orientacyjne dla nawigacji · Podgląd przeglądarki" src="/w3school/assets/demos/html/inclusive/landmarks.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<nav class="paging"><a href="/w3school/pl/html/vector-media/"><small>Poprzednia lekcja</small>Grafika, wideo i dźwięk</a><a href="/w3school/pl/html/browser-apis/"><small>Następna lekcja</small>Interfejsy API przeglądarki na zdjęciach</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="hu" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>Elrendezés és reszponzív tervezés · HTML képekben · WikiFig</title>
+<meta name="description" content="Az osztások alapértelmezés szerint új sorokkal kezdődnek. A spanok osztoznak egy vonalon a szomszédaikkal.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/hu/html/page-layout/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/atlas.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/hu/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/hu/html/">HTML</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/hu/html/page-layout/">Elrendezés és reszponzív tervezés</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="Tanfolyam vázlata"><i class="sidebar-icon" aria-hidden="true"></i><span>Tanfolyam vázlata</span></summary><nav aria-label="Tanfolyam vázlata"><a class="lesson-link" href="/w3school/hu/html/"><span>Tanfolyam áttekintése</span></a><section><h3>Szerkezet és szöveg</h3><a class="lesson-link" href="/w3school/hu/html/first-page/"><span class="ordinal">01</span><span>Hol kezdődik egy oldal?</span></a><a class="lesson-link" href="/w3school/hu/html/dom-tree/"><span class="ordinal">02</span><span>Hogyan lesz a címkékből fa?</span></a><a class="lesson-link" href="/w3school/hu/html/text/"><span class="ordinal">03</span><span>Adj hierarchiát a szavaknak</span></a><a class="lesson-link" href="/w3school/hu/html/lists/"><span class="ordinal">04</span><span>Mikor számít a sorrend?</span></a></section><section><h3>Linkek és adatok</h3><a class="lesson-link" href="/w3school/hu/html/links/"><span class="ordinal">05</span><span>Hogyan találja meg egy link a célját?</span></a><a class="lesson-link" href="/w3school/hu/html/images/"><span class="ordinal">06</span><span>Mi történik, ha egy kép hiányzik?</span></a><a class="lesson-link" href="/w3school/hu/html/tables/"><span class="ordinal">07</span><span>Olvassa el a táblázatot soronként és oszloponként</span></a><a class="lesson-link" href="/w3school/hu/html/styles/"><span class="ordinal">08</span><span>Mely elemek stílusa megegyezik?</span></a></section><section><h3>Elrendezés és interakció</h3><a class="lesson-link" href="/w3school/hu/html/landmarks/"><span class="ordinal">09</span><span>Give the page a map</span></a><a class="lesson-link" href="/w3school/hu/html/forms/"><span class="ordinal">10</span><span>Csatlakoztasson egy címkét egy mezőhöz</span></a><a class="lesson-link" href="/w3school/hu/html/details/"><span class="ordinal">11</span><span>Felfed egy rejtett megfigyelést</span></a><a class="lesson-link" href="/w3school/hu/html/field-guide/"><span class="ordinal">12</span><span>Készítse el saját terepi útmutatóját</span></a></section><section><h3>Illusztrált fejezetek</h3><a class="lesson-link" href="/w3school/hu/html/markup/"><span class="ordinal">13</span><span>Fájlok, elemek és attribútumok</span></a><a class="lesson-link" href="/w3school/hu/html/reading/"><span class="ordinal">14</span><span>Szöveg, idézetek és karakterek</span></a><a class="lesson-link" href="/w3school/hu/html/type-and-color/"><span class="ordinal">15</span><span>Olvasási típus és színek keverése</span></a><a class="lesson-link" href="/w3school/hu/html/paint/"><span class="ordinal">16</span><span>Szín és CSS</span></a><a class="lesson-link" href="/w3school/hu/html/paths/"><span class="ordinal">17</span><span>Hivatkozások, útvonalak és beágyazott oldalak</span></a><a class="lesson-link" href="/w3school/hu/html/image-tools/"><span class="ordinal">18</span><span>Képek és reszponzív források</span></a><a class="lesson-link" href="/w3school/hu/html/table-lab/"><span class="ordinal">19</span><span>Egy asztal anatómiája</span></a><a class="lesson-link" href="/w3school/hu/html/page-layout/" aria-current="page"><span class="ordinal">20</span><span>Elrendezés és reszponzív tervezés</span></a><div class="topic-links" role="group" aria-label="Témák ebben a fejezetben"><a class="" href="#block">Blokk és inline</a><a class="" href="#float">Egy kép körül lebegve</a><a class="" href="#flex">Egy tengely flexbox-szal</a><a class="" href="#grid">Két tengely ráccsal</a><a class="" href="#responsive">Egy elrendezés, két képernyőméret</a><a class="" href="#regions">Szemantikus oldalrégiók</a></div><a class="lesson-link" href="/w3school/hu/html/form-controls/"><span class="ordinal">21</span><span>Űrlapvezérlő kiválasztása</span></a><a class="lesson-link" href="/w3school/hu/html/input-reference/"><span class="ordinal">22</span><span>Beviteli típusok és beküldés részletei</span></a><a class="lesson-link" href="/w3school/hu/html/dialogs/"><span class="ordinal">23</span><span>Gombok, párbeszédpanelek és fókusz</span></a><a class="lesson-link" href="/w3school/hu/html/vector-media/"><span class="ordinal">24</span><span>Grafika, videó és hang</span></a><a class="lesson-link" href="/w3school/hu/html/inclusive/"><span class="ordinal">25</span><span>Hozzáférhetőség interakció révén</span></a><a class="lesson-link" href="/w3school/hu/html/browser-apis/"><span class="ordinal">26</span><span>Böngésző API-k képekben</span></a><a class="lesson-link" href="/w3school/hu/html/publishing/"><span class="ordinal">27</span><span>Teljesítmény és felfedezés</span></a></section><section><h3>Projektek és referencia</h3><a class="lesson-link" href="/w3school/hu/html/mini-projects/"><span class="ordinal">28</span><span>Nyolc vizuális projekt</span></a><a class="lesson-link" href="/w3school/hu/html/field-reference/"><span class="ordinal">29</span><span>Vizuális HTML hivatkozás</span></a><a class="lesson-link" href="/w3school/hu/html/reference-map/"><span class="ordinal">30</span><span>Kérdéstől hivatkozásig</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>Elrendezés és reszponzív tervezés</h1></header><section class="topic-card" id="block">
+  <h2>Blokk és inline</h2>
+  <p>Az osztások alapértelmezés szerint új sorokkal kezdődnek. A spanok osztoznak egy vonalon a szomszédaikkal.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML forrás</h3><pre dir="ltr"><code>&lt;div style=&quot;background:#c5e4d3&quot;&gt;A&lt;/div&gt;
+&lt;div style=&quot;background:#f4deb3&quot;&gt;B&lt;/div&gt;
+&lt;span style=&quot;background:#c5e4d3&quot;&gt;A&lt;/span&gt; &lt;span style=&quot;background:#f4deb3&quot;&gt;B&lt;/span&gt;</code></pre><div class="topic-editor" hidden data-edit="HTML szerkesztése" data-run="Eredmény megjelenítése" data-retry="Próbáld újra"><textarea aria-label="HTML szerkesztése" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTML szerkesztése</button><button type="button" data-reset-topic>Reset</button></div></div>
+    <div class="topic-result"><h3>Böngésző előnézete</h3><iframe title="Blokk és inline · Böngésző előnézete" src="/w3school/assets/demos/html/page-layout/block.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="float">
+  <h2>Egy kép körül lebegve</h2>
+  <p>Az úszó a dobozt egy szélére mozgatja; a következő szövegsorok körbeveszik.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML forrás</h3><pre dir="ltr"><code>&lt;b style=&quot;float:left;font-size:2rem;margin-right:.5rem&quot;&gt;☾&lt;/b&gt;
+&lt;p&gt;Moonrise · 20:12 · East · 4° · Horizon · 21:04 · 12°&lt;/p&gt;</code></pre><div class="topic-editor" hidden data-edit="HTML szerkesztése" data-run="Eredmény megjelenítése" data-retry="Próbáld újra"><textarea aria-label="HTML szerkesztése" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTML szerkesztése</button><button type="button" data-reset-topic>Reset</button></div></div>
+    <div class="topic-result"><h3>Böngésző előnézete</h3><iframe title="Egy kép körül lebegve · Böngésző előnézete" src="/w3school/assets/demos/html/page-layout/float.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="flex">
+  <h2>Egy tengely flexbox-szal</h2>
+  <p>A Flex elosztja a szabad helyet a sor mentén. A középső elem növekszik, hogy kitöltse a hiányt.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML forrás</h3><pre dir="ltr"><code>&lt;div style=&quot;display:flex;gap:4px&quot;&gt;
+&lt;b&gt;A&lt;/b&gt;&lt;b style=&quot;flex:1;background:#b9dfcd&quot;&gt;B&lt;/b&gt;&lt;b&gt;C&lt;/b&gt;
+&lt;/div&gt;</code></pre><div class="topic-editor" hidden data-edit="HTML szerkesztése" data-run="Eredmény megjelenítése" data-retry="Próbáld újra"><textarea aria-label="HTML szerkesztése" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTML szerkesztése</button><button type="button" data-reset-topic>Reset</button></div></div>
+    <div class="topic-result"><h3>Böngésző előnézete</h3><iframe title="Egy tengely flexbox-szal · Böngésző előnézete" src="/w3school/assets/demos/html/page-layout/flex.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="grid">
+  <h2>Két tengely ráccsal</h2>
+  <p>A rács minden sorban megismétli ugyanazt az oszlopsávot. A második oszlop a rendelkezésre álló terület kétszeresét kapja.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML forrás</h3><pre dir="ltr"><code>&lt;div style=&quot;display:grid;grid-template-columns:1fr 2fr;gap:3px;background:#cadbd2&quot;&gt;
+&lt;b&gt;A&lt;/b&gt;&lt;b&gt;B&lt;/b&gt;&lt;b&gt;C&lt;/b&gt;&lt;b&gt;D&lt;/b&gt;&lt;/div&gt;</code></pre><div class="topic-editor" hidden data-edit="HTML szerkesztése" data-run="Eredmény megjelenítése" data-retry="Próbáld újra"><textarea aria-label="HTML szerkesztése" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTML szerkesztése</button><button type="button" data-reset-topic>Reset</button></div></div>
+    <div class="topic-result"><h3>Böngésző előnézete</h3><iframe title="Két tengely ráccsal · Böngésző előnézete" src="/w3school/assets/demos/html/page-layout/grid.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="responsive">
+  <h2>Egy elrendezés, két képernyőméret</h2>
+  <p>A médialekérdezés módosítja az oszlopok számát, ha van elég hely. Hasonlítsa össze a keskeny és széles körvonalakat.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML forrás</h3><pre dir="ltr"><code>&lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot;&gt;
+&lt;style&gt;.sky{display:grid}@media(min-width:600px){.sky{grid-template-columns:1fr 1fr}}&lt;/style&gt;</code></pre></div>
+    <div class="topic-result"><h3>Diagram</h3><iframe title="Egy elrendezés, két képernyőméret · Diagram" src="/w3school/assets/demos/html/page-layout/responsive.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="regions">
+  <h2>Szemantikus oldalrégiók</h2>
+  <p>A fejléc bevezeti az oldalt, a navigáció a navigációt tartalmazza, a fő tartalmazza az elsődleges tartalmat, a lábléc pedig bezárja az oldalt.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML forrás</h3><pre dir="ltr"><code>&lt;header&gt;Atlas&lt;/header&gt;&lt;nav&gt;Moon · Mars&lt;/nav&gt;
+&lt;main&gt;&lt;article&gt;☾ Moon&lt;/article&gt;&lt;/main&gt;&lt;footer&gt;© Atlas&lt;/footer&gt;</code></pre><div class="topic-editor" hidden data-edit="HTML szerkesztése" data-run="Eredmény megjelenítése" data-retry="Próbáld újra"><textarea aria-label="HTML szerkesztése" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTML szerkesztése</button><button type="button" data-reset-topic>Reset</button></div></div>
+    <div class="topic-result"><h3>Böngésző előnézete</h3><iframe title="Szemantikus oldalrégiók · Böngésző előnézete" src="/w3school/assets/demos/html/page-layout/regions.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<nav class="paging"><a href="/w3school/hu/html/table-lab/"><small>Előző lecke</small>Egy asztal anatómiája</a><a href="/w3school/hu/html/form-controls/"><small>Következő lecke</small>Űrlapvezérlő kiválasztása</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

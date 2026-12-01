@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="hu" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>Szín és CSS · HTML képekben · WikiFig</title>
+<meta name="description" content="Csak a style attribútumot hordozó elem változtatja meg a színét.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/hu/html/paint/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/atlas.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/hu/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/hu/html/">HTML</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/hu/html/paint/">Szín és CSS</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="Tanfolyam vázlata"><i class="sidebar-icon" aria-hidden="true"></i><span>Tanfolyam vázlata</span></summary><nav aria-label="Tanfolyam vázlata"><a class="lesson-link" href="/w3school/hu/html/"><span>Tanfolyam áttekintése</span></a><section><h3>Szerkezet és szöveg</h3><a class="lesson-link" href="/w3school/hu/html/first-page/"><span class="ordinal">01</span><span>Hol kezdődik egy oldal?</span></a><a class="lesson-link" href="/w3school/hu/html/dom-tree/"><span class="ordinal">02</span><span>Hogyan lesz a címkékből fa?</span></a><a class="lesson-link" href="/w3school/hu/html/text/"><span class="ordinal">03</span><span>Adj hierarchiát a szavaknak</span></a><a class="lesson-link" href="/w3school/hu/html/lists/"><span class="ordinal">04</span><span>Mikor számít a sorrend?</span></a></section><section><h3>Linkek és adatok</h3><a class="lesson-link" href="/w3school/hu/html/links/"><span class="ordinal">05</span><span>Hogyan találja meg egy link a célját?</span></a><a class="lesson-link" href="/w3school/hu/html/images/"><span class="ordinal">06</span><span>Mi történik, ha egy kép hiányzik?</span></a><a class="lesson-link" href="/w3school/hu/html/tables/"><span class="ordinal">07</span><span>Olvassa el a táblázatot soronként és oszloponként</span></a><a class="lesson-link" href="/w3school/hu/html/styles/"><span class="ordinal">08</span><span>Mely elemek stílusa megegyezik?</span></a></section><section><h3>Elrendezés és interakció</h3><a class="lesson-link" href="/w3school/hu/html/landmarks/"><span class="ordinal">09</span><span>Give the page a map</span></a><a class="lesson-link" href="/w3school/hu/html/forms/"><span class="ordinal">10</span><span>Csatlakoztasson egy címkét egy mezőhöz</span></a><a class="lesson-link" href="/w3school/hu/html/details/"><span class="ordinal">11</span><span>Felfed egy rejtett megfigyelést</span></a><a class="lesson-link" href="/w3school/hu/html/field-guide/"><span class="ordinal">12</span><span>Készítse el saját terepi útmutatóját</span></a></section><section><h3>Illusztrált fejezetek</h3><a class="lesson-link" href="/w3school/hu/html/markup/"><span class="ordinal">13</span><span>Fájlok, elemek és attribútumok</span></a><a class="lesson-link" href="/w3school/hu/html/reading/"><span class="ordinal">14</span><span>Szöveg, idézetek és karakterek</span></a><a class="lesson-link" href="/w3school/hu/html/type-and-color/"><span class="ordinal">15</span><span>Olvasási típus és színek keverése</span></a><a class="lesson-link" href="/w3school/hu/html/paint/" aria-current="page"><span class="ordinal">16</span><span>Szín és CSS</span></a><div class="topic-links" role="group" aria-label="Témák ebben a fejezetben"><a class="" href="#inline">Beépített stílusok</a><a class="" href="#color">RGB, HEX és HSL</a><a class="" href="#alpha">Opacitás és színcsatornák</a><a class="" href="#sheets">Belső és külső CSS</a><a class="" href="#classes">Osztályok és azonosítók</a><a class="" href="#link-state">Link színek és állapotok</a></div><a class="lesson-link" href="/w3school/hu/html/paths/"><span class="ordinal">17</span><span>Hivatkozások, útvonalak és beágyazott oldalak</span></a><a class="lesson-link" href="/w3school/hu/html/image-tools/"><span class="ordinal">18</span><span>Képek és reszponzív források</span></a><a class="lesson-link" href="/w3school/hu/html/table-lab/"><span class="ordinal">19</span><span>Egy asztal anatómiája</span></a><a class="lesson-link" href="/w3school/hu/html/page-layout/"><span class="ordinal">20</span><span>Elrendezés és reszponzív tervezés</span></a><a class="lesson-link" href="/w3school/hu/html/form-controls/"><span class="ordinal">21</span><span>Űrlapvezérlő kiválasztása</span></a><a class="lesson-link" href="/w3school/hu/html/input-reference/"><span class="ordinal">22</span><span>Beviteli típusok és beküldés részletei</span></a><a class="lesson-link" href="/w3school/hu/html/dialogs/"><span class="ordinal">23</span><span>Gombok, párbeszédpanelek és fókusz</span></a><a class="lesson-link" href="/w3school/hu/html/vector-media/"><span class="ordinal">24</span><span>Grafika, videó és hang</span></a><a class="lesson-link" href="/w3school/hu/html/inclusive/"><span class="ordinal">25</span><span>Hozzáférhetőség interakció révén</span></a><a class="lesson-link" href="/w3school/hu/html/browser-apis/"><span class="ordinal">26</span><span>Böngésző API-k képekben</span></a><a class="lesson-link" href="/w3school/hu/html/publishing/"><span class="ordinal">27</span><span>Teljesítmény és felfedezés</span></a></section><section><h3>Projektek és referencia</h3><a class="lesson-link" href="/w3school/hu/html/mini-projects/"><span class="ordinal">28</span><span>Nyolc vizuális projekt</span></a><a class="lesson-link" href="/w3school/hu/html/field-reference/"><span class="ordinal">29</span><span>Vizuális HTML hivatkozás</span></a><a class="lesson-link" href="/w3school/hu/html/reference-map/"><span class="ordinal">30</span><span>Kérdéstől hivatkozásig</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>Szín és CSS</h1></header><section class="topic-card" id="inline">
+  <h2>Beépített stílusok</h2>
+  <p>Csak a style attribútumot hordozó elem változtatja meg a színét.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML forrás</h3><pre dir="ltr"><code>&lt;b&gt;Moon&lt;/b&gt; · &lt;b style=&quot;color:teal&quot;&gt;Moon&lt;/b&gt;</code></pre><div class="topic-editor" hidden data-edit="HTML szerkesztése" data-run="Eredmény megjelenítése" data-retry="Próbáld újra"><textarea aria-label="HTML szerkesztése" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTML szerkesztése</button><button type="button" data-reset-topic>Reset</button></div></div>
+    <div class="topic-result"><h3>Böngésző előnézete</h3><iframe title="Beépített stílusok · Böngésző előnézete" src="/w3school/assets/demos/html/paint/inline.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="color">
+  <h2>RGB, HEX és HSL</h2>
+  <p>Három jelölés pontosan ugyanazt a kékeszöldöt írja le. Az RGB-ben az utolsó két csatorna egyenlő mértékben járul hozzá.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML forrás</h3><pre dir="ltr"><code>&lt;b style=&quot;background:rgb(0,128,128)&quot;&gt;RGB&lt;/b&gt;
+&lt;b style=&quot;background:#008080&quot;&gt;HEX&lt;/b&gt;
+&lt;b style=&quot;background:hsl(180 100% 25%)&quot;&gt;HSL&lt;/b&gt;</code></pre></div>
+    <div class="topic-result"><h3>Diagram</h3><iframe title="RGB, HEX és HSL · Diagram" src="/w3school/assets/demos/html/paint/color.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="alpha">
+  <h2>Opacitás és színcsatornák</h2>
+  <p>Tartsa állandó színt. Az alfa-szint növelésével kevesebb a háttér látható.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML forrás</h3><pre dir="ltr"><code>&lt;div style=&quot;background:rgb(0 128 128 / .2)&quot;&gt;20%&lt;/div&gt;
+&lt;div style=&quot;background:rgb(0 128 128 / .5)&quot;&gt;50%&lt;/div&gt;
+&lt;div style=&quot;background:rgb(0 128 128 / 1)&quot;&gt;100%&lt;/div&gt;</code></pre><div class="topic-editor" hidden data-edit="HTML szerkesztése" data-run="Eredmény megjelenítése" data-retry="Próbáld újra"><textarea aria-label="HTML szerkesztése" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTML szerkesztése</button><button type="button" data-reset-topic>Reset</button></div></div>
+    <div class="topic-result"><h3>Böngésző előnézete</h3><iframe title="Opacitás és színcsatornák · Böngésző előnézete" src="/w3school/assets/demos/html/paint/alpha.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="sheets">
+  <h2>Belső és külső CSS</h2>
+  <p>Egy stíluselem egy dokumentumban él. A hivatkozott stíluslap sok oldalnak ugyanolyan megjelenést kölcsönözhet.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML forrás</h3><pre dir="ltr"><code>&lt;link rel=&quot;stylesheet&quot; href=&quot;atlas.css&quot;&gt;
+&lt;style&gt;p { color: teal }&lt;/style&gt;</code></pre></div>
+    <div class="topic-result"><h3>Diagram</h3><iframe title="Belső és külső CSS · Diagram" src="/w3school/assets/demos/html/paint/sheets.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="classes">
+  <h2>Osztályok és azonosítók</h2>
+  <p>Egy osztály több elemet is csoportosíthat. Az azonosító egy elemet azonosít az oldalon.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML forrás</h3><pre dir="ltr"><code>&lt;style&gt;.star{color:teal} #pole{border:2px solid}&lt;/style&gt;
+&lt;b class=&quot;star&quot;&gt;A&lt;/b&gt; &lt;b class=&quot;star&quot; id=&quot;pole&quot;&gt;B&lt;/b&gt;</code></pre><div class="topic-editor" hidden data-edit="HTML szerkesztése" data-run="Eredmény megjelenítése" data-retry="Próbáld újra"><textarea aria-label="HTML szerkesztése" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTML szerkesztése</button><button type="button" data-reset-topic>Reset</button></div></div>
+    <div class="topic-result"><h3>Böngésző előnézete</h3><iframe title="Osztályok és azonosítók · Böngésző előnézete" src="/w3school/assets/demos/html/paint/classes.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="link-state">
+  <h2>Link színek és állapotok</h2>
+  <p>Az állapotváltozás megtekintéséhez vigye az egérmutatót a link fölé, vagy fókuszáljon rá a Tab segítségével.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML forrás</h3><pre dir="ltr"><code>&lt;style&gt;a{color:teal} a:hover,a:focus{color:tomato}&lt;/style&gt;
+&lt;a href=&quot;#moon&quot;&gt;Moon ↓&lt;/a&gt;&lt;p id=&quot;moon&quot;&gt;☾&lt;/p&gt;</code></pre><div class="topic-editor" hidden data-edit="HTML szerkesztése" data-run="Eredmény megjelenítése" data-retry="Próbáld újra"><textarea aria-label="HTML szerkesztése" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTML szerkesztése</button><button type="button" data-reset-topic>Reset</button></div></div>
+    <div class="topic-result"><h3>Böngésző előnézete</h3><iframe title="Link színek és állapotok · Böngésző előnézete" src="/w3school/assets/demos/html/paint/link-state.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<nav class="paging"><a href="/w3school/hu/html/type-and-color/"><small>Előző lecke</small>Olvasási típus és színek keverése</a><a href="/w3school/hu/html/paths/"><small>Következő lecke</small>Hivatkozások, útvonalak és beágyazott oldalak</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

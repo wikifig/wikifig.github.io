@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="rom" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>API-ură le browserosqe anθ-e patretură · HTML ande patretura · WikiFig</title>
+<meta name="description" content="Klikisar o buton. O handler paruvel jekh nodo e avridipnasko; o resto e rigako ačhol pe than.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/rom/html/browser-apis/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/atlas.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/rom/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/rom/html/">HTML</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/rom/html/browser-apis/">API-ură le browserosqe anθ-e patretură</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="O plano e kursosko"><i class="sidebar-icon" aria-hidden="true"></i><span>O plano e kursosko</span></summary><nav aria-label="O plano e kursosko"><a class="lesson-link" href="/w3school/rom/html/"><span>O dikhipen pal-o kurso</span></a><section><h3>Struktura thaj teksto</h3><a class="lesson-link" href="/w3school/rom/html/first-page/"><span class="ordinal">01</span><span>Katar kezdisarel pes jekh rig?</span></a><a class="lesson-link" href="/w3school/rom/html/dom-tree/"><span class="ordinal">02</span><span>Sar o tags kerdǒl jekh kaśt?</span></a><a class="lesson-link" href="/w3school/rom/html/text/"><span class="ordinal">03</span><span>Den e vorbenqe jekh hierarxia</span></a><a class="lesson-link" href="/w3school/rom/html/lists/"><span class="ordinal">04</span><span>Kana si importantno o òrdino?</span></a></section><section><h3>Linkura thaj date</h3><a class="lesson-link" href="/w3school/rom/html/links/"><span class="ordinal">05</span><span>Sar jekh phanglipe arakhel pesko ciljo?</span></a><a class="lesson-link" href="/w3school/rom/html/images/"><span class="ordinal">06</span><span>So ka ovel kana jekh tasvir xasarel pes?</span></a><a class="lesson-link" href="/w3school/rom/html/tables/"><span class="ordinal">07</span><span>Gin jekh tabela palal e riga thaj palal e kolone</span></a><a class="lesson-link" href="/w3school/rom/html/styles/"><span class="ordinal">08</span><span>Save elementura si len jekh stilo?</span></a></section><section><h3>Layout thaj interakcija</h3><a class="lesson-link" href="/w3school/rom/html/landmarks/"><span class="ordinal">09</span><span>Den e rigăqe jekh mapa</span></a><a class="lesson-link" href="/w3school/rom/html/forms/"><span class="ordinal">10</span><span>Konektisaren jekh etiketa k-o jekh than</span></a><a class="lesson-link" href="/w3school/rom/html/details/"><span class="ordinal">11</span><span>Sikav jekh garadi obzervàcia</span></a><a class="lesson-link" href="/w3school/rom/html/field-guide/"><span class="ordinal">12</span><span>Keren tumaro korkorutno rigăripen</span></a></section><section><h3>Ilustrime kotora</h3><a class="lesson-link" href="/w3school/rom/html/markup/"><span class="ordinal">13</span><span>Dośa, elementură thaj atributură</span></a><a class="lesson-link" href="/w3school/rom/html/reading/"><span class="ordinal">14</span><span>Teksto, citatura thaj karakterura</span></a><a class="lesson-link" href="/w3school/rom/html/type-and-color/"><span class="ordinal">15</span><span>Xramosaripe e ćhibăqo thaj miksaripe e kolorurenqo</span></a><a class="lesson-link" href="/w3school/rom/html/paint/"><span class="ordinal">16</span><span>Koloro thaj CSS</span></a><a class="lesson-link" href="/w3school/rom/html/paths/"><span class="ordinal">17</span><span>Linkura, droma thaj phangle riga</span></a><a class="lesson-link" href="/w3school/rom/html/image-tools/"><span class="ordinal">18</span><span>Imaźură thaj respònsivne źanglimata</span></a><a class="lesson-link" href="/w3school/rom/html/table-lab/"><span class="ordinal">19</span><span>Anatomia e mesalaqi</span></a><a class="lesson-link" href="/w3school/rom/html/page-layout/"><span class="ordinal">20</span><span>Layout thaj responsivno dizajno</span></a><a class="lesson-link" href="/w3school/rom/html/form-controls/"><span class="ordinal">21</span><span>Alosaripe e kontrolosqo e formularenqo</span></a><a class="lesson-link" href="/w3school/rom/html/input-reference/"><span class="ordinal">22</span><span>Tipuria e inputosqe thaj e detalură vaś o bićhaldipen</span></a><a class="lesson-link" href="/w3school/rom/html/dialogs/"><span class="ordinal">23</span><span>Butona, dialogura thaj fokuso</span></a><a class="lesson-link" href="/w3school/rom/html/vector-media/"><span class="ordinal">24</span><span>Grafika, video thaj avazi</span></a><a class="lesson-link" href="/w3school/rom/html/inclusive/"><span class="ordinal">25</span><span>Aksesibiliteto katar interakcija</span></a><a class="lesson-link" href="/w3school/rom/html/browser-apis/" aria-current="page"><span class="ordinal">26</span><span>API-ură le browserosqe anθ-e patretură</span></a><div class="topic-links" role="group" aria-label="Teme anθ-o kadava kotor"><a class="" href="#javascript">Markup, evento, update</a><a class="" href="#geolocation">Geolokacia thaj permisia</a><a class="" href="#drag">Cir thaj ćhiv</a><a class="" href="#popover">Puterdipe thaj ćhivipen e popover-esqo</a><a class="" href="#storage">Lokalno thaj sesijako garavipe</a><a class="" href="#worker">Te ćhivel pes i buti katar o maj baro ćàso</a><a class="" href="#events">Eventura bičhalde katar o server</a></div><a class="lesson-link" href="/w3school/rom/html/publishing/"><span class="ordinal">27</span><span>Performanso thaj arakhipnasqo</span></a></section><section><h3>Proèktură thaj referènca</h3><a class="lesson-link" href="/w3school/rom/html/mini-projects/"><span class="ordinal">28</span><span>Oxto vizualno projektura</span></a><a class="lesson-link" href="/w3school/rom/html/field-reference/"><span class="ordinal">29</span><span>Vizualno HTML referènca</span></a><a class="lesson-link" href="/w3school/rom/html/reference-map/"><span class="ordinal">30</span><span>Katar o pućhipen źi k-i referènca</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>API-ură le browserosqe anθ-e patretură</h1></header><section class="topic-card" id="javascript">
+  <h2>Markup, evento, update</h2>
+  <p>Klikisar o buton. O handler paruvel jekh nodo e avridipnasko; o resto e rigako ačhol pe than.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML źanglipe</h3><pre dir="ltr"><code>&lt;button id=&quot;add&quot;&gt;+1&lt;/button&gt; &lt;output id=&quot;n&quot;&gt;0&lt;/output&gt;
+&lt;script&gt;add.onclick = () =&gt; { n.value = Number(n.value) + 1 };&lt;/script&gt;</code></pre><div class="topic-editor" hidden data-edit="Keren o HTML" data-run="Sikav o rezultato" data-retry="Zumav pale"><textarea aria-label="Keren o HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Keren o HTML</button><button type="button" data-reset-topic>Reset</button></div></div>
+    <div class="topic-result"><h3>Anglal dikhipe e brovzaresqo</h3><iframe title="Markup, evento, update · Anglal dikhipe e brovzaresqo" src="/w3school/assets/demos/html/browser-apis/javascript.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="geolocation">
+  <h2>Geolokacia thaj permisia</h2>
+  <p>O browser mangel permisia anglal te del palpale e koordinate. Kadala misal koordinate sikaven jekh suksesosko atùnćipen.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>JavaScript</h3><pre dir="ltr"><code>navigator.geolocation.getCurrentPosition(
+  p =&gt; draw(p.coords.latitude, p.coords.longitude),
+  e =&gt; showError(e.code)
+);</code></pre></div>
+    <div class="topic-result"><h3>Diagramo</h3><iframe title="Geolokacia thaj permisia · Diagramo" src="/w3school/assets/demos/html/browser-apis/geolocation.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="drag">
+  <h2>Cir thaj ćhiv</h2>
+  <p>Traden e čerxaja ko ciljo ja selektirinen la kana klikinen. O targeto te perel tele o dragover te shaj akceptirinel o drop.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML źanglipe</h3><pre dir="ltr"><code>&lt;button draggable=&quot;true&quot; id=&quot;star&quot;&gt;★&lt;/button&gt;
+&lt;button id=&quot;zone&quot;&gt;▢&lt;/button&gt;
+&lt;script&gt;
+star.ondragstart = e =&gt; e.dataTransfer.setData(&quot;text/plain&quot;,&quot;★&quot;);
+zone.ondragover = e =&gt; e.preventDefault();
+zone.ondrop = e =&gt; { e.preventDefault(); zone.textContent=e.dataTransfer.getData(&quot;text/plain&quot;); };
+star.onclick = () =&gt; zone.focus(); zone.onclick = () =&gt; zone.textContent=&quot;★&quot;;
+&lt;/script&gt;</code></pre><div class="topic-editor" hidden data-edit="Keren o HTML" data-run="Sikav o rezultato" data-retry="Zumav pale"><textarea aria-label="Keren o HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Keren o HTML</button><button type="button" data-reset-topic>Reset</button></div></div>
+    <div class="topic-result"><h3>Anglal dikhipe e brovzaresqo</h3><iframe title="Cir thaj ćhiv · Anglal dikhipe e brovzaresqo" src="/w3school/assets/demos/html/browser-apis/drag.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="popover">
+  <h2>Puterdipe thaj ćhivipen e popover-esqo</h2>
+  <p>Puter e nota, palal kodoja thov Escape vaj klik avri. Jekh popover śaj te avel ćhudino bi te avel jekh personalizirime eventosko handleri.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML źanglipe</h3><pre dir="ltr"><code>&lt;button popovertarget=&quot;note&quot;&gt;☾ ?&lt;/button&gt;
+&lt;div popover id=&quot;note&quot;&gt;☾　21:00 UTC&lt;/div&gt;</code></pre><div class="topic-editor" hidden data-edit="Keren o HTML" data-run="Sikav o rezultato" data-retry="Zumav pale"><textarea aria-label="Keren o HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Keren o HTML</button><button type="button" data-reset-topic>Reset</button></div></div>
+    <div class="topic-result"><h3>Anglal dikhipe e brovzaresqo</h3><iframe title="Puterdipe thaj ćhivipen e popover-esqo · Anglal dikhipe e brovzaresqo" src="/w3school/assets/demos/html/browser-apis/popover.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="storage">
+  <h2>Lokalno thaj sesijako garavipe</h2>
+  <p>Duj garaven e śere palal o ćàso. O lokalno garavipe shaj te trail maj but sar o tab; o garavipe e sesiako perel ko odova tab sesiako. E kutie sikaven jekh garavdo chavo thaj lesko palpale dino vaxt.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>JavaScript</h3><pre dir="ltr"><code>localStorage.setItem(&quot;sky&quot;,&quot;Moon&quot;);
+localStorage.getItem(&quot;sky&quot;); // &quot;Moon&quot;
+sessionStorage.setItem(&quot;step&quot;,&quot;2&quot;);</code></pre></div>
+    <div class="topic-result"><h3>Diagramo</h3><iframe title="Lokalno thaj sesijako garavipe · Diagramo" src="/w3school/assets/demos/html/browser-apis/storage.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="worker">
+  <h2>Te ćhivel pes i buti katar o maj baro ćàso</h2>
+  <p>Bičhalen jekh numero jekhe butjarneske thaj len o rezultato sar jekh mesažo. O butjarno nashti te kerel o dokumento direktno te kerel aktualizacia.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>JavaScript</h3><pre dir="ltr"><code>// main.js
+const w = new Worker(&quot;double.js&quot;);
+w.onmessage = e =&gt; display(e.data);
+w.postMessage(21);
+// double.js
+onmessage = e =&gt; postMessage(e.data * 2);</code></pre></div>
+    <div class="topic-result"><h3>Diagramo</h3><iframe title="Te ćhivel pes i buti katar o maj baro ćàso · Diagramo" src="/w3school/assets/demos/html/browser-apis/worker.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="events">
+  <h2>Eventura bičhalde katar o server</h2>
+  <p>Jekh perzistento konekcia inkrel but eventura katar o serveri ko browser. Klikisar o strelo te nakhaves jekh lokalno ilustracia e streamoski.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>JavaScript</h3><pre dir="ltr"><code>const stream = new EventSource(&quot;/sky-stream&quot;);
+stream.onmessage = e =&gt; display(e.data);
+// server: text/event-stream
+// data: 21:01 followed by a blank line</code></pre></div>
+    <div class="topic-result"><h3>Diagramo</h3><iframe title="Eventura bičhalde katar o server · Diagramo" src="/w3school/assets/demos/html/browser-apis/events.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<nav class="paging"><a href="/w3school/rom/html/inclusive/"><small>Angluni lekcija</small>Aksesibiliteto katar interakcija</a><a href="/w3school/rom/html/publishing/"><small>Aver lekcija</small>Performanso thaj arakhipnasqo</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

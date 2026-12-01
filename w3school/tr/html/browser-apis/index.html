@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="tr" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>Resimlerdeki tarayıcı API&#x27;leri · Resimlerdeki HTML · WikiFig</title>
+<meta name="description" content="Düğmeye tıklayın. İşleyici bir çıkış düğümünü değiştirir; sayfanın geri kalanı yerinde kalır.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/tr/html/browser-apis/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/atlas.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/tr/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/tr/html/">HTML</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/tr/html/browser-apis/">Resimlerdeki tarayıcı API&#x27;leri</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="Kurs taslağı"><i class="sidebar-icon" aria-hidden="true"></i><span>Kurs taslağı</span></summary><nav aria-label="Kurs taslağı"><a class="lesson-link" href="/w3school/tr/html/"><span>Kursa genel bakış</span></a><section><h3>Yapı ve metin</h3><a class="lesson-link" href="/w3school/tr/html/first-page/"><span class="ordinal">01</span><span>Bir sayfa nerede başlar?</span></a><a class="lesson-link" href="/w3school/tr/html/dom-tree/"><span class="ordinal">02</span><span>Etiketler nasıl ağaca dönüşür?</span></a><a class="lesson-link" href="/w3school/tr/html/text/"><span class="ordinal">03</span><span>Kelimelere bir hiyerarşi verin</span></a><a class="lesson-link" href="/w3school/tr/html/lists/"><span class="ordinal">04</span><span>Sipariş ne zaman önemlidir?</span></a></section><section><h3>Bağlantılar ve veriler</h3><a class="lesson-link" href="/w3school/tr/html/links/"><span class="ordinal">05</span><span>Bir bağlantı hedefini nasıl bulur?</span></a><a class="lesson-link" href="/w3school/tr/html/images/"><span class="ordinal">06</span><span>Bir resim eksikse ne olur?</span></a><a class="lesson-link" href="/w3school/tr/html/tables/"><span class="ordinal">07</span><span>Bir tabloyu satır ve sütuna göre okuma</span></a><a class="lesson-link" href="/w3school/tr/html/styles/"><span class="ordinal">08</span><span>Hangi öğeler bir stili paylaşıyor?</span></a></section><section><h3>Düzen ve etkileşim</h3><a class="lesson-link" href="/w3school/tr/html/landmarks/"><span class="ordinal">09</span><span>Sayfaya bir harita verin</span></a><a class="lesson-link" href="/w3school/tr/html/forms/"><span class="ordinal">10</span><span>Bir alana etiket bağlama</span></a><a class="lesson-link" href="/w3school/tr/html/details/"><span class="ordinal">11</span><span>Gizli bir gözlemi açığa çıkarın</span></a><a class="lesson-link" href="/w3school/tr/html/field-guide/"><span class="ordinal">12</span><span>Kendi saha rehberinizi oluşturun</span></a></section><section><h3>Resimli bölümler</h3><a class="lesson-link" href="/w3school/tr/html/markup/"><span class="ordinal">13</span><span>Dosyalar, öğeler ve nitelikler</span></a><a class="lesson-link" href="/w3school/tr/html/reading/"><span class="ordinal">14</span><span>Metin, alıntılar ve karakterler</span></a><a class="lesson-link" href="/w3school/tr/html/type-and-color/"><span class="ordinal">15</span><span>Yazı tipini okuma ve renkleri karıştırma</span></a><a class="lesson-link" href="/w3school/tr/html/paint/"><span class="ordinal">16</span><span>Renk ve CSS</span></a><a class="lesson-link" href="/w3school/tr/html/paths/"><span class="ordinal">17</span><span>Bağlantılar, yollar ve gömülü sayfalar</span></a><a class="lesson-link" href="/w3school/tr/html/image-tools/"><span class="ordinal">18</span><span>Resimler ve duyarlı kaynaklar</span></a><a class="lesson-link" href="/w3school/tr/html/table-lab/"><span class="ordinal">19</span><span>Bir tablonun anatomisi</span></a><a class="lesson-link" href="/w3school/tr/html/page-layout/"><span class="ordinal">20</span><span>Düzen ve duyarlı tasarım</span></a><a class="lesson-link" href="/w3school/tr/html/form-controls/"><span class="ordinal">21</span><span>Form kontrolü seçme</span></a><a class="lesson-link" href="/w3school/tr/html/input-reference/"><span class="ordinal">22</span><span>Giriş türleri ve gönderim ayrıntıları</span></a><a class="lesson-link" href="/w3school/tr/html/dialogs/"><span class="ordinal">23</span><span>Düğmeler, diyaloglar ve odak</span></a><a class="lesson-link" href="/w3school/tr/html/vector-media/"><span class="ordinal">24</span><span>Grafik, video ve ses</span></a><a class="lesson-link" href="/w3school/tr/html/inclusive/"><span class="ordinal">25</span><span>Etkileşim yoluyla erişilebilirlik</span></a><a class="lesson-link" href="/w3school/tr/html/browser-apis/" aria-current="page"><span class="ordinal">26</span><span>Resimlerdeki tarayıcı API&#x27;leri</span></a><div class="topic-links" role="group" aria-label="Bu bölümdeki konular"><a class="" href="#javascript">İşaretleme, etkinlik, güncelleme</a><a class="" href="#geolocation">Coğrafi konum ve izin</a><a class="" href="#drag">Sürükle ve bırak</a><a class="" href="#popover">Popover&#x27;ı açma ve kapatma</a><a class="" href="#storage">Yerel ve oturum depolama</a><a class="" href="#worker">İşi ana iş parçacığından taşıma</a><a class="" href="#events">Sunucu tarafından gönderilen olaylar</a></div><a class="lesson-link" href="/w3school/tr/html/publishing/"><span class="ordinal">27</span><span>Performans ve keşif</span></a></section><section><h3>Projeler ve referans</h3><a class="lesson-link" href="/w3school/tr/html/mini-projects/"><span class="ordinal">28</span><span>Sekiz görsel proje</span></a><a class="lesson-link" href="/w3school/tr/html/field-reference/"><span class="ordinal">29</span><span>Görsel HTML referansı</span></a><a class="lesson-link" href="/w3school/tr/html/reference-map/"><span class="ordinal">30</span><span>Sorudan referansa</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>Resimlerdeki tarayıcı API&#x27;leri</h1></header><section class="topic-card" id="javascript">
+  <h2>İşaretleme, etkinlik, güncelleme</h2>
+  <p>Düğmeye tıklayın. İşleyici bir çıkış düğümünü değiştirir; sayfanın geri kalanı yerinde kalır.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML kaynağı</h3><pre dir="ltr"><code>&lt;button id=&quot;add&quot;&gt;+1&lt;/button&gt; &lt;output id=&quot;n&quot;&gt;0&lt;/output&gt;
+&lt;script&gt;add.onclick = () =&gt; { n.value = Number(n.value) + 1 };&lt;/script&gt;</code></pre><div class="topic-editor" hidden data-edit="HTML&#x27;yi düzenle" data-run="Sonucu göster" data-retry="Tekrar dene"><textarea aria-label="HTML&#x27;yi düzenle" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTML&#x27;yi düzenle</button><button type="button" data-reset-topic>Sıfırla</button></div></div>
+    <div class="topic-result"><h3>Tarayıcı önizlemesi</h3><iframe title="İşaretleme, etkinlik, güncelleme · Tarayıcı önizlemesi" src="/w3school/assets/demos/html/browser-apis/javascript.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="geolocation">
+  <h2>Coğrafi konum ve izin</h2>
+  <p>Tarayıcı koordinatları döndürmeden önce izin ister. Bu örnek koordinatlar bir başarı tepkisini göstermektedir.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>JavaScript</h3><pre dir="ltr"><code>navigator.geolocation.getCurrentPosition(
+  p =&gt; draw(p.coords.latitude, p.coords.longitude),
+  e =&gt; showError(e.code)
+);</code></pre></div>
+    <div class="topic-result"><h3>Diyagram</h3><iframe title="Coğrafi konum ve izin · Diyagram" src="/w3school/assets/demos/html/browser-apis/geolocation.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="drag">
+  <h2>Sürükle ve bırak</h2>
+  <p>Yıldızı hedefe sürükleyin veya tıklayarak seçin. Bırakma hedefi, bırakmayı kabul edebilmesi için sürüklemeyi iptal eder.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML kaynağı</h3><pre dir="ltr"><code>&lt;button draggable=&quot;true&quot; id=&quot;star&quot;&gt;★&lt;/button&gt;
+&lt;button id=&quot;zone&quot;&gt;▢&lt;/button&gt;
+&lt;script&gt;
+star.ondragstart = e =&gt; e.dataTransfer.setData(&quot;text/plain&quot;,&quot;★&quot;);
+zone.ondragover = e =&gt; e.preventDefault();
+zone.ondrop = e =&gt; { e.preventDefault(); zone.textContent=e.dataTransfer.getData(&quot;text/plain&quot;); };
+star.onclick = () =&gt; zone.focus(); zone.onclick = () =&gt; zone.textContent=&quot;★&quot;;
+&lt;/script&gt;</code></pre><div class="topic-editor" hidden data-edit="HTML&#x27;yi düzenle" data-run="Sonucu göster" data-retry="Tekrar dene"><textarea aria-label="HTML&#x27;yi düzenle" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTML&#x27;yi düzenle</button><button type="button" data-reset-topic>Sıfırla</button></div></div>
+    <div class="topic-result"><h3>Tarayıcı önizlemesi</h3><iframe title="Sürükle ve bırak · Tarayıcı önizlemesi" src="/w3school/assets/demos/html/browser-apis/drag.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="popover">
+  <h2>Popover&#x27;ı açma ve kapatma</h2>
+  <p>Notu açın ve ardından Escape tuşuna basın veya dışarıyı tıklayın. Özel bir olay işleyicisi olmadan bir açılır pencere kapatılabilir.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML kaynağı</h3><pre dir="ltr"><code>&lt;button popovertarget=&quot;note&quot;&gt;☾ ?&lt;/button&gt;
+&lt;div popover id=&quot;note&quot;&gt;☾　21:00 UTC&lt;/div&gt;</code></pre><div class="topic-editor" hidden data-edit="HTML&#x27;yi düzenle" data-run="Sonucu göster" data-retry="Tekrar dene"><textarea aria-label="HTML&#x27;yi düzenle" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTML&#x27;yi düzenle</button><button type="button" data-reset-topic>Sıfırla</button></div></div>
+    <div class="topic-result"><h3>Tarayıcı önizlemesi</h3><iframe title="Popover&#x27;ı açma ve kapatma · Tarayıcı önizlemesi" src="/w3school/assets/demos/html/browser-apis/popover.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="storage">
+  <h2>Yerel ve oturum depolama</h2>
+  <p>Her ikisi de dizeleri anahtara göre saklar. Yerel depolama sekmeden daha uzun süre dayanabilir; oturum depolama alanı o sekme oturumuna aittir. Kutular kayıtlı bir anahtarı ve onun döndürülen değerini gösterir.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>JavaScript</h3><pre dir="ltr"><code>localStorage.setItem(&quot;sky&quot;,&quot;Moon&quot;);
+localStorage.getItem(&quot;sky&quot;); // &quot;Moon&quot;
+sessionStorage.setItem(&quot;step&quot;,&quot;2&quot;);</code></pre></div>
+    <div class="topic-result"><h3>Diyagram</h3><iframe title="Yerel ve oturum depolama · Diyagram" src="/w3school/assets/demos/html/browser-apis/storage.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="worker">
+  <h2>İşi ana iş parçacığından taşıma</h2>
+  <p>Bir çalışana bir numara gönderin ve sonucu mesaj olarak alın. Çalışan belgeyi doğrudan güncelleyemez.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>JavaScript</h3><pre dir="ltr"><code>// main.js
+const w = new Worker(&quot;double.js&quot;);
+w.onmessage = e =&gt; display(e.data);
+w.postMessage(21);
+// double.js
+onmessage = e =&gt; postMessage(e.data * 2);</code></pre></div>
+    <div class="topic-result"><h3>Diyagram</h3><iframe title="İşi ana iş parçacığından taşıma · Diyagram" src="/w3school/assets/demos/html/browser-apis/worker.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="events">
+  <h2>Sunucu tarafından gönderilen olaylar</h2>
+  <p>Kalıcı bir bağlantı, birden fazla olayı sunucudan tarayıcıya taşır. Akışın yerel çiziminde ilerlemek için oku tıklayın.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>JavaScript</h3><pre dir="ltr"><code>const stream = new EventSource(&quot;/sky-stream&quot;);
+stream.onmessage = e =&gt; display(e.data);
+// server: text/event-stream
+// data: 21:01 followed by a blank line</code></pre></div>
+    <div class="topic-result"><h3>Diyagram</h3><iframe title="Sunucu tarafından gönderilen olaylar · Diyagram" src="/w3school/assets/demos/html/browser-apis/events.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<nav class="paging"><a href="/w3school/tr/html/inclusive/"><small>Önceki ders</small>Etkileşim yoluyla erişilebilirlik</a><a href="/w3school/tr/html/publishing/"><small>Sonraki ders</small>Performans ve keşif</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

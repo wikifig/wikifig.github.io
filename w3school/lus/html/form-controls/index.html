@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="lus" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>Form control thlan dan tur · Thlalak ah HTML a awm · WikiFig</title>
+<meta name="description" content="Radio button hming inang te hian duhthlan tur pakhat an nei a. Checkbox pahnih hi thlan theih a ni.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/lus/html/form-controls/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/atlas.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/lus/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/lus/html/">HTML</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/lus/html/form-controls/">Form control thlan dan tur</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="Course outline a ni"><i class="sidebar-icon" aria-hidden="true"></i><span>Course outline a ni</span></summary><nav aria-label="Course outline a ni"><a class="lesson-link" href="/w3school/lus/html/"><span>Course thlirletna</span></a><section><h3>Structure leh thuziak (text) te</h3><a class="lesson-link" href="/w3school/lus/html/first-page/"><span class="ordinal">01</span><span>Khawi atang nge page pakhat chu a intan?</span></a><a class="lesson-link" href="/w3school/lus/html/dom-tree/"><span class="ordinal">02</span><span>Engtin nge tags hi thingah a lo chang?</span></a><a class="lesson-link" href="/w3school/lus/html/text/"><span class="ordinal">03</span><span>Thumalte hi hierarchy pe rawh</span></a><a class="lesson-link" href="/w3school/lus/html/lists/"><span class="ordinal">04</span><span>Engtikah nge order hi a pawimawh?</span></a></section><section><h3>Link leh data te</h3><a class="lesson-link" href="/w3school/lus/html/links/"><span class="ordinal">05</span><span>Engtin nge link hian a target a hmuh theih?</span></a><a class="lesson-link" href="/w3school/lus/html/images/"><span class="ordinal">06</span><span>Image pakhat a bo chuan eng nge thleng?</span></a><a class="lesson-link" href="/w3school/lus/html/tables/"><span class="ordinal">07</span><span>Table pakhat chu row leh column khatin chhiar rawh</span></a><a class="lesson-link" href="/w3school/lus/html/styles/"><span class="ordinal">08</span><span>Eng element nge style pakhat insem?</span></a></section><section><h3>Layout leh inzawmna</h3><a class="lesson-link" href="/w3school/lus/html/landmarks/"><span class="ordinal">09</span><span>Page chu map pe rawh</span></a><a class="lesson-link" href="/w3school/lus/html/forms/"><span class="ordinal">10</span><span>Label pakhat chu field pakhatah connect rawh</span></a><a class="lesson-link" href="/w3school/lus/html/details/"><span class="ordinal">11</span><span>Thil hmuhchhuah thup tak chu pholang rawh</span></a><a class="lesson-link" href="/w3school/lus/html/field-guide/"><span class="ordinal">12</span><span>Mahni field guide siam rawh</span></a></section><section><h3>Lemziak bung hrang hrang</h3><a class="lesson-link" href="/w3school/lus/html/markup/"><span class="ordinal">13</span><span>File, element leh attribute te a awm bawk</span></a><a class="lesson-link" href="/w3school/lus/html/reading/"><span class="ordinal">14</span><span>Thuziak, quotation leh character te</span></a><a class="lesson-link" href="/w3school/lus/html/type-and-color/"><span class="ordinal">15</span><span>Chhiar chi leh rawng mixing</span></a><a class="lesson-link" href="/w3school/lus/html/paint/"><span class="ordinal">16</span><span>Color leh CSS</span></a><a class="lesson-link" href="/w3school/lus/html/paths/"><span class="ordinal">17</span><span>Link, path leh embedded page te a awm bawk</span></a><a class="lesson-link" href="/w3school/lus/html/image-tools/"><span class="ordinal">18</span><span>Hmanlai thlalak leh chhanna pe thei source te</span></a><a class="lesson-link" href="/w3school/lus/html/table-lab/"><span class="ordinal">19</span><span>Table pakhata anatomy (anatomy) a ni</span></a><a class="lesson-link" href="/w3school/lus/html/page-layout/"><span class="ordinal">20</span><span>Layout leh responsive design a ni</span></a><a class="lesson-link" href="/w3school/lus/html/form-controls/" aria-current="page"><span class="ordinal">21</span><span>Form control thlan dan tur</span></a><div class="topic-links" role="group" aria-label="He bung chhunga thupui hrang hrangte"><a class="" href="#choices">Radio button leh checkbox te a awm bawk</a><a class="" href="#types">Input chi hrang hrang</a><a class="" href="#fields">Select, datalist leh textarea te chu a awm</a><a class="" href="#fieldset">Grouping nena inzawm field hrang hrang</a><a class="" href="#validation">A mamawh, range leh length</a><a class="" href="#attributes">Editable, read-only leh disable theih a ni</a><a class="" href="#submission">Action, method leh form te hian a override thin</a><a class="" href="#button">Button chi hrang hrang</a></div><a class="lesson-link" href="/w3school/lus/html/input-reference/"><span class="ordinal">22</span><span>Input chi hrang hrang leh submission kimchang</span></a><a class="lesson-link" href="/w3school/lus/html/dialogs/"><span class="ordinal">23</span><span>Button, dialog leh focus te a awm bawk</span></a><a class="lesson-link" href="/w3school/lus/html/vector-media/"><span class="ordinal">24</span><span>Graphics, video leh sound te a awm bawk</span></a><a class="lesson-link" href="/w3school/lus/html/inclusive/"><span class="ordinal">25</span><span>Inpawhna hmanga thlen theihna</span></a><a class="lesson-link" href="/w3school/lus/html/browser-apis/"><span class="ordinal">26</span><span>Browser API te chu thlalak ah a awm</span></a><a class="lesson-link" href="/w3school/lus/html/publishing/"><span class="ordinal">27</span><span>Performance leh thil hmuhchhuah</span></a></section><section><h3>Project hrang hrang leh reference te</h3><a class="lesson-link" href="/w3school/lus/html/mini-projects/"><span class="ordinal">28</span><span>Visual project pariat a awm</span></a><a class="lesson-link" href="/w3school/lus/html/field-reference/"><span class="ordinal">29</span><span>Hmuh theih HTML reference</span></a><a class="lesson-link" href="/w3school/lus/html/reference-map/"><span class="ordinal">30</span><span>Zawhna atanga reference thlengin</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>Form control thlan dan tur</h1></header><section class="topic-card" id="choices">
+  <h2>Radio button leh checkbox te a awm bawk</h2>
+  <p>Radio button hming inang te hian duhthlan tur pakhat an nei a. Checkbox pahnih hi thlan theih a ni.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML source atanga lo chhuak a ni</h3><pre dir="ltr"><code>&lt;label&gt;&lt;input type=&quot;radio&quot; name=&quot;sky&quot; checked&gt; N&lt;/label&gt;
+&lt;label&gt;&lt;input type=&quot;radio&quot; name=&quot;sky&quot;&gt; S&lt;/label&gt;&lt;hr&gt;
+&lt;label&gt;&lt;input type=&quot;checkbox&quot;&gt; A&lt;/label&gt;
+&lt;label&gt;&lt;input type=&quot;checkbox&quot;&gt; B&lt;/label&gt;</code></pre><div class="topic-editor" hidden data-edit="HTML edit rawh" data-run="Result entir rawh" data-retry="Ti leh teh"><textarea aria-label="HTML edit rawh" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTML edit rawh</button><button type="button" data-reset-topic>Reset rawh</button></div></div>
+    <div class="topic-result"><h3>Browser hmasa ber a ni</h3><iframe title="Radio button leh checkbox te a awm bawk · Browser hmasa ber a ni" src="/w3school/assets/demos/html/form-controls/choices.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="types">
+  <h2>Input chi hrang hrang</h2>
+  <p>Date, number, range leh color te hian browser hi control hrang hrang a pe vek a ni. Value tin hi thlak danglam tum ang che.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML source atanga lo chhuak a ni</h3><pre dir="ltr"><code>&lt;input type=&quot;date&quot; aria-label=&quot;Date&quot;&gt;
+&lt;input type=&quot;number&quot; min=&quot;0&quot; value=&quot;3&quot; aria-label=&quot;Count&quot;&gt;
+&lt;input type=&quot;range&quot; aria-label=&quot;Angle&quot;&gt;
+&lt;input type=&quot;color&quot; value=&quot;#19786b&quot; aria-label=&quot;Color&quot;&gt;</code></pre><div class="topic-editor" hidden data-edit="HTML edit rawh" data-run="Result entir rawh" data-retry="Ti leh teh"><textarea aria-label="HTML edit rawh" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTML edit rawh</button><button type="button" data-reset-topic>Reset rawh</button></div></div>
+    <div class="topic-result"><h3>Browser hmasa ber a ni</h3><iframe title="Input chi hrang hrang · Browser hmasa ber a ni" src="/w3school/assets/demos/html/form-controls/types.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="fields">
+  <h2>Select, datalist leh textarea te chu a awm</h2>
+  <p>A select chuan duhthlanna chu a khap tlat. Datalist hian value a suggest a, mahse text dang a pawm thung. Textarea pakhat hian line break te a humhim thin.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML source atanga lo chhuak a ni</h3><pre dir="ltr"><code>&lt;select aria-label=&quot;Sky&quot;&gt;&lt;option&gt;Moon&lt;/option&gt;&lt;option&gt;Mars&lt;/option&gt;&lt;/select&gt;
+&lt;input aria-label=&quot;Sky search&quot; list=&quot;sky&quot;&gt;&lt;datalist id=&quot;sky&quot;&gt;&lt;option value=&quot;Moon&quot;&gt;&lt;/datalist&gt;
+&lt;textarea aria-label=&quot;Notes&quot;&gt;21:00
+Moonrise&lt;/textarea&gt;</code></pre><div class="topic-editor" hidden data-edit="HTML edit rawh" data-run="Result entir rawh" data-retry="Ti leh teh"><textarea aria-label="HTML edit rawh" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTML edit rawh</button><button type="button" data-reset-topic>Reset rawh</button></div></div>
+    <div class="topic-result"><h3>Browser hmasa ber a ni</h3><iframe title="Select, datalist leh textarea te chu a awm · Browser hmasa ber a ni" src="/w3school/assets/demos/html/form-controls/fields.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="fieldset">
+  <h2>Grouping nena inzawm field hrang hrang</h2>
+  <p>Fieldset hian a kaihhnawih control te a huam vek a. A thawnthuah chuan he pawl hming hi a pum pui a ni.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML source atanga lo chhuak a ni</h3><pre dir="ltr"><code>&lt;fieldset&gt;&lt;legend&gt;UTC&lt;/legend&gt;
+&lt;label&gt;Start &lt;input type=&quot;time&quot;&gt;&lt;/label&gt;
+&lt;label&gt;End &lt;input type=&quot;time&quot;&gt;&lt;/label&gt;&lt;/fieldset&gt;</code></pre><div class="topic-editor" hidden data-edit="HTML edit rawh" data-run="Result entir rawh" data-retry="Ti leh teh"><textarea aria-label="HTML edit rawh" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTML edit rawh</button><button type="button" data-reset-topic>Reset rawh</button></div></div>
+    <div class="topic-result"><h3>Browser hmasa ber a ni</h3><iframe title="Grouping nena inzawm field hrang hrang · Browser hmasa ber a ni" src="/w3school/assets/demos/html/form-controls/fieldset.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="validation">
+  <h2>A mamawh, range leh length</h2>
+  <p>Value empty submit la, chutah chuan limits pawn lam value submit rawh. Browser validation chuan a pahnih hian a titawp vek.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML source atanga lo chhuak a ni</h3><pre dir="ltr"><code>&lt;form&gt;&lt;label&gt;1–9 &lt;input type=&quot;number&quot; required min=&quot;1&quot; max=&quot;9&quot;&gt;&lt;/label&gt;
+&lt;button&gt;✓&lt;/button&gt;&lt;/form&gt;</code></pre><div class="topic-editor" hidden data-edit="HTML edit rawh" data-run="Result entir rawh" data-retry="Ti leh teh"><textarea aria-label="HTML edit rawh" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTML edit rawh</button><button type="button" data-reset-topic>Reset rawh</button></div></div>
+    <div class="topic-result"><h3>Browser hmasa ber a ni</h3><iframe title="A mamawh, range leh length · Browser hmasa ber a ni" src="/w3school/assets/demos/html/form-controls/validation.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="attributes">
+  <h2>Editable, read-only leh disable theih a ni</h2>
+  <p>Field hmasa ber chauh edit theih a ni. Readonly field a thehlut a; a disabled field chu a awm lo.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML source atanga lo chhuak a ni</h3><pre dir="ltr"><code>&lt;input aria-label=&quot;A&quot; name=&quot;a&quot; value=&quot;A&quot;&gt;
+&lt;input aria-label=&quot;B&quot; name=&quot;b&quot; value=&quot;B&quot; readonly&gt;
+&lt;input aria-label=&quot;C&quot; name=&quot;c&quot; value=&quot;C&quot; disabled&gt;</code></pre><div class="topic-editor" hidden data-edit="HTML edit rawh" data-run="Result entir rawh" data-retry="Ti leh teh"><textarea aria-label="HTML edit rawh" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTML edit rawh</button><button type="button" data-reset-topic>Reset rawh</button></div></div>
+    <div class="topic-result"><h3>Browser hmasa ber a ni</h3><iframe title="Editable, read-only leh disable theih a ni · Browser hmasa ber a ni" src="/w3school/assets/demos/html/form-controls/attributes.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="submission">
+  <h2>Action, method leh form te hian a override thin</h2>
+  <p>Action hian destination a thlang thin. Submit button hian submission pakhat chauh atan form method leh destination chu a override thei a ni.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML source atanga lo chhuak a ni</h3><pre dir="ltr"><code>&lt;form action=&quot;/search&quot; method=&quot;get&quot;&gt;
+ &lt;input name=&quot;q&quot; value=&quot;moon&quot;&gt;
+ &lt;button&gt;GET&lt;/button&gt;
+ &lt;button formaction=&quot;/save&quot; formmethod=&quot;post&quot;&gt;POST&lt;/button&gt;
+&lt;/form&gt;</code></pre></div>
+    <div class="topic-result"><h3>Diagram hmanga siam a ni</h3><iframe title="Action, method leh form te hian a override thin · Diagram hmanga siam a ni" src="/w3school/assets/demos/html/form-controls/submission.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="button">
+  <h2>Button chi hrang hrang</h2>
+  <p>Field ah khan type la, reset rawh. Type button button pakhat hian submit action built-in a nei lo.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML source atanga lo chhuak a ni</h3><pre dir="ltr"><code>&lt;form&gt;&lt;input aria-label=&quot;Name&quot; value=&quot;Io&quot;&gt;
+&lt;button type=&quot;reset&quot;&gt;Reset&lt;/button&gt;
+&lt;button type=&quot;button&quot;&gt;Button&lt;/button&gt;&lt;/form&gt;</code></pre><div class="topic-editor" hidden data-edit="HTML edit rawh" data-run="Result entir rawh" data-retry="Ti leh teh"><textarea aria-label="HTML edit rawh" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTML edit rawh</button><button type="button" data-reset-topic>Reset rawh</button></div></div>
+    <div class="topic-result"><h3>Browser hmasa ber a ni</h3><iframe title="Button chi hrang hrang · Browser hmasa ber a ni" src="/w3school/assets/demos/html/form-controls/button.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<nav class="paging"><a href="/w3school/lus/html/page-layout/"><small>Zirlai hmasa ber</small>Layout leh responsive design a ni</a><a href="/w3school/lus/html/input-reference/"><small>Zirlai dawt leh tur</small>Input chi hrang hrang leh submission kimchang</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

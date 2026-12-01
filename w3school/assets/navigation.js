@@ -9,7 +9,40 @@ if (sidebar) {
     try { expanded = localStorage.getItem(preferenceKey) !== 'closed'; } catch {}
     sidebar.open = desktop.matches && expanded;
   }
+  let frame = 0;
+  function fitSidebar() {
+    frame = 0;
+    if (desktop.matches) {
+      const top = Math.max(16, sidebar.getBoundingClientRect().top);
+      sidebar.style.setProperty('--sidebar-top', top + 'px');
+    }
+  }
+  function scheduleFit() {
+    if (!frame) frame = requestAnimationFrame(fitSidebar);
+  }
   restoreSidebar();
+  fitSidebar();
+  window.addEventListener('scroll', scheduleFit, {passive:true});
+  window.addEventListener('resize', scheduleFit);
+  const current = sidebar.querySelector('[aria-current="page"]');
+  if (desktop.matches && sidebar.open && current) {
+    const offset = current.getBoundingClientRect().top - sidebar.getBoundingClientRect().top;
+    if (offset > sidebar.clientHeight - current.offsetHeight) sidebar.scrollTop += offset - sidebar.clientHeight / 3;
+  }
+  const topicLinks = sidebar.querySelectorAll('.topic-links a');
+  function markTopic() {
+    for (const link of topicLinks) {
+      if (link.hash === location.hash) link.setAttribute('aria-current', 'location');
+      else link.removeAttribute('aria-current');
+    }
+  }
+  markTopic();
+  window.addEventListener('hashchange', markTopic);
+  for (const link of topicLinks) {
+    link.addEventListener('click', () => {
+      if (!desktop.matches) sidebar.open = false;
+    });
+  }
   desktop.addEventListener('change', restoreSidebar);
   window.addEventListener('pageshow', event => {
     if (event.persisted) restoreSidebar();

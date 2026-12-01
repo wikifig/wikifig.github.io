@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="cs" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>Výkon a objevování · HTML v obrázcích · WikiFig</title>
+<meta name="description" content="Líné načítání umožňuje prohlížeči odložit obrázek mimo obrazovku. Zarezervujte si jeho rozměry, aby text zůstal na místě.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/cs/html/publishing/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/atlas.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/cs/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/cs/html/">HTML</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/cs/html/publishing/">Výkon a objevování</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="Osnova kurzu"><i class="sidebar-icon" aria-hidden="true"></i><span>Osnova kurzu</span></summary><nav aria-label="Osnova kurzu"><a class="lesson-link" href="/w3school/cs/html/"><span>Přehled kurzu</span></a><section><h3>Struktura a text</h3><a class="lesson-link" href="/w3school/cs/html/first-page/"><span class="ordinal">01</span><span>Kde začíná stránka?</span></a><a class="lesson-link" href="/w3school/cs/html/dom-tree/"><span class="ordinal">02</span><span>Jak se z tagů stane strom?</span></a><a class="lesson-link" href="/w3school/cs/html/text/"><span class="ordinal">03</span><span>Dejte slovům hierarchii</span></a><a class="lesson-link" href="/w3school/cs/html/lists/"><span class="ordinal">04</span><span>Kdy na pořadí záleží?</span></a></section><section><h3>Odkazy a data</h3><a class="lesson-link" href="/w3school/cs/html/links/"><span class="ordinal">05</span><span>Jak odkaz najde svůj cíl?</span></a><a class="lesson-link" href="/w3school/cs/html/images/"><span class="ordinal">06</span><span>Co se stane, když obrázek chybí?</span></a><a class="lesson-link" href="/w3school/cs/html/tables/"><span class="ordinal">07</span><span>Přečtěte si tabulku po řádcích a sloupcích</span></a><a class="lesson-link" href="/w3school/cs/html/styles/"><span class="ordinal">08</span><span>Které prvky sdílejí styl?</span></a></section><section><h3>Rozložení a interakce</h3><a class="lesson-link" href="/w3school/cs/html/landmarks/"><span class="ordinal">09</span><span>Dejte stránce mapu</span></a><a class="lesson-link" href="/w3school/cs/html/forms/"><span class="ordinal">10</span><span>Připojte štítek k poli</span></a><a class="lesson-link" href="/w3school/cs/html/details/"><span class="ordinal">11</span><span>Odhalte skryté pozorování</span></a><a class="lesson-link" href="/w3school/cs/html/field-guide/"><span class="ordinal">12</span><span>Sestavte si svého vlastního terénního průvodce</span></a></section><section><h3>Ilustrované kapitoly</h3><a class="lesson-link" href="/w3school/cs/html/markup/"><span class="ordinal">13</span><span>Soubory, prvky a atributy</span></a><a class="lesson-link" href="/w3school/cs/html/reading/"><span class="ordinal">14</span><span>Text, citace a znaky</span></a><a class="lesson-link" href="/w3school/cs/html/type-and-color/"><span class="ordinal">15</span><span>Čtení typu a míchání barev</span></a><a class="lesson-link" href="/w3school/cs/html/paint/"><span class="ordinal">16</span><span>Barva a CSS</span></a><a class="lesson-link" href="/w3school/cs/html/paths/"><span class="ordinal">17</span><span>Odkazy, cesty a vložené stránky</span></a><a class="lesson-link" href="/w3school/cs/html/image-tools/"><span class="ordinal">18</span><span>Obrázky a responzivní zdroje</span></a><a class="lesson-link" href="/w3school/cs/html/table-lab/"><span class="ordinal">19</span><span>Anatomie stolu</span></a><a class="lesson-link" href="/w3school/cs/html/page-layout/"><span class="ordinal">20</span><span>Rozložení a responzivní design</span></a><a class="lesson-link" href="/w3school/cs/html/form-controls/"><span class="ordinal">21</span><span>Výběr ovládacího prvku formuláře</span></a><a class="lesson-link" href="/w3school/cs/html/input-reference/"><span class="ordinal">22</span><span>Typy vstupů a podrobnosti odeslání</span></a><a class="lesson-link" href="/w3school/cs/html/dialogs/"><span class="ordinal">23</span><span>Tlačítka, dialogy a zaměření</span></a><a class="lesson-link" href="/w3school/cs/html/vector-media/"><span class="ordinal">24</span><span>Grafika, video a zvuk</span></a><a class="lesson-link" href="/w3school/cs/html/inclusive/"><span class="ordinal">25</span><span>Přístupnost interakcí</span></a><a class="lesson-link" href="/w3school/cs/html/browser-apis/"><span class="ordinal">26</span><span>Rozhraní API prohlížeče v obrázcích</span></a><a class="lesson-link" href="/w3school/cs/html/publishing/" aria-current="page"><span class="ordinal">27</span><span>Výkon a objevování</span></a><div class="topic-links" role="group" aria-label="Témata v této kapitole"><a class="" href="#loading">Načíst nyní nebo později</a><a class="" href="#search">Stránka ve výsledcích vyhledávání</a><a class="" href="#language">Jazyk, písmo a region</a><a class="" href="#http">Požadavky, metody a stav</a><a class="" href="#units">Převod pixelů a ems</a></div></section><section><h3>Projekty a reference</h3><a class="lesson-link" href="/w3school/cs/html/mini-projects/"><span class="ordinal">28</span><span>Osm vizuálních projektů</span></a><a class="lesson-link" href="/w3school/cs/html/field-reference/"><span class="ordinal">29</span><span>Vizuální HTML reference</span></a><a class="lesson-link" href="/w3school/cs/html/reference-map/"><span class="ordinal">30</span><span>Od otázky k referenci</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>Výkon a objevování</h1></header><section class="topic-card" id="loading">
+  <h2>Načíst nyní nebo později</h2>
+  <p>Líné načítání umožňuje prohlížeči odložit obrázek mimo obrazovku. Zarezervujte si jeho rozměry, aby text zůstal na místě.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>zdroj HTML</h3><pre dir="ltr"><code>&lt;img src=&quot;moon.webp&quot; alt=&quot;Moon&quot;
+ width=&quot;320&quot; height=&quot;160&quot; loading=&quot;lazy&quot;&gt;</code></pre></div>
+    <div class="topic-result"><h3>Diagram</h3><iframe title="Načíst nyní nebo později · Diagram" src="/w3school/assets/demos/html/publishing/loading.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="search">
+  <h2>Stránka ve výsledcích vyhledávání</h2>
+  <p>Popisný název a shrnutí pomáhají čtenáři rozpoznat předmět. Příklad ukazuje jeden možný fragment vyhledávání.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>zdroj HTML</h3><pre dir="ltr"><code>&lt;title&gt;Moonrise map · Atlas&lt;/title&gt;
+&lt;meta name=&quot;description&quot; content=&quot;Find the Moon at 21:00 UTC.&quot;&gt;</code></pre></div>
+    <div class="topic-result"><h3>Diagram</h3><iframe title="Stránka ve výsledcích vyhledávání · Diagram" src="/w3school/assets/demos/html/publishing/search.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="language">
+  <h2>Jazyk, písmo a region</h2>
+  <p>První dílčí značka identifikuje jazyk. Volitelný skript nebo oblast učiní značku konkrétnější. Označte směr textu samostatně.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>zdroj HTML</h3><pre dir="ltr"><code>&lt;p lang=&quot;zh-Hant&quot;&gt;月亮&lt;/p&gt;
+&lt;p lang=&quot;en-GB&quot;&gt;Moon&lt;/p&gt;
+&lt;p lang=&quot;ar&quot; dir=&quot;rtl&quot;&gt;القمر&lt;/p&gt;</code></pre><div class="topic-editor" hidden data-edit="Upravit HTML" data-run="Zobrazit výsledek" data-retry="Zkuste to znovu"><textarea aria-label="Upravit HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Upravit HTML</button><button type="button" data-reset-topic>Resetovat</button></div></div>
+    <div class="topic-result"><h3>Náhled prohlížeče</h3><iframe title="Jazyk, písmo a region · Náhled prohlížeče" src="/w3school/assets/demos/html/publishing/language.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+<a class="topic-reference" href="https://www.w3schools.com/tags/ref_language_codes.asp">W3Schools · Jazyk, písmo a region</a></section>
+<section class="topic-card" id="http">
+  <h2>Požadavky, metody a stav</h2>
+  <p>GET načte zdroj. POST odesílá data ke zpracování. Odpověď má stav; porovnat úspěch, přesměrování a chybějící zdroj.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTTP</h3><pre dir="ltr"><code>GET /moon.html HTTP/1.1
+Host: atlas.example</code></pre></div>
+    <div class="topic-result"><h3>Diagram</h3><iframe title="Požadavky, metody a stav · Diagram" src="/w3school/assets/demos/html/publishing/http.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+<a class="topic-reference" href="https://www.w3schools.com/tags/ref_httpmessages.asp">W3Schools · Požadavky, metody a stav</a></section>
+<section class="topic-card" id="units">
+  <h2>Převod pixelů a ems</h2>
+  <p>Pro velikost písma em používá nadřazenou velikost písma. Změňte rodičovskou velikost a sledujte, že stejný faktor poskytne jiný výsledek v pixelech.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>zdroj HTML</h3><pre dir="ltr"><code>&lt;div style=&quot;font-size:16px&quot;&gt;&lt;b style=&quot;font-size:1.5em&quot;&gt;Aa&lt;/b&gt;&lt;/div&gt;</code></pre></div>
+    <div class="topic-result"><h3>Diagram</h3><iframe title="Převod pixelů a ems · Diagram" src="/w3school/assets/demos/html/publishing/units.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+<a class="topic-reference" href="https://www.w3schools.com/tags/ref_pxtoemconversion.asp">W3Schools · Převod pixelů a ems</a></section>
+<nav class="paging"><a href="/w3school/cs/html/browser-apis/"><small>Předchozí lekce</small>Rozhraní API prohlížeče v obrázcích</a><a href="/w3school/cs/html/mini-projects/"><small>Další lekce</small>Osm vizuálních projektů</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

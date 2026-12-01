@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="zu" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>Ukukhetha isilawuli sefomu · I-HTML ezithombeni · WikiFig</title>
+<meta name="description" content="Izinkinobho zomsakazo ezinegama elifanayo zabelana ngenketho eyodwa. Amabhokisi okuhlola angakhethwa womabili.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/zu/html/form-controls/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/atlas.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/zu/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/zu/html/">HTML</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/zu/html/form-controls/">Ukukhetha isilawuli sefomu</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="Uhlaka lwesifundo"><i class="sidebar-icon" aria-hidden="true"></i><span>Uhlaka lwesifundo</span></summary><nav aria-label="Uhlaka lwesifundo"><a class="lesson-link" href="/w3school/zu/html/"><span>Uhlolojikelele lwesifundo</span></a><section><h3>Isakhiwo nombhalo</h3><a class="lesson-link" href="/w3school/zu/html/first-page/"><span class="ordinal">01</span><span>Ikhasi liqala kuphi?</span></a><a class="lesson-link" href="/w3school/zu/html/dom-tree/"><span class="ordinal">02</span><span>Amathegi aba kanjani isihlahla?</span></a><a class="lesson-link" href="/w3school/zu/html/text/"><span class="ordinal">03</span><span>Nikeza amagama isigaba</span></a><a class="lesson-link" href="/w3school/zu/html/lists/"><span class="ordinal">04</span><span>I-oda libaluleke nini?</span></a></section><section><h3>Izixhumanisi nedatha</h3><a class="lesson-link" href="/w3school/zu/html/links/"><span class="ordinal">05</span><span>Isixhumanisi siyithola kanjani inhloso yaso?</span></a><a class="lesson-link" href="/w3school/zu/html/images/"><span class="ordinal">06</span><span>Kwenzekani uma isithombe singekho?</span></a><a class="lesson-link" href="/w3school/zu/html/tables/"><span class="ordinal">07</span><span>Funda ithebula ngomugqa nekholomu</span></a><a class="lesson-link" href="/w3school/zu/html/styles/"><span class="ordinal">08</span><span>Yiziphi izici ezabelana ngesitayela?</span></a></section><section><h3>Isakhiwo nokusebenzisana</h3><a class="lesson-link" href="/w3school/zu/html/landmarks/"><span class="ordinal">09</span><span>Nikeza ikhasi imephu</span></a><a class="lesson-link" href="/w3school/zu/html/forms/"><span class="ordinal">10</span><span>Xhuma ilebula enkambini</span></a><a class="lesson-link" href="/w3school/zu/html/details/"><span class="ordinal">11</span><span>Veza umbono ofihliwe</span></a><a class="lesson-link" href="/w3school/zu/html/field-guide/"><span class="ordinal">12</span><span>Zakhele owakho umhlahlandlela</span></a></section><section><h3>Izahluko ezinemifanekiso</h3><a class="lesson-link" href="/w3school/zu/html/markup/"><span class="ordinal">13</span><span>Amafayela, izakhi nezibaluli</span></a><a class="lesson-link" href="/w3school/zu/html/reading/"><span class="ordinal">14</span><span>Umbhalo, izingcaphuno kanye nezinhlamvu</span></a><a class="lesson-link" href="/w3school/zu/html/type-and-color/"><span class="ordinal">15</span><span>Uhlobo lokufunda nokuhlanganisa imibala</span></a><a class="lesson-link" href="/w3school/zu/html/paint/"><span class="ordinal">16</span><span>Umbala kanye ne-CSS</span></a><a class="lesson-link" href="/w3school/zu/html/paths/"><span class="ordinal">17</span><span>Izixhumanisi, izindlela namakhasi ashumekiwe</span></a><a class="lesson-link" href="/w3school/zu/html/image-tools/"><span class="ordinal">18</span><span>Izithombe nemithombo ephendulayo</span></a><a class="lesson-link" href="/w3school/zu/html/table-lab/"><span class="ordinal">19</span><span>I-Anatomy yetafula</span></a><a class="lesson-link" href="/w3school/zu/html/page-layout/"><span class="ordinal">20</span><span>Isakhiwo kanye nomklamo ophendulayo</span></a><a class="lesson-link" href="/w3school/zu/html/form-controls/" aria-current="page"><span class="ordinal">21</span><span>Ukukhetha isilawuli sefomu</span></a><div class="topic-links" role="group" aria-label="Izihloko kulesi sahluko"><a class="" href="#choices">Izinkinobho zomsakazo namabhokisi okuhlola</a><a class="" href="#types">Izinhlobo zokokufaka</a><a class="" href="#fields">Khetha, uhlu lwedatha nendawo yombhalo</a><a class="" href="#fieldset">Ukuqoqa izinkambu ezihlobene</a><a class="" href="#validation">Okudingekayo, ububanzi nobude</a><a class="" href="#attributes">Kuyahleleka, kufundeka kuphela futhi kukhutshaziwe</a><a class="" href="#submission">Isenzo, indlela kanye nokweqa kwefomu</a><a class="" href="#button">Izinhlobo zezinkinobho</a></div><a class="lesson-link" href="/w3school/zu/html/input-reference/"><span class="ordinal">22</span><span>Izinhlobo zokokufaka nemininingwane yokuthumela</span></a><a class="lesson-link" href="/w3school/zu/html/dialogs/"><span class="ordinal">23</span><span>Izinkinobho, izingxoxo kanye nokugxila</span></a><a class="lesson-link" href="/w3school/zu/html/vector-media/"><span class="ordinal">24</span><span>Imidwebo, ividiyo nomsindo</span></a><a class="lesson-link" href="/w3school/zu/html/inclusive/"><span class="ordinal">25</span><span>Ukufinyeleleka ngokusebenzisana</span></a><a class="lesson-link" href="/w3school/zu/html/browser-apis/"><span class="ordinal">26</span><span>Ama-API esiphequluli ezithombeni</span></a><a class="lesson-link" href="/w3school/zu/html/publishing/"><span class="ordinal">27</span><span>Ukusebenza nokutholakala</span></a></section><section><h3>Amaphrojekthi kanye nereferensi</h3><a class="lesson-link" href="/w3school/zu/html/mini-projects/"><span class="ordinal">28</span><span>Amaphrojekthi abukwayo ayisishiyagalombili</span></a><a class="lesson-link" href="/w3school/zu/html/field-reference/"><span class="ordinal">29</span><span>Ireferensi ye-HTML ebonakalayo</span></a><a class="lesson-link" href="/w3school/zu/html/reference-map/"><span class="ordinal">30</span><span>Kusukela embuzweni kuya kunkomba</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>Ukukhetha isilawuli sefomu</h1></header><section class="topic-card" id="choices">
+  <h2>Izinkinobho zomsakazo namabhokisi okuhlola</h2>
+  <p>Izinkinobho zomsakazo ezinegama elifanayo zabelana ngenketho eyodwa. Amabhokisi okuhlola angakhethwa womabili.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Umthombo we-HTML</h3><pre dir="ltr"><code>&lt;label&gt;&lt;input type=&quot;radio&quot; name=&quot;sky&quot; checked&gt; N&lt;/label&gt;
+&lt;label&gt;&lt;input type=&quot;radio&quot; name=&quot;sky&quot;&gt; S&lt;/label&gt;&lt;hr&gt;
+&lt;label&gt;&lt;input type=&quot;checkbox&quot;&gt; A&lt;/label&gt;
+&lt;label&gt;&lt;input type=&quot;checkbox&quot;&gt; B&lt;/label&gt;</code></pre><div class="topic-editor" hidden data-edit="Hlela i-HTML" data-run="Bonisa umphumela" data-retry="Zama futhi"><textarea aria-label="Hlela i-HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Hlela i-HTML</button><button type="button" data-reset-topic>Setha kabusha</button></div></div>
+    <div class="topic-result"><h3>Ukuhlola kuqala isiphequluli</h3><iframe title="Izinkinobho zomsakazo namabhokisi okuhlola · Ukuhlola kuqala isiphequluli" src="/w3school/assets/demos/html/form-controls/choices.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="types">
+  <h2>Izinhlobo zokokufaka</h2>
+  <p>Idethi, inombolo, ububanzi kanye nombala ngakunye kunikeza isiphequluli ukulawula okuhlukile. Zama ukushintsha inani ngalinye.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Umthombo we-HTML</h3><pre dir="ltr"><code>&lt;input type=&quot;date&quot; aria-label=&quot;Date&quot;&gt;
+&lt;input type=&quot;number&quot; min=&quot;0&quot; value=&quot;3&quot; aria-label=&quot;Count&quot;&gt;
+&lt;input type=&quot;range&quot; aria-label=&quot;Angle&quot;&gt;
+&lt;input type=&quot;color&quot; value=&quot;#19786b&quot; aria-label=&quot;Color&quot;&gt;</code></pre><div class="topic-editor" hidden data-edit="Hlela i-HTML" data-run="Bonisa umphumela" data-retry="Zama futhi"><textarea aria-label="Hlela i-HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Hlela i-HTML</button><button type="button" data-reset-topic>Setha kabusha</button></div></div>
+    <div class="topic-result"><h3>Ukuhlola kuqala isiphequluli</h3><iframe title="Izinhlobo zokokufaka · Ukuhlola kuqala isiphequluli" src="/w3school/assets/demos/html/form-controls/types.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="fields">
+  <h2>Khetha, uhlu lwedatha nendawo yombhalo</h2>
+  <p>Ukukhetha kukhawulela ukukhetha. Uhlu lwedatha luphakamisa amanani kodwa lwamukela omunye umbhalo. I-textarea igcina ukunqamuka komugqa.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Umthombo we-HTML</h3><pre dir="ltr"><code>&lt;select aria-label=&quot;Sky&quot;&gt;&lt;option&gt;Moon&lt;/option&gt;&lt;option&gt;Mars&lt;/option&gt;&lt;/select&gt;
+&lt;input aria-label=&quot;Sky search&quot; list=&quot;sky&quot;&gt;&lt;datalist id=&quot;sky&quot;&gt;&lt;option value=&quot;Moon&quot;&gt;&lt;/datalist&gt;
+&lt;textarea aria-label=&quot;Notes&quot;&gt;21:00
+Moonrise&lt;/textarea&gt;</code></pre><div class="topic-editor" hidden data-edit="Hlela i-HTML" data-run="Bonisa umphumela" data-retry="Zama futhi"><textarea aria-label="Hlela i-HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Hlela i-HTML</button><button type="button" data-reset-topic>Setha kabusha</button></div></div>
+    <div class="topic-result"><h3>Ukuhlola kuqala isiphequluli</h3><iframe title="Khetha, uhlu lwedatha nendawo yombhalo · Ukuhlola kuqala isiphequluli" src="/w3school/assets/demos/html/form-controls/fields.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="fieldset">
+  <h2>Ukuqoqa izinkambu ezihlobene</h2>
+  <p>Isethi yenkundla ifaka izilawuli ezihlobene. Inganekwane yayo ibiza iqembu lilonke.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Umthombo we-HTML</h3><pre dir="ltr"><code>&lt;fieldset&gt;&lt;legend&gt;UTC&lt;/legend&gt;
+&lt;label&gt;Start &lt;input type=&quot;time&quot;&gt;&lt;/label&gt;
+&lt;label&gt;End &lt;input type=&quot;time&quot;&gt;&lt;/label&gt;&lt;/fieldset&gt;</code></pre><div class="topic-editor" hidden data-edit="Hlela i-HTML" data-run="Bonisa umphumela" data-retry="Zama futhi"><textarea aria-label="Hlela i-HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Hlela i-HTML</button><button type="button" data-reset-topic>Setha kabusha</button></div></div>
+    <div class="topic-result"><h3>Ukuhlola kuqala isiphequluli</h3><iframe title="Ukuqoqa izinkambu ezihlobene · Ukuhlola kuqala isiphequluli" src="/w3school/assets/demos/html/form-controls/fieldset.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="validation">
+  <h2>Okudingekayo, ububanzi nobude</h2>
+  <p>Thumela inani elingenalutho bese kuba inani elingaphandle kwemikhawulo. Ukuqinisekisa isiphequluli kumisa kokubili.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Umthombo we-HTML</h3><pre dir="ltr"><code>&lt;form&gt;&lt;label&gt;1–9 &lt;input type=&quot;number&quot; required min=&quot;1&quot; max=&quot;9&quot;&gt;&lt;/label&gt;
+&lt;button&gt;✓&lt;/button&gt;&lt;/form&gt;</code></pre><div class="topic-editor" hidden data-edit="Hlela i-HTML" data-run="Bonisa umphumela" data-retry="Zama futhi"><textarea aria-label="Hlela i-HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Hlela i-HTML</button><button type="button" data-reset-topic>Setha kabusha</button></div></div>
+    <div class="topic-result"><h3>Ukuhlola kuqala isiphequluli</h3><iframe title="Okudingekayo, ububanzi nobude · Ukuhlola kuqala isiphequluli" src="/w3school/assets/demos/html/form-controls/validation.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="attributes">
+  <h2>Kuyahleleka, kufundeka kuphela futhi kukhutshaziwe</h2>
+  <p>Inkambu yokuqala kuphela engahlelwa. Kuthunyelwe inkambu yokufunda kuphela; inkambu ekhubazekile ayifakiwe.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Umthombo we-HTML</h3><pre dir="ltr"><code>&lt;input aria-label=&quot;A&quot; name=&quot;a&quot; value=&quot;A&quot;&gt;
+&lt;input aria-label=&quot;B&quot; name=&quot;b&quot; value=&quot;B&quot; readonly&gt;
+&lt;input aria-label=&quot;C&quot; name=&quot;c&quot; value=&quot;C&quot; disabled&gt;</code></pre><div class="topic-editor" hidden data-edit="Hlela i-HTML" data-run="Bonisa umphumela" data-retry="Zama futhi"><textarea aria-label="Hlela i-HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Hlela i-HTML</button><button type="button" data-reset-topic>Setha kabusha</button></div></div>
+    <div class="topic-result"><h3>Ukuhlola kuqala isiphequluli</h3><iframe title="Kuyahleleka, kufundeka kuphela futhi kukhutshaziwe · Ukuhlola kuqala isiphequluli" src="/w3school/assets/demos/html/form-controls/attributes.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="submission">
+  <h2>Isenzo, indlela kanye nokweqa kwefomu</h2>
+  <p>Isenzo sikhetha indawo okuyiwa kuyo. Inkinobho yokuhambisa ingabhala ngaphezulu indlela yefomu nendawo okuyiwa kuyo ukuthunyelwa okukodwa nje.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Umthombo we-HTML</h3><pre dir="ltr"><code>&lt;form action=&quot;/search&quot; method=&quot;get&quot;&gt;
+ &lt;input name=&quot;q&quot; value=&quot;moon&quot;&gt;
+ &lt;button&gt;GET&lt;/button&gt;
+ &lt;button formaction=&quot;/save&quot; formmethod=&quot;post&quot;&gt;POST&lt;/button&gt;
+&lt;/form&gt;</code></pre></div>
+    <div class="topic-result"><h3>Umdwebo</h3><iframe title="Isenzo, indlela kanye nokweqa kwefomu · Umdwebo" src="/w3school/assets/demos/html/form-controls/submission.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="button">
+  <h2>Izinhlobo zezinkinobho</h2>
+  <p>Thayipha inkambu, bese usetha kabusha. Inkinobho yohlobo lwenkinobho ayinaso isenzo sokuhambisa esakhelwe ngaphakathi.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Umthombo we-HTML</h3><pre dir="ltr"><code>&lt;form&gt;&lt;input aria-label=&quot;Name&quot; value=&quot;Io&quot;&gt;
+&lt;button type=&quot;reset&quot;&gt;Reset&lt;/button&gt;
+&lt;button type=&quot;button&quot;&gt;Button&lt;/button&gt;&lt;/form&gt;</code></pre><div class="topic-editor" hidden data-edit="Hlela i-HTML" data-run="Bonisa umphumela" data-retry="Zama futhi"><textarea aria-label="Hlela i-HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Hlela i-HTML</button><button type="button" data-reset-topic>Setha kabusha</button></div></div>
+    <div class="topic-result"><h3>Ukuhlola kuqala isiphequluli</h3><iframe title="Izinhlobo zezinkinobho · Ukuhlola kuqala isiphequluli" src="/w3school/assets/demos/html/form-controls/button.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<nav class="paging"><a href="/w3school/zu/html/page-layout/"><small>Isifundo esedlule</small>Isakhiwo kanye nomklamo ophendulayo</a><a href="/w3school/zu/html/input-reference/"><small>Isifundo esilandelayo</small>Izinhlobo zokokufaka nemininingwane yokuthumela</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

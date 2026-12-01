@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="iba" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>Susun atur enggau reka bentuk ti responsif · HTML dalam gambar · WikiFig</title>
+<meta name="description" content="Pembagian berengkah ba baris baru nitihka default. Spans bekunsi garis enggau orang ke berimbai pendiau enggau sida.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/iba/html/page-layout/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/atlas.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/iba/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/iba/html/">HTML</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/iba/html/page-layout/">Susun atur enggau reka bentuk ti responsif</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="Langkar kus"><i class="sidebar-icon" aria-hidden="true"></i><span>Langkar kus</span></summary><nav aria-label="Langkar kus"><a class="lesson-link" href="/w3school/iba/html/"><span>Tinjau kus</span></a><section><h3>Struktur enggau teks .</h3><a class="lesson-link" href="/w3school/iba/html/first-page/"><span class="ordinal">01</span><span>Dini endur siti-siti lambar berengkah?</span></a><a class="lesson-link" href="/w3school/iba/html/dom-tree/"><span class="ordinal">02</span><span>Baka ni tag nyadi pun kayu?</span></a><a class="lesson-link" href="/w3school/iba/html/text/"><span class="ordinal">03</span><span>Meri leka jaku hierarki .</span></a><a class="lesson-link" href="/w3school/iba/html/lists/"><span class="ordinal">04</span><span>Kemaya atur nya beguna?</span></a></section><section><h3>Pautan enggau data</h3><a class="lesson-link" href="/w3school/iba/html/links/"><span class="ordinal">05</span><span>Baka ni link tetemuka sasaran iya?</span></a><a class="lesson-link" href="/w3school/iba/html/images/"><span class="ordinal">06</span><span>Nama nyadi enti bisi gambar nadai?</span></a><a class="lesson-link" href="/w3school/iba/html/tables/"><span class="ordinal">07</span><span>Macha jadual nitihka baris enggau ruang .</span></a><a class="lesson-link" href="/w3school/iba/html/styles/"><span class="ordinal">08</span><span>Ni bagi elemen ti bekunsi gaya?</span></a></section><section><h3>Susun atur enggau interaksyen .</h3><a class="lesson-link" href="/w3school/iba/html/landmarks/"><span class="ordinal">09</span><span>Beri kar ngagai lambar nya .</span></a><a class="lesson-link" href="/w3school/iba/html/forms/"><span class="ordinal">10</span><span>Nyambung label ngagai bidang .</span></a><a class="lesson-link" href="/w3school/iba/html/details/"><span class="ordinal">11</span><span>Ngenataika perati ti dipendam .</span></a><a class="lesson-link" href="/w3school/iba/html/field-guide/"><span class="ordinal">12</span><span>Ngaga panduan lapangan kediri empu .</span></a></section><section><h3>Bab ti bisi gambar .</h3><a class="lesson-link" href="/w3school/iba/html/markup/"><span class="ordinal">13</span><span>Fail, elemen enggau atribut</span></a><a class="lesson-link" href="/w3school/iba/html/reading/"><span class="ordinal">14</span><span>Teks, jaku petik enggau urup</span></a><a class="lesson-link" href="/w3school/iba/html/type-and-color/"><span class="ordinal">15</span><span>Jenis macha enggau nyampur chura .</span></a><a class="lesson-link" href="/w3school/iba/html/paint/"><span class="ordinal">16</span><span>Warna enggau CSS</span></a><a class="lesson-link" href="/w3school/iba/html/paths/"><span class="ordinal">17</span><span>Paut, jalai enggau lambar ti diselitka</span></a><a class="lesson-link" href="/w3school/iba/html/image-tools/"><span class="ordinal">18</span><span>Gambar enggau sumber ti responsif</span></a><a class="lesson-link" href="/w3school/iba/html/table-lab/"><span class="ordinal">19</span><span>Anatomi mija</span></a><a class="lesson-link" href="/w3school/iba/html/page-layout/" aria-current="page"><span class="ordinal">20</span><span>Susun atur enggau reka bentuk ti responsif</span></a><div class="topic-links" role="group" aria-label="Topik dalam bab tu ."><a class="" href="#block">Blok enggau baris .</a><a class="" href="#float">Ngapung ngelingi gambar</a><a class="" href="#flex">Satu paksi enggau flexbox .</a><a class="" href="#grid">Dua paksi enggau grid .</a><a class="" href="#responsive">Siti layout, dua saiz skrin</a><a class="" href="#regions">Kandang menua lambar semantik</a></div><a class="lesson-link" href="/w3school/iba/html/form-controls/"><span class="ordinal">21</span><span>Milih pengawa ngawal pom .</span></a><a class="lesson-link" href="/w3school/iba/html/input-reference/"><span class="ordinal">22</span><span>Jenis input enggau penerang penganjung</span></a><a class="lesson-link" href="/w3school/iba/html/dialogs/"><span class="ordinal">23</span><span>Butang, dialog enggau fokus</span></a><a class="lesson-link" href="/w3school/iba/html/vector-media/"><span class="ordinal">24</span><span>Grafik, video enggau bunyi</span></a><a class="lesson-link" href="/w3school/iba/html/inclusive/"><span class="ordinal">25</span><span>Aksesibiliti nengah interaksyen</span></a><a class="lesson-link" href="/w3school/iba/html/browser-apis/"><span class="ordinal">26</span><span>API penyemak dalam gambar</span></a><a class="lesson-link" href="/w3school/iba/html/publishing/"><span class="ordinal">27</span><span>Prestasi enggau penemu .</span></a></section><section><h3>Projek enggau rujukan</h3><a class="lesson-link" href="/w3school/iba/html/mini-projects/"><span class="ordinal">28</span><span>Lapan projek visual</span></a><a class="lesson-link" href="/w3school/iba/html/field-reference/"><span class="ordinal">29</span><span>Rujukan HTML visual</span></a><a class="lesson-link" href="/w3school/iba/html/reference-map/"><span class="ordinal">30</span><span>Ari tanya ngagai referens .</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>Susun atur enggau reka bentuk ti responsif</h1></header><section class="topic-card" id="block">
+  <h2>Blok enggau baris .</h2>
+  <p>Pembagian berengkah ba baris baru nitihka default. Spans bekunsi garis enggau orang ke berimbai pendiau enggau sida.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Sumber HTML</h3><pre dir="ltr"><code>&lt;div style=&quot;background:#c5e4d3&quot;&gt;A&lt;/div&gt;
+&lt;div style=&quot;background:#f4deb3&quot;&gt;B&lt;/div&gt;
+&lt;span style=&quot;background:#c5e4d3&quot;&gt;A&lt;/span&gt; &lt;span style=&quot;background:#f4deb3&quot;&gt;B&lt;/span&gt;</code></pre><div class="topic-editor" hidden data-edit="Ngedit HTML" data-run="Tunjukka asil" data-retry="Uji baru"><textarea aria-label="Ngedit HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Ngedit HTML</button><button type="button" data-reset-topic>Atur baru</button></div></div>
+    <div class="topic-result"><h3>Pratonton penyemak</h3><iframe title="Blok enggau baris . · Pratonton penyemak" src="/w3school/assets/demos/html/page-layout/block.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="float">
+  <h2>Ngapung ngelingi gambar</h2>
+  <p>Float mindahka kutak ngagai siti tebing; baris teks ti nangkanka tu mungkus iya.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Sumber HTML</h3><pre dir="ltr"><code>&lt;b style=&quot;float:left;font-size:2rem;margin-right:.5rem&quot;&gt;☾&lt;/b&gt;
+&lt;p&gt;Moonrise · 20:12 · East · 4° · Horizon · 21:04 · 12°&lt;/p&gt;</code></pre><div class="topic-editor" hidden data-edit="Ngedit HTML" data-run="Tunjukka asil" data-retry="Uji baru"><textarea aria-label="Ngedit HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Ngedit HTML</button><button type="button" data-reset-topic>Atur baru</button></div></div>
+    <div class="topic-result"><h3>Pratonton penyemak</h3><iframe title="Ngapung ngelingi gambar · Pratonton penyemak" src="/w3school/assets/demos/html/page-layout/float.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="flex">
+  <h2>Satu paksi enggau flexbox .</h2>
+  <p>Flex ngagihka ruang ti bebas ba sepemanjai baris. Item tengah tumbuh dikena ngisi endur ti puang.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Sumber HTML</h3><pre dir="ltr"><code>&lt;div style=&quot;display:flex;gap:4px&quot;&gt;
+&lt;b&gt;A&lt;/b&gt;&lt;b style=&quot;flex:1;background:#b9dfcd&quot;&gt;B&lt;/b&gt;&lt;b&gt;C&lt;/b&gt;
+&lt;/div&gt;</code></pre><div class="topic-editor" hidden data-edit="Ngedit HTML" data-run="Tunjukka asil" data-retry="Uji baru"><textarea aria-label="Ngedit HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Ngedit HTML</button><button type="button" data-reset-topic>Atur baru</button></div></div>
+    <div class="topic-result"><h3>Pratonton penyemak</h3><iframe title="Satu paksi enggau flexbox . · Pratonton penyemak" src="/w3school/assets/demos/html/page-layout/flex.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="grid">
+  <h2>Dua paksi enggau grid .</h2>
+  <p>Grid ngulang trek tiang ti sama ba tiap baris. Kolom kedua bulih dua kali lipat bagi ruang ti bisi.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Sumber HTML</h3><pre dir="ltr"><code>&lt;div style=&quot;display:grid;grid-template-columns:1fr 2fr;gap:3px;background:#cadbd2&quot;&gt;
+&lt;b&gt;A&lt;/b&gt;&lt;b&gt;B&lt;/b&gt;&lt;b&gt;C&lt;/b&gt;&lt;b&gt;D&lt;/b&gt;&lt;/div&gt;</code></pre><div class="topic-editor" hidden data-edit="Ngedit HTML" data-run="Tunjukka asil" data-retry="Uji baru"><textarea aria-label="Ngedit HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Ngedit HTML</button><button type="button" data-reset-topic>Atur baru</button></div></div>
+    <div class="topic-result"><h3>Pratonton penyemak</h3><iframe title="Dua paksi enggau grid . · Pratonton penyemak" src="/w3school/assets/demos/html/page-layout/grid.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="responsive">
+  <h2>Siti layout, dua saiz skrin</h2>
+  <p>Tanya media ngubah ngira lajur lebuh bisi ruang ti chukup. Bandingka garis ti sempit enggau ti luas.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Sumber HTML</h3><pre dir="ltr"><code>&lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot;&gt;
+&lt;style&gt;.sky{display:grid}@media(min-width:600px){.sky{grid-template-columns:1fr 1fr}}&lt;/style&gt;</code></pre></div>
+    <div class="topic-result"><h3>Diagram</h3><iframe title="Siti layout, dua saiz skrin · Diagram" src="/w3school/assets/demos/html/page-layout/responsive.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="regions">
+  <h2>Kandang menua lambar semantik</h2>
+  <p>Header mantaika lambar, nav megai navigasyen, main ngundan isi primari, lalu footer nutup lambar.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Sumber HTML</h3><pre dir="ltr"><code>&lt;header&gt;Atlas&lt;/header&gt;&lt;nav&gt;Moon · Mars&lt;/nav&gt;
+&lt;main&gt;&lt;article&gt;☾ Moon&lt;/article&gt;&lt;/main&gt;&lt;footer&gt;© Atlas&lt;/footer&gt;</code></pre><div class="topic-editor" hidden data-edit="Ngedit HTML" data-run="Tunjukka asil" data-retry="Uji baru"><textarea aria-label="Ngedit HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Ngedit HTML</button><button type="button" data-reset-topic>Atur baru</button></div></div>
+    <div class="topic-result"><h3>Pratonton penyemak</h3><iframe title="Kandang menua lambar semantik · Pratonton penyemak" src="/w3school/assets/demos/html/page-layout/regions.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<nav class="paging"><a href="/w3school/iba/html/table-lab/"><small>Pelajar sebedau tu</small>Anatomi mija</a><a href="/w3school/iba/html/form-controls/"><small>Pelajar ti nangkanka tu</small>Milih pengawa ngawal pom .</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

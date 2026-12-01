@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="uz" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>Images and responsive sources · Rasmlardagi HTML · WikiFig</title>
+<meta name="description" content="Xuddi shu rasmning chap yoki o&#x27;ng qismini bosing. Har bir to&#x27;rtburchak boshqa bo&#x27;lakka ishora qiladi.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/uz/html/image-tools/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/atlas.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/uz/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/uz/html/">HTML</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/uz/html/image-tools/">Images and responsive sources</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="Kurs rejasi"><i class="sidebar-icon" aria-hidden="true"></i><span>Kurs rejasi</span></summary><nav aria-label="Kurs rejasi"><a class="lesson-link" href="/w3school/uz/html/"><span>Kurs haqida umumiy ma&#x27;lumot</span></a><section><h3>Struktura va matn</h3><a class="lesson-link" href="/w3school/uz/html/first-page/"><span class="ordinal">01</span><span>Sahifa qayerdan boshlanadi?</span></a><a class="lesson-link" href="/w3school/uz/html/dom-tree/"><span class="ordinal">02</span><span>Teglar qanday qilib daraxtga aylanadi?</span></a><a class="lesson-link" href="/w3school/uz/html/text/"><span class="ordinal">03</span><span>So&#x27;zlarning ierarxiyasini bering</span></a><a class="lesson-link" href="/w3school/uz/html/lists/"><span class="ordinal">04</span><span>Buyurtma qachon muhim?</span></a></section><section><h3>Havolalar va ma&#x27;lumotlar</h3><a class="lesson-link" href="/w3school/uz/html/links/"><span class="ordinal">05</span><span>Qanday qilib havola o&#x27;z maqsadini topadi?</span></a><a class="lesson-link" href="/w3school/uz/html/images/"><span class="ordinal">06</span><span>Agar rasm yo&#x27;qolsa nima bo&#x27;ladi?</span></a><a class="lesson-link" href="/w3school/uz/html/tables/"><span class="ordinal">07</span><span>Jadvalni satr va ustun bo&#x27;yicha o&#x27;qing</span></a><a class="lesson-link" href="/w3school/uz/html/styles/"><span class="ordinal">08</span><span>Qaysi elementlar uslubni birlashtiradi?</span></a></section><section><h3>Tartib va o&#x27;zaro ta&#x27;sir</h3><a class="lesson-link" href="/w3school/uz/html/landmarks/"><span class="ordinal">09</span><span>Sahifaga xaritani bering</span></a><a class="lesson-link" href="/w3school/uz/html/forms/"><span class="ordinal">10</span><span>Yorliqni maydonga ulang</span></a><a class="lesson-link" href="/w3school/uz/html/details/"><span class="ordinal">11</span><span>Yashirin kuzatuvni oching</span></a><a class="lesson-link" href="/w3school/uz/html/field-guide/"><span class="ordinal">12</span><span>O&#x27;zingizning dala yo&#x27;riqnomangizni yarating</span></a></section><section><h3>Tasvirlangan boblar</h3><a class="lesson-link" href="/w3school/uz/html/markup/"><span class="ordinal">13</span><span>Fayllar, elementlar va atributlar</span></a><a class="lesson-link" href="/w3school/uz/html/reading/"><span class="ordinal">14</span><span>Matn, iqtiboslar va belgilar</span></a><a class="lesson-link" href="/w3school/uz/html/type-and-color/"><span class="ordinal">15</span><span>O&#x27;qish turi va ranglarni aralashtirish</span></a><a class="lesson-link" href="/w3school/uz/html/paint/"><span class="ordinal">16</span><span>Rang va CSS</span></a><a class="lesson-link" href="/w3school/uz/html/paths/"><span class="ordinal">17</span><span>Havolalar, yo&#x27;llar va o&#x27;rnatilgan sahifalar</span></a><a class="lesson-link" href="/w3school/uz/html/image-tools/" aria-current="page"><span class="ordinal">18</span><span>Images and responsive sources</span></a><div class="topic-links" role="group" aria-label="Ushbu bobdagi mavzular"><a class="" href="#map">Rasmlar xaritalar</a><a class="" href="#background">Fon rasmlari</a><a class="" href="#picture">Rasm bilan badiiy yo&#x27;nalish</a><a class="" href="#resolution">Resolution and reserved space</a></div><a class="lesson-link" href="/w3school/uz/html/table-lab/"><span class="ordinal">19</span><span>Jadvalning anatomiyasi</span></a><a class="lesson-link" href="/w3school/uz/html/page-layout/"><span class="ordinal">20</span><span>Tartib va sezgir dizayn</span></a><a class="lesson-link" href="/w3school/uz/html/form-controls/"><span class="ordinal">21</span><span>Shakl boshqaruvini tanlash</span></a><a class="lesson-link" href="/w3school/uz/html/input-reference/"><span class="ordinal">22</span><span>Kirish turlari va taqdim etish tafsilotlari</span></a><a class="lesson-link" href="/w3school/uz/html/dialogs/"><span class="ordinal">23</span><span>Tugmalar, dialoglar va fokuslar</span></a><a class="lesson-link" href="/w3school/uz/html/vector-media/"><span class="ordinal">24</span><span>Grafika, video va ovoz</span></a><a class="lesson-link" href="/w3school/uz/html/inclusive/"><span class="ordinal">25</span><span>O&#x27;zaro aloqa orqali kirish imkoniyati</span></a><a class="lesson-link" href="/w3school/uz/html/browser-apis/"><span class="ordinal">26</span><span>Rasmlardagi brauzer API&#x27;lari</span></a><a class="lesson-link" href="/w3school/uz/html/publishing/"><span class="ordinal">27</span><span>Ishlash va kashfiyot</span></a></section><section><h3>Loyihalar va ma&#x27;lumotnomalar</h3><a class="lesson-link" href="/w3school/uz/html/mini-projects/"><span class="ordinal">28</span><span>Sakkizta vizual loyiha</span></a><a class="lesson-link" href="/w3school/uz/html/field-reference/"><span class="ordinal">29</span><span>Vizual HTML havolasi</span></a><a class="lesson-link" href="/w3school/uz/html/reference-map/"><span class="ordinal">30</span><span>Savoldan havolaga</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>Images and responsive sources</h1></header><section class="topic-card" id="map">
+  <h2>Rasmlar xaritalar</h2>
+  <p>Xuddi shu rasmning chap yoki o&#x27;ng qismini bosing. Har bir to&#x27;rtburchak boshqa bo&#x27;lakka ishora qiladi.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML manbasi</h3><pre dir="ltr"><code>&lt;img src=&quot;/pages/home/blue-marble.webp&quot; width=&quot;180&quot; height=&quot;64&quot; usemap=&quot;#sky&quot; alt=&quot;Earth&quot;&gt;
+&lt;map name=&quot;sky&quot;&gt;
+ &lt;area shape=&quot;rect&quot; coords=&quot;0,0,90,64&quot; href=&quot;#W&quot; alt=&quot;West&quot;&gt;
+ &lt;area shape=&quot;rect&quot; coords=&quot;91,0,180,64&quot; href=&quot;#E&quot; alt=&quot;East&quot;&gt;
+&lt;/map&gt;
+&lt;span id=&quot;W&quot;&gt;West&lt;/span&gt; · &lt;span id=&quot;E&quot;&gt;East&lt;/span&gt;</code></pre><div class="topic-editor" hidden data-edit="HTMLni tahrirlash" data-run="Natijani ko&#x27;rsatish" data-retry="Qayta urinib koʻring"><textarea aria-label="HTMLni tahrirlash" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTMLni tahrirlash</button><button type="button" data-reset-topic>Qayta tiklash</button></div></div>
+    <div class="topic-result"><h3>Brauzerni oldindan ko&#x27;rish</h3><iframe title="Rasmlar xaritalar · Brauzerni oldindan ko&#x27;rish" src="/w3school/assets/demos/html/image-tools/map.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="background">
+  <h2>Fon rasmlari</h2>
+  <p>Fon o&#x27;z matni orqasidagi qutini qoplashi mumkin. Muqobil matnga ega bo&#x27;lishi uchun img-ga mazmunli rasmlar qo&#x27;ying.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML manbasi</h3><pre dir="ltr"><code>&lt;div style=&quot;padding:24px;color:white;background:linear-gradient(#0007,#0007),url(/pages/home/blue-marble.webp) center/cover&quot;&gt;Earth&lt;/div&gt;</code></pre><div class="topic-editor" hidden data-edit="HTMLni tahrirlash" data-run="Natijani ko&#x27;rsatish" data-retry="Qayta urinib koʻring"><textarea aria-label="HTMLni tahrirlash" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTMLni tahrirlash</button><button type="button" data-reset-topic>Qayta tiklash</button></div></div>
+    <div class="topic-result"><h3>Brauzerni oldindan ko&#x27;rish</h3><iframe title="Fon rasmlari · Brauzerni oldindan ko&#x27;rish" src="/w3school/assets/demos/html/image-tools/background.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="picture">
+  <h2>Rasm bilan badiiy yo&#x27;nalish</h2>
+  <p>The first matching source wins. Yakuniy img zaxira va muqobil matnni taqdim etadi.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML manbasi</h3><pre dir="ltr"><code>&lt;picture&gt;
+ &lt;source media=&quot;(min-width: 700px)&quot; srcset=&quot;wide.jpg&quot;&gt;
+ &lt;img src=&quot;crop.jpg&quot; alt=&quot;Moon&quot;&gt;
+&lt;/picture&gt;</code></pre></div>
+    <div class="topic-result"><h3>Diagramma</h3><iframe title="Rasm bilan badiiy yo&#x27;nalish · Diagramma" src="/w3school/assets/demos/html/image-tools/picture.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="resolution">
+  <h2>Resolution and reserved space</h2>
+  <p>Ikkita rasm nomzodi bir xil CSS kengligini egallashi mumkin. Kenglik va balandlik yuklashdan oldin tomonlar nisbatini saqlab qoladi.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML manbasi</h3><pre dir="ltr"><code>&lt;img src=&quot;moon.png&quot; srcset=&quot;moon.png 1x, moon-2x.png 2x&quot;
+ width=&quot;80&quot; height=&quot;40&quot; alt=&quot;Moon&quot;&gt;</code></pre></div>
+    <div class="topic-result"><h3>Diagramma</h3><iframe title="Resolution and reserved space · Diagramma" src="/w3school/assets/demos/html/image-tools/resolution.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<nav class="paging"><a href="/w3school/uz/html/paths/"><small>Oldingi dars</small>Havolalar, yo&#x27;llar va o&#x27;rnatilgan sahifalar</a><a href="/w3school/uz/html/table-lab/"><small>Keyingi dars</small>Jadvalning anatomiyasi</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

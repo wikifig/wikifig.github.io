@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="no" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>Inndatatyper og innsendingsdetaljer · HTML i bilder · WikiFig</title>
+<meta name="description" content="Skriv inn passordfeltet for å se maskering. E-post- og URL-feltene sjekker formatene deres når skjemaet sendes inn.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/no/html/input-reference/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/atlas.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/no/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/no/html/">HTML</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/no/html/input-reference/">Inndatatyper og innsendingsdetaljer</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="Kursoversikt"><i class="sidebar-icon" aria-hidden="true"></i><span>Kursoversikt</span></summary><nav aria-label="Kursoversikt"><a class="lesson-link" href="/w3school/no/html/"><span>Kursoversikt</span></a><section><h3>Struktur og tekst</h3><a class="lesson-link" href="/w3school/no/html/first-page/"><span class="ordinal">01</span><span>Hvor begynner en side?</span></a><a class="lesson-link" href="/w3school/no/html/dom-tree/"><span class="ordinal">02</span><span>Hvordan blir tagger til et tre?</span></a><a class="lesson-link" href="/w3school/no/html/text/"><span class="ordinal">03</span><span>Gi ordene et hierarki</span></a><a class="lesson-link" href="/w3school/no/html/lists/"><span class="ordinal">04</span><span>Når er rekkefølgen viktig?</span></a></section><section><h3>Lenker og data</h3><a class="lesson-link" href="/w3school/no/html/links/"><span class="ordinal">05</span><span>Hvordan finner en lenke målet sitt?</span></a><a class="lesson-link" href="/w3school/no/html/images/"><span class="ordinal">06</span><span>Hva skjer hvis et bilde mangler?</span></a><a class="lesson-link" href="/w3school/no/html/tables/"><span class="ordinal">07</span><span>Les en tabell for rad og kolonne</span></a><a class="lesson-link" href="/w3school/no/html/styles/"><span class="ordinal">08</span><span>Hvilke elementer deler en stil?</span></a></section><section><h3>Layout og samhandling</h3><a class="lesson-link" href="/w3school/no/html/landmarks/"><span class="ordinal">09</span><span>Gi siden et kart</span></a><a class="lesson-link" href="/w3school/no/html/forms/"><span class="ordinal">10</span><span>Koble en etikett til et felt</span></a><a class="lesson-link" href="/w3school/no/html/details/"><span class="ordinal">11</span><span>Avslør en skjult observasjon</span></a><a class="lesson-link" href="/w3school/no/html/field-guide/"><span class="ordinal">12</span><span>Bygg din egen feltguide</span></a></section><section><h3>Illustrerte kapitler</h3><a class="lesson-link" href="/w3school/no/html/markup/"><span class="ordinal">13</span><span>Filer, elementer og attributter</span></a><a class="lesson-link" href="/w3school/no/html/reading/"><span class="ordinal">14</span><span>Tekst, sitater og tegn</span></a><a class="lesson-link" href="/w3school/no/html/type-and-color/"><span class="ordinal">15</span><span>Lesetype og blandingsfarger</span></a><a class="lesson-link" href="/w3school/no/html/paint/"><span class="ordinal">16</span><span>Farge og CSS</span></a><a class="lesson-link" href="/w3school/no/html/paths/"><span class="ordinal">17</span><span>Lenker, stier og innebygde sider</span></a><a class="lesson-link" href="/w3school/no/html/image-tools/"><span class="ordinal">18</span><span>Bilder og responsive kilder</span></a><a class="lesson-link" href="/w3school/no/html/table-lab/"><span class="ordinal">19</span><span>Anatomi av et bord</span></a><a class="lesson-link" href="/w3school/no/html/page-layout/"><span class="ordinal">20</span><span>Layout og responsivt design</span></a><a class="lesson-link" href="/w3school/no/html/form-controls/"><span class="ordinal">21</span><span>Velge en skjemakontroll</span></a><a class="lesson-link" href="/w3school/no/html/input-reference/" aria-current="page"><span class="ordinal">22</span><span>Inndatatyper og innsendingsdetaljer</span></a><div class="topic-links" role="group" aria-label="Emner i dette kapittelet"><a class="" href="#text-types">Tekst, e-post, URL og passord</a><a class="" href="#input-limits">Lengde, mønster og trinn</a><a class="" href="#extras">Fil, skjulte og flere verdier</a><a class="" href="#form-owner">Tilknytte en ekstern kontroll</a><a class="" href="#native-inputs">Tid, måned, søk og telefon</a></div><a class="lesson-link" href="/w3school/no/html/dialogs/"><span class="ordinal">23</span><span>Knapper, dialoger og fokus</span></a><a class="lesson-link" href="/w3school/no/html/vector-media/"><span class="ordinal">24</span><span>Grafikk, video og lyd</span></a><a class="lesson-link" href="/w3school/no/html/inclusive/"><span class="ordinal">25</span><span>Tilgjengelighet ved interaksjon</span></a><a class="lesson-link" href="/w3school/no/html/browser-apis/"><span class="ordinal">26</span><span>Nettleser-API-er i bilder</span></a><a class="lesson-link" href="/w3school/no/html/publishing/"><span class="ordinal">27</span><span>Ytelse og oppdagelse</span></a></section><section><h3>Prosjekter og referanse</h3><a class="lesson-link" href="/w3school/no/html/mini-projects/"><span class="ordinal">28</span><span>Åtte visuelle prosjekter</span></a><a class="lesson-link" href="/w3school/no/html/field-reference/"><span class="ordinal">29</span><span>Visuell HTML-referanse</span></a><a class="lesson-link" href="/w3school/no/html/reference-map/"><span class="ordinal">30</span><span>Fra spørsmål til referanse</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>Inndatatyper og innsendingsdetaljer</h1></header><section class="topic-card" id="text-types">
+  <h2>Tekst, e-post, URL og passord</h2>
+  <p>Skriv inn passordfeltet for å se maskering. E-post- og URL-feltene sjekker formatene deres når skjemaet sendes inn.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML-kilde</h3><pre dir="ltr"><code>&lt;form&gt;&lt;input aria-label=&quot;Email&quot; type=&quot;email&quot; placeholder=&quot;a@example.org&quot;&gt;&lt;input aria-label=&quot;URL&quot; type=&quot;url&quot; placeholder=&quot;https://&quot;&gt;&lt;input aria-label=&quot;Password&quot; type=&quot;password&quot; autocomplete=&quot;new-password&quot; placeholder=&quot;••••&quot;&gt; &lt;button&gt;✓&lt;/button&gt;&lt;/form&gt;</code></pre><div class="topic-editor" hidden data-edit="Rediger HTML" data-run="Vis resultat" data-retry="Prøv igjen"><textarea aria-label="Rediger HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Rediger HTML</button><button type="button" data-reset-topic>Tilbakestill</button></div></div>
+    <div class="topic-result"><h3>Forhåndsvisning av nettleser</h3><iframe title="Tekst, e-post, URL og passord · Forhåndsvisning av nettleser" src="/w3school/assets/demos/html/input-reference/text-types.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="input-limits">
+  <h2>Lengde, mønster og trinn</h2>
+  <p>Skriv inn en tobokstavskode. Tekstfeltet begrenser lengden og kontrollerer store bokstaver; nummerfeltet går videre i trinn på to.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML-kilde</h3><pre dir="ltr"><code>&lt;form&gt;&lt;input aria-label=&quot;Code&quot; placeholder=&quot;AB&quot; required maxlength=&quot;2&quot; pattern=&quot;[A-Z]{2}&quot;&gt;
+&lt;input aria-label=&quot;Count&quot; type=&quot;number&quot; step=&quot;2&quot; value=&quot;0&quot;&gt; &lt;button&gt;✓&lt;/button&gt;&lt;/form&gt;</code></pre><div class="topic-editor" hidden data-edit="Rediger HTML" data-run="Vis resultat" data-retry="Prøv igjen"><textarea aria-label="Rediger HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Rediger HTML</button><button type="button" data-reset-topic>Tilbakestill</button></div></div>
+    <div class="topic-result"><h3>Forhåndsvisning av nettleser</h3><iframe title="Lengde, mønster og trinn · Forhåndsvisning av nettleser" src="/w3school/assets/demos/html/input-reference/input-limits.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="extras">
+  <h2>Fil, skjulte og flere verdier</h2>
+  <p>En filvelger kan godta flere filer. Et skjult felt reiser med skjemaet selv om det ikke har noen synlig kontroll.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML-kilde</h3><pre dir="ltr"><code>&lt;input aria-label=&quot;Images&quot; type=&quot;file&quot; accept=&quot;image/*&quot; multiple&gt;
+&lt;input type=&quot;hidden&quot; name=&quot;album&quot; value=&quot;sky&quot;&gt;</code></pre></div>
+    <div class="topic-result"><h3>Diagram</h3><iframe title="Fil, skjulte og flere verdier · Diagram" src="/w3school/assets/demos/html/input-reference/extras.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="form-owner">
+  <h2>Tilknytte en ekstern kontroll</h2>
+  <p>En kontroll kan sitte utenfor et skjema og fortsatt tilhøre det. Formattributtet peker på skjema-ID-en.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML-kilde</h3><pre dir="ltr"><code>&lt;form id=&quot;log&quot;&gt;&lt;/form&gt;
+&lt;input form=&quot;log&quot; name=&quot;sky&quot; value=&quot;Moon&quot; aria-label=&quot;Sky&quot;&gt;
+&lt;button form=&quot;log&quot;&gt;✓&lt;/button&gt;</code></pre><div class="topic-editor" hidden data-edit="Rediger HTML" data-run="Vis resultat" data-retry="Prøv igjen"><textarea aria-label="Rediger HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Rediger HTML</button><button type="button" data-reset-topic>Tilbakestill</button></div></div>
+    <div class="topic-result"><h3>Forhåndsvisning av nettleser</h3><iframe title="Tilknytte en ekstern kontroll · Forhåndsvisning av nettleser" src="/w3school/assets/demos/html/input-reference/form-owner.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="native-inputs">
+  <h2>Tid, måned, søk og telefon</h2>
+  <p>Prøv kontrollene. Inndatatype gir nettleseren et hint for en velger eller tastatur; den nøyaktige widgeten varierer fra enhet til enhet.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML-kilde</h3><pre dir="ltr"><code>&lt;input aria-label=&quot;Time&quot; type=&quot;time&quot;&gt;&lt;input aria-label=&quot;Month&quot; type=&quot;month&quot;&gt;
+&lt;input aria-label=&quot;Search&quot; type=&quot;search&quot; placeholder=&quot;⌕&quot;&gt;&lt;input aria-label=&quot;Telephone&quot; type=&quot;tel&quot; placeholder=&quot;+65&quot;&gt;</code></pre><div class="topic-editor" hidden data-edit="Rediger HTML" data-run="Vis resultat" data-retry="Prøv igjen"><textarea aria-label="Rediger HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Rediger HTML</button><button type="button" data-reset-topic>Tilbakestill</button></div></div>
+    <div class="topic-result"><h3>Forhåndsvisning av nettleser</h3><iframe title="Tid, måned, søk og telefon · Forhåndsvisning av nettleser" src="/w3school/assets/demos/html/input-reference/native-inputs.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<nav class="paging"><a href="/w3school/no/html/form-controls/"><small>Forrige leksjon</small>Velge en skjemakontroll</a><a href="/w3school/no/html/dialogs/"><small>Neste leksjon</small>Knapper, dialoger og fokus</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

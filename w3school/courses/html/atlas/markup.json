@@ -1,0 +1,31 @@
+{
+  "id": "markup",
+  "topics": [
+    {
+      "id": "editor",
+      "code": "<h1>Atlas</h1>",
+      "demo": "<div class=\"flow\"><b>index.html</b><i>→</i><b>&lt;h1&gt;Atlas&lt;/h1&gt;</b><i>→</i><b>Atlas</b></div>"
+    },
+    {
+      "id": "document",
+      "code": "<!doctype html>\n<html lang=\"en\">\n<head><title>Atlas</title></head>\n<body><h1>Orbit</h1></body>\n</html>",
+      "demo": "<div class=\"flow\"><b>&lt;html&gt;</b><i>→</i><b>&lt;body&gt;</b><i>→</i><b>&lt;h1&gt;Orbit&lt;/h1&gt;</b></div>"
+    },
+    {
+      "id": "element",
+      "code": "<p>East<br>West</p>"
+    },
+    {
+      "id": "attributes",
+      "code": "3 / 4 <progress value=\"3\" max=\"4\"></progress><br>\n3 / 8 <progress value=\"3\" max=\"8\"></progress>"
+    },
+    {
+      "id": "comments",
+      "code": "<p>North <!-- working note --> Star</p>"
+    },
+    {
+      "id": "style-guide",
+      "code": "<article lang=\"en\">\n  <h2>Moon</h2>\n  <p>Orbit 01</p>\n</article>"
+    }
+  ]
+}

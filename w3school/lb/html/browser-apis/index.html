@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="lb" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>Browser APIs a Biller · HTML a Biller · WikiFig</title>
+<meta name="description" content="Klickt op de Knäppchen. Den Handler ännert een Ausgangsnode; de Rescht vun der Säit bleift op der Plaz.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/lb/html/browser-apis/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/atlas.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/lb/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/lb/html/">HTML</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/lb/html/browser-apis/">Browser APIs a Biller</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="Course Iwwerleeung"><i class="sidebar-icon" aria-hidden="true"></i><span>Course Iwwerleeung</span></summary><nav aria-label="Course Iwwerleeung"><a class="lesson-link" href="/w3school/lb/html/"><span>Course Iwwersiicht</span></a><section><h3>Struktur an Text</h3><a class="lesson-link" href="/w3school/lb/html/first-page/"><span class="ordinal">01</span><span>Wou fänkt eng Säit un?</span></a><a class="lesson-link" href="/w3school/lb/html/dom-tree/"><span class="ordinal">02</span><span>Wéi ginn Tags e Bam?</span></a><a class="lesson-link" href="/w3school/lb/html/text/"><span class="ordinal">03</span><span>Gitt Wierder eng Hierarchie</span></a><a class="lesson-link" href="/w3school/lb/html/lists/"><span class="ordinal">04</span><span>Wéini ass d&#x27;Uerdnung wichteg?</span></a></section><section><h3>Linken an Daten</h3><a class="lesson-link" href="/w3school/lb/html/links/"><span class="ordinal">05</span><span>Wéi fënnt e Link säin Zil?</span></a><a class="lesson-link" href="/w3school/lb/html/images/"><span class="ordinal">06</span><span>Wat geschitt wann e Bild fehlt?</span></a><a class="lesson-link" href="/w3school/lb/html/tables/"><span class="ordinal">07</span><span>Liest eng Tabell no Zeil a Kolonn</span></a><a class="lesson-link" href="/w3school/lb/html/styles/"><span class="ordinal">08</span><span>Wéi eng Elementer deelen e Stil?</span></a></section><section><h3>Layout an Interaktioun</h3><a class="lesson-link" href="/w3school/lb/html/landmarks/"><span class="ordinal">09</span><span>Gitt der Säit eng Kaart</span></a><a class="lesson-link" href="/w3school/lb/html/forms/"><span class="ordinal">10</span><span>Connect engem Label zu engem Terrain</span></a><a class="lesson-link" href="/w3school/lb/html/details/"><span class="ordinal">11</span><span>Opzeweisen eng verstoppt Observatioun</span></a><a class="lesson-link" href="/w3school/lb/html/field-guide/"><span class="ordinal">12</span><span>Baut Ären eegene Feldguide</span></a></section><section><h3>Illustréiert Kapitelen</h3><a class="lesson-link" href="/w3school/lb/html/markup/"><span class="ordinal">13</span><span>Dateien, Elementer an Attributer</span></a><a class="lesson-link" href="/w3school/lb/html/reading/"><span class="ordinal">14</span><span>Text, Zitater a Charaktere</span></a><a class="lesson-link" href="/w3school/lb/html/type-and-color/"><span class="ordinal">15</span><span>Liesen Typ a Vermëschung Faarwen</span></a><a class="lesson-link" href="/w3school/lb/html/paint/"><span class="ordinal">16</span><span>Faarf an CSS</span></a><a class="lesson-link" href="/w3school/lb/html/paths/"><span class="ordinal">17</span><span>Linken, Weeër an embedded Säiten</span></a><a class="lesson-link" href="/w3school/lb/html/image-tools/"><span class="ordinal">18</span><span>Biller a reaktiounsfäeger Quellen</span></a><a class="lesson-link" href="/w3school/lb/html/table-lab/"><span class="ordinal">19</span><span>Anatomie vun engem Dësch</span></a><a class="lesson-link" href="/w3school/lb/html/page-layout/"><span class="ordinal">20</span><span>Layout a reaktiounsfäeger Design</span></a><a class="lesson-link" href="/w3school/lb/html/form-controls/"><span class="ordinal">21</span><span>Wiel vun enger Form Kontroll</span></a><a class="lesson-link" href="/w3school/lb/html/input-reference/"><span class="ordinal">22</span><span>Input Zorten an Soumissioun Detailer</span></a><a class="lesson-link" href="/w3school/lb/html/dialogs/"><span class="ordinal">23</span><span>Knäppercher, Dialogen a Fokus</span></a><a class="lesson-link" href="/w3school/lb/html/vector-media/"><span class="ordinal">24</span><span>Grafiken, Video an Toun</span></a><a class="lesson-link" href="/w3school/lb/html/inclusive/"><span class="ordinal">25</span><span>Accessibilitéit duerch Interaktioun</span></a><a class="lesson-link" href="/w3school/lb/html/browser-apis/" aria-current="page"><span class="ordinal">26</span><span>Browser APIs a Biller</span></a><div class="topic-links" role="group" aria-label="Themen an dësem Kapitel"><a class="" href="#javascript">Markup, Event, Update</a><a class="" href="#geolocation">Geolocation an Erlaabnis</a><a class="" href="#drag">Drag and drop</a><a class="" href="#popover">Opzemaachen an entloossen e Popover</a><a class="" href="#storage">Lokal a Sëtzungslagerung</a><a class="" href="#worker">Plënneren Aarbecht vun der Haaptrei Fuedem</a><a class="" href="#events">Server-geschéckt Evenementer</a></div><a class="lesson-link" href="/w3school/lb/html/publishing/"><span class="ordinal">27</span><span>Leeschtung an Entdeckung</span></a></section><section><h3>Projeten a Referenz</h3><a class="lesson-link" href="/w3school/lb/html/mini-projects/"><span class="ordinal">28</span><span>Aacht visuell Projeten</span></a><a class="lesson-link" href="/w3school/lb/html/field-reference/"><span class="ordinal">29</span><span>Visuell HTML Referenz</span></a><a class="lesson-link" href="/w3school/lb/html/reference-map/"><span class="ordinal">30</span><span>Vun der Fro op d&#x27;Referenz</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>Browser APIs a Biller</h1></header><section class="topic-card" id="javascript">
+  <h2>Markup, Event, Update</h2>
+  <p>Klickt op de Knäppchen. Den Handler ännert een Ausgangsnode; de Rescht vun der Säit bleift op der Plaz.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML Quell</h3><pre dir="ltr"><code>&lt;button id=&quot;add&quot;&gt;+1&lt;/button&gt; &lt;output id=&quot;n&quot;&gt;0&lt;/output&gt;
+&lt;script&gt;add.onclick = () =&gt; { n.value = Number(n.value) + 1 };&lt;/script&gt;</code></pre><div class="topic-editor" hidden data-edit="HTML änneren" data-run="Resultat weisen" data-retry="Probéiert nach eng Kéier"><textarea aria-label="HTML änneren" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTML änneren</button><button type="button" data-reset-topic>Zerécksetzen</button></div></div>
+    <div class="topic-result"><h3>Browser Virschau</h3><iframe title="Markup, Event, Update · Browser Virschau" src="/w3school/assets/demos/html/browser-apis/javascript.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="geolocation">
+  <h2>Geolocation an Erlaabnis</h2>
+  <p>De Browser freet d&#x27;Erlaabnis ier d&#x27;Koordinaten zréckginn. Dës Probe Koordinaten illustréieren eng ErfollegsÄntwert.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>JavaScript</h3><pre dir="ltr"><code>navigator.geolocation.getCurrentPosition(
+  p =&gt; draw(p.coords.latitude, p.coords.longitude),
+  e =&gt; showError(e.code)
+);</code></pre></div>
+    <div class="topic-result"><h3>Diagramm</h3><iframe title="Geolocation an Erlaabnis · Diagramm" src="/w3school/assets/demos/html/browser-apis/geolocation.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="drag">
+  <h2>Drag and drop</h2>
+  <p>Drag de Stär op d&#x27;Zil oder wielt et andeems Dir klickt. D&#x27;Drop Zil annuléiert Dragover sou datt et den Drop akzeptéiere kann.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML Quell</h3><pre dir="ltr"><code>&lt;button draggable=&quot;true&quot; id=&quot;star&quot;&gt;★&lt;/button&gt;
+&lt;button id=&quot;zone&quot;&gt;▢&lt;/button&gt;
+&lt;script&gt;
+star.ondragstart = e =&gt; e.dataTransfer.setData(&quot;text/plain&quot;,&quot;★&quot;);
+zone.ondragover = e =&gt; e.preventDefault();
+zone.ondrop = e =&gt; { e.preventDefault(); zone.textContent=e.dataTransfer.getData(&quot;text/plain&quot;); };
+star.onclick = () =&gt; zone.focus(); zone.onclick = () =&gt; zone.textContent=&quot;★&quot;;
+&lt;/script&gt;</code></pre><div class="topic-editor" hidden data-edit="HTML änneren" data-run="Resultat weisen" data-retry="Probéiert nach eng Kéier"><textarea aria-label="HTML änneren" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTML änneren</button><button type="button" data-reset-topic>Zerécksetzen</button></div></div>
+    <div class="topic-result"><h3>Browser Virschau</h3><iframe title="Drag and drop · Browser Virschau" src="/w3school/assets/demos/html/browser-apis/drag.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="popover">
+  <h2>Opzemaachen an entloossen e Popover</h2>
+  <p>Öffnen d&#x27;Notiz, dréckt dann Escape oder klickt dobaussen. E Popover kann entlooss ginn ouni e personaliséierten Event Handler.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML Quell</h3><pre dir="ltr"><code>&lt;button popovertarget=&quot;note&quot;&gt;☾ ?&lt;/button&gt;
+&lt;div popover id=&quot;note&quot;&gt;☾　21:00 UTC&lt;/div&gt;</code></pre><div class="topic-editor" hidden data-edit="HTML änneren" data-run="Resultat weisen" data-retry="Probéiert nach eng Kéier"><textarea aria-label="HTML änneren" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTML änneren</button><button type="button" data-reset-topic>Zerécksetzen</button></div></div>
+    <div class="topic-result"><h3>Browser Virschau</h3><iframe title="Opzemaachen an entloossen e Popover · Browser Virschau" src="/w3school/assets/demos/html/browser-apis/popover.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="storage">
+  <h2>Lokal a Sëtzungslagerung</h2>
+  <p>Souwuel Buttek Saiten duerch Schlëssel. Lokal Lagerung kann d&#x27;Tab iwwerliewen; Sessiounsspeicher gehéiert zu där Tab Sessioun. D&#x27;Këschte weisen e gespäichert Schlëssel a säi zréckginn Wäert.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>JavaScript</h3><pre dir="ltr"><code>localStorage.setItem(&quot;sky&quot;,&quot;Moon&quot;);
+localStorage.getItem(&quot;sky&quot;); // &quot;Moon&quot;
+sessionStorage.setItem(&quot;step&quot;,&quot;2&quot;);</code></pre></div>
+    <div class="topic-result"><h3>Diagramm</h3><iframe title="Lokal a Sëtzungslagerung · Diagramm" src="/w3school/assets/demos/html/browser-apis/storage.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="worker">
+  <h2>Plënneren Aarbecht vun der Haaptrei Fuedem</h2>
+  <p>Schéckt eng Nummer un en Aarbechter a kritt d&#x27;Resultat als Message. Den Aarbechter kann d&#x27;Dokument net direkt aktualiséieren.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>JavaScript</h3><pre dir="ltr"><code>// main.js
+const w = new Worker(&quot;double.js&quot;);
+w.onmessage = e =&gt; display(e.data);
+w.postMessage(21);
+// double.js
+onmessage = e =&gt; postMessage(e.data * 2);</code></pre></div>
+    <div class="topic-result"><h3>Diagramm</h3><iframe title="Plënneren Aarbecht vun der Haaptrei Fuedem · Diagramm" src="/w3school/assets/demos/html/browser-apis/worker.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="events">
+  <h2>Server-geschéckt Evenementer</h2>
+  <p>Eng persistent Verbindung féiert verschidde Eventer vum Server zum Browser. Klickt op de Pfeil fir duerch eng lokal Illustratioun vum Stroum ze goen.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>JavaScript</h3><pre dir="ltr"><code>const stream = new EventSource(&quot;/sky-stream&quot;);
+stream.onmessage = e =&gt; display(e.data);
+// server: text/event-stream
+// data: 21:01 followed by a blank line</code></pre></div>
+    <div class="topic-result"><h3>Diagramm</h3><iframe title="Server-geschéckt Evenementer · Diagramm" src="/w3school/assets/demos/html/browser-apis/events.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<nav class="paging"><a href="/w3school/lb/html/inclusive/"><small>Virdrun Lektioun</small>Accessibilitéit duerch Interaktioun</a><a href="/w3school/lb/html/publishing/"><small>Nächst Lektioun</small>Leeschtung an Entdeckung</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

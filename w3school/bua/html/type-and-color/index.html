@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="bua" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>Уншалгын түхэл ба үнгэ холихо · Зурагууд соо HTML · WikiFig</title>
+<meta name="description" content="Үүргэлые харуулхын тулада хэмжээнүүдые хэрэглэхэ. Хуудаһанай гаршаг хэһэгтэй байжа болоно, хэһэг бүхэн дэд хэһэгтэй байжа болоно.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/bua/html/type-and-color/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/atlas.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/bua/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/bua/html/">HTML</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/bua/html/type-and-color/">Уншалгын түхэл ба үнгэ холихо</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="Хэшээлэй түсэб"><i class="sidebar-icon" aria-hidden="true"></i><span>Хэшээлэй түсэб</span></summary><nav aria-label="Хэшээлэй түсэб"><a class="lesson-link" href="/w3school/bua/html/"><span>Хэшээлэй тойм</span></a><section><h3>Бүтэсэ ба текст</h3><a class="lesson-link" href="/w3school/bua/html/first-page/"><span class="ordinal">01</span><span>Хуудаһан хаанаһаа эхилдэг бэ?</span></a><a class="lesson-link" href="/w3school/bua/html/dom-tree/"><span class="ordinal">02</span><span>Яажа тэмдэгүүд модон болодог бэ?</span></a><a class="lesson-link" href="/w3school/bua/html/text/"><span class="ordinal">03</span><span>Үгэнүүдтэ иерархи үгэхэ</span></a><a class="lesson-link" href="/w3school/bua/html/lists/"><span class="ordinal">04</span><span>Захиралта хэзээ шухалаб?</span></a></section><section><h3>Холбоонууд ба мэдээсэл</h3><a class="lesson-link" href="/w3school/bua/html/links/"><span class="ordinal">05</span><span>Холбооһон зорилгоёо яажа олодог бэ?</span></a><a class="lesson-link" href="/w3school/bua/html/images/"><span class="ordinal">06</span><span>Зураг үгы һаа юун болохоб?</span></a><a class="lesson-link" href="/w3school/bua/html/tables/"><span class="ordinal">07</span><span>Таблица мүр ба баганаар уншаха</span></a><a class="lesson-link" href="/w3school/bua/html/styles/"><span class="ordinal">08</span><span>Ямар элементнүүд нэгэ маягтайб?</span></a></section><section><h3>Зураглал ба харилсан үйлэшэлэлгэ</h3><a class="lesson-link" href="/w3school/bua/html/landmarks/"><span class="ordinal">09</span><span>Хуудаһанда карта үгэгты</span></a><a class="lesson-link" href="/w3school/bua/html/forms/"><span class="ordinal">10</span><span>Талбаритай тэмдэг холбохо</span></a><a class="lesson-link" href="/w3school/bua/html/details/"><span class="ordinal">11</span><span>Далда ажаглалта элирүүлхэ</span></a><a class="lesson-link" href="/w3school/bua/html/field-guide/"><span class="ordinal">12</span><span>Өөрынгөө хээрэй заабари зохёо</span></a></section><section><h3>Зурагтай бүлэгүүд</h3><a class="lesson-link" href="/w3school/bua/html/markup/"><span class="ordinal">13</span><span>Файлнууд, элементнүүд ба шэнжэнүүд</span></a><a class="lesson-link" href="/w3school/bua/html/reading/"><span class="ordinal">14</span><span>Текст, үгүүлэлнүүд ба дүрэнүүд</span></a><a class="lesson-link" href="/w3school/bua/html/type-and-color/" aria-current="page"><span class="ordinal">15</span><span>Уншалгын түхэл ба үнгэ холихо</span></a><div class="topic-links" role="group" aria-label="Энэ бүлэгэй сэдэбүүд"><a class="" href="#headings">Гаршагай хэмжээнүүд</a><a class="" href="#rgb">Гурбан гэрэлэй канал холихо</a><a class="" href="#hex">Арбан зургаан хосууд</a><a class="" href="#hsl">Үнгын диск эрьюулхэ</a><a class="" href="#text-elements">Тобшололнууд ба текстын шэглэл</a><a class="" href="#ordered">Жагсаалтые эхилүүлхэ ба үүрлэхэ</a></div><a class="lesson-link" href="/w3school/bua/html/paint/"><span class="ordinal">16</span><span>Үнгэ ба CSS</span></a><a class="lesson-link" href="/w3school/bua/html/paths/"><span class="ordinal">17</span><span>Холбооһонууд, замууд ба оруулагдаһан хуудаһанууд</span></a><a class="lesson-link" href="/w3school/bua/html/image-tools/"><span class="ordinal">18</span><span>Зурагууд ба харюусадаг эхи үгэ</span></a><a class="lesson-link" href="/w3school/bua/html/table-lab/"><span class="ordinal">19</span><span>Шэрээгэй анатоми</span></a><a class="lesson-link" href="/w3school/bua/html/page-layout/"><span class="ordinal">20</span><span>Зураглал ба харюусадаг түхэл</span></a><a class="lesson-link" href="/w3school/bua/html/form-controls/"><span class="ordinal">21</span><span>Хэлбэриин ударидалга шэлэхэ</span></a><a class="lesson-link" href="/w3school/bua/html/input-reference/"><span class="ordinal">22</span><span>Оролто зүйлнүүд ба эльгээлгын дэлгэрэнгы мэдээсэл</span></a><a class="lesson-link" href="/w3school/bua/html/dialogs/"><span class="ordinal">23</span><span>Тобшонууд, диалогууд ба фокус</span></a><a class="lesson-link" href="/w3school/bua/html/vector-media/"><span class="ordinal">24</span><span>Графика, видео ба абяа</span></a><a class="lesson-link" href="/w3school/bua/html/inclusive/"><span class="ordinal">25</span><span>Харилсаанай ашаар хүртээмжэ</span></a><a class="lesson-link" href="/w3school/bua/html/browser-apis/"><span class="ordinal">26</span><span>Зурагууд дээрэхи браузерай API-нууд</span></a><a class="lesson-link" href="/w3school/bua/html/publishing/"><span class="ordinal">27</span><span>Гүйсэдхэл ба нээлтэ</span></a></section><section><h3>Түсэлнүүд ба һургаал</h3><a class="lesson-link" href="/w3school/bua/html/mini-projects/"><span class="ordinal">28</span><span>Найман үзэгдэлэй түсэлнүүд</span></a><a class="lesson-link" href="/w3school/bua/html/field-reference/"><span class="ordinal">29</span><span>Харагдаха HTML һэдхүүл</span></a><a class="lesson-link" href="/w3school/bua/html/reference-map/"><span class="ordinal">30</span><span>Асуудалһаа һургаал хүрэтэр</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>Уншалгын түхэл ба үнгэ холихо</h1></header><section class="topic-card" id="headings">
+  <h2>Гаршагай хэмжээнүүд</h2>
+  <p>Үүргэлые харуулхын тулада хэмжээнүүдые хэрэглэхэ. Хуудаһанай гаршаг хэһэгтэй байжа болоно, хэһэг бүхэн дэд хэһэгтэй байжа болоно.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML эхи үгэ</h3><pre dir="ltr"><code>&lt;h1&gt;Atlas&lt;/h1&gt;&lt;h2&gt;Moon&lt;/h2&gt;&lt;h3&gt;Orbit&lt;/h3&gt;</code></pre></div>
+    <div class="topic-result"><h3>Диаграмма</h3><iframe title="Гаршагай хэмжээнүүд · Диаграмма" src="/w3school/assets/demos/html/type-and-color/headings.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="rgb">
+  <h2>Гурбан гэрэлэй канал холихо</h2>
+  <p>Ногоон ба хүхэ үнгэнүүдые тогтомол байлгажа байхадаа улаан канал һэлгэхэ. Жэшээ ба RGB сэн хамта шэнэлэгдэнэ.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML эхи үгэ</h3><pre dir="ltr"><code>&lt;input id=&quot;red&quot; aria-label=&quot;Red&quot; type=&quot;range&quot; min=&quot;0&quot; max=&quot;255&quot; value=&quot;30&quot;&gt;
+&lt;output id=&quot;rgb&quot;&gt;&lt;/output&gt;
+&lt;script&gt;function paint(){const v=&quot;rgb(&quot;+red.value+&quot;, 128, 128)&quot;;rgb.style.borderBottom=&quot;16px solid &quot;+v;rgb.value=v} red.oninput=paint;paint()&lt;/script&gt;</code></pre><div class="topic-editor" hidden data-edit="HTML заһабарилха" data-run="Дүн харуулха" data-retry="Дахин туршагты"><textarea aria-label="HTML заһабарилха" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTML заһабарилха</button><button type="button" data-reset-topic>Дахин һэргээхэ</button></div></div>
+    <div class="topic-result"><h3>Браузерай уридшалан харалга</h3><iframe title="Гурбан гэрэлэй канал холихо · Браузерай уридшалан харалга" src="/w3school/assets/demos/html/type-and-color/rgb.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="hex">
+  <h2>Арбан зургаан хосууд</h2>
+  <p>Зургаан тоо хоёр хоёроорнь уншагты. Түрүүшын хос улаан, хоёрдохинь ногоон, гурбадахинь хүхэ үнгэнүүдые ударидадаг.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML эхи үгэ</h3><pre dir="ltr"><code>&lt;b style=&quot;color:#ff0000&quot;&gt;FF&lt;/b&gt;
+&lt;b style=&quot;color:#008000&quot;&gt;80&lt;/b&gt;
+&lt;b style=&quot;color:#0000ff&quot;&gt;00&lt;/b&gt;</code></pre></div>
+    <div class="topic-result"><h3>Диаграмма</h3><iframe title="Арбан зургаан хосууд · Диаграмма" src="/w3school/assets/demos/html/type-and-color/hex.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="hsl">
+  <h2>Үнгын диск эрьюулхэ</h2>
+  <p>Үнгэ дүхэриг тойроод хүдэлнэ. Энэ ударидалга үнгэ һэлгэхэ үедэ ханалга ба хүнгэн байдал тогтомол байдаг.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML эхи үгэ</h3><pre dir="ltr"><code>&lt;input id=&quot;hue&quot; aria-label=&quot;Hue&quot; type=&quot;range&quot; min=&quot;0&quot; max=&quot;360&quot; value=&quot;165&quot;&gt;
+&lt;output id=&quot;sw&quot;&gt;&lt;/output&gt;&lt;script&gt;function paint(){sw.value=hue.value+&quot;°&quot;;sw.style.borderBottom=&quot;18px solid hsl(&quot;+hue.value+&quot; 70% 45%)&quot;}hue.oninput=paint;paint()&lt;/script&gt;</code></pre><div class="topic-editor" hidden data-edit="HTML заһабарилха" data-run="Дүн харуулха" data-retry="Дахин туршагты"><textarea aria-label="HTML заһабарилха" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTML заһабарилха</button><button type="button" data-reset-topic>Дахин һэргээхэ</button></div></div>
+    <div class="topic-result"><h3>Браузерай уридшалан харалга</h3><iframe title="Үнгын диск эрьюулхэ · Браузерай уридшалан харалга" src="/w3school/assets/demos/html/type-and-color/hsl.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="text-elements">
+  <h2>Тобшололнууд ба текстын шэглэл</h2>
+  <p>Тобшолол дээрэ гараа табижа, тэрэнэй үргэдхэл уншагты. Тэрэнэй доро адли үзэгүүдые эсэргүү шэглэлээр зэргэсүүлхэ.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML эхи үгэ</h3><pre dir="ltr"><code>&lt;abbr title=&quot;Coordinated Universal Time&quot;&gt;UTC&lt;/abbr&gt;
+&lt;p&gt;ABC · &lt;bdo dir=&quot;rtl&quot;&gt;ABC&lt;/bdo&gt;&lt;/p&gt;</code></pre><div class="topic-editor" hidden data-edit="HTML заһабарилха" data-run="Дүн харуулха" data-retry="Дахин туршагты"><textarea aria-label="HTML заһабарилха" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTML заһабарилха</button><button type="button" data-reset-topic>Дахин һэргээхэ</button></div></div>
+    <div class="topic-result"><h3>Браузерай уридшалан харалга</h3><iframe title="Тобшололнууд ба текстын шэглэл · Браузерай уридшалан харалга" src="/w3school/assets/demos/html/type-and-color/text-elements.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="ordered">
+  <h2>Жагсаалтые эхилүүлхэ ба үүрлэхэ</h2>
+  <p>Тоогой эхилэлые гурба болго. Үүргэтэй сумань түрүүшын дугаартай зүйлдэ хамаарна.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML эхи үгэ</h3><pre dir="ltr"><code>&lt;ol start=&quot;3&quot;&gt;&lt;li&gt;Moon&lt;ul&gt;&lt;li&gt;UTC&lt;/li&gt;&lt;/ul&gt;&lt;/li&gt;&lt;li&gt;Mars&lt;/li&gt;&lt;/ol&gt;</code></pre><div class="topic-editor" hidden data-edit="HTML заһабарилха" data-run="Дүн харуулха" data-retry="Дахин туршагты"><textarea aria-label="HTML заһабарилха" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTML заһабарилха</button><button type="button" data-reset-topic>Дахин һэргээхэ</button></div></div>
+    <div class="topic-result"><h3>Браузерай уридшалан харалга</h3><iframe title="Жагсаалтые эхилүүлхэ ба үүрлэхэ · Браузерай уридшалан харалга" src="/w3school/assets/demos/html/type-and-color/ordered.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<nav class="paging"><a href="/w3school/bua/html/reading/"><small>Урда хэшээл</small>Текст, үгүүлэлнүүд ба дүрэнүүд</a><a href="/w3school/bua/html/paint/"><small>Удаадахи хэшээл</small>Үнгэ ба CSS</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

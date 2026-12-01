@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="yo" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>Awọn API aṣawakiri ni awọn aworan · HTML ni awọn aworan · WikiFig</title>
+<meta name="description" content="Tẹ bọtini naa. Olutọju naa yipada oju-ọna ti o wu kan; awọn iyokù ti awọn iwe duro ni ibi.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/yo/html/browser-apis/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/atlas.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/yo/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/yo/html/">HTML</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/yo/html/browser-apis/">Awọn API aṣawakiri ni awọn aworan</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="Ilana ilana"><i class="sidebar-icon" aria-hidden="true"></i><span>Ilana ilana</span></summary><nav aria-label="Ilana ilana"><a class="lesson-link" href="/w3school/yo/html/"><span>dajudaju Akopọ</span></a><section><h3>Igbekale ati ọrọ</h3><a class="lesson-link" href="/w3school/yo/html/first-page/"><span class="ordinal">01</span><span>Nibo ni oju-iwe kan bẹrẹ?</span></a><a class="lesson-link" href="/w3school/yo/html/dom-tree/"><span class="ordinal">02</span><span>Bawo ni awọn afi ṣe di igi?</span></a><a class="lesson-link" href="/w3school/yo/html/text/"><span class="ordinal">03</span><span>Fun awọn ọrọ ni ipo</span></a><a class="lesson-link" href="/w3school/yo/html/lists/"><span class="ordinal">04</span><span>Nigbawo ni aṣẹ ṣe pataki?</span></a></section><section><h3>Awọn ọna asopọ ati data</h3><a class="lesson-link" href="/w3school/yo/html/links/"><span class="ordinal">05</span><span>Bawo ni ọna asopọ kan ṣe rii ibi-afẹde rẹ?</span></a><a class="lesson-link" href="/w3school/yo/html/images/"><span class="ordinal">06</span><span>Kini yoo ṣẹlẹ ti aworan kan ba sonu?</span></a><a class="lesson-link" href="/w3school/yo/html/tables/"><span class="ordinal">07</span><span>Ka tabili kan nipasẹ ila ati iwe</span></a><a class="lesson-link" href="/w3school/yo/html/styles/"><span class="ordinal">08</span><span>Awọn eroja wo ni o pin ara kan?</span></a></section><section><h3>Ifilelẹ ati ibaraenisepo</h3><a class="lesson-link" href="/w3school/yo/html/landmarks/"><span class="ordinal">09</span><span>Fun oju-iwe naa maapu kan</span></a><a class="lesson-link" href="/w3school/yo/html/forms/"><span class="ordinal">10</span><span>So aami pọ mọ aaye kan</span></a><a class="lesson-link" href="/w3school/yo/html/details/"><span class="ordinal">11</span><span>Ṣe afihan akiyesi ti o farapamọ</span></a><a class="lesson-link" href="/w3school/yo/html/field-guide/"><span class="ordinal">12</span><span>Kọ itọsọna aaye tirẹ</span></a></section><section><h3>Awọn ipin alaworan</h3><a class="lesson-link" href="/w3school/yo/html/markup/"><span class="ordinal">13</span><span>Awọn faili, awọn eroja ati awọn eroja</span></a><a class="lesson-link" href="/w3school/yo/html/reading/"><span class="ordinal">14</span><span>Ọrọ, awọn agbasọ ọrọ ati awọn kikọ</span></a><a class="lesson-link" href="/w3school/yo/html/type-and-color/"><span class="ordinal">15</span><span>Iru kika ati dapọ awọn awọ</span></a><a class="lesson-link" href="/w3school/yo/html/paint/"><span class="ordinal">16</span><span>Awọ ati CSS</span></a><a class="lesson-link" href="/w3school/yo/html/paths/"><span class="ordinal">17</span><span>Awọn ọna asopọ, awọn ọna ati awọn oju-iwe ti a fi sii</span></a><a class="lesson-link" href="/w3school/yo/html/image-tools/"><span class="ordinal">18</span><span>Awọn aworan ati awọn orisun idahun</span></a><a class="lesson-link" href="/w3school/yo/html/table-lab/"><span class="ordinal">19</span><span>Anatomi ti a tabili</span></a><a class="lesson-link" href="/w3school/yo/html/page-layout/"><span class="ordinal">20</span><span>Ìfilélẹ ati idahun oniru</span></a><a class="lesson-link" href="/w3school/yo/html/form-controls/"><span class="ordinal">21</span><span>Yiyan iṣakoso fọọmu kan</span></a><a class="lesson-link" href="/w3school/yo/html/input-reference/"><span class="ordinal">22</span><span>Awọn iru igbewọle ati awọn alaye ifisilẹ</span></a><a class="lesson-link" href="/w3school/yo/html/dialogs/"><span class="ordinal">23</span><span>Awọn bọtini, awọn ibaraẹnisọrọ ati idojukọ</span></a><a class="lesson-link" href="/w3school/yo/html/vector-media/"><span class="ordinal">24</span><span>Awọn aworan, fidio ati ohun</span></a><a class="lesson-link" href="/w3school/yo/html/inclusive/"><span class="ordinal">25</span><span>Wiwọle nipasẹ ibaraenisepo</span></a><a class="lesson-link" href="/w3school/yo/html/browser-apis/" aria-current="page"><span class="ordinal">26</span><span>Awọn API aṣawakiri ni awọn aworan</span></a><div class="topic-links" role="group" aria-label="Awọn koko-ọrọ ni ori yii"><a class="" href="#javascript">Siṣamisi, iṣẹlẹ, imudojuiwọn</a><a class="" href="#geolocation">Gelocation ati igbanilaaye</a><a class="" href="#drag">Fa ati ju silẹ</a><a class="" href="#popover">Nsii ati yiyọ popover kan</a><a class="" href="#storage">Ibi ipamọ agbegbe ati igba</a><a class="" href="#worker">Gbigbe iṣẹ kuro ni okun akọkọ</a><a class="" href="#events">Awọn iṣẹlẹ ti a firanṣẹ olupin</a></div><a class="lesson-link" href="/w3school/yo/html/publishing/"><span class="ordinal">27</span><span>Išẹ ati Awari</span></a></section><section><h3>Ise agbese ati itọkasi</h3><a class="lesson-link" href="/w3school/yo/html/mini-projects/"><span class="ordinal">28</span><span>Mẹjọ visual ise agbese</span></a><a class="lesson-link" href="/w3school/yo/html/field-reference/"><span class="ordinal">29</span><span>Visual HTML itọkasi</span></a><a class="lesson-link" href="/w3school/yo/html/reference-map/"><span class="ordinal">30</span><span>Lati ibeere si itọkasi</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>Awọn API aṣawakiri ni awọn aworan</h1></header><section class="topic-card" id="javascript">
+  <h2>Siṣamisi, iṣẹlẹ, imudojuiwọn</h2>
+  <p>Tẹ bọtini naa. Olutọju naa yipada oju-ọna ti o wu kan; awọn iyokù ti awọn iwe duro ni ibi.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML orisun</h3><pre dir="ltr"><code>&lt;button id=&quot;add&quot;&gt;+1&lt;/button&gt; &lt;output id=&quot;n&quot;&gt;0&lt;/output&gt;
+&lt;script&gt;add.onclick = () =&gt; { n.value = Number(n.value) + 1 };&lt;/script&gt;</code></pre><div class="topic-editor" hidden data-edit="HTML Ṣatunkọ" data-run="Ṣe afihan abajade" data-retry="Gbiyanju lẹẹkansi"><textarea aria-label="HTML Ṣatunkọ" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTML Ṣatunkọ</button><button type="button" data-reset-topic>Tunto</button></div></div>
+    <div class="topic-result"><h3>Awotẹlẹ aṣawakiri</h3><iframe title="Siṣamisi, iṣẹlẹ, imudojuiwọn · Awotẹlẹ aṣawakiri" src="/w3school/assets/demos/html/browser-apis/javascript.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="geolocation">
+  <h2>Gelocation ati igbanilaaye</h2>
+  <p>Aṣàwákiri naa beere fun igbanilaaye ṣaaju ki o to pada awọn ipoidojuko. Awọn ipoidojuko apẹẹrẹ wọnyi ṣe apejuwe esi aṣeyọri kan.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>JavaScript</h3><pre dir="ltr"><code>navigator.geolocation.getCurrentPosition(
+  p =&gt; draw(p.coords.latitude, p.coords.longitude),
+  e =&gt; showError(e.code)
+);</code></pre></div>
+    <div class="topic-result"><h3>Aworan atọka</h3><iframe title="Gelocation ati igbanilaaye · Aworan atọka" src="/w3school/assets/demos/html/browser-apis/geolocation.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="drag">
+  <h2>Fa ati ju silẹ</h2>
+  <p>Fa irawọ naa si ibi-afẹde tabi yan nipa tite. Ibi-afẹde sisọ silẹ fagi le fa fifalẹ ki o le gba silẹ.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML orisun</h3><pre dir="ltr"><code>&lt;button draggable=&quot;true&quot; id=&quot;star&quot;&gt;★&lt;/button&gt;
+&lt;button id=&quot;zone&quot;&gt;▢&lt;/button&gt;
+&lt;script&gt;
+star.ondragstart = e =&gt; e.dataTransfer.setData(&quot;text/plain&quot;,&quot;★&quot;);
+zone.ondragover = e =&gt; e.preventDefault();
+zone.ondrop = e =&gt; { e.preventDefault(); zone.textContent=e.dataTransfer.getData(&quot;text/plain&quot;); };
+star.onclick = () =&gt; zone.focus(); zone.onclick = () =&gt; zone.textContent=&quot;★&quot;;
+&lt;/script&gt;</code></pre><div class="topic-editor" hidden data-edit="HTML Ṣatunkọ" data-run="Ṣe afihan abajade" data-retry="Gbiyanju lẹẹkansi"><textarea aria-label="HTML Ṣatunkọ" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTML Ṣatunkọ</button><button type="button" data-reset-topic>Tunto</button></div></div>
+    <div class="topic-result"><h3>Awotẹlẹ aṣawakiri</h3><iframe title="Fa ati ju silẹ · Awotẹlẹ aṣawakiri" src="/w3school/assets/demos/html/browser-apis/drag.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="popover">
+  <h2>Nsii ati yiyọ popover kan</h2>
+  <p>Ṣii akọsilẹ, lẹhinna tẹ Escape tabi tẹ ita. Agbejade le jẹ yiyọ kuro laisi oluṣakoso iṣẹlẹ aṣa.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML orisun</h3><pre dir="ltr"><code>&lt;button popovertarget=&quot;note&quot;&gt;☾ ?&lt;/button&gt;
+&lt;div popover id=&quot;note&quot;&gt;☾　21:00 UTC&lt;/div&gt;</code></pre><div class="topic-editor" hidden data-edit="HTML Ṣatunkọ" data-run="Ṣe afihan abajade" data-retry="Gbiyanju lẹẹkansi"><textarea aria-label="HTML Ṣatunkọ" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTML Ṣatunkọ</button><button type="button" data-reset-topic>Tunto</button></div></div>
+    <div class="topic-result"><h3>Awotẹlẹ aṣawakiri</h3><iframe title="Nsii ati yiyọ popover kan · Awotẹlẹ aṣawakiri" src="/w3school/assets/demos/html/browser-apis/popover.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="storage">
+  <h2>Ibi ipamọ agbegbe ati igba</h2>
+  <p>Mejeeji itaja awọn gbolohun ọrọ nipa bọtini. Ibi ipamọ agbegbe le kọja taabu; ibi ipamọ igba jẹ ti igba taabu yẹn. Awọn apoti fihan bọtini ti o fipamọ ati iye ti o pada.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>JavaScript</h3><pre dir="ltr"><code>localStorage.setItem(&quot;sky&quot;,&quot;Moon&quot;);
+localStorage.getItem(&quot;sky&quot;); // &quot;Moon&quot;
+sessionStorage.setItem(&quot;step&quot;,&quot;2&quot;);</code></pre></div>
+    <div class="topic-result"><h3>Aworan atọka</h3><iframe title="Ibi ipamọ agbegbe ati igba · Aworan atọka" src="/w3school/assets/demos/html/browser-apis/storage.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="worker">
+  <h2>Gbigbe iṣẹ kuro ni okun akọkọ</h2>
+  <p>Fi nọmba ranṣẹ si oṣiṣẹ ati gba abajade bi ifiranṣẹ kan. Osise ko le ṣe imudojuiwọn iwe-ipamọ taara.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>JavaScript</h3><pre dir="ltr"><code>// main.js
+const w = new Worker(&quot;double.js&quot;);
+w.onmessage = e =&gt; display(e.data);
+w.postMessage(21);
+// double.js
+onmessage = e =&gt; postMessage(e.data * 2);</code></pre></div>
+    <div class="topic-result"><h3>Aworan atọka</h3><iframe title="Gbigbe iṣẹ kuro ni okun akọkọ · Aworan atọka" src="/w3school/assets/demos/html/browser-apis/worker.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="events">
+  <h2>Awọn iṣẹlẹ ti a firanṣẹ olupin</h2>
+  <p>Asopọmọra kan n gbe awọn iṣẹlẹ lọpọlọpọ lati olupin si ẹrọ aṣawakiri. Tẹ itọka naa lati tẹ nipasẹ apejuwe agbegbe ti ṣiṣan naa.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>JavaScript</h3><pre dir="ltr"><code>const stream = new EventSource(&quot;/sky-stream&quot;);
+stream.onmessage = e =&gt; display(e.data);
+// server: text/event-stream
+// data: 21:01 followed by a blank line</code></pre></div>
+    <div class="topic-result"><h3>Aworan atọka</h3><iframe title="Awọn iṣẹlẹ ti a firanṣẹ olupin · Aworan atọka" src="/w3school/assets/demos/html/browser-apis/events.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<nav class="paging"><a href="/w3school/yo/html/inclusive/"><small>Ẹkọ ti tẹlẹ</small>Wiwọle nipasẹ ibaraenisepo</a><a href="/w3school/yo/html/publishing/"><small>Ẹkọ ti o tẹle</small>Išẹ ati Awari</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

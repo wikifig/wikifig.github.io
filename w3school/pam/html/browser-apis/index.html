@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="pam" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>Browser APIs keng larawan · HTML keng larawan · WikiFig</title>
+<meta name="description" content="Pindutan me ing button. Ing handler magbayu yang metung a output node; ing mitagan a bulung manatili ya keng lugal na.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/pam/html/browser-apis/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/atlas.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/pam/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/pam/html/">HTML</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/pam/html/browser-apis/">Browser APIs keng larawan</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="Balangkas ning kursu"><i class="sidebar-icon" aria-hidden="true"></i><span>Balangkas ning kursu</span></summary><nav aria-label="Balangkas ning kursu"><a class="lesson-link" href="/w3school/pam/html/"><span>Overview ning kursu</span></a><section><h3>Istruktura at text</h3><a class="lesson-link" href="/w3school/pam/html/first-page/"><span class="ordinal">01</span><span>Nukarin ya magumpisa ing page?</span></a><a class="lesson-link" href="/w3school/pam/html/dom-tree/"><span class="ordinal">02</span><span>makananu lang maging dutung deng tag?</span></a><a class="lesson-link" href="/w3school/pam/html/text/"><span class="ordinal">03</span><span>dinan meng hierarchy deng amanu</span></a><a class="lesson-link" href="/w3school/pam/html/lists/"><span class="ordinal">04</span><span>kapilan ya importanti ing order?</span></a></section><section><h3>Link ampo data</h3><a class="lesson-link" href="/w3school/pam/html/links/"><span class="ordinal">05</span><span>makananu yang akit ing link ing target na?</span></a><a class="lesson-link" href="/w3school/pam/html/images/"><span class="ordinal">06</span><span>Nanu ing malyari nung ala yang larawan?</span></a><a class="lesson-link" href="/w3school/pam/html/tables/"><span class="ordinal">07</span><span>Basa me ing metung a lamesa agpang keng hilera ampo column</span></a><a class="lesson-link" href="/w3school/pam/html/styles/"><span class="ordinal">08</span><span>Nanu la reng elementu a maki istilu?</span></a></section><section><h3>Layout at pamiugnayan</h3><a class="lesson-link" href="/w3school/pam/html/landmarks/"><span class="ordinal">09</span><span>dinan meng mapa ing bulung</span></a><a class="lesson-link" href="/w3school/pam/html/forms/"><span class="ordinal">10</span><span>Ikonekta me ing label keng field</span></a><a class="lesson-link" href="/w3school/pam/html/details/"><span class="ordinal">11</span><span>Ibulalag me ing makasalikut a obserbasyun</span></a><a class="lesson-link" href="/w3school/pam/html/field-guide/"><span class="ordinal">12</span><span>gawa kang sarili mung field guide</span></a></section><section><h3>Ilustrated chapters</h3><a class="lesson-link" href="/w3school/pam/html/markup/"><span class="ordinal">13</span><span>Files, elements ampo attributes</span></a><a class="lesson-link" href="/w3school/pam/html/reading/"><span class="ordinal">14</span><span>Text, quotations ampo characters</span></a><a class="lesson-link" href="/w3school/pam/html/type-and-color/"><span class="ordinal">15</span><span>Pamamasa at pamisanmetung kareng kule</span></a><a class="lesson-link" href="/w3school/pam/html/paint/"><span class="ordinal">16</span><span>Kule at CSS</span></a><a class="lesson-link" href="/w3school/pam/html/paths/"><span class="ordinal">17</span><span>Link, dalan ampo maka-embed a bulung</span></a><a class="lesson-link" href="/w3school/pam/html/image-tools/"><span class="ordinal">18</span><span>Larawan at pakibat a pikuanan</span></a><a class="lesson-link" href="/w3school/pam/html/table-lab/"><span class="ordinal">19</span><span>Anatomy ning metung a lamesa</span></a><a class="lesson-link" href="/w3school/pam/html/page-layout/"><span class="ordinal">20</span><span>Layout ampo responsive a disenyu</span></a><a class="lesson-link" href="/w3school/pam/html/form-controls/"><span class="ordinal">21</span><span>pamili kang form control</span></a><a class="lesson-link" href="/w3school/pam/html/input-reference/"><span class="ordinal">22</span><span>Uri ning input ampo detalye ning pamagsubmit</span></a><a class="lesson-link" href="/w3school/pam/html/dialogs/"><span class="ordinal">23</span><span>Buttons, dialogs ampo focus</span></a><a class="lesson-link" href="/w3school/pam/html/vector-media/"><span class="ordinal">24</span><span>Graphics, video ampo sound</span></a><a class="lesson-link" href="/w3school/pam/html/inclusive/"><span class="ordinal">25</span><span>Ing panga-access kapamilatan ning pamiugnayan</span></a><a class="lesson-link" href="/w3school/pam/html/browser-apis/" aria-current="page"><span class="ordinal">26</span><span>Browser APIs keng larawan</span></a><div class="topic-links" role="group" aria-label="Ding paksa keng chapter ayni"><a class="" href="#javascript">Markup, event, update</a><a class="" href="#geolocation">Geolocation ampo permission</a><a class="" href="#drag">I-drag at i-drop</a><a class="" href="#popover">Pamuklat at pamagdismiss keng popover</a><a class="" href="#storage">Local ampo session storage</a><a class="" href="#worker">pamaglipat obra keng main thread</a><a class="" href="#events">Deng events a peparala ning server</a></div><a class="lesson-link" href="/w3school/pam/html/publishing/"><span class="ordinal">27</span><span>Pamagganap at pamagtuklas</span></a></section><section><h3>Proyektu at reperensya</h3><a class="lesson-link" href="/w3school/pam/html/mini-projects/"><span class="ordinal">28</span><span>Walung proyektung akakit</span></a><a class="lesson-link" href="/w3school/pam/html/field-reference/"><span class="ordinal">29</span><span>Visual HTML reference</span></a><a class="lesson-link" href="/w3school/pam/html/reference-map/"><span class="ordinal">30</span><span>Manibat keng kutang papunta keng reperensya</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>Browser APIs keng larawan</h1></header><section class="topic-card" id="javascript">
+  <h2>Markup, event, update</h2>
+  <p>Pindutan me ing button. Ing handler magbayu yang metung a output node; ing mitagan a bulung manatili ya keng lugal na.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML source</h3><pre dir="ltr"><code>&lt;button id=&quot;add&quot;&gt;+1&lt;/button&gt; &lt;output id=&quot;n&quot;&gt;0&lt;/output&gt;
+&lt;script&gt;add.onclick = () =&gt; { n.value = Number(n.value) + 1 };&lt;/script&gt;</code></pre><div class="topic-editor" hidden data-edit="I-edit ing HTML" data-run="Ikit ing resulta" data-retry="Subukan mu naman"><textarea aria-label="I-edit ing HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>I-edit ing HTML</button><button type="button" data-reset-topic>I-reset</button></div></div>
+    <div class="topic-result"><h3>Pauna ning browser</h3><iframe title="Markup, event, update · Pauna ning browser" src="/w3school/assets/demos/html/browser-apis/javascript.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="geolocation">
+  <h2>Geolocation ampo permission</h2>
+  <p>Manyawad yang permisu ing browser bayu ya magbalik kareng coordinates. Deting sample coordinates papakit da ing matagumpeng pakibat.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>JavaScript</h3><pre dir="ltr"><code>navigator.geolocation.getCurrentPosition(
+  p =&gt; draw(p.coords.latitude, p.coords.longitude),
+  e =&gt; showError(e.code)
+);</code></pre></div>
+    <div class="topic-result"><h3>Diagram</h3><iframe title="Geolocation ampo permission · Diagram" src="/w3school/assets/demos/html/browser-apis/geolocation.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="drag">
+  <h2>I-drag at i-drop</h2>
+  <p>I-drag me ing star papunta keng target o pilinan me kapamilatan ning pamag-click. Ing drop target kansela ne ing dragover para tanggapan ne ing drop.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML source</h3><pre dir="ltr"><code>&lt;button draggable=&quot;true&quot; id=&quot;star&quot;&gt;★&lt;/button&gt;
+&lt;button id=&quot;zone&quot;&gt;▢&lt;/button&gt;
+&lt;script&gt;
+star.ondragstart = e =&gt; e.dataTransfer.setData(&quot;text/plain&quot;,&quot;★&quot;);
+zone.ondragover = e =&gt; e.preventDefault();
+zone.ondrop = e =&gt; { e.preventDefault(); zone.textContent=e.dataTransfer.getData(&quot;text/plain&quot;); };
+star.onclick = () =&gt; zone.focus(); zone.onclick = () =&gt; zone.textContent=&quot;★&quot;;
+&lt;/script&gt;</code></pre><div class="topic-editor" hidden data-edit="I-edit ing HTML" data-run="Ikit ing resulta" data-retry="Subukan mu naman"><textarea aria-label="I-edit ing HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>I-edit ing HTML</button><button type="button" data-reset-topic>I-reset</button></div></div>
+    <div class="topic-result"><h3>Pauna ning browser</h3><iframe title="I-drag at i-drop · Pauna ning browser" src="/w3school/assets/demos/html/browser-apis/drag.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="popover">
+  <h2>Pamuklat at pamagdismiss keng popover</h2>
+  <p>buklat me ing note, kaybat pindutan me ing escape o pindutan me ing kilwal. Ing popover malyari yang i-dismiss nung alang custom event handler.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML source</h3><pre dir="ltr"><code>&lt;button popovertarget=&quot;note&quot;&gt;☾ ?&lt;/button&gt;
+&lt;div popover id=&quot;note&quot;&gt;☾　21:00 UTC&lt;/div&gt;</code></pre><div class="topic-editor" hidden data-edit="I-edit ing HTML" data-run="Ikit ing resulta" data-retry="Subukan mu naman"><textarea aria-label="I-edit ing HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>I-edit ing HTML</button><button type="button" data-reset-topic>I-reset</button></div></div>
+    <div class="topic-result"><h3>Pauna ning browser</h3><iframe title="Pamuklat at pamagdismiss keng popover · Pauna ning browser" src="/w3school/assets/demos/html/browser-apis/popover.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="storage">
+  <h2>Local ampo session storage</h2>
+  <p>Parehu lang mag-store strings keng key. Ing lokal a pamitipun malyari yang mas mabye keng tab; ing session storage bandi ne ning tab session. Deng kahun papakit da ing me-save a susi ampo ing mibalik a ulaga na.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>JavaScript</h3><pre dir="ltr"><code>localStorage.setItem(&quot;sky&quot;,&quot;Moon&quot;);
+localStorage.getItem(&quot;sky&quot;); // &quot;Moon&quot;
+sessionStorage.setItem(&quot;step&quot;,&quot;2&quot;);</code></pre></div>
+    <div class="topic-result"><h3>Diagram</h3><iframe title="Local ampo session storage · Diagram" src="/w3school/assets/demos/html/browser-apis/storage.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="worker">
+  <h2>pamaglipat obra keng main thread</h2>
+  <p>Padala kang number keng metung a magobra at tanggapan me ing resulta bilang mensahi. E ya malyaring i-update ning magobra ing dokumentu diretsu.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>JavaScript</h3><pre dir="ltr"><code>// main.js
+const w = new Worker(&quot;double.js&quot;);
+w.onmessage = e =&gt; display(e.data);
+w.postMessage(21);
+// double.js
+onmessage = e =&gt; postMessage(e.data * 2);</code></pre></div>
+    <div class="topic-result"><h3>Diagram</h3><iframe title="pamaglipat obra keng main thread · Diagram" src="/w3school/assets/demos/html/browser-apis/worker.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="events">
+  <h2>Deng events a peparala ning server</h2>
+  <p>Ing metung a persistent a koneksyun magdalang dakal a events manibat keng server papunta keng browser. Pindutan me ing arrow para akit me ing local a ilustrasyun ning stream.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>JavaScript</h3><pre dir="ltr"><code>const stream = new EventSource(&quot;/sky-stream&quot;);
+stream.onmessage = e =&gt; display(e.data);
+// server: text/event-stream
+// data: 21:01 followed by a blank line</code></pre></div>
+    <div class="topic-result"><h3>Diagram</h3><iframe title="Deng events a peparala ning server · Diagram" src="/w3school/assets/demos/html/browser-apis/events.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<nav class="paging"><a href="/w3school/pam/html/inclusive/"><small>Milabas a aral</small>Ing panga-access kapamilatan ning pamiugnayan</a><a href="/w3school/pam/html/publishing/"><small>tutuking aral</small>Pamagganap at pamagtuklas</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

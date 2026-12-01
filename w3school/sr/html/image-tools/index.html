@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="sr" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>Слике и респонзивни извори · ХТМЛ у сликама · WikiFig</title>
+<meta name="description" content="Кликните на леви или десни део исте слике. Сваки правоугаоник показује на други фрагмент.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/sr/html/image-tools/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/atlas.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/sr/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/sr/html/">HTML</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/sr/html/image-tools/">Слике и респонзивни извори</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="Преглед курса"><i class="sidebar-icon" aria-hidden="true"></i><span>Преглед курса</span></summary><nav aria-label="Преглед курса"><a class="lesson-link" href="/w3school/sr/html/"><span>Преглед курса</span></a><section><h3>Структура и текст</h3><a class="lesson-link" href="/w3school/sr/html/first-page/"><span class="ordinal">01</span><span>Где почиње страница?</span></a><a class="lesson-link" href="/w3school/sr/html/dom-tree/"><span class="ordinal">02</span><span>Како ознаке постају дрво?</span></a><a class="lesson-link" href="/w3school/sr/html/text/"><span class="ordinal">03</span><span>Дајте речима хијерархију</span></a><a class="lesson-link" href="/w3school/sr/html/lists/"><span class="ordinal">04</span><span>Када је ред битан?</span></a></section><section><h3>Везе и подаци</h3><a class="lesson-link" href="/w3school/sr/html/links/"><span class="ordinal">05</span><span>Како веза проналази своју мету?</span></a><a class="lesson-link" href="/w3school/sr/html/images/"><span class="ordinal">06</span><span>Шта се дешава ако слика недостаје?</span></a><a class="lesson-link" href="/w3school/sr/html/tables/"><span class="ordinal">07</span><span>Прочитајте табелу по ред и колону</span></a><a class="lesson-link" href="/w3school/sr/html/styles/"><span class="ordinal">08</span><span>Који елементи деле стил?</span></a></section><section><h3>Распоред и интеракција</h3><a class="lesson-link" href="/w3school/sr/html/landmarks/"><span class="ordinal">09</span><span>Дајте страници мапу</span></a><a class="lesson-link" href="/w3school/sr/html/forms/"><span class="ordinal">10</span><span>Повежите ознаку са пољем</span></a><a class="lesson-link" href="/w3school/sr/html/details/"><span class="ordinal">11</span><span>Откријте скривено запажање</span></a><a class="lesson-link" href="/w3school/sr/html/field-guide/"><span class="ordinal">12</span><span>Направите сопствени водич на терену</span></a></section><section><h3>Илустрована поглавља</h3><a class="lesson-link" href="/w3school/sr/html/markup/"><span class="ordinal">13</span><span>Фајлови, елементи и атрибути</span></a><a class="lesson-link" href="/w3school/sr/html/reading/"><span class="ordinal">14</span><span>Текст, цитати и ликови</span></a><a class="lesson-link" href="/w3school/sr/html/type-and-color/"><span class="ordinal">15</span><span>Врста читања и мешање боја</span></a><a class="lesson-link" href="/w3school/sr/html/paint/"><span class="ordinal">16</span><span>Боја и ЦСС</span></a><a class="lesson-link" href="/w3school/sr/html/paths/"><span class="ordinal">17</span><span>Везе, путање и уграђене странице</span></a><a class="lesson-link" href="/w3school/sr/html/image-tools/" aria-current="page"><span class="ordinal">18</span><span>Слике и респонзивни извори</span></a><div class="topic-links" role="group" aria-label="Теме у овом поглављу"><a class="" href="#map">Мапе слика</a><a class="" href="#background">Позадинске слике</a><a class="" href="#picture">Уметничка режија са сликом</a><a class="" href="#resolution">Резолуција и резервисан простор</a></div><a class="lesson-link" href="/w3school/sr/html/table-lab/"><span class="ordinal">19</span><span>Анатомија стола</span></a><a class="lesson-link" href="/w3school/sr/html/page-layout/"><span class="ordinal">20</span><span>Распоред и прилагодљив дизајн</span></a><a class="lesson-link" href="/w3school/sr/html/form-controls/"><span class="ordinal">21</span><span>Избор контроле обрасца</span></a><a class="lesson-link" href="/w3school/sr/html/input-reference/"><span class="ordinal">22</span><span>Типови уноса и детаљи подношења</span></a><a class="lesson-link" href="/w3school/sr/html/dialogs/"><span class="ordinal">23</span><span>Дугмад, дијалози и фокус</span></a><a class="lesson-link" href="/w3school/sr/html/vector-media/"><span class="ordinal">24</span><span>Графика, видео и звук</span></a><a class="lesson-link" href="/w3school/sr/html/inclusive/"><span class="ordinal">25</span><span>Приступачност путем интеракције</span></a><a class="lesson-link" href="/w3school/sr/html/browser-apis/"><span class="ordinal">26</span><span>АПИ-ји претраживача на сликама</span></a><a class="lesson-link" href="/w3school/sr/html/publishing/"><span class="ordinal">27</span><span>Перформансе и откриће</span></a></section><section><h3>Пројекти и референце</h3><a class="lesson-link" href="/w3school/sr/html/mini-projects/"><span class="ordinal">28</span><span>Осам визуелних пројеката</span></a><a class="lesson-link" href="/w3school/sr/html/field-reference/"><span class="ordinal">29</span><span>Визуелна ХТМЛ референца</span></a><a class="lesson-link" href="/w3school/sr/html/reference-map/"><span class="ordinal">30</span><span>Од питања до референце</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>Слике и респонзивни извори</h1></header><section class="topic-card" id="map">
+  <h2>Мапе слика</h2>
+  <p>Кликните на леви или десни део исте слике. Сваки правоугаоник показује на други фрагмент.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>ХТМЛ извор</h3><pre dir="ltr"><code>&lt;img src=&quot;/pages/home/blue-marble.webp&quot; width=&quot;180&quot; height=&quot;64&quot; usemap=&quot;#sky&quot; alt=&quot;Earth&quot;&gt;
+&lt;map name=&quot;sky&quot;&gt;
+ &lt;area shape=&quot;rect&quot; coords=&quot;0,0,90,64&quot; href=&quot;#W&quot; alt=&quot;West&quot;&gt;
+ &lt;area shape=&quot;rect&quot; coords=&quot;91,0,180,64&quot; href=&quot;#E&quot; alt=&quot;East&quot;&gt;
+&lt;/map&gt;
+&lt;span id=&quot;W&quot;&gt;West&lt;/span&gt; · &lt;span id=&quot;E&quot;&gt;East&lt;/span&gt;</code></pre><div class="topic-editor" hidden data-edit="Уредите ХТМЛ" data-run="Прикажи резултат" data-retry="Покушајте поново"><textarea aria-label="Уредите ХТМЛ" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Уредите ХТМЛ</button><button type="button" data-reset-topic>Ресетуј</button></div></div>
+    <div class="topic-result"><h3>Преглед претраживача</h3><iframe title="Мапе слика · Преглед претраживача" src="/w3school/assets/demos/html/image-tools/map.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="background">
+  <h2>Позадинске слике</h2>
+  <p>Позадина може покрити оквир иза свог текста. Ставите смислене слике у имг како би могле да имају алтернативни текст.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>ХТМЛ извор</h3><pre dir="ltr"><code>&lt;div style=&quot;padding:24px;color:white;background:linear-gradient(#0007,#0007),url(/pages/home/blue-marble.webp) center/cover&quot;&gt;Earth&lt;/div&gt;</code></pre><div class="topic-editor" hidden data-edit="Уредите ХТМЛ" data-run="Прикажи резултат" data-retry="Покушајте поново"><textarea aria-label="Уредите ХТМЛ" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Уредите ХТМЛ</button><button type="button" data-reset-topic>Ресетуј</button></div></div>
+    <div class="topic-result"><h3>Преглед претраживача</h3><iframe title="Позадинске слике · Преглед претраживача" src="/w3school/assets/demos/html/image-tools/background.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="picture">
+  <h2>Уметничка режија са сликом</h2>
+  <p>Први одговарајући извор побеђује. Коначни имг пружа резервни и алтернативни текст.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>ХТМЛ извор</h3><pre dir="ltr"><code>&lt;picture&gt;
+ &lt;source media=&quot;(min-width: 700px)&quot; srcset=&quot;wide.jpg&quot;&gt;
+ &lt;img src=&quot;crop.jpg&quot; alt=&quot;Moon&quot;&gt;
+&lt;/picture&gt;</code></pre></div>
+    <div class="topic-result"><h3>Дијаграм</h3><iframe title="Уметничка режија са сликом · Дијаграм" src="/w3school/assets/demos/html/image-tools/picture.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="resolution">
+  <h2>Резолуција и резервисан простор</h2>
+  <p>Два кандидата за слике могу заузети исту ЦСС ширину. Ширина и висина задржавају однос ширине и висине пре учитавања.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>ХТМЛ извор</h3><pre dir="ltr"><code>&lt;img src=&quot;moon.png&quot; srcset=&quot;moon.png 1x, moon-2x.png 2x&quot;
+ width=&quot;80&quot; height=&quot;40&quot; alt=&quot;Moon&quot;&gt;</code></pre></div>
+    <div class="topic-result"><h3>Дијаграм</h3><iframe title="Резолуција и резервисан простор · Дијаграм" src="/w3school/assets/demos/html/image-tools/resolution.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<nav class="paging"><a href="/w3school/sr/html/paths/"><small>Претходна лекција</small>Везе, путање и уграђене странице</a><a href="/w3school/sr/html/table-lab/"><small>Следећа лекција</small>Анатомија стола</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

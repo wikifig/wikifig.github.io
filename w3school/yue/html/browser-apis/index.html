@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="yue" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>圖片入面嘅瀏覽器 API · 圖片入面嘅 HTML · WikiFig</title>
+<meta name="description" content="撳個掣。處理程式改變一個輸出節點；頁面嘅其餘部分會保持原位。">
+<link rel="canonical" href="https://wikifig.github.io/w3school/yue/html/browser-apis/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/atlas.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/yue/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/yue/html/">HTML</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/yue/html/browser-apis/">圖片入面嘅瀏覽器 API</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="課程大綱"><i class="sidebar-icon" aria-hidden="true"></i><span>課程大綱</span></summary><nav aria-label="課程大綱"><a class="lesson-link" href="/w3school/yue/html/"><span>課程概覽</span></a><section><h3>結構同文字</h3><a class="lesson-link" href="/w3school/yue/html/first-page/"><span class="ordinal">01</span><span>頁面由邊度開始？</span></a><a class="lesson-link" href="/w3school/yue/html/dom-tree/"><span class="ordinal">02</span><span>標籤點樣變成樹？</span></a><a class="lesson-link" href="/w3school/yue/html/text/"><span class="ordinal">03</span><span>畀啲字有個層級</span></a><a class="lesson-link" href="/w3school/yue/html/lists/"><span class="ordinal">04</span><span>訂單幾時重要？</span></a></section><section><h3>連結同數據</h3><a class="lesson-link" href="/w3school/yue/html/links/"><span class="ordinal">05</span><span>連結點樣搵到佢嘅目標？</span></a><a class="lesson-link" href="/w3school/yue/html/images/"><span class="ordinal">06</span><span>如果圖片唔見咗會點？</span></a><a class="lesson-link" href="/w3school/yue/html/tables/"><span class="ordinal">07</span><span>按行同欄讀取表格</span></a><a class="lesson-link" href="/w3school/yue/html/styles/"><span class="ordinal">08</span><span>邊啲元素有共同嘅風格？</span></a></section><section><h3>版面配置同互動</h3><a class="lesson-link" href="/w3school/yue/html/landmarks/"><span class="ordinal">09</span><span>畀張地圖個頁面</span></a><a class="lesson-link" href="/w3school/yue/html/forms/"><span class="ordinal">10</span><span>將標籤連接去欄位</span></a><a class="lesson-link" href="/w3school/yue/html/details/"><span class="ordinal">11</span><span>透露一個隱藏嘅觀察</span></a><a class="lesson-link" href="/w3school/yue/html/field-guide/"><span class="ordinal">12</span><span>建立你自己嘅實地指南</span></a></section><section><h3>插圖章節</h3><a class="lesson-link" href="/w3school/yue/html/markup/"><span class="ordinal">13</span><span>檔案、元素同屬性</span></a><a class="lesson-link" href="/w3school/yue/html/reading/"><span class="ordinal">14</span><span>文字、引文同字元</span></a><a class="lesson-link" href="/w3school/yue/html/type-and-color/"><span class="ordinal">15</span><span>閱讀類型同混合顏色</span></a><a class="lesson-link" href="/w3school/yue/html/paint/"><span class="ordinal">16</span><span>顏色同 CSS</span></a><a class="lesson-link" href="/w3school/yue/html/paths/"><span class="ordinal">17</span><span>連結、路徑同埋嵌入式頁面</span></a><a class="lesson-link" href="/w3school/yue/html/image-tools/"><span class="ordinal">18</span><span>圖片同埋回應來源</span></a><a class="lesson-link" href="/w3school/yue/html/table-lab/"><span class="ordinal">19</span><span>表格嘅解剖學</span></a><a class="lesson-link" href="/w3school/yue/html/page-layout/"><span class="ordinal">20</span><span>版面配置同埋回應式設計</span></a><a class="lesson-link" href="/w3school/yue/html/form-controls/"><span class="ordinal">21</span><span>揀緊個表格控制項</span></a><a class="lesson-link" href="/w3school/yue/html/input-reference/"><span class="ordinal">22</span><span>輸入類型同提交詳情</span></a><a class="lesson-link" href="/w3school/yue/html/dialogs/"><span class="ordinal">23</span><span>掣、對話框同對焦</span></a><a class="lesson-link" href="/w3school/yue/html/vector-media/"><span class="ordinal">24</span><span>圖像、影片同聲音</span></a><a class="lesson-link" href="/w3school/yue/html/inclusive/"><span class="ordinal">25</span><span>互動嘅冇障礙性</span></a><a class="lesson-link" href="/w3school/yue/html/browser-apis/" aria-current="page"><span class="ordinal">26</span><span>圖片入面嘅瀏覽器 API</span></a><div class="topic-links" role="group" aria-label="呢章嘅主題"><a class="" href="#javascript">標記、活動、更新</a><a class="" href="#geolocation">地理位置同權限</a><a class="" href="#drag">拖放</a><a class="" href="#popover">打開同關閉彈出式視窗</a><a class="" href="#storage">本機同工作階段儲存空間</a><a class="" href="#worker">將工作移離主線程</a><a class="" href="#events">伺服器發送嘅事件</a></div><a class="lesson-link" href="/w3school/yue/html/publishing/"><span class="ordinal">27</span><span>表現同發現</span></a></section><section><h3>項目同參考</h3><a class="lesson-link" href="/w3school/yue/html/mini-projects/"><span class="ordinal">28</span><span>Eight visual projects</span></a><a class="lesson-link" href="/w3school/yue/html/field-reference/"><span class="ordinal">29</span><span>可視化 HTML 參考</span></a><a class="lesson-link" href="/w3school/yue/html/reference-map/"><span class="ordinal">30</span><span>由問題到參考</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>圖片入面嘅瀏覽器 API</h1></header><section class="topic-card" id="javascript">
+  <h2>標記、活動、更新</h2>
+  <p>撳個掣。處理程式改變一個輸出節點；頁面嘅其餘部分會保持原位。</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML 來源</h3><pre dir="ltr"><code>&lt;button id=&quot;add&quot;&gt;+1&lt;/button&gt; &lt;output id=&quot;n&quot;&gt;0&lt;/output&gt;
+&lt;script&gt;add.onclick = () =&gt; { n.value = Number(n.value) + 1 };&lt;/script&gt;</code></pre><div class="topic-editor" hidden data-edit="編輯 HTML" data-run="顯示結果" data-retry="再試多次"><textarea aria-label="編輯 HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>編輯 HTML</button><button type="button" data-reset-topic>重設</button></div></div>
+    <div class="topic-result"><h3>瀏覽器預覽</h3><iframe title="標記、活動、更新 · 瀏覽器預覽" src="/w3school/assets/demos/html/browser-apis/javascript.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="geolocation">
+  <h2>地理位置同權限</h2>
+  <p>瀏覽器喺返回座標之前會要求權限。呢啲座標樣本說明咗一個成功嘅回應。</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>JavaScript</h3><pre dir="ltr"><code>navigator.geolocation.getCurrentPosition(
+  p =&gt; draw(p.coords.latitude, p.coords.longitude),
+  e =&gt; showError(e.code)
+);</code></pre></div>
+    <div class="topic-result"><h3>圖表</h3><iframe title="地理位置同權限 · 圖表" src="/w3school/assets/demos/html/browser-apis/geolocation.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="drag">
+  <h2>拖放</h2>
+  <p>將星星拖曳去目標，或者撳一下就可以揀佢。掉落目標會取消拖曳，噉佢就可以接受掉落。</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML 來源</h3><pre dir="ltr"><code>&lt;button draggable=&quot;true&quot; id=&quot;star&quot;&gt;★&lt;/button&gt;
+&lt;button id=&quot;zone&quot;&gt;▢&lt;/button&gt;
+&lt;script&gt;
+star.ondragstart = e =&gt; e.dataTransfer.setData(&quot;text/plain&quot;,&quot;★&quot;);
+zone.ondragover = e =&gt; e.preventDefault();
+zone.ondrop = e =&gt; { e.preventDefault(); zone.textContent=e.dataTransfer.getData(&quot;text/plain&quot;); };
+star.onclick = () =&gt; zone.focus(); zone.onclick = () =&gt; zone.textContent=&quot;★&quot;;
+&lt;/script&gt;</code></pre><div class="topic-editor" hidden data-edit="編輯 HTML" data-run="顯示結果" data-retry="再試多次"><textarea aria-label="編輯 HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>編輯 HTML</button><button type="button" data-reset-topic>重設</button></div></div>
+    <div class="topic-result"><h3>瀏覽器預覽</h3><iframe title="拖放 · 瀏覽器預覽" src="/w3school/assets/demos/html/browser-apis/drag.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="popover">
+  <h2>打開同關閉彈出式視窗</h2>
+  <p>打開筆記，然後撳 Escape 或者撳外面。彈出式視窗可以喺冇自訂事件處理程式嘅情況下被拒絕。</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML 來源</h3><pre dir="ltr"><code>&lt;button popovertarget=&quot;note&quot;&gt;☾ ?&lt;/button&gt;
+&lt;div popover id=&quot;note&quot;&gt;☾　21:00 UTC&lt;/div&gt;</code></pre><div class="topic-editor" hidden data-edit="編輯 HTML" data-run="顯示結果" data-retry="再試多次"><textarea aria-label="編輯 HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>編輯 HTML</button><button type="button" data-reset-topic>重設</button></div></div>
+    <div class="topic-result"><h3>瀏覽器預覽</h3><iframe title="打開同關閉彈出式視窗 · 瀏覽器預覽" src="/w3school/assets/demos/html/browser-apis/popover.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="storage">
+  <h2>本機同工作階段儲存空間</h2>
+  <p>兩者都係按鍵儲存字串。本機儲存空間可以長過標籤；工作階段儲存空間屬於嗰個標籤工作階段。呢啲方框會顯示儲存咗嘅密鑰同埋佢嘅返回值。</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>JavaScript</h3><pre dir="ltr"><code>localStorage.setItem(&quot;sky&quot;,&quot;Moon&quot;);
+localStorage.getItem(&quot;sky&quot;); // &quot;Moon&quot;
+sessionStorage.setItem(&quot;step&quot;,&quot;2&quot;);</code></pre></div>
+    <div class="topic-result"><h3>圖表</h3><iframe title="本機同工作階段儲存空間 · 圖表" src="/w3school/assets/demos/html/browser-apis/storage.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="worker">
+  <h2>將工作移離主線程</h2>
+  <p>將個號碼發送畀一個工人，然後收到個結果作為訊息。工人唔可以直接更新文件。</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>JavaScript</h3><pre dir="ltr"><code>// main.js
+const w = new Worker(&quot;double.js&quot;);
+w.onmessage = e =&gt; display(e.data);
+w.postMessage(21);
+// double.js
+onmessage = e =&gt; postMessage(e.data * 2);</code></pre></div>
+    <div class="topic-result"><h3>圖表</h3><iframe title="將工作移離主線程 · 圖表" src="/w3school/assets/demos/html/browser-apis/worker.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="events">
+  <h2>伺服器發送嘅事件</h2>
+  <p>一個持久連線會喺伺服器同瀏覽器之間帶多個事件。撳一下箭頭嚟睇吓流嘅本地插圖。</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>JavaScript</h3><pre dir="ltr"><code>const stream = new EventSource(&quot;/sky-stream&quot;);
+stream.onmessage = e =&gt; display(e.data);
+// server: text/event-stream
+// data: 21:01 followed by a blank line</code></pre></div>
+    <div class="topic-result"><h3>圖表</h3><iframe title="伺服器發送嘅事件 · 圖表" src="/w3school/assets/demos/html/browser-apis/events.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<nav class="paging"><a href="/w3school/yue/html/inclusive/"><small>上一堂課</small>互動嘅冇障礙性</a><a href="/w3school/yue/html/publishing/"><small>下一堂課</small>表現同發現</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

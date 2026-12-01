@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="szl" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>Anatōmijo tabule · HTML na ôbrazach · WikiFig</title>
+<meta name="description" content="Czytaj ôd zagłowki wiersza i w dōł ôd zagłowki kolōny. Jejich przeciyncie je jedna z ôbserwacyji.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/szl/html/table-lab/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/atlas.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/szl/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/szl/html/">HTML</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/szl/html/table-lab/">Anatōmijo tabule</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="Zarys kursu"><i class="sidebar-icon" aria-hidden="true"></i><span>Zarys kursu</span></summary><nav aria-label="Zarys kursu"><a class="lesson-link" href="/w3school/szl/html/"><span>Przeglōnd kursu</span></a><section><h3>Struktura i tekst</h3><a class="lesson-link" href="/w3school/szl/html/first-page/"><span class="ordinal">01</span><span>Skōnd zaczyno sie strōna?</span></a><a class="lesson-link" href="/w3school/szl/html/dom-tree/"><span class="ordinal">02</span><span>Jak tagi stowajōm sie drzewym?</span></a><a class="lesson-link" href="/w3school/szl/html/text/"><span class="ordinal">03</span><span>Nadaj słowōm hierarchijo</span></a><a class="lesson-link" href="/w3school/szl/html/lists/"><span class="ordinal">04</span><span>Kedy je porzōndek ważny?</span></a></section><section><h3>Ôdnośniki i dane</h3><a class="lesson-link" href="/w3school/szl/html/links/"><span class="ordinal">05</span><span>Jak połōnczynie znojduje swōj cyl?</span></a><a class="lesson-link" href="/w3school/szl/html/images/"><span class="ordinal">06</span><span>Co sie stanie, jeźli brakuje ôbrazu?</span></a><a class="lesson-link" href="/w3school/szl/html/tables/"><span class="ordinal">07</span><span>Przeczytaj tabula po wierszu i kolōnie</span></a><a class="lesson-link" href="/w3school/szl/html/styles/"><span class="ordinal">08</span><span>Ktōre elymynta majōm taki sōm styl?</span></a></section><section><h3>Ukłod i interakcyjo</h3><a class="lesson-link" href="/w3school/szl/html/landmarks/"><span class="ordinal">09</span><span>Nadaj strōnie karta</span></a><a class="lesson-link" href="/w3school/szl/html/forms/"><span class="ordinal">10</span><span>Prziłōncz etyketa z polym</span></a><a class="lesson-link" href="/w3school/szl/html/details/"><span class="ordinal">11</span><span>Ujawnij skryto ôbserwacyjo</span></a><a class="lesson-link" href="/w3school/szl/html/field-guide/"><span class="ordinal">12</span><span>Stworz swōj włosny przewodnik terynowy</span></a></section><section><h3>Zilustrowane rozdziały</h3><a class="lesson-link" href="/w3school/szl/html/markup/"><span class="ordinal">13</span><span>Pliki, elymynta i atrybuty</span></a><a class="lesson-link" href="/w3school/szl/html/reading/"><span class="ordinal">14</span><span>Tekst, cytaty i znaki</span></a><a class="lesson-link" href="/w3school/szl/html/type-and-color/"><span class="ordinal">15</span><span>Zorta ôdczytu i miynszanie farbōw</span></a><a class="lesson-link" href="/w3school/szl/html/paint/"><span class="ordinal">16</span><span>Farba i CSS</span></a><a class="lesson-link" href="/w3school/szl/html/paths/"><span class="ordinal">17</span><span>Ôdnośniki, ściyżki i wbudowane strōny</span></a><a class="lesson-link" href="/w3school/szl/html/image-tools/"><span class="ordinal">18</span><span>Ôbrazy i zdrzōdła ôdpowiedzialne</span></a><a class="lesson-link" href="/w3school/szl/html/table-lab/" aria-current="page"><span class="ordinal">19</span><span>Anatōmijo tabule</span></a><div class="topic-links" role="group" aria-label="Tymaty w tym rozdziale"><a class="" href="#headers">Podpis i nagłōwki</a><a class="" href="#span">Łōnczynie kōmōrek</a><a class="" href="#space">Granice, wypołniynie i ôdstympy</a><a class="" href="#columns">Grupy i srogości kolōmn</a><a class="" href="#stripes">Paskowe raje</a><a class="" href="#glossary">Listy ôpisowe</a></div><a class="lesson-link" href="/w3school/szl/html/page-layout/"><span class="ordinal">20</span><span>Ukłod i rzechōwny projekt</span></a><a class="lesson-link" href="/w3school/szl/html/form-controls/"><span class="ordinal">21</span><span>Ôbiōr kōntrole formy</span></a><a class="lesson-link" href="/w3school/szl/html/input-reference/"><span class="ordinal">22</span><span>Zorty wejścio i szczegōły przedłożynio</span></a><a class="lesson-link" href="/w3school/szl/html/dialogs/"><span class="ordinal">23</span><span>Knopki, dialogi i skupiynie</span></a><a class="lesson-link" href="/w3school/szl/html/vector-media/"><span class="ordinal">24</span><span>Grafika, wideo i klang</span></a><a class="lesson-link" href="/w3school/szl/html/inclusive/"><span class="ordinal">25</span><span>Dostympność bez interakcyjo</span></a><a class="lesson-link" href="/w3school/szl/html/browser-apis/"><span class="ordinal">26</span><span>API przeglōncznika na ôbrazach</span></a><a class="lesson-link" href="/w3school/szl/html/publishing/"><span class="ordinal">27</span><span>Wykōnanie i ôdkrycie</span></a></section><section><h3>Projekty i ôdniesiynie</h3><a class="lesson-link" href="/w3school/szl/html/mini-projects/"><span class="ordinal">28</span><span>Ôziym projektōw wizualnych</span></a><a class="lesson-link" href="/w3school/szl/html/field-reference/"><span class="ordinal">29</span><span>Wizualne ôdniesiynie HTML</span></a><a class="lesson-link" href="/w3school/szl/html/reference-map/"><span class="ordinal">30</span><span>Ôd pytanio do ôdniesiynio</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>Anatōmijo tabule</h1></header><section class="topic-card" id="headers">
+  <h2>Podpis i nagłōwki</h2>
+  <p>Czytaj ôd zagłowki wiersza i w dōł ôd zagłowki kolōny. Jejich przeciyncie je jedna z ôbserwacyji.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Zdrzōdło HTML</h3><pre dir="ltr"><code>&lt;table&gt;&lt;caption&gt;Orbit log&lt;/caption&gt;
+&lt;tr&gt;&lt;th scope=&quot;col&quot;&gt;Sky&lt;/th&gt;&lt;th scope=&quot;col&quot;&gt;UTC&lt;/th&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;th scope=&quot;row&quot;&gt;Moon&lt;/th&gt;&lt;td&gt;21:00&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</code></pre><div class="topic-editor" hidden data-edit="Edytuj HTML" data-run="Pokaż wynik" data-retry="Sprōbuj jeszcze raz"><textarea aria-label="Edytuj HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Edytuj HTML</button><button type="button" data-reset-topic>Reset</button></div></div>
+    <div class="topic-result"><h3>Przeglōnd przeglōncznika</h3><iframe title="Podpis i nagłōwki · Przeglōnd przeglōncznika" src="/w3school/assets/demos/html/table-lab/headers.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="span">
+  <h2>Łōnczynie kōmōrek</h2>
+  <p>Colspan ôbyjmuje kolōmny. Rozciōngniyńcie wierszōw zajmuje ta sama kolōna w dwōch wierszach.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Zdrzōdło HTML</h3><pre dir="ltr"><code>&lt;table&gt;&lt;tr&gt;&lt;th colspan=&quot;3&quot;&gt;A&lt;/th&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;th rowspan=&quot;2&quot;&gt;B&lt;/th&gt;&lt;td&gt;C&lt;/td&gt;&lt;td&gt;D&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;E&lt;/td&gt;&lt;td&gt;F&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</code></pre><div class="topic-editor" hidden data-edit="Edytuj HTML" data-run="Pokaż wynik" data-retry="Sprōbuj jeszcze raz"><textarea aria-label="Edytuj HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Edytuj HTML</button><button type="button" data-reset-topic>Reset</button></div></div>
+    <div class="topic-result"><h3>Przeglōnd przeglōncznika</h3><iframe title="Łōnczynie kōmōrek · Przeglōnd przeglōncznika" src="/w3school/assets/demos/html/table-lab/span.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="space">
+  <h2>Granice, wypołniynie i ôdstympy</h2>
+  <p>Wypołniynie ôstawio miyjsce we postrzodku kōmōrki. Ôdstymp pōmiyndzy granicami ôstawiŏ plac pōmiyndzy ôsobnymi granicami.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Zdrzōdło HTML</h3><pre dir="ltr"><code>&lt;style&gt;table{border-collapse:separate;border-spacing:8px;background:#cadbd2} td{border:1px solid teal;padding:12px;background:white}&lt;/style&gt;
+&lt;table&gt;&lt;tr&gt;&lt;td&gt;A&lt;/td&gt;&lt;td&gt;B&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</code></pre><div class="topic-editor" hidden data-edit="Edytuj HTML" data-run="Pokaż wynik" data-retry="Sprōbuj jeszcze raz"><textarea aria-label="Edytuj HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Edytuj HTML</button><button type="button" data-reset-topic>Reset</button></div></div>
+    <div class="topic-result"><h3>Przeglōnd przeglōncznika</h3><iframe title="Granice, wypołniynie i ôdstympy · Przeglōnd przeglōncznika" src="/w3school/assets/demos/html/table-lab/space.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="columns">
+  <h2>Grupy i srogości kolōmn</h2>
+  <p>Colgroup koloruje cołko kolōna. Jeji szyrokość ôdnosi sie do kōmōrek we wszyskich wierszach.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Zdrzōdło HTML</h3><pre dir="ltr"><code>&lt;table style=&quot;width:100%&quot;&gt;&lt;colgroup&gt;
+&lt;col style=&quot;width:70%;background:#b9dfcd&quot;&gt;&lt;col&gt;
+&lt;/colgroup&gt;&lt;tr&gt;&lt;td&gt;A&lt;/td&gt;&lt;td&gt;B&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;C&lt;/td&gt;&lt;td&gt;D&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</code></pre><div class="topic-editor" hidden data-edit="Edytuj HTML" data-run="Pokaż wynik" data-retry="Sprōbuj jeszcze raz"><textarea aria-label="Edytuj HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Edytuj HTML</button><button type="button" data-reset-topic>Reset</button></div></div>
+    <div class="topic-result"><h3>Przeglōnd przeglōncznika</h3><iframe title="Grupy i srogości kolōmn · Przeglōnd przeglōncznika" src="/w3school/assets/demos/html/table-lab/columns.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="stripes">
+  <h2>Paskowe raje</h2>
+  <p>Nawet wiersze ôdpadajōm selektorowi i dostowajōm spōlne zadku.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Zdrzōdło HTML</h3><pre dir="ltr"><code>&lt;style&gt;tr:nth-child(even){background:#badfce}&lt;/style&gt;
+&lt;table&gt;&lt;tr&gt;&lt;td&gt;01&lt;/td&gt;&lt;td&gt;Io&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;02&lt;/td&gt;&lt;td&gt;Europa&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;03&lt;/td&gt;&lt;td&gt;Ganymede&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</code></pre><div class="topic-editor" hidden data-edit="Edytuj HTML" data-run="Pokaż wynik" data-retry="Sprōbuj jeszcze raz"><textarea aria-label="Edytuj HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Edytuj HTML</button><button type="button" data-reset-topic>Reset</button></div></div>
+    <div class="topic-result"><h3>Przeglōnd przeglōncznika</h3><iframe title="Paskowe raje · Przeglōnd przeglōncznika" src="/w3school/assets/demos/html/table-lab/stripes.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="glossary">
+  <h2>Listy ôpisowe</h2>
+  <p>Za kożdym terminym je ôpis. Termin może mieć wiyncyj aniżeli jedyn ôpis.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Zdrzōdło HTML</h3><pre dir="ltr"><code>&lt;dl&gt;&lt;dt&gt;AU&lt;/dt&gt;&lt;dd&gt;149 597 870.7 km&lt;/dd&gt;
+&lt;dt&gt;UTC&lt;/dt&gt;&lt;dd&gt;+00:00&lt;/dd&gt;&lt;/dl&gt;</code></pre><div class="topic-editor" hidden data-edit="Edytuj HTML" data-run="Pokaż wynik" data-retry="Sprōbuj jeszcze raz"><textarea aria-label="Edytuj HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Edytuj HTML</button><button type="button" data-reset-topic>Reset</button></div></div>
+    <div class="topic-result"><h3>Przeglōnd przeglōncznika</h3><iframe title="Listy ôpisowe · Przeglōnd przeglōncznika" src="/w3school/assets/demos/html/table-lab/glossary.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<nav class="paging"><a href="/w3school/szl/html/image-tools/"><small>Piyrwyjszo lekcyjo</small>Ôbrazy i zdrzōdła ôdpowiedzialne</a><a href="/w3school/szl/html/page-layout/"><small>Dalszo lekcyjo</small>Ukłod i rzechōwny projekt</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

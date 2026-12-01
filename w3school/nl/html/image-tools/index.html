@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="nl" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>Afbeeldingen en responsieve bronnen · HTML in afbeeldingen · WikiFig</title>
+<meta name="description" content="Klik op het linker- of rechtergedeelte van dezelfde afbeelding. Elke rechthoek verwijst naar een ander fragment.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/nl/html/image-tools/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/atlas.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/nl/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/nl/html/">HTML</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/nl/html/image-tools/">Afbeeldingen en responsieve bronnen</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="Cursusoverzicht"><i class="sidebar-icon" aria-hidden="true"></i><span>Cursusoverzicht</span></summary><nav aria-label="Cursusoverzicht"><a class="lesson-link" href="/w3school/nl/html/"><span>Cursusoverzicht</span></a><section><h3>Structuur en tekst</h3><a class="lesson-link" href="/w3school/nl/html/first-page/"><span class="ordinal">01</span><span>Waar begint een pagina?</span></a><a class="lesson-link" href="/w3school/nl/html/dom-tree/"><span class="ordinal">02</span><span>Hoe worden tags een boom?</span></a><a class="lesson-link" href="/w3school/nl/html/text/"><span class="ordinal">03</span><span>Geef woorden een hiërarchie</span></a><a class="lesson-link" href="/w3school/nl/html/lists/"><span class="ordinal">04</span><span>Wanneer is de volgorde van belang?</span></a></section><section><h3>Koppelingen en gegevens</h3><a class="lesson-link" href="/w3school/nl/html/links/"><span class="ordinal">05</span><span>Hoe vindt een link zijn doel?</span></a><a class="lesson-link" href="/w3school/nl/html/images/"><span class="ordinal">06</span><span>Wat gebeurt er als een afbeelding ontbreekt?</span></a><a class="lesson-link" href="/w3school/nl/html/tables/"><span class="ordinal">07</span><span>Lees een tabel per rij en kolom</span></a><a class="lesson-link" href="/w3school/nl/html/styles/"><span class="ordinal">08</span><span>Welke elementen delen een stijl?</span></a></section><section><h3>Indeling en interactie</h3><a class="lesson-link" href="/w3school/nl/html/landmarks/"><span class="ordinal">09</span><span>Geef de pagina een kaart</span></a><a class="lesson-link" href="/w3school/nl/html/forms/"><span class="ordinal">10</span><span>Verbind een label aan een veld</span></a><a class="lesson-link" href="/w3school/nl/html/details/"><span class="ordinal">11</span><span>Onthul een verborgen observatie</span></a><a class="lesson-link" href="/w3school/nl/html/field-guide/"><span class="ordinal">12</span><span>Bouw je eigen veldgids</span></a></section><section><h3>Geïllustreerde hoofdstukken</h3><a class="lesson-link" href="/w3school/nl/html/markup/"><span class="ordinal">13</span><span>Bestanden, elementen en attributen</span></a><a class="lesson-link" href="/w3school/nl/html/reading/"><span class="ordinal">14</span><span>Tekst, citaten en karakters</span></a><a class="lesson-link" href="/w3school/nl/html/type-and-color/"><span class="ordinal">15</span><span>Type lezen en kleuren mengen</span></a><a class="lesson-link" href="/w3school/nl/html/paint/"><span class="ordinal">16</span><span>Kleur en CSS</span></a><a class="lesson-link" href="/w3school/nl/html/paths/"><span class="ordinal">17</span><span>Links, paden en ingesloten pagina&#x27;s</span></a><a class="lesson-link" href="/w3school/nl/html/image-tools/" aria-current="page"><span class="ordinal">18</span><span>Afbeeldingen en responsieve bronnen</span></a><div class="topic-links" role="group" aria-label="Onderwerpen in dit hoofdstuk"><a class="" href="#map">Afbeeldingskaarten</a><a class="" href="#background">Achtergrondafbeeldingen</a><a class="" href="#picture">Artdirection met foto</a><a class="" href="#resolution">Resolutie en gereserveerde ruimte</a></div><a class="lesson-link" href="/w3school/nl/html/table-lab/"><span class="ordinal">19</span><span>Anatomie van een tafel</span></a><a class="lesson-link" href="/w3school/nl/html/page-layout/"><span class="ordinal">20</span><span>Lay-out en responsief ontwerp</span></a><a class="lesson-link" href="/w3school/nl/html/form-controls/"><span class="ordinal">21</span><span>Een formulierbesturingselement kiezen</span></a><a class="lesson-link" href="/w3school/nl/html/input-reference/"><span class="ordinal">22</span><span>Invoertypen en inzendingsdetails</span></a><a class="lesson-link" href="/w3school/nl/html/dialogs/"><span class="ordinal">23</span><span>Knoppen, dialoogvensters en focus</span></a><a class="lesson-link" href="/w3school/nl/html/vector-media/"><span class="ordinal">24</span><span>Grafisch, video en geluid</span></a><a class="lesson-link" href="/w3school/nl/html/inclusive/"><span class="ordinal">25</span><span>Bereikbaarheid door interactie</span></a><a class="lesson-link" href="/w3school/nl/html/browser-apis/"><span class="ordinal">26</span><span>Browser-API&#x27;s in afbeeldingen</span></a><a class="lesson-link" href="/w3school/nl/html/publishing/"><span class="ordinal">27</span><span>Prestaties en ontdekking</span></a></section><section><h3>Projecten en referentie</h3><a class="lesson-link" href="/w3school/nl/html/mini-projects/"><span class="ordinal">28</span><span>Acht visuele projecten</span></a><a class="lesson-link" href="/w3school/nl/html/field-reference/"><span class="ordinal">29</span><span>Visuele HTML-referentie</span></a><a class="lesson-link" href="/w3school/nl/html/reference-map/"><span class="ordinal">30</span><span>Van vraag naar referentie</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>Afbeeldingen en responsieve bronnen</h1></header><section class="topic-card" id="map">
+  <h2>Afbeeldingskaarten</h2>
+  <p>Klik op het linker- of rechtergedeelte van dezelfde afbeelding. Elke rechthoek verwijst naar een ander fragment.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML-bron</h3><pre dir="ltr"><code>&lt;img src=&quot;/pages/home/blue-marble.webp&quot; width=&quot;180&quot; height=&quot;64&quot; usemap=&quot;#sky&quot; alt=&quot;Earth&quot;&gt;
+&lt;map name=&quot;sky&quot;&gt;
+ &lt;area shape=&quot;rect&quot; coords=&quot;0,0,90,64&quot; href=&quot;#W&quot; alt=&quot;West&quot;&gt;
+ &lt;area shape=&quot;rect&quot; coords=&quot;91,0,180,64&quot; href=&quot;#E&quot; alt=&quot;East&quot;&gt;
+&lt;/map&gt;
+&lt;span id=&quot;W&quot;&gt;West&lt;/span&gt; · &lt;span id=&quot;E&quot;&gt;East&lt;/span&gt;</code></pre><div class="topic-editor" hidden data-edit="HTML bewerken" data-run="Resultaat weergeven" data-retry="Probeer het opnieuw"><textarea aria-label="HTML bewerken" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTML bewerken</button><button type="button" data-reset-topic>Opnieuw instellen</button></div></div>
+    <div class="topic-result"><h3>Browservoorbeeld</h3><iframe title="Afbeeldingskaarten · Browservoorbeeld" src="/w3school/assets/demos/html/image-tools/map.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="background">
+  <h2>Achtergrondafbeeldingen</h2>
+  <p>Een achtergrond kan een kader achter de tekst bedekken. Plaats betekenisvolle afbeeldingen in img, zodat ze alternatieve tekst kunnen hebben.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML-bron</h3><pre dir="ltr"><code>&lt;div style=&quot;padding:24px;color:white;background:linear-gradient(#0007,#0007),url(/pages/home/blue-marble.webp) center/cover&quot;&gt;Earth&lt;/div&gt;</code></pre><div class="topic-editor" hidden data-edit="HTML bewerken" data-run="Resultaat weergeven" data-retry="Probeer het opnieuw"><textarea aria-label="HTML bewerken" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTML bewerken</button><button type="button" data-reset-topic>Opnieuw instellen</button></div></div>
+    <div class="topic-result"><h3>Browservoorbeeld</h3><iframe title="Achtergrondafbeeldingen · Browservoorbeeld" src="/w3school/assets/demos/html/image-tools/background.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="picture">
+  <h2>Artdirection met foto</h2>
+  <p>De eerste overeenkomende bron wint. De laatste img biedt de fallback en alternatieve tekst.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML-bron</h3><pre dir="ltr"><code>&lt;picture&gt;
+ &lt;source media=&quot;(min-width: 700px)&quot; srcset=&quot;wide.jpg&quot;&gt;
+ &lt;img src=&quot;crop.jpg&quot; alt=&quot;Moon&quot;&gt;
+&lt;/picture&gt;</code></pre></div>
+    <div class="topic-result"><h3>Diagram</h3><iframe title="Artdirection met foto · Diagram" src="/w3school/assets/demos/html/image-tools/picture.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="resolution">
+  <h2>Resolutie en gereserveerde ruimte</h2>
+  <p>Twee afbeeldingskandidaten kunnen dezelfde CSS-breedte in beslag nemen. Breedte en hoogte reserveren de beeldverhouding vóór het laden.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML-bron</h3><pre dir="ltr"><code>&lt;img src=&quot;moon.png&quot; srcset=&quot;moon.png 1x, moon-2x.png 2x&quot;
+ width=&quot;80&quot; height=&quot;40&quot; alt=&quot;Moon&quot;&gt;</code></pre></div>
+    <div class="topic-result"><h3>Diagram</h3><iframe title="Resolutie en gereserveerde ruimte · Diagram" src="/w3school/assets/demos/html/image-tools/resolution.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<nav class="paging"><a href="/w3school/nl/html/paths/"><small>Vorige les</small>Links, paden en ingesloten pagina&#x27;s</a><a href="/w3school/nl/html/table-lab/"><small>Volgende les</small>Anatomie van een tafel</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="id" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>File, elemen, dan atribut · HTML dalam gambar · WikiFig</title>
+<meta name="description" content="Simpan teks biasa sebagai index.html. Membuka file akan menampilkan markupnya.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/id/html/markup/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/atlas.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/id/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/id/html/">HTML</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/id/html/markup/">File, elemen, dan atribut</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="Garis besar kursus"><i class="sidebar-icon" aria-hidden="true"></i><span>Garis besar kursus</span></summary><nav aria-label="Garis besar kursus"><a class="lesson-link" href="/w3school/id/html/"><span>Ikhtisar kursus</span></a><section><h3>Struktur dan teks</h3><a class="lesson-link" href="/w3school/id/html/first-page/"><span class="ordinal">01</span><span>Di mana sebuah halaman dimulai?</span></a><a class="lesson-link" href="/w3school/id/html/dom-tree/"><span class="ordinal">02</span><span>Bagaimana tag menjadi pohon?</span></a><a class="lesson-link" href="/w3school/id/html/text/"><span class="ordinal">03</span><span>Berikan kata-kata hierarki</span></a><a class="lesson-link" href="/w3school/id/html/lists/"><span class="ordinal">04</span><span>Kapan ketertiban penting?</span></a></section><section><h3>Tautan dan data</h3><a class="lesson-link" href="/w3school/id/html/links/"><span class="ordinal">05</span><span>Bagaimana cara sebuah tautan menemukan targetnya?</span></a><a class="lesson-link" href="/w3school/id/html/images/"><span class="ordinal">06</span><span>Apa yang terjadi jika ada gambar yang hilang?</span></a><a class="lesson-link" href="/w3school/id/html/tables/"><span class="ordinal">07</span><span>Membaca tabel per baris dan kolom</span></a><a class="lesson-link" href="/w3school/id/html/styles/"><span class="ordinal">08</span><span>Elemen mana yang memiliki gaya yang sama?</span></a></section><section><h3>Tata letak dan interaksi</h3><a class="lesson-link" href="/w3school/id/html/landmarks/"><span class="ordinal">09</span><span>Berikan halaman itu peta</span></a><a class="lesson-link" href="/w3school/id/html/forms/"><span class="ordinal">10</span><span>Hubungkan label ke bidang</span></a><a class="lesson-link" href="/w3school/id/html/details/"><span class="ordinal">11</span><span>Mengungkapkan pengamatan tersembunyi</span></a><a class="lesson-link" href="/w3school/id/html/field-guide/"><span class="ordinal">12</span><span>Buat panduan lapangan Anda sendiri</span></a></section><section><h3>Bab bergambar</h3><a class="lesson-link" href="/w3school/id/html/markup/" aria-current="page"><span class="ordinal">13</span><span>File, elemen, dan atribut</span></a><div class="topic-links" role="group" aria-label="Topik dalam bab ini"><a class="" href="#editor">Dari editor hingga browser</a><a class="" href="#document">Kerangka dokumen</a><a class="" href="#element">Tag pembuka, isi, tag penutup</a><a class="" href="#attributes">Nama dan nilai</a><a class="" href="#comments">Komentar dan teks yang terlihat</a><a class="" href="#style-guide">Markup yang dapat dibaca</a></div><a class="lesson-link" href="/w3school/id/html/reading/"><span class="ordinal">14</span><span>Teks, kutipan dan karakter</span></a><a class="lesson-link" href="/w3school/id/html/type-and-color/"><span class="ordinal">15</span><span>Jenis membaca dan mencampur warna</span></a><a class="lesson-link" href="/w3school/id/html/paint/"><span class="ordinal">16</span><span>Warna dan CSS</span></a><a class="lesson-link" href="/w3school/id/html/paths/"><span class="ordinal">17</span><span>Tautan, jalur, dan halaman yang disematkan</span></a><a class="lesson-link" href="/w3school/id/html/image-tools/"><span class="ordinal">18</span><span>Gambar dan sumber responsif</span></a><a class="lesson-link" href="/w3school/id/html/table-lab/"><span class="ordinal">19</span><span>Anatomi sebuah tabel</span></a><a class="lesson-link" href="/w3school/id/html/page-layout/"><span class="ordinal">20</span><span>Tata letak dan desain responsif</span></a><a class="lesson-link" href="/w3school/id/html/form-controls/"><span class="ordinal">21</span><span>Memilih kontrol formulir</span></a><a class="lesson-link" href="/w3school/id/html/input-reference/"><span class="ordinal">22</span><span>Jenis masukan dan detail pengiriman</span></a><a class="lesson-link" href="/w3school/id/html/dialogs/"><span class="ordinal">23</span><span>Tombol, dialog, dan fokus</span></a><a class="lesson-link" href="/w3school/id/html/vector-media/"><span class="ordinal">24</span><span>Grafik, video dan suara</span></a><a class="lesson-link" href="/w3school/id/html/inclusive/"><span class="ordinal">25</span><span>Aksesibilitas melalui interaksi</span></a><a class="lesson-link" href="/w3school/id/html/browser-apis/"><span class="ordinal">26</span><span>API Browser dalam gambar</span></a><a class="lesson-link" href="/w3school/id/html/publishing/"><span class="ordinal">27</span><span>Kinerja dan penemuan</span></a></section><section><h3>Proyek dan referensi</h3><a class="lesson-link" href="/w3school/id/html/mini-projects/"><span class="ordinal">28</span><span>Delapan proyek visual</span></a><a class="lesson-link" href="/w3school/id/html/field-reference/"><span class="ordinal">29</span><span>Referensi visual HTML</span></a><a class="lesson-link" href="/w3school/id/html/reference-map/"><span class="ordinal">30</span><span>Dari pertanyaan hingga referensi</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>File, elemen, dan atribut</h1></header><section class="topic-card" id="editor">
+  <h2>Dari editor hingga browser</h2>
+  <p>Simpan teks biasa sebagai index.html. Membuka file akan menampilkan markupnya.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Sumber HTML</h3><pre dir="ltr"><code>&lt;h1&gt;Atlas&lt;/h1&gt;</code></pre></div>
+    <div class="topic-result"><h3>Diagram</h3><iframe title="Dari editor hingga browser · Diagram" src="/w3school/assets/demos/html/markup/editor.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="document">
+  <h2>Kerangka dokumen</h2>
+  <p>Doctype memilih mode standar. Kepala mendeskripsikan dokumen dan badan menampung konten yang terlihat.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Sumber HTML</h3><pre dir="ltr"><code>&lt;!doctype html&gt;
+&lt;html lang=&quot;en&quot;&gt;
+&lt;head&gt;&lt;title&gt;Atlas&lt;/title&gt;&lt;/head&gt;
+&lt;body&gt;&lt;h1&gt;Orbit&lt;/h1&gt;&lt;/body&gt;
+&lt;/html&gt;</code></pre></div>
+    <div class="topic-result"><h3>Diagram</h3><iframe title="Kerangka dokumen · Diagram" src="/w3school/assets/demos/html/markup/document.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="element">
+  <h2>Tag pembuka, isi, tag penutup</h2>
+  <p>Tag pembuka dan penutup mengapit satu elemen. Jeda baris adalah elemen kosong dan tidak memiliki tag penutup.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Sumber HTML</h3><pre dir="ltr"><code>&lt;p&gt;East&lt;br&gt;West&lt;/p&gt;</code></pre><div class="topic-editor" hidden data-edit="Mengedit HTML" data-run="Tunjukkan hasilnya" data-retry="Coba lagi"><textarea aria-label="Mengedit HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Mengedit HTML</button><button type="button" data-reset-topic>Setel ulang</button></div></div>
+    <div class="topic-result"><h3>Pratinjau peramban</h3><iframe title="Tag pembuka, isi, tag penutup · Pratinjau peramban" src="/w3school/assets/demos/html/markup/element.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="attributes">
+  <h2>Nama dan nilai</h2>
+  <p>Mengubah nilai max akan mengubah skala. Kedua batang tersebut mempunyai nilai yang sama.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Sumber HTML</h3><pre dir="ltr"><code>3 / 4 &lt;progress value=&quot;3&quot; max=&quot;4&quot;&gt;&lt;/progress&gt;&lt;br&gt;
+3 / 8 &lt;progress value=&quot;3&quot; max=&quot;8&quot;&gt;&lt;/progress&gt;</code></pre><div class="topic-editor" hidden data-edit="Mengedit HTML" data-run="Tunjukkan hasilnya" data-retry="Coba lagi"><textarea aria-label="Mengedit HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Mengedit HTML</button><button type="button" data-reset-topic>Setel ulang</button></div></div>
+    <div class="topic-result"><h3>Pratinjau peramban</h3><iframe title="Nama dan nilai · Pratinjau peramban" src="/w3school/assets/demos/html/markup/attributes.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="comments">
+  <h2>Komentar dan teks yang terlihat</h2>
+  <p>Browser menyimpan komentar di dokumen tetapi hanya melukiskan dua kata yang terlihat.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Sumber HTML</h3><pre dir="ltr"><code>&lt;p&gt;North &lt;!-- working note --&gt; Star&lt;/p&gt;</code></pre><div class="topic-editor" hidden data-edit="Mengedit HTML" data-run="Tunjukkan hasilnya" data-retry="Coba lagi"><textarea aria-label="Mengedit HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Mengedit HTML</button><button type="button" data-reset-topic>Setel ulang</button></div></div>
+    <div class="topic-result"><h3>Pratinjau peramban</h3><iframe title="Komentar dan teks yang terlihat · Pratinjau peramban" src="/w3school/assets/demos/html/markup/comments.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="style-guide">
+  <h2>Markup yang dapat dibaca</h2>
+  <p>Indentasi setiap anak di dalam nilai atribut induk dan kutipannya. Lekukan tersebut membuat kedua level tersebut mudah ditemukan.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Sumber HTML</h3><pre dir="ltr"><code>&lt;article lang=&quot;en&quot;&gt;
+  &lt;h2&gt;Moon&lt;/h2&gt;
+  &lt;p&gt;Orbit 01&lt;/p&gt;
+&lt;/article&gt;</code></pre><div class="topic-editor" hidden data-edit="Mengedit HTML" data-run="Tunjukkan hasilnya" data-retry="Coba lagi"><textarea aria-label="Mengedit HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Mengedit HTML</button><button type="button" data-reset-topic>Setel ulang</button></div></div>
+    <div class="topic-result"><h3>Pratinjau peramban</h3><iframe title="Markup yang dapat dibaca · Pratinjau peramban" src="/w3school/assets/demos/html/markup/style-guide.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<nav class="paging"><a href="/w3school/id/html/field-guide/"><small>Pelajaran sebelumnya</small>Buat panduan lapangan Anda sendiri</a><a href="/w3school/id/html/reading/"><small>Pelajaran selanjutnya</small>Teks, kutipan dan karakter</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

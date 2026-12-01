@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="ab" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>Аԥштәи CSS · HTML асахьаҿы · WikiFig</title>
+<meta name="description" content="Астиль атрибут ныҟәызго аелемент мацара ауп аԥштәы зыԥсахуа.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/ab/html/paint/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/atlas.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/ab/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/ab/html/">HTML</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/ab/html/paint/">Аԥштәи CSS</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="Акурс аконспект"><i class="sidebar-icon" aria-hidden="true"></i><span>Акурс аконспект</span></summary><nav aria-label="Акурс аконспект"><a class="lesson-link" href="/w3school/ab/html/"><span>Акурс ахҳәаа</span></a><section><h3>Аиҿартәышьеи атексти</h3><a class="lesson-link" href="/w3school/ab/html/first-page/"><span class="ordinal">01</span><span>Иабалаго адаҟьа?</span></a><a class="lesson-link" href="/w3school/ab/html/dom-tree/"><span class="ordinal">02</span><span>Ишԥаҟало атегқәа ҵланы?</span></a><a class="lesson-link" href="/w3school/ab/html/text/"><span class="ordinal">03</span><span>Ажәақәа аиерархиа рыҭатәуп</span></a><a class="lesson-link" href="/w3school/ab/html/lists/"><span class="ordinal">04</span><span>Ианбахәҭоу аиҿкаашьа?</span></a></section><section><h3>Азхьарԥшқәеи адыррақәеи</h3><a class="lesson-link" href="/w3school/ab/html/links/"><span class="ordinal">05</span><span>Ишԥаԥшаауеи азхьарԥш ахықәкы?</span></a><a class="lesson-link" href="/w3school/ab/html/images/"><span class="ordinal">06</span><span>Иҟалозеи асахьа ыҟамзар?</span></a><a class="lesson-link" href="/w3school/ab/html/tables/"><span class="ordinal">07</span><span>Аҭаӡҩыра ԥхьатәуп цәаҳәала, еиҵагылала</span></a><a class="lesson-link" href="/w3school/ab/html/styles/"><span class="ordinal">08</span><span>Иарбан элементқәоу еицырзеиԥшу астиль?</span></a></section><section><h3>Ашьақәгылашьеи аиҿцаареи</h3><a class="lesson-link" href="/w3school/ab/html/landmarks/"><span class="ordinal">09</span><span>Адаҟьа ахсаала аиҭа</span></a><a class="lesson-link" href="/w3school/ab/html/forms/"><span class="ordinal">10</span><span>Ахҵара аҭакыра иаҿактәуп</span></a><a class="lesson-link" href="/w3school/ab/html/details/"><span class="ordinal">11</span><span>Иҵәаху ахәаԥшра аарԥшра</span></a><a class="lesson-link" href="/w3school/ab/html/field-guide/"><span class="ordinal">12</span><span>Ухатә мҩақәҵага ҟаҵа</span></a></section><section><h3>Асахьақәа зну ахқәа</h3><a class="lesson-link" href="/w3school/ab/html/markup/"><span class="ordinal">13</span><span>Афаилқәа, аелементқәа, атрибутқәа</span></a><a class="lesson-link" href="/w3school/ab/html/reading/"><span class="ordinal">14</span><span>Атекст, ацитатақәа, асимволқәа</span></a><a class="lesson-link" href="/w3school/ab/html/type-and-color/"><span class="ordinal">15</span><span>Аԥхьара ахкыи аԥштәқәа реилаԥсареи</span></a><a class="lesson-link" href="/w3school/ab/html/paint/" aria-current="page"><span class="ordinal">16</span><span>Аԥштәи CSS</span></a><div class="topic-links" role="group" aria-label="Ари ахы иану атемақәа"><a class="" href="#inline">Ацәаҳәаҿы астильқәа</a><a class="" href="#color">RGB, HEX и HSL</a><a class="" href="#alpha">Аҵәцареи аԥштәытә каналқәеи</a><a class="" href="#sheets">Аҩныҵҟатәии адәныҟатәии CSS</a><a class="" href="#classes">Аклассқәеи аидентификаторқәеи</a><a class="" href="#link-state">Аԥштәқәеи аҭагылазаашьеи реимадара</a></div><a class="lesson-link" href="/w3school/ab/html/paths/"><span class="ordinal">17</span><span>Азхьарԥшқәа, амҩақәа, иагәылоу адаҟьақәа</span></a><a class="lesson-link" href="/w3school/ab/html/image-tools/"><span class="ordinal">18</span><span>Асахьақәеи аҭакҟаҵаратә хыҵхырҭақәеи</span></a><a class="lesson-link" href="/w3school/ab/html/table-lab/"><span class="ordinal">19</span><span>Аҭаӡҩыра анатомиа</span></a><a class="lesson-link" href="/w3school/ab/html/page-layout/"><span class="ordinal">20</span><span>Ашьақәгылашьеи аҭакҟаҵаратә дизайни</span></a><a class="lesson-link" href="/w3school/ab/html/form-controls/"><span class="ordinal">21</span><span>Аформа анапхгара алхра</span></a><a class="lesson-link" href="/w3school/ab/html/input-reference/"><span class="ordinal">22</span><span>Аҭагалара ахкқәеи ашьҭра адетальқәеи</span></a><a class="lesson-link" href="/w3school/ab/html/dialogs/"><span class="ordinal">23</span><span>Апытҟәырқәа, адиалогқәа, афокус</span></a><a class="lesson-link" href="/w3school/ab/html/vector-media/"><span class="ordinal">24</span><span>Аграфика, авидео, абжьы</span></a><a class="lesson-link" href="/w3school/ab/html/inclusive/"><span class="ordinal">25</span><span>Аиҿцаарала анеирҭа</span></a><a class="lesson-link" href="/w3school/ab/html/browser-apis/"><span class="ordinal">26</span><span>Абраузер APIs асахьаҿы</span></a><a class="lesson-link" href="/w3school/ab/html/publishing/"><span class="ordinal">27</span><span>Анагӡареи аартреи</span></a></section><section><h3>Апроектқәеи азхьарԥшқәеи</h3><a class="lesson-link" href="/w3school/ab/html/mini-projects/"><span class="ordinal">28</span><span>Авизуалтә проектқәа ааба</span></a><a class="lesson-link" href="/w3school/ab/html/field-reference/"><span class="ordinal">29</span><span>Авизуалтә HTML азхьарԥш</span></a><a class="lesson-link" href="/w3school/ab/html/reference-map/"><span class="ordinal">30</span><span>Азҵаара инаркны азхьарԥш аҟынӡа</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>Аԥштәи CSS</h1></header><section class="topic-card" id="inline">
+  <h2>Ацәаҳәаҿы астильқәа</h2>
+  <p>Астиль атрибут ныҟәызго аелемент мацара ауп аԥштәы зыԥсахуа.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML ахыҵхырҭа</h3><pre dir="ltr"><code>&lt;b&gt;Moon&lt;/b&gt; · &lt;b style=&quot;color:teal&quot;&gt;Moon&lt;/b&gt;</code></pre><div class="topic-editor" hidden data-edit="HTML аредакциа азутәуп" data-run="Алҵшәа арбатәуп" data-retry="Даҽазнык шәҽазышәшәа"><textarea aria-label="HTML аредакциа азутәуп" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTML аредакциа азутәуп</button><button type="button" data-reset-topic>Аиҭашьақәыргылара</button></div></div>
+    <div class="topic-result"><h3>Абраузер аԥхьахәаԥшра</h3><iframe title="Ацәаҳәаҿы астильқәа · Абраузер аԥхьахәаԥшра" src="/w3school/assets/demos/html/paint/inline.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="color">
+  <h2>RGB, HEX и HSL</h2>
+  <p>Х-нотациак еиԥшу ацәашьы аадырԥшуеит. RGB аҟны, аҵыхәтәантәи аҩ-каналк еиҟараны рхы аладырхәуеит.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML ахыҵхырҭа</h3><pre dir="ltr"><code>&lt;b style=&quot;background:rgb(0,128,128)&quot;&gt;RGB&lt;/b&gt;
+&lt;b style=&quot;background:#008080&quot;&gt;HEX&lt;/b&gt;
+&lt;b style=&quot;background:hsl(180 100% 25%)&quot;&gt;HSL&lt;/b&gt;</code></pre></div>
+    <div class="topic-result"><h3>Адиаграмма</h3><iframe title="RGB, HEX и HSL · Адиаграмма" src="/w3school/assets/demos/html/paint/color.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="alpha">
+  <h2>Аҵәцареи аԥштәытә каналқәеи</h2>
+  <p>Аԥштәы еиҭакрада иаанкылатәуп. Альфа аизырҳара аҵыхәантәи ахәҭа маҷны иаанарԥшуеит.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML ахыҵхырҭа</h3><pre dir="ltr"><code>&lt;div style=&quot;background:rgb(0 128 128 / .2)&quot;&gt;20%&lt;/div&gt;
+&lt;div style=&quot;background:rgb(0 128 128 / .5)&quot;&gt;50%&lt;/div&gt;
+&lt;div style=&quot;background:rgb(0 128 128 / 1)&quot;&gt;100%&lt;/div&gt;</code></pre><div class="topic-editor" hidden data-edit="HTML аредакциа азутәуп" data-run="Алҵшәа арбатәуп" data-retry="Даҽазнык шәҽазышәшәа"><textarea aria-label="HTML аредакциа азутәуп" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTML аредакциа азутәуп</button><button type="button" data-reset-topic>Аиҭашьақәыргылара</button></div></div>
+    <div class="topic-result"><h3>Абраузер аԥхьахәаԥшра</h3><iframe title="Аҵәцареи аԥштәытә каналқәеи · Абраузер аԥхьахәаԥшра" src="/w3school/assets/demos/html/paint/alpha.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="sheets">
+  <h2>Аҩныҵҟатәии адәныҟатәии CSS</h2>
+  <p>Астиль аелемент документк аҟны инхоит. Иадҳәалоу астильтә бӷьыц адаҟьақәа рацәаны еиԥшу аҭеиҭыԥш анаҭар алшоит.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML ахыҵхырҭа</h3><pre dir="ltr"><code>&lt;link rel=&quot;stylesheet&quot; href=&quot;atlas.css&quot;&gt;
+&lt;style&gt;p { color: teal }&lt;/style&gt;</code></pre></div>
+    <div class="topic-result"><h3>Адиаграмма</h3><iframe title="Аҩныҵҟатәии адәныҟатәии CSS · Адиаграмма" src="/w3school/assets/demos/html/paint/sheets.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="classes">
+  <h2>Аклассқәеи аидентификаторқәеи</h2>
+  <p>Акласс еиуеиԥшым аелементқәа еиднакылар алшоит. ID адаҟьа аҩнуҵҟа элементк аанарԥшуеит.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML ахыҵхырҭа</h3><pre dir="ltr"><code>&lt;style&gt;.star{color:teal} #pole{border:2px solid}&lt;/style&gt;
+&lt;b class=&quot;star&quot;&gt;A&lt;/b&gt; &lt;b class=&quot;star&quot; id=&quot;pole&quot;&gt;B&lt;/b&gt;</code></pre><div class="topic-editor" hidden data-edit="HTML аредакциа азутәуп" data-run="Алҵшәа арбатәуп" data-retry="Даҽазнык шәҽазышәшәа"><textarea aria-label="HTML аредакциа азутәуп" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTML аредакциа азутәуп</button><button type="button" data-reset-topic>Аиҭашьақәыргылара</button></div></div>
+    <div class="topic-result"><h3>Абраузер аԥхьахәаԥшра</h3><iframe title="Аклассқәеи аидентификаторқәеи · Абраузер аԥхьахәаԥшра" src="/w3school/assets/demos/html/paint/classes.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="link-state">
+  <h2>Аԥштәқәеи аҭагылазаашьеи реимадара</h2>
+  <p>Аҭагылазаашьа аԥсахра абара азы азхьарԥш ахаҿы анапы аанкылатәуп мамзаргьы ақәыргыламҭа ахархәарала афокус ҟаҵатәуп.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML ахыҵхырҭа</h3><pre dir="ltr"><code>&lt;style&gt;a{color:teal} a:hover,a:focus{color:tomato}&lt;/style&gt;
+&lt;a href=&quot;#moon&quot;&gt;Moon ↓&lt;/a&gt;&lt;p id=&quot;moon&quot;&gt;☾&lt;/p&gt;</code></pre><div class="topic-editor" hidden data-edit="HTML аредакциа азутәуп" data-run="Алҵшәа арбатәуп" data-retry="Даҽазнык шәҽазышәшәа"><textarea aria-label="HTML аредакциа азутәуп" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTML аредакциа азутәуп</button><button type="button" data-reset-topic>Аиҭашьақәыргылара</button></div></div>
+    <div class="topic-result"><h3>Абраузер аԥхьахәаԥшра</h3><iframe title="Аԥштәқәеи аҭагылазаашьеи реимадара · Абраузер аԥхьахәаԥшра" src="/w3school/assets/demos/html/paint/link-state.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<nav class="paging"><a href="/w3school/ab/html/type-and-color/"><small>Иаԥхьанеиуа аурок</small>Аԥхьара ахкыи аԥштәқәа реилаԥсареи</a><a href="/w3school/ab/html/paths/"><small>Анаҩстәи аурок</small>Азхьарԥшқәа, амҩақәа, иагәылоу адаҟьақәа</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

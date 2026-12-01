@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="co" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>Sceglie un cuntrollu di forma · HTML in imagine · WikiFig</title>
+<meta name="description" content="I buttoni di radiu cù u listessu nome sparte una scelta. I checkboxes ponu esse selezziunate.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/co/html/form-controls/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/atlas.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/co/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/co/html/">HTML</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/co/html/form-controls/">Sceglie un cuntrollu di forma</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="Schema di u corsu"><i class="sidebar-icon" aria-hidden="true"></i><span>Schema di u corsu</span></summary><nav aria-label="Schema di u corsu"><a class="lesson-link" href="/w3school/co/html/"><span>Panoramica di u corsu</span></a><section><h3>Struttura è testu</h3><a class="lesson-link" href="/w3school/co/html/first-page/"><span class="ordinal">01</span><span>Induve principia una pagina?</span></a><a class="lesson-link" href="/w3school/co/html/dom-tree/"><span class="ordinal">02</span><span>Cumu e tag diventanu un arbre?</span></a><a class="lesson-link" href="/w3school/co/html/text/"><span class="ordinal">03</span><span>Dà e parolle una gerarchia</span></a><a class="lesson-link" href="/w3school/co/html/lists/"><span class="ordinal">04</span><span>Quandu importa l&#x27;ordine?</span></a></section><section><h3>Ligami è dati</h3><a class="lesson-link" href="/w3school/co/html/links/"><span class="ordinal">05</span><span>Cumu un ligame trova u so mira?</span></a><a class="lesson-link" href="/w3school/co/html/images/"><span class="ordinal">06</span><span>Chì succede se manca una maghjina?</span></a><a class="lesson-link" href="/w3school/co/html/tables/"><span class="ordinal">07</span><span>Leghjite una tavola per fila è colonna</span></a><a class="lesson-link" href="/w3school/co/html/styles/"><span class="ordinal">08</span><span>Chì elementi sparte un stile?</span></a></section><section><h3>Disposizione è interazione</h3><a class="lesson-link" href="/w3school/co/html/landmarks/"><span class="ordinal">09</span><span>Dà a pagina una mappa</span></a><a class="lesson-link" href="/w3school/co/html/forms/"><span class="ordinal">10</span><span>Cunnette una etichetta à un campu</span></a><a class="lesson-link" href="/w3school/co/html/details/"><span class="ordinal">11</span><span>Revelà una osservazione oculta</span></a><a class="lesson-link" href="/w3school/co/html/field-guide/"><span class="ordinal">12</span><span>Custruite a vostra propria guida di campu</span></a></section><section><h3>Capituli illustrati</h3><a class="lesson-link" href="/w3school/co/html/markup/"><span class="ordinal">13</span><span>File, elementi è attributi</span></a><a class="lesson-link" href="/w3school/co/html/reading/"><span class="ordinal">14</span><span>Testu, citazioni è caratteri</span></a><a class="lesson-link" href="/w3school/co/html/type-and-color/"><span class="ordinal">15</span><span>Tipu di lettura è mischjà i culori</span></a><a class="lesson-link" href="/w3school/co/html/paint/"><span class="ordinal">16</span><span>Culore è CSS</span></a><a class="lesson-link" href="/w3school/co/html/paths/"><span class="ordinal">17</span><span>Ligami, percorsi è pagine incrustate</span></a><a class="lesson-link" href="/w3school/co/html/image-tools/"><span class="ordinal">18</span><span>Immagini è fonti responsive</span></a><a class="lesson-link" href="/w3school/co/html/table-lab/"><span class="ordinal">19</span><span>Anatomia di una tavula</span></a><a class="lesson-link" href="/w3school/co/html/page-layout/"><span class="ordinal">20</span><span>Disegnu è cuncepimentu responsive</span></a><a class="lesson-link" href="/w3school/co/html/form-controls/" aria-current="page"><span class="ordinal">21</span><span>Sceglie un cuntrollu di forma</span></a><div class="topic-links" role="group" aria-label="Temi in stu capitulu"><a class="" href="#choices">Pulsanti di radiu è caselle di cuntrollu</a><a class="" href="#types">Tipi di input</a><a class="" href="#fields">Selezziunà, datalist è textarea</a><a class="" href="#fieldset">Raggruppamentu di campi cunnessi</a><a class="" href="#validation">Ubligatoriu, intervallu è lunghezza</a><a class="" href="#attributes">Editable, solu lettura è disabilitatu</a><a class="" href="#submission">Azzione, metudu è forma overrides</a><a class="" href="#button">Tipi di buttone</a></div><a class="lesson-link" href="/w3school/co/html/input-reference/"><span class="ordinal">22</span><span>Tipi di input è dettagli di sottumissione</span></a><a class="lesson-link" href="/w3school/co/html/dialogs/"><span class="ordinal">23</span><span>Buttons, dialoghi è focus</span></a><a class="lesson-link" href="/w3school/co/html/vector-media/"><span class="ordinal">24</span><span>Grafica, video è sonu</span></a><a class="lesson-link" href="/w3school/co/html/inclusive/"><span class="ordinal">25</span><span>Accessibilità per interazzione</span></a><a class="lesson-link" href="/w3school/co/html/browser-apis/"><span class="ordinal">26</span><span>API di u navigatore in imagine</span></a><a class="lesson-link" href="/w3school/co/html/publishing/"><span class="ordinal">27</span><span>Prestazione è scuperta</span></a></section><section><h3>Prughjetti è riferimentu</h3><a class="lesson-link" href="/w3school/co/html/mini-projects/"><span class="ordinal">28</span><span>Ottu prughjetti visuali</span></a><a class="lesson-link" href="/w3school/co/html/field-reference/"><span class="ordinal">29</span><span>Riferimentu HTML visuale</span></a><a class="lesson-link" href="/w3school/co/html/reference-map/"><span class="ordinal">30</span><span>Da quistione à riferenza</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>Sceglie un cuntrollu di forma</h1></header><section class="topic-card" id="choices">
+  <h2>Pulsanti di radiu è caselle di cuntrollu</h2>
+  <p>I buttoni di radiu cù u listessu nome sparte una scelta. I checkboxes ponu esse selezziunate.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Fonte HTML</h3><pre dir="ltr"><code>&lt;label&gt;&lt;input type=&quot;radio&quot; name=&quot;sky&quot; checked&gt; N&lt;/label&gt;
+&lt;label&gt;&lt;input type=&quot;radio&quot; name=&quot;sky&quot;&gt; S&lt;/label&gt;&lt;hr&gt;
+&lt;label&gt;&lt;input type=&quot;checkbox&quot;&gt; A&lt;/label&gt;
+&lt;label&gt;&lt;input type=&quot;checkbox&quot;&gt; B&lt;/label&gt;</code></pre><div class="topic-editor" hidden data-edit="Edit HTML" data-run="Mostra u risultatu" data-retry="Pruvate di novu"><textarea aria-label="Edit HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Edit HTML</button><button type="button" data-reset-topic>Resettate</button></div></div>
+    <div class="topic-result"><h3>Anteprima di u navigatore</h3><iframe title="Pulsanti di radiu è caselle di cuntrollu · Anteprima di u navigatore" src="/w3school/assets/demos/html/form-controls/choices.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="types">
+  <h2>Tipi di input</h2>
+  <p>Data, numeru, gamma è culore ognunu dà u navigatore un cuntrollu sfarente. Pruvate cambià ogni valore.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Fonte HTML</h3><pre dir="ltr"><code>&lt;input type=&quot;date&quot; aria-label=&quot;Date&quot;&gt;
+&lt;input type=&quot;number&quot; min=&quot;0&quot; value=&quot;3&quot; aria-label=&quot;Count&quot;&gt;
+&lt;input type=&quot;range&quot; aria-label=&quot;Angle&quot;&gt;
+&lt;input type=&quot;color&quot; value=&quot;#19786b&quot; aria-label=&quot;Color&quot;&gt;</code></pre><div class="topic-editor" hidden data-edit="Edit HTML" data-run="Mostra u risultatu" data-retry="Pruvate di novu"><textarea aria-label="Edit HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Edit HTML</button><button type="button" data-reset-topic>Resettate</button></div></div>
+    <div class="topic-result"><h3>Anteprima di u navigatore</h3><iframe title="Tipi di input · Anteprima di u navigatore" src="/w3school/assets/demos/html/form-controls/types.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="fields">
+  <h2>Selezziunà, datalist è textarea</h2>
+  <p>Una selezzione restringe a scelta. Un datalist suggerisce valori ma accetta altre testu. Una zona di testu conserva i salti di linea.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Fonte HTML</h3><pre dir="ltr"><code>&lt;select aria-label=&quot;Sky&quot;&gt;&lt;option&gt;Moon&lt;/option&gt;&lt;option&gt;Mars&lt;/option&gt;&lt;/select&gt;
+&lt;input aria-label=&quot;Sky search&quot; list=&quot;sky&quot;&gt;&lt;datalist id=&quot;sky&quot;&gt;&lt;option value=&quot;Moon&quot;&gt;&lt;/datalist&gt;
+&lt;textarea aria-label=&quot;Notes&quot;&gt;21:00
+Moonrise&lt;/textarea&gt;</code></pre><div class="topic-editor" hidden data-edit="Edit HTML" data-run="Mostra u risultatu" data-retry="Pruvate di novu"><textarea aria-label="Edit HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Edit HTML</button><button type="button" data-reset-topic>Resettate</button></div></div>
+    <div class="topic-result"><h3>Anteprima di u navigatore</h3><iframe title="Selezziunà, datalist è textarea · Anteprima di u navigatore" src="/w3school/assets/demos/html/form-controls/fields.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="fieldset">
+  <h2>Raggruppamentu di campi cunnessi</h2>
+  <p>Un fieldset include cuntrolli cunnessi. A so legenda chjama u gruppu in tuttu.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Fonte HTML</h3><pre dir="ltr"><code>&lt;fieldset&gt;&lt;legend&gt;UTC&lt;/legend&gt;
+&lt;label&gt;Start &lt;input type=&quot;time&quot;&gt;&lt;/label&gt;
+&lt;label&gt;End &lt;input type=&quot;time&quot;&gt;&lt;/label&gt;&lt;/fieldset&gt;</code></pre><div class="topic-editor" hidden data-edit="Edit HTML" data-run="Mostra u risultatu" data-retry="Pruvate di novu"><textarea aria-label="Edit HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Edit HTML</button><button type="button" data-reset-topic>Resettate</button></div></div>
+    <div class="topic-result"><h3>Anteprima di u navigatore</h3><iframe title="Raggruppamentu di campi cunnessi · Anteprima di u navigatore" src="/w3school/assets/demos/html/form-controls/fieldset.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="validation">
+  <h2>Ubligatoriu, intervallu è lunghezza</h2>
+  <p>Invia un valore viotu è dopu un valore fora di i limiti. A validazione di u navigatore ferma tramindui.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Fonte HTML</h3><pre dir="ltr"><code>&lt;form&gt;&lt;label&gt;1–9 &lt;input type=&quot;number&quot; required min=&quot;1&quot; max=&quot;9&quot;&gt;&lt;/label&gt;
+&lt;button&gt;✓&lt;/button&gt;&lt;/form&gt;</code></pre><div class="topic-editor" hidden data-edit="Edit HTML" data-run="Mostra u risultatu" data-retry="Pruvate di novu"><textarea aria-label="Edit HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Edit HTML</button><button type="button" data-reset-topic>Resettate</button></div></div>
+    <div class="topic-result"><h3>Anteprima di u navigatore</h3><iframe title="Ubligatoriu, intervallu è lunghezza · Anteprima di u navigatore" src="/w3school/assets/demos/html/form-controls/validation.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="attributes">
+  <h2>Editable, solu lettura è disabilitatu</h2>
+  <p>Solu u primu campu pò esse editatu. Un campu di sola lettura hè sottumessu; un campu disattivatu hè omesso.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Fonte HTML</h3><pre dir="ltr"><code>&lt;input aria-label=&quot;A&quot; name=&quot;a&quot; value=&quot;A&quot;&gt;
+&lt;input aria-label=&quot;B&quot; name=&quot;b&quot; value=&quot;B&quot; readonly&gt;
+&lt;input aria-label=&quot;C&quot; name=&quot;c&quot; value=&quot;C&quot; disabled&gt;</code></pre><div class="topic-editor" hidden data-edit="Edit HTML" data-run="Mostra u risultatu" data-retry="Pruvate di novu"><textarea aria-label="Edit HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Edit HTML</button><button type="button" data-reset-topic>Resettate</button></div></div>
+    <div class="topic-result"><h3>Anteprima di u navigatore</h3><iframe title="Editable, solu lettura è disabilitatu · Anteprima di u navigatore" src="/w3school/assets/demos/html/form-controls/attributes.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="submission">
+  <h2>Azzione, metudu è forma overrides</h2>
+  <p>Azzione sceglie u destinazione. U buttone di sottumissione pò annullà u metudu di forma è a destinazione per una sola sottumissione.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Fonte HTML</h3><pre dir="ltr"><code>&lt;form action=&quot;/search&quot; method=&quot;get&quot;&gt;
+ &lt;input name=&quot;q&quot; value=&quot;moon&quot;&gt;
+ &lt;button&gt;GET&lt;/button&gt;
+ &lt;button formaction=&quot;/save&quot; formmethod=&quot;post&quot;&gt;POST&lt;/button&gt;
+&lt;/form&gt;</code></pre></div>
+    <div class="topic-result"><h3>Diagramu</h3><iframe title="Azzione, metudu è forma overrides · Diagramu" src="/w3school/assets/demos/html/form-controls/submission.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="button">
+  <h2>Tipi di buttone</h2>
+  <p>Scrivite in u campu, dopu resettate. Un buttone di u buttone di tipu ùn hà micca azzione di sottumissione integrata.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Fonte HTML</h3><pre dir="ltr"><code>&lt;form&gt;&lt;input aria-label=&quot;Name&quot; value=&quot;Io&quot;&gt;
+&lt;button type=&quot;reset&quot;&gt;Reset&lt;/button&gt;
+&lt;button type=&quot;button&quot;&gt;Button&lt;/button&gt;&lt;/form&gt;</code></pre><div class="topic-editor" hidden data-edit="Edit HTML" data-run="Mostra u risultatu" data-retry="Pruvate di novu"><textarea aria-label="Edit HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Edit HTML</button><button type="button" data-reset-topic>Resettate</button></div></div>
+    <div class="topic-result"><h3>Anteprima di u navigatore</h3><iframe title="Tipi di buttone · Anteprima di u navigatore" src="/w3school/assets/demos/html/form-controls/button.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<nav class="paging"><a href="/w3school/co/html/page-layout/"><small>Lezione precedente</small>Disegnu è cuncepimentu responsive</a><a href="/w3school/co/html/input-reference/"><small>Prossima lezzione</small>Tipi di input è dettagli di sottumissione</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

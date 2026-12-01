@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="lv" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>Performance un atklājums · HTML attēlos · WikiFig</title>
+<meta name="description" content="Slinka ielāde ļauj pārlūkprogrammai atlikt attēlu ārpus ekrāna. Rezervējiet tā izmērus, lai teksts paliktu vietā.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/lv/html/publishing/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/atlas.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/lv/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/lv/html/">HTML</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/lv/html/publishing/">Performance un atklājums</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="Kursa izklāsts"><i class="sidebar-icon" aria-hidden="true"></i><span>Kursa izklāsts</span></summary><nav aria-label="Kursa izklāsts"><a class="lesson-link" href="/w3school/lv/html/"><span>Kursu apskats</span></a><section><h3>Struktūra un teksts</h3><a class="lesson-link" href="/w3school/lv/html/first-page/"><span class="ordinal">01</span><span>Kur sākas lapa?</span></a><a class="lesson-link" href="/w3school/lv/html/dom-tree/"><span class="ordinal">02</span><span>Kā birkas kļūst par koku?</span></a><a class="lesson-link" href="/w3school/lv/html/text/"><span class="ordinal">03</span><span>Piešķiriet vārdiem hierarhiju</span></a><a class="lesson-link" href="/w3school/lv/html/lists/"><span class="ordinal">04</span><span>Kad kārtībai ir nozīme?</span></a></section><section><h3>Saites un dati</h3><a class="lesson-link" href="/w3school/lv/html/links/"><span class="ordinal">05</span><span>Kā saite atrod savu mērķi?</span></a><a class="lesson-link" href="/w3school/lv/html/images/"><span class="ordinal">06</span><span>Kas notiek, ja trūkst attēla?</span></a><a class="lesson-link" href="/w3school/lv/html/tables/"><span class="ordinal">07</span><span>Lasiet tabulu pēc rindas un kolonnas</span></a><a class="lesson-link" href="/w3school/lv/html/styles/"><span class="ordinal">08</span><span>Kuriem elementiem ir kopīgs stils?</span></a></section><section><h3>Izkārtojums un mijiedarbība</h3><a class="lesson-link" href="/w3school/lv/html/landmarks/"><span class="ordinal">09</span><span>Dodiet lapai karti</span></a><a class="lesson-link" href="/w3school/lv/html/forms/"><span class="ordinal">10</span><span>Pievienojiet etiķeti laukam</span></a><a class="lesson-link" href="/w3school/lv/html/details/"><span class="ordinal">11</span><span>Atklāj kādu slēptu novērojumu</span></a><a class="lesson-link" href="/w3school/lv/html/field-guide/"><span class="ordinal">12</span><span>Izveidojiet savu lauka ceļvedi</span></a></section><section><h3>Ilustrētas nodaļas</h3><a class="lesson-link" href="/w3school/lv/html/markup/"><span class="ordinal">13</span><span>Faili, elementi un atribūti</span></a><a class="lesson-link" href="/w3school/lv/html/reading/"><span class="ordinal">14</span><span>Teksts, citāti un rakstzīmes</span></a><a class="lesson-link" href="/w3school/lv/html/type-and-color/"><span class="ordinal">15</span><span>Lasīšanas veids un krāsu sajaukšana</span></a><a class="lesson-link" href="/w3school/lv/html/paint/"><span class="ordinal">16</span><span>Krāsa un CSS</span></a><a class="lesson-link" href="/w3school/lv/html/paths/"><span class="ordinal">17</span><span>Saites, ceļi un iegultās lapas</span></a><a class="lesson-link" href="/w3school/lv/html/image-tools/"><span class="ordinal">18</span><span>Attēli un atsaucīgi avoti</span></a><a class="lesson-link" href="/w3school/lv/html/table-lab/"><span class="ordinal">19</span><span>Galda anatomija</span></a><a class="lesson-link" href="/w3school/lv/html/page-layout/"><span class="ordinal">20</span><span>Izkārtojums un atsaucīgs dizains</span></a><a class="lesson-link" href="/w3school/lv/html/form-controls/"><span class="ordinal">21</span><span>Veidlapas vadīklas izvēle</span></a><a class="lesson-link" href="/w3school/lv/html/input-reference/"><span class="ordinal">22</span><span>Ievades veidi un iesniegšanas informācija</span></a><a class="lesson-link" href="/w3school/lv/html/dialogs/"><span class="ordinal">23</span><span>Pogas, dialoglodziņi un fokuss</span></a><a class="lesson-link" href="/w3school/lv/html/vector-media/"><span class="ordinal">24</span><span>Grafika, video un skaņa</span></a><a class="lesson-link" href="/w3school/lv/html/inclusive/"><span class="ordinal">25</span><span>Pieejamība mijiedarbības rezultātā</span></a><a class="lesson-link" href="/w3school/lv/html/browser-apis/"><span class="ordinal">26</span><span>Pārlūka API attēlos</span></a><a class="lesson-link" href="/w3school/lv/html/publishing/" aria-current="page"><span class="ordinal">27</span><span>Performance un atklājums</span></a><div class="topic-links" role="group" aria-label="Tēmas šajā nodaļā"><a class="" href="#loading">Ielādēt tagad vai vēlāk</a><a class="" href="#search">Lapa meklēšanas rezultātos</a><a class="" href="#language">Valoda, rakstība un reģions</a><a class="" href="#http">Pieprasījumi, metodes un statuss</a><a class="" href="#units">Pikseļu un ems konvertēšana</a></div></section><section><h3>Projekti un atsauce</h3><a class="lesson-link" href="/w3school/lv/html/mini-projects/"><span class="ordinal">28</span><span>Astoņi vizuālie projekti</span></a><a class="lesson-link" href="/w3school/lv/html/field-reference/"><span class="ordinal">29</span><span>Vizuāla HTML atsauce</span></a><a class="lesson-link" href="/w3school/lv/html/reference-map/"><span class="ordinal">30</span><span>No jautājuma līdz atsaucei</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>Performance un atklājums</h1></header><section class="topic-card" id="loading">
+  <h2>Ielādēt tagad vai vēlāk</h2>
+  <p>Slinka ielāde ļauj pārlūkprogrammai atlikt attēlu ārpus ekrāna. Rezervējiet tā izmērus, lai teksts paliktu vietā.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML avots</h3><pre dir="ltr"><code>&lt;img src=&quot;moon.webp&quot; alt=&quot;Moon&quot;
+ width=&quot;320&quot; height=&quot;160&quot; loading=&quot;lazy&quot;&gt;</code></pre></div>
+    <div class="topic-result"><h3>Diagramma</h3><iframe title="Ielādēt tagad vai vēlāk · Diagramma" src="/w3school/assets/demos/html/publishing/loading.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="search">
+  <h2>Lapa meklēšanas rezultātos</h2>
+  <p>Aprakstošs nosaukums un kopsavilkums palīdz lasītājam atpazīt tēmu. Piemērā ir parādīts viens iespējamais meklēšanas fragments.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML avots</h3><pre dir="ltr"><code>&lt;title&gt;Moonrise map · Atlas&lt;/title&gt;
+&lt;meta name=&quot;description&quot; content=&quot;Find the Moon at 21:00 UTC.&quot;&gt;</code></pre></div>
+    <div class="topic-result"><h3>Diagramma</h3><iframe title="Lapa meklēšanas rezultātos · Diagramma" src="/w3school/assets/demos/html/publishing/search.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="language">
+  <h2>Valoda, rakstība un reģions</h2>
+  <p>Pirmais apakštags identificē valodu. Neobligāts skripts vai reģions padara tagu precīzāku. Atzīmējiet teksta virzienu atsevišķi.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML avots</h3><pre dir="ltr"><code>&lt;p lang=&quot;zh-Hant&quot;&gt;月亮&lt;/p&gt;
+&lt;p lang=&quot;en-GB&quot;&gt;Moon&lt;/p&gt;
+&lt;p lang=&quot;ar&quot; dir=&quot;rtl&quot;&gt;القمر&lt;/p&gt;</code></pre><div class="topic-editor" hidden data-edit="Rediģēt HTML" data-run="Rādīt rezultātu" data-retry="Mēģiniet vēlreiz"><textarea aria-label="Rediģēt HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Rediģēt HTML</button><button type="button" data-reset-topic>Atiestatīt</button></div></div>
+    <div class="topic-result"><h3>Pārlūka priekšskatījums</h3><iframe title="Valoda, rakstība un reģions · Pārlūka priekšskatījums" src="/w3school/assets/demos/html/publishing/language.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+<a class="topic-reference" href="https://www.w3schools.com/tags/ref_language_codes.asp">W3Schools · Valoda, rakstība un reģions</a></section>
+<section class="topic-card" id="http">
+  <h2>Pieprasījumi, metodes un statuss</h2>
+  <p>GET izgūst resursu. POST nosūta datus apstrādei. Atbildei ir statuss; salīdziniet panākumus, novirzīšanu un trūkstošos resursus.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTTP</h3><pre dir="ltr"><code>GET /moon.html HTTP/1.1
+Host: atlas.example</code></pre></div>
+    <div class="topic-result"><h3>Diagramma</h3><iframe title="Pieprasījumi, metodes un statuss · Diagramma" src="/w3school/assets/demos/html/publishing/http.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+<a class="topic-reference" href="https://www.w3schools.com/tags/ref_httpmessages.asp">W3Schools · Pieprasījumi, metodes un statuss</a></section>
+<section class="topic-card" id="units">
+  <h2>Pikseļu un ems konvertēšana</h2>
+  <p>Fonta lielumam em izmanto vecākfonta lielumu. Mainiet vecāku izmēru un skatieties, ka tas pats faktors rada atšķirīgu pikseļu rezultātu.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML avots</h3><pre dir="ltr"><code>&lt;div style=&quot;font-size:16px&quot;&gt;&lt;b style=&quot;font-size:1.5em&quot;&gt;Aa&lt;/b&gt;&lt;/div&gt;</code></pre></div>
+    <div class="topic-result"><h3>Diagramma</h3><iframe title="Pikseļu un ems konvertēšana · Diagramma" src="/w3school/assets/demos/html/publishing/units.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+<a class="topic-reference" href="https://www.w3schools.com/tags/ref_pxtoemconversion.asp">W3Schools · Pikseļu un ems konvertēšana</a></section>
+<nav class="paging"><a href="/w3school/lv/html/browser-apis/"><small>Iepriekšējā nodarbība</small>Pārlūka API attēlos</a><a href="/w3school/lv/html/mini-projects/"><small>Nākamā nodarbība</small>Astoņi vizuālie projekti</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

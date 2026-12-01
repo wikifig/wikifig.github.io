@@ -1,0 +1,23 @@
+{
+  "id": "image-tools",
+  "topics": [
+    {
+      "id": "map",
+      "code": "<img src=\"/pages/home/blue-marble.webp\" width=\"180\" height=\"64\" usemap=\"#sky\" alt=\"Earth\">\n<map name=\"sky\">\n <area shape=\"rect\" coords=\"0,0,90,64\" href=\"#W\" alt=\"West\">\n <area shape=\"rect\" coords=\"91,0,180,64\" href=\"#E\" alt=\"East\">\n</map>\n<span id=\"W\">West</span> · <span id=\"E\">East</span>"
+    },
+    {
+      "id": "background",
+      "code": "<div style=\"padding:24px;color:white;background:linear-gradient(#0007,#0007),url(/pages/home/blue-marble.webp) center/cover\">Earth</div>"
+    },
+    {
+      "id": "picture",
+      "code": "<picture>\n <source media=\"(min-width: 700px)\" srcset=\"wide.jpg\">\n <img src=\"crop.jpg\" alt=\"Moon\">\n</picture>",
+      "demo": "<div class=\"fork\"><b>&lt;picture&gt;</b><div><b>≥ 700px → wide.jpg</b><b>&lt; 700px → crop.jpg</b></div></div>"
+    },
+    {
+      "id": "resolution",
+      "code": "<img src=\"moon.png\" srcset=\"moon.png 1x, moon-2x.png 2x\"\n width=\"80\" height=\"40\" alt=\"Moon\">",
+      "demo": "<div class=\"flow\"><b>80×40 @1x</b><i>→</i><b>80 CSS px</b><i>→</i><b>160×80 @2x</b></div>"
+    }
+  ]
+}

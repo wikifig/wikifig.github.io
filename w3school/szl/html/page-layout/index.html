@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="szl" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>Ukłod i rzechōwny projekt · HTML na ôbrazach · WikiFig</title>
+<meta name="description" content="Podziały zaczynajōm sie domyślnie na nowych linijach. Spany dzielōm linijo ze swojimi sōmsiadōm.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/szl/html/page-layout/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/atlas.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/szl/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/szl/html/">HTML</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/szl/html/page-layout/">Ukłod i rzechōwny projekt</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="Zarys kursu"><i class="sidebar-icon" aria-hidden="true"></i><span>Zarys kursu</span></summary><nav aria-label="Zarys kursu"><a class="lesson-link" href="/w3school/szl/html/"><span>Przeglōnd kursu</span></a><section><h3>Struktura i tekst</h3><a class="lesson-link" href="/w3school/szl/html/first-page/"><span class="ordinal">01</span><span>Skōnd zaczyno sie strōna?</span></a><a class="lesson-link" href="/w3school/szl/html/dom-tree/"><span class="ordinal">02</span><span>Jak tagi stowajōm sie drzewym?</span></a><a class="lesson-link" href="/w3school/szl/html/text/"><span class="ordinal">03</span><span>Nadaj słowōm hierarchijo</span></a><a class="lesson-link" href="/w3school/szl/html/lists/"><span class="ordinal">04</span><span>Kedy je porzōndek ważny?</span></a></section><section><h3>Ôdnośniki i dane</h3><a class="lesson-link" href="/w3school/szl/html/links/"><span class="ordinal">05</span><span>Jak połōnczynie znojduje swōj cyl?</span></a><a class="lesson-link" href="/w3school/szl/html/images/"><span class="ordinal">06</span><span>Co sie stanie, jeźli brakuje ôbrazu?</span></a><a class="lesson-link" href="/w3school/szl/html/tables/"><span class="ordinal">07</span><span>Przeczytaj tabula po wierszu i kolōnie</span></a><a class="lesson-link" href="/w3school/szl/html/styles/"><span class="ordinal">08</span><span>Ktōre elymynta majōm taki sōm styl?</span></a></section><section><h3>Ukłod i interakcyjo</h3><a class="lesson-link" href="/w3school/szl/html/landmarks/"><span class="ordinal">09</span><span>Nadaj strōnie karta</span></a><a class="lesson-link" href="/w3school/szl/html/forms/"><span class="ordinal">10</span><span>Prziłōncz etyketa z polym</span></a><a class="lesson-link" href="/w3school/szl/html/details/"><span class="ordinal">11</span><span>Ujawnij skryto ôbserwacyjo</span></a><a class="lesson-link" href="/w3school/szl/html/field-guide/"><span class="ordinal">12</span><span>Stworz swōj włosny przewodnik terynowy</span></a></section><section><h3>Zilustrowane rozdziały</h3><a class="lesson-link" href="/w3school/szl/html/markup/"><span class="ordinal">13</span><span>Pliki, elymynta i atrybuty</span></a><a class="lesson-link" href="/w3school/szl/html/reading/"><span class="ordinal">14</span><span>Tekst, cytaty i znaki</span></a><a class="lesson-link" href="/w3school/szl/html/type-and-color/"><span class="ordinal">15</span><span>Zorta ôdczytu i miynszanie farbōw</span></a><a class="lesson-link" href="/w3school/szl/html/paint/"><span class="ordinal">16</span><span>Farba i CSS</span></a><a class="lesson-link" href="/w3school/szl/html/paths/"><span class="ordinal">17</span><span>Ôdnośniki, ściyżki i wbudowane strōny</span></a><a class="lesson-link" href="/w3school/szl/html/image-tools/"><span class="ordinal">18</span><span>Ôbrazy i zdrzōdła ôdpowiedzialne</span></a><a class="lesson-link" href="/w3school/szl/html/table-lab/"><span class="ordinal">19</span><span>Anatōmijo tabule</span></a><a class="lesson-link" href="/w3school/szl/html/page-layout/" aria-current="page"><span class="ordinal">20</span><span>Ukłod i rzechōwny projekt</span></a><div class="topic-links" role="group" aria-label="Tymaty w tym rozdziale"><a class="" href="#block">Blokowanie i w liniji</a><a class="" href="#float">Pływajōnc naôbkoło ôbrazu</a><a class="" href="#flex">Jedna aksa z flexboxym</a><a class="" href="#grid">Dwie ôsie z necym</a><a class="" href="#responsive">Jedyn ukłod, dwie rozmiary ekranu</a><a class="" href="#regions">Symantyczne regiōny strōn</a></div><a class="lesson-link" href="/w3school/szl/html/form-controls/"><span class="ordinal">21</span><span>Ôbiōr kōntrole formy</span></a><a class="lesson-link" href="/w3school/szl/html/input-reference/"><span class="ordinal">22</span><span>Zorty wejścio i szczegōły przedłożynio</span></a><a class="lesson-link" href="/w3school/szl/html/dialogs/"><span class="ordinal">23</span><span>Knopki, dialogi i skupiynie</span></a><a class="lesson-link" href="/w3school/szl/html/vector-media/"><span class="ordinal">24</span><span>Grafika, wideo i klang</span></a><a class="lesson-link" href="/w3school/szl/html/inclusive/"><span class="ordinal">25</span><span>Dostympność bez interakcyjo</span></a><a class="lesson-link" href="/w3school/szl/html/browser-apis/"><span class="ordinal">26</span><span>API przeglōncznika na ôbrazach</span></a><a class="lesson-link" href="/w3school/szl/html/publishing/"><span class="ordinal">27</span><span>Wykōnanie i ôdkrycie</span></a></section><section><h3>Projekty i ôdniesiynie</h3><a class="lesson-link" href="/w3school/szl/html/mini-projects/"><span class="ordinal">28</span><span>Ôziym projektōw wizualnych</span></a><a class="lesson-link" href="/w3school/szl/html/field-reference/"><span class="ordinal">29</span><span>Wizualne ôdniesiynie HTML</span></a><a class="lesson-link" href="/w3school/szl/html/reference-map/"><span class="ordinal">30</span><span>Ôd pytanio do ôdniesiynio</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>Ukłod i rzechōwny projekt</h1></header><section class="topic-card" id="block">
+  <h2>Blokowanie i w liniji</h2>
+  <p>Podziały zaczynajōm sie domyślnie na nowych linijach. Spany dzielōm linijo ze swojimi sōmsiadōm.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Zdrzōdło HTML</h3><pre dir="ltr"><code>&lt;div style=&quot;background:#c5e4d3&quot;&gt;A&lt;/div&gt;
+&lt;div style=&quot;background:#f4deb3&quot;&gt;B&lt;/div&gt;
+&lt;span style=&quot;background:#c5e4d3&quot;&gt;A&lt;/span&gt; &lt;span style=&quot;background:#f4deb3&quot;&gt;B&lt;/span&gt;</code></pre><div class="topic-editor" hidden data-edit="Edytuj HTML" data-run="Pokaż wynik" data-retry="Sprōbuj jeszcze raz"><textarea aria-label="Edytuj HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Edytuj HTML</button><button type="button" data-reset-topic>Reset</button></div></div>
+    <div class="topic-result"><h3>Przeglōnd przeglōncznika</h3><iframe title="Blokowanie i w liniji · Przeglōnd przeglōncznika" src="/w3school/assets/demos/html/page-layout/block.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="float">
+  <h2>Pływajōnc naôbkoło ôbrazu</h2>
+  <p>Float przenosi box na ranty; naôbkoło niego ôbtoczajōm nastympujōnce wiersze tekstu.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Zdrzōdło HTML</h3><pre dir="ltr"><code>&lt;b style=&quot;float:left;font-size:2rem;margin-right:.5rem&quot;&gt;☾&lt;/b&gt;
+&lt;p&gt;Moonrise · 20:12 · East · 4° · Horizon · 21:04 · 12°&lt;/p&gt;</code></pre><div class="topic-editor" hidden data-edit="Edytuj HTML" data-run="Pokaż wynik" data-retry="Sprōbuj jeszcze raz"><textarea aria-label="Edytuj HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Edytuj HTML</button><button type="button" data-reset-topic>Reset</button></div></div>
+    <div class="topic-result"><h3>Przeglōnd przeglōncznika</h3><iframe title="Pływajōnc naôbkoło ôbrazu · Przeglōnd przeglōncznika" src="/w3school/assets/demos/html/page-layout/float.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="flex">
+  <h2>Jedna aksa z flexboxym</h2>
+  <p>Flex rozdzielo wolne przestrzyństwo wzduż raji. Strzodkowy przedmiot rośnie, coby wypołnić luka.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Zdrzōdło HTML</h3><pre dir="ltr"><code>&lt;div style=&quot;display:flex;gap:4px&quot;&gt;
+&lt;b&gt;A&lt;/b&gt;&lt;b style=&quot;flex:1;background:#b9dfcd&quot;&gt;B&lt;/b&gt;&lt;b&gt;C&lt;/b&gt;
+&lt;/div&gt;</code></pre><div class="topic-editor" hidden data-edit="Edytuj HTML" data-run="Pokaż wynik" data-retry="Sprōbuj jeszcze raz"><textarea aria-label="Edytuj HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Edytuj HTML</button><button type="button" data-reset-topic>Reset</button></div></div>
+    <div class="topic-result"><h3>Przeglōnd przeglōncznika</h3><iframe title="Jedna aksa z flexboxym · Przeglōnd przeglōncznika" src="/w3school/assets/demos/html/page-layout/flex.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="grid">
+  <h2>Dwie ôsie z necym</h2>
+  <p>Nec powtorzo te same szlaki kolōm na kożdyj wierszu. Drugo kolōna dostowo dwa razy srogszo tajla dostympnyj przestrzyństwa.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Zdrzōdło HTML</h3><pre dir="ltr"><code>&lt;div style=&quot;display:grid;grid-template-columns:1fr 2fr;gap:3px;background:#cadbd2&quot;&gt;
+&lt;b&gt;A&lt;/b&gt;&lt;b&gt;B&lt;/b&gt;&lt;b&gt;C&lt;/b&gt;&lt;b&gt;D&lt;/b&gt;&lt;/div&gt;</code></pre><div class="topic-editor" hidden data-edit="Edytuj HTML" data-run="Pokaż wynik" data-retry="Sprōbuj jeszcze raz"><textarea aria-label="Edytuj HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Edytuj HTML</button><button type="button" data-reset-topic>Reset</button></div></div>
+    <div class="topic-result"><h3>Przeglōnd przeglōncznika</h3><iframe title="Dwie ôsie z necym · Przeglōnd przeglōncznika" src="/w3school/assets/demos/html/page-layout/grid.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="responsive">
+  <h2>Jedyn ukłod, dwie rozmiary ekranu</h2>
+  <p>Zapytanie medialne zmiynio liczba kolōm, kej je stykajōnco wielość miyjsca. Porōwnaj wōnske i szyroke kōntury.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Zdrzōdło HTML</h3><pre dir="ltr"><code>&lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot;&gt;
+&lt;style&gt;.sky{display:grid}@media(min-width:600px){.sky{grid-template-columns:1fr 1fr}}&lt;/style&gt;</code></pre></div>
+    <div class="topic-result"><h3>Schema</h3><iframe title="Jedyn ukłod, dwie rozmiary ekranu · Schema" src="/w3school/assets/demos/html/page-layout/responsive.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="regions">
+  <h2>Symantyczne regiōny strōn</h2>
+  <p>Zagłowka wkludzo strōna, nav utrzimuje nawigowanie, main zawiyro głōwno treść, a stopka zamyko strōna.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Zdrzōdło HTML</h3><pre dir="ltr"><code>&lt;header&gt;Atlas&lt;/header&gt;&lt;nav&gt;Moon · Mars&lt;/nav&gt;
+&lt;main&gt;&lt;article&gt;☾ Moon&lt;/article&gt;&lt;/main&gt;&lt;footer&gt;© Atlas&lt;/footer&gt;</code></pre><div class="topic-editor" hidden data-edit="Edytuj HTML" data-run="Pokaż wynik" data-retry="Sprōbuj jeszcze raz"><textarea aria-label="Edytuj HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Edytuj HTML</button><button type="button" data-reset-topic>Reset</button></div></div>
+    <div class="topic-result"><h3>Przeglōnd przeglōncznika</h3><iframe title="Symantyczne regiōny strōn · Przeglōnd przeglōncznika" src="/w3school/assets/demos/html/page-layout/regions.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<nav class="paging"><a href="/w3school/szl/html/table-lab/"><small>Piyrwyjszo lekcyjo</small>Anatōmijo tabule</a><a href="/w3school/szl/html/form-controls/"><small>Dalszo lekcyjo</small>Ôbiōr kōntrole formy</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

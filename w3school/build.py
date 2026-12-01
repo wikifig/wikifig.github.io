@@ -13,7 +13,9 @@ LESSON = Template((TEMPLATES / 'lesson.html').read_text())
 PICKER = (TEMPLATES / 'picker.html').read_text()
 SITE = 'https://wikifig.github.io'
 ADSENSE_META = '<meta name="google-adsense-account" content="ca-pub-7821784469210490">'
-SOURCE = 'https://www.w3school.com.cn/html/index.asp'
+SOURCE = 'https://www.w3schools.com/html/default.asp'
+TOPIC = Template((TEMPLATES / 'topic.html').read_text())
+DEMO = Template((TEMPLATES / 'topic-demo.html').read_text())
 RTL_SCRIPTS = {'Arab', 'Hebr', 'Nkoo', 'Thaa', 'Adlm', 'Rohg', 'Syrc'}
 RTL_LANGUAGES = {'ar', 'ckb', 'dv', 'fa', 'he', 'ps', 'sd', 'ug', 'ur', 'yi', 'bal'}
 PLATE = (TEMPLATES / 'html-tree.html').read_text()
@@ -29,19 +31,31 @@ def write(route, html):
     dest.parent.mkdir(parents=True, exist_ok=True)
     dest.write_text(html)
 
-def page(tag, route, title, description, crumbs, body, lab=False, entry_suffix=None):
+def page(tag, route, title, description, crumbs, body, script_name=None, entry_suffix=None):
     parts = tag.split('-')
     rtl = any(part in RTL_SCRIPTS for part in parts) or parts[0] in RTL_LANGUAGES
     nav = ' <span aria-hidden="true">/</span> '.join(link(url, label) for url, label in crumbs)
     write(route, PAGE.substitute(adsense_meta=ADSENSE_META, language=tag, direction='rtl' if rtl else 'ltr',
         title=escape(title), description=escape(description), route=route, breadcrumbs=nav,
-        picker=PICKER, body=body, body_attrs='' if entry_suffix is None else f' data-entry="{escape(entry_suffix)}"', script='<script defer src="/w3school/assets/lab.js"></script>' if lab else ''))
+        picker=PICKER, body=body, body_attrs='' if entry_suffix is None else f' data-entry="{escape(entry_suffix)}"', script=f'<script defer src="/w3school/assets/{script_name}"></script>' if script_name else ''))
 
 def overview(course, t, base):
     lessons = course['lessons']
     hero = (f'<div class="spread"><div><h1>{escape(t["title"])}</h1><p class="lead">{escape(t["intro"])}</p>'
             + link(base + lessons[0]['id'] + '/', t['start'], 'cta') + '</div>' + PLATE + '</div>')
-    return hero + f'<p class="reference">{escape(t["source"])} · {link(SOURCE, "W3School HTML")}</p>'
+    atlas = []
+    for group in course['groups']:
+        basics = [link(base + lesson['id'] + '/', t[lesson['id']]) for lesson in lessons
+                  if lesson['group'] == group and 'topics' not in lesson]
+        if basics:
+            atlas.append(f'<section><h3>{escape(t[group])}</h3><div>{"".join(basics)}</div></section>')
+    for lesson in lessons:
+        if 'topics' in lesson:
+            key = lesson['id']
+            anchors = [link(base + key + '/#' + topic['id'], t[key + '.' + topic['id']]) for topic in lesson['topics']]
+            atlas.append(f'<section><h3>{link(base + key + "/", t[key])}</h3><div>{"".join(anchors)}</div></section>')
+    index = (f'<section class="atlas-index"><h2>{escape(t["contents"])}</h2>{"".join(atlas)}</section>' if atlas else '')
+    return hero + index + f'<p class="reference">{escape(t["source"])} · {link(SOURCE, "W3Schools HTML")}</p>'
 
 def course_layout(course, t, base, body, active=None):
     def item(url, label, current, number=''):
@@ -56,12 +70,63 @@ def course_layout(course, t, base, body, active=None):
             if lesson['group'] == group:
                 key = lesson['id']
                 rows.append(item(base + key + '/', t[key], key == active, f'{num:02}'))
+                if key == active and 'topics' in lesson:
+                    anchors = ''.join(link('#' + topic['id'], t[key + '.' + topic['id']]) for topic in lesson['topics'])
+                    rows.append(f'<div class="topic-links" role="group" aria-label="{escape(t["atlasTopics"])}">{anchors}</div>')
         sections.append(f'<section><h3>{escape(t[group])}</h3>{"".join(rows)}</section>')
     title = escape(t['contents'])
     return (f'<div class="course-layout"><details class="course-sidebar" open>'
             f'<summary title="{title}"><i class="sidebar-icon" aria-hidden="true"></i><span>{title}</span></summary>'
             f'<nav aria-label="{title}">{"".join(sections)}</nav></details>'
             f'<main class="course-content">{body}</main><div class="course-ad-slot"></div></div>')
+
+def lesson_paging(lessons, num, t, base):
+    paging = []
+    for offset, label in [(-1,'previous'), (1,'next')]:
+        pos = num + offset
+        if 0 <= pos < len(lessons):
+            slug = lessons[pos]['id']
+            paging.append(f'<a href="{base}{slug}/"><small>{escape(t[label])}</small>{escape(t[slug])}</a>')
+        else:
+            paging.append(link(base,t['courseHome']))
+    return ''.join(paging)
+
+def atlas_page(course, num, t, base):
+    lesson = course['lessons'][num]
+    key = lesson['id']
+    cards = []
+    for topic in lesson['topics']:
+        anchor = topic['id']
+        label = key + '.' + anchor
+        editor = ''
+        if 'demo' not in topic:
+            editor = (f'<div class="topic-editor" hidden data-edit="{escape(t["edit"])}" data-run="{escape(t["run"])}" data-retry="{escape(t["retry"])}">'
+                      f'<textarea aria-label="{escape(t["edit"])}" dir="ltr" spellcheck="false" hidden></textarea>'
+                      f'<button type="button" data-edit-topic>{escape(t["edit"])}</button>'
+                      f'<button type="button" data-reset-topic>{escape(t["reset"])}</button></div>')
+        cards.append(TOPIC.substitute(editor=editor, anchor=anchor, title=escape(t[label]), note=escape(t[label+'.note']),
+            code=escape(topic['code']), code_label=escape(topic.get('syntax', t['code'])),
+            reference=link(topic['reference'], 'W3Schools · ' + t[label], 'topic-reference') if 'reference' in topic else '',
+            result_label=escape(t['atlasDiagram'] if 'demo' in topic else t['preview']),
+            url=f'/w3school/assets/demos/{course["id"]}/{key}/{anchor}.html'))
+    paging = lesson_paging(course['lessons'], num, t, base)
+    return (f'<header class="lesson-head"><h1>{escape(t[key])}</h1></header>{"".join(cards)}'
+            f'<nav class="paging">{paging}</nav>')
+
+def prepare_atlas(course):
+    folder = ROOT/'courses'/course['id']
+    english = load(folder/'locales/en.json')
+    for lesson in course['lessons']:
+        if not lesson.get('atlas'):
+            continue
+        key = lesson['id']
+        lesson['topics'] = load(folder/'atlas'/f'{key}.json')['topics']
+        dest = ROOT/'assets/demos'/course['id']/key
+        dest.mkdir(parents=True, exist_ok=True)
+        for topic in lesson['topics']:
+            name = topic['id']
+            html = DEMO.substitute(title=escape(english[key+'.'+name]), example=topic.get('demo',topic['code']).removeprefix('<!doctype html>'))
+            (dest/f'{name}.html').write_text(html)
 
 def lesson_page(course, num, t, base):
     lessons = course['lessons']
@@ -75,19 +140,11 @@ def lesson_page(course, num, t, base):
     choices = ' '.join(f'<button data-answer type="button" aria-pressed="false"><code dir="ltr">{escape(c)}</code></button>' for c in lesson['quiz']['choices'])
     model = {k:t[k] for k in ('edit','run','correct','retry')}
     model.update(examples=examples, notes=notes, focus=lesson['focus'], answer=lesson['quiz']['answer'])
-    paging = []
-    for offset, label in [(-1,'previous'), (1,'next')]:
-        pos = num + offset
-        if 0 <= pos < len(lessons):
-            slug = lessons[pos]['id']
-            paging.append(f'<a href="{base}{slug}/"><small>{escape(t[label])}</small>{escape(t[slug])}</a>')
-        else:
-            paging.append(link(base,t['courseHome']))
     download = f'<button class="action-button" type="button" data-download>{escape(t["download"])}</button>' if key == 'field-guide' else ''
     return LESSON.substitute(**{k:escape(t[k]) for k in ('code','edit','reset','tree','preview','check')},
         title=escape(t[key]), step_label=escape(t['step']), steps=''.join(steps),
         first_note=escape(notes[0]), first_code=escape(examples[0]), select_node=escape(t['selectNode']),
-        download=download, question=escape(t[key+'.question']), choices=choices, paging=''.join(paging),
+        download=download, question=escape(t[key+'.question']), choices=choices, paging=lesson_paging(lessons, num, t, base),
         model=json.dumps(model, ensure_ascii=False).replace('<',r'\u003c'))
 
 def course_card(course, text, url):
@@ -158,6 +215,7 @@ def build():
     published = {course['id'] for course in courses}
     upcoming = [name for slug, name in planned.items() if slug not in published]
     for course in courses:
+        prepare_atlas(course)
         course_entry(course)
     for tag in tags:
         project = f'/w3school/{tag}/'
@@ -174,9 +232,12 @@ def build():
             for num, lesson in enumerate(course['lessons']):
                 key = lesson['id']
                 route = base + key + '/'
-                body = course_layout(course, t, base, lesson_page(course,num,t,base), active=key)
-                page(tag, route, t[key] + ' · ' + t['title'], t[key+'.1.note'],
-                     course_crumbs + [(route,t[key])], body, True)
+                atlas = 'topics' in lesson
+                content = atlas_page(course,num,t,base) if atlas else lesson_page(course,num,t,base)
+                body = course_layout(course, t, base, content, active=key)
+                first = lesson['topics'][0]['id'] if atlas else '1'
+                page(tag, route, t[key] + ' · ' + t['title'], t[key+'.'+first+'.note'],
+                     course_crumbs + [(route,t[key])], body, script_name='atlas.js' if atlas else 'lab.js')
                 urls.append(route)
         copy = catalog_text[tag]
         body = '<main>' + catalog_body(copy, cards, upcoming) + '</main>'

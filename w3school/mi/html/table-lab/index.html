@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="mi" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>Anatomy of a table · HTML i nga pikitia · WikiFig</title>
+<meta name="description" content="Pānuihia puta noa i te pane haupae ka heke iho i te pane tīwae. Ko to ratou whakawhitinga he tirohanga kotahi.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/mi/html/table-lab/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/atlas.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/mi/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/mi/html/">HTML</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/mi/html/table-lab/">Anatomy of a table</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="Whakahuahua akoranga"><i class="sidebar-icon" aria-hidden="true"></i><span>Whakahuahua akoranga</span></summary><nav aria-label="Whakahuahua akoranga"><a class="lesson-link" href="/w3school/mi/html/"><span>Tirohanga akoranga</span></a><section><h3>Te hanganga me te tuhinga</h3><a class="lesson-link" href="/w3school/mi/html/first-page/"><span class="ordinal">01</span><span>Kei hea te wharangi ka timata?</span></a><a class="lesson-link" href="/w3school/mi/html/dom-tree/"><span class="ordinal">02</span><span>Me pehea nga tohu hei rakau?</span></a><a class="lesson-link" href="/w3school/mi/html/text/"><span class="ordinal">03</span><span>Homai he kupu arowhai</span></a><a class="lesson-link" href="/w3school/mi/html/lists/"><span class="ordinal">04</span><span>Ahea te tikanga o te ota?</span></a></section><section><h3>Hononga me nga raraunga</h3><a class="lesson-link" href="/w3school/mi/html/links/"><span class="ordinal">05</span><span>Me pehea e kitea ai e tetahi hononga tana whaainga?</span></a><a class="lesson-link" href="/w3school/mi/html/images/"><span class="ordinal">06</span><span>Ka aha mena kei te ngaro tetahi whakaahua?</span></a><a class="lesson-link" href="/w3school/mi/html/tables/"><span class="ordinal">07</span><span>Pānuihia he ripanga ma ia haupae me te tīwae</span></a><a class="lesson-link" href="/w3school/mi/html/styles/"><span class="ordinal">08</span><span>Ko ēhea huānga e tiritiri ana i te kāhua?</span></a></section><section><h3>Te whakatakotoranga me te taunekeneke</h3><a class="lesson-link" href="/w3school/mi/html/landmarks/"><span class="ordinal">09</span><span>Hoatu he mapi ki te wharangi</span></a><a class="lesson-link" href="/w3school/mi/html/forms/"><span class="ordinal">10</span><span>Honoa he tapanga ki tetahi mara</span></a><a class="lesson-link" href="/w3school/mi/html/details/"><span class="ordinal">11</span><span>Whakaatuhia he tirohanga huna</span></a><a class="lesson-link" href="/w3school/mi/html/field-guide/"><span class="ordinal">12</span><span>Hangaia taau ake aratohu mara</span></a></section><section><h3>Nga upoko whakaahua</h3><a class="lesson-link" href="/w3school/mi/html/markup/"><span class="ordinal">13</span><span>Kōnae, huānga me ngā huanga</span></a><a class="lesson-link" href="/w3school/mi/html/reading/"><span class="ordinal">14</span><span>Kuputuhi, kupu korero me nga tohu</span></a><a class="lesson-link" href="/w3school/mi/html/type-and-color/"><span class="ordinal">15</span><span>Momo panui me te ranu tae</span></a><a class="lesson-link" href="/w3school/mi/html/paint/"><span class="ordinal">16</span><span>Tae me CSS</span></a><a class="lesson-link" href="/w3school/mi/html/paths/"><span class="ordinal">17</span><span>Hononga, ara me nga wharangi kua mau</span></a><a class="lesson-link" href="/w3school/mi/html/image-tools/"><span class="ordinal">18</span><span>Whakaahua me nga puna urupare</span></a><a class="lesson-link" href="/w3school/mi/html/table-lab/" aria-current="page"><span class="ordinal">19</span><span>Anatomy of a table</span></a><div class="topic-links" role="group" aria-label="Nga kaupapa o tenei upoko"><a class="" href="#headers">Tapanga me nga pane</a><a class="" href="#span">Hanumi pūtau</a><a class="" href="#space">Nga taitapa, te hoe me te mokowhiti</a><a class="" href="#columns">Rōpū tīwae me te rahi</a><a class="" href="#stripes">Nga rarangi tarekare</a><a class="" href="#glossary">Nga rarangi whakaahuatanga</a></div><a class="lesson-link" href="/w3school/mi/html/page-layout/"><span class="ordinal">20</span><span>Tahora me te hoahoa urupare</span></a><a class="lesson-link" href="/w3school/mi/html/form-controls/"><span class="ordinal">21</span><span>Te whiriwhiri i te mana puka</span></a><a class="lesson-link" href="/w3school/mi/html/input-reference/"><span class="ordinal">22</span><span>Momo whakauru me nga taipitopito tuku</span></a><a class="lesson-link" href="/w3school/mi/html/dialogs/"><span class="ordinal">23</span><span>Patene, korero me te arotahi</span></a><a class="lesson-link" href="/w3school/mi/html/vector-media/"><span class="ordinal">24</span><span>Whakairoiro, ataata me te oro</span></a><a class="lesson-link" href="/w3school/mi/html/inclusive/"><span class="ordinal">25</span><span>Te uru atu ma te taunekeneke</span></a><a class="lesson-link" href="/w3school/mi/html/browser-apis/"><span class="ordinal">26</span><span>Pūtirotiro API i nga pikitia</span></a><a class="lesson-link" href="/w3school/mi/html/publishing/"><span class="ordinal">27</span><span>Te mahinga me te kitenga</span></a></section><section><h3>Kaupapa me te tohutoro</h3><a class="lesson-link" href="/w3school/mi/html/mini-projects/"><span class="ordinal">28</span><span>E waru nga kaupapa ataata</span></a><a class="lesson-link" href="/w3school/mi/html/field-reference/"><span class="ordinal">29</span><span>Tohutoro HTML Visual</span></a><a class="lesson-link" href="/w3school/mi/html/reference-map/"><span class="ordinal">30</span><span>Mai i te patai ki te tohutoro</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>Anatomy of a table</h1></header><section class="topic-card" id="headers">
+  <h2>Tapanga me nga pane</h2>
+  <p>Pānuihia puta noa i te pane haupae ka heke iho i te pane tīwae. Ko to ratou whakawhitinga he tirohanga kotahi.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>puna HTML</h3><pre dir="ltr"><code>&lt;table&gt;&lt;caption&gt;Orbit log&lt;/caption&gt;
+&lt;tr&gt;&lt;th scope=&quot;col&quot;&gt;Sky&lt;/th&gt;&lt;th scope=&quot;col&quot;&gt;UTC&lt;/th&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;th scope=&quot;row&quot;&gt;Moon&lt;/th&gt;&lt;td&gt;21:00&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</code></pre><div class="topic-editor" hidden data-edit="Whakatika HTML" data-run="Whakaatu hua" data-retry="Ngana ano"><textarea aria-label="Whakatika HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Whakatika HTML</button><button type="button" data-reset-topic>Tautuhi Anō</button></div></div>
+    <div class="topic-result"><h3>Arokite Pūtirotiro</h3><iframe title="Tapanga me nga pane · Arokite Pūtirotiro" src="/w3school/assets/demos/html/table-lab/headers.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="span">
+  <h2>Hanumi pūtau</h2>
+  <p>Ka horahia e te colspan nga pou. Ko te whanui haupae e noho ana i te pou kotahi puta noa i nga rarangi e rua.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>puna HTML</h3><pre dir="ltr"><code>&lt;table&gt;&lt;tr&gt;&lt;th colspan=&quot;3&quot;&gt;A&lt;/th&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;th rowspan=&quot;2&quot;&gt;B&lt;/th&gt;&lt;td&gt;C&lt;/td&gt;&lt;td&gt;D&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;E&lt;/td&gt;&lt;td&gt;F&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</code></pre><div class="topic-editor" hidden data-edit="Whakatika HTML" data-run="Whakaatu hua" data-retry="Ngana ano"><textarea aria-label="Whakatika HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Whakatika HTML</button><button type="button" data-reset-topic>Tautuhi Anō</button></div></div>
+    <div class="topic-result"><h3>Arokite Pūtirotiro</h3><iframe title="Hanumi pūtau · Arokite Pūtirotiro" src="/w3school/assets/demos/html/table-lab/span.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="space">
+  <h2>Nga taitapa, te hoe me te mokowhiti</h2>
+  <p>Ka waiho he rūma ki roto i te pūtau. Ko te mokowhiti taitapa ka waiho he waahi ki waenga i nga taitapa motuhake.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>puna HTML</h3><pre dir="ltr"><code>&lt;style&gt;table{border-collapse:separate;border-spacing:8px;background:#cadbd2} td{border:1px solid teal;padding:12px;background:white}&lt;/style&gt;
+&lt;table&gt;&lt;tr&gt;&lt;td&gt;A&lt;/td&gt;&lt;td&gt;B&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</code></pre><div class="topic-editor" hidden data-edit="Whakatika HTML" data-run="Whakaatu hua" data-retry="Ngana ano"><textarea aria-label="Whakatika HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Whakatika HTML</button><button type="button" data-reset-topic>Tautuhi Anō</button></div></div>
+    <div class="topic-result"><h3>Arokite Pūtirotiro</h3><iframe title="Nga taitapa, te hoe me te mokowhiti · Arokite Pūtirotiro" src="/w3school/assets/demos/html/table-lab/space.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="columns">
+  <h2>Rōpū tīwae me te rahi</h2>
+  <p>Ka tae te roopu roopu ki tetahi pou katoa. Ko tona whanui e pa ana ki nga pūtau o nga rarangi katoa.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>puna HTML</h3><pre dir="ltr"><code>&lt;table style=&quot;width:100%&quot;&gt;&lt;colgroup&gt;
+&lt;col style=&quot;width:70%;background:#b9dfcd&quot;&gt;&lt;col&gt;
+&lt;/colgroup&gt;&lt;tr&gt;&lt;td&gt;A&lt;/td&gt;&lt;td&gt;B&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;C&lt;/td&gt;&lt;td&gt;D&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</code></pre><div class="topic-editor" hidden data-edit="Whakatika HTML" data-run="Whakaatu hua" data-retry="Ngana ano"><textarea aria-label="Whakatika HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Whakatika HTML</button><button type="button" data-reset-topic>Tautuhi Anō</button></div></div>
+    <div class="topic-result"><h3>Arokite Pūtirotiro</h3><iframe title="Rōpū tīwae me te rahi · Arokite Pūtirotiro" src="/w3school/assets/demos/html/table-lab/columns.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="stripes">
+  <h2>Nga rarangi tarekare</h2>
+  <p>He rite nga rarangi ki te kaiwhiriwhiri me te whiwhi papamuri tiritahi.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>puna HTML</h3><pre dir="ltr"><code>&lt;style&gt;tr:nth-child(even){background:#badfce}&lt;/style&gt;
+&lt;table&gt;&lt;tr&gt;&lt;td&gt;01&lt;/td&gt;&lt;td&gt;Io&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;02&lt;/td&gt;&lt;td&gt;Europa&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;03&lt;/td&gt;&lt;td&gt;Ganymede&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</code></pre><div class="topic-editor" hidden data-edit="Whakatika HTML" data-run="Whakaatu hua" data-retry="Ngana ano"><textarea aria-label="Whakatika HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Whakatika HTML</button><button type="button" data-reset-topic>Tautuhi Anō</button></div></div>
+    <div class="topic-result"><h3>Arokite Pūtirotiro</h3><iframe title="Nga rarangi tarekare · Arokite Pūtirotiro" src="/w3school/assets/demos/html/table-lab/stripes.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="glossary">
+  <h2>Nga rarangi whakaahuatanga</h2>
+  <p>Ka whai i ia kupu he whakaahuatanga. Ka nui ake i te kotahi te whakaahuatanga o tetahi kupu.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>puna HTML</h3><pre dir="ltr"><code>&lt;dl&gt;&lt;dt&gt;AU&lt;/dt&gt;&lt;dd&gt;149 597 870.7 km&lt;/dd&gt;
+&lt;dt&gt;UTC&lt;/dt&gt;&lt;dd&gt;+00:00&lt;/dd&gt;&lt;/dl&gt;</code></pre><div class="topic-editor" hidden data-edit="Whakatika HTML" data-run="Whakaatu hua" data-retry="Ngana ano"><textarea aria-label="Whakatika HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Whakatika HTML</button><button type="button" data-reset-topic>Tautuhi Anō</button></div></div>
+    <div class="topic-result"><h3>Arokite Pūtirotiro</h3><iframe title="Nga rarangi whakaahuatanga · Arokite Pūtirotiro" src="/w3school/assets/demos/html/table-lab/glossary.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<nav class="paging"><a href="/w3school/mi/html/image-tools/"><small>Akoranga o mua</small>Whakaahua me nga puna urupare</a><a href="/w3school/mi/html/page-layout/"><small>Akoranga ka whai ake</small>Tahora me te hoahoa urupare</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

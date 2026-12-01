@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="ko" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>성능 및 발견 · 사진 속의 HTML · WikiFig</title>
+<meta name="description" content="지연 로딩을 사용하면 브라우저가 오프스크린 이미지를 연기할 수 있습니다. 텍스트가 그대로 유지되도록 크기를 예약하세요.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/ko/html/publishing/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/atlas.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/ko/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/ko/html/">HTML</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/ko/html/publishing/">성능 및 발견</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="코스개요"><i class="sidebar-icon" aria-hidden="true"></i><span>코스개요</span></summary><nav aria-label="코스개요"><a class="lesson-link" href="/w3school/ko/html/"><span>코스 개요</span></a><section><h3>구조와 텍스트</h3><a class="lesson-link" href="/w3school/ko/html/first-page/"><span class="ordinal">01</span><span>페이지는 어디에서 시작되나요?</span></a><a class="lesson-link" href="/w3school/ko/html/dom-tree/"><span class="ordinal">02</span><span>태그는 어떻게 나무가 되나요?</span></a><a class="lesson-link" href="/w3school/ko/html/text/"><span class="ordinal">03</span><span>단어에 계층 구조 부여</span></a><a class="lesson-link" href="/w3school/ko/html/lists/"><span class="ordinal">04</span><span>순서는 언제 중요합니까?</span></a></section><section><h3>링크 및 데이터</h3><a class="lesson-link" href="/w3school/ko/html/links/"><span class="ordinal">05</span><span>링크는 어떻게 대상을 찾나요?</span></a><a class="lesson-link" href="/w3school/ko/html/images/"><span class="ordinal">06</span><span>이미지가 누락되면 어떻게 되나요?</span></a><a class="lesson-link" href="/w3school/ko/html/tables/"><span class="ordinal">07</span><span>행과 열별로 테이블 읽기</span></a><a class="lesson-link" href="/w3school/ko/html/styles/"><span class="ordinal">08</span><span>어떤 요소가 스타일을 공유합니까?</span></a></section><section><h3>레이아웃과 상호작용</h3><a class="lesson-link" href="/w3school/ko/html/landmarks/"><span class="ordinal">09</span><span>페이지에 지도 제공</span></a><a class="lesson-link" href="/w3school/ko/html/forms/"><span class="ordinal">10</span><span>필드에 레이블 연결</span></a><a class="lesson-link" href="/w3school/ko/html/details/"><span class="ordinal">11</span><span>숨겨진 관찰을 밝혀라</span></a><a class="lesson-link" href="/w3school/ko/html/field-guide/"><span class="ordinal">12</span><span>나만의 현장 가이드 만들기</span></a></section><section><h3>그림이 포함된 장</h3><a class="lesson-link" href="/w3school/ko/html/markup/"><span class="ordinal">13</span><span>파일, 요소 및 속성</span></a><a class="lesson-link" href="/w3school/ko/html/reading/"><span class="ordinal">14</span><span>텍스트, 인용문 및 문자</span></a><a class="lesson-link" href="/w3school/ko/html/type-and-color/"><span class="ordinal">15</span><span>읽기 유형 및 혼합 색상</span></a><a class="lesson-link" href="/w3school/ko/html/paint/"><span class="ordinal">16</span><span>색상과 CSS</span></a><a class="lesson-link" href="/w3school/ko/html/paths/"><span class="ordinal">17</span><span>링크, 경로 및 포함된 페이지</span></a><a class="lesson-link" href="/w3school/ko/html/image-tools/"><span class="ordinal">18</span><span>이미지 및 반응형 소스</span></a><a class="lesson-link" href="/w3school/ko/html/table-lab/"><span class="ordinal">19</span><span>테이블의 해부학</span></a><a class="lesson-link" href="/w3school/ko/html/page-layout/"><span class="ordinal">20</span><span>레이아웃과 반응형 디자인</span></a><a class="lesson-link" href="/w3school/ko/html/form-controls/"><span class="ordinal">21</span><span>양식 컨트롤 선택</span></a><a class="lesson-link" href="/w3school/ko/html/input-reference/"><span class="ordinal">22</span><span>입력 유형 및 제출 세부정보</span></a><a class="lesson-link" href="/w3school/ko/html/dialogs/"><span class="ordinal">23</span><span>버튼, 대화 상자 및 포커스</span></a><a class="lesson-link" href="/w3school/ko/html/vector-media/"><span class="ordinal">24</span><span>그래픽, 비디오 및 사운드</span></a><a class="lesson-link" href="/w3school/ko/html/inclusive/"><span class="ordinal">25</span><span>상호작용을 통한 접근성</span></a><a class="lesson-link" href="/w3school/ko/html/browser-apis/"><span class="ordinal">26</span><span>그림의 브라우저 API</span></a><a class="lesson-link" href="/w3school/ko/html/publishing/" aria-current="page"><span class="ordinal">27</span><span>성능 및 발견</span></a><div class="topic-links" role="group" aria-label="이 장의 주제"><a class="" href="#loading">지금 로드하거나 나중에 로드하세요.</a><a class="" href="#search">검색결과의 페이지</a><a class="" href="#language">언어, 문자 및 지역</a><a class="" href="#http">요청, 방법 및 상태</a><a class="" href="#units">픽셀 및 em 변환</a></div></section><section><h3>프로젝트 및 참고자료</h3><a class="lesson-link" href="/w3school/ko/html/mini-projects/"><span class="ordinal">28</span><span>8개의 시각적 프로젝트</span></a><a class="lesson-link" href="/w3school/ko/html/field-reference/"><span class="ordinal">29</span><span>시각적 HTML 참조</span></a><a class="lesson-link" href="/w3school/ko/html/reference-map/"><span class="ordinal">30</span><span>질문에서 참고자료로</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>성능 및 발견</h1></header><section class="topic-card" id="loading">
+  <h2>지금 로드하거나 나중에 로드하세요.</h2>
+  <p>지연 로딩을 사용하면 브라우저가 오프스크린 이미지를 연기할 수 있습니다. 텍스트가 그대로 유지되도록 크기를 예약하세요.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML 소스</h3><pre dir="ltr"><code>&lt;img src=&quot;moon.webp&quot; alt=&quot;Moon&quot;
+ width=&quot;320&quot; height=&quot;160&quot; loading=&quot;lazy&quot;&gt;</code></pre></div>
+    <div class="topic-result"><h3>다이어그램</h3><iframe title="지금 로드하거나 나중에 로드하세요. · 다이어그램" src="/w3school/assets/demos/html/publishing/loading.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="search">
+  <h2>검색결과의 페이지</h2>
+  <p>설명적인 제목과 요약은 독자가 주제를 인식하는 데 도움이 됩니다. 이 예에서는 가능한 검색 조각 중 하나를 보여줍니다.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML 소스</h3><pre dir="ltr"><code>&lt;title&gt;Moonrise map · Atlas&lt;/title&gt;
+&lt;meta name=&quot;description&quot; content=&quot;Find the Moon at 21:00 UTC.&quot;&gt;</code></pre></div>
+    <div class="topic-result"><h3>다이어그램</h3><iframe title="검색결과의 페이지 · 다이어그램" src="/w3school/assets/demos/html/publishing/search.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="language">
+  <h2>언어, 문자 및 지역</h2>
+  <p>첫 번째 하위 태그는 언어를 식별합니다. 선택적 스크립트 또는 영역을 사용하면 태그가 더욱 구체적으로 만들어집니다. 텍스트 방향을 별도로 표시합니다.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML 소스</h3><pre dir="ltr"><code>&lt;p lang=&quot;zh-Hant&quot;&gt;月亮&lt;/p&gt;
+&lt;p lang=&quot;en-GB&quot;&gt;Moon&lt;/p&gt;
+&lt;p lang=&quot;ar&quot; dir=&quot;rtl&quot;&gt;القمر&lt;/p&gt;</code></pre><div class="topic-editor" hidden data-edit="HTML 편집" data-run="결과 표시" data-retry="다시 시도하세요"><textarea aria-label="HTML 편집" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTML 편집</button><button type="button" data-reset-topic>재설정</button></div></div>
+    <div class="topic-result"><h3>브라우저 미리보기</h3><iframe title="언어, 문자 및 지역 · 브라우저 미리보기" src="/w3school/assets/demos/html/publishing/language.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+<a class="topic-reference" href="https://www.w3schools.com/tags/ref_language_codes.asp">W3Schools · 언어, 문자 및 지역</a></section>
+<section class="topic-card" id="http">
+  <h2>요청, 방법 및 상태</h2>
+  <p>GET은 리소스를 검색합니다. POST는 처리를 위해 데이터를 보냅니다. 응답에는 상태가 있습니다. 성공, 리디렉션 및 누락된 리소스를 비교합니다.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTTP</h3><pre dir="ltr"><code>GET /moon.html HTTP/1.1
+Host: atlas.example</code></pre></div>
+    <div class="topic-result"><h3>다이어그램</h3><iframe title="요청, 방법 및 상태 · 다이어그램" src="/w3school/assets/demos/html/publishing/http.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+<a class="topic-reference" href="https://www.w3schools.com/tags/ref_httpmessages.asp">W3Schools · 요청, 방법 및 상태</a></section>
+<section class="topic-card" id="units">
+  <h2>픽셀 및 em 변환</h2>
+  <p>글꼴 크기의 경우 em은 상위 글꼴 크기를 사용합니다. 상위 크기를 변경하고 동일한 요소가 다른 픽셀 결과를 제공하는지 확인하세요.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML 소스</h3><pre dir="ltr"><code>&lt;div style=&quot;font-size:16px&quot;&gt;&lt;b style=&quot;font-size:1.5em&quot;&gt;Aa&lt;/b&gt;&lt;/div&gt;</code></pre></div>
+    <div class="topic-result"><h3>다이어그램</h3><iframe title="픽셀 및 em 변환 · 다이어그램" src="/w3school/assets/demos/html/publishing/units.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+<a class="topic-reference" href="https://www.w3schools.com/tags/ref_pxtoemconversion.asp">W3Schools · 픽셀 및 em 변환</a></section>
+<nav class="paging"><a href="/w3school/ko/html/browser-apis/"><small>이전 수업</small>그림의 브라우저 API</a><a href="/w3school/ko/html/mini-projects/"><small>다음 수업</small>8개의 시각적 프로젝트</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

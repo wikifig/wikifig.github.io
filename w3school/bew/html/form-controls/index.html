@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="bew" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>Milih kontrol formulir · HTML di gambar · WikiFig</title>
+<meta name="description" content="Tombol radio dengan nama yang sama berbagi satu pilihan. Kotak centang bisa dipilih.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/bew/html/form-controls/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/atlas.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/bew/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/bew/html/">HTML</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/bew/html/form-controls/">Milih kontrol formulir</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="Garis besar mata kuliah"><i class="sidebar-icon" aria-hidden="true"></i><span>Garis besar mata kuliah</span></summary><nav aria-label="Garis besar mata kuliah"><a class="lesson-link" href="/w3school/bew/html/"><span>Tinjauan mata kuliah</span></a><section><h3>Struktur dan teks</h3><a class="lesson-link" href="/w3school/bew/html/first-page/"><span class="ordinal">01</span><span>Halaman dimulai dari mana?</span></a><a class="lesson-link" href="/w3school/bew/html/dom-tree/"><span class="ordinal">02</span><span>Gimane caranya tag jadi pohon?</span></a><a class="lesson-link" href="/w3school/bew/html/text/"><span class="ordinal">03</span><span>Kasih kata-kata hierarki</span></a><a class="lesson-link" href="/w3school/bew/html/lists/"><span class="ordinal">04</span><span>Kapan pesanan itu penting?</span></a></section><section><h3>Tautan dan data</h3><a class="lesson-link" href="/w3school/bew/html/links/"><span class="ordinal">05</span><span>Gimana caranya tautan nemuin targetnya?</span></a><a class="lesson-link" href="/w3school/bew/html/images/"><span class="ordinal">06</span><span>Apa yang terjadi kalo ada gambar yang ilang?</span></a><a class="lesson-link" href="/w3school/bew/html/tables/"><span class="ordinal">07</span><span>Baca tabel per baris dan kolom</span></a><a class="lesson-link" href="/w3school/bew/html/styles/"><span class="ordinal">08</span><span>Elemen mana yang punya gaya yang sama?</span></a></section><section><h3>Tata letak dan interaksi</h3><a class="lesson-link" href="/w3school/bew/html/landmarks/"><span class="ordinal">09</span><span>Kasih peta ke halamannye</span></a><a class="lesson-link" href="/w3school/bew/html/forms/"><span class="ordinal">10</span><span>Sambungin label ke bidang</span></a><a class="lesson-link" href="/w3school/bew/html/details/"><span class="ordinal">11</span><span>Ungkapin pengamatan yang tersembunyi</span></a><a class="lesson-link" href="/w3school/bew/html/field-guide/"><span class="ordinal">12</span><span>Bikin panduan lapangan lu sendiri</span></a></section><section><h3>Bab-bab bergambar</h3><a class="lesson-link" href="/w3school/bew/html/markup/"><span class="ordinal">13</span><span>Berkas, elemen dan atribut</span></a><a class="lesson-link" href="/w3school/bew/html/reading/"><span class="ordinal">14</span><span>Teks, kutipan dan karakter</span></a><a class="lesson-link" href="/w3school/bew/html/type-and-color/"><span class="ordinal">15</span><span>Jenis bacaan dan nyampur warna</span></a><a class="lesson-link" href="/w3school/bew/html/paint/"><span class="ordinal">16</span><span>Warna dan CSS</span></a><a class="lesson-link" href="/w3school/bew/html/paths/"><span class="ordinal">17</span><span>Tautan, jalur dan halaman tertanam</span></a><a class="lesson-link" href="/w3school/bew/html/image-tools/"><span class="ordinal">18</span><span>Gambar dan sumber yang responsif</span></a><a class="lesson-link" href="/w3school/bew/html/table-lab/"><span class="ordinal">19</span><span>Anatomi meja</span></a><a class="lesson-link" href="/w3school/bew/html/page-layout/"><span class="ordinal">20</span><span>Tata letak dan desain yang responsif</span></a><a class="lesson-link" href="/w3school/bew/html/form-controls/" aria-current="page"><span class="ordinal">21</span><span>Milih kontrol formulir</span></a><div class="topic-links" role="group" aria-label="Topik di bab ini"><a class="" href="#choices">Tombol radio dan kotak centang</a><a class="" href="#types">Jenis masukan</a><a class="" href="#fields">Pilih, daftar data dan area teks</a><a class="" href="#fieldset">Ngekelompokin bidang yang terkait</a><a class="" href="#validation">Dibutuhin, jangkauan dan panjang</a><a class="" href="#attributes">Bisa diedit, cuma bisa dibaca dan dinonaktifin</a><a class="" href="#submission">Tindakan, metode dan bentuk yang ditimpa</a><a class="" href="#button">Jenis tombol</a></div><a class="lesson-link" href="/w3school/bew/html/input-reference/"><span class="ordinal">22</span><span>Jenis masukan dan rincian kiriman</span></a><a class="lesson-link" href="/w3school/bew/html/dialogs/"><span class="ordinal">23</span><span>Tombol, dialog dan fokus</span></a><a class="lesson-link" href="/w3school/bew/html/vector-media/"><span class="ordinal">24</span><span>Grafik, video dan suara</span></a><a class="lesson-link" href="/w3school/bew/html/inclusive/"><span class="ordinal">25</span><span>Aksesibilitas dengan interaksi</span></a><a class="lesson-link" href="/w3school/bew/html/browser-apis/"><span class="ordinal">26</span><span>API peramban dalam gambar</span></a><a class="lesson-link" href="/w3school/bew/html/publishing/"><span class="ordinal">27</span><span>Kinerja dan penemuan</span></a></section><section><h3>Proyek dan referensi</h3><a class="lesson-link" href="/w3school/bew/html/mini-projects/"><span class="ordinal">28</span><span>Delapan proyek visual</span></a><a class="lesson-link" href="/w3school/bew/html/field-reference/"><span class="ordinal">29</span><span>Referensi HTML visual</span></a><a class="lesson-link" href="/w3school/bew/html/reference-map/"><span class="ordinal">30</span><span>Dari pertanyaan ke referensi</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>Milih kontrol formulir</h1></header><section class="topic-card" id="choices">
+  <h2>Tombol radio dan kotak centang</h2>
+  <p>Tombol radio dengan nama yang sama berbagi satu pilihan. Kotak centang bisa dipilih.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>sumber HTML</h3><pre dir="ltr"><code>&lt;label&gt;&lt;input type=&quot;radio&quot; name=&quot;sky&quot; checked&gt; N&lt;/label&gt;
+&lt;label&gt;&lt;input type=&quot;radio&quot; name=&quot;sky&quot;&gt; S&lt;/label&gt;&lt;hr&gt;
+&lt;label&gt;&lt;input type=&quot;checkbox&quot;&gt; A&lt;/label&gt;
+&lt;label&gt;&lt;input type=&quot;checkbox&quot;&gt; B&lt;/label&gt;</code></pre><div class="topic-editor" hidden data-edit="Edit HTML" data-run="Tunjukin hasil" data-retry="Coba lagi"><textarea aria-label="Edit HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Edit HTML</button><button type="button" data-reset-topic>Reset</button></div></div>
+    <div class="topic-result"><h3>Pratinjau peramban</h3><iframe title="Tombol radio dan kotak centang · Pratinjau peramban" src="/w3school/assets/demos/html/form-controls/choices.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="types">
+  <h2>Jenis masukan</h2>
+  <p>Tanggal, nomor, rentang dan warna masing-masing memberikan kontrol yang berbeda ke peramban. Coba ganti tiap nilai.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>sumber HTML</h3><pre dir="ltr"><code>&lt;input type=&quot;date&quot; aria-label=&quot;Date&quot;&gt;
+&lt;input type=&quot;number&quot; min=&quot;0&quot; value=&quot;3&quot; aria-label=&quot;Count&quot;&gt;
+&lt;input type=&quot;range&quot; aria-label=&quot;Angle&quot;&gt;
+&lt;input type=&quot;color&quot; value=&quot;#19786b&quot; aria-label=&quot;Color&quot;&gt;</code></pre><div class="topic-editor" hidden data-edit="Edit HTML" data-run="Tunjukin hasil" data-retry="Coba lagi"><textarea aria-label="Edit HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Edit HTML</button><button type="button" data-reset-topic>Reset</button></div></div>
+    <div class="topic-result"><h3>Pratinjau peramban</h3><iframe title="Jenis masukan · Pratinjau peramban" src="/w3school/assets/demos/html/form-controls/types.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="fields">
+  <h2>Pilih, daftar data dan area teks</h2>
+  <p>Sebuah pilihan membatasi pilihan. Daftar data nyaranin nilai tapi nerima teks lain. Area teks melestarikan jeda baris.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>sumber HTML</h3><pre dir="ltr"><code>&lt;select aria-label=&quot;Sky&quot;&gt;&lt;option&gt;Moon&lt;/option&gt;&lt;option&gt;Mars&lt;/option&gt;&lt;/select&gt;
+&lt;input aria-label=&quot;Sky search&quot; list=&quot;sky&quot;&gt;&lt;datalist id=&quot;sky&quot;&gt;&lt;option value=&quot;Moon&quot;&gt;&lt;/datalist&gt;
+&lt;textarea aria-label=&quot;Notes&quot;&gt;21:00
+Moonrise&lt;/textarea&gt;</code></pre><div class="topic-editor" hidden data-edit="Edit HTML" data-run="Tunjukin hasil" data-retry="Coba lagi"><textarea aria-label="Edit HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Edit HTML</button><button type="button" data-reset-topic>Reset</button></div></div>
+    <div class="topic-result"><h3>Pratinjau peramban</h3><iframe title="Pilih, daftar data dan area teks · Pratinjau peramban" src="/w3school/assets/demos/html/form-controls/fields.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="fieldset">
+  <h2>Ngekelompokin bidang yang terkait</h2>
+  <p>Fieldset mencakup kontrol terkait. Legendanya nyebutin nama grup secara keseluruhan.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>sumber HTML</h3><pre dir="ltr"><code>&lt;fieldset&gt;&lt;legend&gt;UTC&lt;/legend&gt;
+&lt;label&gt;Start &lt;input type=&quot;time&quot;&gt;&lt;/label&gt;
+&lt;label&gt;End &lt;input type=&quot;time&quot;&gt;&lt;/label&gt;&lt;/fieldset&gt;</code></pre><div class="topic-editor" hidden data-edit="Edit HTML" data-run="Tunjukin hasil" data-retry="Coba lagi"><textarea aria-label="Edit HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Edit HTML</button><button type="button" data-reset-topic>Reset</button></div></div>
+    <div class="topic-result"><h3>Pratinjau peramban</h3><iframe title="Ngekelompokin bidang yang terkait · Pratinjau peramban" src="/w3school/assets/demos/html/form-controls/fieldset.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="validation">
+  <h2>Dibutuhin, jangkauan dan panjang</h2>
+  <p>Kirim nilai kosong dan kemudian nilai di luar batas. Validasi peramban menghentikan keduanya.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>sumber HTML</h3><pre dir="ltr"><code>&lt;form&gt;&lt;label&gt;1–9 &lt;input type=&quot;number&quot; required min=&quot;1&quot; max=&quot;9&quot;&gt;&lt;/label&gt;
+&lt;button&gt;✓&lt;/button&gt;&lt;/form&gt;</code></pre><div class="topic-editor" hidden data-edit="Edit HTML" data-run="Tunjukin hasil" data-retry="Coba lagi"><textarea aria-label="Edit HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Edit HTML</button><button type="button" data-reset-topic>Reset</button></div></div>
+    <div class="topic-result"><h3>Pratinjau peramban</h3><iframe title="Dibutuhin, jangkauan dan panjang · Pratinjau peramban" src="/w3school/assets/demos/html/form-controls/validation.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="attributes">
+  <h2>Bisa diedit, cuma bisa dibaca dan dinonaktifin</h2>
+  <p>Cuma bidang pertama yang bisa diedit. Bidang yang cuma bisa dibaca dikirim; bidang yang dinonaktifkan dihilangkan.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>sumber HTML</h3><pre dir="ltr"><code>&lt;input aria-label=&quot;A&quot; name=&quot;a&quot; value=&quot;A&quot;&gt;
+&lt;input aria-label=&quot;B&quot; name=&quot;b&quot; value=&quot;B&quot; readonly&gt;
+&lt;input aria-label=&quot;C&quot; name=&quot;c&quot; value=&quot;C&quot; disabled&gt;</code></pre><div class="topic-editor" hidden data-edit="Edit HTML" data-run="Tunjukin hasil" data-retry="Coba lagi"><textarea aria-label="Edit HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Edit HTML</button><button type="button" data-reset-topic>Reset</button></div></div>
+    <div class="topic-result"><h3>Pratinjau peramban</h3><iframe title="Bisa diedit, cuma bisa dibaca dan dinonaktifin · Pratinjau peramban" src="/w3school/assets/demos/html/form-controls/attributes.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="submission">
+  <h2>Tindakan, metode dan bentuk yang ditimpa</h2>
+  <p>Aksi milih tujuan. Tombol kirim bisa ngegantiin metode formulir dan tujuan cuma buat satu kiriman.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>sumber HTML</h3><pre dir="ltr"><code>&lt;form action=&quot;/search&quot; method=&quot;get&quot;&gt;
+ &lt;input name=&quot;q&quot; value=&quot;moon&quot;&gt;
+ &lt;button&gt;GET&lt;/button&gt;
+ &lt;button formaction=&quot;/save&quot; formmethod=&quot;post&quot;&gt;POST&lt;/button&gt;
+&lt;/form&gt;</code></pre></div>
+    <div class="topic-result"><h3>Diagram</h3><iframe title="Tindakan, metode dan bentuk yang ditimpa · Diagram" src="/w3school/assets/demos/html/form-controls/submission.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="button">
+  <h2>Jenis tombol</h2>
+  <p>Ketik di kolom, trus reset. Tombol tipe tombol kagak punya tindakan kirim bawaan.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>sumber HTML</h3><pre dir="ltr"><code>&lt;form&gt;&lt;input aria-label=&quot;Name&quot; value=&quot;Io&quot;&gt;
+&lt;button type=&quot;reset&quot;&gt;Reset&lt;/button&gt;
+&lt;button type=&quot;button&quot;&gt;Button&lt;/button&gt;&lt;/form&gt;</code></pre><div class="topic-editor" hidden data-edit="Edit HTML" data-run="Tunjukin hasil" data-retry="Coba lagi"><textarea aria-label="Edit HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Edit HTML</button><button type="button" data-reset-topic>Reset</button></div></div>
+    <div class="topic-result"><h3>Pratinjau peramban</h3><iframe title="Jenis tombol · Pratinjau peramban" src="/w3school/assets/demos/html/form-controls/button.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<nav class="paging"><a href="/w3school/bew/html/page-layout/"><small>Pelajaran sebelumnye</small>Tata letak dan desain yang responsif</a><a href="/w3school/bew/html/input-reference/"><small>Pelajaran selanjutnye</small>Jenis masukan dan rincian kiriman</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

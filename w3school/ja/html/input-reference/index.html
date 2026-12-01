@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="ja" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>入力タイプと提出内容 · 画像内の HTML · WikiFig</title>
+<meta name="description" content="パスワードフィールドに入力するとマスキングが表示されます。電子メールおよび URL フィールドは、フォームの送信時にその形式をチェックします。">
+<link rel="canonical" href="https://wikifig.github.io/w3school/ja/html/input-reference/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/atlas.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/ja/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/ja/html/">HTML</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/ja/html/input-reference/">入力タイプと提出内容</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="コース概要"><i class="sidebar-icon" aria-hidden="true"></i><span>コース概要</span></summary><nav aria-label="コース概要"><a class="lesson-link" href="/w3school/ja/html/"><span>コース概要</span></a><section><h3>構造とテキスト</h3><a class="lesson-link" href="/w3school/ja/html/first-page/"><span class="ordinal">01</span><span>ページはどこから始まりますか?</span></a><a class="lesson-link" href="/w3school/ja/html/dom-tree/"><span class="ordinal">02</span><span>タグはどのようにしてツリーになるのでしょうか?</span></a><a class="lesson-link" href="/w3school/ja/html/text/"><span class="ordinal">03</span><span>言葉に階層を持たせる</span></a><a class="lesson-link" href="/w3school/ja/html/lists/"><span class="ordinal">04</span><span>順序が重要になるのはどのような場合ですか?</span></a></section><section><h3>リンクとデータ</h3><a class="lesson-link" href="/w3school/ja/html/links/"><span class="ordinal">05</span><span>リンクはどのようにしてターゲットを見つけるのでしょうか?</span></a><a class="lesson-link" href="/w3school/ja/html/images/"><span class="ordinal">06</span><span>画像が見つからない場合はどうなりますか?</span></a><a class="lesson-link" href="/w3school/ja/html/tables/"><span class="ordinal">07</span><span>テーブルを行と列ごとに読み取る</span></a><a class="lesson-link" href="/w3school/ja/html/styles/"><span class="ordinal">08</span><span>どの要素がスタイルを共有していますか?</span></a></section><section><h3>レイアウトとインタラクション</h3><a class="lesson-link" href="/w3school/ja/html/landmarks/"><span class="ordinal">09</span><span>ページに地図を追加する</span></a><a class="lesson-link" href="/w3school/ja/html/forms/"><span class="ordinal">10</span><span>ラベルをフィールドに接続する</span></a><a class="lesson-link" href="/w3school/ja/html/details/"><span class="ordinal">11</span><span>隠された観察を明らかにする</span></a><a class="lesson-link" href="/w3school/ja/html/field-guide/"><span class="ordinal">12</span><span>独自のフィールドガイドを作成する</span></a></section><section><h3>図解付きの章</h3><a class="lesson-link" href="/w3school/ja/html/markup/"><span class="ordinal">13</span><span>ファイル、要素、属性</span></a><a class="lesson-link" href="/w3school/ja/html/reading/"><span class="ordinal">14</span><span>テキスト、引用、文字</span></a><a class="lesson-link" href="/w3school/ja/html/type-and-color/"><span class="ordinal">15</span><span>活字の読み取りと色の混合</span></a><a class="lesson-link" href="/w3school/ja/html/paint/"><span class="ordinal">16</span><span>色とCSS</span></a><a class="lesson-link" href="/w3school/ja/html/paths/"><span class="ordinal">17</span><span>リンク、パス、埋め込みページ</span></a><a class="lesson-link" href="/w3school/ja/html/image-tools/"><span class="ordinal">18</span><span>画像とレスポンシブソース</span></a><a class="lesson-link" href="/w3school/ja/html/table-lab/"><span class="ordinal">19</span><span>テーブルの構造</span></a><a class="lesson-link" href="/w3school/ja/html/page-layout/"><span class="ordinal">20</span><span>レイアウトとレスポンシブデザイン</span></a><a class="lesson-link" href="/w3school/ja/html/form-controls/"><span class="ordinal">21</span><span>フォームコントロールの選択</span></a><a class="lesson-link" href="/w3school/ja/html/input-reference/" aria-current="page"><span class="ordinal">22</span><span>入力タイプと提出内容</span></a><div class="topic-links" role="group" aria-label="この章のトピック"><a class="" href="#text-types">テキスト、メールアドレス、URL、パスワード</a><a class="" href="#input-limits">長さ、パターン、ステップ</a><a class="" href="#extras">ファイル、非表示、および複数の値</a><a class="" href="#form-owner">外部コントロールの関連付け</a><a class="" href="#native-inputs">時間、月、検索、電話</a></div><a class="lesson-link" href="/w3school/ja/html/dialogs/"><span class="ordinal">23</span><span>ボタン、ダイアログ、フォーカス</span></a><a class="lesson-link" href="/w3school/ja/html/vector-media/"><span class="ordinal">24</span><span>グラフィック、ビデオ、サウンド</span></a><a class="lesson-link" href="/w3school/ja/html/inclusive/"><span class="ordinal">25</span><span>インタラクションによるアクセシビリティ</span></a><a class="lesson-link" href="/w3school/ja/html/browser-apis/"><span class="ordinal">26</span><span>写真のブラウザ API</span></a><a class="lesson-link" href="/w3school/ja/html/publishing/"><span class="ordinal">27</span><span>パフォーマンスと発見</span></a></section><section><h3>プロジェクトとリファレンス</h3><a class="lesson-link" href="/w3school/ja/html/mini-projects/"><span class="ordinal">28</span><span>8つのビジュアルプロジェクト</span></a><a class="lesson-link" href="/w3school/ja/html/field-reference/"><span class="ordinal">29</span><span>ビジュアル HTML リファレンス</span></a><a class="lesson-link" href="/w3school/ja/html/reference-map/"><span class="ordinal">30</span><span>質問から参考へ</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>入力タイプと提出内容</h1></header><section class="topic-card" id="text-types">
+  <h2>テキスト、メールアドレス、URL、パスワード</h2>
+  <p>パスワードフィールドに入力するとマスキングが表示されます。電子メールおよび URL フィールドは、フォームの送信時にその形式をチェックします。</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTMLソース</h3><pre dir="ltr"><code>&lt;form&gt;&lt;input aria-label=&quot;Email&quot; type=&quot;email&quot; placeholder=&quot;a@example.org&quot;&gt;&lt;input aria-label=&quot;URL&quot; type=&quot;url&quot; placeholder=&quot;https://&quot;&gt;&lt;input aria-label=&quot;Password&quot; type=&quot;password&quot; autocomplete=&quot;new-password&quot; placeholder=&quot;••••&quot;&gt; &lt;button&gt;✓&lt;/button&gt;&lt;/form&gt;</code></pre><div class="topic-editor" hidden data-edit="HTMLの編集" data-run="結果を表示" data-retry="もう一度試してください"><textarea aria-label="HTMLの編集" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTMLの編集</button><button type="button" data-reset-topic>リセット</button></div></div>
+    <div class="topic-result"><h3>ブラウザプレビュー</h3><iframe title="テキスト、メールアドレス、URL、パスワード · ブラウザプレビュー" src="/w3school/assets/demos/html/input-reference/text-types.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="input-limits">
+  <h2>長さ、パターン、ステップ</h2>
+  <p>2 文字のコードを入力します。テキストフィールドは長さを制限し、大文字をチェックします。数値フィールドは 2 ずつ進みます。</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTMLソース</h3><pre dir="ltr"><code>&lt;form&gt;&lt;input aria-label=&quot;Code&quot; placeholder=&quot;AB&quot; required maxlength=&quot;2&quot; pattern=&quot;[A-Z]{2}&quot;&gt;
+&lt;input aria-label=&quot;Count&quot; type=&quot;number&quot; step=&quot;2&quot; value=&quot;0&quot;&gt; &lt;button&gt;✓&lt;/button&gt;&lt;/form&gt;</code></pre><div class="topic-editor" hidden data-edit="HTMLの編集" data-run="結果を表示" data-retry="もう一度試してください"><textarea aria-label="HTMLの編集" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTMLの編集</button><button type="button" data-reset-topic>リセット</button></div></div>
+    <div class="topic-result"><h3>ブラウザプレビュー</h3><iframe title="長さ、パターン、ステップ · ブラウザプレビュー" src="/w3school/assets/demos/html/input-reference/input-limits.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="extras">
+  <h2>ファイル、非表示、および複数の値</h2>
+  <p>ファイル ピッカーは複数のファイルを受け入れることができます。非表示フィールドは、表示されるコントロールがない場合でも、フォームとともに移動します。</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTMLソース</h3><pre dir="ltr"><code>&lt;input aria-label=&quot;Images&quot; type=&quot;file&quot; accept=&quot;image/*&quot; multiple&gt;
+&lt;input type=&quot;hidden&quot; name=&quot;album&quot; value=&quot;sky&quot;&gt;</code></pre></div>
+    <div class="topic-result"><h3>ダイアグラム</h3><iframe title="ファイル、非表示、および複数の値 · ダイアグラム" src="/w3school/assets/demos/html/input-reference/extras.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="form-owner">
+  <h2>外部コントロールの関連付け</h2>
+  <p>コントロールはフォームの外に配置しても、フォームに属することができます。その form 属性はフォーム ID を指します。</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTMLソース</h3><pre dir="ltr"><code>&lt;form id=&quot;log&quot;&gt;&lt;/form&gt;
+&lt;input form=&quot;log&quot; name=&quot;sky&quot; value=&quot;Moon&quot; aria-label=&quot;Sky&quot;&gt;
+&lt;button form=&quot;log&quot;&gt;✓&lt;/button&gt;</code></pre><div class="topic-editor" hidden data-edit="HTMLの編集" data-run="結果を表示" data-retry="もう一度試してください"><textarea aria-label="HTMLの編集" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTMLの編集</button><button type="button" data-reset-topic>リセット</button></div></div>
+    <div class="topic-result"><h3>ブラウザプレビュー</h3><iframe title="外部コントロールの関連付け · ブラウザプレビュー" src="/w3school/assets/demos/html/input-reference/form-owner.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="native-inputs">
+  <h2>時間、月、検索、電話</h2>
+  <p>コントロールを試してください。入力タイプはブラウザにピッカーまたはキーボードのヒントを与えます。正確なウィジェットはデバイスによって異なります。</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTMLソース</h3><pre dir="ltr"><code>&lt;input aria-label=&quot;Time&quot; type=&quot;time&quot;&gt;&lt;input aria-label=&quot;Month&quot; type=&quot;month&quot;&gt;
+&lt;input aria-label=&quot;Search&quot; type=&quot;search&quot; placeholder=&quot;⌕&quot;&gt;&lt;input aria-label=&quot;Telephone&quot; type=&quot;tel&quot; placeholder=&quot;+65&quot;&gt;</code></pre><div class="topic-editor" hidden data-edit="HTMLの編集" data-run="結果を表示" data-retry="もう一度試してください"><textarea aria-label="HTMLの編集" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTMLの編集</button><button type="button" data-reset-topic>リセット</button></div></div>
+    <div class="topic-result"><h3>ブラウザプレビュー</h3><iframe title="時間、月、検索、電話 · ブラウザプレビュー" src="/w3school/assets/demos/html/input-reference/native-inputs.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<nav class="paging"><a href="/w3school/ja/html/form-controls/"><small>前回のレッスン</small>フォームコントロールの選択</a><a href="/w3school/ja/html/dialogs/"><small>次のレッスン</small>ボタン、ダイアログ、フォーカス</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

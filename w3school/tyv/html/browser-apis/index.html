@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="tyv" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>Чуруктарда браузерниң API-лери · HTML чуруктарда · WikiFig</title>
+<meta name="description" content="Кнопканы базыптыңар. Обработчик бир үндүрүг узелди өскертип турар; арынның арткан кезээ анаа турар.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/tyv/html/browser-apis/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/atlas.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/tyv/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/tyv/html/">HTML</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/tyv/html/browser-apis/">Чуруктарда браузерниң API-лери</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="Курстуң планы"><i class="sidebar-icon" aria-hidden="true"></i><span>Курстуң планы</span></summary><nav aria-label="Курстуң планы"><a class="lesson-link" href="/w3school/tyv/html/"><span>Курстуң ниити көрүжү</span></a><section><h3>Тургузуу болгаш сөзүглели</h3><a class="lesson-link" href="/w3school/tyv/html/first-page/"><span class="ordinal">01</span><span>Арын кайыын эгелээрил?</span></a><a class="lesson-link" href="/w3school/tyv/html/dom-tree/"><span class="ordinal">02</span><span>Тегтер канчап ыяш апаарыл?</span></a><a class="lesson-link" href="/w3school/tyv/html/text/"><span class="ordinal">03</span><span>Сөстерге иерархияны бээр</span></a><a class="lesson-link" href="/w3school/tyv/html/lists/"><span class="ordinal">04</span><span>Дужаал кажан чугула?</span></a></section><section><h3>Ссылкалар болгаш данныйлар</h3><a class="lesson-link" href="/w3school/tyv/html/links/"><span class="ordinal">05</span><span>Ссылка бодунуң сорулгазын канчаар тып турарыл?</span></a><a class="lesson-link" href="/w3school/tyv/html/images/"><span class="ordinal">06</span><span>Бир эвес чурук чок болза чүү болурул?</span></a><a class="lesson-link" href="/w3school/tyv/html/tables/"><span class="ordinal">07</span><span>Таблицаны одуруглар болгаш столбецтер аайы-биле номчуур</span></a><a class="lesson-link" href="/w3school/tyv/html/styles/"><span class="ordinal">08</span><span>Кайы элементилер чаңгыс стильди үлежип турарыл?</span></a></section><section><h3>Хереглел болгаш харылзаа</h3><a class="lesson-link" href="/w3school/tyv/html/landmarks/"><span class="ordinal">09</span><span>Арынга картаны бериңер</span></a><a class="lesson-link" href="/w3school/tyv/html/forms/"><span class="ordinal">10</span><span>Демдекти шөлге кожуп алыңар</span></a><a class="lesson-link" href="/w3school/tyv/html/details/"><span class="ordinal">11</span><span>Чажыт хайгааралды ажыдар</span></a><a class="lesson-link" href="/w3school/tyv/html/field-guide/"><span class="ordinal">12</span><span>Бодуңарның арга-дуржулгаңарны тургузуп алыңар</span></a></section><section><h3>Чуруктарлыг эгелер</h3><a class="lesson-link" href="/w3school/tyv/html/markup/"><span class="ordinal">13</span><span>Файлдар, элементилер болгаш шынарлар</span></a><a class="lesson-link" href="/w3school/tyv/html/reading/"><span class="ordinal">14</span><span>Сөзүглел, цитаталар болгаш маадырлар</span></a><a class="lesson-link" href="/w3school/tyv/html/type-and-color/"><span class="ordinal">15</span><span>Номчулга хевири болгаш өңнерни холуур</span></a><a class="lesson-link" href="/w3school/tyv/html/paint/"><span class="ordinal">16</span><span>Өң болгаш CSS</span></a><a class="lesson-link" href="/w3school/tyv/html/paths/"><span class="ordinal">17</span><span>Ссылкалар, оруктар болгаш сиңниккен арыннар</span></a><a class="lesson-link" href="/w3school/tyv/html/image-tools/"><span class="ordinal">18</span><span>Чуруктар болгаш харыылыг үндезиннер</span></a><a class="lesson-link" href="/w3school/tyv/html/table-lab/"><span class="ordinal">19</span><span>Столдуң анатомиязы</span></a><a class="lesson-link" href="/w3school/tyv/html/page-layout/"><span class="ordinal">20</span><span>Макет болгаш харыысалгалыг дизайн</span></a><a class="lesson-link" href="/w3school/tyv/html/form-controls/"><span class="ordinal">21</span><span>Форманың башкарылгазын шилип алыры</span></a><a class="lesson-link" href="/w3school/tyv/html/input-reference/"><span class="ordinal">22</span><span>Киирилде хевирлери болгаш киирген чүүлдерниң дугайында медээлер</span></a><a class="lesson-link" href="/w3school/tyv/html/dialogs/"><span class="ordinal">23</span><span>Кнопкалар, диалогтар болгаш фокус</span></a><a class="lesson-link" href="/w3school/tyv/html/vector-media/"><span class="ordinal">24</span><span>Графика, видео болгаш үн</span></a><a class="lesson-link" href="/w3school/tyv/html/inclusive/"><span class="ordinal">25</span><span>Харылзаа дамчыштыр чедип алыры</span></a><a class="lesson-link" href="/w3school/tyv/html/browser-apis/" aria-current="page"><span class="ordinal">26</span><span>Чуруктарда браузерниң API-лери</span></a><div class="topic-links" role="group" aria-label="Бо эгениң темалары"><a class="" href="#javascript">Маркировка, болуушкун, чаартылга</a><a class="" href="#geolocation">Геолокация болгаш чөпшээрел</a><a class="" href="#drag">Сөөртүп кааптыңар</a><a class="" href="#popover">Поповерни ажыдып, үндүр октаары</a><a class="" href="#storage">Тус черниң болгаш сессияның шыгжамыры</a><a class="" href="#worker">Ажылды кол угланыышкындан шилчидери</a><a class="" href="#events">Серверден чоруткан болуушкуннар</a></div><a class="lesson-link" href="/w3school/tyv/html/publishing/"><span class="ordinal">27</span><span>Күүселде болгаш ажыдыышкын</span></a></section><section><h3>Төлевилелдер болгаш ажыглал</h3><a class="lesson-link" href="/w3school/tyv/html/mini-projects/"><span class="ordinal">28</span><span>Сес көргүзүг төлевилелдери</span></a><a class="lesson-link" href="/w3school/tyv/html/field-reference/"><span class="ordinal">29</span><span>Көрүнчүк HTML ссылказы</span></a><a class="lesson-link" href="/w3school/tyv/html/reference-map/"><span class="ordinal">30</span><span>Айтырыгдан эгелээш, ажыглалче</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>Чуруктарда браузерниң API-лери</h1></header><section class="topic-card" id="javascript">
+  <h2>Маркировка, болуушкун, чаартылга</h2>
+  <p>Кнопканы базыптыңар. Обработчик бир үндүрүг узелди өскертип турар; арынның арткан кезээ анаа турар.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML үндезини</h3><pre dir="ltr"><code>&lt;button id=&quot;add&quot;&gt;+1&lt;/button&gt; &lt;output id=&quot;n&quot;&gt;0&lt;/output&gt;
+&lt;script&gt;add.onclick = () =&gt; { n.value = Number(n.value) + 1 };&lt;/script&gt;</code></pre><div class="topic-editor" hidden data-edit="HTML-ти өскертир" data-run="Түңнелди көргүзер" data-retry="Катап шенеп көрүңер"><textarea aria-label="HTML-ти өскертир" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTML-ти өскертир</button><button type="button" data-reset-topic>Эгидер</button></div></div>
+    <div class="topic-result"><h3>Браузерниң мурнады көрүжү</h3><iframe title="Маркировка, болуушкун, чаартылга · Браузерниң мурнады көрүжү" src="/w3school/assets/demos/html/browser-apis/javascript.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="geolocation">
+  <h2>Геолокация болгаш чөпшээрел</h2>
+  <p>Браузер координаттарны эгидип бээр мурнунда чөпшээрелди айтырар. Бо чижек координаталар чедиишкинниг харыыны көргүзүп турар.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>JavaScript</h3><pre dir="ltr"><code>navigator.geolocation.getCurrentPosition(
+  p =&gt; draw(p.coords.latitude, p.coords.longitude),
+  e =&gt; showError(e.code)
+);</code></pre></div>
+    <div class="topic-result"><h3>Диаграмма</h3><iframe title="Геолокация болгаш чөпшээрел · Диаграмма" src="/w3school/assets/demos/html/browser-apis/geolocation.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="drag">
+  <h2>Сөөртүп кааптыңар</h2>
+  <p>Сылдысты сорулгаже сөөртүп азы базыпкаш шилип алыңар. Дроптуң сорулгазы драговерни соксадыр, ынчангаш ол дүжүдүн хүлээп ап болур.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML үндезини</h3><pre dir="ltr"><code>&lt;button draggable=&quot;true&quot; id=&quot;star&quot;&gt;★&lt;/button&gt;
+&lt;button id=&quot;zone&quot;&gt;▢&lt;/button&gt;
+&lt;script&gt;
+star.ondragstart = e =&gt; e.dataTransfer.setData(&quot;text/plain&quot;,&quot;★&quot;);
+zone.ondragover = e =&gt; e.preventDefault();
+zone.ondrop = e =&gt; { e.preventDefault(); zone.textContent=e.dataTransfer.getData(&quot;text/plain&quot;); };
+star.onclick = () =&gt; zone.focus(); zone.onclick = () =&gt; zone.textContent=&quot;★&quot;;
+&lt;/script&gt;</code></pre><div class="topic-editor" hidden data-edit="HTML-ти өскертир" data-run="Түңнелди көргүзер" data-retry="Катап шенеп көрүңер"><textarea aria-label="HTML-ти өскертир" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTML-ти өскертир</button><button type="button" data-reset-topic>Эгидер</button></div></div>
+    <div class="topic-result"><h3>Браузерниң мурнады көрүжү</h3><iframe title="Сөөртүп кааптыңар · Браузерниң мурнады көрүжү" src="/w3school/assets/demos/html/browser-apis/drag.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="popover">
+  <h2>Поповерни ажыдып, үндүр октаары</h2>
+  <p>Бижикти ажыдып алгаш, Escape азы outside деп базыптыңар. Поповерни бот-тускайлаң болуушкун обработчиги чокка үндүрүп болур.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML үндезини</h3><pre dir="ltr"><code>&lt;button popovertarget=&quot;note&quot;&gt;☾ ?&lt;/button&gt;
+&lt;div popover id=&quot;note&quot;&gt;☾　21:00 UTC&lt;/div&gt;</code></pre><div class="topic-editor" hidden data-edit="HTML-ти өскертир" data-run="Түңнелди көргүзер" data-retry="Катап шенеп көрүңер"><textarea aria-label="HTML-ти өскертир" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTML-ти өскертир</button><button type="button" data-reset-topic>Эгидер</button></div></div>
+    <div class="topic-result"><h3>Браузерниң мурнады көрүжү</h3><iframe title="Поповерни ажыдып, үндүр октаары · Браузерниң мурнады көрүжү" src="/w3school/assets/demos/html/browser-apis/popover.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="storage">
+  <h2>Тус черниң болгаш сессияның шыгжамыры</h2>
+  <p>Экии, строкаларны ключ-биле шыгжаар. Тус черниң сактыры вкладканы ажып эртип болур; сессияның шыгжамыры ол вкладканың сессиязынга хамааржыр. Коробкалар камгалаттынган ключту болгаш ооң эглип келген үнезин көргүзүп турар.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>JavaScript</h3><pre dir="ltr"><code>localStorage.setItem(&quot;sky&quot;,&quot;Moon&quot;);
+localStorage.getItem(&quot;sky&quot;); // &quot;Moon&quot;
+sessionStorage.setItem(&quot;step&quot;,&quot;2&quot;);</code></pre></div>
+    <div class="topic-result"><h3>Диаграмма</h3><iframe title="Тус черниң болгаш сессияның шыгжамыры · Диаграмма" src="/w3school/assets/demos/html/browser-apis/storage.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="worker">
+  <h2>Ажылды кол угланыышкындан шилчидери</h2>
+  <p>Ажылчын кижиге дугаарны чорудупкаш, түңнелин медээ кылдыр алыр. Ажылчын кижи документини дорт чаартып шыдавас.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>JavaScript</h3><pre dir="ltr"><code>// main.js
+const w = new Worker(&quot;double.js&quot;);
+w.onmessage = e =&gt; display(e.data);
+w.postMessage(21);
+// double.js
+onmessage = e =&gt; postMessage(e.data * 2);</code></pre></div>
+    <div class="topic-result"><h3>Диаграмма</h3><iframe title="Ажылды кол угланыышкындан шилчидери · Диаграмма" src="/w3school/assets/demos/html/browser-apis/worker.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="events">
+  <h2>Серверден чоруткан болуушкуннар</h2>
+  <p>Бир доктаамал харылзаа серверден браузерже хөй болуушкуннарны дамчыдар. Агымның тус черниң чуруун көрүп алыр дизе, стрелканы базыптыңар.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>JavaScript</h3><pre dir="ltr"><code>const stream = new EventSource(&quot;/sky-stream&quot;);
+stream.onmessage = e =&gt; display(e.data);
+// server: text/event-stream
+// data: 21:01 followed by a blank line</code></pre></div>
+    <div class="topic-result"><h3>Диаграмма</h3><iframe title="Серверден чоруткан болуушкуннар · Диаграмма" src="/w3school/assets/demos/html/browser-apis/events.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<nav class="paging"><a href="/w3school/tyv/html/inclusive/"><small>Эрткен кичээл</small>Харылзаа дамчыштыр чедип алыры</a><a href="/w3school/tyv/html/publishing/"><small>Дараазында кичээл</small>Күүселде болгаш ажыдыышкын</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

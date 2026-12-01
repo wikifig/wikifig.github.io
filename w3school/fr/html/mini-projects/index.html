@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="fr" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>Huit projets visuels · HTML en images · WikiFig</title>
+<meta name="description" content="Donnez un titre à la carte et marquez l’heure d’observation. Comparez le titre et ses détails à l’appui.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/fr/html/mini-projects/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/atlas.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/fr/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/fr/html/">HTML</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/fr/html/mini-projects/">Huit projets visuels</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="Plan du cours"><i class="sidebar-icon" aria-hidden="true"></i><span>Plan du cours</span></summary><nav aria-label="Plan du cours"><a class="lesson-link" href="/w3school/fr/html/"><span>Aperçu du cours</span></a><section><h3>Structure et texte</h3><a class="lesson-link" href="/w3school/fr/html/first-page/"><span class="ordinal">01</span><span>Où commence une page ?</span></a><a class="lesson-link" href="/w3school/fr/html/dom-tree/"><span class="ordinal">02</span><span>Comment les tags deviennent-ils un arbre ?</span></a><a class="lesson-link" href="/w3school/fr/html/text/"><span class="ordinal">03</span><span>Hiérarchiser les mots</span></a><a class="lesson-link" href="/w3school/fr/html/lists/"><span class="ordinal">04</span><span>Quand l’ordre compte-t-il ?</span></a></section><section><h3>Liens et données</h3><a class="lesson-link" href="/w3school/fr/html/links/"><span class="ordinal">05</span><span>Comment un lien trouve-t-il sa cible ?</span></a><a class="lesson-link" href="/w3school/fr/html/images/"><span class="ordinal">06</span><span>Que se passe-t-il si une image manque ?</span></a><a class="lesson-link" href="/w3school/fr/html/tables/"><span class="ordinal">07</span><span>Lire un tableau par ligne et colonne</span></a><a class="lesson-link" href="/w3school/fr/html/styles/"><span class="ordinal">08</span><span>Quels éléments partagent un style ?</span></a></section><section><h3>Disposition et interaction</h3><a class="lesson-link" href="/w3school/fr/html/landmarks/"><span class="ordinal">09</span><span>Donnez à la page une carte</span></a><a class="lesson-link" href="/w3school/fr/html/forms/"><span class="ordinal">10</span><span>Connecter une étiquette à un champ</span></a><a class="lesson-link" href="/w3school/fr/html/details/"><span class="ordinal">11</span><span>Révéler une observation cachée</span></a><a class="lesson-link" href="/w3school/fr/html/field-guide/"><span class="ordinal">12</span><span>Créez votre propre guide de terrain</span></a></section><section><h3>Chapitres illustrés</h3><a class="lesson-link" href="/w3school/fr/html/markup/"><span class="ordinal">13</span><span>Fichiers, éléments et attributs</span></a><a class="lesson-link" href="/w3school/fr/html/reading/"><span class="ordinal">14</span><span>Texte, citations et personnages</span></a><a class="lesson-link" href="/w3school/fr/html/type-and-color/"><span class="ordinal">15</span><span>Lecture du type et mélange des couleurs</span></a><a class="lesson-link" href="/w3school/fr/html/paint/"><span class="ordinal">16</span><span>Couleur et CSS</span></a><a class="lesson-link" href="/w3school/fr/html/paths/"><span class="ordinal">17</span><span>Liens, chemins et pages intégrées</span></a><a class="lesson-link" href="/w3school/fr/html/image-tools/"><span class="ordinal">18</span><span>Images et sources réactives</span></a><a class="lesson-link" href="/w3school/fr/html/table-lab/"><span class="ordinal">19</span><span>Anatomie d&#x27;une table</span></a><a class="lesson-link" href="/w3school/fr/html/page-layout/"><span class="ordinal">20</span><span>Mise en page et design réactif</span></a><a class="lesson-link" href="/w3school/fr/html/form-controls/"><span class="ordinal">21</span><span>Choisir un contrôle de formulaire</span></a><a class="lesson-link" href="/w3school/fr/html/input-reference/"><span class="ordinal">22</span><span>Types d&#x27;entrée et détails de soumission</span></a><a class="lesson-link" href="/w3school/fr/html/dialogs/"><span class="ordinal">23</span><span>Boutons, boîtes de dialogue et focus</span></a><a class="lesson-link" href="/w3school/fr/html/vector-media/"><span class="ordinal">24</span><span>Graphiques, vidéo et son</span></a><a class="lesson-link" href="/w3school/fr/html/inclusive/"><span class="ordinal">25</span><span>Accessibilité par interaction</span></a><a class="lesson-link" href="/w3school/fr/html/browser-apis/"><span class="ordinal">26</span><span>API du navigateur en images</span></a><a class="lesson-link" href="/w3school/fr/html/publishing/"><span class="ordinal">27</span><span>Performance et découverte</span></a></section><section><h3>Projets et référence</h3><a class="lesson-link" href="/w3school/fr/html/mini-projects/" aria-current="page"><span class="ordinal">28</span><span>Huit projets visuels</span></a><div class="topic-links" role="group" aria-label="Sujets de ce chapitre"><a class="" href="#profile">Une carte d&#x27;observateur</a><a class="" href="#badge">Un statut codé par couleur</a><a class="" href="#log">Un journal d&#x27;observation compact</a><a class="" href="#contents">Un carnet lié</a><a class="" href="#cards">Une galerie flexible</a><a class="" href="#article">Un article accessible</a><a class="" href="#booking">Un formulaire de réservation</a><a class="" href="#player">Une carte postale sonore</a></div><a class="lesson-link" href="/w3school/fr/html/field-reference/"><span class="ordinal">29</span><span>Référence HTML visuelle</span></a><a class="lesson-link" href="/w3school/fr/html/reference-map/"><span class="ordinal">30</span><span>De la question à la référence</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>Huit projets visuels</h1></header><section class="topic-card" id="profile">
+  <h2>Une carte d&#x27;observateur</h2>
+  <p>Donnez un titre à la carte et marquez l’heure d’observation. Comparez le titre et ses détails à l’appui.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>source HTML</h3><pre dir="ltr"><code>&lt;article&gt;&lt;h2&gt;Lin&lt;/h2&gt;&lt;p&gt;☾ &lt;time datetime=&quot;21:00&quot;&gt;21:00 UTC&lt;/time&gt;&lt;/p&gt;&lt;/article&gt;</code></pre><div class="topic-editor" hidden data-edit="Modifier le code HTML" data-run="Afficher le résultat" data-retry="Réessayez"><textarea aria-label="Modifier le code HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Modifier le code HTML</button><button type="button" data-reset-topic>Réinitialiser</button></div></div>
+    <div class="topic-result"><h3>Aperçu du navigateur</h3><iframe title="Une carte d&#x27;observateur · Aperçu du navigateur" src="/w3school/assets/demos/html/mini-projects/profile.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="badge">
+  <h2>Un statut codé par couleur</h2>
+  <p>Utilisez à la fois un symbole et un mot pour que le sens survive même sans couleur.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>source HTML</h3><pre dir="ltr"><code>&lt;b style=&quot;color:#156049;background:#deeedf;padding:6px&quot;&gt;✓ Ready&lt;/b&gt;
+&lt;b style=&quot;color:#744716;background:#fff0cc;padding:6px&quot;&gt;… Wait&lt;/b&gt;</code></pre><div class="topic-editor" hidden data-edit="Modifier le code HTML" data-run="Afficher le résultat" data-retry="Réessayez"><textarea aria-label="Modifier le code HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Modifier le code HTML</button><button type="button" data-reset-topic>Réinitialiser</button></div></div>
+    <div class="topic-result"><h3>Aperçu du navigateur</h3><iframe title="Un statut codé par couleur · Aperçu du navigateur" src="/w3school/assets/demos/html/mini-projects/badge.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="log">
+  <h2>Un journal d&#x27;observation compact</h2>
+  <p>Utilisez les en-têtes de colonnes pour trouver l’heure et l’objectif de chaque entrée.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>source HTML</h3><pre dir="ltr"><code>&lt;table&gt;&lt;caption&gt;UTC&lt;/caption&gt;&lt;tr&gt;&lt;th&gt;Time&lt;/th&gt;&lt;th&gt;Target&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;20:10&lt;/td&gt;&lt;td&gt;Io&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;21:00&lt;/td&gt;&lt;td&gt;Moon&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</code></pre><div class="topic-editor" hidden data-edit="Modifier le code HTML" data-run="Afficher le résultat" data-retry="Réessayez"><textarea aria-label="Modifier le code HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Modifier le code HTML</button><button type="button" data-reset-topic>Réinitialiser</button></div></div>
+    <div class="topic-result"><h3>Aperçu du navigateur</h3><iframe title="Un journal d&#x27;observation compact · Aperçu du navigateur" src="/w3school/assets/demos/html/mini-projects/log.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="contents">
+  <h2>Un carnet lié</h2>
+  <p>Passez du contenu à un identifiant de section correspondant. La destination est mise en évidence.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>source HTML</h3><pre dir="ltr"><code>&lt;nav&gt;&lt;a href=&quot;#io&quot;&gt;Io&lt;/a&gt; · &lt;a href=&quot;#eu&quot;&gt;Europa&lt;/a&gt;&lt;/nav&gt;
+&lt;p id=&quot;io&quot;&gt;Io · 1.77 d&lt;/p&gt;&lt;p id=&quot;eu&quot;&gt;Europa · 3.55 d&lt;/p&gt;</code></pre><div class="topic-editor" hidden data-edit="Modifier le code HTML" data-run="Afficher le résultat" data-retry="Réessayez"><textarea aria-label="Modifier le code HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Modifier le code HTML</button><button type="button" data-reset-topic>Réinitialiser</button></div></div>
+    <div class="topic-result"><h3>Aperçu du navigateur</h3><iframe title="Un carnet lié · Aperçu du navigateur" src="/w3school/assets/demos/html/mini-projects/contents.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="cards">
+  <h2>Une galerie flexible</h2>
+  <p>Flex Wrap permet à une galerie de déplacer des cartes supplémentaires vers une nouvelle ligne. Redimensionnez la boîte avec le curseur.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>source HTML</h3><pre dir="ltr"><code>&lt;input type=&quot;range&quot; aria-label=&quot;Width&quot; min=&quot;80&quot; max=&quot;250&quot; value=&quot;170&quot; oninput=&quot;cards.style.width=this.value+&#x27;px&#x27;&quot;&gt;
+&lt;div id=&quot;cards&quot; style=&quot;display:flex;flex-wrap:wrap;width:170px;gap:4px&quot;&gt;&lt;b&gt;☾ Moon&lt;/b&gt;&lt;b&gt;✦ Vega&lt;/b&gt;&lt;b&gt;◎ Mars&lt;/b&gt;&lt;/div&gt;</code></pre><div class="topic-editor" hidden data-edit="Modifier le code HTML" data-run="Afficher le résultat" data-retry="Réessayez"><textarea aria-label="Modifier le code HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Modifier le code HTML</button><button type="button" data-reset-topic>Réinitialiser</button></div></div>
+    <div class="topic-result"><h3>Aperçu du navigateur</h3><iframe title="Une galerie flexible · Aperçu du navigateur" src="/w3school/assets/demos/html/mini-projects/cards.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="article">
+  <h2>Un article accessible</h2>
+  <p>Suivez la séquence de points de repère. Un en-tête de page descriptif nomme l&#x27;article avant ses observations.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>source HTML</h3><pre dir="ltr"><code>&lt;header&gt;Atlas&lt;/header&gt;&lt;main&gt;&lt;article&gt;&lt;h2&gt;Moonrise&lt;/h2&gt;&lt;p&gt;21:00 · East&lt;/p&gt;&lt;/article&gt;&lt;/main&gt;&lt;footer&gt;Lin&lt;/footer&gt;</code></pre><div class="topic-editor" hidden data-edit="Modifier le code HTML" data-run="Afficher le résultat" data-retry="Réessayez"><textarea aria-label="Modifier le code HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Modifier le code HTML</button><button type="button" data-reset-topic>Réinitialiser</button></div></div>
+    <div class="topic-result"><h3>Aperçu du navigateur</h3><iframe title="Un article accessible · Aperçu du navigateur" src="/w3school/assets/demos/html/mini-projects/article.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="booking">
+  <h2>Un formulaire de réservation</h2>
+  <p>Choisissez une date d&#x27;observation et un objectif. Une date obligatoire empêche une soumission vide.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>source HTML</h3><pre dir="ltr"><code>&lt;form&gt;&lt;label&gt;UTC &lt;input type=&quot;date&quot; required&gt;&lt;/label&gt;&lt;br&gt;&lt;label&gt;☾ &lt;select name=&quot;target&quot;&gt;&lt;option&gt;Moon&lt;/option&gt;&lt;option&gt;Io&lt;/option&gt;&lt;/select&gt;&lt;/label&gt; &lt;button&gt;✓&lt;/button&gt;&lt;/form&gt;</code></pre><div class="topic-editor" hidden data-edit="Modifier le code HTML" data-run="Afficher le résultat" data-retry="Réessayez"><textarea aria-label="Modifier le code HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Modifier le code HTML</button><button type="button" data-reset-topic>Réinitialiser</button></div></div>
+    <div class="topic-result"><h3>Aperçu du navigateur</h3><iframe title="Un formulaire de réservation · Aperçu du navigateur" src="/w3school/assets/demos/html/mini-projects/booking.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="player">
+  <h2>Une carte postale sonore</h2>
+  <p>Associez une image sous-titrée à un son court. Le spectateur choisit le moment où la lecture commence.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>source HTML</h3><pre dir="ltr"><code>&lt;figure&gt;&lt;img src=&quot;/pages/home/blue-marble.webp&quot; alt=&quot;Earth&quot; width=&quot;110&quot;&gt;&lt;figcaption&gt;Earth · 01&lt;/figcaption&gt;&lt;/figure&gt;
+&lt;audio controls src=&quot;/w3school/assets/media/orbit.wav&quot;&gt;&lt;/audio&gt;</code></pre><div class="topic-editor" hidden data-edit="Modifier le code HTML" data-run="Afficher le résultat" data-retry="Réessayez"><textarea aria-label="Modifier le code HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Modifier le code HTML</button><button type="button" data-reset-topic>Réinitialiser</button></div></div>
+    <div class="topic-result"><h3>Aperçu du navigateur</h3><iframe title="Une carte postale sonore · Aperçu du navigateur" src="/w3school/assets/demos/html/mini-projects/player.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<nav class="paging"><a href="/w3school/fr/html/publishing/"><small>Leçon précédente</small>Performance et découverte</a><a href="/w3school/fr/html/field-reference/"><small>Leçon suivante</small>Référence HTML visuelle</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

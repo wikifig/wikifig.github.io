@@ -1,0 +1,26 @@
+{
+  "id": "input-reference",
+  "topics": [
+    {
+      "id": "text-types",
+      "code": "<form><input aria-label=\"Email\" type=\"email\" placeholder=\"a@example.org\"><input aria-label=\"URL\" type=\"url\" placeholder=\"https://\"><input aria-label=\"Password\" type=\"password\" autocomplete=\"new-password\" placeholder=\"••••\"> <button>✓</button></form>"
+    },
+    {
+      "id": "input-limits",
+      "code": "<form><input aria-label=\"Code\" placeholder=\"AB\" required maxlength=\"2\" pattern=\"[A-Z]{2}\">\n<input aria-label=\"Count\" type=\"number\" step=\"2\" value=\"0\"> <button>✓</button></form>"
+    },
+    {
+      "id": "extras",
+      "code": "<input aria-label=\"Images\" type=\"file\" accept=\"image/*\" multiple>\n<input type=\"hidden\" name=\"album\" value=\"sky\">",
+      "demo": "<div class=\"flow\"><b>a.png + b.jpg</b><i>→</i><b>album=sky</b><i>→</i><b>multipart/form-data</b></div>"
+    },
+    {
+      "id": "form-owner",
+      "code": "<form id=\"log\"></form>\n<input form=\"log\" name=\"sky\" value=\"Moon\" aria-label=\"Sky\">\n<button form=\"log\">✓</button>"
+    },
+    {
+      "id": "native-inputs",
+      "code": "<input aria-label=\"Time\" type=\"time\"><input aria-label=\"Month\" type=\"month\">\n<input aria-label=\"Search\" type=\"search\" placeholder=\"⌕\"><input aria-label=\"Telephone\" type=\"tel\" placeholder=\"+65\">"
+    }
+  ]
+}

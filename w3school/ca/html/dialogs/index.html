@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="ca" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>Botons, diàlegs i focus · HTML en imatges · WikiFig</title>
+<meta name="description" content="Obriu el diàleg. Si bé és modal, el focus es manté a dins; el botó de tancament o Escapa et retorna a la pàgina.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/ca/html/dialogs/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/atlas.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/ca/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/ca/html/">HTML</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/ca/html/dialogs/">Botons, diàlegs i focus</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="Esquema del curs"><i class="sidebar-icon" aria-hidden="true"></i><span>Esquema del curs</span></summary><nav aria-label="Esquema del curs"><a class="lesson-link" href="/w3school/ca/html/"><span>Visió general del curs</span></a><section><h3>Estructura i text</h3><a class="lesson-link" href="/w3school/ca/html/first-page/"><span class="ordinal">01</span><span>On comença una pàgina?</span></a><a class="lesson-link" href="/w3school/ca/html/dom-tree/"><span class="ordinal">02</span><span>Com es converteixen les etiquetes en un arbre?</span></a><a class="lesson-link" href="/w3school/ca/html/text/"><span class="ordinal">03</span><span>Doneu una jerarquia a les paraules</span></a><a class="lesson-link" href="/w3school/ca/html/lists/"><span class="ordinal">04</span><span>Quan importa l&#x27;ordre?</span></a></section><section><h3>Enllaços i dades</h3><a class="lesson-link" href="/w3school/ca/html/links/"><span class="ordinal">05</span><span>Com troba un enllaç el seu objectiu?</span></a><a class="lesson-link" href="/w3school/ca/html/images/"><span class="ordinal">06</span><span>Què passa si falta una imatge?</span></a><a class="lesson-link" href="/w3school/ca/html/tables/"><span class="ordinal">07</span><span>Llegeix una taula per fila i columna</span></a><a class="lesson-link" href="/w3school/ca/html/styles/"><span class="ordinal">08</span><span>Quins elements comparteixen un estil?</span></a></section><section><h3>Maquetació i interacció</h3><a class="lesson-link" href="/w3school/ca/html/landmarks/"><span class="ordinal">09</span><span>Doneu un mapa a la pàgina</span></a><a class="lesson-link" href="/w3school/ca/html/forms/"><span class="ordinal">10</span><span>Connecteu una etiqueta a un camp</span></a><a class="lesson-link" href="/w3school/ca/html/details/"><span class="ordinal">11</span><span>Revelar una observació oculta</span></a><a class="lesson-link" href="/w3school/ca/html/field-guide/"><span class="ordinal">12</span><span>Crea la teva pròpia guia de camp</span></a></section><section><h3>Capítols il·lustrats</h3><a class="lesson-link" href="/w3school/ca/html/markup/"><span class="ordinal">13</span><span>Fitxers, elements i atributs</span></a><a class="lesson-link" href="/w3school/ca/html/reading/"><span class="ordinal">14</span><span>Text, cites i personatges</span></a><a class="lesson-link" href="/w3school/ca/html/type-and-color/"><span class="ordinal">15</span><span>Tipus de lectura i barreja de colors</span></a><a class="lesson-link" href="/w3school/ca/html/paint/"><span class="ordinal">16</span><span>Color i CSS</span></a><a class="lesson-link" href="/w3school/ca/html/paths/"><span class="ordinal">17</span><span>Enllaços, camins i pàgines incrustades</span></a><a class="lesson-link" href="/w3school/ca/html/image-tools/"><span class="ordinal">18</span><span>Imatges i fonts responsives</span></a><a class="lesson-link" href="/w3school/ca/html/table-lab/"><span class="ordinal">19</span><span>Anatomia d&#x27;una taula</span></a><a class="lesson-link" href="/w3school/ca/html/page-layout/"><span class="ordinal">20</span><span>Maquetació i disseny responsive</span></a><a class="lesson-link" href="/w3school/ca/html/form-controls/"><span class="ordinal">21</span><span>Selecció d&#x27;un control de formulari</span></a><a class="lesson-link" href="/w3school/ca/html/input-reference/"><span class="ordinal">22</span><span>Tipus d&#x27;entrada i detalls d&#x27;enviament</span></a><a class="lesson-link" href="/w3school/ca/html/dialogs/" aria-current="page"><span class="ordinal">23</span><span>Botons, diàlegs i focus</span></a><div class="topic-links" role="group" aria-label="Temes d&#x27;aquest capítol"><a class="" href="#dialog">Diàlegs modals</a><a class="" href="#progress">Progrés i mesura</a><a class="" href="#output">De l&#x27;entrada a la sortida</a></div><a class="lesson-link" href="/w3school/ca/html/vector-media/"><span class="ordinal">24</span><span>Gràfics, vídeo i so</span></a><a class="lesson-link" href="/w3school/ca/html/inclusive/"><span class="ordinal">25</span><span>Accessibilitat per interacció</span></a><a class="lesson-link" href="/w3school/ca/html/browser-apis/"><span class="ordinal">26</span><span>API del navegador en imatges</span></a><a class="lesson-link" href="/w3school/ca/html/publishing/"><span class="ordinal">27</span><span>Rendiment i descoberta</span></a></section><section><h3>Projectes i referència</h3><a class="lesson-link" href="/w3school/ca/html/mini-projects/"><span class="ordinal">28</span><span>Vuit projectes visuals</span></a><a class="lesson-link" href="/w3school/ca/html/field-reference/"><span class="ordinal">29</span><span>Referència visual HTML</span></a><a class="lesson-link" href="/w3school/ca/html/reference-map/"><span class="ordinal">30</span><span>De la pregunta a la referència</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>Botons, diàlegs i focus</h1></header><section class="topic-card" id="dialog">
+  <h2>Diàlegs modals</h2>
+  <p>Obriu el diàleg. Si bé és modal, el focus es manté a dins; el botó de tancament o Escapa et retorna a la pàgina.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Font HTML</h3><pre dir="ltr"><code>&lt;button id=&quot;show&quot;&gt;☾ …&lt;/button&gt;
+&lt;dialog id=&quot;info&quot;&gt;&lt;p&gt;Moon · 21:00&lt;/p&gt;&lt;form method=&quot;dialog&quot;&gt;&lt;button&gt;×&lt;/button&gt;&lt;/form&gt;&lt;/dialog&gt;
+&lt;script&gt;show.onclick = () =&gt; info.showModal();&lt;/script&gt;</code></pre><div class="topic-editor" hidden data-edit="Edita HTML" data-run="Mostra el resultat" data-retry="Torna-ho a provar"><textarea aria-label="Edita HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Edita HTML</button><button type="button" data-reset-topic>Restableix</button></div></div>
+    <div class="topic-result"><h3>Vista prèvia del navegador</h3><iframe title="Diàlegs modals · Vista prèvia del navegador" src="/w3school/assets/demos/html/dialogs/dialog.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="progress">
+  <h2>Progrés i mesura</h2>
+  <p>El progrés fa un seguiment de la finalització. El mesurador mesura un valor dins d&#x27;un rang conegut, com ara la visibilitat.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Font HTML</h3><pre dir="ltr"><code>&lt;label&gt;3/5 &lt;progress max=&quot;5&quot; value=&quot;3&quot;&gt;&lt;/progress&gt;&lt;/label&gt;&lt;br&gt;
+&lt;label&gt;7/10 &lt;meter min=&quot;0&quot; max=&quot;10&quot; value=&quot;7&quot;&gt;&lt;/meter&gt;&lt;/label&gt;</code></pre><div class="topic-editor" hidden data-edit="Edita HTML" data-run="Mostra el resultat" data-retry="Torna-ho a provar"><textarea aria-label="Edita HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Edita HTML</button><button type="button" data-reset-topic>Restableix</button></div></div>
+    <div class="topic-result"><h3>Vista prèvia del navegador</h3><iframe title="Progrés i mesura · Vista prèvia del navegador" src="/w3school/assets/demos/html/dialogs/progress.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="output">
+  <h2>De l&#x27;entrada a la sortida</h2>
+  <p>Mou el control lliscant. Cada esdeveniment d&#x27;entrada copia el nou valor a la sortida.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Font HTML</h3><pre dir="ltr"><code>&lt;input id=&quot;angle&quot; aria-label=&quot;Angle&quot; type=&quot;range&quot; min=&quot;0&quot; max=&quot;90&quot; value=&quot;30&quot;&gt;
+&lt;output id=&quot;deg&quot; for=&quot;angle&quot;&gt;30°&lt;/output&gt;
+&lt;script&gt;angle.oninput = () =&gt; deg.value = angle.value + &quot;°&quot;;&lt;/script&gt;</code></pre><div class="topic-editor" hidden data-edit="Edita HTML" data-run="Mostra el resultat" data-retry="Torna-ho a provar"><textarea aria-label="Edita HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Edita HTML</button><button type="button" data-reset-topic>Restableix</button></div></div>
+    <div class="topic-result"><h3>Vista prèvia del navegador</h3><iframe title="De l&#x27;entrada a la sortida · Vista prèvia del navegador" src="/w3school/assets/demos/html/dialogs/output.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<nav class="paging"><a href="/w3school/ca/html/input-reference/"><small>Lliçó anterior</small>Tipus d&#x27;entrada i detalls d&#x27;enviament</a><a href="/w3school/ca/html/vector-media/"><small>Propera lliçó</small>Gràfics, vídeo i so</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

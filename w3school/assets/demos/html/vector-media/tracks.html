@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; media-src 'self'; worker-src blob:; form-action 'none'; base-uri 'none'">
+<title>Captions and alternative sources</title>
+<link rel="stylesheet" href="/w3school/assets/topic-demo.css">
+</head>
+<body>
+<!-- wikifig-example -->
+<div class="flow"><b>00:00 → 00:01</b><i>→</i><b>☾ Moon</b><i>→</i><b>00:01 → 00:02　✦ Star</b></div>
+<!-- /wikifig-example -->
+<script>
+document.addEventListener('submit', event => {
+  const form = event.target;
+  if (form.method === 'dialog') return;
+  event.preventDefault();
+  let output = form.querySelector('output');
+  if (!output) {
+    output = document.createElement('output');
+    form.append(output);
+  }
+  output.value = '✓ ' + new URLSearchParams(new FormData(form)).toString();
+});
+</script>
+</body></html>

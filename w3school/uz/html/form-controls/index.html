@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="uz" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>Shakl boshqaruvini tanlash · Rasmlardagi HTML · WikiFig</title>
+<meta name="description" content="Xuddi shu nomdagi radio tugmalari bitta tanlovga ega. Belgilash kataklari ikkalasini ham tanlash mumkin.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/uz/html/form-controls/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/atlas.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/uz/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/uz/html/">HTML</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/uz/html/form-controls/">Shakl boshqaruvini tanlash</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="Kurs rejasi"><i class="sidebar-icon" aria-hidden="true"></i><span>Kurs rejasi</span></summary><nav aria-label="Kurs rejasi"><a class="lesson-link" href="/w3school/uz/html/"><span>Kurs haqida umumiy ma&#x27;lumot</span></a><section><h3>Struktura va matn</h3><a class="lesson-link" href="/w3school/uz/html/first-page/"><span class="ordinal">01</span><span>Sahifa qayerdan boshlanadi?</span></a><a class="lesson-link" href="/w3school/uz/html/dom-tree/"><span class="ordinal">02</span><span>Teglar qanday qilib daraxtga aylanadi?</span></a><a class="lesson-link" href="/w3school/uz/html/text/"><span class="ordinal">03</span><span>So&#x27;zlarning ierarxiyasini bering</span></a><a class="lesson-link" href="/w3school/uz/html/lists/"><span class="ordinal">04</span><span>Buyurtma qachon muhim?</span></a></section><section><h3>Havolalar va ma&#x27;lumotlar</h3><a class="lesson-link" href="/w3school/uz/html/links/"><span class="ordinal">05</span><span>Qanday qilib havola o&#x27;z maqsadini topadi?</span></a><a class="lesson-link" href="/w3school/uz/html/images/"><span class="ordinal">06</span><span>Agar rasm yo&#x27;qolsa nima bo&#x27;ladi?</span></a><a class="lesson-link" href="/w3school/uz/html/tables/"><span class="ordinal">07</span><span>Jadvalni satr va ustun bo&#x27;yicha o&#x27;qing</span></a><a class="lesson-link" href="/w3school/uz/html/styles/"><span class="ordinal">08</span><span>Qaysi elementlar uslubni birlashtiradi?</span></a></section><section><h3>Tartib va o&#x27;zaro ta&#x27;sir</h3><a class="lesson-link" href="/w3school/uz/html/landmarks/"><span class="ordinal">09</span><span>Sahifaga xaritani bering</span></a><a class="lesson-link" href="/w3school/uz/html/forms/"><span class="ordinal">10</span><span>Yorliqni maydonga ulang</span></a><a class="lesson-link" href="/w3school/uz/html/details/"><span class="ordinal">11</span><span>Yashirin kuzatuvni oching</span></a><a class="lesson-link" href="/w3school/uz/html/field-guide/"><span class="ordinal">12</span><span>O&#x27;zingizning dala yo&#x27;riqnomangizni yarating</span></a></section><section><h3>Tasvirlangan boblar</h3><a class="lesson-link" href="/w3school/uz/html/markup/"><span class="ordinal">13</span><span>Fayllar, elementlar va atributlar</span></a><a class="lesson-link" href="/w3school/uz/html/reading/"><span class="ordinal">14</span><span>Matn, iqtiboslar va belgilar</span></a><a class="lesson-link" href="/w3school/uz/html/type-and-color/"><span class="ordinal">15</span><span>O&#x27;qish turi va ranglarni aralashtirish</span></a><a class="lesson-link" href="/w3school/uz/html/paint/"><span class="ordinal">16</span><span>Rang va CSS</span></a><a class="lesson-link" href="/w3school/uz/html/paths/"><span class="ordinal">17</span><span>Havolalar, yo&#x27;llar va o&#x27;rnatilgan sahifalar</span></a><a class="lesson-link" href="/w3school/uz/html/image-tools/"><span class="ordinal">18</span><span>Images and responsive sources</span></a><a class="lesson-link" href="/w3school/uz/html/table-lab/"><span class="ordinal">19</span><span>Jadvalning anatomiyasi</span></a><a class="lesson-link" href="/w3school/uz/html/page-layout/"><span class="ordinal">20</span><span>Tartib va sezgir dizayn</span></a><a class="lesson-link" href="/w3school/uz/html/form-controls/" aria-current="page"><span class="ordinal">21</span><span>Shakl boshqaruvini tanlash</span></a><div class="topic-links" role="group" aria-label="Ushbu bobdagi mavzular"><a class="" href="#choices">Radio tugmalari va katakchalar</a><a class="" href="#types">Kirish turlari</a><a class="" href="#fields">Tanlang, maʼlumotlar roʻyxati va matn maydoni</a><a class="" href="#fieldset">Tegishli sohalarni guruhlash</a><a class="" href="#validation">Majburiy, diapazon va uzunlik</a><a class="" href="#attributes">Tahrirlash mumkin, faqat o&#x27;qish uchun va o&#x27;chirilgan</a><a class="" href="#submission">Harakat, usul va shaklni bekor qilish</a><a class="" href="#button">Tugma turlari</a></div><a class="lesson-link" href="/w3school/uz/html/input-reference/"><span class="ordinal">22</span><span>Kirish turlari va taqdim etish tafsilotlari</span></a><a class="lesson-link" href="/w3school/uz/html/dialogs/"><span class="ordinal">23</span><span>Tugmalar, dialoglar va fokuslar</span></a><a class="lesson-link" href="/w3school/uz/html/vector-media/"><span class="ordinal">24</span><span>Grafika, video va ovoz</span></a><a class="lesson-link" href="/w3school/uz/html/inclusive/"><span class="ordinal">25</span><span>O&#x27;zaro aloqa orqali kirish imkoniyati</span></a><a class="lesson-link" href="/w3school/uz/html/browser-apis/"><span class="ordinal">26</span><span>Rasmlardagi brauzer API&#x27;lari</span></a><a class="lesson-link" href="/w3school/uz/html/publishing/"><span class="ordinal">27</span><span>Ishlash va kashfiyot</span></a></section><section><h3>Loyihalar va ma&#x27;lumotnomalar</h3><a class="lesson-link" href="/w3school/uz/html/mini-projects/"><span class="ordinal">28</span><span>Sakkizta vizual loyiha</span></a><a class="lesson-link" href="/w3school/uz/html/field-reference/"><span class="ordinal">29</span><span>Vizual HTML havolasi</span></a><a class="lesson-link" href="/w3school/uz/html/reference-map/"><span class="ordinal">30</span><span>Savoldan havolaga</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>Shakl boshqaruvini tanlash</h1></header><section class="topic-card" id="choices">
+  <h2>Radio tugmalari va katakchalar</h2>
+  <p>Xuddi shu nomdagi radio tugmalari bitta tanlovga ega. Belgilash kataklari ikkalasini ham tanlash mumkin.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML manbasi</h3><pre dir="ltr"><code>&lt;label&gt;&lt;input type=&quot;radio&quot; name=&quot;sky&quot; checked&gt; N&lt;/label&gt;
+&lt;label&gt;&lt;input type=&quot;radio&quot; name=&quot;sky&quot;&gt; S&lt;/label&gt;&lt;hr&gt;
+&lt;label&gt;&lt;input type=&quot;checkbox&quot;&gt; A&lt;/label&gt;
+&lt;label&gt;&lt;input type=&quot;checkbox&quot;&gt; B&lt;/label&gt;</code></pre><div class="topic-editor" hidden data-edit="HTMLni tahrirlash" data-run="Natijani ko&#x27;rsatish" data-retry="Qayta urinib koʻring"><textarea aria-label="HTMLni tahrirlash" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTMLni tahrirlash</button><button type="button" data-reset-topic>Qayta tiklash</button></div></div>
+    <div class="topic-result"><h3>Brauzerni oldindan ko&#x27;rish</h3><iframe title="Radio tugmalari va katakchalar · Brauzerni oldindan ko&#x27;rish" src="/w3school/assets/demos/html/form-controls/choices.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="types">
+  <h2>Kirish turlari</h2>
+  <p>Sana, raqam, diapazon va rangning har biri brauzerga boshqa boshqaruvni beradi. Har bir qiymatni o&#x27;zgartirishga harakat qiling.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML manbasi</h3><pre dir="ltr"><code>&lt;input type=&quot;date&quot; aria-label=&quot;Date&quot;&gt;
+&lt;input type=&quot;number&quot; min=&quot;0&quot; value=&quot;3&quot; aria-label=&quot;Count&quot;&gt;
+&lt;input type=&quot;range&quot; aria-label=&quot;Angle&quot;&gt;
+&lt;input type=&quot;color&quot; value=&quot;#19786b&quot; aria-label=&quot;Color&quot;&gt;</code></pre><div class="topic-editor" hidden data-edit="HTMLni tahrirlash" data-run="Natijani ko&#x27;rsatish" data-retry="Qayta urinib koʻring"><textarea aria-label="HTMLni tahrirlash" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTMLni tahrirlash</button><button type="button" data-reset-topic>Qayta tiklash</button></div></div>
+    <div class="topic-result"><h3>Brauzerni oldindan ko&#x27;rish</h3><iframe title="Kirish turlari · Brauzerni oldindan ko&#x27;rish" src="/w3school/assets/demos/html/form-controls/types.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="fields">
+  <h2>Tanlang, maʼlumotlar roʻyxati va matn maydoni</h2>
+  <p>Tanlash tanlovni cheklaydi. Datalist qiymatlarni taklif qiladi, lekin boshqa matnni qabul qiladi. Matnli maydon satr uzilishlarini saqlaydi.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML manbasi</h3><pre dir="ltr"><code>&lt;select aria-label=&quot;Sky&quot;&gt;&lt;option&gt;Moon&lt;/option&gt;&lt;option&gt;Mars&lt;/option&gt;&lt;/select&gt;
+&lt;input aria-label=&quot;Sky search&quot; list=&quot;sky&quot;&gt;&lt;datalist id=&quot;sky&quot;&gt;&lt;option value=&quot;Moon&quot;&gt;&lt;/datalist&gt;
+&lt;textarea aria-label=&quot;Notes&quot;&gt;21:00
+Moonrise&lt;/textarea&gt;</code></pre><div class="topic-editor" hidden data-edit="HTMLni tahrirlash" data-run="Natijani ko&#x27;rsatish" data-retry="Qayta urinib koʻring"><textarea aria-label="HTMLni tahrirlash" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTMLni tahrirlash</button><button type="button" data-reset-topic>Qayta tiklash</button></div></div>
+    <div class="topic-result"><h3>Brauzerni oldindan ko&#x27;rish</h3><iframe title="Tanlang, maʼlumotlar roʻyxati va matn maydoni · Brauzerni oldindan ko&#x27;rish" src="/w3school/assets/demos/html/form-controls/fields.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="fieldset">
+  <h2>Tegishli sohalarni guruhlash</h2>
+  <p>Maydonlar to&#x27;plami tegishli boshqaruv elementlarini o&#x27;z ichiga oladi. Uning afsonasi butun guruhni nomlaydi.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML manbasi</h3><pre dir="ltr"><code>&lt;fieldset&gt;&lt;legend&gt;UTC&lt;/legend&gt;
+&lt;label&gt;Start &lt;input type=&quot;time&quot;&gt;&lt;/label&gt;
+&lt;label&gt;End &lt;input type=&quot;time&quot;&gt;&lt;/label&gt;&lt;/fieldset&gt;</code></pre><div class="topic-editor" hidden data-edit="HTMLni tahrirlash" data-run="Natijani ko&#x27;rsatish" data-retry="Qayta urinib koʻring"><textarea aria-label="HTMLni tahrirlash" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTMLni tahrirlash</button><button type="button" data-reset-topic>Qayta tiklash</button></div></div>
+    <div class="topic-result"><h3>Brauzerni oldindan ko&#x27;rish</h3><iframe title="Tegishli sohalarni guruhlash · Brauzerni oldindan ko&#x27;rish" src="/w3school/assets/demos/html/form-controls/fieldset.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="validation">
+  <h2>Majburiy, diapazon va uzunlik</h2>
+  <p>Bo&#x27;sh qiymatni, keyin esa chegaradan tashqari qiymatni yuboring. Brauzer tekshiruvi ikkalasini ham to&#x27;xtatadi.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML manbasi</h3><pre dir="ltr"><code>&lt;form&gt;&lt;label&gt;1–9 &lt;input type=&quot;number&quot; required min=&quot;1&quot; max=&quot;9&quot;&gt;&lt;/label&gt;
+&lt;button&gt;✓&lt;/button&gt;&lt;/form&gt;</code></pre><div class="topic-editor" hidden data-edit="HTMLni tahrirlash" data-run="Natijani ko&#x27;rsatish" data-retry="Qayta urinib koʻring"><textarea aria-label="HTMLni tahrirlash" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTMLni tahrirlash</button><button type="button" data-reset-topic>Qayta tiklash</button></div></div>
+    <div class="topic-result"><h3>Brauzerni oldindan ko&#x27;rish</h3><iframe title="Majburiy, diapazon va uzunlik · Brauzerni oldindan ko&#x27;rish" src="/w3school/assets/demos/html/form-controls/validation.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="attributes">
+  <h2>Tahrirlash mumkin, faqat o&#x27;qish uchun va o&#x27;chirilgan</h2>
+  <p>Faqat birinchi maydonni tahrirlash mumkin. Faqat o&#x27;qish uchun maydon yuboriladi; o&#x27;chirilgan maydon ko&#x27;rsatilmagan.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML manbasi</h3><pre dir="ltr"><code>&lt;input aria-label=&quot;A&quot; name=&quot;a&quot; value=&quot;A&quot;&gt;
+&lt;input aria-label=&quot;B&quot; name=&quot;b&quot; value=&quot;B&quot; readonly&gt;
+&lt;input aria-label=&quot;C&quot; name=&quot;c&quot; value=&quot;C&quot; disabled&gt;</code></pre><div class="topic-editor" hidden data-edit="HTMLni tahrirlash" data-run="Natijani ko&#x27;rsatish" data-retry="Qayta urinib koʻring"><textarea aria-label="HTMLni tahrirlash" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTMLni tahrirlash</button><button type="button" data-reset-topic>Qayta tiklash</button></div></div>
+    <div class="topic-result"><h3>Brauzerni oldindan ko&#x27;rish</h3><iframe title="Tahrirlash mumkin, faqat o&#x27;qish uchun va o&#x27;chirilgan · Brauzerni oldindan ko&#x27;rish" src="/w3school/assets/demos/html/form-controls/attributes.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="submission">
+  <h2>Harakat, usul va shaklni bekor qilish</h2>
+  <p>Harakat maqsadni tanlaydi. Yuborish tugmasi faqat bitta yuborish uchun ariza usuli va manzilini bekor qilishi mumkin.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML manbasi</h3><pre dir="ltr"><code>&lt;form action=&quot;/search&quot; method=&quot;get&quot;&gt;
+ &lt;input name=&quot;q&quot; value=&quot;moon&quot;&gt;
+ &lt;button&gt;GET&lt;/button&gt;
+ &lt;button formaction=&quot;/save&quot; formmethod=&quot;post&quot;&gt;POST&lt;/button&gt;
+&lt;/form&gt;</code></pre></div>
+    <div class="topic-result"><h3>Diagramma</h3><iframe title="Harakat, usul va shaklni bekor qilish · Diagramma" src="/w3school/assets/demos/html/form-controls/submission.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="button">
+  <h2>Tugma turlari</h2>
+  <p>Maydonga kiriting, so&#x27;ng qayta o&#x27;rnating. Tur tugmachasida o&#x27;rnatilgan yuborish amali yo&#x27;q.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML manbasi</h3><pre dir="ltr"><code>&lt;form&gt;&lt;input aria-label=&quot;Name&quot; value=&quot;Io&quot;&gt;
+&lt;button type=&quot;reset&quot;&gt;Reset&lt;/button&gt;
+&lt;button type=&quot;button&quot;&gt;Button&lt;/button&gt;&lt;/form&gt;</code></pre><div class="topic-editor" hidden data-edit="HTMLni tahrirlash" data-run="Natijani ko&#x27;rsatish" data-retry="Qayta urinib koʻring"><textarea aria-label="HTMLni tahrirlash" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTMLni tahrirlash</button><button type="button" data-reset-topic>Qayta tiklash</button></div></div>
+    <div class="topic-result"><h3>Brauzerni oldindan ko&#x27;rish</h3><iframe title="Tugma turlari · Brauzerni oldindan ko&#x27;rish" src="/w3school/assets/demos/html/form-controls/button.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<nav class="paging"><a href="/w3school/uz/html/page-layout/"><small>Oldingi dars</small>Tartib va sezgir dizayn</a><a href="/w3school/uz/html/input-reference/"><small>Keyingi dars</small>Kirish turlari va taqdim etish tafsilotlari</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

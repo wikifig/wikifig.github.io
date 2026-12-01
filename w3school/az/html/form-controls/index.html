@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="az" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>Forma nəzarətinin seçilməsi · Şəkillərdə HTML · WikiFig</title>
+<meta name="description" content="Eyni adlı radio düymələri bir seçimi paylaşır. Onay qutularının hər ikisi seçilə bilər.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/az/html/form-controls/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/atlas.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/az/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/az/html/">HTML</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/az/html/form-controls/">Forma nəzarətinin seçilməsi</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="Kursun xülasəsi"><i class="sidebar-icon" aria-hidden="true"></i><span>Kursun xülasəsi</span></summary><nav aria-label="Kursun xülasəsi"><a class="lesson-link" href="/w3school/az/html/"><span>Kursun icmalı</span></a><section><h3>Struktur və mətn</h3><a class="lesson-link" href="/w3school/az/html/first-page/"><span class="ordinal">01</span><span>Səhifə haradan başlayır?</span></a><a class="lesson-link" href="/w3school/az/html/dom-tree/"><span class="ordinal">02</span><span>Etiketlər necə ağaca çevrilir?</span></a><a class="lesson-link" href="/w3school/az/html/text/"><span class="ordinal">03</span><span>Sözlərə bir iyerarxiya verin</span></a><a class="lesson-link" href="/w3school/az/html/lists/"><span class="ordinal">04</span><span>Sifariş nə vaxt vacibdir?</span></a></section><section><h3>Bağlantılar və məlumatlar</h3><a class="lesson-link" href="/w3school/az/html/links/"><span class="ordinal">05</span><span>Link öz hədəfini necə tapır?</span></a><a class="lesson-link" href="/w3school/az/html/images/"><span class="ordinal">06</span><span>Şəkil yoxdursa nə olar?</span></a><a class="lesson-link" href="/w3school/az/html/tables/"><span class="ordinal">07</span><span>Cədvəli satır və sütun oxuyun</span></a><a class="lesson-link" href="/w3school/az/html/styles/"><span class="ordinal">08</span><span>Hansı elementlər üslubu bölüşür?</span></a></section><section><h3>Layout və qarşılıqlı əlaqə</h3><a class="lesson-link" href="/w3school/az/html/landmarks/"><span class="ordinal">09</span><span>Səhifəyə xəritə verin</span></a><a class="lesson-link" href="/w3school/az/html/forms/"><span class="ordinal">10</span><span>Etiketi sahəyə qoşun</span></a><a class="lesson-link" href="/w3school/az/html/details/"><span class="ordinal">11</span><span>Gizli müşahidəni üzə çıxarın</span></a><a class="lesson-link" href="/w3school/az/html/field-guide/"><span class="ordinal">12</span><span>Öz sahə bələdçinizi yaradın</span></a></section><section><h3>Təsvirli fəsillər</h3><a class="lesson-link" href="/w3school/az/html/markup/"><span class="ordinal">13</span><span>Fayllar, elementlər və atributlar</span></a><a class="lesson-link" href="/w3school/az/html/reading/"><span class="ordinal">14</span><span>Mətn, sitatlar və simvollar</span></a><a class="lesson-link" href="/w3school/az/html/type-and-color/"><span class="ordinal">15</span><span>Oxuma növü və rənglərin qarışdırılması</span></a><a class="lesson-link" href="/w3school/az/html/paint/"><span class="ordinal">16</span><span>Rəng və CSS</span></a><a class="lesson-link" href="/w3school/az/html/paths/"><span class="ordinal">17</span><span>Linklər, yollar və daxil edilmiş səhifələr</span></a><a class="lesson-link" href="/w3school/az/html/image-tools/"><span class="ordinal">18</span><span>Şəkillər və cavab verən mənbələr</span></a><a class="lesson-link" href="/w3school/az/html/table-lab/"><span class="ordinal">19</span><span>Masanın anatomiyası</span></a><a class="lesson-link" href="/w3school/az/html/page-layout/"><span class="ordinal">20</span><span>Layout və cavab verən dizayn</span></a><a class="lesson-link" href="/w3school/az/html/form-controls/" aria-current="page"><span class="ordinal">21</span><span>Forma nəzarətinin seçilməsi</span></a><div class="topic-links" role="group" aria-label="Bu fəsildəki mövzular"><a class="" href="#choices">Radio düymələri və onay qutuları</a><a class="" href="#types">Daxiletmə növləri</a><a class="" href="#fields">Seçin, məlumat siyahısı və mətn sahəsi</a><a class="" href="#fieldset">Əlaqədar sahələri qruplaşdırmaq</a><a class="" href="#validation">Tələb olunan, diapazon və uzunluq</a><a class="" href="#attributes">Redaktə edilə bilən, yalnız oxuna bilən və deaktivdir</a><a class="" href="#submission">Fəaliyyət, üsul və forma üstünlükləri</a><a class="" href="#button">Düymə növləri</a></div><a class="lesson-link" href="/w3school/az/html/input-reference/"><span class="ordinal">22</span><span>Daxiletmə növləri və təqdimetmə təfərrüatları</span></a><a class="lesson-link" href="/w3school/az/html/dialogs/"><span class="ordinal">23</span><span>Düymələr, dialoqlar və diqqət</span></a><a class="lesson-link" href="/w3school/az/html/vector-media/"><span class="ordinal">24</span><span>Qrafik, video və səs</span></a><a class="lesson-link" href="/w3school/az/html/inclusive/"><span class="ordinal">25</span><span>Qarşılıqlı əlaqə ilə əlçatanlıq</span></a><a class="lesson-link" href="/w3school/az/html/browser-apis/"><span class="ordinal">26</span><span>Şəkillərdəki brauzer API-ləri</span></a><a class="lesson-link" href="/w3school/az/html/publishing/"><span class="ordinal">27</span><span>Performans və kəşf</span></a></section><section><h3>Layihələr və istinad</h3><a class="lesson-link" href="/w3school/az/html/mini-projects/"><span class="ordinal">28</span><span>Səkkiz vizual layihə</span></a><a class="lesson-link" href="/w3school/az/html/field-reference/"><span class="ordinal">29</span><span>Vizual HTML arayışı</span></a><a class="lesson-link" href="/w3school/az/html/reference-map/"><span class="ordinal">30</span><span>Sualdan istinada</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>Forma nəzarətinin seçilməsi</h1></header><section class="topic-card" id="choices">
+  <h2>Radio düymələri və onay qutuları</h2>
+  <p>Eyni adlı radio düymələri bir seçimi paylaşır. Onay qutularının hər ikisi seçilə bilər.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML mənbəyi</h3><pre dir="ltr"><code>&lt;label&gt;&lt;input type=&quot;radio&quot; name=&quot;sky&quot; checked&gt; N&lt;/label&gt;
+&lt;label&gt;&lt;input type=&quot;radio&quot; name=&quot;sky&quot;&gt; S&lt;/label&gt;&lt;hr&gt;
+&lt;label&gt;&lt;input type=&quot;checkbox&quot;&gt; A&lt;/label&gt;
+&lt;label&gt;&lt;input type=&quot;checkbox&quot;&gt; B&lt;/label&gt;</code></pre><div class="topic-editor" hidden data-edit="HTML redaktə edin" data-run="Nəticəni göstər" data-retry="Yenidən cəhd edin"><textarea aria-label="HTML redaktə edin" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTML redaktə edin</button><button type="button" data-reset-topic>Sıfırlayın</button></div></div>
+    <div class="topic-result"><h3>Brauzerə baxış</h3><iframe title="Radio düymələri və onay qutuları · Brauzerə baxış" src="/w3school/assets/demos/html/form-controls/choices.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="types">
+  <h2>Daxiletmə növləri</h2>
+  <p>Tarix, nömrə, diapazon və rəngin hər biri brauzerə fərqli nəzarət imkanı verir. Hər bir dəyəri dəyişməyə çalışın.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML mənbəyi</h3><pre dir="ltr"><code>&lt;input type=&quot;date&quot; aria-label=&quot;Date&quot;&gt;
+&lt;input type=&quot;number&quot; min=&quot;0&quot; value=&quot;3&quot; aria-label=&quot;Count&quot;&gt;
+&lt;input type=&quot;range&quot; aria-label=&quot;Angle&quot;&gt;
+&lt;input type=&quot;color&quot; value=&quot;#19786b&quot; aria-label=&quot;Color&quot;&gt;</code></pre><div class="topic-editor" hidden data-edit="HTML redaktə edin" data-run="Nəticəni göstər" data-retry="Yenidən cəhd edin"><textarea aria-label="HTML redaktə edin" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTML redaktə edin</button><button type="button" data-reset-topic>Sıfırlayın</button></div></div>
+    <div class="topic-result"><h3>Brauzerə baxış</h3><iframe title="Daxiletmə növləri · Brauzerə baxış" src="/w3school/assets/demos/html/form-controls/types.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="fields">
+  <h2>Seçin, məlumat siyahısı və mətn sahəsi</h2>
+  <p>Seçim seçimi məhdudlaşdırır. Datalist dəyərlər təklif edir, lakin digər mətni qəbul edir. Mətn sahəsi sətir fasilələrini qoruyur.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML mənbəyi</h3><pre dir="ltr"><code>&lt;select aria-label=&quot;Sky&quot;&gt;&lt;option&gt;Moon&lt;/option&gt;&lt;option&gt;Mars&lt;/option&gt;&lt;/select&gt;
+&lt;input aria-label=&quot;Sky search&quot; list=&quot;sky&quot;&gt;&lt;datalist id=&quot;sky&quot;&gt;&lt;option value=&quot;Moon&quot;&gt;&lt;/datalist&gt;
+&lt;textarea aria-label=&quot;Notes&quot;&gt;21:00
+Moonrise&lt;/textarea&gt;</code></pre><div class="topic-editor" hidden data-edit="HTML redaktə edin" data-run="Nəticəni göstər" data-retry="Yenidən cəhd edin"><textarea aria-label="HTML redaktə edin" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTML redaktə edin</button><button type="button" data-reset-topic>Sıfırlayın</button></div></div>
+    <div class="topic-result"><h3>Brauzerə baxış</h3><iframe title="Seçin, məlumat siyahısı və mətn sahəsi · Brauzerə baxış" src="/w3school/assets/demos/html/form-controls/fields.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="fieldset">
+  <h2>Əlaqədar sahələri qruplaşdırmaq</h2>
+  <p>Sahə dəsti əlaqəli idarəetmələri əhatə edir. Onun əfsanəsi bütövlükdə qrupun adını çəkir.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML mənbəyi</h3><pre dir="ltr"><code>&lt;fieldset&gt;&lt;legend&gt;UTC&lt;/legend&gt;
+&lt;label&gt;Start &lt;input type=&quot;time&quot;&gt;&lt;/label&gt;
+&lt;label&gt;End &lt;input type=&quot;time&quot;&gt;&lt;/label&gt;&lt;/fieldset&gt;</code></pre><div class="topic-editor" hidden data-edit="HTML redaktə edin" data-run="Nəticəni göstər" data-retry="Yenidən cəhd edin"><textarea aria-label="HTML redaktə edin" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTML redaktə edin</button><button type="button" data-reset-topic>Sıfırlayın</button></div></div>
+    <div class="topic-result"><h3>Brauzerə baxış</h3><iframe title="Əlaqədar sahələri qruplaşdırmaq · Brauzerə baxış" src="/w3school/assets/demos/html/form-controls/fieldset.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="validation">
+  <h2>Tələb olunan, diapazon və uzunluq</h2>
+  <p>Boş bir dəyər, sonra isə limitlərdən kənar bir dəyər təqdim edin. Brauzerin doğrulanması hər ikisini dayandırır.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML mənbəyi</h3><pre dir="ltr"><code>&lt;form&gt;&lt;label&gt;1–9 &lt;input type=&quot;number&quot; required min=&quot;1&quot; max=&quot;9&quot;&gt;&lt;/label&gt;
+&lt;button&gt;✓&lt;/button&gt;&lt;/form&gt;</code></pre><div class="topic-editor" hidden data-edit="HTML redaktə edin" data-run="Nəticəni göstər" data-retry="Yenidən cəhd edin"><textarea aria-label="HTML redaktə edin" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTML redaktə edin</button><button type="button" data-reset-topic>Sıfırlayın</button></div></div>
+    <div class="topic-result"><h3>Brauzerə baxış</h3><iframe title="Tələb olunan, diapazon və uzunluq · Brauzerə baxış" src="/w3school/assets/demos/html/form-controls/validation.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="attributes">
+  <h2>Redaktə edilə bilən, yalnız oxuna bilən və deaktivdir</h2>
+  <p>Yalnız birinci sahə redaktə edilə bilər. Yalnız oxumaq üçün sahə təqdim olunur; əlil sahə buraxılıb.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML mənbəyi</h3><pre dir="ltr"><code>&lt;input aria-label=&quot;A&quot; name=&quot;a&quot; value=&quot;A&quot;&gt;
+&lt;input aria-label=&quot;B&quot; name=&quot;b&quot; value=&quot;B&quot; readonly&gt;
+&lt;input aria-label=&quot;C&quot; name=&quot;c&quot; value=&quot;C&quot; disabled&gt;</code></pre><div class="topic-editor" hidden data-edit="HTML redaktə edin" data-run="Nəticəni göstər" data-retry="Yenidən cəhd edin"><textarea aria-label="HTML redaktə edin" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTML redaktə edin</button><button type="button" data-reset-topic>Sıfırlayın</button></div></div>
+    <div class="topic-result"><h3>Brauzerə baxış</h3><iframe title="Redaktə edilə bilən, yalnız oxuna bilən və deaktivdir · Brauzerə baxış" src="/w3school/assets/demos/html/form-controls/attributes.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="submission">
+  <h2>Fəaliyyət, üsul və forma üstünlükləri</h2>
+  <p>Fəaliyyət təyinatı seçir. Göndər düyməsi yalnız bir təqdimat üçün forma metodunu və təyinat yerini dəyişdirə bilər.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML mənbəyi</h3><pre dir="ltr"><code>&lt;form action=&quot;/search&quot; method=&quot;get&quot;&gt;
+ &lt;input name=&quot;q&quot; value=&quot;moon&quot;&gt;
+ &lt;button&gt;GET&lt;/button&gt;
+ &lt;button formaction=&quot;/save&quot; formmethod=&quot;post&quot;&gt;POST&lt;/button&gt;
+&lt;/form&gt;</code></pre></div>
+    <div class="topic-result"><h3>Diaqram</h3><iframe title="Fəaliyyət, üsul və forma üstünlükləri · Diaqram" src="/w3school/assets/demos/html/form-controls/submission.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="button">
+  <h2>Düymə növləri</h2>
+  <p>Sahəyə yazın, sonra sıfırlayın. Növ düyməsinin daxili göndərmə əməliyyatı yoxdur.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML mənbəyi</h3><pre dir="ltr"><code>&lt;form&gt;&lt;input aria-label=&quot;Name&quot; value=&quot;Io&quot;&gt;
+&lt;button type=&quot;reset&quot;&gt;Reset&lt;/button&gt;
+&lt;button type=&quot;button&quot;&gt;Button&lt;/button&gt;&lt;/form&gt;</code></pre><div class="topic-editor" hidden data-edit="HTML redaktə edin" data-run="Nəticəni göstər" data-retry="Yenidən cəhd edin"><textarea aria-label="HTML redaktə edin" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTML redaktə edin</button><button type="button" data-reset-topic>Sıfırlayın</button></div></div>
+    <div class="topic-result"><h3>Brauzerə baxış</h3><iframe title="Düymə növləri · Brauzerə baxış" src="/w3school/assets/demos/html/form-controls/button.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<nav class="paging"><a href="/w3school/az/html/page-layout/"><small>Əvvəlki dərs</small>Layout və cavab verən dizayn</a><a href="/w3school/az/html/input-reference/"><small>Növbəti dərs</small>Daxiletmə növləri və təqdimetmə təfərrüatları</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

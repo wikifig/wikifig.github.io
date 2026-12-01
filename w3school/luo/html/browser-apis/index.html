@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="luo" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>API mag brausa e pichni · HTML e pichni · WikiFig</title>
+<meta name="description" content="Gwel batonno. Jalno ma rito gik moko loko node achiel ma wuok; ng’at mamoko ma ni e oboke odong’ e kabedone.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/luo/html/browser-apis/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/atlas.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/luo/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/luo/html/">HTML</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/luo/html/browser-apis/">API mag brausa e pichni</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="Autlain mar kos"><i class="sidebar-icon" aria-hidden="true"></i><span>Autlain mar kos</span></summary><nav aria-label="Autlain mar kos"><a class="lesson-link" href="/w3school/luo/html/"><span>Neno matut mar kos</span></a><section><h3>Chenro kod ndiko</h3><a class="lesson-link" href="/w3school/luo/html/first-page/"><span class="ordinal">01</span><span>To ng’ato chakore kanye?</span></a><a class="lesson-link" href="/w3school/luo/html/dom-tree/"><span class="ordinal">02</span><span>Ere kaka tags bedo kaka yien?</span></a><a class="lesson-link" href="/w3school/luo/html/text/"><span class="ordinal">03</span><span>Mi weche rang’iny mar rang’iny</span></a><a class="lesson-link" href="/w3school/luo/html/lists/"><span class="ordinal">04</span><span>En karang’o ma ng’ado bura en gima duong’?</span></a></section><section><h3>Tudruok kod weche</h3><a class="lesson-link" href="/w3school/luo/html/links/"><span class="ordinal">05</span><span>Ere kaka link yudo gima ochung’ne?</span></a><a class="lesson-link" href="/w3school/luo/html/images/"><span class="ordinal">06</span><span>Ang’o matimore ka ng’ato otho?</span></a><a class="lesson-link" href="/w3school/luo/html/tables/"><span class="ordinal">07</span><span>Som tebol kaluwore gi roo kod kolam</span></a><a class="lesson-link" href="/w3school/luo/html/styles/"><span class="ordinal">08</span><span>En gik mage ma nigi sitael machal?</span></a></section><section><h3>Chenro kod tudruok</h3><a class="lesson-link" href="/w3school/luo/html/landmarks/"><span class="ordinal">09</span><span>Mi pejno map</span></a><a class="lesson-link" href="/w3school/luo/html/forms/"><span class="ordinal">10</span><span>Tudi lebel gi puoth</span></a><a class="lesson-link" href="/w3school/luo/html/details/"><span class="ordinal">11</span><span>Nyis gik ma oneno ma opondo</span></a><a class="lesson-link" href="/w3school/luo/html/field-guide/"><span class="ordinal">12</span><span>Ger buk mari mar lendo</span></a></section><section><h3>Sura ma nigi piche</h3><a class="lesson-link" href="/w3school/luo/html/markup/"><span class="ordinal">13</span><span>Fail, gik moko kod kido</span></a><a class="lesson-link" href="/w3school/luo/html/reading/"><span class="ordinal">14</span><span>Ndiko, weche ma iwacho kod kido</span></a><a class="lesson-link" href="/w3school/luo/html/type-and-color/"><span class="ordinal">15</span><span>Kido mar somo kod riw rangi</span></a><a class="lesson-link" href="/w3school/luo/html/paint/"><span class="ordinal">16</span><span>Rangi kod CSS</span></a><a class="lesson-link" href="/w3school/luo/html/paths/"><span class="ordinal">17</span><span>Link, yore kod oboke moketi</span></a><a class="lesson-link" href="/w3school/luo/html/image-tools/"><span class="ordinal">18</span><span>Pichni kod kuonde ma dwoko</span></a><a class="lesson-link" href="/w3school/luo/html/table-lab/"><span class="ordinal">19</span><span>Kido mar ringruok mar mesa</span></a><a class="lesson-link" href="/w3school/luo/html/page-layout/"><span class="ordinal">20</span><span>Chenro kod loso ma dwoko</span></a><a class="lesson-link" href="/w3school/luo/html/form-controls/"><span class="ordinal">21</span><span>Yiero yo ma itiyogo mar rito fom</span></a><a class="lesson-link" href="/w3school/luo/html/input-reference/"><span class="ordinal">22</span><span>Kido mag keto kod weche matut mag oro</span></a><a class="lesson-link" href="/w3school/luo/html/dialogs/"><span class="ordinal">23</span><span>Baton, mbaka kod keto pach</span></a><a class="lesson-link" href="/w3school/luo/html/vector-media/"><span class="ordinal">24</span><span>Piche, vidio kod duol</span></a><a class="lesson-link" href="/w3school/luo/html/inclusive/"><span class="ordinal">25</span><span>Nyalo mar yudore kokalo kuom tudruok</span></a><a class="lesson-link" href="/w3school/luo/html/browser-apis/" aria-current="page"><span class="ordinal">26</span><span>API mag brausa e pichni</span></a><div class="topic-links" role="group" aria-label="Thuolo ma ni e sula ni"><a class="" href="#javascript">Markup, gima otimore, loso</a><a class="" href="#geolocation">Kama piny nitie kod yie</a><a class="" href="#drag">Dwog kendo iwe</a><a class="" href="#popover">Yawo kendo golo oko mbui</a><a class="" href="#storage">Kar keno mar alwora kod mar seson</a><a class="" href="#worker">Ogolo tich oko mar thread maduong&#x27;</a><a class="" href="#events">Gik matimore ooro gi sava</a></div><a class="lesson-link" href="/w3school/luo/html/publishing/"><span class="ordinal">27</span><span>Tich kod fwenyruok</span></a></section><section><h3>Projekt kod gik ma inyalo luwo</h3><a class="lesson-link" href="/w3school/luo/html/mini-projects/"><span class="ordinal">28</span><span>Projekt aboro mag neno gi wang&#x27;</span></a><a class="lesson-link" href="/w3school/luo/html/field-reference/"><span class="ordinal">29</span><span>Gima nenore gi HTML</span></a><a class="lesson-link" href="/w3school/luo/html/reference-map/"><span class="ordinal">30</span><span>Kochakre e penjo nyaka e ranyisi</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>API mag brausa e pichni</h1></header><section class="topic-card" id="javascript">
+  <h2>Markup, gima otimore, loso</h2>
+  <p>Gwel batonno. Jalno ma rito gik moko loko node achiel ma wuok; ng’at mamoko ma ni e oboke odong’ e kabedone.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Kama HTML wuok</h3><pre dir="ltr"><code>&lt;button id=&quot;add&quot;&gt;+1&lt;/button&gt; &lt;output id=&quot;n&quot;&gt;0&lt;/output&gt;
+&lt;script&gt;add.onclick = () =&gt; { n.value = Number(n.value) + 1 };&lt;/script&gt;</code></pre><div class="topic-editor" hidden data-edit="Loki HTML" data-run="Nyis duoko" data-retry="Tem kendo"><textarea aria-label="Loki HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Loki HTML</button><button type="button" data-reset-topic>Set kendo</button></div></div>
+    <div class="topic-result"><h3>Neno motelo mar brausa</h3><iframe title="Markup, gima otimore, loso · Neno motelo mar brausa" src="/w3school/assets/demos/html/browser-apis/javascript.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="geolocation">
+  <h2>Kama piny nitie kod yie</h2>
+  <p>The browser asks for permission before returning coordinates. These sample coordinates illustrate a success response.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>JavaScript</h3><pre dir="ltr"><code>navigator.geolocation.getCurrentPosition(
+  p =&gt; draw(p.coords.latitude, p.coords.longitude),
+  e =&gt; showError(e.code)
+);</code></pre></div>
+    <div class="topic-result"><h3>Goro</h3><iframe title="Kama piny nitie kod yie · Goro" src="/w3school/assets/demos/html/browser-apis/geolocation.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="drag">
+  <h2>Dwog kendo iwe</h2>
+  <p>Drag the star to the target or select it by clicking. The drop target cancels dragover so it can accept the drop.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Kama HTML wuok</h3><pre dir="ltr"><code>&lt;button draggable=&quot;true&quot; id=&quot;star&quot;&gt;★&lt;/button&gt;
+&lt;button id=&quot;zone&quot;&gt;▢&lt;/button&gt;
+&lt;script&gt;
+star.ondragstart = e =&gt; e.dataTransfer.setData(&quot;text/plain&quot;,&quot;★&quot;);
+zone.ondragover = e =&gt; e.preventDefault();
+zone.ondrop = e =&gt; { e.preventDefault(); zone.textContent=e.dataTransfer.getData(&quot;text/plain&quot;); };
+star.onclick = () =&gt; zone.focus(); zone.onclick = () =&gt; zone.textContent=&quot;★&quot;;
+&lt;/script&gt;</code></pre><div class="topic-editor" hidden data-edit="Loki HTML" data-run="Nyis duoko" data-retry="Tem kendo"><textarea aria-label="Loki HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Loki HTML</button><button type="button" data-reset-topic>Set kendo</button></div></div>
+    <div class="topic-result"><h3>Neno motelo mar brausa</h3><iframe title="Dwog kendo iwe · Neno motelo mar brausa" src="/w3school/assets/demos/html/browser-apis/drag.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="popover">
+  <h2>Yawo kendo golo oko mbui</h2>
+  <p>Open the note, then press Escape or click outside. A popover can be dismissed without a custom event handler.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Kama HTML wuok</h3><pre dir="ltr"><code>&lt;button popovertarget=&quot;note&quot;&gt;☾ ?&lt;/button&gt;
+&lt;div popover id=&quot;note&quot;&gt;☾　21:00 UTC&lt;/div&gt;</code></pre><div class="topic-editor" hidden data-edit="Loki HTML" data-run="Nyis duoko" data-retry="Tem kendo"><textarea aria-label="Loki HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Loki HTML</button><button type="button" data-reset-topic>Set kendo</button></div></div>
+    <div class="topic-result"><h3>Neno motelo mar brausa</h3><iframe title="Yawo kendo golo oko mbui · Neno motelo mar brausa" src="/w3school/assets/demos/html/browser-apis/popover.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="storage">
+  <h2>Kar keno mar alwora kod mar seson</h2>
+  <p>Giduto girito string ka gitiyo gi kido. Gik ma oting’o e alwora nyalo dak kuom tab; ng’iewo mar seson en mar seson mar tabno. The boxes show a saved key and its returned value.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>JavaScript</h3><pre dir="ltr"><code>localStorage.setItem(&quot;sky&quot;,&quot;Moon&quot;);
+localStorage.getItem(&quot;sky&quot;); // &quot;Moon&quot;
+sessionStorage.setItem(&quot;step&quot;,&quot;2&quot;);</code></pre></div>
+    <div class="topic-result"><h3>Goro</h3><iframe title="Kar keno mar alwora kod mar seson · Goro" src="/w3school/assets/demos/html/browser-apis/storage.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="worker">
+  <h2>Ogolo tich oko mar thread maduong&#x27;</h2>
+  <p>Send a number to a worker and receive the result as a message. Jalno matiyo ok nyal loso obokeno achiel kachiel.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>JavaScript</h3><pre dir="ltr"><code>// main.js
+const w = new Worker(&quot;double.js&quot;);
+w.onmessage = e =&gt; display(e.data);
+w.postMessage(21);
+// double.js
+onmessage = e =&gt; postMessage(e.data * 2);</code></pre></div>
+    <div class="topic-result"><h3>Goro</h3><iframe title="Ogolo tich oko mar thread maduong&#x27; · Goro" src="/w3school/assets/demos/html/browser-apis/worker.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="events">
+  <h2>Gik matimore ooro gi sava</h2>
+  <p>Tudruok achiel ma ok rum tero gik mathoth kowuok e sava nyaka e brausa. Gwel asere mondo idhi e ranyisi mar aora ma ni e alwora.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>JavaScript</h3><pre dir="ltr"><code>const stream = new EventSource(&quot;/sky-stream&quot;);
+stream.onmessage = e =&gt; display(e.data);
+// server: text/event-stream
+// data: 21:01 followed by a blank line</code></pre></div>
+    <div class="topic-result"><h3>Goro</h3><iframe title="Gik matimore ooro gi sava · Goro" src="/w3school/assets/demos/html/browser-apis/events.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<nav class="paging"><a href="/w3school/luo/html/inclusive/"><small>Somo mokalo</small>Nyalo mar yudore kokalo kuom tudruok</a><a href="/w3school/luo/html/publishing/"><small>Puonj maluwo</small>Tich kod fwenyruok</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

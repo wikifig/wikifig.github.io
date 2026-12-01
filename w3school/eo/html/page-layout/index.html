@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="eo" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>Aranĝo kaj respondema dezajno · HTML en bildoj · WikiFig</title>
+<meta name="description" content="Sekcioj komenciĝas sur novaj linioj defaŭlte. Spanoj dividas linion kun siaj najbaroj.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/eo/html/page-layout/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/atlas.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/eo/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/eo/html/">HTML</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/eo/html/page-layout/">Aranĝo kaj respondema dezajno</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="Kursa skizo"><i class="sidebar-icon" aria-hidden="true"></i><span>Kursa skizo</span></summary><nav aria-label="Kursa skizo"><a class="lesson-link" href="/w3school/eo/html/"><span>Kursa superrigardo</span></a><section><h3>Strukturo kaj teksto</h3><a class="lesson-link" href="/w3school/eo/html/first-page/"><span class="ordinal">01</span><span>Kie komenciĝas paĝo?</span></a><a class="lesson-link" href="/w3school/eo/html/dom-tree/"><span class="ordinal">02</span><span>Kiel etikedoj fariĝas arbo?</span></a><a class="lesson-link" href="/w3school/eo/html/text/"><span class="ordinal">03</span><span>Donu al vortoj hierarkion</span></a><a class="lesson-link" href="/w3school/eo/html/lists/"><span class="ordinal">04</span><span>Kiam gravas ordo?</span></a></section><section><h3>Ligiloj kaj datumoj</h3><a class="lesson-link" href="/w3school/eo/html/links/"><span class="ordinal">05</span><span>Kiel ligo trovas sian celon?</span></a><a class="lesson-link" href="/w3school/eo/html/images/"><span class="ordinal">06</span><span>Kio okazas se bildo mankas?</span></a><a class="lesson-link" href="/w3school/eo/html/tables/"><span class="ordinal">07</span><span>Legu tabelon laŭ vico kaj kolumno</span></a><a class="lesson-link" href="/w3school/eo/html/styles/"><span class="ordinal">08</span><span>Kiuj elementoj kunhavas stilon?</span></a></section><section><h3>Aranĝo kaj interago</h3><a class="lesson-link" href="/w3school/eo/html/landmarks/"><span class="ordinal">09</span><span>Donu al la paĝo mapon</span></a><a class="lesson-link" href="/w3school/eo/html/forms/"><span class="ordinal">10</span><span>Konektu etikedon al kampo</span></a><a class="lesson-link" href="/w3school/eo/html/details/"><span class="ordinal">11</span><span>Malkaŝu kaŝitan observon</span></a><a class="lesson-link" href="/w3school/eo/html/field-guide/"><span class="ordinal">12</span><span>Konstruu vian propran kampan gvidilon</span></a></section><section><h3>Ilustitaj ĉapitroj</h3><a class="lesson-link" href="/w3school/eo/html/markup/"><span class="ordinal">13</span><span>Dosieroj, elementoj kaj atributoj</span></a><a class="lesson-link" href="/w3school/eo/html/reading/"><span class="ordinal">14</span><span>Teksto, citaĵoj kaj signoj</span></a><a class="lesson-link" href="/w3school/eo/html/type-and-color/"><span class="ordinal">15</span><span>Legado de tipo kaj miksado de koloroj</span></a><a class="lesson-link" href="/w3school/eo/html/paint/"><span class="ordinal">16</span><span>Koloro kaj CSS</span></a><a class="lesson-link" href="/w3school/eo/html/paths/"><span class="ordinal">17</span><span>Ligiloj, vojoj kaj enigitaj paĝoj</span></a><a class="lesson-link" href="/w3school/eo/html/image-tools/"><span class="ordinal">18</span><span>Bildoj kaj respondemaj fontoj</span></a><a class="lesson-link" href="/w3school/eo/html/table-lab/"><span class="ordinal">19</span><span>Anatomio de tablo</span></a><a class="lesson-link" href="/w3school/eo/html/page-layout/" aria-current="page"><span class="ordinal">20</span><span>Aranĝo kaj respondema dezajno</span></a><div class="topic-links" role="group" aria-label="Temoj en ĉi tiu ĉapitro"><a class="" href="#block">Bloko kaj enlinio</a><a class="" href="#float">Flosante ĉirkaŭ bildo</a><a class="" href="#flex">Unu akso kun flekskesto</a><a class="" href="#grid">Du aksoj kun krado</a><a class="" href="#responsive">Unu aranĝo, du ekranaj grandecoj</a><a class="" href="#regions">Semantikaj paĝaj regionoj</a></div><a class="lesson-link" href="/w3school/eo/html/form-controls/"><span class="ordinal">21</span><span>Elektante formularan kontrolon</span></a><a class="lesson-link" href="/w3school/eo/html/input-reference/"><span class="ordinal">22</span><span>Enigaj tipoj kaj submetataj detaloj</span></a><a class="lesson-link" href="/w3school/eo/html/dialogs/"><span class="ordinal">23</span><span>Butonoj, dialogoj kaj fokuso</span></a><a class="lesson-link" href="/w3school/eo/html/vector-media/"><span class="ordinal">24</span><span>Grafikoj, video kaj sono</span></a><a class="lesson-link" href="/w3school/eo/html/inclusive/"><span class="ordinal">25</span><span>Alirebleco per interago</span></a><a class="lesson-link" href="/w3school/eo/html/browser-apis/"><span class="ordinal">26</span><span>Retumilo API-oj en bildoj</span></a><a class="lesson-link" href="/w3school/eo/html/publishing/"><span class="ordinal">27</span><span>Agado kaj malkovro</span></a></section><section><h3>Projektoj kaj referenco</h3><a class="lesson-link" href="/w3school/eo/html/mini-projects/"><span class="ordinal">28</span><span>Ok vidaj projektoj</span></a><a class="lesson-link" href="/w3school/eo/html/field-reference/"><span class="ordinal">29</span><span>Vida HTML-referenco</span></a><a class="lesson-link" href="/w3school/eo/html/reference-map/"><span class="ordinal">30</span><span>De demando al referenco</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>Aranĝo kaj respondema dezajno</h1></header><section class="topic-card" id="block">
+  <h2>Bloko kaj enlinio</h2>
+  <p>Sekcioj komenciĝas sur novaj linioj defaŭlte. Spanoj dividas linion kun siaj najbaroj.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML-fonto</h3><pre dir="ltr"><code>&lt;div style=&quot;background:#c5e4d3&quot;&gt;A&lt;/div&gt;
+&lt;div style=&quot;background:#f4deb3&quot;&gt;B&lt;/div&gt;
+&lt;span style=&quot;background:#c5e4d3&quot;&gt;A&lt;/span&gt; &lt;span style=&quot;background:#f4deb3&quot;&gt;B&lt;/span&gt;</code></pre><div class="topic-editor" hidden data-edit="Redaktu HTML" data-run="Montru rezulton" data-retry="Provu denove"><textarea aria-label="Redaktu HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Redaktu HTML</button><button type="button" data-reset-topic>Restarigi</button></div></div>
+    <div class="topic-result"><h3>Antaŭrigardo de retumilo</h3><iframe title="Bloko kaj enlinio · Antaŭrigardo de retumilo" src="/w3school/assets/demos/html/page-layout/block.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="float">
+  <h2>Flosante ĉirkaŭ bildo</h2>
+  <p>Flosilo movas la skatolon al rando; la sekvaj tekstlinioj ĉirkaŭvolvas ĝin.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML-fonto</h3><pre dir="ltr"><code>&lt;b style=&quot;float:left;font-size:2rem;margin-right:.5rem&quot;&gt;☾&lt;/b&gt;
+&lt;p&gt;Moonrise · 20:12 · East · 4° · Horizon · 21:04 · 12°&lt;/p&gt;</code></pre><div class="topic-editor" hidden data-edit="Redaktu HTML" data-run="Montru rezulton" data-retry="Provu denove"><textarea aria-label="Redaktu HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Redaktu HTML</button><button type="button" data-reset-topic>Restarigi</button></div></div>
+    <div class="topic-result"><h3>Antaŭrigardo de retumilo</h3><iframe title="Flosante ĉirkaŭ bildo · Antaŭrigardo de retumilo" src="/w3school/assets/demos/html/page-layout/float.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="flex">
+  <h2>Unu akso kun flekskesto</h2>
+  <p>Flex distribuas liberan spacon laŭ la vico. La centra objekto kreskas por plenigi la interspacon.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML-fonto</h3><pre dir="ltr"><code>&lt;div style=&quot;display:flex;gap:4px&quot;&gt;
+&lt;b&gt;A&lt;/b&gt;&lt;b style=&quot;flex:1;background:#b9dfcd&quot;&gt;B&lt;/b&gt;&lt;b&gt;C&lt;/b&gt;
+&lt;/div&gt;</code></pre><div class="topic-editor" hidden data-edit="Redaktu HTML" data-run="Montru rezulton" data-retry="Provu denove"><textarea aria-label="Redaktu HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Redaktu HTML</button><button type="button" data-reset-topic>Restarigi</button></div></div>
+    <div class="topic-result"><h3>Antaŭrigardo de retumilo</h3><iframe title="Unu akso kun flekskesto · Antaŭrigardo de retumilo" src="/w3school/assets/demos/html/page-layout/flex.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="grid">
+  <h2>Du aksoj kun krado</h2>
+  <p>Krado ripetas la samajn kolonajn spurojn sur ĉiu vico. La dua kolumno ricevas duoble la parton de disponebla spaco.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML-fonto</h3><pre dir="ltr"><code>&lt;div style=&quot;display:grid;grid-template-columns:1fr 2fr;gap:3px;background:#cadbd2&quot;&gt;
+&lt;b&gt;A&lt;/b&gt;&lt;b&gt;B&lt;/b&gt;&lt;b&gt;C&lt;/b&gt;&lt;b&gt;D&lt;/b&gt;&lt;/div&gt;</code></pre><div class="topic-editor" hidden data-edit="Redaktu HTML" data-run="Montru rezulton" data-retry="Provu denove"><textarea aria-label="Redaktu HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Redaktu HTML</button><button type="button" data-reset-topic>Restarigi</button></div></div>
+    <div class="topic-result"><h3>Antaŭrigardo de retumilo</h3><iframe title="Du aksoj kun krado · Antaŭrigardo de retumilo" src="/w3school/assets/demos/html/page-layout/grid.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="responsive">
+  <h2>Unu aranĝo, du ekranaj grandecoj</h2>
+  <p>Amaskomunikila demando ŝanĝas la kolumnkalkulon kiam estas sufiĉe da loko. Komparu la mallarĝajn kaj larĝajn konturojn.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML-fonto</h3><pre dir="ltr"><code>&lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot;&gt;
+&lt;style&gt;.sky{display:grid}@media(min-width:600px){.sky{grid-template-columns:1fr 1fr}}&lt;/style&gt;</code></pre></div>
+    <div class="topic-result"><h3>Diagramo</h3><iframe title="Unu aranĝo, du ekranaj grandecoj · Diagramo" src="/w3school/assets/demos/html/page-layout/responsive.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="regions">
+  <h2>Semantikaj paĝaj regionoj</h2>
+  <p>Kapo enkondukas la paĝon, nav tenas navigadon, ĉefa enhavas la ĉefan enhavon, kaj piedlinio fermas la paĝon.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML-fonto</h3><pre dir="ltr"><code>&lt;header&gt;Atlas&lt;/header&gt;&lt;nav&gt;Moon · Mars&lt;/nav&gt;
+&lt;main&gt;&lt;article&gt;☾ Moon&lt;/article&gt;&lt;/main&gt;&lt;footer&gt;© Atlas&lt;/footer&gt;</code></pre><div class="topic-editor" hidden data-edit="Redaktu HTML" data-run="Montru rezulton" data-retry="Provu denove"><textarea aria-label="Redaktu HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Redaktu HTML</button><button type="button" data-reset-topic>Restarigi</button></div></div>
+    <div class="topic-result"><h3>Antaŭrigardo de retumilo</h3><iframe title="Semantikaj paĝaj regionoj · Antaŭrigardo de retumilo" src="/w3school/assets/demos/html/page-layout/regions.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<nav class="paging"><a href="/w3school/eo/html/table-lab/"><small>Antaŭa leciono</small>Anatomio de tablo</a><a href="/w3school/eo/html/form-controls/"><small>Sekva leciono</small>Elektante formularan kontrolon</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

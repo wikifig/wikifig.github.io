@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="tr" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>Form kontrolü seçme · Resimlerdeki HTML · WikiFig</title>
+<meta name="description" content="Aynı ada sahip radyo düğmeleri bir seçeneği paylaşır. Onay kutularının her ikisi de seçilebilir.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/tr/html/form-controls/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/atlas.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/tr/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/tr/html/">HTML</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/tr/html/form-controls/">Form kontrolü seçme</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="Kurs taslağı"><i class="sidebar-icon" aria-hidden="true"></i><span>Kurs taslağı</span></summary><nav aria-label="Kurs taslağı"><a class="lesson-link" href="/w3school/tr/html/"><span>Kursa genel bakış</span></a><section><h3>Yapı ve metin</h3><a class="lesson-link" href="/w3school/tr/html/first-page/"><span class="ordinal">01</span><span>Bir sayfa nerede başlar?</span></a><a class="lesson-link" href="/w3school/tr/html/dom-tree/"><span class="ordinal">02</span><span>Etiketler nasıl ağaca dönüşür?</span></a><a class="lesson-link" href="/w3school/tr/html/text/"><span class="ordinal">03</span><span>Kelimelere bir hiyerarşi verin</span></a><a class="lesson-link" href="/w3school/tr/html/lists/"><span class="ordinal">04</span><span>Sipariş ne zaman önemlidir?</span></a></section><section><h3>Bağlantılar ve veriler</h3><a class="lesson-link" href="/w3school/tr/html/links/"><span class="ordinal">05</span><span>Bir bağlantı hedefini nasıl bulur?</span></a><a class="lesson-link" href="/w3school/tr/html/images/"><span class="ordinal">06</span><span>Bir resim eksikse ne olur?</span></a><a class="lesson-link" href="/w3school/tr/html/tables/"><span class="ordinal">07</span><span>Bir tabloyu satır ve sütuna göre okuma</span></a><a class="lesson-link" href="/w3school/tr/html/styles/"><span class="ordinal">08</span><span>Hangi öğeler bir stili paylaşıyor?</span></a></section><section><h3>Düzen ve etkileşim</h3><a class="lesson-link" href="/w3school/tr/html/landmarks/"><span class="ordinal">09</span><span>Sayfaya bir harita verin</span></a><a class="lesson-link" href="/w3school/tr/html/forms/"><span class="ordinal">10</span><span>Bir alana etiket bağlama</span></a><a class="lesson-link" href="/w3school/tr/html/details/"><span class="ordinal">11</span><span>Gizli bir gözlemi açığa çıkarın</span></a><a class="lesson-link" href="/w3school/tr/html/field-guide/"><span class="ordinal">12</span><span>Kendi saha rehberinizi oluşturun</span></a></section><section><h3>Resimli bölümler</h3><a class="lesson-link" href="/w3school/tr/html/markup/"><span class="ordinal">13</span><span>Dosyalar, öğeler ve nitelikler</span></a><a class="lesson-link" href="/w3school/tr/html/reading/"><span class="ordinal">14</span><span>Metin, alıntılar ve karakterler</span></a><a class="lesson-link" href="/w3school/tr/html/type-and-color/"><span class="ordinal">15</span><span>Yazı tipini okuma ve renkleri karıştırma</span></a><a class="lesson-link" href="/w3school/tr/html/paint/"><span class="ordinal">16</span><span>Renk ve CSS</span></a><a class="lesson-link" href="/w3school/tr/html/paths/"><span class="ordinal">17</span><span>Bağlantılar, yollar ve gömülü sayfalar</span></a><a class="lesson-link" href="/w3school/tr/html/image-tools/"><span class="ordinal">18</span><span>Resimler ve duyarlı kaynaklar</span></a><a class="lesson-link" href="/w3school/tr/html/table-lab/"><span class="ordinal">19</span><span>Bir tablonun anatomisi</span></a><a class="lesson-link" href="/w3school/tr/html/page-layout/"><span class="ordinal">20</span><span>Düzen ve duyarlı tasarım</span></a><a class="lesson-link" href="/w3school/tr/html/form-controls/" aria-current="page"><span class="ordinal">21</span><span>Form kontrolü seçme</span></a><div class="topic-links" role="group" aria-label="Bu bölümdeki konular"><a class="" href="#choices">Radyo düğmeleri ve onay kutuları</a><a class="" href="#types">Giriş türleri</a><a class="" href="#fields">Seç, veri listesi ve metin alanı</a><a class="" href="#fieldset">İlgili alanları gruplandırma</a><a class="" href="#validation">Gerekli, aralık ve uzunluk</a><a class="" href="#attributes">Düzenlenebilir, salt okunur ve devre dışı</a><a class="" href="#submission">Eylem, yöntem ve form geçersiz kılmaları</a><a class="" href="#button">Düğme türleri</a></div><a class="lesson-link" href="/w3school/tr/html/input-reference/"><span class="ordinal">22</span><span>Giriş türleri ve gönderim ayrıntıları</span></a><a class="lesson-link" href="/w3school/tr/html/dialogs/"><span class="ordinal">23</span><span>Düğmeler, diyaloglar ve odak</span></a><a class="lesson-link" href="/w3school/tr/html/vector-media/"><span class="ordinal">24</span><span>Grafik, video ve ses</span></a><a class="lesson-link" href="/w3school/tr/html/inclusive/"><span class="ordinal">25</span><span>Etkileşim yoluyla erişilebilirlik</span></a><a class="lesson-link" href="/w3school/tr/html/browser-apis/"><span class="ordinal">26</span><span>Resimlerdeki tarayıcı API&#x27;leri</span></a><a class="lesson-link" href="/w3school/tr/html/publishing/"><span class="ordinal">27</span><span>Performans ve keşif</span></a></section><section><h3>Projeler ve referans</h3><a class="lesson-link" href="/w3school/tr/html/mini-projects/"><span class="ordinal">28</span><span>Sekiz görsel proje</span></a><a class="lesson-link" href="/w3school/tr/html/field-reference/"><span class="ordinal">29</span><span>Görsel HTML referansı</span></a><a class="lesson-link" href="/w3school/tr/html/reference-map/"><span class="ordinal">30</span><span>Sorudan referansa</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>Form kontrolü seçme</h1></header><section class="topic-card" id="choices">
+  <h2>Radyo düğmeleri ve onay kutuları</h2>
+  <p>Aynı ada sahip radyo düğmeleri bir seçeneği paylaşır. Onay kutularının her ikisi de seçilebilir.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML kaynağı</h3><pre dir="ltr"><code>&lt;label&gt;&lt;input type=&quot;radio&quot; name=&quot;sky&quot; checked&gt; N&lt;/label&gt;
+&lt;label&gt;&lt;input type=&quot;radio&quot; name=&quot;sky&quot;&gt; S&lt;/label&gt;&lt;hr&gt;
+&lt;label&gt;&lt;input type=&quot;checkbox&quot;&gt; A&lt;/label&gt;
+&lt;label&gt;&lt;input type=&quot;checkbox&quot;&gt; B&lt;/label&gt;</code></pre><div class="topic-editor" hidden data-edit="HTML&#x27;yi düzenle" data-run="Sonucu göster" data-retry="Tekrar dene"><textarea aria-label="HTML&#x27;yi düzenle" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTML&#x27;yi düzenle</button><button type="button" data-reset-topic>Sıfırla</button></div></div>
+    <div class="topic-result"><h3>Tarayıcı önizlemesi</h3><iframe title="Radyo düğmeleri ve onay kutuları · Tarayıcı önizlemesi" src="/w3school/assets/demos/html/form-controls/choices.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="types">
+  <h2>Giriş türleri</h2>
+  <p>Tarih, sayı, aralık ve rengin her biri tarayıcıya farklı bir kontrol sağlar. Her değeri değiştirmeyi deneyin.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML kaynağı</h3><pre dir="ltr"><code>&lt;input type=&quot;date&quot; aria-label=&quot;Date&quot;&gt;
+&lt;input type=&quot;number&quot; min=&quot;0&quot; value=&quot;3&quot; aria-label=&quot;Count&quot;&gt;
+&lt;input type=&quot;range&quot; aria-label=&quot;Angle&quot;&gt;
+&lt;input type=&quot;color&quot; value=&quot;#19786b&quot; aria-label=&quot;Color&quot;&gt;</code></pre><div class="topic-editor" hidden data-edit="HTML&#x27;yi düzenle" data-run="Sonucu göster" data-retry="Tekrar dene"><textarea aria-label="HTML&#x27;yi düzenle" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTML&#x27;yi düzenle</button><button type="button" data-reset-topic>Sıfırla</button></div></div>
+    <div class="topic-result"><h3>Tarayıcı önizlemesi</h3><iframe title="Giriş türleri · Tarayıcı önizlemesi" src="/w3school/assets/demos/html/form-controls/types.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="fields">
+  <h2>Seç, veri listesi ve metin alanı</h2>
+  <p>Bir seçim seçimi kısıtlar. Verici değerler önerir ancak diğer metinleri kabul eder. Bir textarea satır sonlarını korur.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML kaynağı</h3><pre dir="ltr"><code>&lt;select aria-label=&quot;Sky&quot;&gt;&lt;option&gt;Moon&lt;/option&gt;&lt;option&gt;Mars&lt;/option&gt;&lt;/select&gt;
+&lt;input aria-label=&quot;Sky search&quot; list=&quot;sky&quot;&gt;&lt;datalist id=&quot;sky&quot;&gt;&lt;option value=&quot;Moon&quot;&gt;&lt;/datalist&gt;
+&lt;textarea aria-label=&quot;Notes&quot;&gt;21:00
+Moonrise&lt;/textarea&gt;</code></pre><div class="topic-editor" hidden data-edit="HTML&#x27;yi düzenle" data-run="Sonucu göster" data-retry="Tekrar dene"><textarea aria-label="HTML&#x27;yi düzenle" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTML&#x27;yi düzenle</button><button type="button" data-reset-topic>Sıfırla</button></div></div>
+    <div class="topic-result"><h3>Tarayıcı önizlemesi</h3><iframe title="Seç, veri listesi ve metin alanı · Tarayıcı önizlemesi" src="/w3school/assets/demos/html/form-controls/fields.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="fieldset">
+  <h2>İlgili alanları gruplandırma</h2>
+  <p>Bir alan kümesi ilgili kontrolleri içerir. Efsanesi grubu bir bütün olarak adlandırıyor.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML kaynağı</h3><pre dir="ltr"><code>&lt;fieldset&gt;&lt;legend&gt;UTC&lt;/legend&gt;
+&lt;label&gt;Start &lt;input type=&quot;time&quot;&gt;&lt;/label&gt;
+&lt;label&gt;End &lt;input type=&quot;time&quot;&gt;&lt;/label&gt;&lt;/fieldset&gt;</code></pre><div class="topic-editor" hidden data-edit="HTML&#x27;yi düzenle" data-run="Sonucu göster" data-retry="Tekrar dene"><textarea aria-label="HTML&#x27;yi düzenle" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTML&#x27;yi düzenle</button><button type="button" data-reset-topic>Sıfırla</button></div></div>
+    <div class="topic-result"><h3>Tarayıcı önizlemesi</h3><iframe title="İlgili alanları gruplandırma · Tarayıcı önizlemesi" src="/w3school/assets/demos/html/form-controls/fieldset.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="validation">
+  <h2>Gerekli, aralık ve uzunluk</h2>
+  <p>Boş bir değer ve ardından sınırların dışında bir değer gönderin. Tarayıcı doğrulaması her ikisini de durdurur.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML kaynağı</h3><pre dir="ltr"><code>&lt;form&gt;&lt;label&gt;1–9 &lt;input type=&quot;number&quot; required min=&quot;1&quot; max=&quot;9&quot;&gt;&lt;/label&gt;
+&lt;button&gt;✓&lt;/button&gt;&lt;/form&gt;</code></pre><div class="topic-editor" hidden data-edit="HTML&#x27;yi düzenle" data-run="Sonucu göster" data-retry="Tekrar dene"><textarea aria-label="HTML&#x27;yi düzenle" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTML&#x27;yi düzenle</button><button type="button" data-reset-topic>Sıfırla</button></div></div>
+    <div class="topic-result"><h3>Tarayıcı önizlemesi</h3><iframe title="Gerekli, aralık ve uzunluk · Tarayıcı önizlemesi" src="/w3school/assets/demos/html/form-controls/validation.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="attributes">
+  <h2>Düzenlenebilir, salt okunur ve devre dışı</h2>
+  <p>Yalnızca ilk alan düzenlenebilir. Salt okunur bir alan gönderilir; devre dışı bırakılan bir alan atlanır.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML kaynağı</h3><pre dir="ltr"><code>&lt;input aria-label=&quot;A&quot; name=&quot;a&quot; value=&quot;A&quot;&gt;
+&lt;input aria-label=&quot;B&quot; name=&quot;b&quot; value=&quot;B&quot; readonly&gt;
+&lt;input aria-label=&quot;C&quot; name=&quot;c&quot; value=&quot;C&quot; disabled&gt;</code></pre><div class="topic-editor" hidden data-edit="HTML&#x27;yi düzenle" data-run="Sonucu göster" data-retry="Tekrar dene"><textarea aria-label="HTML&#x27;yi düzenle" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTML&#x27;yi düzenle</button><button type="button" data-reset-topic>Sıfırla</button></div></div>
+    <div class="topic-result"><h3>Tarayıcı önizlemesi</h3><iframe title="Düzenlenebilir, salt okunur ve devre dışı · Tarayıcı önizlemesi" src="/w3school/assets/demos/html/form-controls/attributes.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="submission">
+  <h2>Eylem, yöntem ve form geçersiz kılmaları</h2>
+  <p>Eylem hedefi seçer. Gönder düğmesi yalnızca bir gönderim için form yöntemini ve hedefi geçersiz kılabilir.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML kaynağı</h3><pre dir="ltr"><code>&lt;form action=&quot;/search&quot; method=&quot;get&quot;&gt;
+ &lt;input name=&quot;q&quot; value=&quot;moon&quot;&gt;
+ &lt;button&gt;GET&lt;/button&gt;
+ &lt;button formaction=&quot;/save&quot; formmethod=&quot;post&quot;&gt;POST&lt;/button&gt;
+&lt;/form&gt;</code></pre></div>
+    <div class="topic-result"><h3>Diyagram</h3><iframe title="Eylem, yöntem ve form geçersiz kılmaları · Diyagram" src="/w3school/assets/demos/html/form-controls/submission.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="button">
+  <h2>Düğme türleri</h2>
+  <p>Alana yazın ve ardından sıfırlayın. Düğme türündeki bir düğmenin yerleşik gönderme eylemi yoktur.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML kaynağı</h3><pre dir="ltr"><code>&lt;form&gt;&lt;input aria-label=&quot;Name&quot; value=&quot;Io&quot;&gt;
+&lt;button type=&quot;reset&quot;&gt;Reset&lt;/button&gt;
+&lt;button type=&quot;button&quot;&gt;Button&lt;/button&gt;&lt;/form&gt;</code></pre><div class="topic-editor" hidden data-edit="HTML&#x27;yi düzenle" data-run="Sonucu göster" data-retry="Tekrar dene"><textarea aria-label="HTML&#x27;yi düzenle" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTML&#x27;yi düzenle</button><button type="button" data-reset-topic>Sıfırla</button></div></div>
+    <div class="topic-result"><h3>Tarayıcı önizlemesi</h3><iframe title="Düğme türleri · Tarayıcı önizlemesi" src="/w3school/assets/demos/html/form-controls/button.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<nav class="paging"><a href="/w3school/tr/html/page-layout/"><small>Önceki ders</small>Düzen ve duyarlı tasarım</a><a href="/w3school/tr/html/input-reference/"><small>Sonraki ders</small>Giriş türleri ve gönderim ayrıntıları</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="es" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>Botones, cuadros de diálogo y foco. · HTML en imágenes · WikiFig</title>
+<meta name="description" content="Abra el diálogo. Si bien es modal, el foco permanece en el interior; el botón cerrar o Escape lo regresa a la página.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/es/html/dialogs/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/atlas.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/es/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/es/html/">HTML</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/es/html/dialogs/">Botones, cuadros de diálogo y foco.</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="Esquema del curso"><i class="sidebar-icon" aria-hidden="true"></i><span>Esquema del curso</span></summary><nav aria-label="Esquema del curso"><a class="lesson-link" href="/w3school/es/html/"><span>Resumen del curso</span></a><section><h3>Estructura y texto</h3><a class="lesson-link" href="/w3school/es/html/first-page/"><span class="ordinal">01</span><span>¿Dónde comienza una página?</span></a><a class="lesson-link" href="/w3school/es/html/dom-tree/"><span class="ordinal">02</span><span>¿Cómo se convierten las etiquetas en un árbol?</span></a><a class="lesson-link" href="/w3school/es/html/text/"><span class="ordinal">03</span><span>Darle a las palabras una jerarquía</span></a><a class="lesson-link" href="/w3school/es/html/lists/"><span class="ordinal">04</span><span>¿Cuándo importa el orden?</span></a></section><section><h3>Enlaces y datos</h3><a class="lesson-link" href="/w3school/es/html/links/"><span class="ordinal">05</span><span>¿Cómo encuentra un enlace su destino?</span></a><a class="lesson-link" href="/w3school/es/html/images/"><span class="ordinal">06</span><span>¿Qué pasa si falta una imagen?</span></a><a class="lesson-link" href="/w3school/es/html/tables/"><span class="ordinal">07</span><span>Leer una tabla por fila y columna</span></a><a class="lesson-link" href="/w3school/es/html/styles/"><span class="ordinal">08</span><span>¿Qué elementos comparten un estilo?</span></a></section><section><h3>Diseño e interacción</h3><a class="lesson-link" href="/w3school/es/html/landmarks/"><span class="ordinal">09</span><span>Dale a la página un mapa.</span></a><a class="lesson-link" href="/w3school/es/html/forms/"><span class="ordinal">10</span><span>Conectar una etiqueta a un campo</span></a><a class="lesson-link" href="/w3school/es/html/details/"><span class="ordinal">11</span><span>Revelar una observación oculta</span></a><a class="lesson-link" href="/w3school/es/html/field-guide/"><span class="ordinal">12</span><span>Crea tu propia guía de campo</span></a></section><section><h3>Capítulos ilustrados</h3><a class="lesson-link" href="/w3school/es/html/markup/"><span class="ordinal">13</span><span>Archivos, elementos y atributos.</span></a><a class="lesson-link" href="/w3school/es/html/reading/"><span class="ordinal">14</span><span>Texto, citas y personajes.</span></a><a class="lesson-link" href="/w3school/es/html/type-and-color/"><span class="ordinal">15</span><span>Leer tipo y mezclar colores.</span></a><a class="lesson-link" href="/w3school/es/html/paint/"><span class="ordinal">16</span><span>Color y CSS</span></a><a class="lesson-link" href="/w3school/es/html/paths/"><span class="ordinal">17</span><span>Enlaces, rutas y páginas incrustadas</span></a><a class="lesson-link" href="/w3school/es/html/image-tools/"><span class="ordinal">18</span><span>Imágenes y fuentes responsivas</span></a><a class="lesson-link" href="/w3school/es/html/table-lab/"><span class="ordinal">19</span><span>Anatomía de una mesa.</span></a><a class="lesson-link" href="/w3school/es/html/page-layout/"><span class="ordinal">20</span><span>Maquetación y diseño responsivo.</span></a><a class="lesson-link" href="/w3school/es/html/form-controls/"><span class="ordinal">21</span><span>Elegir un control de formulario</span></a><a class="lesson-link" href="/w3school/es/html/input-reference/"><span class="ordinal">22</span><span>Tipos de entrada y detalles de envío</span></a><a class="lesson-link" href="/w3school/es/html/dialogs/" aria-current="page"><span class="ordinal">23</span><span>Botones, cuadros de diálogo y foco.</span></a><div class="topic-links" role="group" aria-label="Temas de este capítulo"><a class="" href="#dialog">Diálogos modales</a><a class="" href="#progress">Progreso y medición</a><a class="" href="#output">De entrada a salida</a></div><a class="lesson-link" href="/w3school/es/html/vector-media/"><span class="ordinal">24</span><span>Gráficos, vídeo y sonido.</span></a><a class="lesson-link" href="/w3school/es/html/inclusive/"><span class="ordinal">25</span><span>Accesibilidad por interacción</span></a><a class="lesson-link" href="/w3school/es/html/browser-apis/"><span class="ordinal">26</span><span>API del navegador en imágenes</span></a><a class="lesson-link" href="/w3school/es/html/publishing/"><span class="ordinal">27</span><span>Rendimiento y descubrimiento</span></a></section><section><h3>Proyectos y referencia</h3><a class="lesson-link" href="/w3school/es/html/mini-projects/"><span class="ordinal">28</span><span>Ocho proyectos visuales</span></a><a class="lesson-link" href="/w3school/es/html/field-reference/"><span class="ordinal">29</span><span>Referencia HTML visual</span></a><a class="lesson-link" href="/w3school/es/html/reference-map/"><span class="ordinal">30</span><span>De la pregunta a la referencia</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>Botones, cuadros de diálogo y foco.</h1></header><section class="topic-card" id="dialog">
+  <h2>Diálogos modales</h2>
+  <p>Abra el diálogo. Si bien es modal, el foco permanece en el interior; el botón cerrar o Escape lo regresa a la página.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>fuente HTML</h3><pre dir="ltr"><code>&lt;button id=&quot;show&quot;&gt;☾ …&lt;/button&gt;
+&lt;dialog id=&quot;info&quot;&gt;&lt;p&gt;Moon · 21:00&lt;/p&gt;&lt;form method=&quot;dialog&quot;&gt;&lt;button&gt;×&lt;/button&gt;&lt;/form&gt;&lt;/dialog&gt;
+&lt;script&gt;show.onclick = () =&gt; info.showModal();&lt;/script&gt;</code></pre><div class="topic-editor" hidden data-edit="Editar HTML" data-run="Mostrar resultado" data-retry="Inténtalo de nuevo"><textarea aria-label="Editar HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Editar HTML</button><button type="button" data-reset-topic>Reiniciar</button></div></div>
+    <div class="topic-result"><h3>Vista previa del navegador</h3><iframe title="Diálogos modales · Vista previa del navegador" src="/w3school/assets/demos/html/dialogs/dialog.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="progress">
+  <h2>Progreso y medición</h2>
+  <p>El progreso rastrea la finalización. El medidor mide un valor dentro de un rango conocido, como la visibilidad.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>fuente HTML</h3><pre dir="ltr"><code>&lt;label&gt;3/5 &lt;progress max=&quot;5&quot; value=&quot;3&quot;&gt;&lt;/progress&gt;&lt;/label&gt;&lt;br&gt;
+&lt;label&gt;7/10 &lt;meter min=&quot;0&quot; max=&quot;10&quot; value=&quot;7&quot;&gt;&lt;/meter&gt;&lt;/label&gt;</code></pre><div class="topic-editor" hidden data-edit="Editar HTML" data-run="Mostrar resultado" data-retry="Inténtalo de nuevo"><textarea aria-label="Editar HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Editar HTML</button><button type="button" data-reset-topic>Reiniciar</button></div></div>
+    <div class="topic-result"><h3>Vista previa del navegador</h3><iframe title="Progreso y medición · Vista previa del navegador" src="/w3school/assets/demos/html/dialogs/progress.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="output">
+  <h2>De entrada a salida</h2>
+  <p>Mueva el control deslizante. Cada evento de entrada copia el nuevo valor en la salida.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>fuente HTML</h3><pre dir="ltr"><code>&lt;input id=&quot;angle&quot; aria-label=&quot;Angle&quot; type=&quot;range&quot; min=&quot;0&quot; max=&quot;90&quot; value=&quot;30&quot;&gt;
+&lt;output id=&quot;deg&quot; for=&quot;angle&quot;&gt;30°&lt;/output&gt;
+&lt;script&gt;angle.oninput = () =&gt; deg.value = angle.value + &quot;°&quot;;&lt;/script&gt;</code></pre><div class="topic-editor" hidden data-edit="Editar HTML" data-run="Mostrar resultado" data-retry="Inténtalo de nuevo"><textarea aria-label="Editar HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Editar HTML</button><button type="button" data-reset-topic>Reiniciar</button></div></div>
+    <div class="topic-result"><h3>Vista previa del navegador</h3><iframe title="De entrada a salida · Vista previa del navegador" src="/w3school/assets/demos/html/dialogs/output.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<nav class="paging"><a href="/w3school/es/html/input-reference/"><small>Lección anterior</small>Tipos de entrada y detalles de envío</a><a href="/w3school/es/html/vector-media/"><small>Próxima lección</small>Gráficos, vídeo y sonido.</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

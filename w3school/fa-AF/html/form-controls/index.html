@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="fa-AF" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>انتخاب یک کنترول فورم · HTML در تصاویر · WikiFig</title>
+<meta name="description" content="دکمه های رادیویی با نام مشابه یک انتخاب را شریک میسازند. چک باکس ها هر دو انتخاب شده میتوانند.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/fa-AF/html/form-controls/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/atlas.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/fa-AF/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/fa-AF/html/">HTML</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/fa-AF/html/form-controls/">انتخاب یک کنترول فورم</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="طرح کورس"><i class="sidebar-icon" aria-hidden="true"></i><span>طرح کورس</span></summary><nav aria-label="طرح کورس"><a class="lesson-link" href="/w3school/fa-AF/html/"><span>مرور کورس</span></a><section><h3>ساختار و متن</h3><a class="lesson-link" href="/w3school/fa-AF/html/first-page/"><span class="ordinal">01</span><span>یک صفحه از کجا شروع میشود؟</span></a><a class="lesson-link" href="/w3school/fa-AF/html/dom-tree/"><span class="ordinal">02</span><span>چگونه تگ ها به یک درخت تبدیل میشوند؟</span></a><a class="lesson-link" href="/w3school/fa-AF/html/text/"><span class="ordinal">03</span><span>به کلمات یک سلسله مراتب بدهید</span></a><a class="lesson-link" href="/w3school/fa-AF/html/lists/"><span class="ordinal">04</span><span>نظم چه وقت مهم است؟</span></a></section><section><h3>لینک ها و معلومات</h3><a class="lesson-link" href="/w3school/fa-AF/html/links/"><span class="ordinal">05</span><span>چگونه یک لینک هدف خود را پیدا میکند؟</span></a><a class="lesson-link" href="/w3school/fa-AF/html/images/"><span class="ordinal">06</span><span>اگر یک تصویر مفقود باشد چه اتفاقی می افتد؟</span></a><a class="lesson-link" href="/w3school/fa-AF/html/tables/"><span class="ordinal">07</span><span>یک جدول را به ردیف و ستون بخوانید</span></a><a class="lesson-link" href="/w3school/fa-AF/html/styles/"><span class="ordinal">08</span><span>کدام عناصر یک ستایل را شریک میسازند؟</span></a></section><section><h3>طرح و تعامل</h3><a class="lesson-link" href="/w3school/fa-AF/html/landmarks/"><span class="ordinal">09</span><span>به صفحه یک نقشه بدهید</span></a><a class="lesson-link" href="/w3school/fa-AF/html/forms/"><span class="ordinal">10</span><span>یک لیبل را به یک ساحه وصل کنید</span></a><a class="lesson-link" href="/w3school/fa-AF/html/details/"><span class="ordinal">11</span><span>یک مشاهده پنهان را آشکار کنید</span></a><a class="lesson-link" href="/w3school/fa-AF/html/field-guide/"><span class="ordinal">12</span><span>راهنمای ساحوی خود را بسازید</span></a></section><section><h3>فصول مصور</h3><a class="lesson-link" href="/w3school/fa-AF/html/markup/"><span class="ordinal">13</span><span>فایل ها، عناصر و ویژگی ها</span></a><a class="lesson-link" href="/w3school/fa-AF/html/reading/"><span class="ordinal">14</span><span>متن، نقل قول ها و شخصیت ها</span></a><a class="lesson-link" href="/w3school/fa-AF/html/type-and-color/"><span class="ordinal">15</span><span>نوع خواندن و مخلوط کردن رنگ ها</span></a><a class="lesson-link" href="/w3school/fa-AF/html/paint/"><span class="ordinal">16</span><span>رنگ و CSS</span></a><a class="lesson-link" href="/w3school/fa-AF/html/paths/"><span class="ordinal">17</span><span>لینک ها، مسیرها و صفحات جاسازی شده</span></a><a class="lesson-link" href="/w3school/fa-AF/html/image-tools/"><span class="ordinal">18</span><span>تصاویر و منابع پاسخگو</span></a><a class="lesson-link" href="/w3school/fa-AF/html/table-lab/"><span class="ordinal">19</span><span>اناتومی یک میز</span></a><a class="lesson-link" href="/w3school/fa-AF/html/page-layout/"><span class="ordinal">20</span><span>طرح و طراحی پاسخگو</span></a><a class="lesson-link" href="/w3school/fa-AF/html/form-controls/" aria-current="page"><span class="ordinal">21</span><span>انتخاب یک کنترول فورم</span></a><div class="topic-links" role="group" aria-label="موضوعات در این فصل"><a class="" href="#choices">دکمه های رادیویی و چک باکس ها</a><a class="" href="#types">انواع ورودی</a><a class="" href="#fields">انتخاب، لیست معلومات و ساحه متن</a><a class="" href="#fieldset">گروه بندی رشته های مرتبط</a><a class="" href="#validation">مورد نیاز، محدوده و طول</a><a class="" href="#attributes">قابل ویرایش، فقط خواندنی و غیرفعال</a><a class="" href="#submission">عمل، میتود و شکل لغو میکند</a><a class="" href="#button">انواع دکمه ها</a></div><a class="lesson-link" href="/w3school/fa-AF/html/input-reference/"><span class="ordinal">22</span><span>انواع ورودی و جزئیات ارسال</span></a><a class="lesson-link" href="/w3school/fa-AF/html/dialogs/"><span class="ordinal">23</span><span>دکمه ها، دیالوگ ها و تمرکز</span></a><a class="lesson-link" href="/w3school/fa-AF/html/vector-media/"><span class="ordinal">24</span><span>گرافیک، ویدیو و صدا</span></a><a class="lesson-link" href="/w3school/fa-AF/html/inclusive/"><span class="ordinal">25</span><span>دسترسی از طریق تعامل</span></a><a class="lesson-link" href="/w3school/fa-AF/html/browser-apis/"><span class="ordinal">26</span><span>API های مرورگر در تصاویر</span></a><a class="lesson-link" href="/w3school/fa-AF/html/publishing/"><span class="ordinal">27</span><span>عملکرد و کشف</span></a></section><section><h3>پروژه ها و مرجع</h3><a class="lesson-link" href="/w3school/fa-AF/html/mini-projects/"><span class="ordinal">28</span><span>هشت پروژه بصری</span></a><a class="lesson-link" href="/w3school/fa-AF/html/field-reference/"><span class="ordinal">29</span><span>مرجع HTML بصری</span></a><a class="lesson-link" href="/w3school/fa-AF/html/reference-map/"><span class="ordinal">30</span><span>از سوال تا مرجع</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>انتخاب یک کنترول فورم</h1></header><section class="topic-card" id="choices">
+  <h2>دکمه های رادیویی و چک باکس ها</h2>
+  <p>دکمه های رادیویی با نام مشابه یک انتخاب را شریک میسازند. چک باکس ها هر دو انتخاب شده میتوانند.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>منبع HTML</h3><pre dir="ltr"><code>&lt;label&gt;&lt;input type=&quot;radio&quot; name=&quot;sky&quot; checked&gt; N&lt;/label&gt;
+&lt;label&gt;&lt;input type=&quot;radio&quot; name=&quot;sky&quot;&gt; S&lt;/label&gt;&lt;hr&gt;
+&lt;label&gt;&lt;input type=&quot;checkbox&quot;&gt; A&lt;/label&gt;
+&lt;label&gt;&lt;input type=&quot;checkbox&quot;&gt; B&lt;/label&gt;</code></pre><div class="topic-editor" hidden data-edit="ویرایش HTML" data-run="نتیجه را نشان دهید" data-retry="دوباره تلاش کنید"><textarea aria-label="ویرایش HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>ویرایش HTML</button><button type="button" data-reset-topic>تنظیم مجدد</button></div></div>
+    <div class="topic-result"><h3>پیش نمایش مرورگر</h3><iframe title="دکمه های رادیویی و چک باکس ها · پیش نمایش مرورگر" src="/w3school/assets/demos/html/form-controls/choices.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="types">
+  <h2>انواع ورودی</h2>
+  <p>تاریخ، شماره، محدوده و رنگ هر کدام به مرورگر یک کنترول متفاوت میدهد. تلاش کنید تا هر قیمت را تغییر دهید.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>منبع HTML</h3><pre dir="ltr"><code>&lt;input type=&quot;date&quot; aria-label=&quot;Date&quot;&gt;
+&lt;input type=&quot;number&quot; min=&quot;0&quot; value=&quot;3&quot; aria-label=&quot;Count&quot;&gt;
+&lt;input type=&quot;range&quot; aria-label=&quot;Angle&quot;&gt;
+&lt;input type=&quot;color&quot; value=&quot;#19786b&quot; aria-label=&quot;Color&quot;&gt;</code></pre><div class="topic-editor" hidden data-edit="ویرایش HTML" data-run="نتیجه را نشان دهید" data-retry="دوباره تلاش کنید"><textarea aria-label="ویرایش HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>ویرایش HTML</button><button type="button" data-reset-topic>تنظیم مجدد</button></div></div>
+    <div class="topic-result"><h3>پیش نمایش مرورگر</h3><iframe title="انواع ورودی · پیش نمایش مرورگر" src="/w3school/assets/demos/html/form-controls/types.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="fields">
+  <h2>انتخاب، لیست معلومات و ساحه متن</h2>
+  <p>یک انتخاب انتخاب را محدود میسازد. یک لیست معلومات ارزش ها را پیشنهاد میکند مگر متن دیگر را قبول میکند. یک ساحه متن شکست های خط را حفظ میکند.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>منبع HTML</h3><pre dir="ltr"><code>&lt;select aria-label=&quot;Sky&quot;&gt;&lt;option&gt;Moon&lt;/option&gt;&lt;option&gt;Mars&lt;/option&gt;&lt;/select&gt;
+&lt;input aria-label=&quot;Sky search&quot; list=&quot;sky&quot;&gt;&lt;datalist id=&quot;sky&quot;&gt;&lt;option value=&quot;Moon&quot;&gt;&lt;/datalist&gt;
+&lt;textarea aria-label=&quot;Notes&quot;&gt;21:00
+Moonrise&lt;/textarea&gt;</code></pre><div class="topic-editor" hidden data-edit="ویرایش HTML" data-run="نتیجه را نشان دهید" data-retry="دوباره تلاش کنید"><textarea aria-label="ویرایش HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>ویرایش HTML</button><button type="button" data-reset-topic>تنظیم مجدد</button></div></div>
+    <div class="topic-result"><h3>پیش نمایش مرورگر</h3><iframe title="انتخاب، لیست معلومات و ساحه متن · پیش نمایش مرورگر" src="/w3school/assets/demos/html/form-controls/fields.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="fieldset">
+  <h2>گروه بندی رشته های مرتبط</h2>
+  <p>یک سیت ساحوی کنترول های مرتبط را در بر میگیرد. افسانه آن این گروه را به عنوان یک کل نامگذاری میکند.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>منبع HTML</h3><pre dir="ltr"><code>&lt;fieldset&gt;&lt;legend&gt;UTC&lt;/legend&gt;
+&lt;label&gt;Start &lt;input type=&quot;time&quot;&gt;&lt;/label&gt;
+&lt;label&gt;End &lt;input type=&quot;time&quot;&gt;&lt;/label&gt;&lt;/fieldset&gt;</code></pre><div class="topic-editor" hidden data-edit="ویرایش HTML" data-run="نتیجه را نشان دهید" data-retry="دوباره تلاش کنید"><textarea aria-label="ویرایش HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>ویرایش HTML</button><button type="button" data-reset-topic>تنظیم مجدد</button></div></div>
+    <div class="topic-result"><h3>پیش نمایش مرورگر</h3><iframe title="گروه بندی رشته های مرتبط · پیش نمایش مرورگر" src="/w3school/assets/demos/html/form-controls/fieldset.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="validation">
+  <h2>مورد نیاز، محدوده و طول</h2>
+  <p>یک قیمت خالی و بعد یک قیمت خارج از محدودیت ها را ارائه کنید. اعتبار سنجی مرورگر هر دو را متوقف میسازد.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>منبع HTML</h3><pre dir="ltr"><code>&lt;form&gt;&lt;label&gt;1–9 &lt;input type=&quot;number&quot; required min=&quot;1&quot; max=&quot;9&quot;&gt;&lt;/label&gt;
+&lt;button&gt;✓&lt;/button&gt;&lt;/form&gt;</code></pre><div class="topic-editor" hidden data-edit="ویرایش HTML" data-run="نتیجه را نشان دهید" data-retry="دوباره تلاش کنید"><textarea aria-label="ویرایش HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>ویرایش HTML</button><button type="button" data-reset-topic>تنظیم مجدد</button></div></div>
+    <div class="topic-result"><h3>پیش نمایش مرورگر</h3><iframe title="مورد نیاز، محدوده و طول · پیش نمایش مرورگر" src="/w3school/assets/demos/html/form-controls/validation.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="attributes">
+  <h2>قابل ویرایش، فقط خواندنی و غیرفعال</h2>
+  <p>فقط ساحه اول میتواند ویرایش گردد. یک بخش فقط خواندن ارائه شده است؛ یک بخش غیرفعال شده حذف شده است.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>منبع HTML</h3><pre dir="ltr"><code>&lt;input aria-label=&quot;A&quot; name=&quot;a&quot; value=&quot;A&quot;&gt;
+&lt;input aria-label=&quot;B&quot; name=&quot;b&quot; value=&quot;B&quot; readonly&gt;
+&lt;input aria-label=&quot;C&quot; name=&quot;c&quot; value=&quot;C&quot; disabled&gt;</code></pre><div class="topic-editor" hidden data-edit="ویرایش HTML" data-run="نتیجه را نشان دهید" data-retry="دوباره تلاش کنید"><textarea aria-label="ویرایش HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>ویرایش HTML</button><button type="button" data-reset-topic>تنظیم مجدد</button></div></div>
+    <div class="topic-result"><h3>پیش نمایش مرورگر</h3><iframe title="قابل ویرایش، فقط خواندنی و غیرفعال · پیش نمایش مرورگر" src="/w3school/assets/demos/html/form-controls/attributes.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="submission">
+  <h2>عمل، میتود و شکل لغو میکند</h2>
+  <p>عمل مقصد را انتخاب میکند. دکمه ارسال میتواند میتود و مقصد فورم را فقط برای یک ارسال لغو کند.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>منبع HTML</h3><pre dir="ltr"><code>&lt;form action=&quot;/search&quot; method=&quot;get&quot;&gt;
+ &lt;input name=&quot;q&quot; value=&quot;moon&quot;&gt;
+ &lt;button&gt;GET&lt;/button&gt;
+ &lt;button formaction=&quot;/save&quot; formmethod=&quot;post&quot;&gt;POST&lt;/button&gt;
+&lt;/form&gt;</code></pre></div>
+    <div class="topic-result"><h3>دیاگرام</h3><iframe title="عمل، میتود و شکل لغو میکند · دیاگرام" src="/w3school/assets/demos/html/form-controls/submission.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="button">
+  <h2>انواع دکمه ها</h2>
+  <p>در ساحه تایپ کنید، بعد تنظیم مجدد کنید. یک دکمه نوع دکمه هیچ عمل ارسال داخلی ندارد.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>منبع HTML</h3><pre dir="ltr"><code>&lt;form&gt;&lt;input aria-label=&quot;Name&quot; value=&quot;Io&quot;&gt;
+&lt;button type=&quot;reset&quot;&gt;Reset&lt;/button&gt;
+&lt;button type=&quot;button&quot;&gt;Button&lt;/button&gt;&lt;/form&gt;</code></pre><div class="topic-editor" hidden data-edit="ویرایش HTML" data-run="نتیجه را نشان دهید" data-retry="دوباره تلاش کنید"><textarea aria-label="ویرایش HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>ویرایش HTML</button><button type="button" data-reset-topic>تنظیم مجدد</button></div></div>
+    <div class="topic-result"><h3>پیش نمایش مرورگر</h3><iframe title="انواع دکمه ها · پیش نمایش مرورگر" src="/w3school/assets/demos/html/form-controls/button.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<nav class="paging"><a href="/w3school/fa-AF/html/page-layout/"><small>درس قبلی</small>طرح و طراحی پاسخگو</a><a href="/w3school/fa-AF/html/input-reference/"><small>درس بعدی</small>انواع ورودی و جزئیات ارسال</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

@@ -1,0 +1,31 @@
+{
+  "id": "type-and-color",
+  "topics": [
+    {
+      "id": "headings",
+      "code": "<h1>Atlas</h1><h2>Moon</h2><h3>Orbit</h3>",
+      "demo": "<div class=\"flow\"><b>h1 Atlas</b><i>→</i><b>h2 Moon</b><i>→</i><b>h3 Orbit</b></div>"
+    },
+    {
+      "id": "rgb",
+      "code": "<input id=\"red\" aria-label=\"Red\" type=\"range\" min=\"0\" max=\"255\" value=\"30\">\n<output id=\"rgb\"></output>\n<script>function paint(){const v=\"rgb(\"+red.value+\", 128, 128)\";rgb.style.borderBottom=\"16px solid \"+v;rgb.value=v} red.oninput=paint;paint()</script>"
+    },
+    {
+      "id": "hex",
+      "code": "<b style=\"color:#ff0000\">FF</b>\n<b style=\"color:#008000\">80</b>\n<b style=\"color:#0000ff\">00</b>",
+      "demo": "<div class=\"swatches\"><b style=\"background:#c23b32\">FF = 255</b><b style=\"background:#137b4a\">80 = 128</b><b style=\"background:#243c69\">00 = 0</b></div><p style=\"background:#ff8000;color:#182f31\">#FF8000</p>"
+    },
+    {
+      "id": "hsl",
+      "code": "<input id=\"hue\" aria-label=\"Hue\" type=\"range\" min=\"0\" max=\"360\" value=\"165\">\n<output id=\"sw\"></output><script>function paint(){sw.value=hue.value+\"°\";sw.style.borderBottom=\"18px solid hsl(\"+hue.value+\" 70% 45%)\"}hue.oninput=paint;paint()</script>"
+    },
+    {
+      "id": "text-elements",
+      "code": "<abbr title=\"Coordinated Universal Time\">UTC</abbr>\n<p>ABC · <bdo dir=\"rtl\">ABC</bdo></p>"
+    },
+    {
+      "id": "ordered",
+      "code": "<ol start=\"3\"><li>Moon<ul><li>UTC</li></ul></li><li>Mars</li></ol>"
+    }
+  ]
+}

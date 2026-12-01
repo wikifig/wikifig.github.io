@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="ja" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>インタラクションによるアクセシビリティ · 画像内の HTML · WikiFig</title>
+<meta name="description" content="アイコンだけではスクリーン リーダーにはほとんど意味がありません。アクセシビリティ対応の名前によって、そのアクションがラベル付けされます。ネイティブ コントロールを優先します。">
+<link rel="canonical" href="https://wikifig.github.io/w3school/ja/html/inclusive/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/atlas.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/ja/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/ja/html/">HTML</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/ja/html/inclusive/">インタラクションによるアクセシビリティ</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="コース概要"><i class="sidebar-icon" aria-hidden="true"></i><span>コース概要</span></summary><nav aria-label="コース概要"><a class="lesson-link" href="/w3school/ja/html/"><span>コース概要</span></a><section><h3>構造とテキスト</h3><a class="lesson-link" href="/w3school/ja/html/first-page/"><span class="ordinal">01</span><span>ページはどこから始まりますか?</span></a><a class="lesson-link" href="/w3school/ja/html/dom-tree/"><span class="ordinal">02</span><span>タグはどのようにしてツリーになるのでしょうか?</span></a><a class="lesson-link" href="/w3school/ja/html/text/"><span class="ordinal">03</span><span>言葉に階層を持たせる</span></a><a class="lesson-link" href="/w3school/ja/html/lists/"><span class="ordinal">04</span><span>順序が重要になるのはどのような場合ですか?</span></a></section><section><h3>リンクとデータ</h3><a class="lesson-link" href="/w3school/ja/html/links/"><span class="ordinal">05</span><span>リンクはどのようにしてターゲットを見つけるのでしょうか?</span></a><a class="lesson-link" href="/w3school/ja/html/images/"><span class="ordinal">06</span><span>画像が見つからない場合はどうなりますか?</span></a><a class="lesson-link" href="/w3school/ja/html/tables/"><span class="ordinal">07</span><span>テーブルを行と列ごとに読み取る</span></a><a class="lesson-link" href="/w3school/ja/html/styles/"><span class="ordinal">08</span><span>どの要素がスタイルを共有していますか?</span></a></section><section><h3>レイアウトとインタラクション</h3><a class="lesson-link" href="/w3school/ja/html/landmarks/"><span class="ordinal">09</span><span>ページに地図を追加する</span></a><a class="lesson-link" href="/w3school/ja/html/forms/"><span class="ordinal">10</span><span>ラベルをフィールドに接続する</span></a><a class="lesson-link" href="/w3school/ja/html/details/"><span class="ordinal">11</span><span>隠された観察を明らかにする</span></a><a class="lesson-link" href="/w3school/ja/html/field-guide/"><span class="ordinal">12</span><span>独自のフィールドガイドを作成する</span></a></section><section><h3>図解付きの章</h3><a class="lesson-link" href="/w3school/ja/html/markup/"><span class="ordinal">13</span><span>ファイル、要素、属性</span></a><a class="lesson-link" href="/w3school/ja/html/reading/"><span class="ordinal">14</span><span>テキスト、引用、文字</span></a><a class="lesson-link" href="/w3school/ja/html/type-and-color/"><span class="ordinal">15</span><span>活字の読み取りと色の混合</span></a><a class="lesson-link" href="/w3school/ja/html/paint/"><span class="ordinal">16</span><span>色とCSS</span></a><a class="lesson-link" href="/w3school/ja/html/paths/"><span class="ordinal">17</span><span>リンク、パス、埋め込みページ</span></a><a class="lesson-link" href="/w3school/ja/html/image-tools/"><span class="ordinal">18</span><span>画像とレスポンシブソース</span></a><a class="lesson-link" href="/w3school/ja/html/table-lab/"><span class="ordinal">19</span><span>テーブルの構造</span></a><a class="lesson-link" href="/w3school/ja/html/page-layout/"><span class="ordinal">20</span><span>レイアウトとレスポンシブデザイン</span></a><a class="lesson-link" href="/w3school/ja/html/form-controls/"><span class="ordinal">21</span><span>フォームコントロールの選択</span></a><a class="lesson-link" href="/w3school/ja/html/input-reference/"><span class="ordinal">22</span><span>入力タイプと提出内容</span></a><a class="lesson-link" href="/w3school/ja/html/dialogs/"><span class="ordinal">23</span><span>ボタン、ダイアログ、フォーカス</span></a><a class="lesson-link" href="/w3school/ja/html/vector-media/"><span class="ordinal">24</span><span>グラフィック、ビデオ、サウンド</span></a><a class="lesson-link" href="/w3school/ja/html/inclusive/" aria-current="page"><span class="ordinal">25</span><span>インタラクションによるアクセシビリティ</span></a><div class="topic-links" role="group" aria-label="この章のトピック"><a class="" href="#names">アクセシブルな名前と ARIA</a><a class="" href="#state">状態と展開されたコンテンツ</a><a class="" href="#focus">キーボードフォーカスとタブインデックス</a><a class="" href="#skip">ナビゲーションをスキップ</a><a class="" href="#contrast">目に見えるコントラスト</a><a class="" href="#landmarks">ナビゲーションのためのランドマーク</a></div><a class="lesson-link" href="/w3school/ja/html/browser-apis/"><span class="ordinal">26</span><span>写真のブラウザ API</span></a><a class="lesson-link" href="/w3school/ja/html/publishing/"><span class="ordinal">27</span><span>パフォーマンスと発見</span></a></section><section><h3>プロジェクトとリファレンス</h3><a class="lesson-link" href="/w3school/ja/html/mini-projects/"><span class="ordinal">28</span><span>8つのビジュアルプロジェクト</span></a><a class="lesson-link" href="/w3school/ja/html/field-reference/"><span class="ordinal">29</span><span>ビジュアル HTML リファレンス</span></a><a class="lesson-link" href="/w3school/ja/html/reference-map/"><span class="ordinal">30</span><span>質問から参考へ</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>インタラクションによるアクセシビリティ</h1></header><section class="topic-card" id="names">
+  <h2>アクセシブルな名前と ARIA</h2>
+  <p>アイコンだけではスクリーン リーダーにはほとんど意味がありません。アクセシビリティ対応の名前によって、そのアクションがラベル付けされます。ネイティブ コントロールを優先します。</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTMLソース</h3><pre dir="ltr"><code>&lt;button aria-label=&quot;Play audio&quot;&gt;▶&lt;/button&gt;</code></pre></div>
+    <div class="topic-result"><h3>ダイアグラム</h3><iframe title="アクセシブルな名前と ARIA · ダイアグラム" src="/w3school/assets/demos/html/inclusive/names.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="state">
+  <h2>状態と展開されたコンテンツ</h2>
+  <p>開示を押してください。ネイティブ サマリーはキーボードのアクティブ化をサポートし、キーボードが展開されているかどうかを報告します。</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTMLソース</h3><pre dir="ltr"><code>&lt;details&gt;&lt;summary&gt;☾ Moon&lt;/summary&gt;&lt;p&gt;21:00 UTC&lt;/p&gt;&lt;/details&gt;</code></pre><div class="topic-editor" hidden data-edit="HTMLの編集" data-run="結果を表示" data-retry="もう一度試してください"><textarea aria-label="HTMLの編集" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTMLの編集</button><button type="button" data-reset-topic>リセット</button></div></div>
+    <div class="topic-result"><h3>ブラウザプレビュー</h3><iframe title="状態と展開されたコンテンツ · ブラウザプレビュー" src="/w3school/assets/demos/html/inclusive/state.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="focus">
+  <h2>キーボードフォーカスとタブインデックス</h2>
+  <p>タブを使用すると、これらのコントロール間をドキュメントの順序で移動できます。 tabindex がゼロの場合、カスタム要素がシーケンスに追加されます。</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTMLソース</h3><pre dir="ltr"><code>&lt;button&gt;A&lt;/button&gt; &lt;span tabindex=&quot;0&quot;&gt;B&lt;/span&gt; &lt;button&gt;C&lt;/button&gt;</code></pre><div class="topic-editor" hidden data-edit="HTMLの編集" data-run="結果を表示" data-retry="もう一度試してください"><textarea aria-label="HTMLの編集" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTMLの編集</button><button type="button" data-reset-topic>リセット</button></div></div>
+    <div class="topic-result"><h3>ブラウザプレビュー</h3><iframe title="キーボードフォーカスとタブインデックス · ブラウザプレビュー" src="/w3school/assets/demos/html/inclusive/focus.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="skip">
+  <h2>ナビゲーションをスキップ</h2>
+  <p>スキップリンクはメインを指します。これをアクティブにすると、ナビゲーションを超えてフォーカスが移動します。</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTMLソース</h3><pre dir="ltr"><code>&lt;a href=&quot;#story&quot;&gt;↓ Main&lt;/a&gt;&lt;nav&gt;A · B · C&lt;/nav&gt;
+&lt;main id=&quot;story&quot; tabindex=&quot;-1&quot;&gt;☾ Moon&lt;/main&gt;</code></pre><div class="topic-editor" hidden data-edit="HTMLの編集" data-run="結果を表示" data-retry="もう一度試してください"><textarea aria-label="HTMLの編集" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTMLの編集</button><button type="button" data-reset-topic>リセット</button></div></div>
+    <div class="topic-result"><h3>ブラウザプレビュー</h3><iframe title="ナビゲーションをスキップ · ブラウザプレビュー" src="/w3school/assets/demos/html/inclusive/skip.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="contrast">
+  <h2>目に見えるコントラスト</h2>
+  <p>同じテキストを白で比較します。濃いイ​​ンクの方が区別しやすいです。</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTMLソース</h3><pre dir="ltr"><code>&lt;p style=&quot;color:#aaa;background:white&quot;&gt;Aa · 21:00&lt;/p&gt;
+&lt;p style=&quot;color:#243934;background:white&quot;&gt;Aa · 21:00&lt;/p&gt;</code></pre><div class="topic-editor" hidden data-edit="HTMLの編集" data-run="結果を表示" data-retry="もう一度試してください"><textarea aria-label="HTMLの編集" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTMLの編集</button><button type="button" data-reset-topic>リセット</button></div></div>
+    <div class="topic-result"><h3>ブラウザプレビュー</h3><iframe title="目に見えるコントラスト · ブラウザプレビュー" src="/w3school/assets/demos/html/inclusive/contrast.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="landmarks">
+  <h2>ナビゲーションのためのランドマーク</h2>
+  <p>2 つのナビゲーション ランドマークには別個の名前が必要です。主要なランドマークは、支援技術のジャンプターゲットを提供します。</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTMLソース</h3><pre dir="ltr"><code>&lt;nav aria-label=&quot;Courses&quot;&gt;HTML · CSS&lt;/nav&gt;
+&lt;main&gt;☾ Moon&lt;/main&gt;
+&lt;nav aria-label=&quot;Chapters&quot;&gt;01 · 02&lt;/nav&gt;</code></pre><div class="topic-editor" hidden data-edit="HTMLの編集" data-run="結果を表示" data-retry="もう一度試してください"><textarea aria-label="HTMLの編集" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTMLの編集</button><button type="button" data-reset-topic>リセット</button></div></div>
+    <div class="topic-result"><h3>ブラウザプレビュー</h3><iframe title="ナビゲーションのためのランドマーク · ブラウザプレビュー" src="/w3school/assets/demos/html/inclusive/landmarks.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<nav class="paging"><a href="/w3school/ja/html/vector-media/"><small>前回のレッスン</small>グラフィック、ビデオ、サウンド</a><a href="/w3school/ja/html/browser-apis/"><small>次のレッスン</small>写真のブラウザ API</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

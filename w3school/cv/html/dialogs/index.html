@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="cv" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>Кнопкӑсем, диалогсем тата фокус · HTML ӳкерчӗксенче · WikiFig</title>
+<meta name="description" content="Диалога уҫӑр. Вӑл модальлӗ пулсан та, фокус шалта юлать; хупмалли кнопка е Escape сире страницӑна тавӑрать.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/cv/html/dialogs/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/atlas.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/cv/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/cv/html/">HTML</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/cv/html/dialogs/">Кнопкӑсем, диалогсем тата фокус</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="Курс планӗ"><i class="sidebar-icon" aria-hidden="true"></i><span>Курс планӗ</span></summary><nav aria-label="Курс планӗ"><a class="lesson-link" href="/w3school/cv/html/"><span>Курс пӗтӗмлетӗвӗ</span></a><section><h3>Структура тата текст</h3><a class="lesson-link" href="/w3school/cv/html/first-page/"><span class="ordinal">01</span><span>Страница ӑҫтан пуҫланать?</span></a><a class="lesson-link" href="/w3school/cv/html/dom-tree/"><span class="ordinal">02</span><span>Тегсем мӗнле йывӑҫ пулса тӑраҫҫӗ?</span></a><a class="lesson-link" href="/w3school/cv/html/text/"><span class="ordinal">03</span><span>Сӑмахсене иерархи парӑр</span></a><a class="lesson-link" href="/w3school/cv/html/lists/"><span class="ordinal">04</span><span>Йӗрке хӑҫан пӗлтерӗшлӗ?</span></a></section><section><h3>Ҫыхӑнусем тата даннӑйсем</h3><a class="lesson-link" href="/w3school/cv/html/links/"><span class="ordinal">05</span><span>Ҫыхӑну хӑйӗн тӗллевне мӗнле тупать?</span></a><a class="lesson-link" href="/w3school/cv/html/images/"><span class="ordinal">06</span><span>Ӳкерчӗк ҫук пулсан мӗн пулать?</span></a><a class="lesson-link" href="/w3school/cv/html/tables/"><span class="ordinal">07</span><span>Таблицӑна йӗркепе тата юпапа вулӑр</span></a><a class="lesson-link" href="/w3school/cv/html/styles/"><span class="ordinal">08</span><span>Хӑш элементсем пӗр стильпе усӑ кураҫҫӗ?</span></a></section><section><h3>Макет тата хутшӑну</h3><a class="lesson-link" href="/w3school/cv/html/landmarks/"><span class="ordinal">09</span><span>Страницӑна карттӑ парӑр</span></a><a class="lesson-link" href="/w3school/cv/html/forms/"><span class="ordinal">10</span><span>Ярлык уйпа ҫыхӑнтарӑр</span></a><a class="lesson-link" href="/w3school/cv/html/details/"><span class="ordinal">11</span><span>Вӑрттӑн сӑнавсене уҫса парӑр</span></a><a class="lesson-link" href="/w3school/cv/html/field-guide/"><span class="ordinal">12</span><span>Хӑвӑрӑн уй-хир ҫул-йӗрне туса хурӑр</span></a></section><section><h3>Ӳкерчӗклӗ сыпӑксем</h3><a class="lesson-link" href="/w3school/cv/html/markup/"><span class="ordinal">13</span><span>Файлсем, элементсем тата атрибутсем</span></a><a class="lesson-link" href="/w3school/cv/html/reading/"><span class="ordinal">14</span><span>Текст, цитатӑсем тата саспаллисем</span></a><a class="lesson-link" href="/w3school/cv/html/type-and-color/"><span class="ordinal">15</span><span>Вулав тӗсӗ тата тӗссене хутӑштарасси</span></a><a class="lesson-link" href="/w3school/cv/html/paint/"><span class="ordinal">16</span><span>Тӗс тата CSS</span></a><a class="lesson-link" href="/w3school/cv/html/paths/"><span class="ordinal">17</span><span>Ҫыхӑнусем, ҫулсем тата ҫыхӑнтарнӑ страницӑсем</span></a><a class="lesson-link" href="/w3school/cv/html/image-tools/"><span class="ordinal">18</span><span>Сӑнӳкерчӗксем тата хуравлӑ ҫӑлкуҫсем</span></a><a class="lesson-link" href="/w3school/cv/html/table-lab/"><span class="ordinal">19</span><span>Сӗтел анатомийӗ</span></a><a class="lesson-link" href="/w3school/cv/html/page-layout/"><span class="ordinal">20</span><span>Макет тата яваплӑ дизайн</span></a><a class="lesson-link" href="/w3school/cv/html/form-controls/"><span class="ordinal">21</span><span>Форма управленийӗ суйласа илни</span></a><a class="lesson-link" href="/w3school/cv/html/input-reference/"><span class="ordinal">22</span><span>Кӗртмелли тӗссем тата ярса памалли даннӑйсем</span></a><a class="lesson-link" href="/w3school/cv/html/dialogs/" aria-current="page"><span class="ordinal">23</span><span>Кнопкӑсем, диалогсем тата фокус</span></a><div class="topic-links" role="group" aria-label="Ку сыпӑкри темӑсем"><a class="" href="#dialog">Модальнӑй диалогсем</a><a class="" href="#progress">Прогресс тата виҫев</a><a class="" href="#output">Кӗртнӗрен тухнӑ таран</a></div><a class="lesson-link" href="/w3school/cv/html/vector-media/"><span class="ordinal">24</span><span>Графика, видео тата сасӑ</span></a><a class="lesson-link" href="/w3school/cv/html/inclusive/"><span class="ordinal">25</span><span>Ҫыхӑну урлӑ ҫитме май пурри</span></a><a class="lesson-link" href="/w3school/cv/html/browser-apis/"><span class="ordinal">26</span><span>Браузер API-сем ӳкерчӗксенче</span></a><a class="lesson-link" href="/w3school/cv/html/publishing/"><span class="ordinal">27</span><span>Ӗҫ тата уҫӑм</span></a></section><section><h3>Проектсем тата справочниксем</h3><a class="lesson-link" href="/w3school/cv/html/mini-projects/"><span class="ordinal">28</span><span>Сакӑр курӑмлӑ проект</span></a><a class="lesson-link" href="/w3school/cv/html/field-reference/"><span class="ordinal">29</span><span>Курӑмлӑ HTML ссылки</span></a><a class="lesson-link" href="/w3school/cv/html/reference-map/"><span class="ordinal">30</span><span>Ыйтуран пуҫласа справка патне</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>Кнопкӑсем, диалогсем тата фокус</h1></header><section class="topic-card" id="dialog">
+  <h2>Модальнӑй диалогсем</h2>
+  <p>Диалога уҫӑр. Вӑл модальлӗ пулсан та, фокус шалта юлать; хупмалли кнопка е Escape сире страницӑна тавӑрать.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML ҫӑлкуҫӗ</h3><pre dir="ltr"><code>&lt;button id=&quot;show&quot;&gt;☾ …&lt;/button&gt;
+&lt;dialog id=&quot;info&quot;&gt;&lt;p&gt;Moon · 21:00&lt;/p&gt;&lt;form method=&quot;dialog&quot;&gt;&lt;button&gt;×&lt;/button&gt;&lt;/form&gt;&lt;/dialog&gt;
+&lt;script&gt;show.onclick = () =&gt; info.showModal();&lt;/script&gt;</code></pre><div class="topic-editor" hidden data-edit="HTML-а тӳрлет" data-run="Результат кӑтарт" data-retry="Тепӗр хут тытӑнса пӑхӑр"><textarea aria-label="HTML-а тӳрлет" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTML-а тӳрлет</button><button type="button" data-reset-topic>Сброс</button></div></div>
+    <div class="topic-result"><h3>Браузер умӗнхи</h3><iframe title="Модальнӑй диалогсем · Браузер умӗнхи" src="/w3school/assets/demos/html/dialogs/dialog.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="progress">
+  <h2>Прогресс тата виҫев</h2>
+  <p>Ӗҫ мӗнле пыни вӗҫленнине сӑнаса тӑрать. Метр паллӑ диапазонри хака виҫет, сӑмахран, курӑнӑҫлӑха.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML ҫӑлкуҫӗ</h3><pre dir="ltr"><code>&lt;label&gt;3/5 &lt;progress max=&quot;5&quot; value=&quot;3&quot;&gt;&lt;/progress&gt;&lt;/label&gt;&lt;br&gt;
+&lt;label&gt;7/10 &lt;meter min=&quot;0&quot; max=&quot;10&quot; value=&quot;7&quot;&gt;&lt;/meter&gt;&lt;/label&gt;</code></pre><div class="topic-editor" hidden data-edit="HTML-а тӳрлет" data-run="Результат кӑтарт" data-retry="Тепӗр хут тытӑнса пӑхӑр"><textarea aria-label="HTML-а тӳрлет" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTML-а тӳрлет</button><button type="button" data-reset-topic>Сброс</button></div></div>
+    <div class="topic-result"><h3>Браузер умӗнхи</h3><iframe title="Прогресс тата виҫев · Браузер умӗнхи" src="/w3school/assets/demos/html/dialogs/progress.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="output">
+  <h2>Кӗртнӗрен тухнӑ таран</h2>
+  <p>Слайдера куҫарӑр. Кашни кӗртнӗ событи ҫӗнӗ хака тухӑҫа копилет.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML ҫӑлкуҫӗ</h3><pre dir="ltr"><code>&lt;input id=&quot;angle&quot; aria-label=&quot;Angle&quot; type=&quot;range&quot; min=&quot;0&quot; max=&quot;90&quot; value=&quot;30&quot;&gt;
+&lt;output id=&quot;deg&quot; for=&quot;angle&quot;&gt;30°&lt;/output&gt;
+&lt;script&gt;angle.oninput = () =&gt; deg.value = angle.value + &quot;°&quot;;&lt;/script&gt;</code></pre><div class="topic-editor" hidden data-edit="HTML-а тӳрлет" data-run="Результат кӑтарт" data-retry="Тепӗр хут тытӑнса пӑхӑр"><textarea aria-label="HTML-а тӳрлет" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTML-а тӳрлет</button><button type="button" data-reset-topic>Сброс</button></div></div>
+    <div class="topic-result"><h3>Браузер умӗнхи</h3><iframe title="Кӗртнӗрен тухнӑ таран · Браузер умӗнхи" src="/w3school/assets/demos/html/dialogs/output.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<nav class="paging"><a href="/w3school/cv/html/input-reference/"><small>Иртнӗ урок</small>Кӗртмелли тӗссем тата ярса памалли даннӑйсем</a><a href="/w3school/cv/html/vector-media/"><small>Тепӗр урок</small>Графика, видео тата сасӑ</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="scn" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>Scegghiri nu cuntrollu dâ furma · HTML &#x27;n mmàggini · WikiFig</title>
+<meta name="description" content="Li pulsanti radiu cû stissu nomu cunnivìdunu na scelta. Li caselli di cuntrollu ponnu èssiri scigghiuti tutti dui.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/scn/html/form-controls/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/atlas.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/scn/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/scn/html/">HTML</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/scn/html/form-controls/">Scegghiri nu cuntrollu dâ furma</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="Schema dû cursu"><i class="sidebar-icon" aria-hidden="true"></i><span>Schema dû cursu</span></summary><nav aria-label="Schema dû cursu"><a class="lesson-link" href="/w3school/scn/html/"><span>Panoramica dû corsu</span></a><section><h3>Struttura e testu</h3><a class="lesson-link" href="/w3school/scn/html/first-page/"><span class="ordinal">01</span><span>Unni accumincia na pàggina?</span></a><a class="lesson-link" href="/w3school/scn/html/dom-tree/"><span class="ordinal">02</span><span>Comu li tag addivèntanu n&#x27;àrvuru?</span></a><a class="lesson-link" href="/w3school/scn/html/text/"><span class="ordinal">03</span><span>Dunari ê palori na girarchìa</span></a><a class="lesson-link" href="/w3school/scn/html/lists/"><span class="ordinal">04</span><span>Quannu importa l&#x27;ordini?</span></a></section><section><h3>Liami e dati</h3><a class="lesson-link" href="/w3school/scn/html/links/"><span class="ordinal">05</span><span>Comu nu link attrova lu so birsagghiu?</span></a><a class="lesson-link" href="/w3school/scn/html/images/"><span class="ordinal">06</span><span>Chi succedi si manca n&#x27;immaggini?</span></a><a class="lesson-link" href="/w3school/scn/html/tables/"><span class="ordinal">07</span><span>Leggi na tàvula pi riga e culonna</span></a><a class="lesson-link" href="/w3school/scn/html/styles/"><span class="ordinal">08</span><span>Quali elementi cunnivìdunu nu stili?</span></a></section><section><h3>Layout e ntirazzioni</h3><a class="lesson-link" href="/w3school/scn/html/landmarks/"><span class="ordinal">09</span><span>Dàricci na mappa â pàggina</span></a><a class="lesson-link" href="/w3school/scn/html/forms/"><span class="ordinal">10</span><span>Cunnetti n&#x27;etichetta a nu campu</span></a><a class="lesson-link" href="/w3school/scn/html/details/"><span class="ordinal">11</span><span>Rivilari n&#x27;ussirvazzioni ammucciata</span></a><a class="lesson-link" href="/w3school/scn/html/field-guide/"><span class="ordinal">12</span><span>Custruisci la tò guida dû campu</span></a></section><section><h3>Capituli illustrati</h3><a class="lesson-link" href="/w3school/scn/html/markup/"><span class="ordinal">13</span><span>File, elimenti e attribbuti</span></a><a class="lesson-link" href="/w3school/scn/html/reading/"><span class="ordinal">14</span><span>Testu, citazzioni e carattiri</span></a><a class="lesson-link" href="/w3school/scn/html/type-and-color/"><span class="ordinal">15</span><span>Tipu di littura e ammiscamentu di culura</span></a><a class="lesson-link" href="/w3school/scn/html/paint/"><span class="ordinal">16</span><span>Culuri e CSS</span></a><a class="lesson-link" href="/w3school/scn/html/paths/"><span class="ordinal">17</span><span>Liami, percorsi e pàggini ncorpurati</span></a><a class="lesson-link" href="/w3school/scn/html/image-tools/"><span class="ordinal">18</span><span>Mmàggini e funti rispunzàbbili</span></a><a class="lesson-link" href="/w3school/scn/html/table-lab/"><span class="ordinal">19</span><span>Anatumìa di na tàula</span></a><a class="lesson-link" href="/w3school/scn/html/page-layout/"><span class="ordinal">20</span><span>Layout e disignu rispunzàbbili</span></a><a class="lesson-link" href="/w3school/scn/html/form-controls/" aria-current="page"><span class="ordinal">21</span><span>Scegghiri nu cuntrollu dâ furma</span></a><div class="topic-links" role="group" aria-label="Argumenti di stu capitulu"><a class="" href="#choices">Pulsanti radiu e caselli di cuntrollu</a><a class="" href="#types">Tipi di nput</a><a class="" href="#fields">Scegghi, lista di dati e ària di testu</a><a class="" href="#fieldset">Raggruppamentu di campi currilati</a><a class="" href="#validation">Richiesti, purtata e lunghizza</a><a class="" href="#attributes">Mudificabbili, sulu di littura e disattivabbili</a><a class="" href="#submission">Suvrascriviri l&#x27;azzioni, lu mètudu e la furma</a><a class="" href="#button">Tipi di pulsanti</a></div><a class="lesson-link" href="/w3school/scn/html/input-reference/"><span class="ordinal">22</span><span>Tipi di input e dittagghi di prisintazzioni</span></a><a class="lesson-link" href="/w3school/scn/html/dialogs/"><span class="ordinal">23</span><span>Pulsanti, diàlughi e focus</span></a><a class="lesson-link" href="/w3school/scn/html/vector-media/"><span class="ordinal">24</span><span>Grafica, vìdiu e sonu</span></a><a class="lesson-link" href="/w3school/scn/html/inclusive/"><span class="ordinal">25</span><span>Accissibbilità pi ntirazzioni</span></a><a class="lesson-link" href="/w3school/scn/html/browser-apis/"><span class="ordinal">26</span><span>API dû browser nta mmàggini</span></a><a class="lesson-link" href="/w3school/scn/html/publishing/"><span class="ordinal">27</span><span>Rinnimentu e scuperta</span></a></section><section><h3>Pruggetti e rifirimentu</h3><a class="lesson-link" href="/w3school/scn/html/mini-projects/"><span class="ordinal">28</span><span>Ottu pruggetti visivi</span></a><a class="lesson-link" href="/w3school/scn/html/field-reference/"><span class="ordinal">29</span><span>Rifirimentu HTML visivu</span></a><a class="lesson-link" href="/w3school/scn/html/reference-map/"><span class="ordinal">30</span><span>Di dumanna a rifirimentu</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>Scegghiri nu cuntrollu dâ furma</h1></header><section class="topic-card" id="choices">
+  <h2>Pulsanti radiu e caselli di cuntrollu</h2>
+  <p>Li pulsanti radiu cû stissu nomu cunnivìdunu na scelta. Li caselli di cuntrollu ponnu èssiri scigghiuti tutti dui.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Funti HTML</h3><pre dir="ltr"><code>&lt;label&gt;&lt;input type=&quot;radio&quot; name=&quot;sky&quot; checked&gt; N&lt;/label&gt;
+&lt;label&gt;&lt;input type=&quot;radio&quot; name=&quot;sky&quot;&gt; S&lt;/label&gt;&lt;hr&gt;
+&lt;label&gt;&lt;input type=&quot;checkbox&quot;&gt; A&lt;/label&gt;
+&lt;label&gt;&lt;input type=&quot;checkbox&quot;&gt; B&lt;/label&gt;</code></pre><div class="topic-editor" hidden data-edit="Mudifica HTML" data-run="Mustra risurtatu" data-retry="Pruva n&#x27;autra vota"><textarea aria-label="Mudifica HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Mudifica HTML</button><button type="button" data-reset-topic>Rizzitta</button></div></div>
+    <div class="topic-result"><h3>Anteprima dû browser</h3><iframe title="Pulsanti radiu e caselli di cuntrollu · Anteprima dû browser" src="/w3school/assets/demos/html/form-controls/choices.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="types">
+  <h2>Tipi di nput</h2>
+  <p>Data, nùmmaru, intervallu e culuri dùnanu ô browser nu cuntrollu diversu. Pruva a canciari ogni valuri.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Funti HTML</h3><pre dir="ltr"><code>&lt;input type=&quot;date&quot; aria-label=&quot;Date&quot;&gt;
+&lt;input type=&quot;number&quot; min=&quot;0&quot; value=&quot;3&quot; aria-label=&quot;Count&quot;&gt;
+&lt;input type=&quot;range&quot; aria-label=&quot;Angle&quot;&gt;
+&lt;input type=&quot;color&quot; value=&quot;#19786b&quot; aria-label=&quot;Color&quot;&gt;</code></pre><div class="topic-editor" hidden data-edit="Mudifica HTML" data-run="Mustra risurtatu" data-retry="Pruva n&#x27;autra vota"><textarea aria-label="Mudifica HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Mudifica HTML</button><button type="button" data-reset-topic>Rizzitta</button></div></div>
+    <div class="topic-result"><h3>Anteprima dû browser</h3><iframe title="Tipi di nput · Anteprima dû browser" src="/w3school/assets/demos/html/form-controls/types.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="fields">
+  <h2>Scegghi, lista di dati e ària di testu</h2>
+  <p>Na scigghiuta limita la scigghiuta. Na lista di dati suggirisci valura ma accetta autri testi. N&#x27;aria di testu sarba li rumpituri di righi.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Funti HTML</h3><pre dir="ltr"><code>&lt;select aria-label=&quot;Sky&quot;&gt;&lt;option&gt;Moon&lt;/option&gt;&lt;option&gt;Mars&lt;/option&gt;&lt;/select&gt;
+&lt;input aria-label=&quot;Sky search&quot; list=&quot;sky&quot;&gt;&lt;datalist id=&quot;sky&quot;&gt;&lt;option value=&quot;Moon&quot;&gt;&lt;/datalist&gt;
+&lt;textarea aria-label=&quot;Notes&quot;&gt;21:00
+Moonrise&lt;/textarea&gt;</code></pre><div class="topic-editor" hidden data-edit="Mudifica HTML" data-run="Mustra risurtatu" data-retry="Pruva n&#x27;autra vota"><textarea aria-label="Mudifica HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Mudifica HTML</button><button type="button" data-reset-topic>Rizzitta</button></div></div>
+    <div class="topic-result"><h3>Anteprima dû browser</h3><iframe title="Scegghi, lista di dati e ària di testu · Anteprima dû browser" src="/w3school/assets/demos/html/form-controls/fields.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="fieldset">
+  <h2>Raggruppamentu di campi currilati</h2>
+  <p>Nu nzemi di campi racchiudi li cuntrolli currilati. La sò liggenna chiama lu gruppu ntô sò nzemi.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Funti HTML</h3><pre dir="ltr"><code>&lt;fieldset&gt;&lt;legend&gt;UTC&lt;/legend&gt;
+&lt;label&gt;Start &lt;input type=&quot;time&quot;&gt;&lt;/label&gt;
+&lt;label&gt;End &lt;input type=&quot;time&quot;&gt;&lt;/label&gt;&lt;/fieldset&gt;</code></pre><div class="topic-editor" hidden data-edit="Mudifica HTML" data-run="Mustra risurtatu" data-retry="Pruva n&#x27;autra vota"><textarea aria-label="Mudifica HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Mudifica HTML</button><button type="button" data-reset-topic>Rizzitta</button></div></div>
+    <div class="topic-result"><h3>Anteprima dû browser</h3><iframe title="Raggruppamentu di campi currilati · Anteprima dû browser" src="/w3school/assets/demos/html/form-controls/fieldset.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="validation">
+  <h2>Richiesti, purtata e lunghizza</h2>
+  <p>Invia un valuri vacanti e poi un valuri fora dî limiti. La cunvalidazzioni dû browser ferma tutti dui.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Funti HTML</h3><pre dir="ltr"><code>&lt;form&gt;&lt;label&gt;1–9 &lt;input type=&quot;number&quot; required min=&quot;1&quot; max=&quot;9&quot;&gt;&lt;/label&gt;
+&lt;button&gt;✓&lt;/button&gt;&lt;/form&gt;</code></pre><div class="topic-editor" hidden data-edit="Mudifica HTML" data-run="Mustra risurtatu" data-retry="Pruva n&#x27;autra vota"><textarea aria-label="Mudifica HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Mudifica HTML</button><button type="button" data-reset-topic>Rizzitta</button></div></div>
+    <div class="topic-result"><h3>Anteprima dû browser</h3><iframe title="Richiesti, purtata e lunghizza · Anteprima dû browser" src="/w3school/assets/demos/html/form-controls/validation.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="attributes">
+  <h2>Mudificabbili, sulu di littura e disattivabbili</h2>
+  <p>Sulu lu primu campu pò èssiri mudificatu. Vieni prisintatu nu campu sulu di littura; è lassatu nu campu disattivatu.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Funti HTML</h3><pre dir="ltr"><code>&lt;input aria-label=&quot;A&quot; name=&quot;a&quot; value=&quot;A&quot;&gt;
+&lt;input aria-label=&quot;B&quot; name=&quot;b&quot; value=&quot;B&quot; readonly&gt;
+&lt;input aria-label=&quot;C&quot; name=&quot;c&quot; value=&quot;C&quot; disabled&gt;</code></pre><div class="topic-editor" hidden data-edit="Mudifica HTML" data-run="Mustra risurtatu" data-retry="Pruva n&#x27;autra vota"><textarea aria-label="Mudifica HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Mudifica HTML</button><button type="button" data-reset-topic>Rizzitta</button></div></div>
+    <div class="topic-result"><h3>Anteprima dû browser</h3><iframe title="Mudificabbili, sulu di littura e disattivabbili · Anteprima dû browser" src="/w3school/assets/demos/html/form-controls/attributes.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="submission">
+  <h2>Suvrascriviri l&#x27;azzioni, lu mètudu e la furma</h2>
+  <p>L&#x27;azzioni scegghi la distinazzioni. Lu buttuni ‘nviari pò annullari u mètudu dû furmulariu e a distinazzioni pì &#x27;na sula ‘nviazzioni.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Funti HTML</h3><pre dir="ltr"><code>&lt;form action=&quot;/search&quot; method=&quot;get&quot;&gt;
+ &lt;input name=&quot;q&quot; value=&quot;moon&quot;&gt;
+ &lt;button&gt;GET&lt;/button&gt;
+ &lt;button formaction=&quot;/save&quot; formmethod=&quot;post&quot;&gt;POST&lt;/button&gt;
+&lt;/form&gt;</code></pre></div>
+    <div class="topic-result"><h3>Schema</h3><iframe title="Suvrascriviri l&#x27;azzioni, lu mètudu e la furma · Schema" src="/w3school/assets/demos/html/form-controls/submission.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="button">
+  <h2>Tipi di pulsanti</h2>
+  <p>Diggìri nnô campu, poi riinizziari. Nu tastu di tipu nun àvi n&#x27;azzioni di &#x27;nviu ncorpurata.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Funti HTML</h3><pre dir="ltr"><code>&lt;form&gt;&lt;input aria-label=&quot;Name&quot; value=&quot;Io&quot;&gt;
+&lt;button type=&quot;reset&quot;&gt;Reset&lt;/button&gt;
+&lt;button type=&quot;button&quot;&gt;Button&lt;/button&gt;&lt;/form&gt;</code></pre><div class="topic-editor" hidden data-edit="Mudifica HTML" data-run="Mustra risurtatu" data-retry="Pruva n&#x27;autra vota"><textarea aria-label="Mudifica HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Mudifica HTML</button><button type="button" data-reset-topic>Rizzitta</button></div></div>
+    <div class="topic-result"><h3>Anteprima dû browser</h3><iframe title="Tipi di pulsanti · Anteprima dû browser" src="/w3school/assets/demos/html/form-controls/button.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<nav class="paging"><a href="/w3school/scn/html/page-layout/"><small>Lizziuni pricidenti</small>Layout e disignu rispunzàbbili</a><a href="/w3school/scn/html/input-reference/"><small>Lizziuni appressu</small>Tipi di input e dittagghi di prisintazzioni</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

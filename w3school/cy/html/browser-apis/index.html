@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="cy" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>APIs porwr mewn lluniau · HTML mewn lluniau · WikiFig</title>
+<meta name="description" content="Cliciwch y botwm. Mae&#x27;r triniwr yn newid un nod allbwn; gweddill y dudalen yn aros yn ei le.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/cy/html/browser-apis/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/atlas.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/cy/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/cy/html/">HTML</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/cy/html/browser-apis/">APIs porwr mewn lluniau</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="Amlinelliad o&#x27;r cwrs"><i class="sidebar-icon" aria-hidden="true"></i><span>Amlinelliad o&#x27;r cwrs</span></summary><nav aria-label="Amlinelliad o&#x27;r cwrs"><a class="lesson-link" href="/w3school/cy/html/"><span>Trosolwg o&#x27;r cwrs</span></a><section><h3>Strwythur a thestun</h3><a class="lesson-link" href="/w3school/cy/html/first-page/"><span class="ordinal">01</span><span>Ble mae tudalen yn dechrau?</span></a><a class="lesson-link" href="/w3school/cy/html/dom-tree/"><span class="ordinal">02</span><span>Sut mae tagiau&#x27;n dod yn goeden?</span></a><a class="lesson-link" href="/w3school/cy/html/text/"><span class="ordinal">03</span><span>Rhowch hierarchaeth i eiriau</span></a><a class="lesson-link" href="/w3school/cy/html/lists/"><span class="ordinal">04</span><span>Pryd mae trefn yn bwysig?</span></a></section><section><h3>Cysylltiadau a data</h3><a class="lesson-link" href="/w3school/cy/html/links/"><span class="ordinal">05</span><span>Sut mae dolen yn dod o hyd i&#x27;w tharged?</span></a><a class="lesson-link" href="/w3school/cy/html/images/"><span class="ordinal">06</span><span>Beth sy&#x27;n digwydd os bydd delwedd ar goll?</span></a><a class="lesson-link" href="/w3school/cy/html/tables/"><span class="ordinal">07</span><span>Darllenwch dabl fesul rhes a cholofn</span></a><a class="lesson-link" href="/w3school/cy/html/styles/"><span class="ordinal">08</span><span>Pa elfennau sy&#x27;n rhannu arddull?</span></a></section><section><h3>Cynllun a rhyngweithio</h3><a class="lesson-link" href="/w3school/cy/html/landmarks/"><span class="ordinal">09</span><span>Rhowch fap i&#x27;r dudalen</span></a><a class="lesson-link" href="/w3school/cy/html/forms/"><span class="ordinal">10</span><span>Cysylltwch label i faes</span></a><a class="lesson-link" href="/w3school/cy/html/details/"><span class="ordinal">11</span><span>Datgelu arsylwad cudd</span></a><a class="lesson-link" href="/w3school/cy/html/field-guide/"><span class="ordinal">12</span><span>Adeiladwch eich canllaw maes eich hun</span></a></section><section><h3>Penodau darluniadol</h3><a class="lesson-link" href="/w3school/cy/html/markup/"><span class="ordinal">13</span><span>Ffeiliau, elfennau a phriodoleddau</span></a><a class="lesson-link" href="/w3school/cy/html/reading/"><span class="ordinal">14</span><span>Testun, dyfyniadau a chymeriadau</span></a><a class="lesson-link" href="/w3school/cy/html/type-and-color/"><span class="ordinal">15</span><span>Darllen math a chymysgu lliwiau</span></a><a class="lesson-link" href="/w3school/cy/html/paint/"><span class="ordinal">16</span><span>Lliw a CSS</span></a><a class="lesson-link" href="/w3school/cy/html/paths/"><span class="ordinal">17</span><span>Dolenni, llwybrau a thudalennau wedi&#x27;u mewnosod</span></a><a class="lesson-link" href="/w3school/cy/html/image-tools/"><span class="ordinal">18</span><span>Delweddau a ffynonellau ymatebol</span></a><a class="lesson-link" href="/w3school/cy/html/table-lab/"><span class="ordinal">19</span><span>Anatomeg bwrdd</span></a><a class="lesson-link" href="/w3school/cy/html/page-layout/"><span class="ordinal">20</span><span>Cynllun a dyluniad ymatebol</span></a><a class="lesson-link" href="/w3school/cy/html/form-controls/"><span class="ordinal">21</span><span>Dewis rheolydd ffurflen</span></a><a class="lesson-link" href="/w3school/cy/html/input-reference/"><span class="ordinal">22</span><span>Mathau o fewnbwn a manylion cyflwyno</span></a><a class="lesson-link" href="/w3school/cy/html/dialogs/"><span class="ordinal">23</span><span>Botymau, deialogau a ffocws</span></a><a class="lesson-link" href="/w3school/cy/html/vector-media/"><span class="ordinal">24</span><span>Graffeg, fideo a sain</span></a><a class="lesson-link" href="/w3school/cy/html/inclusive/"><span class="ordinal">25</span><span>Hygyrchedd trwy ryngweithio</span></a><a class="lesson-link" href="/w3school/cy/html/browser-apis/" aria-current="page"><span class="ordinal">26</span><span>APIs porwr mewn lluniau</span></a><div class="topic-links" role="group" aria-label="Pynciau yn y bennod hon"><a class="" href="#javascript">Marcio, digwyddiad, diweddariad</a><a class="" href="#geolocation">Geoleoliad a chaniatâd</a><a class="" href="#drag">Llusgo a gollwng</a><a class="" href="#popover">Agor a diystyru popover</a><a class="" href="#storage">Storfa leol a sesiwn</a><a class="" href="#worker">Symud gwaith oddi ar y prif edefyn</a><a class="" href="#events">Digwyddiadau a anfonwyd gan y gweinydd</a></div><a class="lesson-link" href="/w3school/cy/html/publishing/"><span class="ordinal">27</span><span>Perfformiad a darganfyddiad</span></a></section><section><h3>Prosiectau a chyfeirio</h3><a class="lesson-link" href="/w3school/cy/html/mini-projects/"><span class="ordinal">28</span><span>Wyth prosiect gweledol</span></a><a class="lesson-link" href="/w3school/cy/html/field-reference/"><span class="ordinal">29</span><span>Cyfeirnod HTML gweledol</span></a><a class="lesson-link" href="/w3school/cy/html/reference-map/"><span class="ordinal">30</span><span>O gwestiwn i gyfeiriad</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>APIs porwr mewn lluniau</h1></header><section class="topic-card" id="javascript">
+  <h2>Marcio, digwyddiad, diweddariad</h2>
+  <p>Cliciwch y botwm. Mae&#x27;r triniwr yn newid un nod allbwn; gweddill y dudalen yn aros yn ei le.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Ffynhonnell HTML</h3><pre dir="ltr"><code>&lt;button id=&quot;add&quot;&gt;+1&lt;/button&gt; &lt;output id=&quot;n&quot;&gt;0&lt;/output&gt;
+&lt;script&gt;add.onclick = () =&gt; { n.value = Number(n.value) + 1 };&lt;/script&gt;</code></pre><div class="topic-editor" hidden data-edit="Golygu HTML" data-run="Dangos canlyniad" data-retry="Ceisiwch eto"><textarea aria-label="Golygu HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Golygu HTML</button><button type="button" data-reset-topic>Ailosod</button></div></div>
+    <div class="topic-result"><h3>Rhagolwg porwr</h3><iframe title="Marcio, digwyddiad, diweddariad · Rhagolwg porwr" src="/w3school/assets/demos/html/browser-apis/javascript.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="geolocation">
+  <h2>Geoleoliad a chaniatâd</h2>
+  <p>Mae&#x27;r porwr yn gofyn am ganiatâd cyn dychwelyd cyfesurynnau. Mae&#x27;r cyfesurynnau sampl hyn yn dangos ymateb llwyddiannus.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>JavaScript</h3><pre dir="ltr"><code>navigator.geolocation.getCurrentPosition(
+  p =&gt; draw(p.coords.latitude, p.coords.longitude),
+  e =&gt; showError(e.code)
+);</code></pre></div>
+    <div class="topic-result"><h3>Diagram</h3><iframe title="Geoleoliad a chaniatâd · Diagram" src="/w3school/assets/demos/html/browser-apis/geolocation.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="drag">
+  <h2>Llusgo a gollwng</h2>
+  <p>Llusgwch y seren i&#x27;r targed neu dewiswch hi trwy glicio. Mae&#x27;r targed gollwng yn canslo dragover fel y gall dderbyn y gostyngiad.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Ffynhonnell HTML</h3><pre dir="ltr"><code>&lt;button draggable=&quot;true&quot; id=&quot;star&quot;&gt;★&lt;/button&gt;
+&lt;button id=&quot;zone&quot;&gt;▢&lt;/button&gt;
+&lt;script&gt;
+star.ondragstart = e =&gt; e.dataTransfer.setData(&quot;text/plain&quot;,&quot;★&quot;);
+zone.ondragover = e =&gt; e.preventDefault();
+zone.ondrop = e =&gt; { e.preventDefault(); zone.textContent=e.dataTransfer.getData(&quot;text/plain&quot;); };
+star.onclick = () =&gt; zone.focus(); zone.onclick = () =&gt; zone.textContent=&quot;★&quot;;
+&lt;/script&gt;</code></pre><div class="topic-editor" hidden data-edit="Golygu HTML" data-run="Dangos canlyniad" data-retry="Ceisiwch eto"><textarea aria-label="Golygu HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Golygu HTML</button><button type="button" data-reset-topic>Ailosod</button></div></div>
+    <div class="topic-result"><h3>Rhagolwg porwr</h3><iframe title="Llusgo a gollwng · Rhagolwg porwr" src="/w3school/assets/demos/html/browser-apis/drag.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="popover">
+  <h2>Agor a diystyru popover</h2>
+  <p>Agorwch y nodyn, yna pwyswch Escape neu cliciwch y tu allan. Gellir gwrthod popover heb driniwr digwyddiad wedi&#x27;i deilwra.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Ffynhonnell HTML</h3><pre dir="ltr"><code>&lt;button popovertarget=&quot;note&quot;&gt;☾ ?&lt;/button&gt;
+&lt;div popover id=&quot;note&quot;&gt;☾　21:00 UTC&lt;/div&gt;</code></pre><div class="topic-editor" hidden data-edit="Golygu HTML" data-run="Dangos canlyniad" data-retry="Ceisiwch eto"><textarea aria-label="Golygu HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Golygu HTML</button><button type="button" data-reset-topic>Ailosod</button></div></div>
+    <div class="topic-result"><h3>Rhagolwg porwr</h3><iframe title="Agor a diystyru popover · Rhagolwg porwr" src="/w3school/assets/demos/html/browser-apis/popover.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="storage">
+  <h2>Storfa leol a sesiwn</h2>
+  <p>Mae&#x27;r ddau yn storio llinynnau gan allwedd. Gall storio lleol oroesi&#x27;r tab; mae storfa sesiwn yn perthyn i&#x27;r sesiwn tab honno. Mae&#x27;r blychau&#x27;n dangos allwedd sydd wedi&#x27;i chadw a&#x27;i gwerth a ddychwelwyd.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>JavaScript</h3><pre dir="ltr"><code>localStorage.setItem(&quot;sky&quot;,&quot;Moon&quot;);
+localStorage.getItem(&quot;sky&quot;); // &quot;Moon&quot;
+sessionStorage.setItem(&quot;step&quot;,&quot;2&quot;);</code></pre></div>
+    <div class="topic-result"><h3>Diagram</h3><iframe title="Storfa leol a sesiwn · Diagram" src="/w3school/assets/demos/html/browser-apis/storage.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="worker">
+  <h2>Symud gwaith oddi ar y prif edefyn</h2>
+  <p>Anfon rhif at weithiwr a derbyn y canlyniad fel neges. Ni all y gweithiwr ddiweddaru&#x27;r ddogfen yn uniongyrchol.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>JavaScript</h3><pre dir="ltr"><code>// main.js
+const w = new Worker(&quot;double.js&quot;);
+w.onmessage = e =&gt; display(e.data);
+w.postMessage(21);
+// double.js
+onmessage = e =&gt; postMessage(e.data * 2);</code></pre></div>
+    <div class="topic-result"><h3>Diagram</h3><iframe title="Symud gwaith oddi ar y prif edefyn · Diagram" src="/w3school/assets/demos/html/browser-apis/worker.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="events">
+  <h2>Digwyddiadau a anfonwyd gan y gweinydd</h2>
+  <p>Mae un cysylltiad parhaus yn cario digwyddiadau lluosog o weinydd i borwr. Cliciwch y saeth i gamu trwy ddarlun lleol o&#x27;r nant.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>JavaScript</h3><pre dir="ltr"><code>const stream = new EventSource(&quot;/sky-stream&quot;);
+stream.onmessage = e =&gt; display(e.data);
+// server: text/event-stream
+// data: 21:01 followed by a blank line</code></pre></div>
+    <div class="topic-result"><h3>Diagram</h3><iframe title="Digwyddiadau a anfonwyd gan y gweinydd · Diagram" src="/w3school/assets/demos/html/browser-apis/events.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<nav class="paging"><a href="/w3school/cy/html/inclusive/"><small>Gwers flaenorol</small>Hygyrchedd trwy ryngweithio</a><a href="/w3school/cy/html/publishing/"><small>Gwers nesaf</small>Perfformiad a darganfyddiad</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

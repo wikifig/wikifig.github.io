@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="co" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>Accessibilità per interazzione · HTML in imagine · WikiFig</title>
+<meta name="description" content="Una sola icona dice pocu à un lettore di schermu. U nome accessibile etichetta a so azzione. Preferite i cuntrolli nativi.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/co/html/inclusive/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/atlas.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/co/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/co/html/">HTML</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/co/html/inclusive/">Accessibilità per interazzione</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="Schema di u corsu"><i class="sidebar-icon" aria-hidden="true"></i><span>Schema di u corsu</span></summary><nav aria-label="Schema di u corsu"><a class="lesson-link" href="/w3school/co/html/"><span>Panoramica di u corsu</span></a><section><h3>Struttura è testu</h3><a class="lesson-link" href="/w3school/co/html/first-page/"><span class="ordinal">01</span><span>Induve principia una pagina?</span></a><a class="lesson-link" href="/w3school/co/html/dom-tree/"><span class="ordinal">02</span><span>Cumu e tag diventanu un arbre?</span></a><a class="lesson-link" href="/w3school/co/html/text/"><span class="ordinal">03</span><span>Dà e parolle una gerarchia</span></a><a class="lesson-link" href="/w3school/co/html/lists/"><span class="ordinal">04</span><span>Quandu importa l&#x27;ordine?</span></a></section><section><h3>Ligami è dati</h3><a class="lesson-link" href="/w3school/co/html/links/"><span class="ordinal">05</span><span>Cumu un ligame trova u so mira?</span></a><a class="lesson-link" href="/w3school/co/html/images/"><span class="ordinal">06</span><span>Chì succede se manca una maghjina?</span></a><a class="lesson-link" href="/w3school/co/html/tables/"><span class="ordinal">07</span><span>Leghjite una tavola per fila è colonna</span></a><a class="lesson-link" href="/w3school/co/html/styles/"><span class="ordinal">08</span><span>Chì elementi sparte un stile?</span></a></section><section><h3>Disposizione è interazione</h3><a class="lesson-link" href="/w3school/co/html/landmarks/"><span class="ordinal">09</span><span>Dà a pagina una mappa</span></a><a class="lesson-link" href="/w3school/co/html/forms/"><span class="ordinal">10</span><span>Cunnette una etichetta à un campu</span></a><a class="lesson-link" href="/w3school/co/html/details/"><span class="ordinal">11</span><span>Revelà una osservazione oculta</span></a><a class="lesson-link" href="/w3school/co/html/field-guide/"><span class="ordinal">12</span><span>Custruite a vostra propria guida di campu</span></a></section><section><h3>Capituli illustrati</h3><a class="lesson-link" href="/w3school/co/html/markup/"><span class="ordinal">13</span><span>File, elementi è attributi</span></a><a class="lesson-link" href="/w3school/co/html/reading/"><span class="ordinal">14</span><span>Testu, citazioni è caratteri</span></a><a class="lesson-link" href="/w3school/co/html/type-and-color/"><span class="ordinal">15</span><span>Tipu di lettura è mischjà i culori</span></a><a class="lesson-link" href="/w3school/co/html/paint/"><span class="ordinal">16</span><span>Culore è CSS</span></a><a class="lesson-link" href="/w3school/co/html/paths/"><span class="ordinal">17</span><span>Ligami, percorsi è pagine incrustate</span></a><a class="lesson-link" href="/w3school/co/html/image-tools/"><span class="ordinal">18</span><span>Immagini è fonti responsive</span></a><a class="lesson-link" href="/w3school/co/html/table-lab/"><span class="ordinal">19</span><span>Anatomia di una tavula</span></a><a class="lesson-link" href="/w3school/co/html/page-layout/"><span class="ordinal">20</span><span>Disegnu è cuncepimentu responsive</span></a><a class="lesson-link" href="/w3school/co/html/form-controls/"><span class="ordinal">21</span><span>Sceglie un cuntrollu di forma</span></a><a class="lesson-link" href="/w3school/co/html/input-reference/"><span class="ordinal">22</span><span>Tipi di input è dettagli di sottumissione</span></a><a class="lesson-link" href="/w3school/co/html/dialogs/"><span class="ordinal">23</span><span>Buttons, dialoghi è focus</span></a><a class="lesson-link" href="/w3school/co/html/vector-media/"><span class="ordinal">24</span><span>Grafica, video è sonu</span></a><a class="lesson-link" href="/w3school/co/html/inclusive/" aria-current="page"><span class="ordinal">25</span><span>Accessibilità per interazzione</span></a><div class="topic-links" role="group" aria-label="Temi in stu capitulu"><a class="" href="#names">Nomi accessibili è ARIA</a><a class="" href="#state">Statu è cuntenutu allargatu</a><a class="" href="#focus">Focus di tastiera è tabindex</a><a class="" href="#skip">Saltà a navigazione</a><a class="" href="#contrast">Cuntrastu pudete vede</a><a class="" href="#landmarks">Punti di riferimentu per a navigazione</a></div><a class="lesson-link" href="/w3school/co/html/browser-apis/"><span class="ordinal">26</span><span>API di u navigatore in imagine</span></a><a class="lesson-link" href="/w3school/co/html/publishing/"><span class="ordinal">27</span><span>Prestazione è scuperta</span></a></section><section><h3>Prughjetti è riferimentu</h3><a class="lesson-link" href="/w3school/co/html/mini-projects/"><span class="ordinal">28</span><span>Ottu prughjetti visuali</span></a><a class="lesson-link" href="/w3school/co/html/field-reference/"><span class="ordinal">29</span><span>Riferimentu HTML visuale</span></a><a class="lesson-link" href="/w3school/co/html/reference-map/"><span class="ordinal">30</span><span>Da quistione à riferenza</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>Accessibilità per interazzione</h1></header><section class="topic-card" id="names">
+  <h2>Nomi accessibili è ARIA</h2>
+  <p>Una sola icona dice pocu à un lettore di schermu. U nome accessibile etichetta a so azzione. Preferite i cuntrolli nativi.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Fonte HTML</h3><pre dir="ltr"><code>&lt;button aria-label=&quot;Play audio&quot;&gt;▶&lt;/button&gt;</code></pre></div>
+    <div class="topic-result"><h3>Diagramu</h3><iframe title="Nomi accessibili è ARIA · Diagramu" src="/w3school/assets/demos/html/inclusive/names.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="state">
+  <h2>Statu è cuntenutu allargatu</h2>
+  <p>Press a divulgazione. U riassuntu nativu supporta l&#x27;attivazione di u teclatu è informa s&#x27;ellu hè allargatu.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Fonte HTML</h3><pre dir="ltr"><code>&lt;details&gt;&lt;summary&gt;☾ Moon&lt;/summary&gt;&lt;p&gt;21:00 UTC&lt;/p&gt;&lt;/details&gt;</code></pre><div class="topic-editor" hidden data-edit="Edit HTML" data-run="Mostra u risultatu" data-retry="Pruvate di novu"><textarea aria-label="Edit HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Edit HTML</button><button type="button" data-reset-topic>Resettate</button></div></div>
+    <div class="topic-result"><h3>Anteprima di u navigatore</h3><iframe title="Statu è cuntenutu allargatu · Anteprima di u navigatore" src="/w3school/assets/demos/html/inclusive/state.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="focus">
+  <h2>Focus di tastiera è tabindex</h2>
+  <p>A tabulazione si move attraversu questi cuntrolli in ordine di documentu. Un tabindex zero aghjunghje un elementu persunalizatu à a sequenza.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Fonte HTML</h3><pre dir="ltr"><code>&lt;button&gt;A&lt;/button&gt; &lt;span tabindex=&quot;0&quot;&gt;B&lt;/span&gt; &lt;button&gt;C&lt;/button&gt;</code></pre><div class="topic-editor" hidden data-edit="Edit HTML" data-run="Mostra u risultatu" data-retry="Pruvate di novu"><textarea aria-label="Edit HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Edit HTML</button><button type="button" data-reset-topic>Resettate</button></div></div>
+    <div class="topic-result"><h3>Anteprima di u navigatore</h3><iframe title="Focus di tastiera è tabindex · Anteprima di u navigatore" src="/w3school/assets/demos/html/inclusive/focus.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="skip">
+  <h2>Saltà a navigazione</h2>
+  <p>U ligame di salta punta à u principale. Attivatelu per move u focus oltre a navigazione.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Fonte HTML</h3><pre dir="ltr"><code>&lt;a href=&quot;#story&quot;&gt;↓ Main&lt;/a&gt;&lt;nav&gt;A · B · C&lt;/nav&gt;
+&lt;main id=&quot;story&quot; tabindex=&quot;-1&quot;&gt;☾ Moon&lt;/main&gt;</code></pre><div class="topic-editor" hidden data-edit="Edit HTML" data-run="Mostra u risultatu" data-retry="Pruvate di novu"><textarea aria-label="Edit HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Edit HTML</button><button type="button" data-reset-topic>Resettate</button></div></div>
+    <div class="topic-result"><h3>Anteprima di u navigatore</h3><iframe title="Saltà a navigazione · Anteprima di u navigatore" src="/w3school/assets/demos/html/inclusive/skip.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="contrast">
+  <h2>Cuntrastu pudete vede</h2>
+  <p>Compara u listessu testu nantu à u biancu. A tinta più scura hè più faciule da distingue.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Fonte HTML</h3><pre dir="ltr"><code>&lt;p style=&quot;color:#aaa;background:white&quot;&gt;Aa · 21:00&lt;/p&gt;
+&lt;p style=&quot;color:#243934;background:white&quot;&gt;Aa · 21:00&lt;/p&gt;</code></pre><div class="topic-editor" hidden data-edit="Edit HTML" data-run="Mostra u risultatu" data-retry="Pruvate di novu"><textarea aria-label="Edit HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Edit HTML</button><button type="button" data-reset-topic>Resettate</button></div></div>
+    <div class="topic-result"><h3>Anteprima di u navigatore</h3><iframe title="Cuntrastu pudete vede · Anteprima di u navigatore" src="/w3school/assets/demos/html/inclusive/contrast.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="landmarks">
+  <h2>Punti di riferimentu per a navigazione</h2>
+  <p>Dui punti di riferimentu di navigazione necessitanu nomi distinti. U puntu di riferimentu principale furnisce un scopu di saltu per a tecnulugia assistiva.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Fonte HTML</h3><pre dir="ltr"><code>&lt;nav aria-label=&quot;Courses&quot;&gt;HTML · CSS&lt;/nav&gt;
+&lt;main&gt;☾ Moon&lt;/main&gt;
+&lt;nav aria-label=&quot;Chapters&quot;&gt;01 · 02&lt;/nav&gt;</code></pre><div class="topic-editor" hidden data-edit="Edit HTML" data-run="Mostra u risultatu" data-retry="Pruvate di novu"><textarea aria-label="Edit HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Edit HTML</button><button type="button" data-reset-topic>Resettate</button></div></div>
+    <div class="topic-result"><h3>Anteprima di u navigatore</h3><iframe title="Punti di riferimentu per a navigazione · Anteprima di u navigatore" src="/w3school/assets/demos/html/inclusive/landmarks.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<nav class="paging"><a href="/w3school/co/html/vector-media/"><small>Lezione precedente</small>Grafica, video è sonu</a><a href="/w3school/co/html/browser-apis/"><small>Prossima lezzione</small>API di u navigatore in imagine</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

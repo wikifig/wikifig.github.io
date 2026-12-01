@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="th" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>การเลือกตัวควบคุมแบบฟอร์ม · HTML ในภาพ · WikiFig</title>
+<meta name="description" content="ปุ่มตัวเลือกที่มีชื่อเดียวกันมีทางเลือกเดียว สามารถเลือกช่องทำเครื่องหมายได้ทั้งคู่">
+<link rel="canonical" href="https://wikifig.github.io/w3school/th/html/form-controls/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/atlas.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/th/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/th/html/">HTML</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/th/html/form-controls/">การเลือกตัวควบคุมแบบฟอร์ม</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="โครงร่างหลักสูตร"><i class="sidebar-icon" aria-hidden="true"></i><span>โครงร่างหลักสูตร</span></summary><nav aria-label="โครงร่างหลักสูตร"><a class="lesson-link" href="/w3school/th/html/"><span>ภาพรวมหลักสูตร</span></a><section><h3>โครงสร้างและข้อความ</h3><a class="lesson-link" href="/w3school/th/html/first-page/"><span class="ordinal">01</span><span>เพจเริ่มต้นที่ไหน?</span></a><a class="lesson-link" href="/w3school/th/html/dom-tree/"><span class="ordinal">02</span><span>แท็กจะกลายเป็นต้นไม้ได้อย่างไร</span></a><a class="lesson-link" href="/w3school/th/html/text/"><span class="ordinal">03</span><span>ให้คำมีลำดับชั้น</span></a><a class="lesson-link" href="/w3school/th/html/lists/"><span class="ordinal">04</span><span>คำสั่งซื้อมีความสำคัญเมื่อใด?</span></a></section><section><h3>ลิงค์และข้อมูล</h3><a class="lesson-link" href="/w3school/th/html/links/"><span class="ordinal">05</span><span>ลิงค์ค้นหาเป้าหมายได้อย่างไร?</span></a><a class="lesson-link" href="/w3school/th/html/images/"><span class="ordinal">06</span><span>จะเกิดอะไรขึ้นหากภาพหายไป?</span></a><a class="lesson-link" href="/w3school/th/html/tables/"><span class="ordinal">07</span><span>อ่านตารางทีละแถวและคอลัมน์</span></a><a class="lesson-link" href="/w3school/th/html/styles/"><span class="ordinal">08</span><span>องค์ประกอบใดมีสไตล์เหมือนกัน?</span></a></section><section><h3>เค้าโครงและการโต้ตอบ</h3><a class="lesson-link" href="/w3school/th/html/landmarks/"><span class="ordinal">09</span><span>มอบแผนที่ให้กับเพจ</span></a><a class="lesson-link" href="/w3school/th/html/forms/"><span class="ordinal">10</span><span>เชื่อมต่อป้ายกำกับกับฟิลด์</span></a><a class="lesson-link" href="/w3school/th/html/details/"><span class="ordinal">11</span><span>เผยข้อสังเกตที่ซ่อนอยู่</span></a><a class="lesson-link" href="/w3school/th/html/field-guide/"><span class="ordinal">12</span><span>สร้างคู่มือภาคสนามของคุณเอง</span></a></section><section><h3>บทที่มีภาพประกอบ</h3><a class="lesson-link" href="/w3school/th/html/markup/"><span class="ordinal">13</span><span>ไฟล์ องค์ประกอบ และคุณลักษณะ</span></a><a class="lesson-link" href="/w3school/th/html/reading/"><span class="ordinal">14</span><span>ข้อความ คำพูด และตัวอักษร</span></a><a class="lesson-link" href="/w3school/th/html/type-and-color/"><span class="ordinal">15</span><span>ประเภทการอ่านและการผสมสี</span></a><a class="lesson-link" href="/w3school/th/html/paint/"><span class="ordinal">16</span><span>สีและ CSS</span></a><a class="lesson-link" href="/w3school/th/html/paths/"><span class="ordinal">17</span><span>ลิงก์ เส้นทาง และหน้าที่ฝังไว้</span></a><a class="lesson-link" href="/w3school/th/html/image-tools/"><span class="ordinal">18</span><span>รูปภาพและแหล่งที่มาที่ตอบสนอง</span></a><a class="lesson-link" href="/w3school/th/html/table-lab/"><span class="ordinal">19</span><span>กายวิภาคของตาราง</span></a><a class="lesson-link" href="/w3school/th/html/page-layout/"><span class="ordinal">20</span><span>เค้าโครงและการออกแบบที่ตอบสนอง</span></a><a class="lesson-link" href="/w3school/th/html/form-controls/" aria-current="page"><span class="ordinal">21</span><span>การเลือกตัวควบคุมแบบฟอร์ม</span></a><div class="topic-links" role="group" aria-label="หัวข้อในบทนี้"><a class="" href="#choices">ปุ่มตัวเลือกและช่องทำเครื่องหมาย</a><a class="" href="#types">ประเภทอินพุต</a><a class="" href="#fields">เลือก รายการข้อมูล และพื้นที่ข้อความ</a><a class="" href="#fieldset">การจัดกลุ่มสาขาที่เกี่ยวข้อง</a><a class="" href="#validation">ต้องระบุ ช่วงและความยาว</a><a class="" href="#attributes">แก้ไขได้ อ่านอย่างเดียว และปิดการใช้งาน</a><a class="" href="#submission">การแทนที่การกระทำ วิธีการ และแบบฟอร์ม</a><a class="" href="#button">ประเภทปุ่ม</a></div><a class="lesson-link" href="/w3school/th/html/input-reference/"><span class="ordinal">22</span><span>ประเภทอินพุตและรายละเอียดการส่ง</span></a><a class="lesson-link" href="/w3school/th/html/dialogs/"><span class="ordinal">23</span><span>ปุ่ม กล่องโต้ตอบ และโฟกัส</span></a><a class="lesson-link" href="/w3school/th/html/vector-media/"><span class="ordinal">24</span><span>กราฟิก วิดีโอ และเสียง</span></a><a class="lesson-link" href="/w3school/th/html/inclusive/"><span class="ordinal">25</span><span>การเข้าถึงโดยการโต้ตอบ</span></a><a class="lesson-link" href="/w3school/th/html/browser-apis/"><span class="ordinal">26</span><span>เบราว์เซอร์ API ในรูปภาพ</span></a><a class="lesson-link" href="/w3school/th/html/publishing/"><span class="ordinal">27</span><span>ประสิทธิภาพและการค้นพบ</span></a></section><section><h3>โครงการและการอ้างอิง</h3><a class="lesson-link" href="/w3school/th/html/mini-projects/"><span class="ordinal">28</span><span>แปดโครงการภาพ</span></a><a class="lesson-link" href="/w3school/th/html/field-reference/"><span class="ordinal">29</span><span>การอ้างอิง HTML แบบวิชวล</span></a><a class="lesson-link" href="/w3school/th/html/reference-map/"><span class="ordinal">30</span><span>จากคำถามสู่การอ้างอิง</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>การเลือกตัวควบคุมแบบฟอร์ม</h1></header><section class="topic-card" id="choices">
+  <h2>ปุ่มตัวเลือกและช่องทำเครื่องหมาย</h2>
+  <p>ปุ่มตัวเลือกที่มีชื่อเดียวกันมีทางเลือกเดียว สามารถเลือกช่องทำเครื่องหมายได้ทั้งคู่</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>แหล่งที่มา HTML</h3><pre dir="ltr"><code>&lt;label&gt;&lt;input type=&quot;radio&quot; name=&quot;sky&quot; checked&gt; N&lt;/label&gt;
+&lt;label&gt;&lt;input type=&quot;radio&quot; name=&quot;sky&quot;&gt; S&lt;/label&gt;&lt;hr&gt;
+&lt;label&gt;&lt;input type=&quot;checkbox&quot;&gt; A&lt;/label&gt;
+&lt;label&gt;&lt;input type=&quot;checkbox&quot;&gt; B&lt;/label&gt;</code></pre><div class="topic-editor" hidden data-edit="แก้ไข HTML" data-run="แสดงผล" data-retry="ลองอีกครั้ง"><textarea aria-label="แก้ไข HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>แก้ไข HTML</button><button type="button" data-reset-topic>รีเซ็ต</button></div></div>
+    <div class="topic-result"><h3>การแสดงตัวอย่างเบราว์เซอร์</h3><iframe title="ปุ่มตัวเลือกและช่องทำเครื่องหมาย · การแสดงตัวอย่างเบราว์เซอร์" src="/w3school/assets/demos/html/form-controls/choices.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="types">
+  <h2>ประเภทอินพุต</h2>
+  <p>วันที่ ตัวเลข ช่วง และสีทำให้เบราว์เซอร์มีการควบคุมที่แตกต่างกัน ลองเปลี่ยนแต่ละค่า</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>แหล่งที่มา HTML</h3><pre dir="ltr"><code>&lt;input type=&quot;date&quot; aria-label=&quot;Date&quot;&gt;
+&lt;input type=&quot;number&quot; min=&quot;0&quot; value=&quot;3&quot; aria-label=&quot;Count&quot;&gt;
+&lt;input type=&quot;range&quot; aria-label=&quot;Angle&quot;&gt;
+&lt;input type=&quot;color&quot; value=&quot;#19786b&quot; aria-label=&quot;Color&quot;&gt;</code></pre><div class="topic-editor" hidden data-edit="แก้ไข HTML" data-run="แสดงผล" data-retry="ลองอีกครั้ง"><textarea aria-label="แก้ไข HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>แก้ไข HTML</button><button type="button" data-reset-topic>รีเซ็ต</button></div></div>
+    <div class="topic-result"><h3>การแสดงตัวอย่างเบราว์เซอร์</h3><iframe title="ประเภทอินพุต · การแสดงตัวอย่างเบราว์เซอร์" src="/w3school/assets/demos/html/form-controls/types.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="fields">
+  <h2>เลือก รายการข้อมูล และพื้นที่ข้อความ</h2>
+  <p>การเลือกเป็นการจำกัดตัวเลือก รายการข้อมูลแนะนำค่าแต่ยอมรับข้อความอื่น พื้นที่ข้อความจะรักษาการขึ้นบรรทัดใหม่</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>แหล่งที่มา HTML</h3><pre dir="ltr"><code>&lt;select aria-label=&quot;Sky&quot;&gt;&lt;option&gt;Moon&lt;/option&gt;&lt;option&gt;Mars&lt;/option&gt;&lt;/select&gt;
+&lt;input aria-label=&quot;Sky search&quot; list=&quot;sky&quot;&gt;&lt;datalist id=&quot;sky&quot;&gt;&lt;option value=&quot;Moon&quot;&gt;&lt;/datalist&gt;
+&lt;textarea aria-label=&quot;Notes&quot;&gt;21:00
+Moonrise&lt;/textarea&gt;</code></pre><div class="topic-editor" hidden data-edit="แก้ไข HTML" data-run="แสดงผล" data-retry="ลองอีกครั้ง"><textarea aria-label="แก้ไข HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>แก้ไข HTML</button><button type="button" data-reset-topic>รีเซ็ต</button></div></div>
+    <div class="topic-result"><h3>การแสดงตัวอย่างเบราว์เซอร์</h3><iframe title="เลือก รายการข้อมูล และพื้นที่ข้อความ · การแสดงตัวอย่างเบราว์เซอร์" src="/w3school/assets/demos/html/form-controls/fields.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="fieldset">
+  <h2>การจัดกลุ่มสาขาที่เกี่ยวข้อง</h2>
+  <p>ชุดเขตข้อมูลล้อมรอบการควบคุมที่เกี่ยวข้อง ตำนานของมันตั้งชื่อกลุ่มโดยรวม</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>แหล่งที่มา HTML</h3><pre dir="ltr"><code>&lt;fieldset&gt;&lt;legend&gt;UTC&lt;/legend&gt;
+&lt;label&gt;Start &lt;input type=&quot;time&quot;&gt;&lt;/label&gt;
+&lt;label&gt;End &lt;input type=&quot;time&quot;&gt;&lt;/label&gt;&lt;/fieldset&gt;</code></pre><div class="topic-editor" hidden data-edit="แก้ไข HTML" data-run="แสดงผล" data-retry="ลองอีกครั้ง"><textarea aria-label="แก้ไข HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>แก้ไข HTML</button><button type="button" data-reset-topic>รีเซ็ต</button></div></div>
+    <div class="topic-result"><h3>การแสดงตัวอย่างเบราว์เซอร์</h3><iframe title="การจัดกลุ่มสาขาที่เกี่ยวข้อง · การแสดงตัวอย่างเบราว์เซอร์" src="/w3school/assets/demos/html/form-controls/fieldset.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="validation">
+  <h2>ต้องระบุ ช่วงและความยาว</h2>
+  <p>ส่งค่าว่างแล้วส่งค่านอกขีดจำกัด การตรวจสอบเบราว์เซอร์จะหยุดทั้งสองอย่าง</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>แหล่งที่มา HTML</h3><pre dir="ltr"><code>&lt;form&gt;&lt;label&gt;1–9 &lt;input type=&quot;number&quot; required min=&quot;1&quot; max=&quot;9&quot;&gt;&lt;/label&gt;
+&lt;button&gt;✓&lt;/button&gt;&lt;/form&gt;</code></pre><div class="topic-editor" hidden data-edit="แก้ไข HTML" data-run="แสดงผล" data-retry="ลองอีกครั้ง"><textarea aria-label="แก้ไข HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>แก้ไข HTML</button><button type="button" data-reset-topic>รีเซ็ต</button></div></div>
+    <div class="topic-result"><h3>การแสดงตัวอย่างเบราว์เซอร์</h3><iframe title="ต้องระบุ ช่วงและความยาว · การแสดงตัวอย่างเบราว์เซอร์" src="/w3school/assets/demos/html/form-controls/validation.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="attributes">
+  <h2>แก้ไขได้ อ่านอย่างเดียว และปิดการใช้งาน</h2>
+  <p>แก้ไขได้เฉพาะช่องแรกเท่านั้น มีการส่งฟิลด์แบบอ่านอย่างเดียว ฟิลด์ที่ปิดใช้งานจะถูกละเว้น</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>แหล่งที่มา HTML</h3><pre dir="ltr"><code>&lt;input aria-label=&quot;A&quot; name=&quot;a&quot; value=&quot;A&quot;&gt;
+&lt;input aria-label=&quot;B&quot; name=&quot;b&quot; value=&quot;B&quot; readonly&gt;
+&lt;input aria-label=&quot;C&quot; name=&quot;c&quot; value=&quot;C&quot; disabled&gt;</code></pre><div class="topic-editor" hidden data-edit="แก้ไข HTML" data-run="แสดงผล" data-retry="ลองอีกครั้ง"><textarea aria-label="แก้ไข HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>แก้ไข HTML</button><button type="button" data-reset-topic>รีเซ็ต</button></div></div>
+    <div class="topic-result"><h3>การแสดงตัวอย่างเบราว์เซอร์</h3><iframe title="แก้ไขได้ อ่านอย่างเดียว และปิดการใช้งาน · การแสดงตัวอย่างเบราว์เซอร์" src="/w3school/assets/demos/html/form-controls/attributes.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="submission">
+  <h2>การแทนที่การกระทำ วิธีการ และแบบฟอร์ม</h2>
+  <p>การดำเนินการเลือกจุดหมายปลายทาง ปุ่มส่งสามารถแทนที่วิธีการของแบบฟอร์มและปลายทางสำหรับการส่งเพียงครั้งเดียว</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>แหล่งที่มา HTML</h3><pre dir="ltr"><code>&lt;form action=&quot;/search&quot; method=&quot;get&quot;&gt;
+ &lt;input name=&quot;q&quot; value=&quot;moon&quot;&gt;
+ &lt;button&gt;GET&lt;/button&gt;
+ &lt;button formaction=&quot;/save&quot; formmethod=&quot;post&quot;&gt;POST&lt;/button&gt;
+&lt;/form&gt;</code></pre></div>
+    <div class="topic-result"><h3>แผนภาพ</h3><iframe title="การแทนที่การกระทำ วิธีการ และแบบฟอร์ม · แผนภาพ" src="/w3school/assets/demos/html/form-controls/submission.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="button">
+  <h2>ประเภทปุ่ม</h2>
+  <p>พิมพ์ในช่องแล้วรีเซ็ต ปุ่มประเภทปุ่มไม่มีการดำเนินการส่งที่มีอยู่แล้วภายใน</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>แหล่งที่มา HTML</h3><pre dir="ltr"><code>&lt;form&gt;&lt;input aria-label=&quot;Name&quot; value=&quot;Io&quot;&gt;
+&lt;button type=&quot;reset&quot;&gt;Reset&lt;/button&gt;
+&lt;button type=&quot;button&quot;&gt;Button&lt;/button&gt;&lt;/form&gt;</code></pre><div class="topic-editor" hidden data-edit="แก้ไข HTML" data-run="แสดงผล" data-retry="ลองอีกครั้ง"><textarea aria-label="แก้ไข HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>แก้ไข HTML</button><button type="button" data-reset-topic>รีเซ็ต</button></div></div>
+    <div class="topic-result"><h3>การแสดงตัวอย่างเบราว์เซอร์</h3><iframe title="ประเภทปุ่ม · การแสดงตัวอย่างเบราว์เซอร์" src="/w3school/assets/demos/html/form-controls/button.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<nav class="paging"><a href="/w3school/th/html/page-layout/"><small>บทเรียนก่อนหน้า</small>เค้าโครงและการออกแบบที่ตอบสนอง</a><a href="/w3school/th/html/input-reference/"><small>บทเรียนถัดไป</small>ประเภทอินพุตและรายละเอียดการส่ง</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

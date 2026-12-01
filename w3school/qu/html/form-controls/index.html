@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="qu" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>Huk formulario kamachiyta akllay · HTML nisqa siq&#x27;ikunapi · WikiFig</title>
+<meta name="description" content="Kikin sutiyuq radio botones huk akllanata rakinakunku. Iskayninmi akllasqa kanman.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/qu/html/form-controls/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/atlas.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/qu/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/qu/html/">HTML</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/qu/html/form-controls/">Huk formulario kamachiyta akllay</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="Cursomanta bosquejo"><i class="sidebar-icon" aria-hidden="true"></i><span>Cursomanta bosquejo</span></summary><nav aria-label="Cursomanta bosquejo"><a class="lesson-link" href="/w3school/qu/html/"><span>Cursomanta qhawariy</span></a><section><h3>Estructura y texto</h3><a class="lesson-link" href="/w3school/qu/html/first-page/"><span class="ordinal">01</span><span>¿Maymantataq huk p’anqa qallarikun?</span></a><a class="lesson-link" href="/w3school/qu/html/dom-tree/"><span class="ordinal">02</span><span>¿Imaynatataq etiquetakuna sachaman tukun?</span></a><a class="lesson-link" href="/w3school/qu/html/text/"><span class="ordinal">03</span><span>Simikunaman huk jerarquía nisqa quy</span></a><a class="lesson-link" href="/w3school/qu/html/lists/"><span class="ordinal">04</span><span>¿Hayk’aqmi ordenqa importante?</span></a></section><section><h3>T’inkikuna, willakuykunapas</h3><a class="lesson-link" href="/w3school/qu/html/links/"><span class="ordinal">05</span><span>¿Imaynatataq huk enlace tarin metanta?</span></a><a class="lesson-link" href="/w3school/qu/html/images/"><span class="ordinal">06</span><span>¿Imataq pasanman huk rikchay mana kaptinqa?</span></a><a class="lesson-link" href="/w3school/qu/html/tables/"><span class="ordinal">07</span><span>Huk tablata filamanta, columnamanta ñawinchay</span></a><a class="lesson-link" href="/w3school/qu/html/styles/"><span class="ordinal">08</span><span>¿Mayqin elementokunataq huk estilota rakinakunku?</span></a></section><section><h3>Diseño y interacción nisqa</h3><a class="lesson-link" href="/w3school/qu/html/landmarks/"><span class="ordinal">09</span><span>Chay p’anqaman huk mapata qoy</span></a><a class="lesson-link" href="/w3school/qu/html/forms/"><span class="ordinal">10</span><span>Huk etiquetata huk chakraman tinkuchiy</span></a><a class="lesson-link" href="/w3school/qu/html/details/"><span class="ordinal">11</span><span>Pakasqa qawasqanchikta qawachiy</span></a><a class="lesson-link" href="/w3school/qu/html/field-guide/"><span class="ordinal">12</span><span>Kikin chakra pusaqniykita ruway</span></a></section><section><h3>Dibujoyoq capitulokuna</h3><a class="lesson-link" href="/w3school/qu/html/markup/"><span class="ordinal">13</span><span>Archivokuna, elementokuna hinaspa atributokuna</span></a><a class="lesson-link" href="/w3school/qu/html/reading/"><span class="ordinal">14</span><span>Texto, citaciones y caracteres</span></a><a class="lesson-link" href="/w3school/qu/html/type-and-color/"><span class="ordinal">15</span><span>Ñawinchay laya hinaspa llimpikuna chaqrusqa</span></a><a class="lesson-link" href="/w3school/qu/html/paint/"><span class="ordinal">16</span><span>Color y CSS</span></a><a class="lesson-link" href="/w3school/qu/html/paths/"><span class="ordinal">17</span><span>T&#x27;inkikuna, ñankuna chaymanta churasqa p&#x27;anqakuna</span></a><a class="lesson-link" href="/w3school/qu/html/image-tools/"><span class="ordinal">18</span><span>Imahinakuna hinaspa kutichiq fuentekuna</span></a><a class="lesson-link" href="/w3school/qu/html/table-lab/"><span class="ordinal">19</span><span>Huk tablamanta anatomía</span></a><a class="lesson-link" href="/w3school/qu/html/page-layout/"><span class="ordinal">20</span><span>Diseño y diseño responsivo nisqa</span></a><a class="lesson-link" href="/w3school/qu/html/form-controls/" aria-current="page"><span class="ordinal">21</span><span>Huk formulario kamachiyta akllay</span></a><div class="topic-links" role="group" aria-label="Kay capitulopi temakuna"><a class="" href="#choices">Radiopa botonesnin hinaspa cuadros de comprobación nisqakuna</a><a class="" href="#types">Yaykuchiy layakuna</a><a class="" href="#fields">Akllay, willay lista chaymanta qillqa kiti</a><a class="" href="#fieldset">Chaywan tupaq chakrakunata huñuy</a><a class="" href="#validation">Requerido, alcance y largo</a><a class="" href="#attributes">Llamk&#x27;apuy atiy, ñawirinapaqlla, mana llamk&#x27;achisqa ima</a><a class="" href="#submission">Ruway, método hinaspa forma nisqakunam llallinakunku</a><a class="" href="#button">Botón nisqa layakuna</a></div><a class="lesson-link" href="/w3school/qu/html/input-reference/"><span class="ordinal">22</span><span>Yaykuchiy layakuna chaymanta apachiy detalles</span></a><a class="lesson-link" href="/w3school/qu/html/dialogs/"><span class="ordinal">23</span><span>Botones, diálogos y enfoque</span></a><a class="lesson-link" href="/w3school/qu/html/vector-media/"><span class="ordinal">24</span><span>Gráficos, video y sonido nisqakuna</span></a><a class="lesson-link" href="/w3school/qu/html/inclusive/"><span class="ordinal">25</span><span>Tinkunakuywan chayay atiy</span></a><a class="lesson-link" href="/w3school/qu/html/browser-apis/"><span class="ordinal">26</span><span>Navegador APIkuna siq&#x27;ikunapi</span></a><a class="lesson-link" href="/w3school/qu/html/publishing/"><span class="ordinal">27</span><span>Ruway hinaspa tariy</span></a></section><section><h3>Proyectos y referencia</h3><a class="lesson-link" href="/w3school/qu/html/mini-projects/"><span class="ordinal">28</span><span>Pusaq rikuy proyectokuna</span></a><a class="lesson-link" href="/w3school/qu/html/field-reference/"><span class="ordinal">29</span><span>Rikuna HTML nisqamanta riqsichiy</span></a><a class="lesson-link" href="/w3school/qu/html/reference-map/"><span class="ordinal">30</span><span>Tapukuymanta huk referenciaman</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>Huk formulario kamachiyta akllay</h1></header><section class="topic-card" id="choices">
+  <h2>Radiopa botonesnin hinaspa cuadros de comprobación nisqakuna</h2>
+  <p>Kikin sutiyuq radio botones huk akllanata rakinakunku. Iskayninmi akllasqa kanman.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML pukyuta</h3><pre dir="ltr"><code>&lt;label&gt;&lt;input type=&quot;radio&quot; name=&quot;sky&quot; checked&gt; N&lt;/label&gt;
+&lt;label&gt;&lt;input type=&quot;radio&quot; name=&quot;sky&quot;&gt; S&lt;/label&gt;&lt;hr&gt;
+&lt;label&gt;&lt;input type=&quot;checkbox&quot;&gt; A&lt;/label&gt;
+&lt;label&gt;&lt;input type=&quot;checkbox&quot;&gt; B&lt;/label&gt;</code></pre><div class="topic-editor" hidden data-edit="HTML llamk&#x27;apuy" data-run="Resultadota rikuchiy" data-retry="Hukmanta kallpachakuy"><textarea aria-label="HTML llamk&#x27;apuy" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTML llamk&#x27;apuy</button><button type="button" data-reset-topic>Reset nisqa</button></div></div>
+    <div class="topic-result"><h3>Navegador ñawpaq qhaway</h3><iframe title="Radiopa botonesnin hinaspa cuadros de comprobación nisqakuna · Navegador ñawpaq qhaway" src="/w3school/assets/demos/html/form-controls/choices.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="types">
+  <h2>Yaykuchiy layakuna</h2>
+  <p>P&#x27;unchaw, yupay, rango chaymanta llimp&#x27;i sapa juk wak kamachiyta navegadorman qun. Sapa chanin tikrayta kallpachakuy.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML pukyuta</h3><pre dir="ltr"><code>&lt;input type=&quot;date&quot; aria-label=&quot;Date&quot;&gt;
+&lt;input type=&quot;number&quot; min=&quot;0&quot; value=&quot;3&quot; aria-label=&quot;Count&quot;&gt;
+&lt;input type=&quot;range&quot; aria-label=&quot;Angle&quot;&gt;
+&lt;input type=&quot;color&quot; value=&quot;#19786b&quot; aria-label=&quot;Color&quot;&gt;</code></pre><div class="topic-editor" hidden data-edit="HTML llamk&#x27;apuy" data-run="Resultadota rikuchiy" data-retry="Hukmanta kallpachakuy"><textarea aria-label="HTML llamk&#x27;apuy" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTML llamk&#x27;apuy</button><button type="button" data-reset-topic>Reset nisqa</button></div></div>
+    <div class="topic-result"><h3>Navegador ñawpaq qhaway</h3><iframe title="Yaykuchiy layakuna · Navegador ñawpaq qhaway" src="/w3school/assets/demos/html/form-controls/types.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="fields">
+  <h2>Akllay, willay lista chaymanta qillqa kiti</h2>
+  <p>Huk akllasqa akllayta harkan. Willayta listaqa chanikunatam yuyaychakun ichataq huk qillqasqata chaskikun. Huk textarea nisqa chiru pakisqakunata waqaychan.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML pukyuta</h3><pre dir="ltr"><code>&lt;select aria-label=&quot;Sky&quot;&gt;&lt;option&gt;Moon&lt;/option&gt;&lt;option&gt;Mars&lt;/option&gt;&lt;/select&gt;
+&lt;input aria-label=&quot;Sky search&quot; list=&quot;sky&quot;&gt;&lt;datalist id=&quot;sky&quot;&gt;&lt;option value=&quot;Moon&quot;&gt;&lt;/datalist&gt;
+&lt;textarea aria-label=&quot;Notes&quot;&gt;21:00
+Moonrise&lt;/textarea&gt;</code></pre><div class="topic-editor" hidden data-edit="HTML llamk&#x27;apuy" data-run="Resultadota rikuchiy" data-retry="Hukmanta kallpachakuy"><textarea aria-label="HTML llamk&#x27;apuy" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTML llamk&#x27;apuy</button><button type="button" data-reset-topic>Reset nisqa</button></div></div>
+    <div class="topic-result"><h3>Navegador ñawpaq qhaway</h3><iframe title="Akllay, willay lista chaymanta qillqa kiti · Navegador ñawpaq qhaway" src="/w3school/assets/demos/html/form-controls/fields.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="fieldset">
+  <h2>Chaywan tupaq chakrakunata huñuy</h2>
+  <p>Huk chakra huñuqa tupaq kamachiykunata wichq&#x27;an. Willakuyninmi llapan huñuta sutichan.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML pukyuta</h3><pre dir="ltr"><code>&lt;fieldset&gt;&lt;legend&gt;UTC&lt;/legend&gt;
+&lt;label&gt;Start &lt;input type=&quot;time&quot;&gt;&lt;/label&gt;
+&lt;label&gt;End &lt;input type=&quot;time&quot;&gt;&lt;/label&gt;&lt;/fieldset&gt;</code></pre><div class="topic-editor" hidden data-edit="HTML llamk&#x27;apuy" data-run="Resultadota rikuchiy" data-retry="Hukmanta kallpachakuy"><textarea aria-label="HTML llamk&#x27;apuy" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTML llamk&#x27;apuy</button><button type="button" data-reset-topic>Reset nisqa</button></div></div>
+    <div class="topic-result"><h3>Navegador ñawpaq qhaway</h3><iframe title="Chaywan tupaq chakrakunata huñuy · Navegador ñawpaq qhaway" src="/w3school/assets/demos/html/form-controls/fieldset.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="validation">
+  <h2>Requerido, alcance y largo</h2>
+  <p>Ch&#x27;usaq chanita apachiy, chaymantataq huk chani hawa limitekunamanta. Navegador validación iskayninta sayan.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML pukyuta</h3><pre dir="ltr"><code>&lt;form&gt;&lt;label&gt;1–9 &lt;input type=&quot;number&quot; required min=&quot;1&quot; max=&quot;9&quot;&gt;&lt;/label&gt;
+&lt;button&gt;✓&lt;/button&gt;&lt;/form&gt;</code></pre><div class="topic-editor" hidden data-edit="HTML llamk&#x27;apuy" data-run="Resultadota rikuchiy" data-retry="Hukmanta kallpachakuy"><textarea aria-label="HTML llamk&#x27;apuy" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTML llamk&#x27;apuy</button><button type="button" data-reset-topic>Reset nisqa</button></div></div>
+    <div class="topic-result"><h3>Navegador ñawpaq qhaway</h3><iframe title="Requerido, alcance y largo · Navegador ñawpaq qhaway" src="/w3school/assets/demos/html/form-controls/validation.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="attributes">
+  <h2>Llamk&#x27;apuy atiy, ñawirinapaqlla, mana llamk&#x27;achisqa ima</h2>
+  <p>Ñawpaq kaq chakrallatam llamk&#x27;achiyta atikun. Ñawinchanapaq chakratam apachinku; huk mana llamk&#x27;achisqa pampaqa saqisqam.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML pukyuta</h3><pre dir="ltr"><code>&lt;input aria-label=&quot;A&quot; name=&quot;a&quot; value=&quot;A&quot;&gt;
+&lt;input aria-label=&quot;B&quot; name=&quot;b&quot; value=&quot;B&quot; readonly&gt;
+&lt;input aria-label=&quot;C&quot; name=&quot;c&quot; value=&quot;C&quot; disabled&gt;</code></pre><div class="topic-editor" hidden data-edit="HTML llamk&#x27;apuy" data-run="Resultadota rikuchiy" data-retry="Hukmanta kallpachakuy"><textarea aria-label="HTML llamk&#x27;apuy" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTML llamk&#x27;apuy</button><button type="button" data-reset-topic>Reset nisqa</button></div></div>
+    <div class="topic-result"><h3>Navegador ñawpaq qhaway</h3><iframe title="Llamk&#x27;apuy atiy, ñawirinapaqlla, mana llamk&#x27;achisqa ima · Navegador ñawpaq qhaway" src="/w3school/assets/demos/html/form-controls/attributes.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="submission">
+  <h2>Ruway, método hinaspa forma nisqakunam llallinakunku</h2>
+  <p>Ruwayqa mayman rinapaqmi akllan. Enviar ñit&#x27;inaqa formulario métodota chaymanta destinota huk apachiyllapaq llalliyta atin.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML pukyuta</h3><pre dir="ltr"><code>&lt;form action=&quot;/search&quot; method=&quot;get&quot;&gt;
+ &lt;input name=&quot;q&quot; value=&quot;moon&quot;&gt;
+ &lt;button&gt;GET&lt;/button&gt;
+ &lt;button formaction=&quot;/save&quot; formmethod=&quot;post&quot;&gt;POST&lt;/button&gt;
+&lt;/form&gt;</code></pre></div>
+    <div class="topic-result"><h3>Siqi</h3><iframe title="Ruway, método hinaspa forma nisqakunam llallinakunku · Siqi" src="/w3school/assets/demos/html/form-controls/submission.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="button">
+  <h2>Botón nisqa layakuna</h2>
+  <p>Chakrapi qillqay, chaymanta musuqmanta churay. Huk botón tipo botón kaqmanta mana ruwasqa kachay ruwayniyuqchu.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML pukyuta</h3><pre dir="ltr"><code>&lt;form&gt;&lt;input aria-label=&quot;Name&quot; value=&quot;Io&quot;&gt;
+&lt;button type=&quot;reset&quot;&gt;Reset&lt;/button&gt;
+&lt;button type=&quot;button&quot;&gt;Button&lt;/button&gt;&lt;/form&gt;</code></pre><div class="topic-editor" hidden data-edit="HTML llamk&#x27;apuy" data-run="Resultadota rikuchiy" data-retry="Hukmanta kallpachakuy"><textarea aria-label="HTML llamk&#x27;apuy" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTML llamk&#x27;apuy</button><button type="button" data-reset-topic>Reset nisqa</button></div></div>
+    <div class="topic-result"><h3>Navegador ñawpaq qhaway</h3><iframe title="Botón nisqa layakuna · Navegador ñawpaq qhaway" src="/w3school/assets/demos/html/form-controls/button.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<nav class="paging"><a href="/w3school/qu/html/page-layout/"><small>Ñawpaq yachay</small>Diseño y diseño responsivo nisqa</a><a href="/w3school/qu/html/input-reference/"><small>Qatiqnin yachachikuy</small>Yaykuchiy layakuna chaymanta apachiy detalles</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

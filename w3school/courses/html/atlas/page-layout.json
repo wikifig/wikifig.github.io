@@ -1,0 +1,30 @@
+{
+  "id": "page-layout",
+  "topics": [
+    {
+      "id": "block",
+      "code": "<div style=\"background:#c5e4d3\">A</div>\n<div style=\"background:#f4deb3\">B</div>\n<span style=\"background:#c5e4d3\">A</span> <span style=\"background:#f4deb3\">B</span>"
+    },
+    {
+      "id": "float",
+      "code": "<b style=\"float:left;font-size:2rem;margin-right:.5rem\">☾</b>\n<p>Moonrise · 20:12 · East · 4° · Horizon · 21:04 · 12°</p>"
+    },
+    {
+      "id": "flex",
+      "code": "<div style=\"display:flex;gap:4px\">\n<b>A</b><b style=\"flex:1;background:#b9dfcd\">B</b><b>C</b>\n</div>"
+    },
+    {
+      "id": "grid",
+      "code": "<div style=\"display:grid;grid-template-columns:1fr 2fr;gap:3px;background:#cadbd2\">\n<b>A</b><b>B</b><b>C</b><b>D</b></div>"
+    },
+    {
+      "id": "responsive",
+      "code": "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n<style>.sky{display:grid}@media(min-width:600px){.sky{grid-template-columns:1fr 1fr}}</style>",
+      "demo": "<div class=\"devices\"><div><b>A</b><b>B</b></div><div style=\"display:flex\"><b>A</b><b>B</b></div></div>"
+    },
+    {
+      "id": "regions",
+      "code": "<header>Atlas</header><nav>Moon · Mars</nav>\n<main><article>☾ Moon</article></main><footer>© Atlas</footer>"
+    }
+  ]
+}

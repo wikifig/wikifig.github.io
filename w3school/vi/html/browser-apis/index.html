@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="vi" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>API trình duyệt bằng hình ảnh · HTML trong hình ảnh · WikiFig</title>
+<meta name="description" content="Bấm vào nút. Trình xử lý thay đổi một nút đầu ra; phần còn lại của trang vẫn giữ nguyên.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/vi/html/browser-apis/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/atlas.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/vi/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/vi/html/">HTML</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/vi/html/browser-apis/">API trình duyệt bằng hình ảnh</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="Đề cương khóa học"><i class="sidebar-icon" aria-hidden="true"></i><span>Đề cương khóa học</span></summary><nav aria-label="Đề cương khóa học"><a class="lesson-link" href="/w3school/vi/html/"><span>Tổng quan về khóa học</span></a><section><h3>Cấu trúc và văn bản</h3><a class="lesson-link" href="/w3school/vi/html/first-page/"><span class="ordinal">01</span><span>Một trang bắt đầu từ đâu?</span></a><a class="lesson-link" href="/w3school/vi/html/dom-tree/"><span class="ordinal">02</span><span>Làm thế nào để thẻ trở thành một cái cây?</span></a><a class="lesson-link" href="/w3school/vi/html/text/"><span class="ordinal">03</span><span>Cung cấp cho các từ một hệ thống phân cấp</span></a><a class="lesson-link" href="/w3school/vi/html/lists/"><span class="ordinal">04</span><span>Khi nào thì trật tự quan trọng?</span></a></section><section><h3>Liên kết và dữ liệu</h3><a class="lesson-link" href="/w3school/vi/html/links/"><span class="ordinal">05</span><span>Làm thế nào để một liên kết tìm thấy mục tiêu của nó?</span></a><a class="lesson-link" href="/w3school/vi/html/images/"><span class="ordinal">06</span><span>Điều gì xảy ra nếu một hình ảnh bị thiếu?</span></a><a class="lesson-link" href="/w3school/vi/html/tables/"><span class="ordinal">07</span><span>Đọc bảng theo hàng và cột</span></a><a class="lesson-link" href="/w3school/vi/html/styles/"><span class="ordinal">08</span><span>Những yếu tố nào chia sẻ một phong cách?</span></a></section><section><h3>Bố cục và tương tác</h3><a class="lesson-link" href="/w3school/vi/html/landmarks/"><span class="ordinal">09</span><span>Cung cấp cho trang một bản đồ</span></a><a class="lesson-link" href="/w3school/vi/html/forms/"><span class="ordinal">10</span><span>Kết nối nhãn với một trường</span></a><a class="lesson-link" href="/w3school/vi/html/details/"><span class="ordinal">11</span><span>Tiết lộ một quan sát ẩn</span></a><a class="lesson-link" href="/w3school/vi/html/field-guide/"><span class="ordinal">12</span><span>Xây dựng hướng dẫn lĩnh vực của riêng bạn</span></a></section><section><h3>Chương minh họa</h3><a class="lesson-link" href="/w3school/vi/html/markup/"><span class="ordinal">13</span><span>Tệp, phần tử và thuộc tính</span></a><a class="lesson-link" href="/w3school/vi/html/reading/"><span class="ordinal">14</span><span>Văn bản, trích dẫn và ký tự</span></a><a class="lesson-link" href="/w3school/vi/html/type-and-color/"><span class="ordinal">15</span><span>Kiểu đọc và trộn màu</span></a><a class="lesson-link" href="/w3school/vi/html/paint/"><span class="ordinal">16</span><span>Màu sắc và CSS</span></a><a class="lesson-link" href="/w3school/vi/html/paths/"><span class="ordinal">17</span><span>Liên kết, đường dẫn và trang nhúng</span></a><a class="lesson-link" href="/w3school/vi/html/image-tools/"><span class="ordinal">18</span><span>Hình ảnh và nguồn phản hồi</span></a><a class="lesson-link" href="/w3school/vi/html/table-lab/"><span class="ordinal">19</span><span>Giải phẫu của một cái bàn</span></a><a class="lesson-link" href="/w3school/vi/html/page-layout/"><span class="ordinal">20</span><span>Bố cục và thiết kế đáp ứng</span></a><a class="lesson-link" href="/w3school/vi/html/form-controls/"><span class="ordinal">21</span><span>Chọn điều khiển biểu mẫu</span></a><a class="lesson-link" href="/w3school/vi/html/input-reference/"><span class="ordinal">22</span><span>Các loại đầu vào và chi tiết gửi</span></a><a class="lesson-link" href="/w3school/vi/html/dialogs/"><span class="ordinal">23</span><span>Các nút, hộp thoại và tiêu điểm</span></a><a class="lesson-link" href="/w3school/vi/html/vector-media/"><span class="ordinal">24</span><span>Đồ họa, video và âm thanh</span></a><a class="lesson-link" href="/w3school/vi/html/inclusive/"><span class="ordinal">25</span><span>Khả năng truy cập bằng cách tương tác</span></a><a class="lesson-link" href="/w3school/vi/html/browser-apis/" aria-current="page"><span class="ordinal">26</span><span>API trình duyệt bằng hình ảnh</span></a><div class="topic-links" role="group" aria-label="Các chủ đề trong chương này"><a class="" href="#javascript">Đánh dấu, sự kiện, cập nhật</a><a class="" href="#geolocation">Định vị địa lý và sự cho phép</a><a class="" href="#drag">Kéo và thả</a><a class="" href="#popover">Mở và loại bỏ một cửa sổ bật lên</a><a class="" href="#storage">Lưu trữ cục bộ và phiên</a><a class="" href="#worker">Di chuyển công việc ra khỏi chủ đề chính</a><a class="" href="#events">Sự kiện do máy chủ gửi</a></div><a class="lesson-link" href="/w3school/vi/html/publishing/"><span class="ordinal">27</span><span>Hiệu suất và khám phá</span></a></section><section><h3>Dự án và tài liệu tham khảo</h3><a class="lesson-link" href="/w3school/vi/html/mini-projects/"><span class="ordinal">28</span><span>Tám dự án trực quan</span></a><a class="lesson-link" href="/w3school/vi/html/field-reference/"><span class="ordinal">29</span><span>Tham chiếu HTML trực quan</span></a><a class="lesson-link" href="/w3school/vi/html/reference-map/"><span class="ordinal">30</span><span>Từ câu hỏi đến tài liệu tham khảo</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>API trình duyệt bằng hình ảnh</h1></header><section class="topic-card" id="javascript">
+  <h2>Đánh dấu, sự kiện, cập nhật</h2>
+  <p>Bấm vào nút. Trình xử lý thay đổi một nút đầu ra; phần còn lại của trang vẫn giữ nguyên.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Nguồn HTML</h3><pre dir="ltr"><code>&lt;button id=&quot;add&quot;&gt;+1&lt;/button&gt; &lt;output id=&quot;n&quot;&gt;0&lt;/output&gt;
+&lt;script&gt;add.onclick = () =&gt; { n.value = Number(n.value) + 1 };&lt;/script&gt;</code></pre><div class="topic-editor" hidden data-edit="Chỉnh sửa HTML" data-run="Hiển thị kết quả" data-retry="Thử lại"><textarea aria-label="Chỉnh sửa HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Chỉnh sửa HTML</button><button type="button" data-reset-topic>Đặt lại</button></div></div>
+    <div class="topic-result"><h3>Xem trước trình duyệt</h3><iframe title="Đánh dấu, sự kiện, cập nhật · Xem trước trình duyệt" src="/w3school/assets/demos/html/browser-apis/javascript.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="geolocation">
+  <h2>Định vị địa lý và sự cho phép</h2>
+  <p>Trình duyệt yêu cầu sự cho phép trước khi trả về tọa độ. Các tọa độ mẫu này minh họa phản hồi thành công.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>JavaScript</h3><pre dir="ltr"><code>navigator.geolocation.getCurrentPosition(
+  p =&gt; draw(p.coords.latitude, p.coords.longitude),
+  e =&gt; showError(e.code)
+);</code></pre></div>
+    <div class="topic-result"><h3>Sơ đồ</h3><iframe title="Định vị địa lý và sự cho phép · Sơ đồ" src="/w3school/assets/demos/html/browser-apis/geolocation.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="drag">
+  <h2>Kéo và thả</h2>
+  <p>Kéo ngôi sao đến mục tiêu hoặc chọn nó bằng cách nhấp chuột. Mục tiêu thả sẽ hủy bỏ thao tác kéo qua để nó có thể chấp nhận việc thả.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Nguồn HTML</h3><pre dir="ltr"><code>&lt;button draggable=&quot;true&quot; id=&quot;star&quot;&gt;★&lt;/button&gt;
+&lt;button id=&quot;zone&quot;&gt;▢&lt;/button&gt;
+&lt;script&gt;
+star.ondragstart = e =&gt; e.dataTransfer.setData(&quot;text/plain&quot;,&quot;★&quot;);
+zone.ondragover = e =&gt; e.preventDefault();
+zone.ondrop = e =&gt; { e.preventDefault(); zone.textContent=e.dataTransfer.getData(&quot;text/plain&quot;); };
+star.onclick = () =&gt; zone.focus(); zone.onclick = () =&gt; zone.textContent=&quot;★&quot;;
+&lt;/script&gt;</code></pre><div class="topic-editor" hidden data-edit="Chỉnh sửa HTML" data-run="Hiển thị kết quả" data-retry="Thử lại"><textarea aria-label="Chỉnh sửa HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Chỉnh sửa HTML</button><button type="button" data-reset-topic>Đặt lại</button></div></div>
+    <div class="topic-result"><h3>Xem trước trình duyệt</h3><iframe title="Kéo và thả · Xem trước trình duyệt" src="/w3school/assets/demos/html/browser-apis/drag.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="popover">
+  <h2>Mở và loại bỏ một cửa sổ bật lên</h2>
+  <p>Mở ghi chú rồi nhấn Escape hoặc click ra ngoài. Cửa sổ bật lên có thể bị loại bỏ mà không cần trình xử lý sự kiện tùy chỉnh.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Nguồn HTML</h3><pre dir="ltr"><code>&lt;button popovertarget=&quot;note&quot;&gt;☾ ?&lt;/button&gt;
+&lt;div popover id=&quot;note&quot;&gt;☾　21:00 UTC&lt;/div&gt;</code></pre><div class="topic-editor" hidden data-edit="Chỉnh sửa HTML" data-run="Hiển thị kết quả" data-retry="Thử lại"><textarea aria-label="Chỉnh sửa HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Chỉnh sửa HTML</button><button type="button" data-reset-topic>Đặt lại</button></div></div>
+    <div class="topic-result"><h3>Xem trước trình duyệt</h3><iframe title="Mở và loại bỏ một cửa sổ bật lên · Xem trước trình duyệt" src="/w3school/assets/demos/html/browser-apis/popover.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="storage">
+  <h2>Lưu trữ cục bộ và phiên</h2>
+  <p>Cả hai đều lưu trữ chuỗi theo khóa. Bộ nhớ cục bộ có thể tồn tại lâu hơn tab; lưu trữ phiên thuộc về phiên tab đó. Các hộp hiển thị khóa đã lưu và giá trị trả về của nó.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>JavaScript</h3><pre dir="ltr"><code>localStorage.setItem(&quot;sky&quot;,&quot;Moon&quot;);
+localStorage.getItem(&quot;sky&quot;); // &quot;Moon&quot;
+sessionStorage.setItem(&quot;step&quot;,&quot;2&quot;);</code></pre></div>
+    <div class="topic-result"><h3>Sơ đồ</h3><iframe title="Lưu trữ cục bộ và phiên · Sơ đồ" src="/w3school/assets/demos/html/browser-apis/storage.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="worker">
+  <h2>Di chuyển công việc ra khỏi chủ đề chính</h2>
+  <p>Gửi một số cho một nhân viên và nhận kết quả dưới dạng tin nhắn. Nhân viên không thể cập nhật tài liệu trực tiếp.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>JavaScript</h3><pre dir="ltr"><code>// main.js
+const w = new Worker(&quot;double.js&quot;);
+w.onmessage = e =&gt; display(e.data);
+w.postMessage(21);
+// double.js
+onmessage = e =&gt; postMessage(e.data * 2);</code></pre></div>
+    <div class="topic-result"><h3>Sơ đồ</h3><iframe title="Di chuyển công việc ra khỏi chủ đề chính · Sơ đồ" src="/w3school/assets/demos/html/browser-apis/worker.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="events">
+  <h2>Sự kiện do máy chủ gửi</h2>
+  <p>Một kết nối liên tục mang nhiều sự kiện từ máy chủ đến trình duyệt. Bấm vào mũi tên để xem qua hình minh họa cục bộ của luồng.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>JavaScript</h3><pre dir="ltr"><code>const stream = new EventSource(&quot;/sky-stream&quot;);
+stream.onmessage = e =&gt; display(e.data);
+// server: text/event-stream
+// data: 21:01 followed by a blank line</code></pre></div>
+    <div class="topic-result"><h3>Sơ đồ</h3><iframe title="Sự kiện do máy chủ gửi · Sơ đồ" src="/w3school/assets/demos/html/browser-apis/events.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<nav class="paging"><a href="/w3school/vi/html/inclusive/"><small>Bài học trước</small>Khả năng truy cập bằng cách tương tác</a><a href="/w3school/vi/html/publishing/"><small>Bài học tiếp theo</small>Hiệu suất và khám phá</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

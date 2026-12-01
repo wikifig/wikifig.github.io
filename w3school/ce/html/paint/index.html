@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="ce" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>ЦӀеран а, CSS а . · HTML суьрташ тӀехь . · WikiFig</title>
+<meta name="description" content="Стилан атрибут лелош йолу элемент бен ца хийцало бос.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/ce/html/paint/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/atlas.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/ce/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/ce/html/">HTML</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/ce/html/paint/">ЦӀеран а, CSS а .</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="Курсийн план ."><i class="sidebar-icon" aria-hidden="true"></i><span>Курсийн план .</span></summary><nav aria-label="Курсийн план ."><a class="lesson-link" href="/w3school/ce/html/"><span>Курсийн юкъара мах хадор .</span></a><section><h3>ДӀахӀоттам а, текст а .</h3><a class="lesson-link" href="/w3school/ce/html/first-page/"><span class="ordinal">01</span><span>Мичахь дӀайолало агӀо?</span></a><a class="lesson-link" href="/w3school/ce/html/dom-tree/"><span class="ordinal">02</span><span>Таг муха хуьлу дитт?</span></a><a class="lesson-link" href="/w3school/ce/html/text/"><span class="ordinal">03</span><span>Дешнашна иерархи ялае .</span></a><a class="lesson-link" href="/w3school/ce/html/lists/"><span class="ordinal">04</span><span>Маца леладо низам?</span></a></section><section><h3>Ссылкаш а, даннаш а .</h3><a class="lesson-link" href="/w3school/ce/html/links/"><span class="ordinal">05</span><span>Ссылка шен Ӏалашо муха каро йиш ю?</span></a><a class="lesson-link" href="/w3school/ce/html/images/"><span class="ordinal">06</span><span>Сурт дӀадаьлча хӀун хуьлу?</span></a><a class="lesson-link" href="/w3school/ce/html/tables/"><span class="ordinal">07</span><span>Таблица могӀанца а, бӀогӀамца а еша .</span></a><a class="lesson-link" href="/w3school/ce/html/styles/"><span class="ordinal">08</span><span>Муьлхачу элементаша декъа стиль?</span></a></section><section><h3>Макет а, вовшашца уьйр а .</h3><a class="lesson-link" href="/w3school/ce/html/landmarks/"><span class="ordinal">09</span><span>АгӀонна карта ло .</span></a><a class="lesson-link" href="/w3school/ce/html/forms/"><span class="ordinal">10</span><span>Ярлык дӀа а йиллина, дӀахӀоттае .</span></a><a class="lesson-link" href="/w3school/ce/html/details/"><span class="ordinal">11</span><span>Къайлаха тидам гучубаккхар .</span></a><a class="lesson-link" href="/w3school/ce/html/field-guide/"><span class="ordinal">12</span><span>Хьайн аренан гид хӀоттае .</span></a></section><section><h3>Суьрташ долу дакъош .</h3><a class="lesson-link" href="/w3school/ce/html/markup/"><span class="ordinal">13</span><span>Файлаш, элементаш а, атрибуташ а</span></a><a class="lesson-link" href="/w3school/ce/html/reading/"><span class="ordinal">14</span><span>Текст, цитаташ а, васташ а</span></a><a class="lesson-link" href="/w3school/ce/html/type-and-color/"><span class="ordinal">15</span><span>Ешаран тайпа а, басарш хийцадалар а .</span></a><a class="lesson-link" href="/w3school/ce/html/paint/" aria-current="page"><span class="ordinal">16</span><span>ЦӀеран а, CSS а .</span></a><div class="topic-links" role="group" aria-label="ХӀокху декъехь теманаш ."><a class="" href="#inline">МогӀанан стилаш</a><a class="" href="#color">RGB, HEX и HSL</a><a class="" href="#alpha">Непрозрачность а, беснаш а каналаш .</a><a class="" href="#sheets">Чоьхьара а, арахьара а CSS .</a><a class="" href="#classes">Классаш а, идентификаторш а .</a><a class="" href="#link-state">Ссылка беснаш а, хьал а .</a></div><a class="lesson-link" href="/w3school/ce/html/paths/"><span class="ordinal">17</span><span>Ссылкаш, некъаш а, чуйоьллина агӀонаш а</span></a><a class="lesson-link" href="/w3school/ce/html/image-tools/"><span class="ordinal">18</span><span>Суьрташ а, жоп луш долу хьостанаш а .</span></a><a class="lesson-link" href="/w3school/ce/html/table-lab/"><span class="ordinal">19</span><span>Таблицан анатоми .</span></a><a class="lesson-link" href="/w3school/ce/html/page-layout/"><span class="ordinal">20</span><span>Макет а, жоп луш йолу дизайн а .</span></a><a class="lesson-link" href="/w3school/ce/html/form-controls/"><span class="ordinal">21</span><span>Форман урхалла харжар .</span></a><a class="lesson-link" href="/w3school/ce/html/input-reference/"><span class="ordinal">22</span><span>Чулацаман тайпанаш а, дӀакхачоран детальш а .</span></a><a class="lesson-link" href="/w3school/ce/html/dialogs/"><span class="ordinal">23</span><span>Кнопкаш, диалогаш а, фокус а</span></a><a class="lesson-link" href="/w3school/ce/html/vector-media/"><span class="ordinal">24</span><span>Графика, видео а, аз а</span></a><a class="lesson-link" href="/w3school/ce/html/inclusive/"><span class="ordinal">25</span><span>Вовшашца уьйр латторца тӀекхача йиш хилар</span></a><a class="lesson-link" href="/w3school/ce/html/browser-apis/"><span class="ordinal">26</span><span>Браузеран API-ш суьрташ тӀехь</span></a><a class="lesson-link" href="/w3school/ce/html/publishing/"><span class="ordinal">27</span><span>Кхочушдар а, карор а .</span></a></section><section><h3>Проекташ а, справочник а .</h3><a class="lesson-link" href="/w3school/ce/html/mini-projects/"><span class="ordinal">28</span><span>Ялх гайтаман проект .</span></a><a class="lesson-link" href="/w3school/ce/html/field-reference/"><span class="ordinal">29</span><span>Гуш долу HTML хьажор</span></a><a class="lesson-link" href="/w3school/ce/html/reference-map/"><span class="ordinal">30</span><span>Хаттар тӀера хьажорга кхаччалц .</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>ЦӀеран а, CSS а .</h1></header><section class="topic-card" id="inline">
+  <h2>МогӀанан стилаш</h2>
+  <p>Стилан атрибут лелош йолу элемент бен ца хийцало бос.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML хьоста</h3><pre dir="ltr"><code>&lt;b&gt;Moon&lt;/b&gt; · &lt;b style=&quot;color:teal&quot;&gt;Moon&lt;/b&gt;</code></pre><div class="topic-editor" hidden data-edit="HTML хийца ." data-run="ЖамӀ гайта" data-retry="Юха а хьажа ."><textarea aria-label="HTML хийца ." dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTML хийца .</button><button type="button" data-reset-topic>Сброс</button></div></div>
+    <div class="topic-result"><h3>Браузеран хьалха хьажар</h3><iframe title="МогӀанан стилаш · Браузеран хьалха хьажар" src="/w3school/assets/demos/html/paint/inline.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="color">
+  <h2>RGB, HEX и HSL</h2>
+  <p>Кхаа нотацино гойту нийсса цхьатерра тел. RGB-хь тӀаьххьара ши канал цхьатерра дакъа лоцу.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML хьоста</h3><pre dir="ltr"><code>&lt;b style=&quot;background:rgb(0,128,128)&quot;&gt;RGB&lt;/b&gt;
+&lt;b style=&quot;background:#008080&quot;&gt;HEX&lt;/b&gt;
+&lt;b style=&quot;background:hsl(180 100% 25%)&quot;&gt;HSL&lt;/b&gt;</code></pre></div>
+    <div class="topic-result"><h3>Схема</h3><iframe title="RGB, HEX и HSL · Схема" src="/w3school/assets/demos/html/paint/color.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="alpha">
+  <h2>Непрозрачность а, беснаш а каналаш .</h2>
+  <p>Бос хаддаза латтабе. Альфа алсамъяккхаро фонан кӀезиг гайта йиш ло.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML хьоста</h3><pre dir="ltr"><code>&lt;div style=&quot;background:rgb(0 128 128 / .2)&quot;&gt;20%&lt;/div&gt;
+&lt;div style=&quot;background:rgb(0 128 128 / .5)&quot;&gt;50%&lt;/div&gt;
+&lt;div style=&quot;background:rgb(0 128 128 / 1)&quot;&gt;100%&lt;/div&gt;</code></pre><div class="topic-editor" hidden data-edit="HTML хийца ." data-run="ЖамӀ гайта" data-retry="Юха а хьажа ."><textarea aria-label="HTML хийца ." dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTML хийца .</button><button type="button" data-reset-topic>Сброс</button></div></div>
+    <div class="topic-result"><h3>Браузеран хьалха хьажар</h3><iframe title="Непрозрачность а, беснаш а каналаш . · Браузеран хьалха хьажар" src="/w3school/assets/demos/html/paint/alpha.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="sheets">
+  <h2>Чоьхьара а, арахьара а CSS .</h2>
+  <p>Стилан элемент цхьана документехь ехаш ю. Ссылка йолчу стилийн таблицано дуккха а агӀонашна цхьатерра куц-кеп ло.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML хьоста</h3><pre dir="ltr"><code>&lt;link rel=&quot;stylesheet&quot; href=&quot;atlas.css&quot;&gt;
+&lt;style&gt;p { color: teal }&lt;/style&gt;</code></pre></div>
+    <div class="topic-result"><h3>Схема</h3><iframe title="Чоьхьара а, арахьара а CSS . · Схема" src="/w3school/assets/demos/html/paint/sheets.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="classes">
+  <h2>Классаш а, идентификаторш а .</h2>
+  <p>Классехь масех элемент тобане ерзо йиш ю. ID-но билгалйоккху агӀонна юкъахь цхьа элемент.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML хьоста</h3><pre dir="ltr"><code>&lt;style&gt;.star{color:teal} #pole{border:2px solid}&lt;/style&gt;
+&lt;b class=&quot;star&quot;&gt;A&lt;/b&gt; &lt;b class=&quot;star&quot; id=&quot;pole&quot;&gt;B&lt;/b&gt;</code></pre><div class="topic-editor" hidden data-edit="HTML хийца ." data-run="ЖамӀ гайта" data-retry="Юха а хьажа ."><textarea aria-label="HTML хийца ." dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTML хийца .</button><button type="button" data-reset-topic>Сброс</button></div></div>
+    <div class="topic-result"><h3>Браузеран хьалха хьажар</h3><iframe title="Классаш а, идентификаторш а . · Браузеран хьалха хьажар" src="/w3school/assets/demos/html/paint/classes.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="link-state">
+  <h2>Ссылка беснаш а, хьал а .</h2>
+  <p>Ссылка тӀе хьажа я фокусировать е Tab лелош, хьал хийцадалар ган.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML хьоста</h3><pre dir="ltr"><code>&lt;style&gt;a{color:teal} a:hover,a:focus{color:tomato}&lt;/style&gt;
+&lt;a href=&quot;#moon&quot;&gt;Moon ↓&lt;/a&gt;&lt;p id=&quot;moon&quot;&gt;☾&lt;/p&gt;</code></pre><div class="topic-editor" hidden data-edit="HTML хийца ." data-run="ЖамӀ гайта" data-retry="Юха а хьажа ."><textarea aria-label="HTML хийца ." dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTML хийца .</button><button type="button" data-reset-topic>Сброс</button></div></div>
+    <div class="topic-result"><h3>Браузеран хьалха хьажар</h3><iframe title="Ссылка беснаш а, хьал а . · Браузеран хьалха хьажар" src="/w3school/assets/demos/html/paint/link-state.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<nav class="paging"><a href="/w3school/ce/html/type-and-color/"><small>Хьалха дӀаяьхьна урок .</small>Ешаран тайпа а, басарш хийцадалар а .</a><a href="/w3school/ce/html/paths/"><small>РогӀера урок .</small>Ссылкаш, некъаш а, чуйоьллина агӀонаш а</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

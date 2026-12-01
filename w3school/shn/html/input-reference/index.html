@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="shn" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>မဵဝ်းသႅၼ်း ၶေႃႈသႂ်ႇ လႄႈ ၶေႃႈမုၼ်း ဢၼ်သူင်ႇ · HTML ၼႂ်းၶႅပ်းႁၢင်ႈ · WikiFig</title>
+<meta name="description" content="ပေႃႉသႂ်ႇတီႈ Password ၼၼ်ႉ ႁႂ်ႈလႆႈႁၼ် Masking ။ တီႈ Email လႄႈ URL ၶဝ် တေထတ်းတူၺ်း ၾွၼ်ႉၶဝ် မိူဝ်ႈသူင်ႇၽိုၼ်လိၵ်ႈၼၼ်ႉယဝ်ႉ။">
+<link rel="canonical" href="https://wikifig.github.io/w3school/shn/html/input-reference/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/atlas.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/shn/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/shn/html/">HTML</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/shn/html/input-reference/">မဵဝ်းသႅၼ်း ၶေႃႈသႂ်ႇ လႄႈ ၶေႃႈမုၼ်း ဢၼ်သူင်ႇ</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="ၶေႃႈၼႄပၢင်သွၼ်"><i class="sidebar-icon" aria-hidden="true"></i><span>ၶေႃႈၼႄပၢင်သွၼ်</span></summary><nav aria-label="ၶေႃႈၼႄပၢင်သွၼ်"><a class="lesson-link" href="/w3school/shn/html/"><span>ၶေႃႈမုၼ်းႁူဝ်ယွႆႈပၢင်သွၼ်</span></a><section><h3>ပိူင်ၶွတ်ႇၽွတ်ႈ လႄႈ လိၵ်ႈလၢႆး</h3><a class="lesson-link" href="/w3school/shn/html/first-page/"><span class="ordinal">01</span><span>ၼႃႈလိၵ်ႈၼိုင်ႈဢၼ်ၼႆႉ တႄႇတီႈလႂ်၊</span></a><a class="lesson-link" href="/w3school/shn/html/dom-tree/"><span class="ordinal">02</span><span>တႅၵ်ႉ ႁဵတ်းႁိုဝ်ပဵၼ်တူၼ်ႈမႆႉ၊</span></a><a class="lesson-link" href="/w3school/shn/html/text/"><span class="ordinal">03</span><span>ပၼ်ၸၼ်ႉထၢၼ်ႈၶေႃႈၵႂၢမ်း</span></a><a class="lesson-link" href="/w3school/shn/html/lists/"><span class="ordinal">04</span><span>မိူဝ်ႈလႂ် ၶေႃႈၸီႉသင်ႇ လမ်ႇလွင်ႈ?</span></a></section><section><h3>လိင်ႉလႄႈၶေႃႈမုၼ်း</h3><a class="lesson-link" href="/w3school/shn/html/links/"><span class="ordinal">05</span><span>လင့်ၶ် တေႁဵတ်းႁိုဝ်ႁႃ ပဝ်ႉမၢႆမၼ်း။</span></a><a class="lesson-link" href="/w3school/shn/html/images/"><span class="ordinal">06</span><span>ပေႃးၶႅပ်းႁၢင်ႈႁၢႆၵႂႃႇ တေပဵၼ်ၸိူင်ႉႁိုဝ်?</span></a><a class="lesson-link" href="/w3school/shn/html/tables/"><span class="ordinal">07</span><span>ဢၢၼ်ႇတူၺ်း လွၵ်းမၢႆ ၸွမ်းထႅဝ် လႄႈ ႁၢဝ်း</span></a><a class="lesson-link" href="/w3school/shn/html/styles/"><span class="ordinal">08</span><span>ဢီႇလႅၼ်ႇမႅၼ်ႇ ဢၼ်လႂ် ၽႄပၼ် ၾၢင်ႁၢင်ႈ ဢၼ်လဵဝ်ၵၼ်။</span></a></section><section><h3>လွင်ႈၶပ်ႉၶိုင်လႄႈ လွင်ႈၵပ်းသိုပ်ႇၵၼ်</h3><a class="lesson-link" href="/w3school/shn/html/landmarks/"><span class="ordinal">09</span><span>ပၼ်ၽႅၼ်ႇလိၼ်ၼႃႈလိၵ်ႈ</span></a><a class="lesson-link" href="/w3school/shn/html/forms/"><span class="ordinal">10</span><span>ၵွင်ႉသၢၼ် ပၢႆႉ တီႈ တူင်ႇဝူင်း</span></a><a class="lesson-link" href="/w3school/shn/html/details/"><span class="ordinal">11</span><span>ပိုတ်ႇၼႄလွင်ႈပႂ်ႉတူၺ်းဢၼ်လပ်ႉဝႆႉ</span></a><a class="lesson-link" href="/w3school/shn/html/field-guide/"><span class="ordinal">12</span><span>ႁဵတ်းၽိုၼ်ၼႄတၢင်း ၼႂ်းတူင်ႇဝူင်း ႁင်းၵူၺ်း</span></a></section><section><h3>တွၼ်ႈဢၼ်မီးႁၢင်ႈၽၢင်</h3><a class="lesson-link" href="/w3school/shn/html/markup/"><span class="ordinal">13</span><span>ၾၢႆႇ၊ ၶူဝ်းၶွင် လႄႈ ၶေႃႈမုၼ်း</span></a><a class="lesson-link" href="/w3school/shn/html/reading/"><span class="ordinal">14</span><span>တူဝ်လိၵ်ႈ ၶေႃႈၵႂၢမ်း လႄႈ တူဝ်လိၵ်ႈ</span></a><a class="lesson-link" href="/w3school/shn/html/type-and-color/"><span class="ordinal">15</span><span>မဵဝ်းလူဢၢၼ်ႇလႄႈ ဢဝ်သီမႃးလေႃးၵၼ်</span></a><a class="lesson-link" href="/w3school/shn/html/paint/"><span class="ordinal">16</span><span>သီလႄႈ CSS</span></a><a class="lesson-link" href="/w3school/shn/html/paths/"><span class="ordinal">17</span><span>ၵွင်ႉသၢၼ်၊သဵၼ်ႈတၢင်း လႄႈ ၼႃႈလိၵ်ႈဢၼ်သႂ်ႇဝႆႉ</span></a><a class="lesson-link" href="/w3school/shn/html/image-tools/"><span class="ordinal">18</span><span>ၶႅပ်းႁၢင်ႈလႄႈ ၶေႃႈမုၼ်းဢၼ်တုမ်ႉတွပ်ႇ</span></a><a class="lesson-link" href="/w3school/shn/html/table-lab/"><span class="ordinal">19</span><span>ပၢႆးၶၢၼ်ႇထႃႇ ၽိူၼ်</span></a><a class="lesson-link" href="/w3school/shn/html/page-layout/"><span class="ordinal">20</span><span>လွင်ႈၶပ်ႉၶိုင် လႄႈ လွင်ႈဢွၵ်ႇၽႅၼ်သၢင်ႈ ဢၼ်တုမ်ႉတွပ်ႇလႆႈ</span></a><a class="lesson-link" href="/w3school/shn/html/form-controls/"><span class="ordinal">21</span><span>လိူၵ်ႈဢဝ် ၾွၼ်ႉၵုမ်းထိင်း</span></a><a class="lesson-link" href="/w3school/shn/html/input-reference/" aria-current="page"><span class="ordinal">22</span><span>မဵဝ်းသႅၼ်း ၶေႃႈသႂ်ႇ လႄႈ ၶေႃႈမုၼ်း ဢၼ်သူင်ႇ</span></a><div class="topic-links" role="group" aria-label="ႁူဝ်ၶေႃႈၼႂ်းတွၼ်ႈၼႆႉ"><a class="" href="#text-types">လိၵ်ႈ၊ ဢီးမေးလ်၊ URL လႄႈ မၢႆလပ်ႉ</a><a class="" href="#input-limits">တၢင်းယၢဝ်း ပိူင်ၾၢင် လႄႈ ၶၵ်ႉတွၼ်ႈ</a><a class="" href="#extras">ၾၢႆႇ ဢၼ်လပ်ႉဝႆႉ လႄႈ ၵႃႈၶၼ်လၢႆလၢႆဢၼ်</a><a class="" href="#form-owner">လွင်ႈၵွင်ႉၵၢႆႇ လွင်ႈၵုမ်းၵမ် ၽၢႆႇၼွၵ်ႈ</a><a class="" href="#native-inputs">ၶၢဝ်းယၢမ်း လိူၼ် သွၵ်ႈႁႃ လႄႈ ၾူၼ်း</a></div><a class="lesson-link" href="/w3school/shn/html/dialogs/"><span class="ordinal">23</span><span>ၼဵၼ်၊ ၶေႃႈၵႂၢမ်း လႄႈ လွင်ႈပၵ်းၸႂ်</span></a><a class="lesson-link" href="/w3school/shn/html/vector-media/"><span class="ordinal">24</span><span>ႁၢင်ႈၽၢင် ဝီးတီးဢူဝ်း လႄႈ သဵင်</span></a><a class="lesson-link" href="/w3school/shn/html/inclusive/"><span class="ordinal">25</span><span>လွင်ႈၶဝ်ႈထိုင်လႆႈ လူၺ်ႈလွင်ႈၵပ်းသိုပ်ႇၵၼ်</span></a><a class="lesson-link" href="/w3school/shn/html/browser-apis/"><span class="ordinal">26</span><span>API ၶိူင်ႈတူၺ်းလိၵ်ႈ ၼႂ်းၶႅပ်းႁၢင်ႈ</span></a><a class="lesson-link" href="/w3school/shn/html/publishing/"><span class="ordinal">27</span><span>လွင်ႈၼႄႁၢင်ႈလႄႈ လွင်ႈသွၵ်ႈႁႃ</span></a></section><section><h3>ၶူင်းၵၢၼ်လႄႈ ၽိုၼ်ဢိင်</h3><a class="lesson-link" href="/w3school/shn/html/mini-projects/"><span class="ordinal">28</span><span>ၶူင်းၵၢၼ်ႁၢင်ႈၽၢင် 8 ဢၼ်</span></a><a class="lesson-link" href="/w3school/shn/html/field-reference/"><span class="ordinal">29</span><span>ၽိုၼ်ဢိင် HTML ဢၼ်ႁၼ်လႆႈ</span></a><a class="lesson-link" href="/w3school/shn/html/reference-map/"><span class="ordinal">30</span><span>လုၵ်ႉတီႈၶေႃႈထၢမ် ထိုင်ၽိုၼ်ဢိင်</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>မဵဝ်းသႅၼ်း ၶေႃႈသႂ်ႇ လႄႈ ၶေႃႈမုၼ်း ဢၼ်သူင်ႇ</h1></header><section class="topic-card" id="text-types">
+  <h2>လိၵ်ႈ၊ ဢီးမေးလ်၊ URL လႄႈ မၢႆလပ်ႉ</h2>
+  <p>ပေႃႉသႂ်ႇတီႈ Password ၼၼ်ႉ ႁႂ်ႈလႆႈႁၼ် Masking ။ တီႈ Email လႄႈ URL ၶဝ် တေထတ်းတူၺ်း ၾွၼ်ႉၶဝ် မိူဝ်ႈသူင်ႇၽိုၼ်လိၵ်ႈၼၼ်ႉယဝ်ႉ။</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>ၶေႃႈမုၼ်း HTML</h3><pre dir="ltr"><code>&lt;form&gt;&lt;input aria-label=&quot;Email&quot; type=&quot;email&quot; placeholder=&quot;a@example.org&quot;&gt;&lt;input aria-label=&quot;URL&quot; type=&quot;url&quot; placeholder=&quot;https://&quot;&gt;&lt;input aria-label=&quot;Password&quot; type=&quot;password&quot; autocomplete=&quot;new-password&quot; placeholder=&quot;••••&quot;&gt; &lt;button&gt;✓&lt;/button&gt;&lt;/form&gt;</code></pre><div class="topic-editor" hidden data-edit="မူၼ်ႉမႄး HTML" data-run="ၼႄၶေႃႈတွပ်ႇ" data-retry="ၶိုၼ်းၶတ်းၸႂ်တူၺ်း"><textarea aria-label="မူၼ်ႉမႄး HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>မူၼ်ႉမႄး HTML</button><button type="button" data-reset-topic>မႄးၶိုၼ်း</button></div></div>
+    <div class="topic-result"><h3>တူၺ်းၼႃႈ Browser</h3><iframe title="လိၵ်ႈ၊ ဢီးမေးလ်၊ URL လႄႈ မၢႆလပ်ႉ · တူၺ်းၼႃႈ Browser" src="/w3school/assets/demos/html/input-reference/text-types.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="input-limits">
+  <h2>တၢင်းယၢဝ်း ပိူင်ၾၢင် လႄႈ ၶၵ်ႉတွၼ်ႈ</h2>
+  <p>သႂ်ႇ Code သွင်တူဝ်။ တီႈ text field ၼၼ်ႉ မၼ်းမၵ်းမၼ်ႈပၼ် တၢင်းယၢဝ်းသေ မၼ်းထတ်းတူၺ်း တူဝ်လိၵ်ႈလူင်၊ တူင်ႇဝူင်းတူဝ်ၼပ်ႉၼၼ်ႉ ၶိုၼ်ႈယႂ်ႇမႃး ၼႂ်းၶၵ်ႉတွၼ်ႈသွင်။</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>ၶေႃႈမုၼ်း HTML</h3><pre dir="ltr"><code>&lt;form&gt;&lt;input aria-label=&quot;Code&quot; placeholder=&quot;AB&quot; required maxlength=&quot;2&quot; pattern=&quot;[A-Z]{2}&quot;&gt;
+&lt;input aria-label=&quot;Count&quot; type=&quot;number&quot; step=&quot;2&quot; value=&quot;0&quot;&gt; &lt;button&gt;✓&lt;/button&gt;&lt;/form&gt;</code></pre><div class="topic-editor" hidden data-edit="မူၼ်ႉမႄး HTML" data-run="ၼႄၶေႃႈတွပ်ႇ" data-retry="ၶိုၼ်းၶတ်းၸႂ်တူၺ်း"><textarea aria-label="မူၼ်ႉမႄး HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>မူၼ်ႉမႄး HTML</button><button type="button" data-reset-topic>မႄးၶိုၼ်း</button></div></div>
+    <div class="topic-result"><h3>တူၺ်းၼႃႈ Browser</h3><iframe title="တၢင်းယၢဝ်း ပိူင်ၾၢင် လႄႈ ၶၵ်ႉတွၼ်ႈ · တူၺ်းၼႃႈ Browser" src="/w3school/assets/demos/html/input-reference/input-limits.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="extras">
+  <h2>ၾၢႆႇ ဢၼ်လပ်ႉဝႆႉ လႄႈ ၵႃႈၶၼ်လၢႆလၢႆဢၼ်</h2>
+  <p>ၶိူင်ႈလိူၵ်ႈၾၢႆႇ ဢၼ်ၼိုင်ႈၼႆႉ မၼ်းႁပ်ႉလႆႈ ၾၢႆႇလၢႆလၢႆဢၼ်။ တူင်ႇဝူင်းဢၼ်လပ်ႉဝႆႉၼၼ်ႉ မၼ်းဢမ်ႇမီးလွင်ႈၵုမ်းထိင်းဢၼ်ႁၼ်လႆႈသေတႃႉ မၼ်းၵႂႃႇၸွမ်းပိူင်မၼ်း။</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>ၶေႃႈမုၼ်း HTML</h3><pre dir="ltr"><code>&lt;input aria-label=&quot;Images&quot; type=&quot;file&quot; accept=&quot;image/*&quot; multiple&gt;
+&lt;input type=&quot;hidden&quot; name=&quot;album&quot; value=&quot;sky&quot;&gt;</code></pre></div>
+    <div class="topic-result"><h3>ႁၢင်ႈၽၢင်</h3><iframe title="ၾၢႆႇ ဢၼ်လပ်ႉဝႆႉ လႄႈ ၵႃႈၶၼ်လၢႆလၢႆဢၼ် · ႁၢင်ႈၽၢင်" src="/w3school/assets/demos/html/input-reference/extras.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="form-owner">
+  <h2>လွင်ႈၵွင်ႉၵၢႆႇ လွင်ႈၵုမ်းၵမ် ၽၢႆႇၼွၵ်ႈ</h2>
+  <p>လွင်ႈၵုမ်းထိင်း ဢၼ်ၼိုင်ႈၼႆႉ မၼ်းၸၢင်ႈၼင်ႈၽၢႆႇၼွၵ်ႈ ၽိုၼ်လိၵ်ႈသေ တိုၵ်ႉပဵၼ်ၶွင်မၼ်းယူႇ။ ၶေႃႈမုၼ်း ၽိုၼ်လိၵ်ႈမၼ်း ၸီႉၼႄတီႈ ID ၽိုၼ်လိၵ်ႈၼၼ်ႉယဝ်ႉ။</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>ၶေႃႈမုၼ်း HTML</h3><pre dir="ltr"><code>&lt;form id=&quot;log&quot;&gt;&lt;/form&gt;
+&lt;input form=&quot;log&quot; name=&quot;sky&quot; value=&quot;Moon&quot; aria-label=&quot;Sky&quot;&gt;
+&lt;button form=&quot;log&quot;&gt;✓&lt;/button&gt;</code></pre><div class="topic-editor" hidden data-edit="မူၼ်ႉမႄး HTML" data-run="ၼႄၶေႃႈတွပ်ႇ" data-retry="ၶိုၼ်းၶတ်းၸႂ်တူၺ်း"><textarea aria-label="မူၼ်ႉမႄး HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>မူၼ်ႉမႄး HTML</button><button type="button" data-reset-topic>မႄးၶိုၼ်း</button></div></div>
+    <div class="topic-result"><h3>တူၺ်းၼႃႈ Browser</h3><iframe title="လွင်ႈၵွင်ႉၵၢႆႇ လွင်ႈၵုမ်းၵမ် ၽၢႆႇၼွၵ်ႈ · တူၺ်းၼႃႈ Browser" src="/w3school/assets/demos/html/input-reference/form-owner.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="native-inputs">
+  <h2>ၶၢဝ်းယၢမ်း လိူၼ် သွၵ်ႈႁႃ လႄႈ ၾူၼ်း</h2>
+  <p>ၸၢမ်းတူၺ်း လွင်ႈၵုမ်းထိင်း။ Input type ၼႆႉ မၼ်းပၼ် ၶေႃႈၼႄ တႃႇ ၽူႈလိူၵ်ႈ ဢမ်ႇၼၼ် ၶီးပူတ်ႉ၊ ဝီႇၸႅတ်ႉဢၼ်တႅတ်ႈတေႃးၼၼ်ႉ ၸွမ်းၶိူင်ႈမၼ်းသေ ပိူင်ႈၵၼ်။</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>ၶေႃႈမုၼ်း HTML</h3><pre dir="ltr"><code>&lt;input aria-label=&quot;Time&quot; type=&quot;time&quot;&gt;&lt;input aria-label=&quot;Month&quot; type=&quot;month&quot;&gt;
+&lt;input aria-label=&quot;Search&quot; type=&quot;search&quot; placeholder=&quot;⌕&quot;&gt;&lt;input aria-label=&quot;Telephone&quot; type=&quot;tel&quot; placeholder=&quot;+65&quot;&gt;</code></pre><div class="topic-editor" hidden data-edit="မူၼ်ႉမႄး HTML" data-run="ၼႄၶေႃႈတွပ်ႇ" data-retry="ၶိုၼ်းၶတ်းၸႂ်တူၺ်း"><textarea aria-label="မူၼ်ႉမႄး HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>မူၼ်ႉမႄး HTML</button><button type="button" data-reset-topic>မႄးၶိုၼ်း</button></div></div>
+    <div class="topic-result"><h3>တူၺ်းၼႃႈ Browser</h3><iframe title="ၶၢဝ်းယၢမ်း လိူၼ် သွၵ်ႈႁႃ လႄႈ ၾူၼ်း · တူၺ်းၼႃႈ Browser" src="/w3school/assets/demos/html/input-reference/native-inputs.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<nav class="paging"><a href="/w3school/shn/html/form-controls/"><small>တွၼ်ႈသွၼ်ဢၼ်ပူၼ်ႉမႃး</small>လိူၵ်ႈဢဝ် ၾွၼ်ႉၵုမ်းထိင်း</a><a href="/w3school/shn/html/dialogs/"><small>တွၼ်ႈသွၼ်ထႅင်ႈ</small>ၼဵၼ်၊ ၶေႃႈၵႂၢမ်း လႄႈ လွင်ႈပၵ်းၸႂ်</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

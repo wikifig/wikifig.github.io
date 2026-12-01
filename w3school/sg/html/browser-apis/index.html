@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="sg" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>API ti navigateur na yâ ti afoto . · HTML na yâ ti afoto . · WikiFig</title>
+<meta name="description" content="Zia bouton ni. Wabatango ye ni ayeke changé mbeni node ti sigingo na ni; tanga ti lembeti ni angbâ na place ni.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/sg/html/browser-apis/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/atlas.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/sg/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/sg/html/">HTML</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/sg/html/browser-apis/">API ti navigateur na yâ ti afoto .</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="Plan ti cours ni"><i class="sidebar-icon" aria-hidden="true"></i><span>Plan ti cours ni</span></summary><nav aria-label="Plan ti cours ni"><a class="lesson-link" href="/w3school/sg/html/"><span>Akota tënë ti cours ni</span></a><section><h3>Structure na atënë ti yâ ni .</h3><a class="lesson-link" href="/w3school/sg/html/first-page/"><span class="ordinal">01</span><span>Mbeni lembeti ayeke to nda ni na ndo wa?</span></a><a class="lesson-link" href="/w3school/sg/html/dom-tree/"><span class="ordinal">02</span><span>Tongana nyen la a-étiquette aga mbeni keke?</span></a><a class="lesson-link" href="/w3school/sg/html/text/"><span class="ordinal">03</span><span>Mû na atënë mbeni hiérarchie .</span></a><a class="lesson-link" href="/w3school/sg/html/lists/"><span class="ordinal">04</span><span>Na ngoi wa la ordre ayeke kota ye?</span></a></section><section><h3>A-lien na asango .</h3><a class="lesson-link" href="/w3school/sg/html/links/"><span class="ordinal">05</span><span>Tongana nyen la mbeni lien ayeke wara ye so lo ye ti sara?</span></a><a class="lesson-link" href="/w3school/sg/html/images/"><span class="ordinal">06</span><span>Nyen la ayeke si tongana mbeni image ayeke dä pëpe?</span></a><a class="lesson-link" href="/w3school/sg/html/tables/"><span class="ordinal">07</span><span>Diko mbeni tableau na molongo nga na colonne .</span></a><a class="lesson-link" href="/w3school/sg/html/styles/"><span class="ordinal">08</span><span>A-élément wa la ayeke na yâ ti mbeni style?</span></a></section><section><h3>Layout na sarango ye na popo ti azo .</h3><a class="lesson-link" href="/w3school/sg/html/landmarks/"><span class="ordinal">09</span><span>Mû na lembeti ni mbeni carte .</span></a><a class="lesson-link" href="/w3school/sg/html/forms/"><span class="ordinal">10</span><span>Connecté mbeni étiquette na mbeni ndo .</span></a><a class="lesson-link" href="/w3school/sg/html/details/"><span class="ordinal">11</span><span>Fa mbeni ye so mo honde .</span></a><a class="lesson-link" href="/w3school/sg/html/field-guide/"><span class="ordinal">12</span><span>Sara kua na guide ti mo wani .</span></a></section><section><h3>Achapitre so ayeke na adessin .</h3><a class="lesson-link" href="/w3school/sg/html/markup/"><span class="ordinal">13</span><span>Afichier, a-élément nga na a-attribut</span></a><a class="lesson-link" href="/w3school/sg/html/reading/"><span class="ordinal">14</span><span>Mbeti, atënë ti yâ ni nga na atënë ti yâ ni</span></a><a class="lesson-link" href="/w3school/sg/html/type-and-color/"><span class="ordinal">15</span><span>Mara ti dikongo mbeti na bungbingo couleur .</span></a><a class="lesson-link" href="/w3school/sg/html/paint/"><span class="ordinal">16</span><span>Couleur na CSS .</span></a><a class="lesson-link" href="/w3school/sg/html/paths/"><span class="ordinal">17</span><span>A-lien, alege nga na alembeti so a zia na yâ ni</span></a><a class="lesson-link" href="/w3school/sg/html/image-tools/"><span class="ordinal">18</span><span>A-image na a-source so ayeke kiri tënë .</span></a><a class="lesson-link" href="/w3school/sg/html/table-lab/"><span class="ordinal">19</span><span>Anatomie ti mbeni table .</span></a><a class="lesson-link" href="/w3school/sg/html/page-layout/"><span class="ordinal">20</span><span>Layout na lekengo ye so ayeke kiri tënë</span></a><a class="lesson-link" href="/w3school/sg/html/form-controls/"><span class="ordinal">21</span><span>Sorongo mbeni formulaire ti komande .</span></a><a class="lesson-link" href="/w3school/sg/html/input-reference/"><span class="ordinal">22</span><span>Mara ti atënë nga na anzene nzene tënë ti tokuango ni .</span></a><a class="lesson-link" href="/w3school/sg/html/dialogs/"><span class="ordinal">23</span><span>A-bouton, a-dialogue na a-focus .</span></a><a class="lesson-link" href="/w3school/sg/html/vector-media/"><span class="ordinal">24</span><span>Adessin, vidéo nga na son .</span></a><a class="lesson-link" href="/w3school/sg/html/inclusive/"><span class="ordinal">25</span><span>A yeke wara ni na lege ti sarango lisoro</span></a><a class="lesson-link" href="/w3school/sg/html/browser-apis/" aria-current="page"><span class="ordinal">26</span><span>API ti navigateur na yâ ti afoto .</span></a><div class="topic-links" role="group" aria-label="Akota tënë so ayeke na yâ ti chapitre so ."><a class="" href="#javascript">Marquage, ye so asi, mise à jour</a><a class="" href="#geolocation">Geolocalisation na lege ti .</a><a class="" href="#drag">Fade a yeke zia .</a><a class="" href="#popover">Ti zi na ti zi mbeni popover .</a><a class="" href="#storage">Local na session ti batango ye .</a><a class="" href="#worker">Mo yeke sara kua na kota kamba ni .</a><a class="" href="#events">A-événement so serveur atokua</a></div><a class="lesson-link" href="/w3school/sg/html/publishing/"><span class="ordinal">27</span><span>Sarango ye na découverte .</span></a></section><section><h3>A-projet na aréférence .</h3><a class="lesson-link" href="/w3school/sg/html/mini-projects/"><span class="ordinal">28</span><span>A-projet visuel osio .</span></a><a class="lesson-link" href="/w3school/sg/html/field-reference/"><span class="ordinal">29</span><span>Référence HTML ti bango ni</span></a><a class="lesson-link" href="/w3school/sg/html/reference-map/"><span class="ordinal">30</span><span>Ti londo na hundango tënë ti si na référence .</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>API ti navigateur na yâ ti afoto .</h1></header><section class="topic-card" id="javascript">
+  <h2>Marquage, ye so asi, mise à jour</h2>
+  <p>Zia bouton ni. Wabatango ye ni ayeke changé mbeni node ti sigingo na ni; tanga ti lembeti ni angbâ na place ni.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Source ti HTML</h3><pre dir="ltr"><code>&lt;button id=&quot;add&quot;&gt;+1&lt;/button&gt; &lt;output id=&quot;n&quot;&gt;0&lt;/output&gt;
+&lt;script&gt;add.onclick = () =&gt; { n.value = Number(n.value) + 1 };&lt;/script&gt;</code></pre><div class="topic-editor" hidden data-edit="Mo leke HTML ." data-run="Fa ye so asi" data-retry="Tara encore ."><textarea aria-label="Mo leke HTML ." dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Mo leke HTML .</button><button type="button" data-reset-topic>Réinitialiser</button></div></div>
+    <div class="topic-result"><h3>Aperçu ti navigateur</h3><iframe title="Marquage, ye so asi, mise à jour · Aperçu ti navigateur" src="/w3school/assets/demos/html/browser-apis/javascript.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="geolocation">
+  <h2>Geolocalisation na lege ti .</h2>
+  <p>Navigateur ni ayeke hunda lege kozoni si lo kiri na acoordonnées ni. A-exemple ti coordonnées so afa mbeni kiringo tënë so aga nzoni.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>JavaScript</h3><pre dir="ltr"><code>navigator.geolocation.getCurrentPosition(
+  p =&gt; draw(p.coords.latitude, p.coords.longitude),
+  e =&gt; showError(e.code)
+);</code></pre></div>
+    <div class="topic-result"><h3>Diagramme</h3><iframe title="Geolocalisation na lege ti . · Diagramme" src="/w3school/assets/demos/html/browser-apis/geolocation.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="drag">
+  <h2>Fade a yeke zia .</h2>
+  <p>Fade atongoro ni ayeke na ndo ti cible ni wala soro ni na lege ti clic. Gout cible ni annulé dragover so lo lingbi ti yeda na gout ni.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Source ti HTML</h3><pre dir="ltr"><code>&lt;button draggable=&quot;true&quot; id=&quot;star&quot;&gt;★&lt;/button&gt;
+&lt;button id=&quot;zone&quot;&gt;▢&lt;/button&gt;
+&lt;script&gt;
+star.ondragstart = e =&gt; e.dataTransfer.setData(&quot;text/plain&quot;,&quot;★&quot;);
+zone.ondragover = e =&gt; e.preventDefault();
+zone.ondrop = e =&gt; { e.preventDefault(); zone.textContent=e.dataTransfer.getData(&quot;text/plain&quot;); };
+star.onclick = () =&gt; zone.focus(); zone.onclick = () =&gt; zone.textContent=&quot;★&quot;;
+&lt;/script&gt;</code></pre><div class="topic-editor" hidden data-edit="Mo leke HTML ." data-run="Fa ye so asi" data-retry="Tara encore ."><textarea aria-label="Mo leke HTML ." dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Mo leke HTML .</button><button type="button" data-reset-topic>Réinitialiser</button></div></div>
+    <div class="topic-result"><h3>Aperçu ti navigateur</h3><iframe title="Fade a yeke zia . · Aperçu ti navigateur" src="/w3school/assets/demos/html/browser-apis/drag.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="popover">
+  <h2>Ti zi na ti zi mbeni popover .</h2>
+  <p>Zia note ni, na pekoni pika Escape wala cliqué na ndo ti ita ni. A lingbi ti zi mbeni popover sân ti tene a leke mbeni ye ti sarango na événement.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Source ti HTML</h3><pre dir="ltr"><code>&lt;button popovertarget=&quot;note&quot;&gt;☾ ?&lt;/button&gt;
+&lt;div popover id=&quot;note&quot;&gt;☾　21:00 UTC&lt;/div&gt;</code></pre><div class="topic-editor" hidden data-edit="Mo leke HTML ." data-run="Fa ye so asi" data-retry="Tara encore ."><textarea aria-label="Mo leke HTML ." dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Mo leke HTML .</button><button type="button" data-reset-topic>Réinitialiser</button></div></div>
+    <div class="topic-result"><h3>Aperçu ti navigateur</h3><iframe title="Ti zi na ti zi mbeni popover . · Aperçu ti navigateur" src="/w3school/assets/demos/html/browser-apis/popover.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="storage">
+  <h2>Local na session ti batango ye .</h2>
+  <p>Ala use kue ayeke bata akamba na lege ti clé. Storage ti ndo ni alingbi ti hon ndo ti tab; session ti batango ye ayeke ti session ti tab so. A-encadré ni afa mbeni clé so a bata ni nga na ngere so a kiri na ni.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>JavaScript</h3><pre dir="ltr"><code>localStorage.setItem(&quot;sky&quot;,&quot;Moon&quot;);
+localStorage.getItem(&quot;sky&quot;); // &quot;Moon&quot;
+sessionStorage.setItem(&quot;step&quot;,&quot;2&quot;);</code></pre></div>
+    <div class="topic-result"><h3>Diagramme</h3><iframe title="Local na session ti batango ye . · Diagramme" src="/w3school/assets/demos/html/browser-apis/storage.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="worker">
+  <h2>Mo yeke sara kua na kota kamba ni .</h2>
+  <p>Tokua mbeni numéro na mbeni zo ti kua na mo wara ye so asi tongana mbeni message. Zo ti kua ni alingbi pëpe ti sara si mbeti ni aga fini droit.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>JavaScript</h3><pre dir="ltr"><code>// main.js
+const w = new Worker(&quot;double.js&quot;);
+w.onmessage = e =&gt; display(e.data);
+w.postMessage(21);
+// double.js
+onmessage = e =&gt; postMessage(e.data * 2);</code></pre></div>
+    <div class="topic-result"><h3>Diagramme</h3><iframe title="Mo yeke sara kua na kota kamba ni . · Diagramme" src="/w3school/assets/demos/html/browser-apis/worker.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="events">
+  <h2>A-événement so serveur atokua</h2>
+  <p>Mbeni connexion so ayeke ngbâ lakue ayeke mû aye mingi ti londo na serveur ti gue na ni na navigateur. Zia flèche ni ti hon na yâ ti mbeni tapande ti ndo so mo yeke dä.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>JavaScript</h3><pre dir="ltr"><code>const stream = new EventSource(&quot;/sky-stream&quot;);
+stream.onmessage = e =&gt; display(e.data);
+// server: text/event-stream
+// data: 21:01 followed by a blank line</code></pre></div>
+    <div class="topic-result"><h3>Diagramme</h3><iframe title="A-événement so serveur atokua · Diagramme" src="/w3school/assets/demos/html/browser-apis/events.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<nav class="paging"><a href="/w3school/sg/html/inclusive/"><small>Ye ti manda so ahon .</small>A yeke wara ni na lege ti sarango lisoro</a><a href="/w3school/sg/html/publishing/"><small>Ye ti manda ti peko</small>Sarango ye na découverte .</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

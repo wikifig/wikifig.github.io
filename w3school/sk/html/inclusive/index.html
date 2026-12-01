@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="sk" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>Dostupnosť interakciou · HTML v obrázkoch · WikiFig</title>
+<meta name="description" content="Samotná ikona čítačke obrazovky hovorí málo. Prístupný názov označuje svoju akciu. Uprednostňujte natívne ovládacie prvky.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/sk/html/inclusive/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/atlas.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/sk/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/sk/html/">HTML</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/sk/html/inclusive/">Dostupnosť interakciou</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="Osnova kurzu"><i class="sidebar-icon" aria-hidden="true"></i><span>Osnova kurzu</span></summary><nav aria-label="Osnova kurzu"><a class="lesson-link" href="/w3school/sk/html/"><span>Prehľad kurzu</span></a><section><h3>Štruktúra a text</h3><a class="lesson-link" href="/w3school/sk/html/first-page/"><span class="ordinal">01</span><span>Kde začína stránka?</span></a><a class="lesson-link" href="/w3school/sk/html/dom-tree/"><span class="ordinal">02</span><span>Ako sa z tagov stane strom?</span></a><a class="lesson-link" href="/w3school/sk/html/text/"><span class="ordinal">03</span><span>Dajte slovám hierarchiu</span></a><a class="lesson-link" href="/w3school/sk/html/lists/"><span class="ordinal">04</span><span>Kedy na poradí záleží?</span></a></section><section><h3>Odkazy a údaje</h3><a class="lesson-link" href="/w3school/sk/html/links/"><span class="ordinal">05</span><span>Ako nájde odkaz svoj cieľ?</span></a><a class="lesson-link" href="/w3school/sk/html/images/"><span class="ordinal">06</span><span>Čo sa stane, ak obrázok chýba?</span></a><a class="lesson-link" href="/w3school/sk/html/tables/"><span class="ordinal">07</span><span>Prečítajte si tabuľku podľa riadkov a stĺpcov</span></a><a class="lesson-link" href="/w3school/sk/html/styles/"><span class="ordinal">08</span><span>Ktoré prvky zdieľajú štýl?</span></a></section><section><h3>Rozloženie a interakcia</h3><a class="lesson-link" href="/w3school/sk/html/landmarks/"><span class="ordinal">09</span><span>Dajte stránke mapu</span></a><a class="lesson-link" href="/w3school/sk/html/forms/"><span class="ordinal">10</span><span>Pripojte štítok k poľu</span></a><a class="lesson-link" href="/w3school/sk/html/details/"><span class="ordinal">11</span><span>Odhaliť skrytý postreh</span></a><a class="lesson-link" href="/w3school/sk/html/field-guide/"><span class="ordinal">12</span><span>Zostavte si vlastného poľného sprievodcu</span></a></section><section><h3>Ilustrované kapitoly</h3><a class="lesson-link" href="/w3school/sk/html/markup/"><span class="ordinal">13</span><span>Súbory, prvky a atribúty</span></a><a class="lesson-link" href="/w3school/sk/html/reading/"><span class="ordinal">14</span><span>Text, citácie a znaky</span></a><a class="lesson-link" href="/w3school/sk/html/type-and-color/"><span class="ordinal">15</span><span>Čítanie typu a miešanie farieb</span></a><a class="lesson-link" href="/w3school/sk/html/paint/"><span class="ordinal">16</span><span>Farba a CSS</span></a><a class="lesson-link" href="/w3school/sk/html/paths/"><span class="ordinal">17</span><span>Odkazy, cesty a vložené stránky</span></a><a class="lesson-link" href="/w3school/sk/html/image-tools/"><span class="ordinal">18</span><span>Obrázky a responzívne zdroje</span></a><a class="lesson-link" href="/w3school/sk/html/table-lab/"><span class="ordinal">19</span><span>Anatómia stola</span></a><a class="lesson-link" href="/w3school/sk/html/page-layout/"><span class="ordinal">20</span><span>Rozloženie a responzívny dizajn</span></a><a class="lesson-link" href="/w3school/sk/html/form-controls/"><span class="ordinal">21</span><span>Výber ovládacieho prvku formulára</span></a><a class="lesson-link" href="/w3school/sk/html/input-reference/"><span class="ordinal">22</span><span>Typy vstupov a podrobnosti o odoslaní</span></a><a class="lesson-link" href="/w3school/sk/html/dialogs/"><span class="ordinal">23</span><span>Tlačidlá, dialógy a zameranie</span></a><a class="lesson-link" href="/w3school/sk/html/vector-media/"><span class="ordinal">24</span><span>Grafika, video a zvuk</span></a><a class="lesson-link" href="/w3school/sk/html/inclusive/" aria-current="page"><span class="ordinal">25</span><span>Dostupnosť interakciou</span></a><div class="topic-links" role="group" aria-label="Témy v tejto kapitole"><a class="" href="#names">Dostupné mená a ARIA</a><a class="" href="#state">Stav a rozšírený obsah</a><a class="" href="#focus">Zameranie klávesnice a tabindex</a><a class="" href="#skip">Preskočiť navigáciu</a><a class="" href="#contrast">Kontrast, ktorý môžete vidieť</a><a class="" href="#landmarks">Orientačné body pre navigáciu</a></div><a class="lesson-link" href="/w3school/sk/html/browser-apis/"><span class="ordinal">26</span><span>Rozhrania API prehliadača v obrázkoch</span></a><a class="lesson-link" href="/w3school/sk/html/publishing/"><span class="ordinal">27</span><span>Výkon a objavovanie</span></a></section><section><h3>Projekty a referencie</h3><a class="lesson-link" href="/w3school/sk/html/mini-projects/"><span class="ordinal">28</span><span>Osem vizuálnych projektov</span></a><a class="lesson-link" href="/w3school/sk/html/field-reference/"><span class="ordinal">29</span><span>Vizuálna HTML referencia</span></a><a class="lesson-link" href="/w3school/sk/html/reference-map/"><span class="ordinal">30</span><span>Od otázky k referencii</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>Dostupnosť interakciou</h1></header><section class="topic-card" id="names">
+  <h2>Dostupné mená a ARIA</h2>
+  <p>Samotná ikona čítačke obrazovky hovorí málo. Prístupný názov označuje svoju akciu. Uprednostňujte natívne ovládacie prvky.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>zdroj HTML</h3><pre dir="ltr"><code>&lt;button aria-label=&quot;Play audio&quot;&gt;▶&lt;/button&gt;</code></pre></div>
+    <div class="topic-result"><h3>Diagram</h3><iframe title="Dostupné mená a ARIA · Diagram" src="/w3school/assets/demos/html/inclusive/names.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="state">
+  <h2>Stav a rozšírený obsah</h2>
+  <p>Stlačte odhalenie. Natívny súhrn podporuje aktiváciu klávesnice a informuje o tom, či je rozšírený.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>zdroj HTML</h3><pre dir="ltr"><code>&lt;details&gt;&lt;summary&gt;☾ Moon&lt;/summary&gt;&lt;p&gt;21:00 UTC&lt;/p&gt;&lt;/details&gt;</code></pre><div class="topic-editor" hidden data-edit="Upraviť HTML" data-run="Zobraziť výsledok" data-retry="Skúste to znova"><textarea aria-label="Upraviť HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Upraviť HTML</button><button type="button" data-reset-topic>Resetovať</button></div></div>
+    <div class="topic-result"><h3>Ukážka prehliadača</h3><iframe title="Stav a rozšírený obsah · Ukážka prehliadača" src="/w3school/assets/demos/html/inclusive/state.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="focus">
+  <h2>Zameranie klávesnice a tabindex</h2>
+  <p>Karta sa pohybuje cez tieto ovládacie prvky v poradí dokumentov. Nula tabindex pridá vlastný prvok do sekvencie.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>zdroj HTML</h3><pre dir="ltr"><code>&lt;button&gt;A&lt;/button&gt; &lt;span tabindex=&quot;0&quot;&gt;B&lt;/span&gt; &lt;button&gt;C&lt;/button&gt;</code></pre><div class="topic-editor" hidden data-edit="Upraviť HTML" data-run="Zobraziť výsledok" data-retry="Skúste to znova"><textarea aria-label="Upraviť HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Upraviť HTML</button><button type="button" data-reset-topic>Resetovať</button></div></div>
+    <div class="topic-result"><h3>Ukážka prehliadača</h3><iframe title="Zameranie klávesnice a tabindex · Ukážka prehliadača" src="/w3school/assets/demos/html/inclusive/focus.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="skip">
+  <h2>Preskočiť navigáciu</h2>
+  <p>Preskočiť odkaz ukazuje na hlavné. Aktivujte ho, ak chcete presunúť zameranie za navigáciu.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>zdroj HTML</h3><pre dir="ltr"><code>&lt;a href=&quot;#story&quot;&gt;↓ Main&lt;/a&gt;&lt;nav&gt;A · B · C&lt;/nav&gt;
+&lt;main id=&quot;story&quot; tabindex=&quot;-1&quot;&gt;☾ Moon&lt;/main&gt;</code></pre><div class="topic-editor" hidden data-edit="Upraviť HTML" data-run="Zobraziť výsledok" data-retry="Skúste to znova"><textarea aria-label="Upraviť HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Upraviť HTML</button><button type="button" data-reset-topic>Resetovať</button></div></div>
+    <div class="topic-result"><h3>Ukážka prehliadača</h3><iframe title="Preskočiť navigáciu · Ukážka prehliadača" src="/w3school/assets/demos/html/inclusive/skip.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="contrast">
+  <h2>Kontrast, ktorý môžete vidieť</h2>
+  <p>Porovnajte rovnaký text na bielom. Tmavší atrament sa dá ľahšie rozlíšiť.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>zdroj HTML</h3><pre dir="ltr"><code>&lt;p style=&quot;color:#aaa;background:white&quot;&gt;Aa · 21:00&lt;/p&gt;
+&lt;p style=&quot;color:#243934;background:white&quot;&gt;Aa · 21:00&lt;/p&gt;</code></pre><div class="topic-editor" hidden data-edit="Upraviť HTML" data-run="Zobraziť výsledok" data-retry="Skúste to znova"><textarea aria-label="Upraviť HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Upraviť HTML</button><button type="button" data-reset-topic>Resetovať</button></div></div>
+    <div class="topic-result"><h3>Ukážka prehliadača</h3><iframe title="Kontrast, ktorý môžete vidieť · Ukážka prehliadača" src="/w3school/assets/demos/html/inclusive/contrast.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="landmarks">
+  <h2>Orientačné body pre navigáciu</h2>
+  <p>Dva orientačné body navigácie potrebujú odlišné názvy. Hlavným orientačným bodom je skokový cieľ pre asistenčnú technológiu.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>zdroj HTML</h3><pre dir="ltr"><code>&lt;nav aria-label=&quot;Courses&quot;&gt;HTML · CSS&lt;/nav&gt;
+&lt;main&gt;☾ Moon&lt;/main&gt;
+&lt;nav aria-label=&quot;Chapters&quot;&gt;01 · 02&lt;/nav&gt;</code></pre><div class="topic-editor" hidden data-edit="Upraviť HTML" data-run="Zobraziť výsledok" data-retry="Skúste to znova"><textarea aria-label="Upraviť HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Upraviť HTML</button><button type="button" data-reset-topic>Resetovať</button></div></div>
+    <div class="topic-result"><h3>Ukážka prehliadača</h3><iframe title="Orientačné body pre navigáciu · Ukážka prehliadača" src="/w3school/assets/demos/html/inclusive/landmarks.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<nav class="paging"><a href="/w3school/sk/html/vector-media/"><small>Predchádzajúca lekcia</small>Grafika, video a zvuk</a><a href="/w3school/sk/html/browser-apis/"><small>Ďalšia lekcia</small>Rozhrania API prehliadača v obrázkoch</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

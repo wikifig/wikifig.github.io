@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="ch" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>Layout yan disision ni&#x27; siña ma&#x27;usa · HTML gi i litråtu siha · WikiFig</title>
+<meta name="description" content="I dibision siha ma tutuhon gi nuebu na liñguahe siha. I Spans manma&#x27;a&#x27;ñao nu i bisinu-ñiha.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/ch/html/page-layout/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/atlas.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/ch/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/ch/html/">HTML</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/ch/html/page-layout/">Layout yan disision ni&#x27; siña ma&#x27;usa</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="Esplikan i klas"><i class="sidebar-icon" aria-hidden="true"></i><span>Esplikan i klas</span></summary><nav aria-label="Esplikan i klas"><a class="lesson-link" href="/w3school/ch/html/"><span>Inatan i kurso</span></a><section><h3>Estruktura yan tinige&#x27;</h3><a class="lesson-link" href="/w3school/ch/html/first-page/"><span class="ordinal">01</span><span>Manu nai ha tutuhon i pahina?</span></a><a class="lesson-link" href="/w3school/ch/html/dom-tree/"><span class="ordinal">02</span><span>taimanu na i tag siha manmafa&#x27;tinas trongko?</span></a><a class="lesson-link" href="/w3school/ch/html/text/"><span class="ordinal">03</span><span>Na&#x27;i i palabras un lina&#x27;la&#x27;</span></a><a class="lesson-link" href="/w3school/ch/html/lists/"><span class="ordinal">04</span><span>Håfa na tiempo na impottånte i otden?</span></a></section><section><h3>I lina&#x27;la&#x27; yan i dañu</h3><a class="lesson-link" href="/w3school/ch/html/links/"><span class="ordinal">05</span><span>taimanu na siña i lina&#x27;la&#x27; ha sodda&#x27; i puntan-ña?</span></a><a class="lesson-link" href="/w3school/ch/html/images/"><span class="ordinal">06</span><span>Hafa masusedi yanggen malingu i litråtu?</span></a><a class="lesson-link" href="/w3school/ch/html/tables/"><span class="ordinal">07</span><span>Taitai un lamasa gi kada linå&#x27;la&#x27; yan kada kolumna</span></a><a class="lesson-link" href="/w3school/ch/html/styles/"><span class="ordinal">08</span><span>Håfa na elementu siha parehu i estilo-niha?</span></a></section><section><h3>I ma&#x27;pos yan i inetnon</h3><a class="lesson-link" href="/w3school/ch/html/landmarks/"><span class="ordinal">09</span><span>Na&#x27;i i pahina un mapa</span></a><a class="lesson-link" href="/w3school/ch/html/forms/"><span class="ordinal">10</span><span>Na&#x27;daña&#x27; un lepblo gi un lugåt</span></a><a class="lesson-link" href="/w3school/ch/html/details/"><span class="ordinal">11</span><span>Na&#x27;tungo&#x27; un ma&#x27;a&#x27;atan na inatan</span></a><a class="lesson-link" href="/w3school/ch/html/field-guide/"><span class="ordinal">12</span><span>Fa&#x27;tinas i propiu na guinaiyan-mu</span></a></section><section><h3>I kapitulu siha ni&#x27; ma&#x27;ilustra</h3><a class="lesson-link" href="/w3school/ch/html/markup/"><span class="ordinal">13</span><span>File siha, elementu siha yan atributu siha</span></a><a class="lesson-link" href="/w3school/ch/html/reading/"><span class="ordinal">14</span><span>tinige&#x27;, sinangan yan letra siha</span></a><a class="lesson-link" href="/w3school/ch/html/type-and-color/"><span class="ordinal">15</span><span>tinige&#x27; yan håfa na kulot siha</span></a><a class="lesson-link" href="/w3school/ch/html/paint/"><span class="ordinal">16</span><span>Kulot yan CSS</span></a><a class="lesson-link" href="/w3school/ch/html/paths/"><span class="ordinal">17</span><span>I lina&#x27;la&#x27;, i chalan yan i ma&#x27;a&#x27;atan na pahina siha</span></a><a class="lesson-link" href="/w3school/ch/html/image-tools/"><span class="ordinal">18</span><span>I litråtu yan i manma&#x27;å&#x27;ñao na fuetsan-ñiha</span></a><a class="lesson-link" href="/w3school/ch/html/table-lab/"><span class="ordinal">19</span><span>Anatomian i lamasa</span></a><a class="lesson-link" href="/w3school/ch/html/page-layout/" aria-current="page"><span class="ordinal">20</span><span>Layout yan disision ni&#x27; siña ma&#x27;usa</span></a><div class="topic-links" role="group" aria-label="I asunto siha gi este na kapitulu"><a class="" href="#block">Bloke yan inline</a><a class="" href="#float">Manmamomokkat gi halom un imahen</a><a class="" href="#flex">Un aksis yan flexbox</a><a class="" href="#grid">Dos na atmas yan grid</a><a class="" href="#responsive">Un dibuho, dos na mineggai pantalan</a><a class="" href="#regions">I lugåt siha gi i pahina ni&#x27; ma&#x27;a&#x27;agang &quot;semantic&quot;</a></div><a class="lesson-link" href="/w3school/ch/html/form-controls/"><span class="ordinal">21</span><span>Inayek i form para u makontrola</span></a><a class="lesson-link" href="/w3school/ch/html/input-reference/"><span class="ordinal">22</span><span>Klasin input yan i detalle put i ma&#x27;entrega</span></a><a class="lesson-link" href="/w3school/ch/html/dialogs/"><span class="ordinal">23</span><span>Boton siha, dinanña&#x27; yan focus</span></a><a class="lesson-link" href="/w3school/ch/html/vector-media/"><span class="ordinal">24</span><span>Grafiku, video yan bos</span></a><a class="lesson-link" href="/w3school/ch/html/inclusive/"><span class="ordinal">25</span><span>I inañadi gi i inetnon</span></a><a class="lesson-link" href="/w3school/ch/html/browser-apis/"><span class="ordinal">26</span><span>APIs gi i browser gi i litråtu siha</span></a><a class="lesson-link" href="/w3school/ch/html/publishing/"><span class="ordinal">27</span><span>I fina&#x27;tinas yan i deskubrimiento</span></a></section><section><h3>Prohektos yan referensia</h3><a class="lesson-link" href="/w3school/ch/html/mini-projects/"><span class="ordinal">28</span><span>Ocho na prohektos bisuåt</span></a><a class="lesson-link" href="/w3school/ch/html/field-reference/"><span class="ordinal">29</span><span>HTML na referensia ni&#x27; ma li&#x27;e&#x27;</span></a><a class="lesson-link" href="/w3school/ch/html/reference-map/"><span class="ordinal">30</span><span>ginen i kuestion asta i referensia</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>Layout yan disision ni&#x27; siña ma&#x27;usa</h1></header><section class="topic-card" id="block">
+  <h2>Bloke yan inline</h2>
+  <p>I dibision siha ma tutuhon gi nuebu na liñguahe siha. I Spans manma&#x27;a&#x27;ñao nu i bisinu-ñiha.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML na fuetsa</h3><pre dir="ltr"><code>&lt;div style=&quot;background:#c5e4d3&quot;&gt;A&lt;/div&gt;
+&lt;div style=&quot;background:#f4deb3&quot;&gt;B&lt;/div&gt;
+&lt;span style=&quot;background:#c5e4d3&quot;&gt;A&lt;/span&gt; &lt;span style=&quot;background:#f4deb3&quot;&gt;B&lt;/span&gt;</code></pre><div class="topic-editor" hidden data-edit="Na&#x27;lå&#x27;la&#x27; i HTML" data-run="Fa&#x27;nu&#x27;i i risulta" data-retry="Påtte ta&#x27;lo"><textarea aria-label="Na&#x27;lå&#x27;la&#x27; i HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Na&#x27;lå&#x27;la&#x27; i HTML</button><button type="button" data-reset-topic>Na&#x27;lå&#x27;la&#x27; ta&#x27;lo</button></div></div>
+    <div class="topic-result"><h3>Preview gi i browser</h3><iframe title="Bloke yan inline · Preview gi i browser" src="/w3school/assets/demos/html/page-layout/block.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="float">
+  <h2>Manmamomokkat gi halom un imahen</h2>
+  <p>I Float ha na&#x27;hanao i kahon asta i kanton tasi; i sigiente na liñguahen tinige&#x27; ma&#x27;a&#x27;atan gi halom-ña.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML na fuetsa</h3><pre dir="ltr"><code>&lt;b style=&quot;float:left;font-size:2rem;margin-right:.5rem&quot;&gt;☾&lt;/b&gt;
+&lt;p&gt;Moonrise · 20:12 · East · 4° · Horizon · 21:04 · 12°&lt;/p&gt;</code></pre><div class="topic-editor" hidden data-edit="Na&#x27;lå&#x27;la&#x27; i HTML" data-run="Fa&#x27;nu&#x27;i i risulta" data-retry="Påtte ta&#x27;lo"><textarea aria-label="Na&#x27;lå&#x27;la&#x27; i HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Na&#x27;lå&#x27;la&#x27; i HTML</button><button type="button" data-reset-topic>Na&#x27;lå&#x27;la&#x27; ta&#x27;lo</button></div></div>
+    <div class="topic-result"><h3>Preview gi i browser</h3><iframe title="Manmamomokkat gi halom un imahen · Preview gi i browser" src="/w3school/assets/demos/html/page-layout/float.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="flex">
+  <h2>Un aksis yan flexbox</h2>
+  <p>I Flex ha na&#x27;fandaña&#x27; i lugåt siha gi i lina&#x27;la&#x27;. I sentro na kosas tumutuhon para u na&#x27;bula i tåya&#x27;.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML na fuetsa</h3><pre dir="ltr"><code>&lt;div style=&quot;display:flex;gap:4px&quot;&gt;
+&lt;b&gt;A&lt;/b&gt;&lt;b style=&quot;flex:1;background:#b9dfcd&quot;&gt;B&lt;/b&gt;&lt;b&gt;C&lt;/b&gt;
+&lt;/div&gt;</code></pre><div class="topic-editor" hidden data-edit="Na&#x27;lå&#x27;la&#x27; i HTML" data-run="Fa&#x27;nu&#x27;i i risulta" data-retry="Påtte ta&#x27;lo"><textarea aria-label="Na&#x27;lå&#x27;la&#x27; i HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Na&#x27;lå&#x27;la&#x27; i HTML</button><button type="button" data-reset-topic>Na&#x27;lå&#x27;la&#x27; ta&#x27;lo</button></div></div>
+    <div class="topic-result"><h3>Preview gi i browser</h3><iframe title="Un aksis yan flexbox · Preview gi i browser" src="/w3school/assets/demos/html/page-layout/flex.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="grid">
+  <h2>Dos na atmas yan grid</h2>
+  <p>I grid ha ripiti i parehu na kolumna gi kada linå&#x27;la&#x27;. I mina&#x27;dos na kolumna ha risibi dos biåhi i kantidån i lugåt ni&#x27; gaige.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML na fuetsa</h3><pre dir="ltr"><code>&lt;div style=&quot;display:grid;grid-template-columns:1fr 2fr;gap:3px;background:#cadbd2&quot;&gt;
+&lt;b&gt;A&lt;/b&gt;&lt;b&gt;B&lt;/b&gt;&lt;b&gt;C&lt;/b&gt;&lt;b&gt;D&lt;/b&gt;&lt;/div&gt;</code></pre><div class="topic-editor" hidden data-edit="Na&#x27;lå&#x27;la&#x27; i HTML" data-run="Fa&#x27;nu&#x27;i i risulta" data-retry="Påtte ta&#x27;lo"><textarea aria-label="Na&#x27;lå&#x27;la&#x27; i HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Na&#x27;lå&#x27;la&#x27; i HTML</button><button type="button" data-reset-topic>Na&#x27;lå&#x27;la&#x27; ta&#x27;lo</button></div></div>
+    <div class="topic-result"><h3>Preview gi i browser</h3><iframe title="Dos na atmas yan grid · Preview gi i browser" src="/w3school/assets/demos/html/page-layout/grid.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="responsive">
+  <h2>Un dibuho, dos na mineggai pantalan</h2>
+  <p>I media query ha na&#x27;lå&#x27;la&#x27; i numeron i kolumna yanggen guaha sufisiente na lugåt. Kumpara i dikike&#x27; yan i takhilo&#x27; na lina&#x27;la&#x27;.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML na fuetsa</h3><pre dir="ltr"><code>&lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot;&gt;
+&lt;style&gt;.sky{display:grid}@media(min-width:600px){.sky{grid-template-columns:1fr 1fr}}&lt;/style&gt;</code></pre></div>
+    <div class="topic-result"><h3>Diagrama</h3><iframe title="Un dibuho, dos na mineggai pantalan · Diagrama" src="/w3school/assets/demos/html/page-layout/responsive.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="regions">
+  <h2>I lugåt siha gi i pahina ni&#x27; ma&#x27;a&#x27;agang &quot;semantic&quot;</h2>
+  <p>I sanhilo&#x27; ha introdukta i pahina, i nav ha gogo&#x27;te i nabigåsion, i main ha kontenuha i primet na tinige&#x27;, yan i footer ha na&#x27;suha i pahina.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML na fuetsa</h3><pre dir="ltr"><code>&lt;header&gt;Atlas&lt;/header&gt;&lt;nav&gt;Moon · Mars&lt;/nav&gt;
+&lt;main&gt;&lt;article&gt;☾ Moon&lt;/article&gt;&lt;/main&gt;&lt;footer&gt;© Atlas&lt;/footer&gt;</code></pre><div class="topic-editor" hidden data-edit="Na&#x27;lå&#x27;la&#x27; i HTML" data-run="Fa&#x27;nu&#x27;i i risulta" data-retry="Påtte ta&#x27;lo"><textarea aria-label="Na&#x27;lå&#x27;la&#x27; i HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Na&#x27;lå&#x27;la&#x27; i HTML</button><button type="button" data-reset-topic>Na&#x27;lå&#x27;la&#x27; ta&#x27;lo</button></div></div>
+    <div class="topic-result"><h3>Preview gi i browser</h3><iframe title="I lugåt siha gi i pahina ni&#x27; ma&#x27;a&#x27;agang &quot;semantic&quot; · Preview gi i browser" src="/w3school/assets/demos/html/page-layout/regions.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<nav class="paging"><a href="/w3school/ch/html/table-lab/"><small>Leksion antes</small>Anatomian i lamasa</a><a href="/w3school/ch/html/form-controls/"><small>sigiente na leksion</small>Inayek i form para u makontrola</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

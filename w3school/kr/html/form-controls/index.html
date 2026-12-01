@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="kr" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>Fom kaltəgə kartə · HTML suro fotowaben · WikiFig</title>
+<meta name="description" content="Botonwa radiobe su faldə karno fal sadin. Checkbox indiso kartin.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/kr/html/form-controls/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/atlas.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/kr/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/kr/html/">HTML</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/kr/html/form-controls/">Fom kaltəgə kartə</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="Kurno darasəbe"><i class="sidebar-icon" aria-hidden="true"></i><span>Kurno darasəbe</span></summary><nav aria-label="Kurno darasəbe"><a class="lesson-link" href="/w3school/kr/html/"><span>Darasə bayantə</span></a><section><h3>Fasal-a ruwo-a</h3><a class="lesson-link" href="/w3school/kr/html/first-page/"><span class="ordinal">01</span><span>Ndaran warak badijin?</span></a><a class="lesson-link" href="/w3school/kr/html/dom-tree/"><span class="ordinal">02</span><span>Jilibin tagsdə kəskaro waljin?</span></a><a class="lesson-link" href="/w3school/kr/html/text/"><span class="ordinal">03</span><span>Kalimawaro daraja cin</span></a><a class="lesson-link" href="/w3school/kr/html/lists/"><span class="ordinal">04</span><span>Sambi do order dǝ faidajin?</span></a></section><section><h3>Link-a kuru bayanna-a</h3><a class="lesson-link" href="/w3school/kr/html/links/"><span class="ordinal">05</span><span>Jilibin linkdə awo nganzazənadə səbandin?</span></a><a class="lesson-link" href="/w3school/kr/html/images/"><span class="ordinal">06</span><span>Ayi wajin foto laa baro waljiya?</span></a><a class="lesson-link" href="/w3school/kr/html/tables/"><span class="ordinal">07</span><span>Tewurdə layi-a hatim-aro kəra</span></a><a class="lesson-link" href="/w3school/kr/html/styles/"><span class="ordinal">08</span><span>Awowa ndaso style fal?</span></a></section><section><h3>Fasal-a kuru hulda-a</h3><a class="lesson-link" href="/w3school/kr/html/landmarks/"><span class="ordinal">09</span><span>Warakdǝro taswira cin</span></a><a class="lesson-link" href="/w3school/kr/html/forms/"><span class="ordinal">10</span><span>Label-a faraskǝramdǝro kǝlne</span></a><a class="lesson-link" href="/w3school/kr/html/details/"><span class="ordinal">11</span><span>Hangal gənatəgə gəraata fəlezə</span></a><a class="lesson-link" href="/w3school/kr/html/field-guide/"><span class="ordinal">12</span><span>Kashimo kǝlanǝmbe garne</span></a></section><section><h3>Babu-a bayantǝna</h3><a class="lesson-link" href="/w3school/kr/html/markup/"><span class="ordinal">13</span><span>Fayilwa, awowa-a kuru sifawa-a</span></a><a class="lesson-link" href="/w3school/kr/html/reading/"><span class="ordinal">14</span><span>Text, quotations and characters</span></a><a class="lesson-link" href="/w3school/kr/html/type-and-color/"><span class="ordinal">15</span><span>Jili kərabe-a launu tuskatə-a</span></a><a class="lesson-link" href="/w3school/kr/html/paint/"><span class="ordinal">16</span><span>Launu-a CSS-a</span></a><a class="lesson-link" href="/w3school/kr/html/paths/"><span class="ordinal">17</span><span>Links-a, diwalwa-a kuru warakka-a</span></a><a class="lesson-link" href="/w3school/kr/html/image-tools/"><span class="ordinal">18</span><span>Sura-a kuru futu jawawu yiwoye-a</span></a><a class="lesson-link" href="/w3school/kr/html/table-lab/"><span class="ordinal">19</span><span>Anatomy tewurbe</span></a><a class="lesson-link" href="/w3school/kr/html/page-layout/"><span class="ordinal">20</span><span>Fasal-a zaye-a</span></a><a class="lesson-link" href="/w3school/kr/html/form-controls/" aria-current="page"><span class="ordinal">21</span><span>Fom kaltəgə kartə</span></a><div class="topic-links" role="group" aria-label="Mauduwuwa suro sura adǝben"><a class="" href="#choices">Botonwa radiyobe-a kuru sanduwuwa kulastǝbe-a</a><a class="" href="#types">Jili yikobe</a><a class="" href="#fields">Karne, list bayannabe-a kuru na ruwobe-a</a><a class="" href="#fieldset">Fannu samǝn kufuro yaktǝ</a><a class="" href="#validation">Mǝradǝtǝna, range-a kuru nǝmkuruwu-a</a><a class="" href="#attributes">Sasartin, kǝra bas kuru lezǝnyi</a><a class="" href="#submission">Kundo-a, dawari-a kuru futu-a</a><a class="" href="#button">Jili buttonbe</a></div><a class="lesson-link" href="/w3school/kr/html/input-reference/"><span class="ordinal">22</span><span>Jili awo yikobe-a kuru bayanna zuwatǝgǝbe-a</span></a><a class="lesson-link" href="/w3school/kr/html/dialogs/"><span class="ordinal">23</span><span>Awo-a, zande-a kuru hangal gənatə-a</span></a><a class="lesson-link" href="/w3school/kr/html/vector-media/"><span class="ordinal">24</span><span>Kurtə-a, bidiyo-a kowo-a</span></a><a class="lesson-link" href="/w3school/kr/html/inclusive/"><span class="ordinal">25</span><span>Fandoram kǝla kǝlben</span></a><a class="lesson-link" href="/w3school/kr/html/browser-apis/"><span class="ordinal">26</span><span>APIs Browserbe suro fotowaben</span></a><a class="lesson-link" href="/w3school/kr/html/publishing/"><span class="ordinal">27</span><span>Cida-a kuru awo-a</span></a></section><section><h3>Cidawa-a kuru waltəgəram-a</h3><a class="lesson-link" href="/w3school/kr/html/mini-projects/"><span class="ordinal">28</span><span>Cidawa kurube usku</span></a><a class="lesson-link" href="/w3school/kr/html/field-reference/"><span class="ordinal">29</span><span>Watiyaram HTMLbe kurube</span></a><a class="lesson-link" href="/w3school/kr/html/reference-map/"><span class="ordinal">30</span><span>Korolan sǝta waltǝramro</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>Fom kaltəgə kartə</h1></header><section class="topic-card" id="choices">
+  <h2>Botonwa radiyobe-a kuru sanduwuwa kulastǝbe-a</h2>
+  <p>Botonwa radiobe su faldə karno fal sadin. Checkbox indiso kartin.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML furtu</h3><pre dir="ltr"><code>&lt;label&gt;&lt;input type=&quot;radio&quot; name=&quot;sky&quot; checked&gt; N&lt;/label&gt;
+&lt;label&gt;&lt;input type=&quot;radio&quot; name=&quot;sky&quot;&gt; S&lt;/label&gt;&lt;hr&gt;
+&lt;label&gt;&lt;input type=&quot;checkbox&quot;&gt; A&lt;/label&gt;
+&lt;label&gt;&lt;input type=&quot;checkbox&quot;&gt; B&lt;/label&gt;</code></pre><div class="topic-editor" hidden data-edit="HTML sasərne" data-run="Jaza fǝlene" data-retry="Waltǝ jarabne"><textarea aria-label="HTML sasərne" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTML sasərne</button><button type="button" data-reset-topic>Waltǝm yasa</button></div></div>
+    <div class="topic-result"><h3>Browserbe kurunzǝ</h3><iframe title="Botonwa radiyobe-a kuru sanduwuwa kulastǝbe-a · Browserbe kurunzǝ" src="/w3school/assets/demos/html/form-controls/choices.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="types">
+  <h2>Jili yikobe</h2>
+  <p>Loktu-a, lamba-a, range-a launu-a sammaso browserro futu gade-gade cin. Value ndasowoso faltə jarabne.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML furtu</h3><pre dir="ltr"><code>&lt;input type=&quot;date&quot; aria-label=&quot;Date&quot;&gt;
+&lt;input type=&quot;number&quot; min=&quot;0&quot; value=&quot;3&quot; aria-label=&quot;Count&quot;&gt;
+&lt;input type=&quot;range&quot; aria-label=&quot;Angle&quot;&gt;
+&lt;input type=&quot;color&quot; value=&quot;#19786b&quot; aria-label=&quot;Color&quot;&gt;</code></pre><div class="topic-editor" hidden data-edit="HTML sasərne" data-run="Jaza fǝlene" data-retry="Waltǝ jarabne"><textarea aria-label="HTML sasərne" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTML sasərne</button><button type="button" data-reset-topic>Waltǝm yasa</button></div></div>
+    <div class="topic-result"><h3>Browserbe kurunzǝ</h3><iframe title="Jili yikobe · Browserbe kurunzǝ" src="/w3school/assets/demos/html/form-controls/types.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="fields">
+  <h2>Karne, list bayannabe-a kuru na ruwobe-a</h2>
+  <p>Karnodə karnodəga dabcin. Datalistdə darajawa shawarizəna amma ruwo gade kasatsəna. Na ruwobedə lai namtəga gənajin.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML furtu</h3><pre dir="ltr"><code>&lt;select aria-label=&quot;Sky&quot;&gt;&lt;option&gt;Moon&lt;/option&gt;&lt;option&gt;Mars&lt;/option&gt;&lt;/select&gt;
+&lt;input aria-label=&quot;Sky search&quot; list=&quot;sky&quot;&gt;&lt;datalist id=&quot;sky&quot;&gt;&lt;option value=&quot;Moon&quot;&gt;&lt;/datalist&gt;
+&lt;textarea aria-label=&quot;Notes&quot;&gt;21:00
+Moonrise&lt;/textarea&gt;</code></pre><div class="topic-editor" hidden data-edit="HTML sasərne" data-run="Jaza fǝlene" data-retry="Waltǝ jarabne"><textarea aria-label="HTML sasərne" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTML sasərne</button><button type="button" data-reset-topic>Waltǝm yasa</button></div></div>
+    <div class="topic-result"><h3>Browserbe kurunzǝ</h3><iframe title="Karne, list bayannabe-a kuru na ruwobe-a · Browserbe kurunzǝ" src="/w3school/assets/demos/html/form-controls/fields.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="fieldset">
+  <h2>Fannu samǝn kufuro yaktǝ</h2>
+  <p>Fieldsetdə awowa notobe samənzəna mbeji. Shiye legendnzǝdǝ su kufudǝbe sammaso suwudǝna.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML furtu</h3><pre dir="ltr"><code>&lt;fieldset&gt;&lt;legend&gt;UTC&lt;/legend&gt;
+&lt;label&gt;Start &lt;input type=&quot;time&quot;&gt;&lt;/label&gt;
+&lt;label&gt;End &lt;input type=&quot;time&quot;&gt;&lt;/label&gt;&lt;/fieldset&gt;</code></pre><div class="topic-editor" hidden data-edit="HTML sasərne" data-run="Jaza fǝlene" data-retry="Waltǝ jarabne"><textarea aria-label="HTML sasərne" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTML sasərne</button><button type="button" data-reset-topic>Waltǝm yasa</button></div></div>
+    <div class="topic-result"><h3>Browserbe kurunzǝ</h3><iframe title="Fannu samǝn kufuro yaktǝ · Browserbe kurunzǝ" src="/w3school/assets/demos/html/form-controls/fieldset.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="validation">
+  <h2>Mǝradǝtǝna, range-a kuru nǝmkuruwu-a</h2>
+  <p>Tamandə de’a kuru taman diya’aben. Browser tawattəgəye indiso dajin.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML furtu</h3><pre dir="ltr"><code>&lt;form&gt;&lt;label&gt;1–9 &lt;input type=&quot;number&quot; required min=&quot;1&quot; max=&quot;9&quot;&gt;&lt;/label&gt;
+&lt;button&gt;✓&lt;/button&gt;&lt;/form&gt;</code></pre><div class="topic-editor" hidden data-edit="HTML sasərne" data-run="Jaza fǝlene" data-retry="Waltǝ jarabne"><textarea aria-label="HTML sasərne" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTML sasərne</button><button type="button" data-reset-topic>Waltǝm yasa</button></div></div>
+    <div class="topic-result"><h3>Browserbe kurunzǝ</h3><iframe title="Mǝradǝtǝna, range-a kuru nǝmkuruwu-a · Browserbe kurunzǝ" src="/w3school/assets/demos/html/form-controls/validation.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="attributes">
+  <h2>Sasartin, kǝra bas kuru lezǝnyi</h2>
+  <p>Nasha buro salakbedə bas raktə sasərtin. Fannu kəratə basbe təkkəna; nasha donyi disabled ye dǝga tǝluwo.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML furtu</h3><pre dir="ltr"><code>&lt;input aria-label=&quot;A&quot; name=&quot;a&quot; value=&quot;A&quot;&gt;
+&lt;input aria-label=&quot;B&quot; name=&quot;b&quot; value=&quot;B&quot; readonly&gt;
+&lt;input aria-label=&quot;C&quot; name=&quot;c&quot; value=&quot;C&quot; disabled&gt;</code></pre><div class="topic-editor" hidden data-edit="HTML sasərne" data-run="Jaza fǝlene" data-retry="Waltǝ jarabne"><textarea aria-label="HTML sasərne" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTML sasərne</button><button type="button" data-reset-topic>Waltǝm yasa</button></div></div>
+    <div class="topic-result"><h3>Browserbe kurunzǝ</h3><iframe title="Sasartin, kǝra bas kuru lezǝnyi · Browserbe kurunzǝ" src="/w3school/assets/demos/html/form-controls/attributes.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="submission">
+  <h2>Kundo-a, dawari-a kuru futu-a</h2>
+  <p>Action də shima dareram karzəyin. Boton submitbedə raksə form method-a na datəgəram-a submit fal basro faljin.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML furtu</h3><pre dir="ltr"><code>&lt;form action=&quot;/search&quot; method=&quot;get&quot;&gt;
+ &lt;input name=&quot;q&quot; value=&quot;moon&quot;&gt;
+ &lt;button&gt;GET&lt;/button&gt;
+ &lt;button formaction=&quot;/save&quot; formmethod=&quot;post&quot;&gt;POST&lt;/button&gt;
+&lt;/form&gt;</code></pre></div>
+    <div class="topic-result"><h3>Kurtə</h3><iframe title="Kundo-a, dawari-a kuru futu-a · Kurtə" src="/w3school/assets/demos/html/form-controls/submission.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="button">
+  <h2>Jili buttonbe</h2>
+  <p>Suro fieldben ruwotə, daji waltə kalaktə. Boton jili buttonbedə suronzən awo-a submitbe mbeji.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML furtu</h3><pre dir="ltr"><code>&lt;form&gt;&lt;input aria-label=&quot;Name&quot; value=&quot;Io&quot;&gt;
+&lt;button type=&quot;reset&quot;&gt;Reset&lt;/button&gt;
+&lt;button type=&quot;button&quot;&gt;Button&lt;/button&gt;&lt;/form&gt;</code></pre><div class="topic-editor" hidden data-edit="HTML sasərne" data-run="Jaza fǝlene" data-retry="Waltǝ jarabne"><textarea aria-label="HTML sasərne" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTML sasərne</button><button type="button" data-reset-topic>Waltǝm yasa</button></div></div>
+    <div class="topic-result"><h3>Browserbe kurunzǝ</h3><iframe title="Jili buttonbe · Browserbe kurunzǝ" src="/w3school/assets/demos/html/form-controls/button.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<nav class="paging"><a href="/w3school/kr/html/page-layout/"><small>Darasə ngawoye</small>Fasal-a zaye-a</a><a href="/w3school/kr/html/input-reference/"><small>Darasə fuwube</small>Jili awo yikobe-a kuru bayanna zuwatǝgǝbe-a</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

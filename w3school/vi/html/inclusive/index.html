@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="vi" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>Khả năng truy cập bằng cách tương tác · HTML trong hình ảnh · WikiFig</title>
+<meta name="description" content="Chỉ riêng biểu tượng thôi cũng không nói lên được gì nhiều đối với trình đọc màn hình. Tên có thể truy cập gắn nhãn hành động của nó. Thích điều khiển gốc hơn.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/vi/html/inclusive/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/atlas.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/vi/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/vi/html/">HTML</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/vi/html/inclusive/">Khả năng truy cập bằng cách tương tác</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="Đề cương khóa học"><i class="sidebar-icon" aria-hidden="true"></i><span>Đề cương khóa học</span></summary><nav aria-label="Đề cương khóa học"><a class="lesson-link" href="/w3school/vi/html/"><span>Tổng quan về khóa học</span></a><section><h3>Cấu trúc và văn bản</h3><a class="lesson-link" href="/w3school/vi/html/first-page/"><span class="ordinal">01</span><span>Một trang bắt đầu từ đâu?</span></a><a class="lesson-link" href="/w3school/vi/html/dom-tree/"><span class="ordinal">02</span><span>Làm thế nào để thẻ trở thành một cái cây?</span></a><a class="lesson-link" href="/w3school/vi/html/text/"><span class="ordinal">03</span><span>Cung cấp cho các từ một hệ thống phân cấp</span></a><a class="lesson-link" href="/w3school/vi/html/lists/"><span class="ordinal">04</span><span>Khi nào thì trật tự quan trọng?</span></a></section><section><h3>Liên kết và dữ liệu</h3><a class="lesson-link" href="/w3school/vi/html/links/"><span class="ordinal">05</span><span>Làm thế nào để một liên kết tìm thấy mục tiêu của nó?</span></a><a class="lesson-link" href="/w3school/vi/html/images/"><span class="ordinal">06</span><span>Điều gì xảy ra nếu một hình ảnh bị thiếu?</span></a><a class="lesson-link" href="/w3school/vi/html/tables/"><span class="ordinal">07</span><span>Đọc bảng theo hàng và cột</span></a><a class="lesson-link" href="/w3school/vi/html/styles/"><span class="ordinal">08</span><span>Những yếu tố nào chia sẻ một phong cách?</span></a></section><section><h3>Bố cục và tương tác</h3><a class="lesson-link" href="/w3school/vi/html/landmarks/"><span class="ordinal">09</span><span>Cung cấp cho trang một bản đồ</span></a><a class="lesson-link" href="/w3school/vi/html/forms/"><span class="ordinal">10</span><span>Kết nối nhãn với một trường</span></a><a class="lesson-link" href="/w3school/vi/html/details/"><span class="ordinal">11</span><span>Tiết lộ một quan sát ẩn</span></a><a class="lesson-link" href="/w3school/vi/html/field-guide/"><span class="ordinal">12</span><span>Xây dựng hướng dẫn lĩnh vực của riêng bạn</span></a></section><section><h3>Chương minh họa</h3><a class="lesson-link" href="/w3school/vi/html/markup/"><span class="ordinal">13</span><span>Tệp, phần tử và thuộc tính</span></a><a class="lesson-link" href="/w3school/vi/html/reading/"><span class="ordinal">14</span><span>Văn bản, trích dẫn và ký tự</span></a><a class="lesson-link" href="/w3school/vi/html/type-and-color/"><span class="ordinal">15</span><span>Kiểu đọc và trộn màu</span></a><a class="lesson-link" href="/w3school/vi/html/paint/"><span class="ordinal">16</span><span>Màu sắc và CSS</span></a><a class="lesson-link" href="/w3school/vi/html/paths/"><span class="ordinal">17</span><span>Liên kết, đường dẫn và trang nhúng</span></a><a class="lesson-link" href="/w3school/vi/html/image-tools/"><span class="ordinal">18</span><span>Hình ảnh và nguồn phản hồi</span></a><a class="lesson-link" href="/w3school/vi/html/table-lab/"><span class="ordinal">19</span><span>Giải phẫu của một cái bàn</span></a><a class="lesson-link" href="/w3school/vi/html/page-layout/"><span class="ordinal">20</span><span>Bố cục và thiết kế đáp ứng</span></a><a class="lesson-link" href="/w3school/vi/html/form-controls/"><span class="ordinal">21</span><span>Chọn điều khiển biểu mẫu</span></a><a class="lesson-link" href="/w3school/vi/html/input-reference/"><span class="ordinal">22</span><span>Các loại đầu vào và chi tiết gửi</span></a><a class="lesson-link" href="/w3school/vi/html/dialogs/"><span class="ordinal">23</span><span>Các nút, hộp thoại và tiêu điểm</span></a><a class="lesson-link" href="/w3school/vi/html/vector-media/"><span class="ordinal">24</span><span>Đồ họa, video và âm thanh</span></a><a class="lesson-link" href="/w3school/vi/html/inclusive/" aria-current="page"><span class="ordinal">25</span><span>Khả năng truy cập bằng cách tương tác</span></a><div class="topic-links" role="group" aria-label="Các chủ đề trong chương này"><a class="" href="#names">Tên có thể truy cập và ARIA</a><a class="" href="#state">Nội dung trạng thái và mở rộng</a><a class="" href="#focus">Tiêu điểm bàn phím và tabindex</a><a class="" href="#skip">Bỏ qua điều hướng</a><a class="" href="#contrast">Tương phản bạn có thể thấy</a><a class="" href="#landmarks">Điểm mốc cho việc điều hướng</a></div><a class="lesson-link" href="/w3school/vi/html/browser-apis/"><span class="ordinal">26</span><span>API trình duyệt bằng hình ảnh</span></a><a class="lesson-link" href="/w3school/vi/html/publishing/"><span class="ordinal">27</span><span>Hiệu suất và khám phá</span></a></section><section><h3>Dự án và tài liệu tham khảo</h3><a class="lesson-link" href="/w3school/vi/html/mini-projects/"><span class="ordinal">28</span><span>Tám dự án trực quan</span></a><a class="lesson-link" href="/w3school/vi/html/field-reference/"><span class="ordinal">29</span><span>Tham chiếu HTML trực quan</span></a><a class="lesson-link" href="/w3school/vi/html/reference-map/"><span class="ordinal">30</span><span>Từ câu hỏi đến tài liệu tham khảo</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>Khả năng truy cập bằng cách tương tác</h1></header><section class="topic-card" id="names">
+  <h2>Tên có thể truy cập và ARIA</h2>
+  <p>Chỉ riêng biểu tượng thôi cũng không nói lên được gì nhiều đối với trình đọc màn hình. Tên có thể truy cập gắn nhãn hành động của nó. Thích điều khiển gốc hơn.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Nguồn HTML</h3><pre dir="ltr"><code>&lt;button aria-label=&quot;Play audio&quot;&gt;▶&lt;/button&gt;</code></pre></div>
+    <div class="topic-result"><h3>Sơ đồ</h3><iframe title="Tên có thể truy cập và ARIA · Sơ đồ" src="/w3school/assets/demos/html/inclusive/names.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="state">
+  <h2>Nội dung trạng thái và mở rộng</h2>
+  <p>Nhấn công bố. Bản tóm tắt gốc hỗ trợ kích hoạt bàn phím và báo cáo xem nó có được mở rộng hay không.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Nguồn HTML</h3><pre dir="ltr"><code>&lt;details&gt;&lt;summary&gt;☾ Moon&lt;/summary&gt;&lt;p&gt;21:00 UTC&lt;/p&gt;&lt;/details&gt;</code></pre><div class="topic-editor" hidden data-edit="Chỉnh sửa HTML" data-run="Hiển thị kết quả" data-retry="Thử lại"><textarea aria-label="Chỉnh sửa HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Chỉnh sửa HTML</button><button type="button" data-reset-topic>Đặt lại</button></div></div>
+    <div class="topic-result"><h3>Xem trước trình duyệt</h3><iframe title="Nội dung trạng thái và mở rộng · Xem trước trình duyệt" src="/w3school/assets/demos/html/inclusive/state.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="focus">
+  <h2>Tiêu điểm bàn phím và tabindex</h2>
+  <p>Tab di chuyển qua các điều khiển này theo thứ tự tài liệu. Tabindex bằng 0 thêm phần tử tùy chỉnh vào chuỗi.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Nguồn HTML</h3><pre dir="ltr"><code>&lt;button&gt;A&lt;/button&gt; &lt;span tabindex=&quot;0&quot;&gt;B&lt;/span&gt; &lt;button&gt;C&lt;/button&gt;</code></pre><div class="topic-editor" hidden data-edit="Chỉnh sửa HTML" data-run="Hiển thị kết quả" data-retry="Thử lại"><textarea aria-label="Chỉnh sửa HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Chỉnh sửa HTML</button><button type="button" data-reset-topic>Đặt lại</button></div></div>
+    <div class="topic-result"><h3>Xem trước trình duyệt</h3><iframe title="Tiêu điểm bàn phím và tabindex · Xem trước trình duyệt" src="/w3school/assets/demos/html/inclusive/focus.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="skip">
+  <h2>Bỏ qua điều hướng</h2>
+  <p>Liên kết bỏ qua trỏ vào chính. Kích hoạt nó để di chuyển tiêu điểm qua điều hướng.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Nguồn HTML</h3><pre dir="ltr"><code>&lt;a href=&quot;#story&quot;&gt;↓ Main&lt;/a&gt;&lt;nav&gt;A · B · C&lt;/nav&gt;
+&lt;main id=&quot;story&quot; tabindex=&quot;-1&quot;&gt;☾ Moon&lt;/main&gt;</code></pre><div class="topic-editor" hidden data-edit="Chỉnh sửa HTML" data-run="Hiển thị kết quả" data-retry="Thử lại"><textarea aria-label="Chỉnh sửa HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Chỉnh sửa HTML</button><button type="button" data-reset-topic>Đặt lại</button></div></div>
+    <div class="topic-result"><h3>Xem trước trình duyệt</h3><iframe title="Bỏ qua điều hướng · Xem trước trình duyệt" src="/w3school/assets/demos/html/inclusive/skip.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="contrast">
+  <h2>Tương phản bạn có thể thấy</h2>
+  <p>So sánh cùng một văn bản trên nền trắng. Mực đậm hơn sẽ dễ phân biệt hơn.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Nguồn HTML</h3><pre dir="ltr"><code>&lt;p style=&quot;color:#aaa;background:white&quot;&gt;Aa · 21:00&lt;/p&gt;
+&lt;p style=&quot;color:#243934;background:white&quot;&gt;Aa · 21:00&lt;/p&gt;</code></pre><div class="topic-editor" hidden data-edit="Chỉnh sửa HTML" data-run="Hiển thị kết quả" data-retry="Thử lại"><textarea aria-label="Chỉnh sửa HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Chỉnh sửa HTML</button><button type="button" data-reset-topic>Đặt lại</button></div></div>
+    <div class="topic-result"><h3>Xem trước trình duyệt</h3><iframe title="Tương phản bạn có thể thấy · Xem trước trình duyệt" src="/w3school/assets/demos/html/inclusive/contrast.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="landmarks">
+  <h2>Điểm mốc cho việc điều hướng</h2>
+  <p>Hai mốc điều hướng cần có tên riêng biệt. Mốc chính cung cấp mục tiêu nhảy vọt cho công nghệ hỗ trợ.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Nguồn HTML</h3><pre dir="ltr"><code>&lt;nav aria-label=&quot;Courses&quot;&gt;HTML · CSS&lt;/nav&gt;
+&lt;main&gt;☾ Moon&lt;/main&gt;
+&lt;nav aria-label=&quot;Chapters&quot;&gt;01 · 02&lt;/nav&gt;</code></pre><div class="topic-editor" hidden data-edit="Chỉnh sửa HTML" data-run="Hiển thị kết quả" data-retry="Thử lại"><textarea aria-label="Chỉnh sửa HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Chỉnh sửa HTML</button><button type="button" data-reset-topic>Đặt lại</button></div></div>
+    <div class="topic-result"><h3>Xem trước trình duyệt</h3><iframe title="Điểm mốc cho việc điều hướng · Xem trước trình duyệt" src="/w3school/assets/demos/html/inclusive/landmarks.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<nav class="paging"><a href="/w3school/vi/html/vector-media/"><small>Bài học trước</small>Đồ họa, video và âm thanh</a><a href="/w3school/vi/html/browser-apis/"><small>Bài học tiếp theo</small>API trình duyệt bằng hình ảnh</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

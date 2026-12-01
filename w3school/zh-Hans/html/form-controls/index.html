@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="zh-Hans" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>选择表单控件 · HTML 图解教程 · WikiFig</title>
+<meta name="description" content="同名 radio 只能选一个；两个 checkbox 可以同时勾选。试着点击标签。">
+<link rel="canonical" href="https://wikifig.github.io/w3school/zh-Hans/html/form-controls/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/atlas.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/zh-Hans/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/zh-Hans/html/">HTML</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/zh-Hans/html/form-controls/">选择表单控件</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="课程目录"><i class="sidebar-icon" aria-hidden="true"></i><span>课程目录</span></summary><nav aria-label="课程目录"><a class="lesson-link" href="/w3school/zh-Hans/html/"><span>课程概览</span></a><section><h3>结构与文字</h3><a class="lesson-link" href="/w3school/zh-Hans/html/first-page/"><span class="ordinal">01</span><span>第一个 HTML 页面怎么写？</span></a><a class="lesson-link" href="/w3school/zh-Hans/html/dom-tree/"><span class="ordinal">02</span><span>什么是 DOM 树？看懂标签嵌套</span></a><a class="lesson-link" href="/w3school/zh-Hans/html/text/"><span class="ordinal">03</span><span>标题和段落怎样区分？</span></a><a class="lesson-link" href="/w3school/zh-Hans/html/lists/"><span class="ordinal">04</span><span>有序列表和无序列表怎么选？</span></a></section><section><h3>链接与数据</h3><a class="lesson-link" href="/w3school/zh-Hans/html/links/"><span class="ordinal">05</span><span>链接怎样跳到指定位置？</span></a><a class="lesson-link" href="/w3school/zh-Hans/html/images/"><span class="ordinal">06</span><span>图片加载失败时，alt 有什么用？</span></a><a class="lesson-link" href="/w3school/zh-Hans/html/tables/"><span class="ordinal">07</span><span>怎样用行和列表达表格数据？</span></a><a class="lesson-link" href="/w3school/zh-Hans/html/styles/"><span class="ordinal">08</span><span>CSS 怎样选中一组元素？</span></a></section><section><h3>布局与交互</h3><a class="lesson-link" href="/w3school/zh-Hans/html/landmarks/"><span class="ordinal">09</span><span>怎样用语义标签划分页面？</span></a><a class="lesson-link" href="/w3school/zh-Hans/html/forms/"><span class="ordinal">10</span><span>怎样把 label 和输入框关联起来？</span></a><a class="lesson-link" href="/w3school/zh-Hans/html/details/"><span class="ordinal">11</span><span>怎样用 details 展开和收起内容？</span></a><a class="lesson-link" href="/w3school/zh-Hans/html/field-guide/"><span class="ordinal">12</span><span>用 HTML 做一份星空观测手册</span></a></section><section><h3>知识点图解</h3><a class="lesson-link" href="/w3school/zh-Hans/html/markup/"><span class="ordinal">13</span><span>文件、元素与属性</span></a><a class="lesson-link" href="/w3school/zh-Hans/html/reading/"><span class="ordinal">14</span><span>文字、引用与字符</span></a><a class="lesson-link" href="/w3school/zh-Hans/html/type-and-color/"><span class="ordinal">15</span><span>文字层级与颜色调配</span></a><a class="lesson-link" href="/w3school/zh-Hans/html/paint/"><span class="ordinal">16</span><span>颜色与样式</span></a><a class="lesson-link" href="/w3school/zh-Hans/html/paths/"><span class="ordinal">17</span><span>链接、路径与嵌入页面</span></a><a class="lesson-link" href="/w3school/zh-Hans/html/image-tools/"><span class="ordinal">18</span><span>图片选取与热点</span></a><a class="lesson-link" href="/w3school/zh-Hans/html/table-lab/"><span class="ordinal">19</span><span>表格的结构与外观</span></a><a class="lesson-link" href="/w3school/zh-Hans/html/page-layout/"><span class="ordinal">20</span><span>布局与响应式设计</span></a><a class="lesson-link" href="/w3school/zh-Hans/html/form-controls/" aria-current="page"><span class="ordinal">21</span><span>选择表单控件</span></a><div class="topic-links" role="group" aria-label="本章知识点"><a class="" href="#choices">单选与多选</a><a class="" href="#types">输入框的类型</a><a class="" href="#fields">下拉框、建议列表与多行输入</a><a class="" href="#fieldset">把一组字段圈起来</a><a class="" href="#validation">必填、范围与长度</a><a class="" href="#attributes">可编辑、只读和禁用</a><a class="" href="#submission">提交地址、方式与按钮覆盖</a><a class="" href="#button">按钮的三种行为</a></div><a class="lesson-link" href="/w3school/zh-Hans/html/input-reference/"><span class="ordinal">22</span><span>输入类型与提交细节</span></a><a class="lesson-link" href="/w3school/zh-Hans/html/dialogs/"><span class="ordinal">23</span><span>按钮、对话框与焦点</span></a><a class="lesson-link" href="/w3school/zh-Hans/html/vector-media/"><span class="ordinal">24</span><span>图形、视频与音频</span></a><a class="lesson-link" href="/w3school/zh-Hans/html/inclusive/"><span class="ordinal">25</span><span>无障碍交互</span></a><a class="lesson-link" href="/w3school/zh-Hans/html/browser-apis/"><span class="ordinal">26</span><span>浏览器 API 图解</span></a><a class="lesson-link" href="/w3school/zh-Hans/html/publishing/"><span class="ordinal">27</span><span>加载速度与搜索发现</span></a></section><section><h3>实作与速查</h3><a class="lesson-link" href="/w3school/zh-Hans/html/mini-projects/"><span class="ordinal">28</span><span>八个图解小项目</span></a><a class="lesson-link" href="/w3school/zh-Hans/html/field-reference/"><span class="ordinal">29</span><span>HTML 图解速查</span></a><a class="lesson-link" href="/w3school/zh-Hans/html/reference-map/"><span class="ordinal">30</span><span>从问题找到参考资料</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>选择表单控件</h1></header><section class="topic-card" id="choices">
+  <h2>单选与多选</h2>
+  <p>同名 radio 只能选一个；两个 checkbox 可以同时勾选。试着点击标签。</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML 源码</h3><pre dir="ltr"><code>&lt;label&gt;&lt;input type=&quot;radio&quot; name=&quot;sky&quot; checked&gt; N&lt;/label&gt;
+&lt;label&gt;&lt;input type=&quot;radio&quot; name=&quot;sky&quot;&gt; S&lt;/label&gt;&lt;hr&gt;
+&lt;label&gt;&lt;input type=&quot;checkbox&quot;&gt; A&lt;/label&gt;
+&lt;label&gt;&lt;input type=&quot;checkbox&quot;&gt; B&lt;/label&gt;</code></pre><div class="topic-editor" hidden data-edit="编辑 HTML" data-run="查看效果" data-retry="再试一次"><textarea aria-label="编辑 HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>编辑 HTML</button><button type="button" data-reset-topic>重置</button></div></div>
+    <div class="topic-result"><h3>浏览器预览</h3><iframe title="单选与多选 · 浏览器预览" src="/w3school/assets/demos/html/form-controls/choices.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="types">
+  <h2>输入框的类型</h2>
+  <p>日期、数字、范围和颜色使用不同控件。试着改日期、拖滑块或挑颜色。</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML 源码</h3><pre dir="ltr"><code>&lt;input type=&quot;date&quot; aria-label=&quot;Date&quot;&gt;
+&lt;input type=&quot;number&quot; min=&quot;0&quot; value=&quot;3&quot; aria-label=&quot;Count&quot;&gt;
+&lt;input type=&quot;range&quot; aria-label=&quot;Angle&quot;&gt;
+&lt;input type=&quot;color&quot; value=&quot;#19786b&quot; aria-label=&quot;Color&quot;&gt;</code></pre><div class="topic-editor" hidden data-edit="编辑 HTML" data-run="查看效果" data-retry="再试一次"><textarea aria-label="编辑 HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>编辑 HTML</button><button type="button" data-reset-topic>重置</button></div></div>
+    <div class="topic-result"><h3>浏览器预览</h3><iframe title="输入框的类型 · 浏览器预览" src="/w3school/assets/demos/html/form-controls/types.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="fields">
+  <h2>下拉框、建议列表与多行输入</h2>
+  <p>select 从选项中选；datalist 提供建议，仍可自由输入；textarea 保留多行。</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML 源码</h3><pre dir="ltr"><code>&lt;select aria-label=&quot;Sky&quot;&gt;&lt;option&gt;Moon&lt;/option&gt;&lt;option&gt;Mars&lt;/option&gt;&lt;/select&gt;
+&lt;input aria-label=&quot;Sky search&quot; list=&quot;sky&quot;&gt;&lt;datalist id=&quot;sky&quot;&gt;&lt;option value=&quot;Moon&quot;&gt;&lt;/datalist&gt;
+&lt;textarea aria-label=&quot;Notes&quot;&gt;21:00
+Moonrise&lt;/textarea&gt;</code></pre><div class="topic-editor" hidden data-edit="编辑 HTML" data-run="查看效果" data-retry="再试一次"><textarea aria-label="编辑 HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>编辑 HTML</button><button type="button" data-reset-topic>重置</button></div></div>
+    <div class="topic-result"><h3>浏览器预览</h3><iframe title="下拉框、建议列表与多行输入 · 浏览器预览" src="/w3school/assets/demos/html/form-controls/fields.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="fieldset">
+  <h2>把一组字段圈起来</h2>
+  <p>fieldset 圈起相关字段，legend 给整组命名。</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML 源码</h3><pre dir="ltr"><code>&lt;fieldset&gt;&lt;legend&gt;UTC&lt;/legend&gt;
+&lt;label&gt;Start &lt;input type=&quot;time&quot;&gt;&lt;/label&gt;
+&lt;label&gt;End &lt;input type=&quot;time&quot;&gt;&lt;/label&gt;&lt;/fieldset&gt;</code></pre><div class="topic-editor" hidden data-edit="编辑 HTML" data-run="查看效果" data-retry="再试一次"><textarea aria-label="编辑 HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>编辑 HTML</button><button type="button" data-reset-topic>重置</button></div></div>
+    <div class="topic-result"><h3>浏览器预览</h3><iframe title="把一组字段圈起来 · 浏览器预览" src="/w3school/assets/demos/html/form-controls/fieldset.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="validation">
+  <h2>必填、范围与长度</h2>
+  <p>留空提交一次，再填入 20 提交一次。观察浏览器如何分别提示必填和超出上限。</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML 源码</h3><pre dir="ltr"><code>&lt;form&gt;&lt;label&gt;1–9 &lt;input type=&quot;number&quot; required min=&quot;1&quot; max=&quot;9&quot;&gt;&lt;/label&gt;
+&lt;button&gt;✓&lt;/button&gt;&lt;/form&gt;</code></pre><div class="topic-editor" hidden data-edit="编辑 HTML" data-run="查看效果" data-retry="再试一次"><textarea aria-label="编辑 HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>编辑 HTML</button><button type="button" data-reset-topic>重置</button></div></div>
+    <div class="topic-result"><h3>浏览器预览</h3><iframe title="必填、范围与长度 · 浏览器预览" src="/w3school/assets/demos/html/form-controls/validation.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="attributes">
+  <h2>可编辑、只读和禁用</h2>
+  <p>只有第一格能编辑。只读字段仍随表单提交；禁用字段不随表单提交。</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML 源码</h3><pre dir="ltr"><code>&lt;input aria-label=&quot;A&quot; name=&quot;a&quot; value=&quot;A&quot;&gt;
+&lt;input aria-label=&quot;B&quot; name=&quot;b&quot; value=&quot;B&quot; readonly&gt;
+&lt;input aria-label=&quot;C&quot; name=&quot;c&quot; value=&quot;C&quot; disabled&gt;</code></pre><div class="topic-editor" hidden data-edit="编辑 HTML" data-run="查看效果" data-retry="再试一次"><textarea aria-label="编辑 HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>编辑 HTML</button><button type="button" data-reset-topic>重置</button></div></div>
+    <div class="topic-result"><h3>浏览器预览</h3><iframe title="可编辑、只读和禁用 · 浏览器预览" src="/w3school/assets/demos/html/form-controls/attributes.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="submission">
+  <h2>提交地址、方式与按钮覆盖</h2>
+  <p>action 指定提交目的地。点击带 formaction 或 formmethod 的按钮，这一次提交会使用按钮上的设置。</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML 源码</h3><pre dir="ltr"><code>&lt;form action=&quot;/search&quot; method=&quot;get&quot;&gt;
+ &lt;input name=&quot;q&quot; value=&quot;moon&quot;&gt;
+ &lt;button&gt;GET&lt;/button&gt;
+ &lt;button formaction=&quot;/save&quot; formmethod=&quot;post&quot;&gt;POST&lt;/button&gt;
+&lt;/form&gt;</code></pre></div>
+    <div class="topic-result"><h3>原理示意</h3><iframe title="提交地址、方式与按钮覆盖 · 原理示意" src="/w3school/assets/demos/html/form-controls/submission.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="button">
+  <h2>按钮的三种行为</h2>
+  <p>改动输入值后点 Reset，输入框恢复初值。type=button 需要自行定义动作。</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML 源码</h3><pre dir="ltr"><code>&lt;form&gt;&lt;input aria-label=&quot;Name&quot; value=&quot;Io&quot;&gt;
+&lt;button type=&quot;reset&quot;&gt;Reset&lt;/button&gt;
+&lt;button type=&quot;button&quot;&gt;Button&lt;/button&gt;&lt;/form&gt;</code></pre><div class="topic-editor" hidden data-edit="编辑 HTML" data-run="查看效果" data-retry="再试一次"><textarea aria-label="编辑 HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>编辑 HTML</button><button type="button" data-reset-topic>重置</button></div></div>
+    <div class="topic-result"><h3>浏览器预览</h3><iframe title="按钮的三种行为 · 浏览器预览" src="/w3school/assets/demos/html/form-controls/button.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<nav class="paging"><a href="/w3school/zh-Hans/html/page-layout/"><small>上一课</small>布局与响应式设计</a><a href="/w3school/zh-Hans/html/input-reference/"><small>下一课</small>输入类型与提交细节</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="ln" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>Ba API ya navigateur na bilili · HTML na bilili · WikiFig</title>
+<meta name="description" content="Finá na butɔ yango. Mosalisi abongoli node moko ya kobima; lokasa oyo etikali etikalaka na esika na yango.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/ln/html/browser-apis/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/atlas.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/ln/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/ln/html/">HTML</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/ln/html/browser-apis/">Ba API ya navigateur na bilili</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="Plan ya cours"><i class="sidebar-icon" aria-hidden="true"></i><span>Plan ya cours</span></summary><nav aria-label="Plan ya cours"><a class="lesson-link" href="/w3school/ln/html/"><span>Botali ya cours ya monene</span></a><section><h3>Bobongisi mpe makomi</h3><a class="lesson-link" href="/w3school/ln/html/first-page/"><span class="ordinal">01</span><span>Lokasa moko ebandaka wapi?</span></a><a class="lesson-link" href="/w3school/ln/html/dom-tree/"><span class="ordinal">02</span><span>Ndenge nini ba tags ekomaka nzete?</span></a><a class="lesson-link" href="/w3school/ln/html/text/"><span class="ordinal">03</span><span>Pesa maloba hiérarchie</span></a><a class="lesson-link" href="/w3school/ln/html/lists/"><span class="ordinal">04</span><span>Ntango nini komande ezali na ntina?</span></a></section><section><h3>Ba liens na ba données</h3><a class="lesson-link" href="/w3school/ln/html/links/"><span class="ordinal">05</span><span>Ndenge nini lien ezwa cible na yango?</span></a><a class="lesson-link" href="/w3school/ln/html/images/"><span class="ordinal">06</span><span>Nini esalemaka soki elilingi moko ezangi?</span></a><a class="lesson-link" href="/w3school/ln/html/tables/"><span class="ordinal">07</span><span>Tángá tableau moko na molɔngɔ mpe na molɔngɔ</span></a><a class="lesson-link" href="/w3school/ln/html/styles/"><span class="ordinal">08</span><span>Ba éléments nini bakabolaka style moko?</span></a></section><section><h3>Layout mpe interaction</h3><a class="lesson-link" href="/w3school/ln/html/landmarks/"><span class="ordinal">09</span><span>Pesá lokasa yango karte</span></a><a class="lesson-link" href="/w3school/ln/html/forms/"><span class="ordinal">10</span><span>Kangisa étiquette moko na elanga moko</span></a><a class="lesson-link" href="/w3school/ln/html/details/"><span class="ordinal">11</span><span>Bimisá likambo moko oyo omoni oyo ebombami</span></a><a class="lesson-link" href="/w3school/ln/html/field-guide/"><span class="ordinal">12</span><span>Tongela motambwisi na yo moko ya bilanga</span></a></section><section><h3>Mikapo oyo ezali na bililingi</h3><a class="lesson-link" href="/w3school/ln/html/markup/"><span class="ordinal">13</span><span>Ba fichiers, ba éléments na ba attributs</span></a><a class="lesson-link" href="/w3school/ln/html/reading/"><span class="ordinal">14</span><span>Texte, ba citations na ba caractères</span></a><a class="lesson-link" href="/w3school/ln/html/type-and-color/"><span class="ordinal">15</span><span>Lolenge ya kotánga mpe kosangisa balangi</span></a><a class="lesson-link" href="/w3school/ln/html/paint/"><span class="ordinal">16</span><span>Langi mpe CSS</span></a><a class="lesson-link" href="/w3school/ln/html/paths/"><span class="ordinal">17</span><span>Ba liens, ba nzela na ba pages intégrées</span></a><a class="lesson-link" href="/w3school/ln/html/image-tools/"><span class="ordinal">18</span><span>Bililingi mpe maziba oyo epesaka eyano</span></a><a class="lesson-link" href="/w3school/ln/html/table-lab/"><span class="ordinal">19</span><span>Anatomie ya mesa moko</span></a><a class="lesson-link" href="/w3school/ln/html/page-layout/"><span class="ordinal">20</span><span>Layout na design oyo ezo répondre</span></a><a class="lesson-link" href="/w3school/ln/html/form-controls/"><span class="ordinal">21</span><span>Kopona contrôle ya formulaire</span></a><a class="lesson-link" href="/w3school/ln/html/input-reference/"><span class="ordinal">22</span><span>Mitindo ya bokotisi mpe makambo ya botiami</span></a><a class="lesson-link" href="/w3school/ln/html/dialogs/"><span class="ordinal">23</span><span>Ba boutons, ba dialogues na ba focus</span></a><a class="lesson-link" href="/w3school/ln/html/vector-media/"><span class="ordinal">24</span><span>Graphiques, vidéo na son</span></a><a class="lesson-link" href="/w3school/ln/html/inclusive/"><span class="ordinal">25</span><span>Accessibilité na nzela ya interaction</span></a><a class="lesson-link" href="/w3school/ln/html/browser-apis/" aria-current="page"><span class="ordinal">26</span><span>Ba API ya navigateur na bilili</span></a><div class="topic-links" role="group" aria-label="Masolo oyo ezali na mokapo oyo"><a class="" href="#javascript">Markup, likambo, mise à jour</a><a class="" href="#geolocation">Geolocation mpe ndingisa</a><a class="" href="#drag">Benda mpe bwaka</a><a class="" href="#popover">Kofungola mpe kolongola popover moko</a><a class="" href="#storage">Bobombi ya esika mpe ya session</a><a class="" href="#worker">Mosala ya ko déplacer longwa na fil principal</a><a class="" href="#events">Makambo oyo etindi na serveur</a></div><a class="lesson-link" href="/w3school/ln/html/publishing/"><span class="ordinal">27</span><span>Bosali mpe bokutani</span></a></section><section><h3>Ba projets na référence</h3><a class="lesson-link" href="/w3school/ln/html/mini-projects/"><span class="ordinal">28</span><span>Ba projets visuels mwambe</span></a><a class="lesson-link" href="/w3school/ln/html/field-reference/"><span class="ordinal">29</span><span>Référence HTML visuelle</span></a><a class="lesson-link" href="/w3school/ln/html/reference-map/"><span class="ordinal">30</span><span>Kobanda na motuna kino na référence</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>Ba API ya navigateur na bilili</h1></header><section class="topic-card" id="javascript">
+  <h2>Markup, likambo, mise à jour</h2>
+  <p>Finá na butɔ yango. Mosalisi abongoli node moko ya kobima; lokasa oyo etikali etikalaka na esika na yango.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Liziba ya HTML</h3><pre dir="ltr"><code>&lt;button id=&quot;add&quot;&gt;+1&lt;/button&gt; &lt;output id=&quot;n&quot;&gt;0&lt;/output&gt;
+&lt;script&gt;add.onclick = () =&gt; { n.value = Number(n.value) + 1 };&lt;/script&gt;</code></pre><div class="topic-editor" hidden data-edit="Bobongisi HTML" data-run="Lakisa résultat" data-retry="Meká lisusu"><textarea aria-label="Bobongisi HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Bobongisi HTML</button><button type="button" data-reset-topic>Réinitialiser lisusu</button></div></div>
+    <div class="topic-result"><h3>Aperçu ya navigateur</h3><iframe title="Markup, likambo, mise à jour · Aperçu ya navigateur" src="/w3school/assets/demos/html/browser-apis/javascript.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="geolocation">
+  <h2>Geolocation mpe ndingisa</h2>
+  <p>Navigateur esengaka ndingisa liboso ya kozongisa ba coordonnées. Ba coordonnées oyo ya échantillon ezali kolakisa eyano ya succès.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>JavaScript</h3><pre dir="ltr"><code>navigator.geolocation.getCurrentPosition(
+  p =&gt; draw(p.coords.latitude, p.coords.longitude),
+  e =&gt; showError(e.code)
+);</code></pre></div>
+    <div class="topic-result"><h3>Diagramme ya kosala</h3><iframe title="Geolocation mpe ndingisa · Diagramme ya kosala" src="/w3school/assets/demos/html/browser-apis/geolocation.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="drag">
+  <h2>Benda mpe bwaka</h2>
+  <p>Benda monzoto na esika oyo ozali koluka to poná yango na kofinaka. Cible ya kobwaka elongolaka dragover mpo ete ekoki kondima kokita.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Liziba ya HTML</h3><pre dir="ltr"><code>&lt;button draggable=&quot;true&quot; id=&quot;star&quot;&gt;★&lt;/button&gt;
+&lt;button id=&quot;zone&quot;&gt;▢&lt;/button&gt;
+&lt;script&gt;
+star.ondragstart = e =&gt; e.dataTransfer.setData(&quot;text/plain&quot;,&quot;★&quot;);
+zone.ondragover = e =&gt; e.preventDefault();
+zone.ondrop = e =&gt; { e.preventDefault(); zone.textContent=e.dataTransfer.getData(&quot;text/plain&quot;); };
+star.onclick = () =&gt; zone.focus(); zone.onclick = () =&gt; zone.textContent=&quot;★&quot;;
+&lt;/script&gt;</code></pre><div class="topic-editor" hidden data-edit="Bobongisi HTML" data-run="Lakisa résultat" data-retry="Meká lisusu"><textarea aria-label="Bobongisi HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Bobongisi HTML</button><button type="button" data-reset-topic>Réinitialiser lisusu</button></div></div>
+    <div class="topic-result"><h3>Aperçu ya navigateur</h3><iframe title="Benda mpe bwaka · Aperçu ya navigateur" src="/w3school/assets/demos/html/browser-apis/drag.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="popover">
+  <h2>Kofungola mpe kolongola popover moko</h2>
+  <p>Fungola noti, na nsima finá Escape to finá libanda. Popover ekoki kolongolama kozanga mosali ya makambo oyo esalemi na kolanda bamposa ya moto.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Liziba ya HTML</h3><pre dir="ltr"><code>&lt;button popovertarget=&quot;note&quot;&gt;☾ ?&lt;/button&gt;
+&lt;div popover id=&quot;note&quot;&gt;☾　21:00 UTC&lt;/div&gt;</code></pre><div class="topic-editor" hidden data-edit="Bobongisi HTML" data-run="Lakisa résultat" data-retry="Meká lisusu"><textarea aria-label="Bobongisi HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Bobongisi HTML</button><button type="button" data-reset-topic>Réinitialiser lisusu</button></div></div>
+    <div class="topic-result"><h3>Aperçu ya navigateur</h3><iframe title="Kofungola mpe kolongola popover moko · Aperçu ya navigateur" src="/w3school/assets/demos/html/browser-apis/popover.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="storage">
+  <h2>Bobombi ya esika mpe ya session</h2>
+  <p>Bango mibale babombaka bansinga na fungola. Bobombi ya esika ekoki koumela koleka tab; bobateli ya session ezali ya session ya onglet wana. Bakɛsi yango ezali komonisa fungola oyo ebombami mpe motuya na yango oyo ezongisami.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>JavaScript</h3><pre dir="ltr"><code>localStorage.setItem(&quot;sky&quot;,&quot;Moon&quot;);
+localStorage.getItem(&quot;sky&quot;); // &quot;Moon&quot;
+sessionStorage.setItem(&quot;step&quot;,&quot;2&quot;);</code></pre></div>
+    <div class="topic-result"><h3>Diagramme ya kosala</h3><iframe title="Bobombi ya esika mpe ya session · Diagramme ya kosala" src="/w3school/assets/demos/html/browser-apis/storage.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="worker">
+  <h2>Mosala ya ko déplacer longwa na fil principal</h2>
+  <p>Tinda nimero na mosali moko mpe zwa résultat lokola message. Mosali akoki te kosala mise à jour ya mokanda yango mbala moko.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>JavaScript</h3><pre dir="ltr"><code>// main.js
+const w = new Worker(&quot;double.js&quot;);
+w.onmessage = e =&gt; display(e.data);
+w.postMessage(21);
+// double.js
+onmessage = e =&gt; postMessage(e.data * 2);</code></pre></div>
+    <div class="topic-result"><h3>Diagramme ya kosala</h3><iframe title="Mosala ya ko déplacer longwa na fil principal · Diagramme ya kosala" src="/w3school/assets/demos/html/browser-apis/worker.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="events">
+  <h2>Makambo oyo etindi na serveur</h2>
+  <p>Connexion moko oyo ewumeli ememaka ba événements ebele depuis serveur ti na navigateur. Finá na flèche mpo na koleka na elilingi moko ya esika ofandi ya ebale yango.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>JavaScript</h3><pre dir="ltr"><code>const stream = new EventSource(&quot;/sky-stream&quot;);
+stream.onmessage = e =&gt; display(e.data);
+// server: text/event-stream
+// data: 21:01 followed by a blank line</code></pre></div>
+    <div class="topic-result"><h3>Diagramme ya kosala</h3><iframe title="Makambo oyo etindi na serveur · Diagramme ya kosala" src="/w3school/assets/demos/html/browser-apis/events.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<nav class="paging"><a href="/w3school/ln/html/inclusive/"><small>Liteya oyo eleki</small>Accessibilité na nzela ya interaction</a><a href="/w3school/ln/html/publishing/"><small>Liteya oyo elandi</small>Bosali mpe bokutani</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

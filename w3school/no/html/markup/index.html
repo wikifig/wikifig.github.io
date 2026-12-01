@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="no" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>Filer, elementer og attributter · HTML i bilder · WikiFig</title>
+<meta name="description" content="Lagre ren tekst som index.html. Åpning av filen gjengir markeringen.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/no/html/markup/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/atlas.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/no/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/no/html/">HTML</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/no/html/markup/">Filer, elementer og attributter</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="Kursoversikt"><i class="sidebar-icon" aria-hidden="true"></i><span>Kursoversikt</span></summary><nav aria-label="Kursoversikt"><a class="lesson-link" href="/w3school/no/html/"><span>Kursoversikt</span></a><section><h3>Struktur og tekst</h3><a class="lesson-link" href="/w3school/no/html/first-page/"><span class="ordinal">01</span><span>Hvor begynner en side?</span></a><a class="lesson-link" href="/w3school/no/html/dom-tree/"><span class="ordinal">02</span><span>Hvordan blir tagger til et tre?</span></a><a class="lesson-link" href="/w3school/no/html/text/"><span class="ordinal">03</span><span>Gi ordene et hierarki</span></a><a class="lesson-link" href="/w3school/no/html/lists/"><span class="ordinal">04</span><span>Når er rekkefølgen viktig?</span></a></section><section><h3>Lenker og data</h3><a class="lesson-link" href="/w3school/no/html/links/"><span class="ordinal">05</span><span>Hvordan finner en lenke målet sitt?</span></a><a class="lesson-link" href="/w3school/no/html/images/"><span class="ordinal">06</span><span>Hva skjer hvis et bilde mangler?</span></a><a class="lesson-link" href="/w3school/no/html/tables/"><span class="ordinal">07</span><span>Les en tabell for rad og kolonne</span></a><a class="lesson-link" href="/w3school/no/html/styles/"><span class="ordinal">08</span><span>Hvilke elementer deler en stil?</span></a></section><section><h3>Layout og samhandling</h3><a class="lesson-link" href="/w3school/no/html/landmarks/"><span class="ordinal">09</span><span>Gi siden et kart</span></a><a class="lesson-link" href="/w3school/no/html/forms/"><span class="ordinal">10</span><span>Koble en etikett til et felt</span></a><a class="lesson-link" href="/w3school/no/html/details/"><span class="ordinal">11</span><span>Avslør en skjult observasjon</span></a><a class="lesson-link" href="/w3school/no/html/field-guide/"><span class="ordinal">12</span><span>Bygg din egen feltguide</span></a></section><section><h3>Illustrerte kapitler</h3><a class="lesson-link" href="/w3school/no/html/markup/" aria-current="page"><span class="ordinal">13</span><span>Filer, elementer og attributter</span></a><div class="topic-links" role="group" aria-label="Emner i dette kapittelet"><a class="" href="#editor">Fra redaktør til nettleser</a><a class="" href="#document">Dokumentskjelettet</a><a class="" href="#element">Åpningstag, innhold, avsluttende tag</a><a class="" href="#attributes">Navn og verdier</a><a class="" href="#comments">Kommentarer og synlig tekst</a><a class="" href="#style-guide">Lesbar markering</a></div><a class="lesson-link" href="/w3school/no/html/reading/"><span class="ordinal">14</span><span>Tekst, sitater og tegn</span></a><a class="lesson-link" href="/w3school/no/html/type-and-color/"><span class="ordinal">15</span><span>Lesetype og blandingsfarger</span></a><a class="lesson-link" href="/w3school/no/html/paint/"><span class="ordinal">16</span><span>Farge og CSS</span></a><a class="lesson-link" href="/w3school/no/html/paths/"><span class="ordinal">17</span><span>Lenker, stier og innebygde sider</span></a><a class="lesson-link" href="/w3school/no/html/image-tools/"><span class="ordinal">18</span><span>Bilder og responsive kilder</span></a><a class="lesson-link" href="/w3school/no/html/table-lab/"><span class="ordinal">19</span><span>Anatomi av et bord</span></a><a class="lesson-link" href="/w3school/no/html/page-layout/"><span class="ordinal">20</span><span>Layout og responsivt design</span></a><a class="lesson-link" href="/w3school/no/html/form-controls/"><span class="ordinal">21</span><span>Velge en skjemakontroll</span></a><a class="lesson-link" href="/w3school/no/html/input-reference/"><span class="ordinal">22</span><span>Inndatatyper og innsendingsdetaljer</span></a><a class="lesson-link" href="/w3school/no/html/dialogs/"><span class="ordinal">23</span><span>Knapper, dialoger og fokus</span></a><a class="lesson-link" href="/w3school/no/html/vector-media/"><span class="ordinal">24</span><span>Grafikk, video og lyd</span></a><a class="lesson-link" href="/w3school/no/html/inclusive/"><span class="ordinal">25</span><span>Tilgjengelighet ved interaksjon</span></a><a class="lesson-link" href="/w3school/no/html/browser-apis/"><span class="ordinal">26</span><span>Nettleser-API-er i bilder</span></a><a class="lesson-link" href="/w3school/no/html/publishing/"><span class="ordinal">27</span><span>Ytelse og oppdagelse</span></a></section><section><h3>Prosjekter og referanse</h3><a class="lesson-link" href="/w3school/no/html/mini-projects/"><span class="ordinal">28</span><span>Åtte visuelle prosjekter</span></a><a class="lesson-link" href="/w3school/no/html/field-reference/"><span class="ordinal">29</span><span>Visuell HTML-referanse</span></a><a class="lesson-link" href="/w3school/no/html/reference-map/"><span class="ordinal">30</span><span>Fra spørsmål til referanse</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>Filer, elementer og attributter</h1></header><section class="topic-card" id="editor">
+  <h2>Fra redaktør til nettleser</h2>
+  <p>Lagre ren tekst som index.html. Åpning av filen gjengir markeringen.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML-kilde</h3><pre dir="ltr"><code>&lt;h1&gt;Atlas&lt;/h1&gt;</code></pre></div>
+    <div class="topic-result"><h3>Diagram</h3><iframe title="Fra redaktør til nettleser · Diagram" src="/w3school/assets/demos/html/markup/editor.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="document">
+  <h2>Dokumentskjelettet</h2>
+  <p>Doktypen velger standardmodus. Hodet beskriver dokumentet og kroppen har synlig innhold.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML-kilde</h3><pre dir="ltr"><code>&lt;!doctype html&gt;
+&lt;html lang=&quot;en&quot;&gt;
+&lt;head&gt;&lt;title&gt;Atlas&lt;/title&gt;&lt;/head&gt;
+&lt;body&gt;&lt;h1&gt;Orbit&lt;/h1&gt;&lt;/body&gt;
+&lt;/html&gt;</code></pre></div>
+    <div class="topic-result"><h3>Diagram</h3><iframe title="Dokumentskjelettet · Diagram" src="/w3school/assets/demos/html/markup/document.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="element">
+  <h2>Åpningstag, innhold, avsluttende tag</h2>
+  <p>Åpnings- og lukkebrikkene omslutter ett element. Et linjeskift er et void-element og har ingen avsluttende tag.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML-kilde</h3><pre dir="ltr"><code>&lt;p&gt;East&lt;br&gt;West&lt;/p&gt;</code></pre><div class="topic-editor" hidden data-edit="Rediger HTML" data-run="Vis resultat" data-retry="Prøv igjen"><textarea aria-label="Rediger HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Rediger HTML</button><button type="button" data-reset-topic>Tilbakestill</button></div></div>
+    <div class="topic-result"><h3>Forhåndsvisning av nettleser</h3><iframe title="Åpningstag, innhold, avsluttende tag · Forhåndsvisning av nettleser" src="/w3school/assets/demos/html/markup/element.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="attributes">
+  <h2>Navn og verdier</h2>
+  <p>Endring av verdien på maks endrer skalaen. Begge stolpene har samme verdi.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML-kilde</h3><pre dir="ltr"><code>3 / 4 &lt;progress value=&quot;3&quot; max=&quot;4&quot;&gt;&lt;/progress&gt;&lt;br&gt;
+3 / 8 &lt;progress value=&quot;3&quot; max=&quot;8&quot;&gt;&lt;/progress&gt;</code></pre><div class="topic-editor" hidden data-edit="Rediger HTML" data-run="Vis resultat" data-retry="Prøv igjen"><textarea aria-label="Rediger HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Rediger HTML</button><button type="button" data-reset-topic>Tilbakestill</button></div></div>
+    <div class="topic-result"><h3>Forhåndsvisning av nettleser</h3><iframe title="Navn og verdier · Forhåndsvisning av nettleser" src="/w3school/assets/demos/html/markup/attributes.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="comments">
+  <h2>Kommentarer og synlig tekst</h2>
+  <p>Nettleseren beholder en kommentar i dokumentet, men maler bare de to synlige ordene.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML-kilde</h3><pre dir="ltr"><code>&lt;p&gt;North &lt;!-- working note --&gt; Star&lt;/p&gt;</code></pre><div class="topic-editor" hidden data-edit="Rediger HTML" data-run="Vis resultat" data-retry="Prøv igjen"><textarea aria-label="Rediger HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Rediger HTML</button><button type="button" data-reset-topic>Tilbakestill</button></div></div>
+    <div class="topic-result"><h3>Forhåndsvisning av nettleser</h3><iframe title="Kommentarer og synlig tekst · Forhåndsvisning av nettleser" src="/w3school/assets/demos/html/markup/comments.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="style-guide">
+  <h2>Lesbar markering</h2>
+  <p>Innrykk hvert barn i dets overordnede og sitat attributtverdier. Innrykket gjør de to nivåene enkle å finne.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML-kilde</h3><pre dir="ltr"><code>&lt;article lang=&quot;en&quot;&gt;
+  &lt;h2&gt;Moon&lt;/h2&gt;
+  &lt;p&gt;Orbit 01&lt;/p&gt;
+&lt;/article&gt;</code></pre><div class="topic-editor" hidden data-edit="Rediger HTML" data-run="Vis resultat" data-retry="Prøv igjen"><textarea aria-label="Rediger HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Rediger HTML</button><button type="button" data-reset-topic>Tilbakestill</button></div></div>
+    <div class="topic-result"><h3>Forhåndsvisning av nettleser</h3><iframe title="Lesbar markering · Forhåndsvisning av nettleser" src="/w3school/assets/demos/html/markup/style-guide.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<nav class="paging"><a href="/w3school/no/html/field-guide/"><small>Forrige leksjon</small>Bygg din egen feltguide</a><a href="/w3school/no/html/reading/"><small>Neste leksjon</small>Tekst, sitater og tegn</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

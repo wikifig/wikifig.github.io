@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="sr-Latn" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>Izbor kontrole obrasca · HTML u slikama · WikiFig</title>
+<meta name="description" content="Radio dugmad sa istim imenom dele jedan izbor. Oba polja za potvrdu mogu biti izabrana.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/sr-Latn/html/form-controls/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/atlas.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/sr-Latn/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/sr-Latn/html/">HTML</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/sr-Latn/html/form-controls/">Izbor kontrole obrasca</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="Pregled kursa"><i class="sidebar-icon" aria-hidden="true"></i><span>Pregled kursa</span></summary><nav aria-label="Pregled kursa"><a class="lesson-link" href="/w3school/sr-Latn/html/"><span>Pregled kursa</span></a><section><h3>Struktura i tekst</h3><a class="lesson-link" href="/w3school/sr-Latn/html/first-page/"><span class="ordinal">01</span><span>Gde počinje stranica?</span></a><a class="lesson-link" href="/w3school/sr-Latn/html/dom-tree/"><span class="ordinal">02</span><span>Kako oznake postaju drvo?</span></a><a class="lesson-link" href="/w3school/sr-Latn/html/text/"><span class="ordinal">03</span><span>Dajte rečima hijerarhiju</span></a><a class="lesson-link" href="/w3school/sr-Latn/html/lists/"><span class="ordinal">04</span><span>Kada je red bitan?</span></a></section><section><h3>Veze i podaci</h3><a class="lesson-link" href="/w3school/sr-Latn/html/links/"><span class="ordinal">05</span><span>Kako veza pronalazi svoju metu?</span></a><a class="lesson-link" href="/w3school/sr-Latn/html/images/"><span class="ordinal">06</span><span>Šta se dešava ako slika nedostaje?</span></a><a class="lesson-link" href="/w3school/sr-Latn/html/tables/"><span class="ordinal">07</span><span>Pročitajte tabelu po red i kolonu</span></a><a class="lesson-link" href="/w3school/sr-Latn/html/styles/"><span class="ordinal">08</span><span>Koji elementi dele stil?</span></a></section><section><h3>Raspored i interakcija</h3><a class="lesson-link" href="/w3school/sr-Latn/html/landmarks/"><span class="ordinal">09</span><span>Dajte stranici mapu</span></a><a class="lesson-link" href="/w3school/sr-Latn/html/forms/"><span class="ordinal">10</span><span>Povežite oznaku sa poljem</span></a><a class="lesson-link" href="/w3school/sr-Latn/html/details/"><span class="ordinal">11</span><span>Otkrijte skriveno zapažanje</span></a><a class="lesson-link" href="/w3school/sr-Latn/html/field-guide/"><span class="ordinal">12</span><span>Napravite sopstveni vodič na terenu</span></a></section><section><h3>Ilustrovana poglavlja</h3><a class="lesson-link" href="/w3school/sr-Latn/html/markup/"><span class="ordinal">13</span><span>Fajlovi, elementi i atributi</span></a><a class="lesson-link" href="/w3school/sr-Latn/html/reading/"><span class="ordinal">14</span><span>Tekst, citati i likovi</span></a><a class="lesson-link" href="/w3school/sr-Latn/html/type-and-color/"><span class="ordinal">15</span><span>Vrsta čitanja i mešanje boja</span></a><a class="lesson-link" href="/w3school/sr-Latn/html/paint/"><span class="ordinal">16</span><span>Boja i CSS</span></a><a class="lesson-link" href="/w3school/sr-Latn/html/paths/"><span class="ordinal">17</span><span>Veze, putanje i ugrađene stranice</span></a><a class="lesson-link" href="/w3school/sr-Latn/html/image-tools/"><span class="ordinal">18</span><span>Slike i responzivni izvori</span></a><a class="lesson-link" href="/w3school/sr-Latn/html/table-lab/"><span class="ordinal">19</span><span>Anatomija stola</span></a><a class="lesson-link" href="/w3school/sr-Latn/html/page-layout/"><span class="ordinal">20</span><span>Raspored i prilagodljiv dizajn</span></a><a class="lesson-link" href="/w3school/sr-Latn/html/form-controls/" aria-current="page"><span class="ordinal">21</span><span>Izbor kontrole obrasca</span></a><div class="topic-links" role="group" aria-label="Teme u ovom poglavlju"><a class="" href="#choices">Radio dugmad i polja za potvrdu</a><a class="" href="#types">Tipovi unosa</a><a class="" href="#fields">Select, datalist i tektarea</a><a class="" href="#fieldset">Grupisanje srodnih polja</a><a class="" href="#validation">Obavezno, opseg i dužina</a><a class="" href="#attributes">Može se uređivati, samo za čitanje i onemogućeno</a><a class="" href="#submission">Radnja, metoda i forma zamenjuje</a><a class="" href="#button">Tipovi dugmadi</a></div><a class="lesson-link" href="/w3school/sr-Latn/html/input-reference/"><span class="ordinal">22</span><span>Tipovi unosa i detalji podnošenja</span></a><a class="lesson-link" href="/w3school/sr-Latn/html/dialogs/"><span class="ordinal">23</span><span>Dugmad, dijalozi i fokus</span></a><a class="lesson-link" href="/w3school/sr-Latn/html/vector-media/"><span class="ordinal">24</span><span>Grafika, video i zvuk</span></a><a class="lesson-link" href="/w3school/sr-Latn/html/inclusive/"><span class="ordinal">25</span><span>Pristupačnost putem interakcije</span></a><a class="lesson-link" href="/w3school/sr-Latn/html/browser-apis/"><span class="ordinal">26</span><span>API-ji pretraživača na slikama</span></a><a class="lesson-link" href="/w3school/sr-Latn/html/publishing/"><span class="ordinal">27</span><span>Performanse i otkriće</span></a></section><section><h3>Projekti i reference</h3><a class="lesson-link" href="/w3school/sr-Latn/html/mini-projects/"><span class="ordinal">28</span><span>Osam vizuelnih projekata</span></a><a class="lesson-link" href="/w3school/sr-Latn/html/field-reference/"><span class="ordinal">29</span><span>Vizuelna HTML referenca</span></a><a class="lesson-link" href="/w3school/sr-Latn/html/reference-map/"><span class="ordinal">30</span><span>Od pitanja do reference</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>Izbor kontrole obrasca</h1></header><section class="topic-card" id="choices">
+  <h2>Radio dugmad i polja za potvrdu</h2>
+  <p>Radio dugmad sa istim imenom dele jedan izbor. Oba polja za potvrdu mogu biti izabrana.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML izvor</h3><pre dir="ltr"><code>&lt;label&gt;&lt;input type=&quot;radio&quot; name=&quot;sky&quot; checked&gt; N&lt;/label&gt;
+&lt;label&gt;&lt;input type=&quot;radio&quot; name=&quot;sky&quot;&gt; S&lt;/label&gt;&lt;hr&gt;
+&lt;label&gt;&lt;input type=&quot;checkbox&quot;&gt; A&lt;/label&gt;
+&lt;label&gt;&lt;input type=&quot;checkbox&quot;&gt; B&lt;/label&gt;</code></pre><div class="topic-editor" hidden data-edit="Uredite HTML" data-run="Prikaži rezultat" data-retry="Pokušajte ponovo"><textarea aria-label="Uredite HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Uredite HTML</button><button type="button" data-reset-topic>Resetuj</button></div></div>
+    <div class="topic-result"><h3>Pregled pretraživača</h3><iframe title="Radio dugmad i polja za potvrdu · Pregled pretraživača" src="/w3school/assets/demos/html/form-controls/choices.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="types">
+  <h2>Tipovi unosa</h2>
+  <p>Datum, broj, opseg i boja daju pretraživaču drugačiju kontrolu. Pokušajte da promenite svaku vrednost.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML izvor</h3><pre dir="ltr"><code>&lt;input type=&quot;date&quot; aria-label=&quot;Date&quot;&gt;
+&lt;input type=&quot;number&quot; min=&quot;0&quot; value=&quot;3&quot; aria-label=&quot;Count&quot;&gt;
+&lt;input type=&quot;range&quot; aria-label=&quot;Angle&quot;&gt;
+&lt;input type=&quot;color&quot; value=&quot;#19786b&quot; aria-label=&quot;Color&quot;&gt;</code></pre><div class="topic-editor" hidden data-edit="Uredite HTML" data-run="Prikaži rezultat" data-retry="Pokušajte ponovo"><textarea aria-label="Uredite HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Uredite HTML</button><button type="button" data-reset-topic>Resetuj</button></div></div>
+    <div class="topic-result"><h3>Pregled pretraživača</h3><iframe title="Tipovi unosa · Pregled pretraživača" src="/w3school/assets/demos/html/form-controls/types.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="fields">
+  <h2>Select, datalist i tektarea</h2>
+  <p>Izbor ograničava izbor. Lista podataka predlaže vrednosti, ali prihvata drugi tekst. Tekstualno područje čuva prelome redova.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML izvor</h3><pre dir="ltr"><code>&lt;select aria-label=&quot;Sky&quot;&gt;&lt;option&gt;Moon&lt;/option&gt;&lt;option&gt;Mars&lt;/option&gt;&lt;/select&gt;
+&lt;input aria-label=&quot;Sky search&quot; list=&quot;sky&quot;&gt;&lt;datalist id=&quot;sky&quot;&gt;&lt;option value=&quot;Moon&quot;&gt;&lt;/datalist&gt;
+&lt;textarea aria-label=&quot;Notes&quot;&gt;21:00
+Moonrise&lt;/textarea&gt;</code></pre><div class="topic-editor" hidden data-edit="Uredite HTML" data-run="Prikaži rezultat" data-retry="Pokušajte ponovo"><textarea aria-label="Uredite HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Uredite HTML</button><button type="button" data-reset-topic>Resetuj</button></div></div>
+    <div class="topic-result"><h3>Pregled pretraživača</h3><iframe title="Select, datalist i tektarea · Pregled pretraživača" src="/w3school/assets/demos/html/form-controls/fields.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="fieldset">
+  <h2>Grupisanje srodnih polja</h2>
+  <p>Skup polja obuhvata povezane kontrole. Njegova legenda imenuje grupu kao celinu.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML izvor</h3><pre dir="ltr"><code>&lt;fieldset&gt;&lt;legend&gt;UTC&lt;/legend&gt;
+&lt;label&gt;Start &lt;input type=&quot;time&quot;&gt;&lt;/label&gt;
+&lt;label&gt;End &lt;input type=&quot;time&quot;&gt;&lt;/label&gt;&lt;/fieldset&gt;</code></pre><div class="topic-editor" hidden data-edit="Uredite HTML" data-run="Prikaži rezultat" data-retry="Pokušajte ponovo"><textarea aria-label="Uredite HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Uredite HTML</button><button type="button" data-reset-topic>Resetuj</button></div></div>
+    <div class="topic-result"><h3>Pregled pretraživača</h3><iframe title="Grupisanje srodnih polja · Pregled pretraživača" src="/w3school/assets/demos/html/form-controls/fieldset.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="validation">
+  <h2>Obavezno, opseg i dužina</h2>
+  <p>Pošaljite praznu vrednost, a zatim vrednost izvan granica. Validacija pregledača zaustavlja oba.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML izvor</h3><pre dir="ltr"><code>&lt;form&gt;&lt;label&gt;1–9 &lt;input type=&quot;number&quot; required min=&quot;1&quot; max=&quot;9&quot;&gt;&lt;/label&gt;
+&lt;button&gt;✓&lt;/button&gt;&lt;/form&gt;</code></pre><div class="topic-editor" hidden data-edit="Uredite HTML" data-run="Prikaži rezultat" data-retry="Pokušajte ponovo"><textarea aria-label="Uredite HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Uredite HTML</button><button type="button" data-reset-topic>Resetuj</button></div></div>
+    <div class="topic-result"><h3>Pregled pretraživača</h3><iframe title="Obavezno, opseg i dužina · Pregled pretraživača" src="/w3school/assets/demos/html/form-controls/validation.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="attributes">
+  <h2>Može se uređivati, samo za čitanje i onemogućeno</h2>
+  <p>Može se uređivati samo prvo polje. Podnosi se polje samo za čitanje; onemogućeno polje je izostavljeno.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML izvor</h3><pre dir="ltr"><code>&lt;input aria-label=&quot;A&quot; name=&quot;a&quot; value=&quot;A&quot;&gt;
+&lt;input aria-label=&quot;B&quot; name=&quot;b&quot; value=&quot;B&quot; readonly&gt;
+&lt;input aria-label=&quot;C&quot; name=&quot;c&quot; value=&quot;C&quot; disabled&gt;</code></pre><div class="topic-editor" hidden data-edit="Uredite HTML" data-run="Prikaži rezultat" data-retry="Pokušajte ponovo"><textarea aria-label="Uredite HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Uredite HTML</button><button type="button" data-reset-topic>Resetuj</button></div></div>
+    <div class="topic-result"><h3>Pregled pretraživača</h3><iframe title="Može se uređivati, samo za čitanje i onemogućeno · Pregled pretraživača" src="/w3school/assets/demos/html/form-controls/attributes.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="submission">
+  <h2>Radnja, metoda i forma zamenjuje</h2>
+  <p>Akcija bira odredište. Dugme za slanje može zameniti metod obrasca i odredište za samo jedno podnošenje.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML izvor</h3><pre dir="ltr"><code>&lt;form action=&quot;/search&quot; method=&quot;get&quot;&gt;
+ &lt;input name=&quot;q&quot; value=&quot;moon&quot;&gt;
+ &lt;button&gt;GET&lt;/button&gt;
+ &lt;button formaction=&quot;/save&quot; formmethod=&quot;post&quot;&gt;POST&lt;/button&gt;
+&lt;/form&gt;</code></pre></div>
+    <div class="topic-result"><h3>Dijagram</h3><iframe title="Radnja, metoda i forma zamenjuje · Dijagram" src="/w3school/assets/demos/html/form-controls/submission.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="button">
+  <h2>Tipovi dugmadi</h2>
+  <p>Unesite u polje, a zatim resetujte. Dugme tipa dugme nema ugrađenu radnju za slanje.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML izvor</h3><pre dir="ltr"><code>&lt;form&gt;&lt;input aria-label=&quot;Name&quot; value=&quot;Io&quot;&gt;
+&lt;button type=&quot;reset&quot;&gt;Reset&lt;/button&gt;
+&lt;button type=&quot;button&quot;&gt;Button&lt;/button&gt;&lt;/form&gt;</code></pre><div class="topic-editor" hidden data-edit="Uredite HTML" data-run="Prikaži rezultat" data-retry="Pokušajte ponovo"><textarea aria-label="Uredite HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Uredite HTML</button><button type="button" data-reset-topic>Resetuj</button></div></div>
+    <div class="topic-result"><h3>Pregled pretraživača</h3><iframe title="Tipovi dugmadi · Pregled pretraživača" src="/w3school/assets/demos/html/form-controls/button.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<nav class="paging"><a href="/w3school/sr-Latn/html/page-layout/"><small>Prethodna lekcija</small>Raspored i prilagodljiv dizajn</a><a href="/w3school/sr-Latn/html/input-reference/"><small>Sledeća lekcija</small>Tipovi unosa i detalji podnošenja</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

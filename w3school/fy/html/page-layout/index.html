@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="fy" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>Layout en responsyf ûntwerp · HTML yn ôfbyldings · WikiFig</title>
+<meta name="description" content="Divisions begjinne standert op nije rigels. Spannen diele in line mei harren buorlju.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/fy/html/page-layout/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/atlas.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/fy/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/fy/html/">HTML</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/fy/html/page-layout/">Layout en responsyf ûntwerp</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="Kursus oersjoch"><i class="sidebar-icon" aria-hidden="true"></i><span>Kursus oersjoch</span></summary><nav aria-label="Kursus oersjoch"><a class="lesson-link" href="/w3school/fy/html/"><span>Kursus oersjoch</span></a><section><h3>Struktuer en tekst</h3><a class="lesson-link" href="/w3school/fy/html/first-page/"><span class="ordinal">01</span><span>Wêr begjint in side?</span></a><a class="lesson-link" href="/w3school/fy/html/dom-tree/"><span class="ordinal">02</span><span>Hoe wurde tags in beam?</span></a><a class="lesson-link" href="/w3school/fy/html/text/"><span class="ordinal">03</span><span>Jou wurden in hiërargy</span></a><a class="lesson-link" href="/w3school/fy/html/lists/"><span class="ordinal">04</span><span>Wannear docht oarder?</span></a></section><section><h3>Links en gegevens</h3><a class="lesson-link" href="/w3school/fy/html/links/"><span class="ordinal">05</span><span>Hoe fynt in keppeling syn doel?</span></a><a class="lesson-link" href="/w3school/fy/html/images/"><span class="ordinal">06</span><span>Wat bart der as in ôfbylding ûntbrekt?</span></a><a class="lesson-link" href="/w3school/fy/html/tables/"><span class="ordinal">07</span><span>Lês in tabel foar rige en kolom</span></a><a class="lesson-link" href="/w3school/fy/html/styles/"><span class="ordinal">08</span><span>Hokker eleminten diele in styl?</span></a></section><section><h3>Yndieling en ynteraksje</h3><a class="lesson-link" href="/w3school/fy/html/landmarks/"><span class="ordinal">09</span><span>Jou de side in kaart</span></a><a class="lesson-link" href="/w3school/fy/html/forms/"><span class="ordinal">10</span><span>Ferbine in label oan in fjild</span></a><a class="lesson-link" href="/w3school/fy/html/details/"><span class="ordinal">11</span><span>Iepenje in ferburgen observaasje</span></a><a class="lesson-link" href="/w3school/fy/html/field-guide/"><span class="ordinal">12</span><span>Bou jo eigen fjildgids</span></a></section><section><h3>Yllustrearre haadstikken</h3><a class="lesson-link" href="/w3school/fy/html/markup/"><span class="ordinal">13</span><span>Triemmen, eleminten en attributen</span></a><a class="lesson-link" href="/w3school/fy/html/reading/"><span class="ordinal">14</span><span>Tekst, sitaten en karakters</span></a><a class="lesson-link" href="/w3school/fy/html/type-and-color/"><span class="ordinal">15</span><span>Lêzen type en mingde kleuren</span></a><a class="lesson-link" href="/w3school/fy/html/paint/"><span class="ordinal">16</span><span>Kleur en CSS</span></a><a class="lesson-link" href="/w3school/fy/html/paths/"><span class="ordinal">17</span><span>Keppelings, paden en ynbêde siden</span></a><a class="lesson-link" href="/w3school/fy/html/image-tools/"><span class="ordinal">18</span><span>Ofbyldings en responsive boarnen</span></a><a class="lesson-link" href="/w3school/fy/html/table-lab/"><span class="ordinal">19</span><span>Anatomy fan in tafel</span></a><a class="lesson-link" href="/w3school/fy/html/page-layout/" aria-current="page"><span class="ordinal">20</span><span>Layout en responsyf ûntwerp</span></a><div class="topic-links" role="group" aria-label="Underwerpen yn dit haadstik"><a class="" href="#block">Blok en ynline</a><a class="" href="#float">Drijven om in byld</a><a class="" href="#flex">Ien as mei flexbox</a><a class="" href="#grid">Twa assen mei raster</a><a class="" href="#responsive">Ien yndieling, twa skermgrutte</a><a class="" href="#regions">Semantyske sideregio&#x27;s</a></div><a class="lesson-link" href="/w3school/fy/html/form-controls/"><span class="ordinal">21</span><span>Kieze in formulier kontrôle</span></a><a class="lesson-link" href="/w3school/fy/html/input-reference/"><span class="ordinal">22</span><span>Ynput soarten en yntsjinjen details</span></a><a class="lesson-link" href="/w3school/fy/html/dialogs/"><span class="ordinal">23</span><span>Knoppen, dialogen en fokus</span></a><a class="lesson-link" href="/w3school/fy/html/vector-media/"><span class="ordinal">24</span><span>Grafiken, fideo en lûd</span></a><a class="lesson-link" href="/w3school/fy/html/inclusive/"><span class="ordinal">25</span><span>Tagonklikheid troch ynteraksje</span></a><a class="lesson-link" href="/w3school/fy/html/browser-apis/"><span class="ordinal">26</span><span>Browser API&#x27;s yn ôfbyldings</span></a><a class="lesson-link" href="/w3school/fy/html/publishing/"><span class="ordinal">27</span><span>Prestaasje en ûntdekking</span></a></section><section><h3>Projekten en referinsje</h3><a class="lesson-link" href="/w3school/fy/html/mini-projects/"><span class="ordinal">28</span><span>Acht fisuele projekten</span></a><a class="lesson-link" href="/w3school/fy/html/field-reference/"><span class="ordinal">29</span><span>Visual HTML referinsje</span></a><a class="lesson-link" href="/w3school/fy/html/reference-map/"><span class="ordinal">30</span><span>Fan fraach nei referinsje</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>Layout en responsyf ûntwerp</h1></header><section class="topic-card" id="block">
+  <h2>Blok en ynline</h2>
+  <p>Divisions begjinne standert op nije rigels. Spannen diele in line mei harren buorlju.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML boarne</h3><pre dir="ltr"><code>&lt;div style=&quot;background:#c5e4d3&quot;&gt;A&lt;/div&gt;
+&lt;div style=&quot;background:#f4deb3&quot;&gt;B&lt;/div&gt;
+&lt;span style=&quot;background:#c5e4d3&quot;&gt;A&lt;/span&gt; &lt;span style=&quot;background:#f4deb3&quot;&gt;B&lt;/span&gt;</code></pre><div class="topic-editor" hidden data-edit="HTML bewurkje" data-run="Resultaten sjen litte" data-retry="Besykje it nochris"><textarea aria-label="HTML bewurkje" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTML bewurkje</button><button type="button" data-reset-topic>Weromsette</button></div></div>
+    <div class="topic-result"><h3>Browserfoarbyld</h3><iframe title="Blok en ynline · Browserfoarbyld" src="/w3school/assets/demos/html/page-layout/block.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="float">
+  <h2>Drijven om in byld</h2>
+  <p>Float ferpleatst de doaze nei in râne; de folgjende rigels fan tekst wrapje der omhinne.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML boarne</h3><pre dir="ltr"><code>&lt;b style=&quot;float:left;font-size:2rem;margin-right:.5rem&quot;&gt;☾&lt;/b&gt;
+&lt;p&gt;Moonrise · 20:12 · East · 4° · Horizon · 21:04 · 12°&lt;/p&gt;</code></pre><div class="topic-editor" hidden data-edit="HTML bewurkje" data-run="Resultaten sjen litte" data-retry="Besykje it nochris"><textarea aria-label="HTML bewurkje" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTML bewurkje</button><button type="button" data-reset-topic>Weromsette</button></div></div>
+    <div class="topic-result"><h3>Browserfoarbyld</h3><iframe title="Drijven om in byld · Browserfoarbyld" src="/w3school/assets/demos/html/page-layout/float.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="flex">
+  <h2>Ien as mei flexbox</h2>
+  <p>Flex distribuearret frije romte lâns de rige. It sintrum item groeit te foljen it gat.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML boarne</h3><pre dir="ltr"><code>&lt;div style=&quot;display:flex;gap:4px&quot;&gt;
+&lt;b&gt;A&lt;/b&gt;&lt;b style=&quot;flex:1;background:#b9dfcd&quot;&gt;B&lt;/b&gt;&lt;b&gt;C&lt;/b&gt;
+&lt;/div&gt;</code></pre><div class="topic-editor" hidden data-edit="HTML bewurkje" data-run="Resultaten sjen litte" data-retry="Besykje it nochris"><textarea aria-label="HTML bewurkje" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTML bewurkje</button><button type="button" data-reset-topic>Weromsette</button></div></div>
+    <div class="topic-result"><h3>Browserfoarbyld</h3><iframe title="Ien as mei flexbox · Browserfoarbyld" src="/w3school/assets/demos/html/page-layout/flex.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="grid">
+  <h2>Twa assen mei raster</h2>
+  <p>Grid werhellet deselde kolom tracks op elke rige. De twadde kolom krijt twa kear it oandiel fan beskikbere romte.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML boarne</h3><pre dir="ltr"><code>&lt;div style=&quot;display:grid;grid-template-columns:1fr 2fr;gap:3px;background:#cadbd2&quot;&gt;
+&lt;b&gt;A&lt;/b&gt;&lt;b&gt;B&lt;/b&gt;&lt;b&gt;C&lt;/b&gt;&lt;b&gt;D&lt;/b&gt;&lt;/div&gt;</code></pre><div class="topic-editor" hidden data-edit="HTML bewurkje" data-run="Resultaten sjen litte" data-retry="Besykje it nochris"><textarea aria-label="HTML bewurkje" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTML bewurkje</button><button type="button" data-reset-topic>Weromsette</button></div></div>
+    <div class="topic-result"><h3>Browserfoarbyld</h3><iframe title="Twa assen mei raster · Browserfoarbyld" src="/w3school/assets/demos/html/page-layout/grid.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="responsive">
+  <h2>Ien yndieling, twa skermgrutte</h2>
+  <p>In mediafraach feroaret de kolomtelling as d&#x27;r genôch romte is. Fergelykje de smelle en brede konturen.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML boarne</h3><pre dir="ltr"><code>&lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot;&gt;
+&lt;style&gt;.sky{display:grid}@media(min-width:600px){.sky{grid-template-columns:1fr 1fr}}&lt;/style&gt;</code></pre></div>
+    <div class="topic-result"><h3>Diagram</h3><iframe title="Ien yndieling, twa skermgrutte · Diagram" src="/w3school/assets/demos/html/page-layout/responsive.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="regions">
+  <h2>Semantyske sideregio&#x27;s</h2>
+  <p>Koptekst yntrodusearret de side, nav hâldt navigaasje, haad befettet de primêre ynhâld, en foettekst slút de side.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML boarne</h3><pre dir="ltr"><code>&lt;header&gt;Atlas&lt;/header&gt;&lt;nav&gt;Moon · Mars&lt;/nav&gt;
+&lt;main&gt;&lt;article&gt;☾ Moon&lt;/article&gt;&lt;/main&gt;&lt;footer&gt;© Atlas&lt;/footer&gt;</code></pre><div class="topic-editor" hidden data-edit="HTML bewurkje" data-run="Resultaten sjen litte" data-retry="Besykje it nochris"><textarea aria-label="HTML bewurkje" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTML bewurkje</button><button type="button" data-reset-topic>Weromsette</button></div></div>
+    <div class="topic-result"><h3>Browserfoarbyld</h3><iframe title="Semantyske sideregio&#x27;s · Browserfoarbyld" src="/w3school/assets/demos/html/page-layout/regions.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<nav class="paging"><a href="/w3school/fy/html/table-lab/"><small>Foarige les</small>Anatomy fan in tafel</a><a href="/w3school/fy/html/form-controls/"><small>Folgjende les</small>Kieze in formulier kontrôle</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

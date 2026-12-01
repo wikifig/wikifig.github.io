@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="pap" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>Diseño i diseño responsivo · HTML den potrèt · WikiFig</title>
+<meta name="description" content="Divishonnan ta kuminsá riba liñanan nobo pa default. Spans ta kompartí un liña ku nan bisiñanan.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/pap/html/page-layout/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/atlas.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/pap/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/pap/html/">HTML</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/pap/html/page-layout/">Diseño i diseño responsivo</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="Skema di kurso"><i class="sidebar-icon" aria-hidden="true"></i><span>Skema di kurso</span></summary><nav aria-label="Skema di kurso"><a class="lesson-link" href="/w3school/pap/html/"><span>Bista general di e kurso</span></a><section><h3>Struktura i teksto</h3><a class="lesson-link" href="/w3school/pap/html/first-page/"><span class="ordinal">01</span><span>Unda un página ta kuminsá?</span></a><a class="lesson-link" href="/w3school/pap/html/dom-tree/"><span class="ordinal">02</span><span>Kon e tagnan ta bira un palu?</span></a><a class="lesson-link" href="/w3school/pap/html/text/"><span class="ordinal">03</span><span>Duna palabranan un herarkia</span></a><a class="lesson-link" href="/w3school/pap/html/lists/"><span class="ordinal">04</span><span>Ki ora òrdu ta importante?</span></a></section><section><h3>Link i dato</h3><a class="lesson-link" href="/w3school/pap/html/links/"><span class="ordinal">05</span><span>Kon un link ta haña su meta?</span></a><a class="lesson-link" href="/w3school/pap/html/images/"><span class="ordinal">06</span><span>Kiko ta pasa si un imágen ta falta?</span></a><a class="lesson-link" href="/w3school/pap/html/tables/"><span class="ordinal">07</span><span>Lesa un tabel pa fila i kolumna</span></a><a class="lesson-link" href="/w3school/pap/html/styles/"><span class="ordinal">08</span><span>Kua elementonan ta kompartí un estilo?</span></a></section><section><h3>Diseño i interakshon</h3><a class="lesson-link" href="/w3school/pap/html/landmarks/"><span class="ordinal">09</span><span>Duna e página un mapa</span></a><a class="lesson-link" href="/w3school/pap/html/forms/"><span class="ordinal">10</span><span>Konektá un label na un kampo</span></a><a class="lesson-link" href="/w3school/pap/html/details/"><span class="ordinal">11</span><span>Revelá un opservashon skondí</span></a><a class="lesson-link" href="/w3school/pap/html/field-guide/"><span class="ordinal">12</span><span>Konstruí bo mes guia di tereno</span></a></section><section><h3>Kapítulonan ilustrá</h3><a class="lesson-link" href="/w3school/pap/html/markup/"><span class="ordinal">13</span><span>Archivonan, elementonan i atributonan</span></a><a class="lesson-link" href="/w3school/pap/html/reading/"><span class="ordinal">14</span><span>Teksto, sitashonnan i personahenan</span></a><a class="lesson-link" href="/w3school/pap/html/type-and-color/"><span class="ordinal">15</span><span>Tipo di lesamentu i meskla di koló</span></a><a class="lesson-link" href="/w3school/pap/html/paint/"><span class="ordinal">16</span><span>Koló i CSS</span></a><a class="lesson-link" href="/w3school/pap/html/paths/"><span class="ordinal">17</span><span>Linknan, kamindanan i páginanan inkorporá</span></a><a class="lesson-link" href="/w3school/pap/html/image-tools/"><span class="ordinal">18</span><span>Imágennan i fuentenan responsivo</span></a><a class="lesson-link" href="/w3school/pap/html/table-lab/"><span class="ordinal">19</span><span>Anatomia di un mesa</span></a><a class="lesson-link" href="/w3school/pap/html/page-layout/" aria-current="page"><span class="ordinal">20</span><span>Diseño i diseño responsivo</span></a><div class="topic-links" role="group" aria-label="Tópikonan den e kapítulo aki"><a class="" href="#block">Blòkia i inline</a><a class="" href="#float">Ta bula rònt di un imágen</a><a class="" href="#flex">Un as ku flexbox</a><a class="" href="#grid">Dos as ku grid</a><a class="" href="#responsive">Un diseño, dos tamaño di pantaya</a><a class="" href="#regions">Regionnan di página semántiko</a></div><a class="lesson-link" href="/w3school/pap/html/form-controls/"><span class="ordinal">21</span><span>Skohe un kòntròl di formulario</span></a><a class="lesson-link" href="/w3school/pap/html/input-reference/"><span class="ordinal">22</span><span>Tipo di entrada i detayenan di entrega</span></a><a class="lesson-link" href="/w3school/pap/html/dialogs/"><span class="ordinal">23</span><span>Botonnan, diálogonan i enfoke</span></a><a class="lesson-link" href="/w3school/pap/html/vector-media/"><span class="ordinal">24</span><span>Gráfiko, video i zonido</span></a><a class="lesson-link" href="/w3school/pap/html/inclusive/"><span class="ordinal">25</span><span>Aksesibilidat pa medio di interakshon</span></a><a class="lesson-link" href="/w3school/pap/html/browser-apis/"><span class="ordinal">26</span><span>APInan di browser den potrèt</span></a><a class="lesson-link" href="/w3school/pap/html/publishing/"><span class="ordinal">27</span><span>Prestashon i deskubrimentu</span></a></section><section><h3>Proyektonan i referensia</h3><a class="lesson-link" href="/w3school/pap/html/mini-projects/"><span class="ordinal">28</span><span>Ocho proyekto visual</span></a><a class="lesson-link" href="/w3school/pap/html/field-reference/"><span class="ordinal">29</span><span>Referensia HTML visual</span></a><a class="lesson-link" href="/w3school/pap/html/reference-map/"><span class="ordinal">30</span><span>Di pregunta pa referensia</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>Diseño i diseño responsivo</h1></header><section class="topic-card" id="block">
+  <h2>Blòkia i inline</h2>
+  <p>Divishonnan ta kuminsá riba liñanan nobo pa default. Spans ta kompartí un liña ku nan bisiñanan.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Fuente di HTML</h3><pre dir="ltr"><code>&lt;div style=&quot;background:#c5e4d3&quot;&gt;A&lt;/div&gt;
+&lt;div style=&quot;background:#f4deb3&quot;&gt;B&lt;/div&gt;
+&lt;span style=&quot;background:#c5e4d3&quot;&gt;A&lt;/span&gt; &lt;span style=&quot;background:#f4deb3&quot;&gt;B&lt;/span&gt;</code></pre><div class="topic-editor" hidden data-edit="Editá HTML" data-run="Mustra resultado" data-retry="Purba atrobe"><textarea aria-label="Editá HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Editá HTML</button><button type="button" data-reset-topic>Reset</button></div></div>
+    <div class="topic-result"><h3>Previsualisashon di browser</h3><iframe title="Blòkia i inline · Previsualisashon di browser" src="/w3school/assets/demos/html/page-layout/block.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="float">
+  <h2>Ta bula rònt di un imágen</h2>
+  <p>Float ta move e kaha na un rand; e siguiente liñanan di teksto ta envolví rònt di dje.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Fuente di HTML</h3><pre dir="ltr"><code>&lt;b style=&quot;float:left;font-size:2rem;margin-right:.5rem&quot;&gt;☾&lt;/b&gt;
+&lt;p&gt;Moonrise · 20:12 · East · 4° · Horizon · 21:04 · 12°&lt;/p&gt;</code></pre><div class="topic-editor" hidden data-edit="Editá HTML" data-run="Mustra resultado" data-retry="Purba atrobe"><textarea aria-label="Editá HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Editá HTML</button><button type="button" data-reset-topic>Reset</button></div></div>
+    <div class="topic-result"><h3>Previsualisashon di browser</h3><iframe title="Ta bula rònt di un imágen · Previsualisashon di browser" src="/w3school/assets/demos/html/page-layout/float.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="flex">
+  <h2>Un as ku flexbox</h2>
+  <p>Flex ta distribuí espasio liber kantu di e fila. E artíkulo sentral ta krese pa yena e bashi.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Fuente di HTML</h3><pre dir="ltr"><code>&lt;div style=&quot;display:flex;gap:4px&quot;&gt;
+&lt;b&gt;A&lt;/b&gt;&lt;b style=&quot;flex:1;background:#b9dfcd&quot;&gt;B&lt;/b&gt;&lt;b&gt;C&lt;/b&gt;
+&lt;/div&gt;</code></pre><div class="topic-editor" hidden data-edit="Editá HTML" data-run="Mustra resultado" data-retry="Purba atrobe"><textarea aria-label="Editá HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Editá HTML</button><button type="button" data-reset-topic>Reset</button></div></div>
+    <div class="topic-result"><h3>Previsualisashon di browser</h3><iframe title="Un as ku flexbox · Previsualisashon di browser" src="/w3school/assets/demos/html/page-layout/flex.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="grid">
+  <h2>Dos as ku grid</h2>
+  <p>Grid ta ripití e mesun pistanan di kolumna riba kada liña. E di dos kolumna ta haña dos biaha e parti di espasio disponibel.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Fuente di HTML</h3><pre dir="ltr"><code>&lt;div style=&quot;display:grid;grid-template-columns:1fr 2fr;gap:3px;background:#cadbd2&quot;&gt;
+&lt;b&gt;A&lt;/b&gt;&lt;b&gt;B&lt;/b&gt;&lt;b&gt;C&lt;/b&gt;&lt;b&gt;D&lt;/b&gt;&lt;/div&gt;</code></pre><div class="topic-editor" hidden data-edit="Editá HTML" data-run="Mustra resultado" data-retry="Purba atrobe"><textarea aria-label="Editá HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Editá HTML</button><button type="button" data-reset-topic>Reset</button></div></div>
+    <div class="topic-result"><h3>Previsualisashon di browser</h3><iframe title="Dos as ku grid · Previsualisashon di browser" src="/w3school/assets/demos/html/page-layout/grid.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="responsive">
+  <h2>Un diseño, dos tamaño di pantaya</h2>
+  <p>Un konsulta di media ta kambia e kantidat di kolumna ora tin sufisiente espasio. Kompará e contornonan smal i hanchu.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Fuente di HTML</h3><pre dir="ltr"><code>&lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot;&gt;
+&lt;style&gt;.sky{display:grid}@media(min-width:600px){.sky{grid-template-columns:1fr 1fr}}&lt;/style&gt;</code></pre></div>
+    <div class="topic-result"><h3>Diagram</h3><iframe title="Un diseño, dos tamaño di pantaya · Diagram" src="/w3school/assets/demos/html/page-layout/responsive.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="regions">
+  <h2>Regionnan di página semántiko</h2>
+  <p>Kabes ta introdusí e página, nav ta tene nabegashon, prinsipal ta kontené e kontenido prinsipal, i pia di página ta sera e página.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Fuente di HTML</h3><pre dir="ltr"><code>&lt;header&gt;Atlas&lt;/header&gt;&lt;nav&gt;Moon · Mars&lt;/nav&gt;
+&lt;main&gt;&lt;article&gt;☾ Moon&lt;/article&gt;&lt;/main&gt;&lt;footer&gt;© Atlas&lt;/footer&gt;</code></pre><div class="topic-editor" hidden data-edit="Editá HTML" data-run="Mustra resultado" data-retry="Purba atrobe"><textarea aria-label="Editá HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Editá HTML</button><button type="button" data-reset-topic>Reset</button></div></div>
+    <div class="topic-result"><h3>Previsualisashon di browser</h3><iframe title="Regionnan di página semántiko · Previsualisashon di browser" src="/w3school/assets/demos/html/page-layout/regions.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<nav class="paging"><a href="/w3school/pap/html/table-lab/"><small>Lès anterior</small>Anatomia di un mesa</a><a href="/w3school/pap/html/form-controls/"><small>Siguiente lès</small>Skohe un kòntròl di formulario</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

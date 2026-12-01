@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="ja" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>テキスト、引用、文字 · 画像内の HTML · WikiFig</title>
+<meta name="description" content="pre 内に同じスペースと改行がある通常のテキストを比較します。">
+<link rel="canonical" href="https://wikifig.github.io/w3school/ja/html/reading/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/atlas.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/ja/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/ja/html/">HTML</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/ja/html/reading/">テキスト、引用、文字</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="コース概要"><i class="sidebar-icon" aria-hidden="true"></i><span>コース概要</span></summary><nav aria-label="コース概要"><a class="lesson-link" href="/w3school/ja/html/"><span>コース概要</span></a><section><h3>構造とテキスト</h3><a class="lesson-link" href="/w3school/ja/html/first-page/"><span class="ordinal">01</span><span>ページはどこから始まりますか?</span></a><a class="lesson-link" href="/w3school/ja/html/dom-tree/"><span class="ordinal">02</span><span>タグはどのようにしてツリーになるのでしょうか?</span></a><a class="lesson-link" href="/w3school/ja/html/text/"><span class="ordinal">03</span><span>言葉に階層を持たせる</span></a><a class="lesson-link" href="/w3school/ja/html/lists/"><span class="ordinal">04</span><span>順序が重要になるのはどのような場合ですか?</span></a></section><section><h3>リンクとデータ</h3><a class="lesson-link" href="/w3school/ja/html/links/"><span class="ordinal">05</span><span>リンクはどのようにしてターゲットを見つけるのでしょうか?</span></a><a class="lesson-link" href="/w3school/ja/html/images/"><span class="ordinal">06</span><span>画像が見つからない場合はどうなりますか?</span></a><a class="lesson-link" href="/w3school/ja/html/tables/"><span class="ordinal">07</span><span>テーブルを行と列ごとに読み取る</span></a><a class="lesson-link" href="/w3school/ja/html/styles/"><span class="ordinal">08</span><span>どの要素がスタイルを共有していますか?</span></a></section><section><h3>レイアウトとインタラクション</h3><a class="lesson-link" href="/w3school/ja/html/landmarks/"><span class="ordinal">09</span><span>ページに地図を追加する</span></a><a class="lesson-link" href="/w3school/ja/html/forms/"><span class="ordinal">10</span><span>ラベルをフィールドに接続する</span></a><a class="lesson-link" href="/w3school/ja/html/details/"><span class="ordinal">11</span><span>隠された観察を明らかにする</span></a><a class="lesson-link" href="/w3school/ja/html/field-guide/"><span class="ordinal">12</span><span>独自のフィールドガイドを作成する</span></a></section><section><h3>図解付きの章</h3><a class="lesson-link" href="/w3school/ja/html/markup/"><span class="ordinal">13</span><span>ファイル、要素、属性</span></a><a class="lesson-link" href="/w3school/ja/html/reading/" aria-current="page"><span class="ordinal">14</span><span>テキスト、引用、文字</span></a><div class="topic-links" role="group" aria-label="この章のトピック"><a class="" href="#paragraphs">段落、区切り、および書式設定されたテキスト</a><a class="" href="#format">意味と書式</a><a class="" href="#quotes">短い引用と長い引用</a><a class="" href="#computer-code">入力、コード、出力</a><a class="" href="#entities">エンティティとシンボル</a><a class="" href="#utf8">エンコーディングと絵文字</a></div><a class="lesson-link" href="/w3school/ja/html/type-and-color/"><span class="ordinal">15</span><span>活字の読み取りと色の混合</span></a><a class="lesson-link" href="/w3school/ja/html/paint/"><span class="ordinal">16</span><span>色とCSS</span></a><a class="lesson-link" href="/w3school/ja/html/paths/"><span class="ordinal">17</span><span>リンク、パス、埋め込みページ</span></a><a class="lesson-link" href="/w3school/ja/html/image-tools/"><span class="ordinal">18</span><span>画像とレスポンシブソース</span></a><a class="lesson-link" href="/w3school/ja/html/table-lab/"><span class="ordinal">19</span><span>テーブルの構造</span></a><a class="lesson-link" href="/w3school/ja/html/page-layout/"><span class="ordinal">20</span><span>レイアウトとレスポンシブデザイン</span></a><a class="lesson-link" href="/w3school/ja/html/form-controls/"><span class="ordinal">21</span><span>フォームコントロールの選択</span></a><a class="lesson-link" href="/w3school/ja/html/input-reference/"><span class="ordinal">22</span><span>入力タイプと提出内容</span></a><a class="lesson-link" href="/w3school/ja/html/dialogs/"><span class="ordinal">23</span><span>ボタン、ダイアログ、フォーカス</span></a><a class="lesson-link" href="/w3school/ja/html/vector-media/"><span class="ordinal">24</span><span>グラフィック、ビデオ、サウンド</span></a><a class="lesson-link" href="/w3school/ja/html/inclusive/"><span class="ordinal">25</span><span>インタラクションによるアクセシビリティ</span></a><a class="lesson-link" href="/w3school/ja/html/browser-apis/"><span class="ordinal">26</span><span>写真のブラウザ API</span></a><a class="lesson-link" href="/w3school/ja/html/publishing/"><span class="ordinal">27</span><span>パフォーマンスと発見</span></a></section><section><h3>プロジェクトとリファレンス</h3><a class="lesson-link" href="/w3school/ja/html/mini-projects/"><span class="ordinal">28</span><span>8つのビジュアルプロジェクト</span></a><a class="lesson-link" href="/w3school/ja/html/field-reference/"><span class="ordinal">29</span><span>ビジュアル HTML リファレンス</span></a><a class="lesson-link" href="/w3school/ja/html/reference-map/"><span class="ordinal">30</span><span>質問から参考へ</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>テキスト、引用、文字</h1></header><section class="topic-card" id="paragraphs">
+  <h2>段落、区切り、および書式設定されたテキスト</h2>
+  <p>pre 内に同じスペースと改行がある通常のテキストを比較します。</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTMLソース</h3><pre dir="ltr"><code>&lt;p&gt;A    B
+C    D&lt;/p&gt;
+&lt;pre&gt;A    B
+C    D&lt;/pre&gt;</code></pre><div class="topic-editor" hidden data-edit="HTMLの編集" data-run="結果を表示" data-retry="もう一度試してください"><textarea aria-label="HTMLの編集" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTMLの編集</button><button type="button" data-reset-topic>リセット</button></div></div>
+    <div class="topic-result"><h3>ブラウザプレビュー</h3><iframe title="段落、区切り、および書式設定されたテキスト · ブラウザプレビュー" src="/w3school/assets/demos/html/reading/paragraphs.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="format">
+  <h2>意味と書式</h2>
+  <p>下付き文字はベースラインの下にあり、指数はベースラインの上にあります。 Strong と em は重要性と強調を伝えます。</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTMLソース</h3><pre dir="ltr"><code>&lt;p&gt;H&lt;sub&gt;2&lt;/sub&gt;O · 2&lt;sup&gt;3&lt;/sup&gt;&lt;/p&gt;
+&lt;strong&gt;Alert&lt;/strong&gt; &lt;em&gt;now&lt;/em&gt; &lt;mark&gt;12:30&lt;/mark&gt;
+&lt;del&gt;3&lt;/del&gt; &lt;ins&gt;4&lt;/ins&gt; &lt;small&gt;km&lt;/small&gt;</code></pre><div class="topic-editor" hidden data-edit="HTMLの編集" data-run="結果を表示" data-retry="もう一度試してください"><textarea aria-label="HTMLの編集" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTMLの編集</button><button type="button" data-reset-topic>リセット</button></div></div>
+    <div class="topic-result"><h3>ブラウザプレビュー</h3><iframe title="意味と書式 · ブラウザプレビュー" src="/w3school/assets/demos/html/reading/format.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="quotes">
+  <h2>短い引用と長い引用</h2>
+  <p>短い引用はそのまま残ります。ブロック引用は別のブロックを開始します。作品名を挙げる。</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTMLソース</h3><pre dir="ltr"><code>&lt;p&gt;&lt;q&gt;Look up.&lt;/q&gt; — &lt;cite&gt;Night Atlas&lt;/cite&gt;&lt;/p&gt;
+&lt;blockquote&gt;One lamp, two shadows.&lt;/blockquote&gt;</code></pre><div class="topic-editor" hidden data-edit="HTMLの編集" data-run="結果を表示" data-retry="もう一度試してください"><textarea aria-label="HTMLの編集" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTMLの編集</button><button type="button" data-reset-topic>リセット</button></div></div>
+    <div class="topic-result"><h3>ブラウザプレビュー</h3><iframe title="短い引用と長い引用 · ブラウザプレビュー" src="/w3school/assets/demos/html/reading/quotes.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="computer-code">
+  <h2>入力、コード、出力</h2>
+  <p>キー、プログラムフラグメント、結果は、書体が似ていても役割が異なります。</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTMLソース</h3><pre dir="ltr"><code>&lt;kbd&gt;Enter&lt;/kbd&gt; → &lt;code&gt;2 + 3&lt;/code&gt; → &lt;samp&gt;5&lt;/samp&gt;</code></pre><div class="topic-editor" hidden data-edit="HTMLの編集" data-run="結果を表示" data-retry="もう一度試してください"><textarea aria-label="HTMLの編集" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTMLの編集</button><button type="button" data-reset-topic>リセット</button></div></div>
+    <div class="topic-result"><h3>ブラウザプレビュー</h3><iframe title="入力、コード、出力 · ブラウザプレビュー" src="/w3school/assets/demos/html/reading/computer-code.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="entities">
+  <h2>エンティティとシンボル</h2>
+  <p>エスケープされた小なり記号はテキストとして表示されます。数値参照とリテラルの星は同じ文字を表示します。</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTMLソース</h3><pre dir="ltr"><code>&lt;p&gt;&amp;lt;h1&amp;gt; · &amp;amp; · &amp;copy;&lt;/p&gt;
+&lt;p&gt;&amp;#9733; = ★&lt;/p&gt;</code></pre><div class="topic-editor" hidden data-edit="HTMLの編集" data-run="結果を表示" data-retry="もう一度試してください"><textarea aria-label="HTMLの編集" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTMLの編集</button><button type="button" data-reset-topic>リセット</button></div></div>
+    <div class="topic-result"><h3>ブラウザプレビュー</h3><iframe title="エンティティとシンボル · ブラウザプレビュー" src="/w3school/assets/demos/html/reading/entities.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="utf8">
+  <h2>エンコーディングと絵文字</h2>
+  <p>UTF-8 は 1 バイト以上の文字を表します。月は 4 バイトを使用します。</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTMLソース</h3><pre dir="ltr"><code>&lt;meta charset=&quot;utf-8&quot;&gt;
+&lt;p&gt;🌙&lt;/p&gt;</code></pre></div>
+    <div class="topic-result"><h3>ダイアグラム</h3><iframe title="エンコーディングと絵文字 · ダイアグラム" src="/w3school/assets/demos/html/reading/utf8.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+<a class="topic-reference" href="https://www.w3schools.com/tags/ref_charactersets.asp">W3Schools · エンコーディングと絵文字</a></section>
+<nav class="paging"><a href="/w3school/ja/html/markup/"><small>前回のレッスン</small>ファイル、要素、属性</a><a href="/w3school/ja/html/type-and-color/"><small>次のレッスン</small>活字の読み取りと色の混合</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="haw" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>kala a me CSS · HTML ma nā kiʻi · WikiFig</title>
+<meta name="description" content="ʻO ka mea wale nō e lawe ana i ke ʻano hiʻohiʻona e hoʻololi i ke kala.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/haw/html/paint/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/atlas.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/haw/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/haw/html/">HTML</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/haw/html/paint/">kala a me CSS</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="Papa kuhikuhi"><i class="sidebar-icon" aria-hidden="true"></i><span>Papa kuhikuhi</span></summary><nav aria-label="Papa kuhikuhi"><a class="lesson-link" href="/w3school/haw/html/"><span>Nānā papa</span></a><section><h3>Kapili a me ka kikokikona</h3><a class="lesson-link" href="/w3school/haw/html/first-page/"><span class="ordinal">01</span><span>Ma hea kahi ʻaoʻao e hoʻomaka ai?</span></a><a class="lesson-link" href="/w3school/haw/html/dom-tree/"><span class="ordinal">02</span><span>Pehea e lilo ai nā hōʻailona i lāʻau?</span></a><a class="lesson-link" href="/w3school/haw/html/text/"><span class="ordinal">03</span><span>Hāʻawi i nā huaʻōlelo i kahi hierarchy</span></a><a class="lesson-link" href="/w3school/haw/html/lists/"><span class="ordinal">04</span><span>I ka manawa hea ke kauoha?</span></a></section><section><h3>Nā loulou a me ka ʻikepili</h3><a class="lesson-link" href="/w3school/haw/html/links/"><span class="ordinal">05</span><span>Pehea e ʻike ai kahi loulou i kāna pahuhopu?</span></a><a class="lesson-link" href="/w3school/haw/html/images/"><span class="ordinal">06</span><span>He aha ka hana inā nalo kekahi kiʻi?</span></a><a class="lesson-link" href="/w3school/haw/html/tables/"><span class="ordinal">07</span><span>E heluhelu i ka papa ma ka lalani a me ke kolamu</span></a><a class="lesson-link" href="/w3school/haw/html/styles/"><span class="ordinal">08</span><span>He aha nā mea e kaʻana like i kahi ʻano?</span></a></section><section><h3>Hoʻolālā a me ka pilina</h3><a class="lesson-link" href="/w3school/haw/html/landmarks/"><span class="ordinal">09</span><span>Hāʻawi i ka ʻaoʻao i palapala ʻāina</span></a><a class="lesson-link" href="/w3school/haw/html/forms/"><span class="ordinal">10</span><span>Hoʻohui i kahi lepili i kahi kahua</span></a><a class="lesson-link" href="/w3school/haw/html/details/"><span class="ordinal">11</span><span>Hōʻike i kahi ʻike huna</span></a><a class="lesson-link" href="/w3school/haw/html/field-guide/"><span class="ordinal">12</span><span>E kūkulu i kāu alakaʻi kahua</span></a></section><section><h3>Mokuna kii</h3><a class="lesson-link" href="/w3school/haw/html/markup/"><span class="ordinal">13</span><span>Nā waihona, nā mea a me nā ʻano</span></a><a class="lesson-link" href="/w3school/haw/html/reading/"><span class="ordinal">14</span><span>kikokikona, nā huaʻōlelo a me nā huaʻōlelo</span></a><a class="lesson-link" href="/w3school/haw/html/type-and-color/"><span class="ordinal">15</span><span>ʻAno heluhelu a hui kala</span></a><a class="lesson-link" href="/w3school/haw/html/paint/" aria-current="page"><span class="ordinal">16</span><span>kala a me CSS</span></a><div class="topic-links" role="group" aria-label="Nā kumuhana ma kēia mokuna"><a class="" href="#inline">Nā ʻano laina laina</a><a class="" href="#color">RGB, HEX a me HSL</a><a class="" href="#alpha">Opacity a me ke kala kala</a><a class="" href="#sheets">CSS kūloko a me waho</a><a class="" href="#classes">Nā papa a me nā ID</a><a class="" href="#link-state">Hoʻohui kala a me nā mokuʻāina</a></div><a class="lesson-link" href="/w3school/haw/html/paths/"><span class="ordinal">17</span><span>Nā loulou, nā ala a me nā ʻaoʻao i hoʻopili ʻia</span></a><a class="lesson-link" href="/w3school/haw/html/image-tools/"><span class="ordinal">18</span><span>Nā kiʻi a me nā kumu pane</span></a><a class="lesson-link" href="/w3school/haw/html/table-lab/"><span class="ordinal">19</span><span>Anatomy o kahi papaʻaina</span></a><a class="lesson-link" href="/w3school/haw/html/page-layout/"><span class="ordinal">20</span><span>Hoʻolālā a me ka hoʻolālā pane</span></a><a class="lesson-link" href="/w3school/haw/html/form-controls/"><span class="ordinal">21</span><span>Ke koho ʻana i kahi mana puka</span></a><a class="lesson-link" href="/w3school/haw/html/input-reference/"><span class="ordinal">22</span><span>ʻAno hoʻokomo a me nā kikoʻī hoʻouna</span></a><a class="lesson-link" href="/w3school/haw/html/dialogs/"><span class="ordinal">23</span><span>Nā pihi, nā kamaʻilio a me ka nānā ʻana</span></a><a class="lesson-link" href="/w3school/haw/html/vector-media/"><span class="ordinal">24</span><span>Nā kiʻi, wikiō a me ke kani</span></a><a class="lesson-link" href="/w3school/haw/html/inclusive/"><span class="ordinal">25</span><span>Loaʻa ma ka pilina</span></a><a class="lesson-link" href="/w3school/haw/html/browser-apis/"><span class="ordinal">26</span><span>Nā API polokalamu kele pūnaewele ma nā kiʻi</span></a><a class="lesson-link" href="/w3school/haw/html/publishing/"><span class="ordinal">27</span><span>Hana a ʻike</span></a></section><section><h3>Nā papahana a me nā kuhikuhi</h3><a class="lesson-link" href="/w3school/haw/html/mini-projects/"><span class="ordinal">28</span><span>ʻEwalu papahana ʻike</span></a><a class="lesson-link" href="/w3school/haw/html/field-reference/"><span class="ordinal">29</span><span>Hōʻike HTML Visual</span></a><a class="lesson-link" href="/w3school/haw/html/reference-map/"><span class="ordinal">30</span><span>Mai ka nīnau a ka ʻōlelo</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>kala a me CSS</h1></header><section class="topic-card" id="inline">
+  <h2>Nā ʻano laina laina</h2>
+  <p>ʻO ka mea wale nō e lawe ana i ke ʻano hiʻohiʻona e hoʻololi i ke kala.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Puna HTML</h3><pre dir="ltr"><code>&lt;b&gt;Moon&lt;/b&gt; · &lt;b style=&quot;color:teal&quot;&gt;Moon&lt;/b&gt;</code></pre><div class="topic-editor" hidden data-edit="Hoʻoponopono HTML" data-run="Hōʻike i ka hopena" data-retry="E hoao hou"><textarea aria-label="Hoʻoponopono HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Hoʻoponopono HTML</button><button type="button" data-reset-topic>Hoʻoponopono hou</button></div></div>
+    <div class="topic-result"><h3>Nāmua polokalamu kele pūnaewele</h3><iframe title="Nā ʻano laina laina · Nāmua polokalamu kele pūnaewele" src="/w3school/assets/demos/html/paint/inline.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="color">
+  <h2>RGB, HEX a me HSL</h2>
+  <p>ʻEkolu mau noʻonoʻo e hōʻike ana i ka teal like. Ma RGB, hāʻawi like nā ala hope ʻelua.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Puna HTML</h3><pre dir="ltr"><code>&lt;b style=&quot;background:rgb(0,128,128)&quot;&gt;RGB&lt;/b&gt;
+&lt;b style=&quot;background:#008080&quot;&gt;HEX&lt;/b&gt;
+&lt;b style=&quot;background:hsl(180 100% 25%)&quot;&gt;HSL&lt;/b&gt;</code></pre></div>
+    <div class="topic-result"><h3>Diagram</h3><iframe title="RGB, HEX a me HSL · Diagram" src="/w3school/assets/demos/html/paint/color.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="alpha">
+  <h2>Opacity a me ke kala kala</h2>
+  <p>Paʻa i ke kala mau. ʻO ka hoʻonui ʻana i ka alpha hiki ke hōʻemi ʻia ka hōʻike hope.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Puna HTML</h3><pre dir="ltr"><code>&lt;div style=&quot;background:rgb(0 128 128 / .2)&quot;&gt;20%&lt;/div&gt;
+&lt;div style=&quot;background:rgb(0 128 128 / .5)&quot;&gt;50%&lt;/div&gt;
+&lt;div style=&quot;background:rgb(0 128 128 / 1)&quot;&gt;100%&lt;/div&gt;</code></pre><div class="topic-editor" hidden data-edit="Hoʻoponopono HTML" data-run="Hōʻike i ka hopena" data-retry="E hoao hou"><textarea aria-label="Hoʻoponopono HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Hoʻoponopono HTML</button><button type="button" data-reset-topic>Hoʻoponopono hou</button></div></div>
+    <div class="topic-result"><h3>Nāmua polokalamu kele pūnaewele</h3><iframe title="Opacity a me ke kala kala · Nāmua polokalamu kele pūnaewele" src="/w3school/assets/demos/html/paint/alpha.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="sheets">
+  <h2>CSS kūloko a me waho</h2>
+  <p>Noho kekahi ʻano ʻano i ka palapala hoʻokahi. Hiki ke hā&#x27;awi i nā &#x27;ao&#x27;ao he nui i ka &#x27;ano like me ka lau &#x27;ili.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Puna HTML</h3><pre dir="ltr"><code>&lt;link rel=&quot;stylesheet&quot; href=&quot;atlas.css&quot;&gt;
+&lt;style&gt;p { color: teal }&lt;/style&gt;</code></pre></div>
+    <div class="topic-result"><h3>Diagram</h3><iframe title="CSS kūloko a me waho · Diagram" src="/w3school/assets/demos/html/paint/sheets.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="classes">
+  <h2>Nā papa a me nā ID</h2>
+  <p>Hiki i kekahi papa ke hui i kekahi mau mea. Hoʻomaopopo ka ID i hoʻokahi mea i loko o ka ʻaoʻao.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Puna HTML</h3><pre dir="ltr"><code>&lt;style&gt;.star{color:teal} #pole{border:2px solid}&lt;/style&gt;
+&lt;b class=&quot;star&quot;&gt;A&lt;/b&gt; &lt;b class=&quot;star&quot; id=&quot;pole&quot;&gt;B&lt;/b&gt;</code></pre><div class="topic-editor" hidden data-edit="Hoʻoponopono HTML" data-run="Hōʻike i ka hopena" data-retry="E hoao hou"><textarea aria-label="Hoʻoponopono HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Hoʻoponopono HTML</button><button type="button" data-reset-topic>Hoʻoponopono hou</button></div></div>
+    <div class="topic-result"><h3>Nāmua polokalamu kele pūnaewele</h3><iframe title="Nā papa a me nā ID · Nāmua polokalamu kele pūnaewele" src="/w3school/assets/demos/html/paint/classes.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="link-state">
+  <h2>Hoʻohui kala a me nā mokuʻāina</h2>
+  <p>E kau ma luna o ka loulou a i ʻole e kālele iā ia me ka hoʻohana ʻana i ka Tab e ʻike i ka loli mokuʻāina.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Puna HTML</h3><pre dir="ltr"><code>&lt;style&gt;a{color:teal} a:hover,a:focus{color:tomato}&lt;/style&gt;
+&lt;a href=&quot;#moon&quot;&gt;Moon ↓&lt;/a&gt;&lt;p id=&quot;moon&quot;&gt;☾&lt;/p&gt;</code></pre><div class="topic-editor" hidden data-edit="Hoʻoponopono HTML" data-run="Hōʻike i ka hopena" data-retry="E hoao hou"><textarea aria-label="Hoʻoponopono HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Hoʻoponopono HTML</button><button type="button" data-reset-topic>Hoʻoponopono hou</button></div></div>
+    <div class="topic-result"><h3>Nāmua polokalamu kele pūnaewele</h3><iframe title="Hoʻohui kala a me nā mokuʻāina · Nāmua polokalamu kele pūnaewele" src="/w3school/assets/demos/html/paint/link-state.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<nav class="paging"><a href="/w3school/haw/html/type-and-color/"><small>Haʻawina mua</small>ʻAno heluhelu a hui kala</a><a href="/w3school/haw/html/paths/"><small>Haʻawina aʻe</small>Nā loulou, nā ala a me nā ʻaoʻao i hoʻopili ʻia</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

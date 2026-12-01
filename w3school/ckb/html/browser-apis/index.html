@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="ckb" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>API ی وێبگەڕ لە وێنەکاندا · HTML لە وێنەکاندا · WikiFig</title>
+<meta name="description" content="کلیک لە دوگمەکە بکە. مامەڵەکار یەک گرێی دەرچوون دەگۆڕێت؛ باقی لاپەڕەکە لە شوێنی خۆی دەمێنێتەوە.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/ckb/html/browser-apis/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/atlas.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/ckb/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/ckb/html/">HTML</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/ckb/html/browser-apis/">API ی وێبگەڕ لە وێنەکاندا</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="هێڵکاری کۆرس"><i class="sidebar-icon" aria-hidden="true"></i><span>هێڵکاری کۆرس</span></summary><nav aria-label="هێڵکاری کۆرس"><a class="lesson-link" href="/w3school/ckb/html/"><span>تێڕوانینێکی گشتی بۆ کۆرسەکە</span></a><section><h3>پێکهاتە و دەق</h3><a class="lesson-link" href="/w3school/ckb/html/first-page/"><span class="ordinal">01</span><span>لاپەڕەیەک لە کوێوە دەست پێدەکات؟</span></a><a class="lesson-link" href="/w3school/ckb/html/dom-tree/"><span class="ordinal">02</span><span>چۆن تاگەکان دەبنە دار؟</span></a><a class="lesson-link" href="/w3school/ckb/html/text/"><span class="ordinal">03</span><span>پلەبەندییەک بە وشەکان بدە</span></a><a class="lesson-link" href="/w3school/ckb/html/lists/"><span class="ordinal">04</span><span>کەی فەرمان گرنگە؟</span></a></section><section><h3>بەستەر و داتا</h3><a class="lesson-link" href="/w3school/ckb/html/links/"><span class="ordinal">05</span><span>چۆن بەستەرێک ئامانجی خۆی دەدۆزێتەوە؟</span></a><a class="lesson-link" href="/w3school/ckb/html/images/"><span class="ordinal">06</span><span>ئەگەر وێنەیەک نەما چی ڕوودەدات؟</span></a><a class="lesson-link" href="/w3school/ckb/html/tables/"><span class="ordinal">07</span><span>خشتەیەک بە ڕیز و ستوونی بخوێنەرەوە</span></a><a class="lesson-link" href="/w3school/ckb/html/styles/"><span class="ordinal">08</span><span>کام توخمەکان ستایلێکیان هاوبەشە؟</span></a></section><section><h3>داڕشتن و کارلێککردن</h3><a class="lesson-link" href="/w3school/ckb/html/landmarks/"><span class="ordinal">09</span><span>نەخشەیەک بدە بە لاپەڕەکە</span></a><a class="lesson-link" href="/w3school/ckb/html/forms/"><span class="ordinal">10</span><span>لیبێڵێک بە مەیدانێکەوە ببەستە</span></a><a class="lesson-link" href="/w3school/ckb/html/details/"><span class="ordinal">11</span><span>تێبینییەکی شاراوە ئاشکرا بکە</span></a><a class="lesson-link" href="/w3school/ckb/html/field-guide/"><span class="ordinal">12</span><span>ڕێبەری مەیدانی خۆت دروست بکە</span></a></section><section><h3>بابەتی وێنادار</h3><a class="lesson-link" href="/w3school/ckb/html/markup/"><span class="ordinal">13</span><span>فایل و توخم و تایبەتمەندییەکان</span></a><a class="lesson-link" href="/w3school/ckb/html/reading/"><span class="ordinal">14</span><span>دەق و وەرگێڕان و کارەکتەرەکان</span></a><a class="lesson-link" href="/w3school/ckb/html/type-and-color/"><span class="ordinal">15</span><span>جۆری خوێندنەوە و تێکەڵکردنی ڕەنگەکان</span></a><a class="lesson-link" href="/w3school/ckb/html/paint/"><span class="ordinal">16</span><span>ڕەنگ و CSS</span></a><a class="lesson-link" href="/w3school/ckb/html/paths/"><span class="ordinal">17</span><span>بەستەر و ڕێڕەو و لاپەڕەی جێگیرکراو</span></a><a class="lesson-link" href="/w3school/ckb/html/image-tools/"><span class="ordinal">18</span><span>وێنە و سەرچاوەی وەڵامدەرەوە</span></a><a class="lesson-link" href="/w3school/ckb/html/table-lab/"><span class="ordinal">19</span><span>ئەناتۆمی خشتەیەک</span></a><a class="lesson-link" href="/w3school/ckb/html/page-layout/"><span class="ordinal">20</span><span>نەخشە و دیزاینی وەڵامدەرەوە</span></a><a class="lesson-link" href="/w3school/ckb/html/form-controls/"><span class="ordinal">21</span><span>هەڵبژاردنی کۆنترۆڵی فۆڕم</span></a><a class="lesson-link" href="/w3school/ckb/html/input-reference/"><span class="ordinal">22</span><span>جۆرەکانی ئینپوت و وردەکارییەکانی پێشکەشکردن</span></a><a class="lesson-link" href="/w3school/ckb/html/dialogs/"><span class="ordinal">23</span><span>دوگمە و دیالۆگ و فۆکەس</span></a><a class="lesson-link" href="/w3school/ckb/html/vector-media/"><span class="ordinal">24</span><span>گرافیک و ڤیدیۆ و دەنگ</span></a><a class="lesson-link" href="/w3school/ckb/html/inclusive/"><span class="ordinal">25</span><span>دەستڕاگەیشتن بە کارلێککردن</span></a><a class="lesson-link" href="/w3school/ckb/html/browser-apis/" aria-current="page"><span class="ordinal">26</span><span>API ی وێبگەڕ لە وێنەکاندا</span></a><div class="topic-links" role="group" aria-label="بابەتەکانی ئەم بابەتە"><a class="" href="#javascript">مارکاپ، ڕووداو، نوێکردنەوە</a><a class="" href="#geolocation">شوێنی جیۆلۆجی و مۆڵەت</a><a class="" href="#drag">ڕاکێشان و دابەزاندن</a><a class="" href="#popover">کردنەوەی و دەرکردنی پۆپۆڤەرێک</a><a class="" href="#storage">هەڵگرتنی ناوخۆیی و دانیشتن</a><a class="" href="#worker">کاری گواستنەوە لە تارەکەی سەرەکی</a><a class="" href="#events">ڕووداوەکانی نێردراوی سێرڤەر</a></div><a class="lesson-link" href="/w3school/ckb/html/publishing/"><span class="ordinal">27</span><span>ئەنجامدان و دۆزینەوە</span></a></section><section><h3>پڕۆژە و ئاماژە</h3><a class="lesson-link" href="/w3school/ckb/html/mini-projects/"><span class="ordinal">28</span><span>هەشت پڕۆژەی بینراو</span></a><a class="lesson-link" href="/w3school/ckb/html/field-reference/"><span class="ordinal">29</span><span>ئاماژەی HTML بینراو</span></a><a class="lesson-link" href="/w3school/ckb/html/reference-map/"><span class="ordinal">30</span><span>لە پرسیارەوە بۆ ئاماژە</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>API ی وێبگەڕ لە وێنەکاندا</h1></header><section class="topic-card" id="javascript">
+  <h2>مارکاپ، ڕووداو، نوێکردنەوە</h2>
+  <p>کلیک لە دوگمەکە بکە. مامەڵەکار یەک گرێی دەرچوون دەگۆڕێت؛ باقی لاپەڕەکە لە شوێنی خۆی دەمێنێتەوە.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>سەرچاوەی HTML</h3><pre dir="ltr"><code>&lt;button id=&quot;add&quot;&gt;+1&lt;/button&gt; &lt;output id=&quot;n&quot;&gt;0&lt;/output&gt;
+&lt;script&gt;add.onclick = () =&gt; { n.value = Number(n.value) + 1 };&lt;/script&gt;</code></pre><div class="topic-editor" hidden data-edit="دەستکاری HTML بکە" data-run="ئەنجام پیشان بدە" data-retry="دووبارە هەوڵبدەرەوە"><textarea aria-label="دەستکاری HTML بکە" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>دەستکاری HTML بکە</button><button type="button" data-reset-topic>ڕێستکردنەوە</button></div></div>
+    <div class="topic-result"><h3>پێشبینی وێبگەڕ</h3><iframe title="مارکاپ، ڕووداو، نوێکردنەوە · پێشبینی وێبگەڕ" src="/w3school/assets/demos/html/browser-apis/javascript.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="geolocation">
+  <h2>شوێنی جیۆلۆجی و مۆڵەت</h2>
+  <p>وێبگەڕەکە پێش گەڕانەوەی کۆئۆردینیاتەکان داوای مۆڵەت دەکات. ئەم کۆئۆردینیاتە نمونەییانەی وەڵامێکی سەرکەوتن نیشان دەدەن.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>JavaScript</h3><pre dir="ltr"><code>navigator.geolocation.getCurrentPosition(
+  p =&gt; draw(p.coords.latitude, p.coords.longitude),
+  e =&gt; showError(e.code)
+);</code></pre></div>
+    <div class="topic-result"><h3>دیاگرام</h3><iframe title="شوێنی جیۆلۆجی و مۆڵەت · دیاگرام" src="/w3school/assets/demos/html/browser-apis/geolocation.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="drag">
+  <h2>ڕاکێشان و دابەزاندن</h2>
+  <p>ئەستێرەکە بکێشە بۆ ئامانجەکە یان بە کرتەکردن هەڵیبژێرە. ئامانجی کەوتنەخوارەوە دراگۆڤەر هەڵدەوەشێنێتەوە بۆ ئەوەی بتوانێت کەوتنە خوارەوەکە قبوڵ بکات.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>سەرچاوەی HTML</h3><pre dir="ltr"><code>&lt;button draggable=&quot;true&quot; id=&quot;star&quot;&gt;★&lt;/button&gt;
+&lt;button id=&quot;zone&quot;&gt;▢&lt;/button&gt;
+&lt;script&gt;
+star.ondragstart = e =&gt; e.dataTransfer.setData(&quot;text/plain&quot;,&quot;★&quot;);
+zone.ondragover = e =&gt; e.preventDefault();
+zone.ondrop = e =&gt; { e.preventDefault(); zone.textContent=e.dataTransfer.getData(&quot;text/plain&quot;); };
+star.onclick = () =&gt; zone.focus(); zone.onclick = () =&gt; zone.textContent=&quot;★&quot;;
+&lt;/script&gt;</code></pre><div class="topic-editor" hidden data-edit="دەستکاری HTML بکە" data-run="ئەنجام پیشان بدە" data-retry="دووبارە هەوڵبدەرەوە"><textarea aria-label="دەستکاری HTML بکە" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>دەستکاری HTML بکە</button><button type="button" data-reset-topic>ڕێستکردنەوە</button></div></div>
+    <div class="topic-result"><h3>پێشبینی وێبگەڕ</h3><iframe title="ڕاکێشان و دابەزاندن · پێشبینی وێبگەڕ" src="/w3school/assets/demos/html/browser-apis/drag.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="popover">
+  <h2>کردنەوەی و دەرکردنی پۆپۆڤەرێک</h2>
+  <p>تێبینییەکە بکەرەوە، پاشان Escape بکە یان کلیک لە دەرەوە بکە. دەتوانرێت پۆپۆڤەرێک بەبێ مامەڵەکاری ڕووداوی تایبەتمەند لە کارەکەی دووربخرێتەوە.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>سەرچاوەی HTML</h3><pre dir="ltr"><code>&lt;button popovertarget=&quot;note&quot;&gt;☾ ?&lt;/button&gt;
+&lt;div popover id=&quot;note&quot;&gt;☾　21:00 UTC&lt;/div&gt;</code></pre><div class="topic-editor" hidden data-edit="دەستکاری HTML بکە" data-run="ئەنجام پیشان بدە" data-retry="دووبارە هەوڵبدەرەوە"><textarea aria-label="دەستکاری HTML بکە" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>دەستکاری HTML بکە</button><button type="button" data-reset-topic>ڕێستکردنەوە</button></div></div>
+    <div class="topic-result"><h3>پێشبینی وێبگەڕ</h3><iframe title="کردنەوەی و دەرکردنی پۆپۆڤەرێک · پێشبینی وێبگەڕ" src="/w3school/assets/demos/html/browser-apis/popover.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="storage">
+  <h2>هەڵگرتنی ناوخۆیی و دانیشتن</h2>
+  <p>هەردووکیان ڕیزەکان بە کلیل هەڵدەگرن. هەڵگرتنی ناوخۆیی دەتوانێت تەمەنی لە تابەکە زیاتر بێت؛ هەڵگرتنی دانیشتنەکان سەر بەو دانیشتنە تابە. بۆکسەکان کلیلێکی هەڵگیراو و بەهای گەڕاوەی نیشان دەدەن.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>JavaScript</h3><pre dir="ltr"><code>localStorage.setItem(&quot;sky&quot;,&quot;Moon&quot;);
+localStorage.getItem(&quot;sky&quot;); // &quot;Moon&quot;
+sessionStorage.setItem(&quot;step&quot;,&quot;2&quot;);</code></pre></div>
+    <div class="topic-result"><h3>دیاگرام</h3><iframe title="هەڵگرتنی ناوخۆیی و دانیشتن · دیاگرام" src="/w3school/assets/demos/html/browser-apis/storage.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="worker">
+  <h2>کاری گواستنەوە لە تارەکەی سەرەکی</h2>
+  <p>ژمارەیەک بنێرن بۆ کرێکارێک و ئەنجامەکەی وەک نامە وەربگرن. کرێکار ناتوانێت ڕاستەوخۆ بەڵگەنامەکە نوێ بکاتەوە.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>JavaScript</h3><pre dir="ltr"><code>// main.js
+const w = new Worker(&quot;double.js&quot;);
+w.onmessage = e =&gt; display(e.data);
+w.postMessage(21);
+// double.js
+onmessage = e =&gt; postMessage(e.data * 2);</code></pre></div>
+    <div class="topic-result"><h3>دیاگرام</h3><iframe title="کاری گواستنەوە لە تارەکەی سەرەکی · دیاگرام" src="/w3school/assets/demos/html/browser-apis/worker.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="events">
+  <h2>ڕووداوەکانی نێردراوی سێرڤەر</h2>
+  <p>یەک پەیوەندی بەردەوام چەندین ڕووداو لە سێرڤەرێکەوە بۆ وێبگەڕێکی تر هەڵدەگرێت. کلیک لە تیرەکە بکە بۆ هەنگاونان بەناو وێنایەکی ناوخۆیی چەمەکەدا.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>JavaScript</h3><pre dir="ltr"><code>const stream = new EventSource(&quot;/sky-stream&quot;);
+stream.onmessage = e =&gt; display(e.data);
+// server: text/event-stream
+// data: 21:01 followed by a blank line</code></pre></div>
+    <div class="topic-result"><h3>دیاگرام</h3><iframe title="ڕووداوەکانی نێردراوی سێرڤەر · دیاگرام" src="/w3school/assets/demos/html/browser-apis/events.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<nav class="paging"><a href="/w3school/ckb/html/inclusive/"><small>وانەی پێشوو</small>دەستڕاگەیشتن بە کارلێککردن</a><a href="/w3school/ckb/html/publishing/"><small>وانەی داهاتوو</small>ئەنجامدان و دۆزینەوە</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

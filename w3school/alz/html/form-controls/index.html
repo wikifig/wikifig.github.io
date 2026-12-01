@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="alz" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>Yero karatasi mi telo · HTML i cal · WikiFig</title>
+<meta name="description" content="Bute mi redio ma nying gi rom gi tiyo ku yore acel. Checkboxes copo bedu ma juyeru.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/alz/html/form-controls/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/atlas.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/alz/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/alz/html/">HTML</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/alz/html/form-controls/">Yero karatasi mi telo</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="Lembe ma juponjo"><i class="sidebar-icon" aria-hidden="true"></i><span>Lembe ma juponjo</span></summary><nav aria-label="Lembe ma juponjo"><a class="lesson-link" href="/w3school/alz/html/"><span>Nen wi ponji</span></a><section><h3>Kit ma juyubu kudu man kyeu</h3><a class="lesson-link" href="/w3school/alz/html/first-page/"><span class="ordinal">01</span><span>Pot karatasi caku kan kani?</span></a><a class="lesson-link" href="/w3school/alz/html/dom-tree/"><span class="ordinal">02</span><span>Tags doko yen nenedi?</span></a><a class="lesson-link" href="/w3school/alz/html/text/"><span class="ordinal">03</span><span>Mi wec rwom ma malu</span></a><a class="lesson-link" href="/w3school/alz/html/lists/"><span class="ordinal">04</span><span>Cik piretek awene?</span></a></section><section><h3>Kabedo man lembe</h3><a class="lesson-link" href="/w3school/alz/html/links/"><span class="ordinal">05</span><span>Link nwango target pare nenedi?</span></a><a class="lesson-link" href="/w3school/alz/html/images/"><span class="ordinal">06</span><span>Ango ma timere ka cal moko upe?</span></a><a class="lesson-link" href="/w3school/alz/html/tables/"><span class="ordinal">07</span><span>Kwan table ku row man column</span></a><a class="lesson-link" href="/w3school/alz/html/styles/"><span class="ordinal">08</span><span>Piny makani ma poko kit acel?</span></a></section><section><h3>Kite man wec</h3><a class="lesson-link" href="/w3school/alz/html/landmarks/"><span class="ordinal">09</span><span>Mi karatasi map</span></a><a class="lesson-link" href="/w3school/alz/html/forms/"><span class="ordinal">10</span><span>Med label i kabedo</span></a><a class="lesson-link" href="/w3school/alz/html/details/"><span class="ordinal">11</span><span>Nyuth lembe ma ungiyo</span></a><a class="lesson-link" href="/w3school/alz/html/field-guide/"><span class="ordinal">12</span><span>Yub karatasi peri mi tic</span></a></section><section><h3>Wi lembe ma jugoro ku cal</h3><a class="lesson-link" href="/w3school/alz/html/markup/"><span class="ordinal">13</span><span>Karatasi, piny man kite</span></a><a class="lesson-link" href="/w3school/alz/html/reading/"><span class="ordinal">14</span><span>Lembe, wec man dhanu</span></a><a class="lesson-link" href="/w3school/alz/html/type-and-color/"><span class="ordinal">15</span><span>Kwan man rubu rangi</span></a><a class="lesson-link" href="/w3school/alz/html/paint/"><span class="ordinal">16</span><span>Rangi man CSS</span></a><a class="lesson-link" href="/w3school/alz/html/paths/"><span class="ordinal">17</span><span>Link, yore man karatasi ma juketho i iye</span></a><a class="lesson-link" href="/w3school/alz/html/image-tools/"><span class="ordinal">18</span><span>Cal man lembe ma judwoko</span></a><a class="lesson-link" href="/w3school/alz/html/table-lab/"><span class="ordinal">19</span><span>Kit kum meza</span></a><a class="lesson-link" href="/w3school/alz/html/page-layout/"><span class="ordinal">20</span><span>Kit ma juyubu kudu man kit ma juyubu kudu</span></a><a class="lesson-link" href="/w3school/alz/html/form-controls/" aria-current="page"><span class="ordinal">21</span><span>Yero karatasi mi telo</span></a><div class="topic-links" role="group" aria-label="Wi lembe i dul maeni"><a class="" href="#choices">Bute mi redio man sanduku mi ketho cing</a><a class="" href="#types">Kit mi ketho piny</a><a class="" href="#fields">Yer, karatasi mi lembe man kabedo mi kyewo</a><a class="" href="#fieldset">Kethu kabedo ma rwate</a><a class="" href="#validation">Mitere, bor man bor</a><a class="" href="#attributes">Editable, read-only man disabled</a><a class="" href="#submission">Tic, yore man kit ma judwoko kudu</a><a class="" href="#button">Kit button</a></div><a class="lesson-link" href="/w3school/alz/html/input-reference/"><span class="ordinal">22</span><span>Kit mi ketho man lembe mi cwalu</span></a><a class="lesson-link" href="/w3school/alz/html/dialogs/"><span class="ordinal">23</span><span>Bute, wec man nen</span></a><a class="lesson-link" href="/w3school/alz/html/vector-media/"><span class="ordinal">24</span><span>Cal, filim man dwal</span></a><a class="lesson-link" href="/w3school/alz/html/inclusive/"><span class="ordinal">25</span><span>Bedo yot ni dhanu ni kadhu kud i wec</span></a><a class="lesson-link" href="/w3school/alz/html/browser-apis/"><span class="ordinal">26</span><span>APIs mi browser in cal</span></a><a class="lesson-link" href="/w3school/alz/html/publishing/"><span class="ordinal">27</span><span>Tic man nwangu</span></a></section><section><h3>Yub man lanyuth</h3><a class="lesson-link" href="/w3school/alz/html/mini-projects/"><span class="ordinal">28</span><span>Tic abora ma nen</span></a><a class="lesson-link" href="/w3school/alz/html/field-reference/"><span class="ordinal">29</span><span>HTML ma nen</span></a><a class="lesson-link" href="/w3school/alz/html/reference-map/"><span class="ordinal">30</span><span>Nicaku i penji ni rwom</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>Yero karatasi mi telo</h1></header><section class="topic-card" id="choices">
+  <h2>Bute mi redio man sanduku mi ketho cing</h2>
+  <p>Bute mi redio ma nying gi rom gi tiyo ku yore acel. Checkboxes copo bedu ma juyeru.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML source</h3><pre dir="ltr"><code>&lt;label&gt;&lt;input type=&quot;radio&quot; name=&quot;sky&quot; checked&gt; N&lt;/label&gt;
+&lt;label&gt;&lt;input type=&quot;radio&quot; name=&quot;sky&quot;&gt; S&lt;/label&gt;&lt;hr&gt;
+&lt;label&gt;&lt;input type=&quot;checkbox&quot;&gt; A&lt;/label&gt;
+&lt;label&gt;&lt;input type=&quot;checkbox&quot;&gt; B&lt;/label&gt;</code></pre><div class="topic-editor" hidden data-edit="Lok HTML" data-run="Nyuth adwogi" data-retry="Tem kendu"><textarea aria-label="Lok HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Lok HTML</button><button type="button" data-reset-topic>Keth</button></div></div>
+    <div class="topic-result"><h3>Neno wange i browser</h3><iframe title="Bute mi redio man sanduku mi ketho cing · Neno wange i browser" src="/w3school/assets/demos/html/form-controls/choices.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="types">
+  <h2>Kit mi ketho piny</h2>
+  <p>Nindo, namba, rwom man rangi acel acel miyo browser twero matung tung. Tem loko wel acel acel.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML source</h3><pre dir="ltr"><code>&lt;input type=&quot;date&quot; aria-label=&quot;Date&quot;&gt;
+&lt;input type=&quot;number&quot; min=&quot;0&quot; value=&quot;3&quot; aria-label=&quot;Count&quot;&gt;
+&lt;input type=&quot;range&quot; aria-label=&quot;Angle&quot;&gt;
+&lt;input type=&quot;color&quot; value=&quot;#19786b&quot; aria-label=&quot;Color&quot;&gt;</code></pre><div class="topic-editor" hidden data-edit="Lok HTML" data-run="Nyuth adwogi" data-retry="Tem kendu"><textarea aria-label="Lok HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Lok HTML</button><button type="button" data-reset-topic>Keth</button></div></div>
+    <div class="topic-result"><h3>Neno wange i browser</h3><iframe title="Kit mi ketho piny · Neno wange i browser" src="/w3school/assets/demos/html/form-controls/types.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="fields">
+  <h2>Yer, karatasi mi lembe man kabedo mi kyewo</h2>
+  <p>Yero moko juku yero. Datalist nyuthu wel ento jolo lembe mange. Textarea gwoko lembe ma nyai.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML source</h3><pre dir="ltr"><code>&lt;select aria-label=&quot;Sky&quot;&gt;&lt;option&gt;Moon&lt;/option&gt;&lt;option&gt;Mars&lt;/option&gt;&lt;/select&gt;
+&lt;input aria-label=&quot;Sky search&quot; list=&quot;sky&quot;&gt;&lt;datalist id=&quot;sky&quot;&gt;&lt;option value=&quot;Moon&quot;&gt;&lt;/datalist&gt;
+&lt;textarea aria-label=&quot;Notes&quot;&gt;21:00
+Moonrise&lt;/textarea&gt;</code></pre><div class="topic-editor" hidden data-edit="Lok HTML" data-run="Nyuth adwogi" data-retry="Tem kendu"><textarea aria-label="Lok HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Lok HTML</button><button type="button" data-reset-topic>Keth</button></div></div>
+    <div class="topic-result"><h3>Neno wange i browser</h3><iframe title="Yer, karatasi mi lembe man kabedo mi kyewo · Neno wange i browser" src="/w3school/assets/demos/html/form-controls/fields.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="fieldset">
+  <h2>Kethu kabedo ma rwate</h2>
+  <p>Fieldset uketho i iye lembe ma rwate. Lembe macon ulwongo dul ne ni dul acel.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML source</h3><pre dir="ltr"><code>&lt;fieldset&gt;&lt;legend&gt;UTC&lt;/legend&gt;
+&lt;label&gt;Start &lt;input type=&quot;time&quot;&gt;&lt;/label&gt;
+&lt;label&gt;End &lt;input type=&quot;time&quot;&gt;&lt;/label&gt;&lt;/fieldset&gt;</code></pre><div class="topic-editor" hidden data-edit="Lok HTML" data-run="Nyuth adwogi" data-retry="Tem kendu"><textarea aria-label="Lok HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Lok HTML</button><button type="button" data-reset-topic>Keth</button></div></div>
+    <div class="topic-result"><h3>Neno wange i browser</h3><iframe title="Kethu kabedo ma rwate · Neno wange i browser" src="/w3school/assets/demos/html/form-controls/fieldset.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="validation">
+  <h2>Mitere, bor man bor</h2>
+  <p>Cwal wel ma utu man wel ma woko pa rwom. Gen pa browser juku gin ario zoo.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML source</h3><pre dir="ltr"><code>&lt;form&gt;&lt;label&gt;1–9 &lt;input type=&quot;number&quot; required min=&quot;1&quot; max=&quot;9&quot;&gt;&lt;/label&gt;
+&lt;button&gt;✓&lt;/button&gt;&lt;/form&gt;</code></pre><div class="topic-editor" hidden data-edit="Lok HTML" data-run="Nyuth adwogi" data-retry="Tem kendu"><textarea aria-label="Lok HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Lok HTML</button><button type="button" data-reset-topic>Keth</button></div></div>
+    <div class="topic-result"><h3>Neno wange i browser</h3><iframe title="Mitere, bor man bor · Neno wange i browser" src="/w3school/assets/demos/html/form-controls/validation.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="attributes">
+  <h2>Editable, read-only man disabled</h2>
+  <p>Kabedo mir acel kende re ma juromo loko. Kabedo mi somo kende juoro; kabedo ma juketho iye goro juweko.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML source</h3><pre dir="ltr"><code>&lt;input aria-label=&quot;A&quot; name=&quot;a&quot; value=&quot;A&quot;&gt;
+&lt;input aria-label=&quot;B&quot; name=&quot;b&quot; value=&quot;B&quot; readonly&gt;
+&lt;input aria-label=&quot;C&quot; name=&quot;c&quot; value=&quot;C&quot; disabled&gt;</code></pre><div class="topic-editor" hidden data-edit="Lok HTML" data-run="Nyuth adwogi" data-retry="Tem kendu"><textarea aria-label="Lok HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Lok HTML</button><button type="button" data-reset-topic>Keth</button></div></div>
+    <div class="topic-result"><h3>Neno wange i browser</h3><iframe title="Editable, read-only man disabled · Neno wange i browser" src="/w3school/assets/demos/html/form-controls/attributes.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="submission">
+  <h2>Tic, yore man kit ma judwoko kudu</h2>
+  <p>Tic yero kama jucidho i iye. Bute mi cwalo piny copo loko yore mi fom man kama juoro i iye pi cwalo piny acel kende.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML source</h3><pre dir="ltr"><code>&lt;form action=&quot;/search&quot; method=&quot;get&quot;&gt;
+ &lt;input name=&quot;q&quot; value=&quot;moon&quot;&gt;
+ &lt;button&gt;GET&lt;/button&gt;
+ &lt;button formaction=&quot;/save&quot; formmethod=&quot;post&quot;&gt;POST&lt;/button&gt;
+&lt;/form&gt;</code></pre></div>
+    <div class="topic-result"><h3>Cal</h3><iframe title="Tic, yore man kit ma judwoko kudu · Cal" src="/w3school/assets/demos/html/form-controls/submission.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="button">
+  <h2>Kit button</h2>
+  <p>Kyewo i kabedu ne, man idok kendu. Button pa type button epe ku tic mi cwalu piny.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML source</h3><pre dir="ltr"><code>&lt;form&gt;&lt;input aria-label=&quot;Name&quot; value=&quot;Io&quot;&gt;
+&lt;button type=&quot;reset&quot;&gt;Reset&lt;/button&gt;
+&lt;button type=&quot;button&quot;&gt;Button&lt;/button&gt;&lt;/form&gt;</code></pre><div class="topic-editor" hidden data-edit="Lok HTML" data-run="Nyuth adwogi" data-retry="Tem kendu"><textarea aria-label="Lok HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Lok HTML</button><button type="button" data-reset-topic>Keth</button></div></div>
+    <div class="topic-result"><h3>Neno wange i browser</h3><iframe title="Kit button · Neno wange i browser" src="/w3school/assets/demos/html/form-controls/button.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<nav class="paging"><a href="/w3school/alz/html/page-layout/"><small>Ponji mukadho</small>Kit ma juyubu kudu man kit ma juyubu kudu</a><a href="/w3school/alz/html/input-reference/"><small>Ponji mukende</small>Kit mi ketho man lembe mi cwalu</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

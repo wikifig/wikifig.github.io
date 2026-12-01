@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="gaa" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>Su kɛ CSS · HTML yɛ mfonirii amli · WikiFig</title>
+<meta name="description" content="Nibii ni hiɛ style su lɛ pɛ tsakeɔ su.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/gaa/html/paint/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/atlas.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/gaa/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/gaa/html/">HTML</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/gaa/html/paint/">Su kɛ CSS</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="Nikasemɔ lɛ he gbɛjianɔtoo"><i class="sidebar-icon" aria-hidden="true"></i><span>Nikasemɔ lɛ he gbɛjianɔtoo</span></summary><nav aria-label="Nikasemɔ lɛ he gbɛjianɔtoo"><a class="lesson-link" href="/w3school/gaa/html/"><span>Nikasemɔ lɛ mlitsɔɔmɔ</span></a><section><h3>Gbɛjianɔtoo kɛ niŋmaa</h3><a class="lesson-link" href="/w3school/gaa/html/first-page/"><span class="ordinal">01</span><span>Nɛgbɛ baafa ko jeɔ shishi yɛ?</span></a><a class="lesson-link" href="/w3school/gaa/html/dom-tree/"><span class="ordinal">02</span><span>Te efeɔ tɛŋŋ ni tags bafeɔ tso?</span></a><a class="lesson-link" href="/w3school/gaa/html/text/"><span class="ordinal">03</span><span>Ha wiemɔi lɛ gbɛjianɔtoo</span></a><a class="lesson-link" href="/w3school/gaa/html/lists/"><span class="ordinal">04</span><span>Mɛɛ be gbɛjianɔtoo he hiaa?</span></a></section><section><h3>Linki kɛ data</h3><a class="lesson-link" href="/w3school/gaa/html/links/"><span class="ordinal">05</span><span>Te link ko feɔ tɛŋŋ enaa nɔ ni ekɛmamɔ ehiɛ lɛ?</span></a><a class="lesson-link" href="/w3school/gaa/html/images/"><span class="ordinal">06</span><span>Mɛni baa kɛji amaga ko bɛ?</span></a><a class="lesson-link" href="/w3school/gaa/html/tables/"><span class="ordinal">07</span><span>Kanemɔ okpɔlɔ kɛtsɔ line kɛ colum nɔ</span></a><a class="lesson-link" href="/w3school/gaa/html/styles/"><span class="ordinal">08</span><span>Mɛɛ nibii yɔɔ style kome mli?</span></a></section><section><h3>Gbɛjianɔtoo kɛ nifeemɔ</h3><a class="lesson-link" href="/w3school/gaa/html/landmarks/"><span class="ordinal">09</span><span>Ha baafa lɛ shikpɔŋ he mfoniri</span></a><a class="lesson-link" href="/w3school/gaa/html/forms/"><span class="ordinal">10</span><span>Kɛ yitso atsa ŋmɔ ko nɔ</span></a><a class="lesson-link" href="/w3school/gaa/html/details/"><span class="ordinal">11</span><span>Jiemɔ nɔ ko ni yɔɔ teemɔŋ ni ana lɛ kpo</span></a><a class="lesson-link" href="/w3school/gaa/html/field-guide/"><span class="ordinal">12</span><span>Tsɔɔmɔ bo diɛŋtsɛ oshikpɔŋ nɔ gbɛtsɔɔmɔ wolo</span></a></section><section><h3>Yitsei ni mfonirii yɔɔ mli</h3><a class="lesson-link" href="/w3school/gaa/html/markup/"><span class="ordinal">13</span><span>Faili, nibii kɛ sui</span></a><a class="lesson-link" href="/w3school/gaa/html/reading/"><span class="ordinal">14</span><span>Niŋmaa, wiemɔi ni awie kɛ niŋmaa okadii</span></a><a class="lesson-link" href="/w3school/gaa/html/type-and-color/"><span class="ordinal">15</span><span>Kanemɔ henɔ kɛ sui ni akɛfutuɔ</span></a><a class="lesson-link" href="/w3school/gaa/html/paint/" aria-current="page"><span class="ordinal">16</span><span>Su kɛ CSS</span></a><div class="topic-links" role="group" aria-label="Yitsoi ni yɔɔ yitso nɛɛ mli"><a class="" href="#inline">Staili ni yɔɔ mli</a><a class="" href="#color">RGB, HEX kɛ HSL</a><a class="" href="#alpha">Opacity kɛ su gbɛi</a><a class="" href="#sheets">CSS ni yɔɔ mli kɛ kponɔgbɛ</a><a class="" href="#classes">Klas kɛ IDs</a><a class="" href="#link-state">Link sui kɛ maji</a></div><a class="lesson-link" href="/w3school/gaa/html/paths/"><span class="ordinal">17</span><span>Linki, gbɛi kɛ baafai ni akɛwo mli</span></a><a class="lesson-link" href="/w3school/gaa/html/image-tools/"><span class="ordinal">18</span><span>Mfoniri kɛ hetoo jɛɛhei</span></a><a class="lesson-link" href="/w3school/gaa/html/table-lab/"><span class="ordinal">19</span><span>Okpɔnɔ nɔ gbɔmɔtso lɛ he mfonirifeemɔ</span></a><a class="lesson-link" href="/w3school/gaa/html/page-layout/"><span class="ordinal">20</span><span>Layout kɛ hetoohamɔ gbɛjianɔtoo</span></a><a class="lesson-link" href="/w3school/gaa/html/form-controls/"><span class="ordinal">21</span><span>Fom nɔkwɛmɔ halamɔ</span></a><a class="lesson-link" href="/w3school/gaa/html/input-reference/"><span class="ordinal">22</span><span>Nibii ni akɛwoɔ mli kɛ nibii ni akɛhaa lɛ mli fitsofitso</span></a><a class="lesson-link" href="/w3school/gaa/html/dialogs/"><span class="ordinal">23</span><span>Bɔtin, sanegbaai kɛ hiɛdɔɔ</span></a><a class="lesson-link" href="/w3school/gaa/html/vector-media/"><span class="ordinal">24</span><span>Grafik, vidio kɛ gbee</span></a><a class="lesson-link" href="/w3school/gaa/html/inclusive/"><span class="ordinal">25</span><span>He ni anyɛɔ ashɛɔ he kɛtsɔ nifeemɔ nɔ</span></a><a class="lesson-link" href="/w3school/gaa/html/browser-apis/"><span class="ordinal">26</span><span>Brauza APIs yɛ mfoniri mli</span></a><a class="lesson-link" href="/w3school/gaa/html/publishing/"><span class="ordinal">27</span><span>Nitsumɔ kɛ nibii ni ana</span></a></section><section><h3>Nitsumɔi kɛ saji ni akɛtaoɔ saji amli</h3><a class="lesson-link" href="/w3school/gaa/html/mini-projects/"><span class="ordinal">28</span><span>Nitsumɔi kpaanyɔ ni anaa</span></a><a class="lesson-link" href="/w3school/gaa/html/field-reference/"><span class="ordinal">29</span><span>HTML tsɔɔmɔ ni anaa</span></a><a class="lesson-link" href="/w3school/gaa/html/reference-map/"><span class="ordinal">30</span><span>Kɛjɛ sanebimɔ nɔ kɛyashi shishitsɔɔmɔ nɔ</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>Su kɛ CSS</h1></header><section class="topic-card" id="inline">
+  <h2>Staili ni yɔɔ mli</h2>
+  <p>Nibii ni hiɛ style su lɛ pɛ tsakeɔ su.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML jɛɛhe</h3><pre dir="ltr"><code>&lt;b&gt;Moon&lt;/b&gt; · &lt;b style=&quot;color:teal&quot;&gt;Moon&lt;/b&gt;</code></pre><div class="topic-editor" hidden data-edit="Tsakemɔ HTML" data-run="Tsɔɔmɔ hetoo lɛ" data-retry="Kaa ekoŋŋ"><textarea aria-label="Tsakemɔ HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Tsakemɔ HTML</button><button type="button" data-reset-topic>Tsɔɔmɔ ekoŋŋ</button></div></div>
+    <div class="topic-result"><h3>Brauza hiɛkwɛmɔ</h3><iframe title="Staili ni yɔɔ mli · Brauza hiɛkwɛmɔ" src="/w3school/assets/demos/html/paint/inline.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="color">
+  <h2>RGB, HEX kɛ HSL</h2>
+  <p>Nɔ ni aŋmala ashwie shi etɛ tsɔɔ teal kome too lɛ nɔŋŋ mli pɛpɛɛpɛ. Yɛ RGB mli lɛ, naagbee gbɛi enyɔ lɛ yeɔ ebuaa pɛpɛɛpɛ.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML jɛɛhe</h3><pre dir="ltr"><code>&lt;b style=&quot;background:rgb(0,128,128)&quot;&gt;RGB&lt;/b&gt;
+&lt;b style=&quot;background:#008080&quot;&gt;HEX&lt;/b&gt;
+&lt;b style=&quot;background:hsl(180 100% 25%)&quot;&gt;HSL&lt;/b&gt;</code></pre></div>
+    <div class="topic-result"><h3>Mfoniri</h3><iframe title="RGB, HEX kɛ HSL · Mfoniri" src="/w3school/assets/demos/html/paint/color.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="alpha">
+  <h2>Opacity kɛ su gbɛi</h2>
+  <p>Hiɛ kɔla lɛ mli daa. Alfa ni yaa hiɛ lɛ haa sɛɛgbɛ nibii fioo pɛ jieɔ amɛhe kpo.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML jɛɛhe</h3><pre dir="ltr"><code>&lt;div style=&quot;background:rgb(0 128 128 / .2)&quot;&gt;20%&lt;/div&gt;
+&lt;div style=&quot;background:rgb(0 128 128 / .5)&quot;&gt;50%&lt;/div&gt;
+&lt;div style=&quot;background:rgb(0 128 128 / 1)&quot;&gt;100%&lt;/div&gt;</code></pre><div class="topic-editor" hidden data-edit="Tsakemɔ HTML" data-run="Tsɔɔmɔ hetoo lɛ" data-retry="Kaa ekoŋŋ"><textarea aria-label="Tsakemɔ HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Tsakemɔ HTML</button><button type="button" data-reset-topic>Tsɔɔmɔ ekoŋŋ</button></div></div>
+    <div class="topic-result"><h3>Brauza hiɛkwɛmɔ</h3><iframe title="Opacity kɛ su gbɛi · Brauza hiɛkwɛmɔ" src="/w3school/assets/demos/html/paint/alpha.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="sheets">
+  <h2>CSS ni yɔɔ mli kɛ kponɔgbɛ</h2>
+  <p>Style nibii hiɔ wolo kome mli. Stylesheet ni akɛtsa nɔ lɛ baanyɛ aha baafai babaoo afee tamɔ nɔ kome.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML jɛɛhe</h3><pre dir="ltr"><code>&lt;link rel=&quot;stylesheet&quot; href=&quot;atlas.css&quot;&gt;
+&lt;style&gt;p { color: teal }&lt;/style&gt;</code></pre></div>
+    <div class="topic-result"><h3>Mfoniri</h3><iframe title="CSS ni yɔɔ mli kɛ kponɔgbɛ · Mfoniri" src="/w3school/assets/demos/html/paint/sheets.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="classes">
+  <h2>Klas kɛ IDs</h2>
+  <p>Klas ko baanyɛ abua nibii babaoo anaa. ID tsɔɔ nɔ kome ni yɔɔ baafa lɛ mli.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML jɛɛhe</h3><pre dir="ltr"><code>&lt;style&gt;.star{color:teal} #pole{border:2px solid}&lt;/style&gt;
+&lt;b class=&quot;star&quot;&gt;A&lt;/b&gt; &lt;b class=&quot;star&quot; id=&quot;pole&quot;&gt;B&lt;/b&gt;</code></pre><div class="topic-editor" hidden data-edit="Tsakemɔ HTML" data-run="Tsɔɔmɔ hetoo lɛ" data-retry="Kaa ekoŋŋ"><textarea aria-label="Tsakemɔ HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Tsakemɔ HTML</button><button type="button" data-reset-topic>Tsɔɔmɔ ekoŋŋ</button></div></div>
+    <div class="topic-result"><h3>Brauza hiɛkwɛmɔ</h3><iframe title="Klas kɛ IDs · Brauza hiɛkwɛmɔ" src="/w3school/assets/demos/html/paint/classes.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="link-state">
+  <h2>Link sui kɛ maji</h2>
+  <p>Hover yɛ link lɛ nɔ loo okɛ ojwɛŋmɔ ama nɔ kɛtsɔ Tab nɔ koni ona shihilɛ tsakemɔ lɛ.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML jɛɛhe</h3><pre dir="ltr"><code>&lt;style&gt;a{color:teal} a:hover,a:focus{color:tomato}&lt;/style&gt;
+&lt;a href=&quot;#moon&quot;&gt;Moon ↓&lt;/a&gt;&lt;p id=&quot;moon&quot;&gt;☾&lt;/p&gt;</code></pre><div class="topic-editor" hidden data-edit="Tsakemɔ HTML" data-run="Tsɔɔmɔ hetoo lɛ" data-retry="Kaa ekoŋŋ"><textarea aria-label="Tsakemɔ HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Tsakemɔ HTML</button><button type="button" data-reset-topic>Tsɔɔmɔ ekoŋŋ</button></div></div>
+    <div class="topic-result"><h3>Brauza hiɛkwɛmɔ</h3><iframe title="Link sui kɛ maji · Brauza hiɛkwɛmɔ" src="/w3school/assets/demos/html/paint/link-state.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<nav class="paging"><a href="/w3school/gaa/html/type-and-color/"><small>Nikasemɔ ni tsɔ hiɛ</small>Kanemɔ henɔ kɛ sui ni akɛfutuɔ</a><a href="/w3school/gaa/html/paths/"><small>Nikasemɔ ni nyiɛ sɛɛ</small>Linki, gbɛi kɛ baafai ni akɛwo mli</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

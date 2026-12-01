@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="li" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>Kleur en CSS · HTML in aafbeeldinge · WikiFig</title>
+<meta name="description" content="Allein ‘t element mit ‘t stijlkenmerk verandert vaan kleur.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/li/html/paint/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/atlas.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/li/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/li/html/">HTML</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/li/html/paint/">Kleur en CSS</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="Cursussjets"><i class="sidebar-icon" aria-hidden="true"></i><span>Cursussjets</span></summary><nav aria-label="Cursussjets"><a class="lesson-link" href="/w3school/li/html/"><span>Overzicht vaan de cursus</span></a><section><h3>Structuur en teks</h3><a class="lesson-link" href="/w3school/li/html/first-page/"><span class="ordinal">01</span><span>Boe begint ‘n pagina?</span></a><a class="lesson-link" href="/w3school/li/html/dom-tree/"><span class="ordinal">02</span><span>Wie weure tags ‘n boum?</span></a><a class="lesson-link" href="/w3school/li/html/text/"><span class="ordinal">03</span><span>Geef wäörd un hiërarchie</span></a><a class="lesson-link" href="/w3school/li/html/lists/"><span class="ordinal">04</span><span>Wanneer is volgorde versjil?</span></a></section><section><h3>Links en data</h3><a class="lesson-link" href="/w3school/li/html/links/"><span class="ordinal">05</span><span>Wie vindt un link zien doelwit?</span></a><a class="lesson-link" href="/w3school/li/html/images/"><span class="ordinal">06</span><span>Wat gebeurt d’r es ‘n aafbeelding óntbrik?</span></a><a class="lesson-link" href="/w3school/li/html/tables/"><span class="ordinal">07</span><span>Lees un tabel per rij en kolom</span></a><a class="lesson-link" href="/w3school/li/html/styles/"><span class="ordinal">08</span><span>Welke elemente deile ‘n stijl?</span></a></section><section><h3>Indeiling en interactie</h3><a class="lesson-link" href="/w3school/li/html/landmarks/"><span class="ordinal">09</span><span>Geef de pagina un kaart</span></a><a class="lesson-link" href="/w3school/li/html/forms/"><span class="ordinal">10</span><span>Verbind un label mit un veld</span></a><a class="lesson-link" href="/w3school/li/html/details/"><span class="ordinal">11</span><span>Onthulle un verborgen observatie</span></a><a class="lesson-link" href="/w3school/li/html/field-guide/"><span class="ordinal">12</span><span>Bouw eur eige veldgids op</span></a></section><section><h3>Geïllustreerde hoofstökke</h3><a class="lesson-link" href="/w3school/li/html/markup/"><span class="ordinal">13</span><span>Bestande, elemente en kenmerke</span></a><a class="lesson-link" href="/w3school/li/html/reading/"><span class="ordinal">14</span><span>Teks, citate en karakters</span></a><a class="lesson-link" href="/w3school/li/html/type-and-color/"><span class="ordinal">15</span><span>Soort leze en kleure menge</span></a><a class="lesson-link" href="/w3school/li/html/paint/" aria-current="page"><span class="ordinal">16</span><span>Kleur en CSS</span></a><div class="topic-links" role="group" aria-label="Onderwerpe in dit hoofstuk"><a class="" href="#inline">Inline stijle</a><a class="" href="#color">RGB, HEX en HSL</a><a class="" href="#alpha">Opaciteit en kleurkanale</a><a class="" href="#sheets">Interne en externe CSS</a><a class="" href="#classes">Klasse en ID’s</a><a class="" href="#link-state">Linkkleure en staote</a></div><a class="lesson-link" href="/w3school/li/html/paths/"><span class="ordinal">17</span><span>Links, paden en ingeslote pagina&#x27;s</span></a><a class="lesson-link" href="/w3school/li/html/image-tools/"><span class="ordinal">18</span><span>Aafbeeldinge en responsieve bronne</span></a><a class="lesson-link" href="/w3school/li/html/table-lab/"><span class="ordinal">19</span><span>Anatomie vaan ‘n tafel</span></a><a class="lesson-link" href="/w3school/li/html/page-layout/"><span class="ordinal">20</span><span>Indeiling en responsief ontwerp</span></a><a class="lesson-link" href="/w3school/li/html/form-controls/"><span class="ordinal">21</span><span>‘n formuliercontrole keze</span></a><a class="lesson-link" href="/w3school/li/html/input-reference/"><span class="ordinal">22</span><span>Invoersoorte en inzendingsdetails</span></a><a class="lesson-link" href="/w3school/li/html/dialogs/"><span class="ordinal">23</span><span>Knoppe, dialoge en focus</span></a><a class="lesson-link" href="/w3school/li/html/vector-media/"><span class="ordinal">24</span><span>Grafieke, video en geluid</span></a><a class="lesson-link" href="/w3school/li/html/inclusive/"><span class="ordinal">25</span><span>Toegankelikheid door interactie</span></a><a class="lesson-link" href="/w3school/li/html/browser-apis/"><span class="ordinal">26</span><span>Browser-API&#x27;s in aafbeeldinge</span></a><a class="lesson-link" href="/w3school/li/html/publishing/"><span class="ordinal">27</span><span>Prestaties en óntdèkking</span></a></section><section><h3>Projecte en referentie</h3><a class="lesson-link" href="/w3school/li/html/mini-projects/"><span class="ordinal">28</span><span>Ach visuele projekte</span></a><a class="lesson-link" href="/w3school/li/html/field-reference/"><span class="ordinal">29</span><span>Visuele HTML-verwiezing</span></a><a class="lesson-link" href="/w3school/li/html/reference-map/"><span class="ordinal">30</span><span>Vaan vraog nao referentie</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>Kleur en CSS</h1></header><section class="topic-card" id="inline">
+  <h2>Inline stijle</h2>
+  <p>Allein ‘t element mit ‘t stijlkenmerk verandert vaan kleur.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML-bron</h3><pre dir="ltr"><code>&lt;b&gt;Moon&lt;/b&gt; · &lt;b style=&quot;color:teal&quot;&gt;Moon&lt;/b&gt;</code></pre><div class="topic-editor" hidden data-edit="HTML bewerke" data-run="Resultaat toene" data-retry="Probeer nog ummer"><textarea aria-label="HTML bewerke" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTML bewerke</button><button type="button" data-reset-topic>Reset</button></div></div>
+    <div class="topic-result"><h3>Browserveurbeeld</h3><iframe title="Inline stijle · Browserveurbeeld" src="/w3school/assets/demos/html/paint/inline.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="color">
+  <h2>RGB, HEX en HSL</h2>
+  <p>Drei notasies besjrieve persies dezelfde teal. In RGB drage de lètste twie kanale geliek bij.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML-bron</h3><pre dir="ltr"><code>&lt;b style=&quot;background:rgb(0,128,128)&quot;&gt;RGB&lt;/b&gt;
+&lt;b style=&quot;background:#008080&quot;&gt;HEX&lt;/b&gt;
+&lt;b style=&quot;background:hsl(180 100% 25%)&quot;&gt;HSL&lt;/b&gt;</code></pre></div>
+    <div class="topic-result"><h3>Diagram</h3><iframe title="RGB, HEX en HSL · Diagram" src="/w3school/assets/demos/html/paint/color.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="alpha">
+  <h2>Opaciteit en kleurkanale</h2>
+  <p>Houd de kleur constant. Door alfa te vergroete, laot de achtergroond minder doorzien.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML-bron</h3><pre dir="ltr"><code>&lt;div style=&quot;background:rgb(0 128 128 / .2)&quot;&gt;20%&lt;/div&gt;
+&lt;div style=&quot;background:rgb(0 128 128 / .5)&quot;&gt;50%&lt;/div&gt;
+&lt;div style=&quot;background:rgb(0 128 128 / 1)&quot;&gt;100%&lt;/div&gt;</code></pre><div class="topic-editor" hidden data-edit="HTML bewerke" data-run="Resultaat toene" data-retry="Probeer nog ummer"><textarea aria-label="HTML bewerke" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTML bewerke</button><button type="button" data-reset-topic>Reset</button></div></div>
+    <div class="topic-result"><h3>Browserveurbeeld</h3><iframe title="Opaciteit en kleurkanale · Browserveurbeeld" src="/w3school/assets/demos/html/paint/alpha.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="sheets">
+  <h2>Interne en externe CSS</h2>
+  <p>‘N stijlelemint besteit in ein document. ‘n Gekoppeld stijlblad kin väöl pagina’s ‘tzelfde oetstraoling geve.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML-bron</h3><pre dir="ltr"><code>&lt;link rel=&quot;stylesheet&quot; href=&quot;atlas.css&quot;&gt;
+&lt;style&gt;p { color: teal }&lt;/style&gt;</code></pre></div>
+    <div class="topic-result"><h3>Diagram</h3><iframe title="Interne en externe CSS · Diagram" src="/w3school/assets/demos/html/paint/sheets.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="classes">
+  <h2>Klasse en ID’s</h2>
+  <p>‘n Klasse kin versjèllende eleminte groepere. ‘n ID identificeert ein element binne de pagina.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML-bron</h3><pre dir="ltr"><code>&lt;style&gt;.star{color:teal} #pole{border:2px solid}&lt;/style&gt;
+&lt;b class=&quot;star&quot;&gt;A&lt;/b&gt; &lt;b class=&quot;star&quot; id=&quot;pole&quot;&gt;B&lt;/b&gt;</code></pre><div class="topic-editor" hidden data-edit="HTML bewerke" data-run="Resultaat toene" data-retry="Probeer nog ummer"><textarea aria-label="HTML bewerke" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTML bewerke</button><button type="button" data-reset-topic>Reset</button></div></div>
+    <div class="topic-result"><h3>Browserveurbeeld</h3><iframe title="Klasse en ID’s · Browserveurbeeld" src="/w3school/assets/demos/html/paint/classes.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="link-state">
+  <h2>Linkkleure en staote</h2>
+  <p>Houw de muis euver de link of focus deze mit behulp vaan Tab um de staotsverandering te zeen.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML-bron</h3><pre dir="ltr"><code>&lt;style&gt;a{color:teal} a:hover,a:focus{color:tomato}&lt;/style&gt;
+&lt;a href=&quot;#moon&quot;&gt;Moon ↓&lt;/a&gt;&lt;p id=&quot;moon&quot;&gt;☾&lt;/p&gt;</code></pre><div class="topic-editor" hidden data-edit="HTML bewerke" data-run="Resultaat toene" data-retry="Probeer nog ummer"><textarea aria-label="HTML bewerke" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTML bewerke</button><button type="button" data-reset-topic>Reset</button></div></div>
+    <div class="topic-result"><h3>Browserveurbeeld</h3><iframe title="Linkkleure en staote · Browserveurbeeld" src="/w3school/assets/demos/html/paint/link-state.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<nav class="paging"><a href="/w3school/li/html/type-and-color/"><small>Vorige les</small>Soort leze en kleure menge</a><a href="/w3school/li/html/paths/"><small>Volgende les</small>Links, paden en ingeslote pagina&#x27;s</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

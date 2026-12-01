@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="bci" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>Color nin CSS · HTML i desɛn’m be nun · WikiFig</title>
+<meta name="description" content="Like ng’ɔ le style attribut’n i ngunmin cɛ yɛ ɔ kaci i nglo lɔ’n niɔn.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/bci/html/paint/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/atlas.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/bci/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/bci/html/">HTML</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/bci/html/paint/">Color nin CSS</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="Cours i nzɔliɛ like"><i class="sidebar-icon" aria-hidden="true"></i><span>Cours i nzɔliɛ like</span></summary><nav aria-label="Cours i nzɔliɛ like"><a class="lesson-link" href="/w3school/bci/html/"><span>Cours i su ndɛ</span></a><section><h3>I nun ninnge’m be siesielɛ’n nin ndɛ’n</h3><a class="lesson-link" href="/w3school/bci/html/first-page/"><span class="ordinal">01</span><span>?Nin yɛ fluwa’n i bue kun bo i bo ɔ?</span></a><a class="lesson-link" href="/w3school/bci/html/dom-tree/"><span class="ordinal">02</span><span>?Wafa sɛ yɛ tag’m be kaci waka ɔ?</span></a><a class="lesson-link" href="/w3school/bci/html/text/"><span class="ordinal">03</span><span>Man ndɛ mma’m be su .</span></a><a class="lesson-link" href="/w3school/bci/html/lists/"><span class="ordinal">04</span><span>?Blɛ benin nun yɛ like siesielɛ’n ti cinnjin ɔn?</span></a></section><section><h3>Lien nin ndɛ’m be</h3><a class="lesson-link" href="/w3school/bci/html/links/"><span class="ordinal">05</span><span>?Wafa sɛ yɛ lien kun wun i like ng’ɔ kunndɛ’n niɔn?</span></a><a class="lesson-link" href="/w3school/bci/html/images/"><span class="ordinal">06</span><span>?Sɛ waka sran kun nunman lɛ’n, ngue yɛ ɔ yo ɔ?</span></a><a class="lesson-link" href="/w3school/bci/html/tables/"><span class="ordinal">07</span><span>Kanngan tabli kun nun nzɔliɛ nin nzɔliɛ .</span></a><a class="lesson-link" href="/w3school/bci/html/styles/"><span class="ordinal">08</span><span>?Ninnge benin mun yɛ be le style kun ɔn?</span></a></section><section><h3>I siesielɛ’n nin i su ndɛ kanlɛ’n</h3><a class="lesson-link" href="/w3school/bci/html/landmarks/"><span class="ordinal">09</span><span>Man fluwa’n i bue’n i karti kun .</span></a><a class="lesson-link" href="/w3school/bci/html/forms/"><span class="ordinal">10</span><span>Fa etikɛti kun sie i fie kun su</span></a><a class="lesson-link" href="/w3school/bci/html/details/"><span class="ordinal">11</span><span>Yi like kun m’ɔ fiali’n i nglo</span></a><a class="lesson-link" href="/w3school/bci/html/field-guide/"><span class="ordinal">12</span><span>Kplɛn ɔ bɔbɔ ɔ fie’n i su fluwa .</span></a></section><section><h3>Ndɛ tre nga be yili desɛn’n .</h3><a class="lesson-link" href="/w3school/bci/html/markup/"><span class="ordinal">13</span><span>Fichiers, éléments et attributs</span></a><a class="lesson-link" href="/w3school/bci/html/reading/"><span class="ordinal">14</span><span>Texte, citations et caractères</span></a><a class="lesson-link" href="/w3school/bci/html/type-and-color/"><span class="ordinal">15</span><span>Kannganlɛ wafa’n nin nglo lɔ ninnge’m be sannganlɛ’n</span></a><a class="lesson-link" href="/w3school/bci/html/paint/" aria-current="page"><span class="ordinal">16</span><span>Color nin CSS</span></a><div class="topic-links" role="group" aria-label="Ndɛ tre nga nun ndɛ akpasua mun ."><a class="" href="#inline">Style n&#x27;ga wo</a><a class="" href="#color">RGB, HEX eni HSL</a><a class="" href="#alpha">Opacité nin chaînes de couleur</a><a class="" href="#sheets">CSS i klun lɔ nin i sin lɔ</a><a class="" href="#classes">Klasi nin ID mun</a><a class="" href="#link-state">Lien couleurs et états</a></div><a class="lesson-link" href="/w3school/bci/html/paths/"><span class="ordinal">17</span><span>Lien, atin nin fluwa bue nga be o nun’n</span></a><a class="lesson-link" href="/w3school/bci/html/image-tools/"><span class="ordinal">18</span><span>Foto nin lika nga be tɛ kosan’m be su’n</span></a><a class="lesson-link" href="/w3school/bci/html/table-lab/"><span class="ordinal">19</span><span>Tabli kun i anatomi</span></a><a class="lesson-link" href="/w3school/bci/html/page-layout/"><span class="ordinal">20</span><span>Layout eni desɛn n&#x27;ga tɛ su</span></a><a class="lesson-link" href="/w3school/bci/html/form-controls/"><span class="ordinal">21</span><span>Fluwa kun i su nianlɛ’n i falɛ .</span></a><a class="lesson-link" href="/w3school/bci/html/input-reference/"><span class="ordinal">22</span><span>Like nga be fa wla nun’n, ɔ nin ndɛ nga be fa man’n</span></a><a class="lesson-link" href="/w3school/bci/html/dialogs/"><span class="ordinal">23</span><span>Boutons, dialogues et focus</span></a><a class="lesson-link" href="/w3school/bci/html/vector-media/"><span class="ordinal">24</span><span>Desɛn, video nin nɛn</span></a><a class="lesson-link" href="/w3school/bci/html/inclusive/"><span class="ordinal">25</span><span>Be kwla ɲan atin be wlu lɔ</span></a><a class="lesson-link" href="/w3school/bci/html/browser-apis/"><span class="ordinal">26</span><span>Navigatɛri API’m be desɛn’m be nun</span></a><a class="lesson-link" href="/w3school/bci/html/publishing/"><span class="ordinal">27</span><span>Juman dilɛ nin like kunndɛlɛ</span></a></section><section><h3>Projets nin like nga be fa nian nun’n</h3><a class="lesson-link" href="/w3school/bci/html/mini-projects/"><span class="ordinal">28</span><span>Projet visuel mɔcuɛ</span></a><a class="lesson-link" href="/w3school/bci/html/field-reference/"><span class="ordinal">29</span><span>HTML i nzɔliɛ like</span></a><a class="lesson-link" href="/w3school/bci/html/reference-map/"><span class="ordinal">30</span><span>Kɛ ɔ fɛ i kosan’m be su lele m’ɔ́ fá jú ndɛ’m be su’n</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>Color nin CSS</h1></header><section class="topic-card" id="inline">
+  <h2>Style n&#x27;ga wo</h2>
+  <p>Like ng’ɔ le style attribut’n i ngunmin cɛ yɛ ɔ kaci i nglo lɔ’n niɔn.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML i bo bolɛ lika</h3><pre dir="ltr"><code>&lt;b&gt;Moon&lt;/b&gt; · &lt;b style=&quot;color:teal&quot;&gt;Moon&lt;/b&gt;</code></pre><div class="topic-editor" hidden data-edit="Kaci HTML" data-run="Kle i bo" data-retry="Maan amun yo ekun"><textarea aria-label="Kaci HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Kaci HTML</button><button type="button" data-reset-topic>Reset</button></div></div>
+    <div class="topic-result"><h3>Navigatɛri i ɲrun nianlɛ</h3><iframe title="Style n&#x27;ga wo · Navigatɛri i ɲrun nianlɛ" src="/w3school/assets/demos/html/paint/inline.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="color">
+  <h2>RGB, HEX eni HSL</h2>
+  <p>Notation nsan be kan teal kunngba’n i ndɛ trele. RGB nun’n, nnɛn kpanngɔ nɲɔn kasiɛn’m be man like kunngba’n.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML i bo bolɛ lika</h3><pre dir="ltr"><code>&lt;b style=&quot;background:rgb(0,128,128)&quot;&gt;RGB&lt;/b&gt;
+&lt;b style=&quot;background:#008080&quot;&gt;HEX&lt;/b&gt;
+&lt;b style=&quot;background:hsl(180 100% 25%)&quot;&gt;HSL&lt;/b&gt;</code></pre></div>
+    <div class="topic-result"><h3>Desɛn</h3><iframe title="RGB, HEX eni HSL · Desɛn" src="/w3school/assets/demos/html/paint/color.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="alpha">
+  <h2>Opacité nin chaînes de couleur</h2>
+  <p>Maan ɔ yo klanman titi. Sɛ e fa alfa’n e uka su’n, ɔ yo maan ndɛ’n i sin lɔ’n, ɔ kan ase.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML i bo bolɛ lika</h3><pre dir="ltr"><code>&lt;div style=&quot;background:rgb(0 128 128 / .2)&quot;&gt;20%&lt;/div&gt;
+&lt;div style=&quot;background:rgb(0 128 128 / .5)&quot;&gt;50%&lt;/div&gt;
+&lt;div style=&quot;background:rgb(0 128 128 / 1)&quot;&gt;100%&lt;/div&gt;</code></pre><div class="topic-editor" hidden data-edit="Kaci HTML" data-run="Kle i bo" data-retry="Maan amun yo ekun"><textarea aria-label="Kaci HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Kaci HTML</button><button type="button" data-reset-topic>Reset</button></div></div>
+    <div class="topic-result"><h3>Navigatɛri i ɲrun nianlɛ</h3><iframe title="Opacité nin chaînes de couleur · Navigatɛri i ɲrun nianlɛ" src="/w3school/assets/demos/html/paint/alpha.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="sheets">
+  <h2>CSS i klun lɔ nin i sin lɔ</h2>
+  <p>Style like kun tran fluwa kun nun. Stylesheet kun m’ɔ ti nzɔliɛ like’n, ɔ kwla yo maan fluwa’n i bue kpanngban be yo kɛ ngalɛ’n sa.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML i bo bolɛ lika</h3><pre dir="ltr"><code>&lt;link rel=&quot;stylesheet&quot; href=&quot;atlas.css&quot;&gt;
+&lt;style&gt;p { color: teal }&lt;/style&gt;</code></pre></div>
+    <div class="topic-result"><h3>Desɛn</h3><iframe title="CSS i klun lɔ nin i sin lɔ · Desɛn" src="/w3school/assets/demos/html/paint/sheets.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="classes">
+  <h2>Klasi nin ID mun</h2>
+  <p>Klasi kun kwla fa ninnge kpanngban sie i likawlɛ. ID kun kle like kun m’ɔ o fluwa’n i bue’n nun’n.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML i bo bolɛ lika</h3><pre dir="ltr"><code>&lt;style&gt;.star{color:teal} #pole{border:2px solid}&lt;/style&gt;
+&lt;b class=&quot;star&quot;&gt;A&lt;/b&gt; &lt;b class=&quot;star&quot; id=&quot;pole&quot;&gt;B&lt;/b&gt;</code></pre><div class="topic-editor" hidden data-edit="Kaci HTML" data-run="Kle i bo" data-retry="Maan amun yo ekun"><textarea aria-label="Kaci HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Kaci HTML</button><button type="button" data-reset-topic>Reset</button></div></div>
+    <div class="topic-result"><h3>Navigatɛri i ɲrun nianlɛ</h3><iframe title="Klasi nin ID mun · Navigatɛri i ɲrun nianlɛ" src="/w3school/assets/demos/html/paint/classes.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="link-state">
+  <h2>Lien couleurs et états</h2>
+  <p>Fa ɔ sa’n sie i lien’n su annzɛ fa ɔ ɲin sie su Tab su naan w’a wun wafa nga nvle’n kacili’n.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML i bo bolɛ lika</h3><pre dir="ltr"><code>&lt;style&gt;a{color:teal} a:hover,a:focus{color:tomato}&lt;/style&gt;
+&lt;a href=&quot;#moon&quot;&gt;Moon ↓&lt;/a&gt;&lt;p id=&quot;moon&quot;&gt;☾&lt;/p&gt;</code></pre><div class="topic-editor" hidden data-edit="Kaci HTML" data-run="Kle i bo" data-retry="Maan amun yo ekun"><textarea aria-label="Kaci HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Kaci HTML</button><button type="button" data-reset-topic>Reset</button></div></div>
+    <div class="topic-result"><h3>Navigatɛri i ɲrun nianlɛ</h3><iframe title="Lien couleurs et états · Navigatɛri i ɲrun nianlɛ" src="/w3school/assets/demos/html/paint/link-state.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<nav class="paging"><a href="/w3school/bci/html/type-and-color/"><small>Like suanlɛ ng’ɔ sinnin lɛ’n</small>Kannganlɛ wafa’n nin nglo lɔ ninnge’m be sannganlɛ’n</a><a href="/w3school/bci/html/paths/"><small>Like suanlɛ ng&#x27;ɔ́ bá lɛ&#x27;n</small>Lien, atin nin fluwa bue nga be o nun’n</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

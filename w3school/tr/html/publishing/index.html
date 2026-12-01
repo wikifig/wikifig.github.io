@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="tr" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>Performans ve keşif · Resimlerdeki HTML · WikiFig</title>
+<meta name="description" content="Tembel yükleme, tarayıcının ekran dışı bir görüntüyü ertelemesine olanak tanır. Metnin yerinde kalması için boyutlarını ayırın.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/tr/html/publishing/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/atlas.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/tr/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/tr/html/">HTML</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/tr/html/publishing/">Performans ve keşif</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="Kurs taslağı"><i class="sidebar-icon" aria-hidden="true"></i><span>Kurs taslağı</span></summary><nav aria-label="Kurs taslağı"><a class="lesson-link" href="/w3school/tr/html/"><span>Kursa genel bakış</span></a><section><h3>Yapı ve metin</h3><a class="lesson-link" href="/w3school/tr/html/first-page/"><span class="ordinal">01</span><span>Bir sayfa nerede başlar?</span></a><a class="lesson-link" href="/w3school/tr/html/dom-tree/"><span class="ordinal">02</span><span>Etiketler nasıl ağaca dönüşür?</span></a><a class="lesson-link" href="/w3school/tr/html/text/"><span class="ordinal">03</span><span>Kelimelere bir hiyerarşi verin</span></a><a class="lesson-link" href="/w3school/tr/html/lists/"><span class="ordinal">04</span><span>Sipariş ne zaman önemlidir?</span></a></section><section><h3>Bağlantılar ve veriler</h3><a class="lesson-link" href="/w3school/tr/html/links/"><span class="ordinal">05</span><span>Bir bağlantı hedefini nasıl bulur?</span></a><a class="lesson-link" href="/w3school/tr/html/images/"><span class="ordinal">06</span><span>Bir resim eksikse ne olur?</span></a><a class="lesson-link" href="/w3school/tr/html/tables/"><span class="ordinal">07</span><span>Bir tabloyu satır ve sütuna göre okuma</span></a><a class="lesson-link" href="/w3school/tr/html/styles/"><span class="ordinal">08</span><span>Hangi öğeler bir stili paylaşıyor?</span></a></section><section><h3>Düzen ve etkileşim</h3><a class="lesson-link" href="/w3school/tr/html/landmarks/"><span class="ordinal">09</span><span>Sayfaya bir harita verin</span></a><a class="lesson-link" href="/w3school/tr/html/forms/"><span class="ordinal">10</span><span>Bir alana etiket bağlama</span></a><a class="lesson-link" href="/w3school/tr/html/details/"><span class="ordinal">11</span><span>Gizli bir gözlemi açığa çıkarın</span></a><a class="lesson-link" href="/w3school/tr/html/field-guide/"><span class="ordinal">12</span><span>Kendi saha rehberinizi oluşturun</span></a></section><section><h3>Resimli bölümler</h3><a class="lesson-link" href="/w3school/tr/html/markup/"><span class="ordinal">13</span><span>Dosyalar, öğeler ve nitelikler</span></a><a class="lesson-link" href="/w3school/tr/html/reading/"><span class="ordinal">14</span><span>Metin, alıntılar ve karakterler</span></a><a class="lesson-link" href="/w3school/tr/html/type-and-color/"><span class="ordinal">15</span><span>Yazı tipini okuma ve renkleri karıştırma</span></a><a class="lesson-link" href="/w3school/tr/html/paint/"><span class="ordinal">16</span><span>Renk ve CSS</span></a><a class="lesson-link" href="/w3school/tr/html/paths/"><span class="ordinal">17</span><span>Bağlantılar, yollar ve gömülü sayfalar</span></a><a class="lesson-link" href="/w3school/tr/html/image-tools/"><span class="ordinal">18</span><span>Resimler ve duyarlı kaynaklar</span></a><a class="lesson-link" href="/w3school/tr/html/table-lab/"><span class="ordinal">19</span><span>Bir tablonun anatomisi</span></a><a class="lesson-link" href="/w3school/tr/html/page-layout/"><span class="ordinal">20</span><span>Düzen ve duyarlı tasarım</span></a><a class="lesson-link" href="/w3school/tr/html/form-controls/"><span class="ordinal">21</span><span>Form kontrolü seçme</span></a><a class="lesson-link" href="/w3school/tr/html/input-reference/"><span class="ordinal">22</span><span>Giriş türleri ve gönderim ayrıntıları</span></a><a class="lesson-link" href="/w3school/tr/html/dialogs/"><span class="ordinal">23</span><span>Düğmeler, diyaloglar ve odak</span></a><a class="lesson-link" href="/w3school/tr/html/vector-media/"><span class="ordinal">24</span><span>Grafik, video ve ses</span></a><a class="lesson-link" href="/w3school/tr/html/inclusive/"><span class="ordinal">25</span><span>Etkileşim yoluyla erişilebilirlik</span></a><a class="lesson-link" href="/w3school/tr/html/browser-apis/"><span class="ordinal">26</span><span>Resimlerdeki tarayıcı API&#x27;leri</span></a><a class="lesson-link" href="/w3school/tr/html/publishing/" aria-current="page"><span class="ordinal">27</span><span>Performans ve keşif</span></a><div class="topic-links" role="group" aria-label="Bu bölümdeki konular"><a class="" href="#loading">Şimdi veya daha sonra yükle</a><a class="" href="#search">Arama sonuçlarında bir sayfa</a><a class="" href="#language">Dil, yazı ve bölge</a><a class="" href="#http">İstekler, yöntemler ve durum</a><a class="" href="#units">Pikselleri ve ems&#x27;leri dönüştürme</a></div></section><section><h3>Projeler ve referans</h3><a class="lesson-link" href="/w3school/tr/html/mini-projects/"><span class="ordinal">28</span><span>Sekiz görsel proje</span></a><a class="lesson-link" href="/w3school/tr/html/field-reference/"><span class="ordinal">29</span><span>Görsel HTML referansı</span></a><a class="lesson-link" href="/w3school/tr/html/reference-map/"><span class="ordinal">30</span><span>Sorudan referansa</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>Performans ve keşif</h1></header><section class="topic-card" id="loading">
+  <h2>Şimdi veya daha sonra yükle</h2>
+  <p>Tembel yükleme, tarayıcının ekran dışı bir görüntüyü ertelemesine olanak tanır. Metnin yerinde kalması için boyutlarını ayırın.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML kaynağı</h3><pre dir="ltr"><code>&lt;img src=&quot;moon.webp&quot; alt=&quot;Moon&quot;
+ width=&quot;320&quot; height=&quot;160&quot; loading=&quot;lazy&quot;&gt;</code></pre></div>
+    <div class="topic-result"><h3>Diyagram</h3><iframe title="Şimdi veya daha sonra yükle · Diyagram" src="/w3school/assets/demos/html/publishing/loading.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="search">
+  <h2>Arama sonuçlarında bir sayfa</h2>
+  <p>Açıklayıcı bir başlık ve özet, okuyucunun konuyu tanımasına yardımcı olur. Örnekte olası bir arama snippet&#x27;i gösterilmektedir.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML kaynağı</h3><pre dir="ltr"><code>&lt;title&gt;Moonrise map · Atlas&lt;/title&gt;
+&lt;meta name=&quot;description&quot; content=&quot;Find the Moon at 21:00 UTC.&quot;&gt;</code></pre></div>
+    <div class="topic-result"><h3>Diyagram</h3><iframe title="Arama sonuçlarında bir sayfa · Diyagram" src="/w3school/assets/demos/html/publishing/search.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="language">
+  <h2>Dil, yazı ve bölge</h2>
+  <p>İlk alt etiket dili tanımlar. İsteğe bağlı bir komut dosyası veya bölge, etiketi daha spesifik hale getirir. Metin yönünü ayrı ayrı işaretleyin.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML kaynağı</h3><pre dir="ltr"><code>&lt;p lang=&quot;zh-Hant&quot;&gt;月亮&lt;/p&gt;
+&lt;p lang=&quot;en-GB&quot;&gt;Moon&lt;/p&gt;
+&lt;p lang=&quot;ar&quot; dir=&quot;rtl&quot;&gt;القمر&lt;/p&gt;</code></pre><div class="topic-editor" hidden data-edit="HTML&#x27;yi düzenle" data-run="Sonucu göster" data-retry="Tekrar dene"><textarea aria-label="HTML&#x27;yi düzenle" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTML&#x27;yi düzenle</button><button type="button" data-reset-topic>Sıfırla</button></div></div>
+    <div class="topic-result"><h3>Tarayıcı önizlemesi</h3><iframe title="Dil, yazı ve bölge · Tarayıcı önizlemesi" src="/w3school/assets/demos/html/publishing/language.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+<a class="topic-reference" href="https://www.w3schools.com/tags/ref_language_codes.asp">W3Schools · Dil, yazı ve bölge</a></section>
+<section class="topic-card" id="http">
+  <h2>İstekler, yöntemler ve durum</h2>
+  <p>GET bir kaynağı alır. POST işlenmek üzere veri gönderir. Yanıtın bir durumu vardır; başarıyı, yönlendirmeyi ve eksik kaynağı karşılaştırın.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTTP</h3><pre dir="ltr"><code>GET /moon.html HTTP/1.1
+Host: atlas.example</code></pre></div>
+    <div class="topic-result"><h3>Diyagram</h3><iframe title="İstekler, yöntemler ve durum · Diyagram" src="/w3school/assets/demos/html/publishing/http.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+<a class="topic-reference" href="https://www.w3schools.com/tags/ref_httpmessages.asp">W3Schools · İstekler, yöntemler ve durum</a></section>
+<section class="topic-card" id="units">
+  <h2>Pikselleri ve ems&#x27;leri dönüştürme</h2>
+  <p>Yazı tipi boyutu için em ana yazı tipi boyutunu kullanır. Ebeveyn boyutunu değiştirin ve aynı faktörün farklı bir piksel sonucu vermesini izleyin.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML kaynağı</h3><pre dir="ltr"><code>&lt;div style=&quot;font-size:16px&quot;&gt;&lt;b style=&quot;font-size:1.5em&quot;&gt;Aa&lt;/b&gt;&lt;/div&gt;</code></pre></div>
+    <div class="topic-result"><h3>Diyagram</h3><iframe title="Pikselleri ve ems&#x27;leri dönüştürme · Diyagram" src="/w3school/assets/demos/html/publishing/units.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+<a class="topic-reference" href="https://www.w3schools.com/tags/ref_pxtoemconversion.asp">W3Schools · Pikselleri ve ems&#x27;leri dönüştürme</a></section>
+<nav class="paging"><a href="/w3school/tr/html/browser-apis/"><small>Önceki ders</small>Resimlerdeki tarayıcı API&#x27;leri</a><a href="/w3school/tr/html/mini-projects/"><small>Sonraki ders</small>Sekiz görsel proje</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

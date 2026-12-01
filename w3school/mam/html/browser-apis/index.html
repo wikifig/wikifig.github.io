@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="mam" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>APIs te navegador toj tilb´ilal · HTML toj tilb´ilal · WikiFig</title>
+<meta name="description" content="Q´onk t-xaq u´j. A t-xnaq´tzb´en n-chi ch´expet jun t-xilen t-xilen; aju txqantl t-xaq u´j n-ten toj t-xilen.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/mam/html/browser-apis/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/atlas.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/mam/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/mam/html/">HTML</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/mam/html/browser-apis/">APIs te navegador toj tilb´ilal</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="T-xilen xnaq´tzb´il"><i class="sidebar-icon" aria-hidden="true"></i><span>T-xilen xnaq´tzb´il</span></summary><nav aria-label="T-xilen xnaq´tzb´il"><a class="lesson-link" href="/w3school/mam/html/"><span>T-xilen xnaq´tzb´il</span></a><section><h3>Tb´inchb´en ex tz´ib´b´il</h3><a class="lesson-link" href="/w3school/mam/html/first-page/"><span class="ordinal">01</span><span>Jate n-xi tzyet jun t-xaq u´j?</span></a><a class="lesson-link" href="/w3school/mam/html/dom-tree/"><span class="ordinal">02</span><span>¿Titzen n-chi ok aye tags te jun tze?</span></a><a class="lesson-link" href="/w3school/mam/html/text/"><span class="ordinal">03</span><span>Q´onxa jun t-xilen yol</span></a><a class="lesson-link" href="/w3school/mam/html/lists/"><span class="ordinal">04</span><span>¿Jtoj t-xilen t-xilen?</span></a></section><section><h3>Enlaces ex tqanil</h3><a class="lesson-link" href="/w3school/mam/html/links/"><span class="ordinal">05</span><span>¿Tze´n tten n-kanet jun tmojb´ab´il t-xilen?</span></a><a class="lesson-link" href="/w3school/mam/html/images/"><span class="ordinal">06</span><span>¿Ti n-b´aj qa ma tz´el tpa´n jun tilb´ilal?</span></a><a class="lesson-link" href="/w3school/mam/html/tables/"><span class="ordinal">07</span><span>U´jinxa jun tabla tu´n t-xaq ex tu´n t-xaq</span></a><a class="lesson-link" href="/w3school/mam/html/styles/"><span class="ordinal">08</span><span>¿Alkyeqe elementos junx kyten?</span></a></section><section><h3>t-xilen ex t-xilen</h3><a class="lesson-link" href="/w3school/mam/html/landmarks/"><span class="ordinal">09</span><span>Q´onxa jun mapa te t-xaq u´j</span></a><a class="lesson-link" href="/w3school/mam/html/forms/"><span class="ordinal">10</span><span>Q´onk jun t-xaq u´j tuk´e jun t-xaq</span></a><a class="lesson-link" href="/w3school/mam/html/details/"><span class="ordinal">11</span><span>Q´manxa jun t-xim ewin</span></a><a class="lesson-link" href="/w3school/mam/html/field-guide/"><span class="ordinal">12</span><span>B´inchama jun t-xnaq´tzb´ila</span></a></section><section><h3>Capítulos tukʼil tilbʼilal</h3><a class="lesson-link" href="/w3school/mam/html/markup/"><span class="ordinal">13</span><span>Archivos, elementos ex atributos</span></a><a class="lesson-link" href="/w3school/mam/html/reading/"><span class="ordinal">14</span><span>Tz´ib´il, q´olb´eb´il ex qe tz´ib´b´il</span></a><a class="lesson-link" href="/w3school/mam/html/type-and-color/"><span class="ordinal">15</span><span>T-xilen u´jb´il extzen t-xilen t-xmakal</span></a><a class="lesson-link" href="/w3school/mam/html/paint/"><span class="ordinal">16</span><span>Color ex CSS</span></a><a class="lesson-link" href="/w3school/mam/html/paths/"><span class="ordinal">17</span><span>Aye tmojb´ab´il, b´e extzen t-xaq u´j n-okx q´o´n</span></a><a class="lesson-link" href="/w3school/mam/html/image-tools/"><span class="ordinal">18</span><span>tilb´ilal extzen t-xilen t-xnaq´tzb´il</span></a><a class="lesson-link" href="/w3school/mam/html/table-lab/"><span class="ordinal">19</span><span>Anatomía te jun mexa</span></a><a class="lesson-link" href="/w3school/mam/html/page-layout/"><span class="ordinal">20</span><span>t-xilen ex t-xilen t-xilen</span></a><a class="lesson-link" href="/w3school/mam/html/form-controls/"><span class="ordinal">21</span><span>N-jyo´n jun t-xilen u´j</span></a><a class="lesson-link" href="/w3school/mam/html/input-reference/"><span class="ordinal">22</span><span>T-xilen t-xnaq´tzb´il ex t-xilen t-xnaq´tzb´il</span></a><a class="lesson-link" href="/w3school/mam/html/dialogs/"><span class="ordinal">23</span><span>Botones, diálogos ex enfoque</span></a><a class="lesson-link" href="/w3school/mam/html/vector-media/"><span class="ordinal">24</span><span>tilb´ilal, video ex tq´ajq´ajel</span></a><a class="lesson-link" href="/w3school/mam/html/inclusive/"><span class="ordinal">25</span><span>Accesibilidad por interacción</span></a><a class="lesson-link" href="/w3school/mam/html/browser-apis/" aria-current="page"><span class="ordinal">26</span><span>APIs te navegador toj tilb´ilal</span></a><div class="topic-links" role="group" aria-label="Aye xnaq´tzb´il toj capítulo lu"><a class="" href="#javascript">Markup, evento, actualización</a><a class="" href="#geolocation">T-xilen tx´otx´ extzen amb´il</a><a class="" href="#drag">Q´onk ex q´onk</a><a class="" href="#popover">N-jaqo´n ex n-el tpa´n jun popover</a><a class="" href="#storage">K´ub´il te tnam ex te sesión</a><a class="" href="#worker">N-chi el t-xo´n aq´untl ti´j t-xaq tnejel</a><a class="" href="#events">Aqeju b´ajsb´il n-xi sama´n tu´n servidor</a></div><a class="lesson-link" href="/w3school/mam/html/publishing/"><span class="ordinal">27</span><span>B´inchb´en ex t-xnaq´tzb´il</span></a></section><section><h3>Proyectos ex referencias</h3><a class="lesson-link" href="/w3school/mam/html/mini-projects/"><span class="ordinal">28</span><span>Waqaq proyectos visuales</span></a><a class="lesson-link" href="/w3school/mam/html/field-reference/"><span class="ordinal">29</span><span>yek´b´il HTML</span></a><a class="lesson-link" href="/w3school/mam/html/reference-map/"><span class="ordinal">30</span><span>tzajni toj xjel tun t-xi´ toj t-xnaq´tzb´il</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>APIs te navegador toj tilb´ilal</h1></header><section class="topic-card" id="javascript">
+  <h2>Markup, evento, actualización</h2>
+  <p>Q´onk t-xaq u´j. A t-xnaq´tzb´en n-chi ch´expet jun t-xilen t-xilen; aju txqantl t-xaq u´j n-ten toj t-xilen.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML t-xe´chil</h3><pre dir="ltr"><code>&lt;button id=&quot;add&quot;&gt;+1&lt;/button&gt; &lt;output id=&quot;n&quot;&gt;0&lt;/output&gt;
+&lt;script&gt;add.onclick = () =&gt; { n.value = Number(n.value) + 1 };&lt;/script&gt;</code></pre><div class="topic-editor" hidden data-edit="B´inchama HTML" data-run="yek´unte t-xilen" data-retry="tz´ok tilil juntl maj"><textarea aria-label="B´inchama HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>B´inchama HTML</button><button type="button" data-reset-topic>Tzaj tqona juntl maj</button></div></div>
+    <div class="topic-result"><h3>T-xilen t-xnaq´tzb´il</h3><iframe title="Markup, evento, actualización · T-xilen t-xnaq´tzb´il" src="/w3school/assets/demos/html/browser-apis/javascript.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="geolocation">
+  <h2>T-xilen tx´otx´ extzen amb´il</h2>
+  <p>A navegador n-xi tqanin amb´il twitz t-xi tq´o´n juntl majl t-xilen. Aye coordenadas te yek´b´il lu n-chi yek´unte jun tzaq´web´il b´a´n.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>JavaScript</h3><pre dir="ltr"><code>navigator.geolocation.getCurrentPosition(
+  p =&gt; draw(p.coords.latitude, p.coords.longitude),
+  e =&gt; showError(e.code)
+);</code></pre></div>
+    <div class="topic-result"><h3>tilb´ilal</h3><iframe title="T-xilen tx´otx´ extzen amb´il · tilb´ilal" src="/w3school/assets/demos/html/browser-apis/geolocation.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="drag">
+  <h2>Q´onk ex q´onk</h2>
+  <p>Q´onk t-xaq che´w toj t-xilen moqa tzaj t-sk´o´na tu´n t-xi ttzyu´na. A t-xilen t-xilen n-chi kub´ t-ximan dragover tun t-xi t-k´amo´n t-xilen.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML t-xe´chil</h3><pre dir="ltr"><code>&lt;button draggable=&quot;true&quot; id=&quot;star&quot;&gt;★&lt;/button&gt;
+&lt;button id=&quot;zone&quot;&gt;▢&lt;/button&gt;
+&lt;script&gt;
+star.ondragstart = e =&gt; e.dataTransfer.setData(&quot;text/plain&quot;,&quot;★&quot;);
+zone.ondragover = e =&gt; e.preventDefault();
+zone.ondrop = e =&gt; { e.preventDefault(); zone.textContent=e.dataTransfer.getData(&quot;text/plain&quot;); };
+star.onclick = () =&gt; zone.focus(); zone.onclick = () =&gt; zone.textContent=&quot;★&quot;;
+&lt;/script&gt;</code></pre><div class="topic-editor" hidden data-edit="B´inchama HTML" data-run="yek´unte t-xilen" data-retry="tz´ok tilil juntl maj"><textarea aria-label="B´inchama HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>B´inchama HTML</button><button type="button" data-reset-topic>Tzaj tqona juntl maj</button></div></div>
+    <div class="topic-result"><h3>T-xilen t-xnaq´tzb´il</h3><iframe title="Q´onk ex q´onk · T-xilen t-xnaq´tzb´il" src="/w3school/assets/demos/html/browser-apis/drag.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="popover">
+  <h2>N-jaqo´n ex n-el tpa´n jun popover</h2>
+  <p>Jaqet t-xaq u´j, exttzen tz´okx t-xo´na Escape moqa tz´okx t-xo´na ti´jxi. Jun popover n-ku tz´el tpa´n qa mya at jun t-xilen t-xilen t-xilen.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML t-xe´chil</h3><pre dir="ltr"><code>&lt;button popovertarget=&quot;note&quot;&gt;☾ ?&lt;/button&gt;
+&lt;div popover id=&quot;note&quot;&gt;☾　21:00 UTC&lt;/div&gt;</code></pre><div class="topic-editor" hidden data-edit="B´inchama HTML" data-run="yek´unte t-xilen" data-retry="tz´ok tilil juntl maj"><textarea aria-label="B´inchama HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>B´inchama HTML</button><button type="button" data-reset-topic>Tzaj tqona juntl maj</button></div></div>
+    <div class="topic-result"><h3>T-xilen t-xnaq´tzb´il</h3><iframe title="N-jaqo´n ex n-el tpa´n jun popover · T-xilen t-xnaq´tzb´il" src="/w3school/assets/demos/html/browser-apis/popover.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="storage">
+  <h2>K´ub´il te tnam ex te sesión</h2>
+  <p>Kykab´il n-chi ky-k´u´n ky-b´i´n ky-tx´otx´il. Aju´ t-xmilal t-xmilal n-chi b´ant t-xilen t-xmilal; aju tkub´il sesión te sesión te tab lu. Aye recuadros n-chi yek´un jun t-xilen t-xilen extzen t-xilen t-xilen.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>JavaScript</h3><pre dir="ltr"><code>localStorage.setItem(&quot;sky&quot;,&quot;Moon&quot;);
+localStorage.getItem(&quot;sky&quot;); // &quot;Moon&quot;
+sessionStorage.setItem(&quot;step&quot;,&quot;2&quot;);</code></pre></div>
+    <div class="topic-result"><h3>tilb´ilal</h3><iframe title="K´ub´il te tnam ex te sesión · tilb´ilal" src="/w3school/assets/demos/html/browser-apis/storage.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="worker">
+  <h2>N-chi el t-xo´n aq´untl ti´j t-xaq tnejel</h2>
+  <p>Q’onxa jun tajlal te jun aq’unal ex q’onxa tajlal ik tza’n jun tqanil. A aq´unal mya b´a´n tu´n t-xi t-ch´expu´n aju´ u´j.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>JavaScript</h3><pre dir="ltr"><code>// main.js
+const w = new Worker(&quot;double.js&quot;);
+w.onmessage = e =&gt; display(e.data);
+w.postMessage(21);
+// double.js
+onmessage = e =&gt; postMessage(e.data * 2);</code></pre></div>
+    <div class="topic-result"><h3>tilb´ilal</h3><iframe title="N-chi el t-xo´n aq´untl ti´j t-xaq tnejel · tilb´ilal" src="/w3school/assets/demos/html/browser-apis/worker.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="events">
+  <h2>Aqeju b´ajsb´il n-xi sama´n tu´n servidor</h2>
+  <p>Jun tmojb´ab´il t-xilen n-chi tzaj ti´n nimku t-xilen t-xilen t-xilen t-xilen t-xilen t-xilen. tz´ib´inxa ti´j flecha tun t-xi´ya toj jun tilb´ilal te tnam te t-xe´chil.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>JavaScript</h3><pre dir="ltr"><code>const stream = new EventSource(&quot;/sky-stream&quot;);
+stream.onmessage = e =&gt; display(e.data);
+// server: text/event-stream
+// data: 21:01 followed by a blank line</code></pre></div>
+    <div class="topic-result"><h3>tilb´ilal</h3><iframe title="Aqeju b´ajsb´il n-xi sama´n tu´n servidor · tilb´ilal" src="/w3school/assets/demos/html/browser-apis/events.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<nav class="paging"><a href="/w3school/mam/html/inclusive/"><small>Xnaq´tzb´il ma b´aj</small>Accesibilidad por interacción</a><a href="/w3school/mam/html/publishing/"><small>Juntl xnaq´tzb´il</small>B´inchb´en ex t-xnaq´tzb´il</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

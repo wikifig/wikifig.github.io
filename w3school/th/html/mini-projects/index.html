@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="th" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>แปดโครงการภาพ · HTML ในภาพ · WikiFig</title>
+<meta name="description" content="ระบุส่วนหัวของการ์ดและทำเครื่องหมายเวลาในการสังเกต เปรียบเทียบชื่อเรื่องและรายละเอียดสนับสนุน">
+<link rel="canonical" href="https://wikifig.github.io/w3school/th/html/mini-projects/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/atlas.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/th/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/th/html/">HTML</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/th/html/mini-projects/">แปดโครงการภาพ</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="โครงร่างหลักสูตร"><i class="sidebar-icon" aria-hidden="true"></i><span>โครงร่างหลักสูตร</span></summary><nav aria-label="โครงร่างหลักสูตร"><a class="lesson-link" href="/w3school/th/html/"><span>ภาพรวมหลักสูตร</span></a><section><h3>โครงสร้างและข้อความ</h3><a class="lesson-link" href="/w3school/th/html/first-page/"><span class="ordinal">01</span><span>เพจเริ่มต้นที่ไหน?</span></a><a class="lesson-link" href="/w3school/th/html/dom-tree/"><span class="ordinal">02</span><span>แท็กจะกลายเป็นต้นไม้ได้อย่างไร</span></a><a class="lesson-link" href="/w3school/th/html/text/"><span class="ordinal">03</span><span>ให้คำมีลำดับชั้น</span></a><a class="lesson-link" href="/w3school/th/html/lists/"><span class="ordinal">04</span><span>คำสั่งซื้อมีความสำคัญเมื่อใด?</span></a></section><section><h3>ลิงค์และข้อมูล</h3><a class="lesson-link" href="/w3school/th/html/links/"><span class="ordinal">05</span><span>ลิงค์ค้นหาเป้าหมายได้อย่างไร?</span></a><a class="lesson-link" href="/w3school/th/html/images/"><span class="ordinal">06</span><span>จะเกิดอะไรขึ้นหากภาพหายไป?</span></a><a class="lesson-link" href="/w3school/th/html/tables/"><span class="ordinal">07</span><span>อ่านตารางทีละแถวและคอลัมน์</span></a><a class="lesson-link" href="/w3school/th/html/styles/"><span class="ordinal">08</span><span>องค์ประกอบใดมีสไตล์เหมือนกัน?</span></a></section><section><h3>เค้าโครงและการโต้ตอบ</h3><a class="lesson-link" href="/w3school/th/html/landmarks/"><span class="ordinal">09</span><span>มอบแผนที่ให้กับเพจ</span></a><a class="lesson-link" href="/w3school/th/html/forms/"><span class="ordinal">10</span><span>เชื่อมต่อป้ายกำกับกับฟิลด์</span></a><a class="lesson-link" href="/w3school/th/html/details/"><span class="ordinal">11</span><span>เผยข้อสังเกตที่ซ่อนอยู่</span></a><a class="lesson-link" href="/w3school/th/html/field-guide/"><span class="ordinal">12</span><span>สร้างคู่มือภาคสนามของคุณเอง</span></a></section><section><h3>บทที่มีภาพประกอบ</h3><a class="lesson-link" href="/w3school/th/html/markup/"><span class="ordinal">13</span><span>ไฟล์ องค์ประกอบ และคุณลักษณะ</span></a><a class="lesson-link" href="/w3school/th/html/reading/"><span class="ordinal">14</span><span>ข้อความ คำพูด และตัวอักษร</span></a><a class="lesson-link" href="/w3school/th/html/type-and-color/"><span class="ordinal">15</span><span>ประเภทการอ่านและการผสมสี</span></a><a class="lesson-link" href="/w3school/th/html/paint/"><span class="ordinal">16</span><span>สีและ CSS</span></a><a class="lesson-link" href="/w3school/th/html/paths/"><span class="ordinal">17</span><span>ลิงก์ เส้นทาง และหน้าที่ฝังไว้</span></a><a class="lesson-link" href="/w3school/th/html/image-tools/"><span class="ordinal">18</span><span>รูปภาพและแหล่งที่มาที่ตอบสนอง</span></a><a class="lesson-link" href="/w3school/th/html/table-lab/"><span class="ordinal">19</span><span>กายวิภาคของตาราง</span></a><a class="lesson-link" href="/w3school/th/html/page-layout/"><span class="ordinal">20</span><span>เค้าโครงและการออกแบบที่ตอบสนอง</span></a><a class="lesson-link" href="/w3school/th/html/form-controls/"><span class="ordinal">21</span><span>การเลือกตัวควบคุมแบบฟอร์ม</span></a><a class="lesson-link" href="/w3school/th/html/input-reference/"><span class="ordinal">22</span><span>ประเภทอินพุตและรายละเอียดการส่ง</span></a><a class="lesson-link" href="/w3school/th/html/dialogs/"><span class="ordinal">23</span><span>ปุ่ม กล่องโต้ตอบ และโฟกัส</span></a><a class="lesson-link" href="/w3school/th/html/vector-media/"><span class="ordinal">24</span><span>กราฟิก วิดีโอ และเสียง</span></a><a class="lesson-link" href="/w3school/th/html/inclusive/"><span class="ordinal">25</span><span>การเข้าถึงโดยการโต้ตอบ</span></a><a class="lesson-link" href="/w3school/th/html/browser-apis/"><span class="ordinal">26</span><span>เบราว์เซอร์ API ในรูปภาพ</span></a><a class="lesson-link" href="/w3school/th/html/publishing/"><span class="ordinal">27</span><span>ประสิทธิภาพและการค้นพบ</span></a></section><section><h3>โครงการและการอ้างอิง</h3><a class="lesson-link" href="/w3school/th/html/mini-projects/" aria-current="page"><span class="ordinal">28</span><span>แปดโครงการภาพ</span></a><div class="topic-links" role="group" aria-label="หัวข้อในบทนี้"><a class="" href="#profile">บัตรผู้สังเกตการณ์</a><a class="" href="#badge">สถานะรหัสสี</a><a class="" href="#log">บันทึกการสังเกตที่มีขนาดกะทัดรัด</a><a class="" href="#contents">สมุดบันทึกที่เชื่อมโยง</a><a class="" href="#cards">แกลเลอรีที่ยืดหยุ่น</a><a class="" href="#article">บทความที่เข้าถึงได้</a><a class="" href="#booking">แบบฟอร์มการจอง</a><a class="" href="#player">โปสการ์ดเสียง</a></div><a class="lesson-link" href="/w3school/th/html/field-reference/"><span class="ordinal">29</span><span>การอ้างอิง HTML แบบวิชวล</span></a><a class="lesson-link" href="/w3school/th/html/reference-map/"><span class="ordinal">30</span><span>จากคำถามสู่การอ้างอิง</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>แปดโครงการภาพ</h1></header><section class="topic-card" id="profile">
+  <h2>บัตรผู้สังเกตการณ์</h2>
+  <p>ระบุส่วนหัวของการ์ดและทำเครื่องหมายเวลาในการสังเกต เปรียบเทียบชื่อเรื่องและรายละเอียดสนับสนุน</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>แหล่งที่มา HTML</h3><pre dir="ltr"><code>&lt;article&gt;&lt;h2&gt;Lin&lt;/h2&gt;&lt;p&gt;☾ &lt;time datetime=&quot;21:00&quot;&gt;21:00 UTC&lt;/time&gt;&lt;/p&gt;&lt;/article&gt;</code></pre><div class="topic-editor" hidden data-edit="แก้ไข HTML" data-run="แสดงผล" data-retry="ลองอีกครั้ง"><textarea aria-label="แก้ไข HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>แก้ไข HTML</button><button type="button" data-reset-topic>รีเซ็ต</button></div></div>
+    <div class="topic-result"><h3>การแสดงตัวอย่างเบราว์เซอร์</h3><iframe title="บัตรผู้สังเกตการณ์ · การแสดงตัวอย่างเบราว์เซอร์" src="/w3school/assets/demos/html/mini-projects/profile.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="badge">
+  <h2>สถานะรหัสสี</h2>
+  <p>ใช้ทั้งสัญลักษณ์และคำเพื่อให้ความหมายยังคงอยู่แม้จะไม่มีสีก็ตาม</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>แหล่งที่มา HTML</h3><pre dir="ltr"><code>&lt;b style=&quot;color:#156049;background:#deeedf;padding:6px&quot;&gt;✓ Ready&lt;/b&gt;
+&lt;b style=&quot;color:#744716;background:#fff0cc;padding:6px&quot;&gt;… Wait&lt;/b&gt;</code></pre><div class="topic-editor" hidden data-edit="แก้ไข HTML" data-run="แสดงผล" data-retry="ลองอีกครั้ง"><textarea aria-label="แก้ไข HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>แก้ไข HTML</button><button type="button" data-reset-topic>รีเซ็ต</button></div></div>
+    <div class="topic-result"><h3>การแสดงตัวอย่างเบราว์เซอร์</h3><iframe title="สถานะรหัสสี · การแสดงตัวอย่างเบราว์เซอร์" src="/w3school/assets/demos/html/mini-projects/badge.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="log">
+  <h2>บันทึกการสังเกตที่มีขนาดกะทัดรัด</h2>
+  <p>ใช้ส่วนหัวของคอลัมน์เพื่อค้นหาเวลาและเป้าหมายสำหรับแต่ละรายการ</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>แหล่งที่มา HTML</h3><pre dir="ltr"><code>&lt;table&gt;&lt;caption&gt;UTC&lt;/caption&gt;&lt;tr&gt;&lt;th&gt;Time&lt;/th&gt;&lt;th&gt;Target&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;20:10&lt;/td&gt;&lt;td&gt;Io&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;21:00&lt;/td&gt;&lt;td&gt;Moon&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</code></pre><div class="topic-editor" hidden data-edit="แก้ไข HTML" data-run="แสดงผล" data-retry="ลองอีกครั้ง"><textarea aria-label="แก้ไข HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>แก้ไข HTML</button><button type="button" data-reset-topic>รีเซ็ต</button></div></div>
+    <div class="topic-result"><h3>การแสดงตัวอย่างเบราว์เซอร์</h3><iframe title="บันทึกการสังเกตที่มีขนาดกะทัดรัด · การแสดงตัวอย่างเบราว์เซอร์" src="/w3school/assets/demos/html/mini-projects/log.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="contents">
+  <h2>สมุดบันทึกที่เชื่อมโยง</h2>
+  <p>ข้ามจากเนื้อหาไปยังรหัสส่วนที่ตรงกัน จุดหมายปลายทางถูกเน้นไว้</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>แหล่งที่มา HTML</h3><pre dir="ltr"><code>&lt;nav&gt;&lt;a href=&quot;#io&quot;&gt;Io&lt;/a&gt; · &lt;a href=&quot;#eu&quot;&gt;Europa&lt;/a&gt;&lt;/nav&gt;
+&lt;p id=&quot;io&quot;&gt;Io · 1.77 d&lt;/p&gt;&lt;p id=&quot;eu&quot;&gt;Europa · 3.55 d&lt;/p&gt;</code></pre><div class="topic-editor" hidden data-edit="แก้ไข HTML" data-run="แสดงผล" data-retry="ลองอีกครั้ง"><textarea aria-label="แก้ไข HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>แก้ไข HTML</button><button type="button" data-reset-topic>รีเซ็ต</button></div></div>
+    <div class="topic-result"><h3>การแสดงตัวอย่างเบราว์เซอร์</h3><iframe title="สมุดบันทึกที่เชื่อมโยง · การแสดงตัวอย่างเบราว์เซอร์" src="/w3school/assets/demos/html/mini-projects/contents.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="cards">
+  <h2>แกลเลอรีที่ยืดหยุ่น</h2>
+  <p>การตัดคำแบบยืดหยุ่นช่วยให้แกลเลอรีสามารถย้ายการ์ดพิเศษไปยังแถวใหม่ได้ ปรับขนาดกล่องด้วยแถบเลื่อน</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>แหล่งที่มา HTML</h3><pre dir="ltr"><code>&lt;input type=&quot;range&quot; aria-label=&quot;Width&quot; min=&quot;80&quot; max=&quot;250&quot; value=&quot;170&quot; oninput=&quot;cards.style.width=this.value+&#x27;px&#x27;&quot;&gt;
+&lt;div id=&quot;cards&quot; style=&quot;display:flex;flex-wrap:wrap;width:170px;gap:4px&quot;&gt;&lt;b&gt;☾ Moon&lt;/b&gt;&lt;b&gt;✦ Vega&lt;/b&gt;&lt;b&gt;◎ Mars&lt;/b&gt;&lt;/div&gt;</code></pre><div class="topic-editor" hidden data-edit="แก้ไข HTML" data-run="แสดงผล" data-retry="ลองอีกครั้ง"><textarea aria-label="แก้ไข HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>แก้ไข HTML</button><button type="button" data-reset-topic>รีเซ็ต</button></div></div>
+    <div class="topic-result"><h3>การแสดงตัวอย่างเบราว์เซอร์</h3><iframe title="แกลเลอรีที่ยืดหยุ่น · การแสดงตัวอย่างเบราว์เซอร์" src="/w3school/assets/demos/html/mini-projects/cards.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="article">
+  <h2>บทความที่เข้าถึงได้</h2>
+  <p>ปฏิบัติตามลำดับจุดสังเกต ส่วนหัวของหน้าที่อธิบายจะตั้งชื่อบทความก่อนที่จะสังเกต</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>แหล่งที่มา HTML</h3><pre dir="ltr"><code>&lt;header&gt;Atlas&lt;/header&gt;&lt;main&gt;&lt;article&gt;&lt;h2&gt;Moonrise&lt;/h2&gt;&lt;p&gt;21:00 · East&lt;/p&gt;&lt;/article&gt;&lt;/main&gt;&lt;footer&gt;Lin&lt;/footer&gt;</code></pre><div class="topic-editor" hidden data-edit="แก้ไข HTML" data-run="แสดงผล" data-retry="ลองอีกครั้ง"><textarea aria-label="แก้ไข HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>แก้ไข HTML</button><button type="button" data-reset-topic>รีเซ็ต</button></div></div>
+    <div class="topic-result"><h3>การแสดงตัวอย่างเบราว์เซอร์</h3><iframe title="บทความที่เข้าถึงได้ · การแสดงตัวอย่างเบราว์เซอร์" src="/w3school/assets/demos/html/mini-projects/article.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="booking">
+  <h2>แบบฟอร์มการจอง</h2>
+  <p>เลือกวันที่สังเกตและเป้าหมาย วันที่ที่กำหนดจะป้องกันไม่ให้ส่งที่ว่างเปล่า</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>แหล่งที่มา HTML</h3><pre dir="ltr"><code>&lt;form&gt;&lt;label&gt;UTC &lt;input type=&quot;date&quot; required&gt;&lt;/label&gt;&lt;br&gt;&lt;label&gt;☾ &lt;select name=&quot;target&quot;&gt;&lt;option&gt;Moon&lt;/option&gt;&lt;option&gt;Io&lt;/option&gt;&lt;/select&gt;&lt;/label&gt; &lt;button&gt;✓&lt;/button&gt;&lt;/form&gt;</code></pre><div class="topic-editor" hidden data-edit="แก้ไข HTML" data-run="แสดงผล" data-retry="ลองอีกครั้ง"><textarea aria-label="แก้ไข HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>แก้ไข HTML</button><button type="button" data-reset-topic>รีเซ็ต</button></div></div>
+    <div class="topic-result"><h3>การแสดงตัวอย่างเบราว์เซอร์</h3><iframe title="แบบฟอร์มการจอง · การแสดงตัวอย่างเบราว์เซอร์" src="/w3school/assets/demos/html/mini-projects/booking.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="player">
+  <h2>โปสการ์ดเสียง</h2>
+  <p>จับคู่ภาพที่มีคำบรรยายกับเสียงสั้นๆ ผู้ดูจะเลือกว่าจะเริ่มเล่นเมื่อใด</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>แหล่งที่มา HTML</h3><pre dir="ltr"><code>&lt;figure&gt;&lt;img src=&quot;/pages/home/blue-marble.webp&quot; alt=&quot;Earth&quot; width=&quot;110&quot;&gt;&lt;figcaption&gt;Earth · 01&lt;/figcaption&gt;&lt;/figure&gt;
+&lt;audio controls src=&quot;/w3school/assets/media/orbit.wav&quot;&gt;&lt;/audio&gt;</code></pre><div class="topic-editor" hidden data-edit="แก้ไข HTML" data-run="แสดงผล" data-retry="ลองอีกครั้ง"><textarea aria-label="แก้ไข HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>แก้ไข HTML</button><button type="button" data-reset-topic>รีเซ็ต</button></div></div>
+    <div class="topic-result"><h3>การแสดงตัวอย่างเบราว์เซอร์</h3><iframe title="โปสการ์ดเสียง · การแสดงตัวอย่างเบราว์เซอร์" src="/w3school/assets/demos/html/mini-projects/player.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<nav class="paging"><a href="/w3school/th/html/publishing/"><small>บทเรียนก่อนหน้า</small>ประสิทธิภาพและการค้นพบ</a><a href="/w3school/th/html/field-reference/"><small>บทเรียนถัดไป</small>การอ้างอิง HTML แบบวิชวล</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

@@ -1,0 +1,31 @@
+{
+  "id": "paint",
+  "topics": [
+    {
+      "id": "inline",
+      "code": "<b>Moon</b> · <b style=\"color:teal\">Moon</b>"
+    },
+    {
+      "id": "color",
+      "code": "<b style=\"background:rgb(0,128,128)\">RGB</b>\n<b style=\"background:#008080\">HEX</b>\n<b style=\"background:hsl(180 100% 25%)\">HSL</b>",
+      "demo": "<div class=\"swatches\"><b style=\"background:rgb(0,128,128)\">0,128,128</b><b style=\"background:#008080\">#008080</b><b style=\"background:hsl(180 100% 25%)\">180°</b></div>"
+    },
+    {
+      "id": "alpha",
+      "code": "<div style=\"background:rgb(0 128 128 / .2)\">20%</div>\n<div style=\"background:rgb(0 128 128 / .5)\">50%</div>\n<div style=\"background:rgb(0 128 128 / 1)\">100%</div>"
+    },
+    {
+      "id": "sheets",
+      "code": "<link rel=\"stylesheet\" href=\"atlas.css\">\n<style>p { color: teal }</style>",
+      "demo": "<div class=\"fork\"><b>atlas.css</b><div><b>a.html</b><b>b.html</b></div></div>"
+    },
+    {
+      "id": "classes",
+      "code": "<style>.star{color:teal} #pole{border:2px solid}</style>\n<b class=\"star\">A</b> <b class=\"star\" id=\"pole\">B</b>"
+    },
+    {
+      "id": "link-state",
+      "code": "<style>a{color:teal} a:hover,a:focus{color:tomato}</style>\n<a href=\"#moon\">Moon ↓</a><p id=\"moon\">☾</p>"
+    }
+  ]
+}

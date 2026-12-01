@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="su" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>Jenis input sareng detil kiriman · HTML dina gambar · WikiFig</title>
+<meta name="description" content="Ketik dina widang sandi pikeun ningali masking. Widang email sareng URL pariksa formatna nalika formulirna dikintunkeun.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/su/html/input-reference/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/atlas.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/su/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/su/html/">HTML</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/su/html/input-reference/">Jenis input sareng detil kiriman</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="outline kursus"><i class="sidebar-icon" aria-hidden="true"></i><span>outline kursus</span></summary><nav aria-label="outline kursus"><a class="lesson-link" href="/w3school/su/html/"><span>Tinjauan kursus</span></a><section><h3>Struktur jeung téks</h3><a class="lesson-link" href="/w3school/su/html/first-page/"><span class="ordinal">01</span><span>Dimana kaca dimimitian?</span></a><a class="lesson-link" href="/w3school/su/html/dom-tree/"><span class="ordinal">02</span><span>Kumaha tag janten tangkal?</span></a><a class="lesson-link" href="/w3school/su/html/text/"><span class="ordinal">03</span><span>Masihan kecap hiji hirarki</span></a><a class="lesson-link" href="/w3school/su/html/lists/"><span class="ordinal">04</span><span>Nalika pesenan penting?</span></a></section><section><h3>Tumbu jeung data</h3><a class="lesson-link" href="/w3school/su/html/links/"><span class="ordinal">05</span><span>Kumaha link manggihan target na?</span></a><a class="lesson-link" href="/w3school/su/html/images/"><span class="ordinal">06</span><span>Naon kajadian lamun hiji gambar leungit?</span></a><a class="lesson-link" href="/w3school/su/html/tables/"><span class="ordinal">07</span><span>Baca tabel ku baris jeung kolom</span></a><a class="lesson-link" href="/w3school/su/html/styles/"><span class="ordinal">08</span><span>Unsur mana anu ngabagi gaya?</span></a></section><section><h3>Tata perenah sareng interaksi</h3><a class="lesson-link" href="/w3school/su/html/landmarks/"><span class="ordinal">09</span><span>Masihan kaca peta</span></a><a class="lesson-link" href="/w3school/su/html/forms/"><span class="ordinal">10</span><span>Sambungkeun labél ka sawah</span></a><a class="lesson-link" href="/w3school/su/html/details/"><span class="ordinal">11</span><span>Nembongkeun panineungan disumputkeun</span></a><a class="lesson-link" href="/w3school/su/html/field-guide/"><span class="ordinal">12</span><span>Ngawangun pituduh lapangan anjeun sorangan</span></a></section><section><h3>Bab gambar</h3><a class="lesson-link" href="/w3school/su/html/markup/"><span class="ordinal">13</span><span>File, elemen sareng atribut</span></a><a class="lesson-link" href="/w3school/su/html/reading/"><span class="ordinal">14</span><span>Téks, cutatan jeung karakter</span></a><a class="lesson-link" href="/w3school/su/html/type-and-color/"><span class="ordinal">15</span><span>Jenis bacaan sareng campuran warna</span></a><a class="lesson-link" href="/w3school/su/html/paint/"><span class="ordinal">16</span><span>Warna jeung CSS</span></a><a class="lesson-link" href="/w3school/su/html/paths/"><span class="ordinal">17</span><span>Tumbu, jalur jeung kaca embedded</span></a><a class="lesson-link" href="/w3school/su/html/image-tools/"><span class="ordinal">18</span><span>Gambar jeung sumber responsif</span></a><a class="lesson-link" href="/w3school/su/html/table-lab/"><span class="ordinal">19</span><span>Anatomi méja</span></a><a class="lesson-link" href="/w3school/su/html/page-layout/"><span class="ordinal">20</span><span>Perenah sareng desain responsif</span></a><a class="lesson-link" href="/w3school/su/html/form-controls/"><span class="ordinal">21</span><span>Milih hiji kontrol formulir</span></a><a class="lesson-link" href="/w3school/su/html/input-reference/" aria-current="page"><span class="ordinal">22</span><span>Jenis input sareng detil kiriman</span></a><div class="topic-links" role="group" aria-label="Jejer dina ieu bab"><a class="" href="#text-types">Téks, email, URL sareng kecap akses</a><a class="" href="#input-limits">Panjang, pola sareng léngkah</a><a class="" href="#extras">File, disumputkeun sareng sababaraha nilai</a><a class="" href="#form-owner">Associating hiji kontrol éksternal</a><a class="" href="#native-inputs">Waktos, bulan, milarian sareng telepon</a></div><a class="lesson-link" href="/w3school/su/html/dialogs/"><span class="ordinal">23</span><span>Tombol, dialog sareng fokus</span></a><a class="lesson-link" href="/w3school/su/html/vector-media/"><span class="ordinal">24</span><span>Grafik, video sareng sora</span></a><a class="lesson-link" href="/w3school/su/html/inclusive/"><span class="ordinal">25</span><span>Diaksés ku interaksi</span></a><a class="lesson-link" href="/w3school/su/html/browser-apis/"><span class="ordinal">26</span><span>API browser dina gambar</span></a><a class="lesson-link" href="/w3school/su/html/publishing/"><span class="ordinal">27</span><span>Performance sarta kapanggihna</span></a></section><section><h3>Proyék sareng rujukan</h3><a class="lesson-link" href="/w3school/su/html/mini-projects/"><span class="ordinal">28</span><span>Dalapan proyék visual</span></a><a class="lesson-link" href="/w3school/su/html/field-reference/"><span class="ordinal">29</span><span>Rujukan HTML Visual</span></a><a class="lesson-link" href="/w3school/su/html/reference-map/"><span class="ordinal">30</span><span>Tina patarosan ka rujukan</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>Jenis input sareng detil kiriman</h1></header><section class="topic-card" id="text-types">
+  <h2>Téks, email, URL sareng kecap akses</h2>
+  <p>Ketik dina widang sandi pikeun ningali masking. Widang email sareng URL pariksa formatna nalika formulirna dikintunkeun.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>sumber HTML</h3><pre dir="ltr"><code>&lt;form&gt;&lt;input aria-label=&quot;Email&quot; type=&quot;email&quot; placeholder=&quot;a@example.org&quot;&gt;&lt;input aria-label=&quot;URL&quot; type=&quot;url&quot; placeholder=&quot;https://&quot;&gt;&lt;input aria-label=&quot;Password&quot; type=&quot;password&quot; autocomplete=&quot;new-password&quot; placeholder=&quot;••••&quot;&gt; &lt;button&gt;✓&lt;/button&gt;&lt;/form&gt;</code></pre><div class="topic-editor" hidden data-edit="Edit HTML" data-run="Témbongkeun hasilna" data-retry="Coba deui"><textarea aria-label="Edit HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Edit HTML</button><button type="button" data-reset-topic>Reset</button></div></div>
+    <div class="topic-result"><h3>sawangan browser</h3><iframe title="Téks, email, URL sareng kecap akses · sawangan browser" src="/w3school/assets/demos/html/input-reference/text-types.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="input-limits">
+  <h2>Panjang, pola sareng léngkah</h2>
+  <p>Asupkeun kode dua-hurup. Widang téks ngawatesan panjangna sareng mariksa hurup ageung; widang angka maju dina hambalan dua.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>sumber HTML</h3><pre dir="ltr"><code>&lt;form&gt;&lt;input aria-label=&quot;Code&quot; placeholder=&quot;AB&quot; required maxlength=&quot;2&quot; pattern=&quot;[A-Z]{2}&quot;&gt;
+&lt;input aria-label=&quot;Count&quot; type=&quot;number&quot; step=&quot;2&quot; value=&quot;0&quot;&gt; &lt;button&gt;✓&lt;/button&gt;&lt;/form&gt;</code></pre><div class="topic-editor" hidden data-edit="Edit HTML" data-run="Témbongkeun hasilna" data-retry="Coba deui"><textarea aria-label="Edit HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Edit HTML</button><button type="button" data-reset-topic>Reset</button></div></div>
+    <div class="topic-result"><h3>sawangan browser</h3><iframe title="Panjang, pola sareng léngkah · sawangan browser" src="/w3school/assets/demos/html/input-reference/input-limits.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="extras">
+  <h2>File, disumputkeun sareng sababaraha nilai</h2>
+  <p>Pamilih file tiasa nampi sababaraha file. Hiji widang disumputkeun ngumbara kalawan formulir sanajan teu boga kontrol katempo.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>sumber HTML</h3><pre dir="ltr"><code>&lt;input aria-label=&quot;Images&quot; type=&quot;file&quot; accept=&quot;image/*&quot; multiple&gt;
+&lt;input type=&quot;hidden&quot; name=&quot;album&quot; value=&quot;sky&quot;&gt;</code></pre></div>
+    <div class="topic-result"><h3>Diagram</h3><iframe title="File, disumputkeun sareng sababaraha nilai · Diagram" src="/w3school/assets/demos/html/input-reference/extras.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="form-owner">
+  <h2>Associating hiji kontrol éksternal</h2>
+  <p>A kontrol bisa diuk di luar formulir sarta masih milik eta. Atribut formulir na nunjuk dina ID formulir.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>sumber HTML</h3><pre dir="ltr"><code>&lt;form id=&quot;log&quot;&gt;&lt;/form&gt;
+&lt;input form=&quot;log&quot; name=&quot;sky&quot; value=&quot;Moon&quot; aria-label=&quot;Sky&quot;&gt;
+&lt;button form=&quot;log&quot;&gt;✓&lt;/button&gt;</code></pre><div class="topic-editor" hidden data-edit="Edit HTML" data-run="Témbongkeun hasilna" data-retry="Coba deui"><textarea aria-label="Edit HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Edit HTML</button><button type="button" data-reset-topic>Reset</button></div></div>
+    <div class="topic-result"><h3>sawangan browser</h3><iframe title="Associating hiji kontrol éksternal · sawangan browser" src="/w3school/assets/demos/html/input-reference/form-owner.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="native-inputs">
+  <h2>Waktos, bulan, milarian sareng telepon</h2>
+  <p>Coba kadali. Jenis input méré browser nu hiji hint pikeun picker atawa keyboard; widget pasti beda-beda ku alat.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>sumber HTML</h3><pre dir="ltr"><code>&lt;input aria-label=&quot;Time&quot; type=&quot;time&quot;&gt;&lt;input aria-label=&quot;Month&quot; type=&quot;month&quot;&gt;
+&lt;input aria-label=&quot;Search&quot; type=&quot;search&quot; placeholder=&quot;⌕&quot;&gt;&lt;input aria-label=&quot;Telephone&quot; type=&quot;tel&quot; placeholder=&quot;+65&quot;&gt;</code></pre><div class="topic-editor" hidden data-edit="Edit HTML" data-run="Témbongkeun hasilna" data-retry="Coba deui"><textarea aria-label="Edit HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Edit HTML</button><button type="button" data-reset-topic>Reset</button></div></div>
+    <div class="topic-result"><h3>sawangan browser</h3><iframe title="Waktos, bulan, milarian sareng telepon · sawangan browser" src="/w3school/assets/demos/html/input-reference/native-inputs.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<nav class="paging"><a href="/w3school/su/html/form-controls/"><small>Pangajaran saméméhna</small>Milih hiji kontrol formulir</a><a href="/w3school/su/html/dialogs/"><small>palajaran salajengna</small>Tombol, dialog sareng fokus</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

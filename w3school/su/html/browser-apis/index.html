@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="su" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>API browser dina gambar · HTML dina gambar · WikiFig</title>
+<meta name="description" content="Pencét tombol. Handler ngarobah hiji titik kaluaran; sesa kaca tetep dina tempatna.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/su/html/browser-apis/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/atlas.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/su/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/su/html/">HTML</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/su/html/browser-apis/">API browser dina gambar</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="outline kursus"><i class="sidebar-icon" aria-hidden="true"></i><span>outline kursus</span></summary><nav aria-label="outline kursus"><a class="lesson-link" href="/w3school/su/html/"><span>Tinjauan kursus</span></a><section><h3>Struktur jeung téks</h3><a class="lesson-link" href="/w3school/su/html/first-page/"><span class="ordinal">01</span><span>Dimana kaca dimimitian?</span></a><a class="lesson-link" href="/w3school/su/html/dom-tree/"><span class="ordinal">02</span><span>Kumaha tag janten tangkal?</span></a><a class="lesson-link" href="/w3school/su/html/text/"><span class="ordinal">03</span><span>Masihan kecap hiji hirarki</span></a><a class="lesson-link" href="/w3school/su/html/lists/"><span class="ordinal">04</span><span>Nalika pesenan penting?</span></a></section><section><h3>Tumbu jeung data</h3><a class="lesson-link" href="/w3school/su/html/links/"><span class="ordinal">05</span><span>Kumaha link manggihan target na?</span></a><a class="lesson-link" href="/w3school/su/html/images/"><span class="ordinal">06</span><span>Naon kajadian lamun hiji gambar leungit?</span></a><a class="lesson-link" href="/w3school/su/html/tables/"><span class="ordinal">07</span><span>Baca tabel ku baris jeung kolom</span></a><a class="lesson-link" href="/w3school/su/html/styles/"><span class="ordinal">08</span><span>Unsur mana anu ngabagi gaya?</span></a></section><section><h3>Tata perenah sareng interaksi</h3><a class="lesson-link" href="/w3school/su/html/landmarks/"><span class="ordinal">09</span><span>Masihan kaca peta</span></a><a class="lesson-link" href="/w3school/su/html/forms/"><span class="ordinal">10</span><span>Sambungkeun labél ka sawah</span></a><a class="lesson-link" href="/w3school/su/html/details/"><span class="ordinal">11</span><span>Nembongkeun panineungan disumputkeun</span></a><a class="lesson-link" href="/w3school/su/html/field-guide/"><span class="ordinal">12</span><span>Ngawangun pituduh lapangan anjeun sorangan</span></a></section><section><h3>Bab gambar</h3><a class="lesson-link" href="/w3school/su/html/markup/"><span class="ordinal">13</span><span>File, elemen sareng atribut</span></a><a class="lesson-link" href="/w3school/su/html/reading/"><span class="ordinal">14</span><span>Téks, cutatan jeung karakter</span></a><a class="lesson-link" href="/w3school/su/html/type-and-color/"><span class="ordinal">15</span><span>Jenis bacaan sareng campuran warna</span></a><a class="lesson-link" href="/w3school/su/html/paint/"><span class="ordinal">16</span><span>Warna jeung CSS</span></a><a class="lesson-link" href="/w3school/su/html/paths/"><span class="ordinal">17</span><span>Tumbu, jalur jeung kaca embedded</span></a><a class="lesson-link" href="/w3school/su/html/image-tools/"><span class="ordinal">18</span><span>Gambar jeung sumber responsif</span></a><a class="lesson-link" href="/w3school/su/html/table-lab/"><span class="ordinal">19</span><span>Anatomi méja</span></a><a class="lesson-link" href="/w3school/su/html/page-layout/"><span class="ordinal">20</span><span>Perenah sareng desain responsif</span></a><a class="lesson-link" href="/w3school/su/html/form-controls/"><span class="ordinal">21</span><span>Milih hiji kontrol formulir</span></a><a class="lesson-link" href="/w3school/su/html/input-reference/"><span class="ordinal">22</span><span>Jenis input sareng detil kiriman</span></a><a class="lesson-link" href="/w3school/su/html/dialogs/"><span class="ordinal">23</span><span>Tombol, dialog sareng fokus</span></a><a class="lesson-link" href="/w3school/su/html/vector-media/"><span class="ordinal">24</span><span>Grafik, video sareng sora</span></a><a class="lesson-link" href="/w3school/su/html/inclusive/"><span class="ordinal">25</span><span>Diaksés ku interaksi</span></a><a class="lesson-link" href="/w3school/su/html/browser-apis/" aria-current="page"><span class="ordinal">26</span><span>API browser dina gambar</span></a><div class="topic-links" role="group" aria-label="Jejer dina ieu bab"><a class="" href="#javascript">Markup, acara, update</a><a class="" href="#geolocation">Geolocation jeung idin</a><a class="" href="#drag">Séred jeung leupaskeun</a><a class="" href="#popover">Muka sarta dismissing popover a</a><a class="" href="#storage">Panyimpenan lokal sareng sési</a><a class="" href="#worker">Pindahkeun pagawéan tina benang utama</a><a class="" href="#events">Kajadian dikirim server</a></div><a class="lesson-link" href="/w3school/su/html/publishing/"><span class="ordinal">27</span><span>Performance sarta kapanggihna</span></a></section><section><h3>Proyék sareng rujukan</h3><a class="lesson-link" href="/w3school/su/html/mini-projects/"><span class="ordinal">28</span><span>Dalapan proyék visual</span></a><a class="lesson-link" href="/w3school/su/html/field-reference/"><span class="ordinal">29</span><span>Rujukan HTML Visual</span></a><a class="lesson-link" href="/w3school/su/html/reference-map/"><span class="ordinal">30</span><span>Tina patarosan ka rujukan</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>API browser dina gambar</h1></header><section class="topic-card" id="javascript">
+  <h2>Markup, acara, update</h2>
+  <p>Pencét tombol. Handler ngarobah hiji titik kaluaran; sesa kaca tetep dina tempatna.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>sumber HTML</h3><pre dir="ltr"><code>&lt;button id=&quot;add&quot;&gt;+1&lt;/button&gt; &lt;output id=&quot;n&quot;&gt;0&lt;/output&gt;
+&lt;script&gt;add.onclick = () =&gt; { n.value = Number(n.value) + 1 };&lt;/script&gt;</code></pre><div class="topic-editor" hidden data-edit="Edit HTML" data-run="Témbongkeun hasilna" data-retry="Coba deui"><textarea aria-label="Edit HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Edit HTML</button><button type="button" data-reset-topic>Reset</button></div></div>
+    <div class="topic-result"><h3>sawangan browser</h3><iframe title="Markup, acara, update · sawangan browser" src="/w3school/assets/demos/html/browser-apis/javascript.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="geolocation">
+  <h2>Geolocation jeung idin</h2>
+  <p>Panyungsi ménta idin sateuacan mulangkeun koordinat. Koordinat sampel ieu ngagambarkeun réspon kasuksésan.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>JavaScript</h3><pre dir="ltr"><code>navigator.geolocation.getCurrentPosition(
+  p =&gt; draw(p.coords.latitude, p.coords.longitude),
+  e =&gt; showError(e.code)
+);</code></pre></div>
+    <div class="topic-result"><h3>Diagram</h3><iframe title="Geolocation jeung idin · Diagram" src="/w3school/assets/demos/html/browser-apis/geolocation.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="drag">
+  <h2>Séred jeung leupaskeun</h2>
+  <p>Séred béntang ka target atanapi pilih ku ngaklik. Target serelek ngabolaykeun dragover supados tiasa nampi serelek.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>sumber HTML</h3><pre dir="ltr"><code>&lt;button draggable=&quot;true&quot; id=&quot;star&quot;&gt;★&lt;/button&gt;
+&lt;button id=&quot;zone&quot;&gt;▢&lt;/button&gt;
+&lt;script&gt;
+star.ondragstart = e =&gt; e.dataTransfer.setData(&quot;text/plain&quot;,&quot;★&quot;);
+zone.ondragover = e =&gt; e.preventDefault();
+zone.ondrop = e =&gt; { e.preventDefault(); zone.textContent=e.dataTransfer.getData(&quot;text/plain&quot;); };
+star.onclick = () =&gt; zone.focus(); zone.onclick = () =&gt; zone.textContent=&quot;★&quot;;
+&lt;/script&gt;</code></pre><div class="topic-editor" hidden data-edit="Edit HTML" data-run="Témbongkeun hasilna" data-retry="Coba deui"><textarea aria-label="Edit HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Edit HTML</button><button type="button" data-reset-topic>Reset</button></div></div>
+    <div class="topic-result"><h3>sawangan browser</h3><iframe title="Séred jeung leupaskeun · sawangan browser" src="/w3school/assets/demos/html/browser-apis/drag.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="popover">
+  <h2>Muka sarta dismissing popover a</h2>
+  <p>Buka catetan, teras pencét Escape atanapi klik di luar. A popover bisa mecat tanpa handler acara custom.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>sumber HTML</h3><pre dir="ltr"><code>&lt;button popovertarget=&quot;note&quot;&gt;☾ ?&lt;/button&gt;
+&lt;div popover id=&quot;note&quot;&gt;☾　21:00 UTC&lt;/div&gt;</code></pre><div class="topic-editor" hidden data-edit="Edit HTML" data-run="Témbongkeun hasilna" data-retry="Coba deui"><textarea aria-label="Edit HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Edit HTML</button><button type="button" data-reset-topic>Reset</button></div></div>
+    <div class="topic-result"><h3>sawangan browser</h3><iframe title="Muka sarta dismissing popover a · sawangan browser" src="/w3school/assets/demos/html/browser-apis/popover.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="storage">
+  <h2>Panyimpenan lokal sareng sési</h2>
+  <p>Duanana nyimpen string ku konci. gudang lokal bisa outlive tab; neundeun sési milik sési tab éta. Kotak nunjukkeun konci anu disimpen sareng nilai anu dipulangkeun.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>JavaScript</h3><pre dir="ltr"><code>localStorage.setItem(&quot;sky&quot;,&quot;Moon&quot;);
+localStorage.getItem(&quot;sky&quot;); // &quot;Moon&quot;
+sessionStorage.setItem(&quot;step&quot;,&quot;2&quot;);</code></pre></div>
+    <div class="topic-result"><h3>Diagram</h3><iframe title="Panyimpenan lokal sareng sési · Diagram" src="/w3school/assets/demos/html/browser-apis/storage.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="worker">
+  <h2>Pindahkeun pagawéan tina benang utama</h2>
+  <p>Kirimkeun nomer ka pagawe sareng nampi hasilna salaku pesen. Pagawe teu tiasa ngamutahirkeun dokumen sacara langsung.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>JavaScript</h3><pre dir="ltr"><code>// main.js
+const w = new Worker(&quot;double.js&quot;);
+w.onmessage = e =&gt; display(e.data);
+w.postMessage(21);
+// double.js
+onmessage = e =&gt; postMessage(e.data * 2);</code></pre></div>
+    <div class="topic-result"><h3>Diagram</h3><iframe title="Pindahkeun pagawéan tina benang utama · Diagram" src="/w3school/assets/demos/html/browser-apis/worker.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="events">
+  <h2>Kajadian dikirim server</h2>
+  <p>Hiji sambungan pengkuh mawa sababaraha acara ti server ka browser. Pencét panah pikeun ngalangkungan ilustrasi lokal aliran.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>JavaScript</h3><pre dir="ltr"><code>const stream = new EventSource(&quot;/sky-stream&quot;);
+stream.onmessage = e =&gt; display(e.data);
+// server: text/event-stream
+// data: 21:01 followed by a blank line</code></pre></div>
+    <div class="topic-result"><h3>Diagram</h3><iframe title="Kajadian dikirim server · Diagram" src="/w3school/assets/demos/html/browser-apis/events.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<nav class="paging"><a href="/w3school/su/html/inclusive/"><small>Pangajaran saméméhna</small>Diaksés ku interaksi</a><a href="/w3school/su/html/publishing/"><small>palajaran salajengna</small>Performance sarta kapanggihna</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

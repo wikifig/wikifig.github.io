@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="af" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>Teks, aanhalings en karakters · HTML in prente · WikiFig</title>
+<meta name="description" content="Vergelyk gewone teks met dieselfde spasies en reëlbreuk binne pre.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/af/html/reading/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/atlas.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/af/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/af/html/">HTML</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/af/html/reading/">Teks, aanhalings en karakters</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="Kursus uiteensetting"><i class="sidebar-icon" aria-hidden="true"></i><span>Kursus uiteensetting</span></summary><nav aria-label="Kursus uiteensetting"><a class="lesson-link" href="/w3school/af/html/"><span>Kursus oorsig</span></a><section><h3>Struktuur en teks</h3><a class="lesson-link" href="/w3school/af/html/first-page/"><span class="ordinal">01</span><span>Waar begin &#x27;n bladsy?</span></a><a class="lesson-link" href="/w3school/af/html/dom-tree/"><span class="ordinal">02</span><span>Hoe word etikette &#x27;n boom?</span></a><a class="lesson-link" href="/w3school/af/html/text/"><span class="ordinal">03</span><span>Gee woorde &#x27;n hiërargie</span></a><a class="lesson-link" href="/w3school/af/html/lists/"><span class="ordinal">04</span><span>Wanneer maak orde saak?</span></a></section><section><h3>Skakels en data</h3><a class="lesson-link" href="/w3school/af/html/links/"><span class="ordinal">05</span><span>Hoe vind &#x27;n skakel sy teiken?</span></a><a class="lesson-link" href="/w3school/af/html/images/"><span class="ordinal">06</span><span>Wat gebeur as &#x27;n prent ontbreek?</span></a><a class="lesson-link" href="/w3school/af/html/tables/"><span class="ordinal">07</span><span>Lees &#x27;n tabel vir ry en kolom</span></a><a class="lesson-link" href="/w3school/af/html/styles/"><span class="ordinal">08</span><span>Watter elemente deel &#x27;n styl?</span></a></section><section><h3>Uitleg en interaksie</h3><a class="lesson-link" href="/w3school/af/html/landmarks/"><span class="ordinal">09</span><span>Gee die bladsy &#x27;n kaart</span></a><a class="lesson-link" href="/w3school/af/html/forms/"><span class="ordinal">10</span><span>Koppel &#x27;n etiket aan &#x27;n veld</span></a><a class="lesson-link" href="/w3school/af/html/details/"><span class="ordinal">11</span><span>Onthul &#x27;n verborge waarneming</span></a><a class="lesson-link" href="/w3school/af/html/field-guide/"><span class="ordinal">12</span><span>Bou jou eie veldgids</span></a></section><section><h3>Geïllustreerde hoofstukke</h3><a class="lesson-link" href="/w3school/af/html/markup/"><span class="ordinal">13</span><span>Lêers, elemente en eienskappe</span></a><a class="lesson-link" href="/w3school/af/html/reading/" aria-current="page"><span class="ordinal">14</span><span>Teks, aanhalings en karakters</span></a><div class="topic-links" role="group" aria-label="Onderwerpe in hierdie hoofstuk"><a class="" href="#paragraphs">Paragrawe, breuke en vooraf geformateerde teks</a><a class="" href="#format">Betekenis en formatering</a><a class="" href="#quotes">Kort en lang aanhalings</a><a class="" href="#computer-code">Invoer, kode en uitvoer</a><a class="" href="#entities">Entiteite en simbole</a><a class="" href="#utf8">Enkodering en emoji</a></div><a class="lesson-link" href="/w3school/af/html/type-and-color/"><span class="ordinal">15</span><span>Leestipe en meng kleure</span></a><a class="lesson-link" href="/w3school/af/html/paint/"><span class="ordinal">16</span><span>Kleur en CSS</span></a><a class="lesson-link" href="/w3school/af/html/paths/"><span class="ordinal">17</span><span>Skakels, paaie en ingebedde bladsye</span></a><a class="lesson-link" href="/w3school/af/html/image-tools/"><span class="ordinal">18</span><span>Beelde en responsiewe bronne</span></a><a class="lesson-link" href="/w3school/af/html/table-lab/"><span class="ordinal">19</span><span>Anatomie van &#x27;n tafel</span></a><a class="lesson-link" href="/w3school/af/html/page-layout/"><span class="ordinal">20</span><span>Uitleg en responsiewe ontwerp</span></a><a class="lesson-link" href="/w3school/af/html/form-controls/"><span class="ordinal">21</span><span>Die keuse van &#x27;n vormkontrole</span></a><a class="lesson-link" href="/w3school/af/html/input-reference/"><span class="ordinal">22</span><span>Invoertipes en indieningbesonderhede</span></a><a class="lesson-link" href="/w3school/af/html/dialogs/"><span class="ordinal">23</span><span>Knoppies, dialoë en fokus</span></a><a class="lesson-link" href="/w3school/af/html/vector-media/"><span class="ordinal">24</span><span>Grafika, video en klank</span></a><a class="lesson-link" href="/w3school/af/html/inclusive/"><span class="ordinal">25</span><span>Toeganklikheid deur interaksie</span></a><a class="lesson-link" href="/w3school/af/html/browser-apis/"><span class="ordinal">26</span><span>Blaaier API&#x27;s in prente</span></a><a class="lesson-link" href="/w3school/af/html/publishing/"><span class="ordinal">27</span><span>Prestasie en ontdekking</span></a></section><section><h3>Projekte en verwysing</h3><a class="lesson-link" href="/w3school/af/html/mini-projects/"><span class="ordinal">28</span><span>Agt visuele projekte</span></a><a class="lesson-link" href="/w3school/af/html/field-reference/"><span class="ordinal">29</span><span>Visuele HTML-verwysing</span></a><a class="lesson-link" href="/w3school/af/html/reference-map/"><span class="ordinal">30</span><span>Van vraag tot verwysing</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>Teks, aanhalings en karakters</h1></header><section class="topic-card" id="paragraphs">
+  <h2>Paragrawe, breuke en vooraf geformateerde teks</h2>
+  <p>Vergelyk gewone teks met dieselfde spasies en reëlbreuk binne pre.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML bron</h3><pre dir="ltr"><code>&lt;p&gt;A    B
+C    D&lt;/p&gt;
+&lt;pre&gt;A    B
+C    D&lt;/pre&gt;</code></pre><div class="topic-editor" hidden data-edit="Wysig HTML" data-run="Wys resultaat" data-retry="Probeer weer"><textarea aria-label="Wysig HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Wysig HTML</button><button type="button" data-reset-topic>Stel terug</button></div></div>
+    <div class="topic-result"><h3>Blaaiervoorskou</h3><iframe title="Paragrawe, breuke en vooraf geformateerde teks · Blaaiervoorskou" src="/w3school/assets/demos/html/reading/paragraphs.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="format">
+  <h2>Betekenis en formatering</h2>
+  <p>Die subskripsie sit onder die basislyn en die eksponent daarbo. Sterk en em dra belangrikheid en klem oor.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML bron</h3><pre dir="ltr"><code>&lt;p&gt;H&lt;sub&gt;2&lt;/sub&gt;O · 2&lt;sup&gt;3&lt;/sup&gt;&lt;/p&gt;
+&lt;strong&gt;Alert&lt;/strong&gt; &lt;em&gt;now&lt;/em&gt; &lt;mark&gt;12:30&lt;/mark&gt;
+&lt;del&gt;3&lt;/del&gt; &lt;ins&gt;4&lt;/ins&gt; &lt;small&gt;km&lt;/small&gt;</code></pre><div class="topic-editor" hidden data-edit="Wysig HTML" data-run="Wys resultaat" data-retry="Probeer weer"><textarea aria-label="Wysig HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Wysig HTML</button><button type="button" data-reset-topic>Stel terug</button></div></div>
+    <div class="topic-result"><h3>Blaaiervoorskou</h3><iframe title="Betekenis en formatering · Blaaiervoorskou" src="/w3school/assets/demos/html/reading/format.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="quotes">
+  <h2>Kort en lang aanhalings</h2>
+  <p>Die kort kwotasie bly op die lyn. Die blokaanhaling begin &#x27;n aparte blok; noem name van &#x27;n werk.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML bron</h3><pre dir="ltr"><code>&lt;p&gt;&lt;q&gt;Look up.&lt;/q&gt; — &lt;cite&gt;Night Atlas&lt;/cite&gt;&lt;/p&gt;
+&lt;blockquote&gt;One lamp, two shadows.&lt;/blockquote&gt;</code></pre><div class="topic-editor" hidden data-edit="Wysig HTML" data-run="Wys resultaat" data-retry="Probeer weer"><textarea aria-label="Wysig HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Wysig HTML</button><button type="button" data-reset-topic>Stel terug</button></div></div>
+    <div class="topic-result"><h3>Blaaiervoorskou</h3><iframe title="Kort en lang aanhalings · Blaaiervoorskou" src="/w3school/assets/demos/html/reading/quotes.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="computer-code">
+  <h2>Invoer, kode en uitvoer</h2>
+  <p>&#x27;n Sleutel, &#x27;n programfragment en &#x27;n resultaat het verskillende rolle, selfs al lyk hul lettertipes eenders.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML bron</h3><pre dir="ltr"><code>&lt;kbd&gt;Enter&lt;/kbd&gt; → &lt;code&gt;2 + 3&lt;/code&gt; → &lt;samp&gt;5&lt;/samp&gt;</code></pre><div class="topic-editor" hidden data-edit="Wysig HTML" data-run="Wys resultaat" data-retry="Probeer weer"><textarea aria-label="Wysig HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Wysig HTML</button><button type="button" data-reset-topic>Stel terug</button></div></div>
+    <div class="topic-result"><h3>Blaaiervoorskou</h3><iframe title="Invoer, kode en uitvoer · Blaaiervoorskou" src="/w3school/assets/demos/html/reading/computer-code.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="entities">
+  <h2>Entiteite en simbole</h2>
+  <p>&#x27;n Ontsnapte minder-as-teken word as teks vertoon. &#x27;n Numeriese verwysing en &#x27;n letterlike ster vertoon dieselfde karakter.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML bron</h3><pre dir="ltr"><code>&lt;p&gt;&amp;lt;h1&amp;gt; · &amp;amp; · &amp;copy;&lt;/p&gt;
+&lt;p&gt;&amp;#9733; = ★&lt;/p&gt;</code></pre><div class="topic-editor" hidden data-edit="Wysig HTML" data-run="Wys resultaat" data-retry="Probeer weer"><textarea aria-label="Wysig HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Wysig HTML</button><button type="button" data-reset-topic>Stel terug</button></div></div>
+    <div class="topic-result"><h3>Blaaiervoorskou</h3><iframe title="Entiteite en simbole · Blaaiervoorskou" src="/w3school/assets/demos/html/reading/entities.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="utf8">
+  <h2>Enkodering en emoji</h2>
+  <p>UTF-8 verteenwoordig &#x27;n karakter met een of meer grepe. Die maan gebruik vier grepe.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML bron</h3><pre dir="ltr"><code>&lt;meta charset=&quot;utf-8&quot;&gt;
+&lt;p&gt;🌙&lt;/p&gt;</code></pre></div>
+    <div class="topic-result"><h3>Diagram</h3><iframe title="Enkodering en emoji · Diagram" src="/w3school/assets/demos/html/reading/utf8.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+<a class="topic-reference" href="https://www.w3schools.com/tags/ref_charactersets.asp">W3Schools · Enkodering en emoji</a></section>
+<nav class="paging"><a href="/w3school/af/html/markup/"><small>Vorige les</small>Lêers, elemente en eienskappe</a><a href="/w3school/af/html/type-and-color/"><small>Volgende les</small>Leestipe en meng kleure</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

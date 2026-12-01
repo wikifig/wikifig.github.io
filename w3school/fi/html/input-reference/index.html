@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="fi" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>Syöttötyypit ja lähetyksen tiedot · HTML kuvissa · WikiFig</title>
+<meta name="description" content="Näet maskin kirjoittamalla salasanakenttään. Sähköposti- ja URL-kentät tarkistavat muotonsa, kun lomake lähetetään.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/fi/html/input-reference/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/atlas.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/fi/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/fi/html/">HTML</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/fi/html/input-reference/">Syöttötyypit ja lähetyksen tiedot</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="Kurssin hahmotelma"><i class="sidebar-icon" aria-hidden="true"></i><span>Kurssin hahmotelma</span></summary><nav aria-label="Kurssin hahmotelma"><a class="lesson-link" href="/w3school/fi/html/"><span>Kurssin yleiskatsaus</span></a><section><h3>Rakenne ja teksti</h3><a class="lesson-link" href="/w3school/fi/html/first-page/"><span class="ordinal">01</span><span>Mistä sivu alkaa?</span></a><a class="lesson-link" href="/w3school/fi/html/dom-tree/"><span class="ordinal">02</span><span>Miten tunnisteista tulee puu?</span></a><a class="lesson-link" href="/w3school/fi/html/text/"><span class="ordinal">03</span><span>Anna sanoille hierarkia</span></a><a class="lesson-link" href="/w3school/fi/html/lists/"><span class="ordinal">04</span><span>Milloin järjestyksellä on väliä?</span></a></section><section><h3>Linkkejä ja dataa</h3><a class="lesson-link" href="/w3school/fi/html/links/"><span class="ordinal">05</span><span>Miten linkki löytää kohteensa?</span></a><a class="lesson-link" href="/w3school/fi/html/images/"><span class="ordinal">06</span><span>Mitä tapahtuu, jos kuva puuttuu?</span></a><a class="lesson-link" href="/w3school/fi/html/tables/"><span class="ordinal">07</span><span>Lue taulukko riviltä ja sarakkeelta</span></a><a class="lesson-link" href="/w3school/fi/html/styles/"><span class="ordinal">08</span><span>Millä elementeillä on yhteinen tyyli?</span></a></section><section><h3>Asettelu ja vuorovaikutus</h3><a class="lesson-link" href="/w3school/fi/html/landmarks/"><span class="ordinal">09</span><span>Anna sivulle kartta</span></a><a class="lesson-link" href="/w3school/fi/html/forms/"><span class="ordinal">10</span><span>Yhdistä tarra kenttään</span></a><a class="lesson-link" href="/w3school/fi/html/details/"><span class="ordinal">11</span><span>Paljasta piilotettu havainto</span></a><a class="lesson-link" href="/w3school/fi/html/field-guide/"><span class="ordinal">12</span><span>Rakenna oma kenttäopas</span></a></section><section><h3>Kuvitetut luvut</h3><a class="lesson-link" href="/w3school/fi/html/markup/"><span class="ordinal">13</span><span>Tiedostot, elementit ja attribuutit</span></a><a class="lesson-link" href="/w3school/fi/html/reading/"><span class="ordinal">14</span><span>Tekstiä, lainauksia ja hahmoja</span></a><a class="lesson-link" href="/w3school/fi/html/type-and-color/"><span class="ordinal">15</span><span>Lukutyyppi ja värien sekoitus</span></a><a class="lesson-link" href="/w3school/fi/html/paint/"><span class="ordinal">16</span><span>Väri ja CSS</span></a><a class="lesson-link" href="/w3school/fi/html/paths/"><span class="ordinal">17</span><span>Linkit, polut ja upotetut sivut</span></a><a class="lesson-link" href="/w3school/fi/html/image-tools/"><span class="ordinal">18</span><span>Kuvat ja reagoivat lähteet</span></a><a class="lesson-link" href="/w3school/fi/html/table-lab/"><span class="ordinal">19</span><span>Pöydän anatomia</span></a><a class="lesson-link" href="/w3school/fi/html/page-layout/"><span class="ordinal">20</span><span>Ulkoasu ja responsiivinen suunnittelu</span></a><a class="lesson-link" href="/w3school/fi/html/form-controls/"><span class="ordinal">21</span><span>Lomakkeen ohjausobjektin valinta</span></a><a class="lesson-link" href="/w3school/fi/html/input-reference/" aria-current="page"><span class="ordinal">22</span><span>Syöttötyypit ja lähetyksen tiedot</span></a><div class="topic-links" role="group" aria-label="Aiheet tässä luvussa"><a class="" href="#text-types">Teksti, sähköposti, URL ja salasana</a><a class="" href="#input-limits">Pituus, kuvio ja askel</a><a class="" href="#extras">Tiedosto, piilotettu ja useita arvoja</a><a class="" href="#form-owner">Ulkoisen ohjauksen liittäminen</a><a class="" href="#native-inputs">Aika, kuukausi, haku ja puhelin</a></div><a class="lesson-link" href="/w3school/fi/html/dialogs/"><span class="ordinal">23</span><span>Painikkeet, valintaikkunat ja tarkennus</span></a><a class="lesson-link" href="/w3school/fi/html/vector-media/"><span class="ordinal">24</span><span>Grafiikka, video ja ääni</span></a><a class="lesson-link" href="/w3school/fi/html/inclusive/"><span class="ordinal">25</span><span>Saavutettavuus vuorovaikutuksen kautta</span></a><a class="lesson-link" href="/w3school/fi/html/browser-apis/"><span class="ordinal">26</span><span>Selainsovellusliittymät kuvissa</span></a><a class="lesson-link" href="/w3school/fi/html/publishing/"><span class="ordinal">27</span><span>Suorituskyky ja löytö</span></a></section><section><h3>Projektit ja referenssit</h3><a class="lesson-link" href="/w3school/fi/html/mini-projects/"><span class="ordinal">28</span><span>Kahdeksan visuaalista projektia</span></a><a class="lesson-link" href="/w3school/fi/html/field-reference/"><span class="ordinal">29</span><span>Visuaalinen HTML-viittaus</span></a><a class="lesson-link" href="/w3school/fi/html/reference-map/"><span class="ordinal">30</span><span>Kysymyksestä viittaukseen</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>Syöttötyypit ja lähetyksen tiedot</h1></header><section class="topic-card" id="text-types">
+  <h2>Teksti, sähköposti, URL ja salasana</h2>
+  <p>Näet maskin kirjoittamalla salasanakenttään. Sähköposti- ja URL-kentät tarkistavat muotonsa, kun lomake lähetetään.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML-lähde</h3><pre dir="ltr"><code>&lt;form&gt;&lt;input aria-label=&quot;Email&quot; type=&quot;email&quot; placeholder=&quot;a@example.org&quot;&gt;&lt;input aria-label=&quot;URL&quot; type=&quot;url&quot; placeholder=&quot;https://&quot;&gt;&lt;input aria-label=&quot;Password&quot; type=&quot;password&quot; autocomplete=&quot;new-password&quot; placeholder=&quot;••••&quot;&gt; &lt;button&gt;✓&lt;/button&gt;&lt;/form&gt;</code></pre><div class="topic-editor" hidden data-edit="Muokkaa HTML-koodia" data-run="Näytä tulos" data-retry="Yritä uudelleen"><textarea aria-label="Muokkaa HTML-koodia" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Muokkaa HTML-koodia</button><button type="button" data-reset-topic>Nollaa</button></div></div>
+    <div class="topic-result"><h3>Selaimen esikatselu</h3><iframe title="Teksti, sähköposti, URL ja salasana · Selaimen esikatselu" src="/w3school/assets/demos/html/input-reference/text-types.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="input-limits">
+  <h2>Pituus, kuvio ja askel</h2>
+  <p>Syötä kaksikirjaiminen koodi. Tekstikenttä rajoittaa pituutta ja tarkistaa isot kirjaimet; numerokenttä etenee kahden askelin.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML-lähde</h3><pre dir="ltr"><code>&lt;form&gt;&lt;input aria-label=&quot;Code&quot; placeholder=&quot;AB&quot; required maxlength=&quot;2&quot; pattern=&quot;[A-Z]{2}&quot;&gt;
+&lt;input aria-label=&quot;Count&quot; type=&quot;number&quot; step=&quot;2&quot; value=&quot;0&quot;&gt; &lt;button&gt;✓&lt;/button&gt;&lt;/form&gt;</code></pre><div class="topic-editor" hidden data-edit="Muokkaa HTML-koodia" data-run="Näytä tulos" data-retry="Yritä uudelleen"><textarea aria-label="Muokkaa HTML-koodia" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Muokkaa HTML-koodia</button><button type="button" data-reset-topic>Nollaa</button></div></div>
+    <div class="topic-result"><h3>Selaimen esikatselu</h3><iframe title="Pituus, kuvio ja askel · Selaimen esikatselu" src="/w3school/assets/demos/html/input-reference/input-limits.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="extras">
+  <h2>Tiedosto, piilotettu ja useita arvoja</h2>
+  <p>Tiedostovalitsin voi hyväksyä useita tiedostoja. Piilotettu kenttä kulkee lomakkeen mukana, vaikka sillä ei ole näkyvää ohjausta.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML-lähde</h3><pre dir="ltr"><code>&lt;input aria-label=&quot;Images&quot; type=&quot;file&quot; accept=&quot;image/*&quot; multiple&gt;
+&lt;input type=&quot;hidden&quot; name=&quot;album&quot; value=&quot;sky&quot;&gt;</code></pre></div>
+    <div class="topic-result"><h3>Kaavio</h3><iframe title="Tiedosto, piilotettu ja useita arvoja · Kaavio" src="/w3school/assets/demos/html/input-reference/extras.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="form-owner">
+  <h2>Ulkoisen ohjauksen liittäminen</h2>
+  <p>Kontrolli voi istua lomakkeen ulkopuolella ja silti kuulua siihen. Sen lomakeattribuutti osoittaa lomakkeen tunnukseen.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML-lähde</h3><pre dir="ltr"><code>&lt;form id=&quot;log&quot;&gt;&lt;/form&gt;
+&lt;input form=&quot;log&quot; name=&quot;sky&quot; value=&quot;Moon&quot; aria-label=&quot;Sky&quot;&gt;
+&lt;button form=&quot;log&quot;&gt;✓&lt;/button&gt;</code></pre><div class="topic-editor" hidden data-edit="Muokkaa HTML-koodia" data-run="Näytä tulos" data-retry="Yritä uudelleen"><textarea aria-label="Muokkaa HTML-koodia" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Muokkaa HTML-koodia</button><button type="button" data-reset-topic>Nollaa</button></div></div>
+    <div class="topic-result"><h3>Selaimen esikatselu</h3><iframe title="Ulkoisen ohjauksen liittäminen · Selaimen esikatselu" src="/w3school/assets/demos/html/input-reference/form-owner.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="native-inputs">
+  <h2>Aika, kuukausi, haku ja puhelin</h2>
+  <p>Kokeile säätimiä. Syöttötyyppi antaa selaimelle vihjeen valitsimesta tai näppäimistöstä; tarkka widget vaihtelee laitteittain.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML-lähde</h3><pre dir="ltr"><code>&lt;input aria-label=&quot;Time&quot; type=&quot;time&quot;&gt;&lt;input aria-label=&quot;Month&quot; type=&quot;month&quot;&gt;
+&lt;input aria-label=&quot;Search&quot; type=&quot;search&quot; placeholder=&quot;⌕&quot;&gt;&lt;input aria-label=&quot;Telephone&quot; type=&quot;tel&quot; placeholder=&quot;+65&quot;&gt;</code></pre><div class="topic-editor" hidden data-edit="Muokkaa HTML-koodia" data-run="Näytä tulos" data-retry="Yritä uudelleen"><textarea aria-label="Muokkaa HTML-koodia" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Muokkaa HTML-koodia</button><button type="button" data-reset-topic>Nollaa</button></div></div>
+    <div class="topic-result"><h3>Selaimen esikatselu</h3><iframe title="Aika, kuukausi, haku ja puhelin · Selaimen esikatselu" src="/w3school/assets/demos/html/input-reference/native-inputs.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<nav class="paging"><a href="/w3school/fi/html/form-controls/"><small>Edellinen oppitunti</small>Lomakkeen ohjausobjektin valinta</a><a href="/w3school/fi/html/dialogs/"><small>Seuraava oppitunti</small>Painikkeet, valintaikkunat ja tarkennus</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

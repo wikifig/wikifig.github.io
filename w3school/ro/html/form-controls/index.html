@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="ro" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>Alegerea unui control de formular · HTML în imagini · WikiFig</title>
+<meta name="description" content="Butoanele radio cu același nume au o singură alegere. Casetele de selectare pot fi selectate ambele.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/ro/html/form-controls/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/atlas.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/ro/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/ro/html/">HTML</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/ro/html/form-controls/">Alegerea unui control de formular</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="Schema cursului"><i class="sidebar-icon" aria-hidden="true"></i><span>Schema cursului</span></summary><nav aria-label="Schema cursului"><a class="lesson-link" href="/w3school/ro/html/"><span>Prezentare generală a cursului</span></a><section><h3>Structură și text</h3><a class="lesson-link" href="/w3school/ro/html/first-page/"><span class="ordinal">01</span><span>Unde începe o pagină?</span></a><a class="lesson-link" href="/w3school/ro/html/dom-tree/"><span class="ordinal">02</span><span>Cum devin etichetele un copac?</span></a><a class="lesson-link" href="/w3school/ro/html/text/"><span class="ordinal">03</span><span>Oferă cuvintelor o ierarhie</span></a><a class="lesson-link" href="/w3school/ro/html/lists/"><span class="ordinal">04</span><span>Când contează comanda?</span></a></section><section><h3>Link-uri și date</h3><a class="lesson-link" href="/w3school/ro/html/links/"><span class="ordinal">05</span><span>Cum își găsește un link ținta?</span></a><a class="lesson-link" href="/w3school/ro/html/images/"><span class="ordinal">06</span><span>Ce se întâmplă dacă lipsește o imagine?</span></a><a class="lesson-link" href="/w3school/ro/html/tables/"><span class="ordinal">07</span><span>Citiți un tabel după rând și coloană</span></a><a class="lesson-link" href="/w3school/ro/html/styles/"><span class="ordinal">08</span><span>Ce elemente împărtășesc un stil?</span></a></section><section><h3>Aspect și interacțiune</h3><a class="lesson-link" href="/w3school/ro/html/landmarks/"><span class="ordinal">09</span><span>Dați paginii o hartă</span></a><a class="lesson-link" href="/w3school/ro/html/forms/"><span class="ordinal">10</span><span>Conectați o etichetă la un câmp</span></a><a class="lesson-link" href="/w3school/ro/html/details/"><span class="ordinal">11</span><span>Dezvăluie o observație ascunsă</span></a><a class="lesson-link" href="/w3school/ro/html/field-guide/"><span class="ordinal">12</span><span>Construiește-ți propriul ghid de teren</span></a></section><section><h3>Capitole ilustrate</h3><a class="lesson-link" href="/w3school/ro/html/markup/"><span class="ordinal">13</span><span>Fișiere, elemente și atribute</span></a><a class="lesson-link" href="/w3school/ro/html/reading/"><span class="ordinal">14</span><span>Text, citate și personaje</span></a><a class="lesson-link" href="/w3school/ro/html/type-and-color/"><span class="ordinal">15</span><span>Tipul de citire și amestecarea culorilor</span></a><a class="lesson-link" href="/w3school/ro/html/paint/"><span class="ordinal">16</span><span>Culoare și CSS</span></a><a class="lesson-link" href="/w3school/ro/html/paths/"><span class="ordinal">17</span><span>Legături, căi și pagini încorporate</span></a><a class="lesson-link" href="/w3school/ro/html/image-tools/"><span class="ordinal">18</span><span>Imagini și surse receptive</span></a><a class="lesson-link" href="/w3school/ro/html/table-lab/"><span class="ordinal">19</span><span>Anatomia unei mese</span></a><a class="lesson-link" href="/w3school/ro/html/page-layout/"><span class="ordinal">20</span><span>Aspect și design receptiv</span></a><a class="lesson-link" href="/w3school/ro/html/form-controls/" aria-current="page"><span class="ordinal">21</span><span>Alegerea unui control de formular</span></a><div class="topic-links" role="group" aria-label="Subiecte din acest capitol"><a class="" href="#choices">Butoane radio și casete de selectare</a><a class="" href="#types">Tipuri de intrare</a><a class="" href="#fields">Selectare, lista de date și zona de text</a><a class="" href="#fieldset">Gruparea câmpurilor conexe</a><a class="" href="#validation">Necesar, interval și lungime</a><a class="" href="#attributes">Editabil, doar pentru citire și dezactivat</a><a class="" href="#submission">Anulări de acțiune, metodă și formă</a><a class="" href="#button">Tipuri de butoane</a></div><a class="lesson-link" href="/w3school/ro/html/input-reference/"><span class="ordinal">22</span><span>Tipuri de intrare și detalii de trimitere</span></a><a class="lesson-link" href="/w3school/ro/html/dialogs/"><span class="ordinal">23</span><span>Butoane, dialoguri și focalizare</span></a><a class="lesson-link" href="/w3school/ro/html/vector-media/"><span class="ordinal">24</span><span>Grafică, video și sunet</span></a><a class="lesson-link" href="/w3school/ro/html/inclusive/"><span class="ordinal">25</span><span>Accesibilitate prin interacțiune</span></a><a class="lesson-link" href="/w3school/ro/html/browser-apis/"><span class="ordinal">26</span><span>API-urile browserului în imagini</span></a><a class="lesson-link" href="/w3school/ro/html/publishing/"><span class="ordinal">27</span><span>Performanță și descoperire</span></a></section><section><h3>Proiecte și referință</h3><a class="lesson-link" href="/w3school/ro/html/mini-projects/"><span class="ordinal">28</span><span>Opt proiecte vizuale</span></a><a class="lesson-link" href="/w3school/ro/html/field-reference/"><span class="ordinal">29</span><span>Referință HTML vizuală</span></a><a class="lesson-link" href="/w3school/ro/html/reference-map/"><span class="ordinal">30</span><span>De la întrebare la referință</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>Alegerea unui control de formular</h1></header><section class="topic-card" id="choices">
+  <h2>Butoane radio și casete de selectare</h2>
+  <p>Butoanele radio cu același nume au o singură alegere. Casetele de selectare pot fi selectate ambele.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>sursa HTML</h3><pre dir="ltr"><code>&lt;label&gt;&lt;input type=&quot;radio&quot; name=&quot;sky&quot; checked&gt; N&lt;/label&gt;
+&lt;label&gt;&lt;input type=&quot;radio&quot; name=&quot;sky&quot;&gt; S&lt;/label&gt;&lt;hr&gt;
+&lt;label&gt;&lt;input type=&quot;checkbox&quot;&gt; A&lt;/label&gt;
+&lt;label&gt;&lt;input type=&quot;checkbox&quot;&gt; B&lt;/label&gt;</code></pre><div class="topic-editor" hidden data-edit="Editați HTML" data-run="Arată rezultatul" data-retry="Încercați din nou"><textarea aria-label="Editați HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Editați HTML</button><button type="button" data-reset-topic>Resetați</button></div></div>
+    <div class="topic-result"><h3>Previzualizare browser</h3><iframe title="Butoane radio și casete de selectare · Previzualizare browser" src="/w3school/assets/demos/html/form-controls/choices.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="types">
+  <h2>Tipuri de intrare</h2>
+  <p>Data, numărul, intervalul și culoarea oferă browserului un control diferit. Încercați să schimbați fiecare valoare.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>sursa HTML</h3><pre dir="ltr"><code>&lt;input type=&quot;date&quot; aria-label=&quot;Date&quot;&gt;
+&lt;input type=&quot;number&quot; min=&quot;0&quot; value=&quot;3&quot; aria-label=&quot;Count&quot;&gt;
+&lt;input type=&quot;range&quot; aria-label=&quot;Angle&quot;&gt;
+&lt;input type=&quot;color&quot; value=&quot;#19786b&quot; aria-label=&quot;Color&quot;&gt;</code></pre><div class="topic-editor" hidden data-edit="Editați HTML" data-run="Arată rezultatul" data-retry="Încercați din nou"><textarea aria-label="Editați HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Editați HTML</button><button type="button" data-reset-topic>Resetați</button></div></div>
+    <div class="topic-result"><h3>Previzualizare browser</h3><iframe title="Tipuri de intrare · Previzualizare browser" src="/w3school/assets/demos/html/form-controls/types.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="fields">
+  <h2>Selectare, lista de date și zona de text</h2>
+  <p>O selectare restricționează alegerea. O listă de date sugerează valori, dar acceptă alt text. O zonă de text păstrează întreruperile de linie.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>sursa HTML</h3><pre dir="ltr"><code>&lt;select aria-label=&quot;Sky&quot;&gt;&lt;option&gt;Moon&lt;/option&gt;&lt;option&gt;Mars&lt;/option&gt;&lt;/select&gt;
+&lt;input aria-label=&quot;Sky search&quot; list=&quot;sky&quot;&gt;&lt;datalist id=&quot;sky&quot;&gt;&lt;option value=&quot;Moon&quot;&gt;&lt;/datalist&gt;
+&lt;textarea aria-label=&quot;Notes&quot;&gt;21:00
+Moonrise&lt;/textarea&gt;</code></pre><div class="topic-editor" hidden data-edit="Editați HTML" data-run="Arată rezultatul" data-retry="Încercați din nou"><textarea aria-label="Editați HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Editați HTML</button><button type="button" data-reset-topic>Resetați</button></div></div>
+    <div class="topic-result"><h3>Previzualizare browser</h3><iframe title="Selectare, lista de date și zona de text · Previzualizare browser" src="/w3school/assets/demos/html/form-controls/fields.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="fieldset">
+  <h2>Gruparea câmpurilor conexe</h2>
+  <p>Un set de câmpuri include controale aferente. Legenda sa numește grupul ca întreg.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>sursa HTML</h3><pre dir="ltr"><code>&lt;fieldset&gt;&lt;legend&gt;UTC&lt;/legend&gt;
+&lt;label&gt;Start &lt;input type=&quot;time&quot;&gt;&lt;/label&gt;
+&lt;label&gt;End &lt;input type=&quot;time&quot;&gt;&lt;/label&gt;&lt;/fieldset&gt;</code></pre><div class="topic-editor" hidden data-edit="Editați HTML" data-run="Arată rezultatul" data-retry="Încercați din nou"><textarea aria-label="Editați HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Editați HTML</button><button type="button" data-reset-topic>Resetați</button></div></div>
+    <div class="topic-result"><h3>Previzualizare browser</h3><iframe title="Gruparea câmpurilor conexe · Previzualizare browser" src="/w3school/assets/demos/html/form-controls/fieldset.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="validation">
+  <h2>Necesar, interval și lungime</h2>
+  <p>Trimiteți o valoare goală și apoi o valoare în afara limitelor. Validarea browserului oprește ambele.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>sursa HTML</h3><pre dir="ltr"><code>&lt;form&gt;&lt;label&gt;1–9 &lt;input type=&quot;number&quot; required min=&quot;1&quot; max=&quot;9&quot;&gt;&lt;/label&gt;
+&lt;button&gt;✓&lt;/button&gt;&lt;/form&gt;</code></pre><div class="topic-editor" hidden data-edit="Editați HTML" data-run="Arată rezultatul" data-retry="Încercați din nou"><textarea aria-label="Editați HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Editați HTML</button><button type="button" data-reset-topic>Resetați</button></div></div>
+    <div class="topic-result"><h3>Previzualizare browser</h3><iframe title="Necesar, interval și lungime · Previzualizare browser" src="/w3school/assets/demos/html/form-controls/validation.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="attributes">
+  <h2>Editabil, doar pentru citire și dezactivat</h2>
+  <p>Numai primul câmp poate fi editat. Se trimite un câmp numai în citire; un câmp dezactivat este omis.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>sursa HTML</h3><pre dir="ltr"><code>&lt;input aria-label=&quot;A&quot; name=&quot;a&quot; value=&quot;A&quot;&gt;
+&lt;input aria-label=&quot;B&quot; name=&quot;b&quot; value=&quot;B&quot; readonly&gt;
+&lt;input aria-label=&quot;C&quot; name=&quot;c&quot; value=&quot;C&quot; disabled&gt;</code></pre><div class="topic-editor" hidden data-edit="Editați HTML" data-run="Arată rezultatul" data-retry="Încercați din nou"><textarea aria-label="Editați HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Editați HTML</button><button type="button" data-reset-topic>Resetați</button></div></div>
+    <div class="topic-result"><h3>Previzualizare browser</h3><iframe title="Editabil, doar pentru citire și dezactivat · Previzualizare browser" src="/w3school/assets/demos/html/form-controls/attributes.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="submission">
+  <h2>Anulări de acțiune, metodă și formă</h2>
+  <p>Acțiunea alege destinația. Butonul de trimitere poate suprascrie metoda și destinația formularului pentru o singură trimitere.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>sursa HTML</h3><pre dir="ltr"><code>&lt;form action=&quot;/search&quot; method=&quot;get&quot;&gt;
+ &lt;input name=&quot;q&quot; value=&quot;moon&quot;&gt;
+ &lt;button&gt;GET&lt;/button&gt;
+ &lt;button formaction=&quot;/save&quot; formmethod=&quot;post&quot;&gt;POST&lt;/button&gt;
+&lt;/form&gt;</code></pre></div>
+    <div class="topic-result"><h3>Diagrama</h3><iframe title="Anulări de acțiune, metodă și formă · Diagrama" src="/w3school/assets/demos/html/form-controls/submission.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="button">
+  <h2>Tipuri de butoane</h2>
+  <p>Tastați în câmp, apoi resetați. Un buton de tip buton nu are încorporat nicio acțiune de trimitere.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>sursa HTML</h3><pre dir="ltr"><code>&lt;form&gt;&lt;input aria-label=&quot;Name&quot; value=&quot;Io&quot;&gt;
+&lt;button type=&quot;reset&quot;&gt;Reset&lt;/button&gt;
+&lt;button type=&quot;button&quot;&gt;Button&lt;/button&gt;&lt;/form&gt;</code></pre><div class="topic-editor" hidden data-edit="Editați HTML" data-run="Arată rezultatul" data-retry="Încercați din nou"><textarea aria-label="Editați HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Editați HTML</button><button type="button" data-reset-topic>Resetați</button></div></div>
+    <div class="topic-result"><h3>Previzualizare browser</h3><iframe title="Tipuri de butoane · Previzualizare browser" src="/w3school/assets/demos/html/form-controls/button.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<nav class="paging"><a href="/w3school/ro/html/page-layout/"><small>Lecția anterioară</small>Aspect și design receptiv</a><a href="/w3school/ro/html/input-reference/"><small>Următoarea lecție</small>Tipuri de intrare și detalii de trimitere</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="ace" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>Memilih kontrol formulir . · HTML lam gamba · WikiFig</title>
+<meta name="description" content="Tombol radio nyang nan jih saban geubagi saboh pilihan. Kotak centang jeut keu dua boh.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/ace/html/form-controls/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/atlas.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/ace/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/ace/html/">HTML</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/ace/html/form-controls/">Memilih kontrol formulir .</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="Garis besar kursus"><i class="sidebar-icon" aria-hidden="true"></i><span>Garis besar kursus</span></summary><nav aria-label="Garis besar kursus"><a class="lesson-link" href="/w3school/ace/html/"><span>Ikhtisar kursus</span></a><section><h3>Struktur ngon teks .</h3><a class="lesson-link" href="/w3school/ace/html/first-page/"><span class="ordinal">01</span><span>Dipat mulai saboh halaman?</span></a><a class="lesson-link" href="/w3school/ace/html/dom-tree/"><span class="ordinal">02</span><span>Pakriban cara tag jeut keu bak kayee?</span></a><a class="lesson-link" href="/w3school/ace/html/text/"><span class="ordinal">03</span><span>Neubri hierarki keu kata-kata .</span></a><a class="lesson-link" href="/w3school/ace/html/lists/"><span class="ordinal">04</span><span>Pajan peukara peurintah?</span></a></section><section><h3>Tautan ngon data</h3><a class="lesson-link" href="/w3school/ace/html/links/"><span class="ordinal">05</span><span>Pakriban cara saboh link jiteumee target jih?</span></a><a class="lesson-link" href="/w3school/ace/html/images/"><span class="ordinal">06</span><span>Peue nyang teuka meunyo saboh gamba hana le?</span></a><a class="lesson-link" href="/w3school/ace/html/tables/"><span class="ordinal">07</span><span>Baca tabel meunurot bareh ngon kolom .</span></a><a class="lesson-link" href="/w3school/ace/html/styles/"><span class="ordinal">08</span><span>Unsur-unsur peu nyang na saboh gaya?</span></a></section><section><h3>Tata letak ngon interaksi .</h3><a class="lesson-link" href="/w3school/ace/html/landmarks/"><span class="ordinal">09</span><span>Neubri peta keu halaman .</span></a><a class="lesson-link" href="/w3school/ace/html/forms/"><span class="ordinal">10</span><span>Peusambong saboh label keu saboh bideuëng</span></a><a class="lesson-link" href="/w3school/ace/html/details/"><span class="ordinal">11</span><span>Peugah saboh pengamatan nyang teusöm</span></a><a class="lesson-link" href="/w3school/ace/html/field-guide/"><span class="ordinal">12</span><span>Bangun panduan lapangan droe .</span></a></section><section><h3>Bab-bab nyang meugamba</h3><a class="lesson-link" href="/w3school/ace/html/markup/"><span class="ordinal">13</span><span>Beureukaih, elemen ngon atribut</span></a><a class="lesson-link" href="/w3school/ace/html/reading/"><span class="ordinal">14</span><span>Teks, kutipan ngon aksara .</span></a><a class="lesson-link" href="/w3school/ace/html/type-and-color/"><span class="ordinal">15</span><span>Jeunèh bacaan ngon campuran warna .</span></a><a class="lesson-link" href="/w3school/ace/html/paint/"><span class="ordinal">16</span><span>Warna ngon CSS .</span></a><a class="lesson-link" href="/w3school/ace/html/paths/"><span class="ordinal">17</span><span>Tautan, jalan ngon laman nyang teuseubot</span></a><a class="lesson-link" href="/w3school/ace/html/image-tools/"><span class="ordinal">18</span><span>Gambar ngon sumber nyang responsif</span></a><a class="lesson-link" href="/w3school/ace/html/table-lab/"><span class="ordinal">19</span><span>Anatomi saboh meja</span></a><a class="lesson-link" href="/w3school/ace/html/page-layout/"><span class="ordinal">20</span><span>Tata letak ngon desain nyang responsif .</span></a><a class="lesson-link" href="/w3school/ace/html/form-controls/" aria-current="page"><span class="ordinal">21</span><span>Memilih kontrol formulir .</span></a><div class="topic-links" role="group" aria-label="Topik lam bab nyoe ."><a class="" href="#choices">Tombol radio ngon kotak centang .</a><a class="" href="#types">Jeunèh input</a><a class="" href="#fields">Pileh, daftar data ngon wilayah teks</a><a class="" href="#fieldset">Peukelompok bideuëng nyang meuhubông</a><a class="" href="#validation">Dipeureulee, jangkauan ngon panyang</a><a class="" href="#attributes">Jeuet geu-edit, jeuet geu-baca mantong ngon hana geu-peu-aktif</a><a class="" href="#submission">Tindakan, cara dan bentuk geugantoe</a><a class="" href="#button">Jeunèh tombol</a></div><a class="lesson-link" href="/w3school/ace/html/input-reference/"><span class="ordinal">22</span><span>Jeunèh input ngon rincian peusampoë .</span></a><a class="lesson-link" href="/w3school/ace/html/dialogs/"><span class="ordinal">23</span><span>Tombol, dialog ngon fokus .</span></a><a class="lesson-link" href="/w3school/ace/html/vector-media/"><span class="ordinal">24</span><span>Grafik, video ngon su</span></a><a class="lesson-link" href="/w3school/ace/html/inclusive/"><span class="ordinal">25</span><span>Aksesibilitas deungon interaksi</span></a><a class="lesson-link" href="/w3school/ace/html/browser-apis/"><span class="ordinal">26</span><span>API browser lam gamba</span></a><a class="lesson-link" href="/w3school/ace/html/publishing/"><span class="ordinal">27</span><span>Peunampilan ngon penemuan .</span></a></section><section><h3>Proyek ngon referensi .</h3><a class="lesson-link" href="/w3school/ace/html/mini-projects/"><span class="ordinal">28</span><span>Lapan boh proyek visual .</span></a><a class="lesson-link" href="/w3school/ace/html/field-reference/"><span class="ordinal">29</span><span>Rujukan HTML visual</span></a><a class="lesson-link" href="/w3school/ace/html/reference-map/"><span class="ordinal">30</span><span>Dari soalan keu referensi .</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>Memilih kontrol formulir .</h1></header><section class="topic-card" id="choices">
+  <h2>Tombol radio ngon kotak centang .</h2>
+  <p>Tombol radio nyang nan jih saban geubagi saboh pilihan. Kotak centang jeut keu dua boh.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Sumber HTML</h3><pre dir="ltr"><code>&lt;label&gt;&lt;input type=&quot;radio&quot; name=&quot;sky&quot; checked&gt; N&lt;/label&gt;
+&lt;label&gt;&lt;input type=&quot;radio&quot; name=&quot;sky&quot;&gt; S&lt;/label&gt;&lt;hr&gt;
+&lt;label&gt;&lt;input type=&quot;checkbox&quot;&gt; A&lt;/label&gt;
+&lt;label&gt;&lt;input type=&quot;checkbox&quot;&gt; B&lt;/label&gt;</code></pre><div class="topic-editor" hidden data-edit="Peugot HTML" data-run="Peuleumah hasee" data-retry="Neucuba lom"><textarea aria-label="Peugot HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Peugot HTML</button><button type="button" data-reset-topic>Reset</button></div></div>
+    <div class="topic-result"><h3>Pratinjau browser</h3><iframe title="Tombol radio ngon kotak centang . · Pratinjau browser" src="/w3school/assets/demos/html/form-controls/choices.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="types">
+  <h2>Jeunèh input</h2>
+  <p>Tanggai, angka, rentang ngon wareuna maseng-maseng geubri kontrol nyang beda keu browser. Coba ubah tiep-tiep nilai.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Sumber HTML</h3><pre dir="ltr"><code>&lt;input type=&quot;date&quot; aria-label=&quot;Date&quot;&gt;
+&lt;input type=&quot;number&quot; min=&quot;0&quot; value=&quot;3&quot; aria-label=&quot;Count&quot;&gt;
+&lt;input type=&quot;range&quot; aria-label=&quot;Angle&quot;&gt;
+&lt;input type=&quot;color&quot; value=&quot;#19786b&quot; aria-label=&quot;Color&quot;&gt;</code></pre><div class="topic-editor" hidden data-edit="Peugot HTML" data-run="Peuleumah hasee" data-retry="Neucuba lom"><textarea aria-label="Peugot HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Peugot HTML</button><button type="button" data-reset-topic>Reset</button></div></div>
+    <div class="topic-result"><h3>Pratinjau browser</h3><iframe title="Jeunèh input · Pratinjau browser" src="/w3school/assets/demos/html/form-controls/types.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="fields">
+  <h2>Pileh, daftar data ngon wilayah teks</h2>
+  <p>Saboh select geubatasi pilihan. Saboh datalist geusarankan nilai teutapi geuterimong teks laen. Saboh textarea geupeutheun putôh gareh.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Sumber HTML</h3><pre dir="ltr"><code>&lt;select aria-label=&quot;Sky&quot;&gt;&lt;option&gt;Moon&lt;/option&gt;&lt;option&gt;Mars&lt;/option&gt;&lt;/select&gt;
+&lt;input aria-label=&quot;Sky search&quot; list=&quot;sky&quot;&gt;&lt;datalist id=&quot;sky&quot;&gt;&lt;option value=&quot;Moon&quot;&gt;&lt;/datalist&gt;
+&lt;textarea aria-label=&quot;Notes&quot;&gt;21:00
+Moonrise&lt;/textarea&gt;</code></pre><div class="topic-editor" hidden data-edit="Peugot HTML" data-run="Peuleumah hasee" data-retry="Neucuba lom"><textarea aria-label="Peugot HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Peugot HTML</button><button type="button" data-reset-topic>Reset</button></div></div>
+    <div class="topic-result"><h3>Pratinjau browser</h3><iframe title="Pileh, daftar data ngon wilayah teks · Pratinjau browser" src="/w3school/assets/demos/html/form-controls/fields.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="fieldset">
+  <h2>Peukelompok bideuëng nyang meuhubông</h2>
+  <p>Saboh fieldset mencakup kontrol terkait. Legenda jih geuboh nan keulompok nyan seucara keseluruhan.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Sumber HTML</h3><pre dir="ltr"><code>&lt;fieldset&gt;&lt;legend&gt;UTC&lt;/legend&gt;
+&lt;label&gt;Start &lt;input type=&quot;time&quot;&gt;&lt;/label&gt;
+&lt;label&gt;End &lt;input type=&quot;time&quot;&gt;&lt;/label&gt;&lt;/fieldset&gt;</code></pre><div class="topic-editor" hidden data-edit="Peugot HTML" data-run="Peuleumah hasee" data-retry="Neucuba lom"><textarea aria-label="Peugot HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Peugot HTML</button><button type="button" data-reset-topic>Reset</button></div></div>
+    <div class="topic-result"><h3>Pratinjau browser</h3><iframe title="Peukelompok bideuëng nyang meuhubông · Pratinjau browser" src="/w3school/assets/demos/html/form-controls/fieldset.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="validation">
+  <h2>Dipeureulee, jangkauan ngon panyang</h2>
+  <p>Neujok nilai kosong lheuh nyan nilai di luwa bataih. Validasi browser geutheun boh.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Sumber HTML</h3><pre dir="ltr"><code>&lt;form&gt;&lt;label&gt;1–9 &lt;input type=&quot;number&quot; required min=&quot;1&quot; max=&quot;9&quot;&gt;&lt;/label&gt;
+&lt;button&gt;✓&lt;/button&gt;&lt;/form&gt;</code></pre><div class="topic-editor" hidden data-edit="Peugot HTML" data-run="Peuleumah hasee" data-retry="Neucuba lom"><textarea aria-label="Peugot HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Peugot HTML</button><button type="button" data-reset-topic>Reset</button></div></div>
+    <div class="topic-result"><h3>Pratinjau browser</h3><iframe title="Dipeureulee, jangkauan ngon panyang · Pratinjau browser" src="/w3school/assets/demos/html/form-controls/validation.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="attributes">
+  <h2>Jeuet geu-edit, jeuet geu-baca mantong ngon hana geu-peu-aktif</h2>
+  <p>Bideuëng phôn mantong nyang jeuët neusunting. Saboh bideuëng nyang jeuët geubaca geukirém; saboh bideuëng nyang hana meuguna geubôh.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Sumber HTML</h3><pre dir="ltr"><code>&lt;input aria-label=&quot;A&quot; name=&quot;a&quot; value=&quot;A&quot;&gt;
+&lt;input aria-label=&quot;B&quot; name=&quot;b&quot; value=&quot;B&quot; readonly&gt;
+&lt;input aria-label=&quot;C&quot; name=&quot;c&quot; value=&quot;C&quot; disabled&gt;</code></pre><div class="topic-editor" hidden data-edit="Peugot HTML" data-run="Peuleumah hasee" data-retry="Neucuba lom"><textarea aria-label="Peugot HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Peugot HTML</button><button type="button" data-reset-topic>Reset</button></div></div>
+    <div class="topic-result"><h3>Pratinjau browser</h3><iframe title="Jeuet geu-edit, jeuet geu-baca mantong ngon hana geu-peu-aktif · Pratinjau browser" src="/w3school/assets/demos/html/form-controls/attributes.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="submission">
+  <h2>Tindakan, cara dan bentuk geugantoe</h2>
+  <p>Tindakan geupiléh teumpat tujuan. Tombol submit jeuet geugantoe metode formulir ngon tujuan keu saboh submit mantong.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Sumber HTML</h3><pre dir="ltr"><code>&lt;form action=&quot;/search&quot; method=&quot;get&quot;&gt;
+ &lt;input name=&quot;q&quot; value=&quot;moon&quot;&gt;
+ &lt;button&gt;GET&lt;/button&gt;
+ &lt;button formaction=&quot;/save&quot; formmethod=&quot;post&quot;&gt;POST&lt;/button&gt;
+&lt;/form&gt;</code></pre></div>
+    <div class="topic-result"><h3>Diagram</h3><iframe title="Tindakan, cara dan bentuk geugantoe · Diagram" src="/w3school/assets/demos/html/form-controls/submission.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="button">
+  <h2>Jeunèh tombol</h2>
+  <p>Ketik lam bideung, lheuh nyan neu reset. Saboh tombol tipe tombol hana tindakan submit nyang ka teupeugot.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Sumber HTML</h3><pre dir="ltr"><code>&lt;form&gt;&lt;input aria-label=&quot;Name&quot; value=&quot;Io&quot;&gt;
+&lt;button type=&quot;reset&quot;&gt;Reset&lt;/button&gt;
+&lt;button type=&quot;button&quot;&gt;Button&lt;/button&gt;&lt;/form&gt;</code></pre><div class="topic-editor" hidden data-edit="Peugot HTML" data-run="Peuleumah hasee" data-retry="Neucuba lom"><textarea aria-label="Peugot HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Peugot HTML</button><button type="button" data-reset-topic>Reset</button></div></div>
+    <div class="topic-result"><h3>Pratinjau browser</h3><iframe title="Jeunèh tombol · Pratinjau browser" src="/w3school/assets/demos/html/form-controls/button.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<nav class="paging"><a href="/w3school/ace/html/page-layout/"><small>Peulajaran nyang ka leupah</small>Tata letak ngon desain nyang responsif .</a><a href="/w3school/ace/html/input-reference/"><small>Peulajaran selanjut jih</small>Jeunèh input ngon rincian peusampoë .</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

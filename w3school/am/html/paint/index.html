@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="am" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>ቀለም እና CSS · ኤችቲኤምኤል በስዕሎች ውስጥ · WikiFig</title>
+<meta name="description" content="የአጻጻፍ ባህሪን የያዘው አካል ብቻ ቀለሙን ይለውጣል።">
+<link rel="canonical" href="https://wikifig.github.io/w3school/am/html/paint/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/atlas.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/am/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/am/html/">HTML</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/am/html/paint/">ቀለም እና CSS</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="የኮርስ ዝርዝር"><i class="sidebar-icon" aria-hidden="true"></i><span>የኮርስ ዝርዝር</span></summary><nav aria-label="የኮርስ ዝርዝር"><a class="lesson-link" href="/w3school/am/html/"><span>የኮርሱ አጠቃላይ እይታ</span></a><section><h3>መዋቅር እና ጽሑፍ</h3><a class="lesson-link" href="/w3school/am/html/first-page/"><span class="ordinal">01</span><span>ገጽ የት ይጀምራል?</span></a><a class="lesson-link" href="/w3school/am/html/dom-tree/"><span class="ordinal">02</span><span>መለያዎች እንዴት ዛፍ ይሆናሉ?</span></a><a class="lesson-link" href="/w3school/am/html/text/"><span class="ordinal">03</span><span>ቃላት ተዋረድ ስጥ</span></a><a class="lesson-link" href="/w3school/am/html/lists/"><span class="ordinal">04</span><span>ማዘዙ መቼ አስፈላጊ ነው?</span></a></section><section><h3>አገናኞች እና ውሂብ</h3><a class="lesson-link" href="/w3school/am/html/links/"><span class="ordinal">05</span><span>ማገናኛ እንዴት ኢላማውን ያገኛል?</span></a><a class="lesson-link" href="/w3school/am/html/images/"><span class="ordinal">06</span><span>ምስል ከጠፋ ምን ይሆናል?</span></a><a class="lesson-link" href="/w3school/am/html/tables/"><span class="ordinal">07</span><span>ሠንጠረዥን በረድፍ እና አምድ ያንብቡ</span></a><a class="lesson-link" href="/w3school/am/html/styles/"><span class="ordinal">08</span><span>የትኞቹ አካላት ዘይቤን ይጋራሉ?</span></a></section><section><h3>አቀማመጥ እና መስተጋብር</h3><a class="lesson-link" href="/w3school/am/html/landmarks/"><span class="ordinal">09</span><span>ለገጹ ካርታ ይስጡት።</span></a><a class="lesson-link" href="/w3school/am/html/forms/"><span class="ordinal">10</span><span>መለያን ከአንድ መስክ ጋር ያገናኙ</span></a><a class="lesson-link" href="/w3school/am/html/details/"><span class="ordinal">11</span><span>የተደበቀ ምልከታ አሳይ</span></a><a class="lesson-link" href="/w3school/am/html/field-guide/"><span class="ordinal">12</span><span>የራስዎን የመስክ መመሪያ ይገንቡ</span></a></section><section><h3>ሥዕላዊ መግለጫዎች</h3><a class="lesson-link" href="/w3school/am/html/markup/"><span class="ordinal">13</span><span>ፋይሎች, ንጥረ ነገሮች እና ባህሪያት</span></a><a class="lesson-link" href="/w3school/am/html/reading/"><span class="ordinal">14</span><span>ጽሑፍ, ጥቅሶች እና ቁምፊዎች</span></a><a class="lesson-link" href="/w3school/am/html/type-and-color/"><span class="ordinal">15</span><span>የንባብ አይነት እና ቅልቅል ቀለሞች</span></a><a class="lesson-link" href="/w3school/am/html/paint/" aria-current="page"><span class="ordinal">16</span><span>ቀለም እና CSS</span></a><div class="topic-links" role="group" aria-label="በዚህ ምዕራፍ ውስጥ ያሉ ርዕሶች"><a class="" href="#inline">የመስመር ውስጥ ቅጦች</a><a class="" href="#color">RGB፣ HEX እና HSL</a><a class="" href="#alpha">ግልጽነት እና ቀለም ሰርጦች</a><a class="" href="#sheets">ውስጣዊ እና ውጫዊ CSS</a><a class="" href="#classes">ክፍሎች እና መታወቂያዎች</a><a class="" href="#link-state">ቀለሞችን እና ግዛቶችን ያገናኙ</a></div><a class="lesson-link" href="/w3school/am/html/paths/"><span class="ordinal">17</span><span>አገናኞች፣ ዱካዎች እና የተከተቱ ገጾች</span></a><a class="lesson-link" href="/w3school/am/html/image-tools/"><span class="ordinal">18</span><span>ምስሎች እና ምላሽ ሰጪ ምንጮች</span></a><a class="lesson-link" href="/w3school/am/html/table-lab/"><span class="ordinal">19</span><span>የጠረጴዛ አናቶሚ</span></a><a class="lesson-link" href="/w3school/am/html/page-layout/"><span class="ordinal">20</span><span>አቀማመጥ እና ምላሽ ሰጪ ንድፍ</span></a><a class="lesson-link" href="/w3school/am/html/form-controls/"><span class="ordinal">21</span><span>የቅጽ መቆጣጠሪያ መምረጥ</span></a><a class="lesson-link" href="/w3school/am/html/input-reference/"><span class="ordinal">22</span><span>የግቤት ዓይነቶች እና የማስረከቢያ ዝርዝሮች</span></a><a class="lesson-link" href="/w3school/am/html/dialogs/"><span class="ordinal">23</span><span>አዝራሮች, መገናኛዎች እና ትኩረት</span></a><a class="lesson-link" href="/w3school/am/html/vector-media/"><span class="ordinal">24</span><span>ግራፊክስ, ቪዲዮ እና ድምጽ</span></a><a class="lesson-link" href="/w3school/am/html/inclusive/"><span class="ordinal">25</span><span>በመስተጋብር ተደራሽነት</span></a><a class="lesson-link" href="/w3school/am/html/browser-apis/"><span class="ordinal">26</span><span>በስዕሎች ውስጥ የአሳሽ ኤፒአይዎች</span></a><a class="lesson-link" href="/w3school/am/html/publishing/"><span class="ordinal">27</span><span>አፈጻጸም እና ግኝት</span></a></section><section><h3>ፕሮጀክቶች እና ማጣቀሻ</h3><a class="lesson-link" href="/w3school/am/html/mini-projects/"><span class="ordinal">28</span><span>ስምንት የእይታ ፕሮጀክቶች</span></a><a class="lesson-link" href="/w3school/am/html/field-reference/"><span class="ordinal">29</span><span>የእይታ HTML ማጣቀሻ</span></a><a class="lesson-link" href="/w3school/am/html/reference-map/"><span class="ordinal">30</span><span>ከጥያቄ ወደ ማጣቀሻ</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>ቀለም እና CSS</h1></header><section class="topic-card" id="inline">
+  <h2>የመስመር ውስጥ ቅጦች</h2>
+  <p>የአጻጻፍ ባህሪን የያዘው አካል ብቻ ቀለሙን ይለውጣል።</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>የኤችቲኤምኤል ምንጭ</h3><pre dir="ltr"><code>&lt;b&gt;Moon&lt;/b&gt; · &lt;b style=&quot;color:teal&quot;&gt;Moon&lt;/b&gt;</code></pre><div class="topic-editor" hidden data-edit="HTML አርትዕ" data-run="ውጤቱን አሳይ" data-retry="እንደገና ይሞክሩ"><textarea aria-label="HTML አርትዕ" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTML አርትዕ</button><button type="button" data-reset-topic>ዳግም አስጀምር</button></div></div>
+    <div class="topic-result"><h3>የአሳሽ ቅድመ እይታ</h3><iframe title="የመስመር ውስጥ ቅጦች · የአሳሽ ቅድመ እይታ" src="/w3school/assets/demos/html/paint/inline.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="color">
+  <h2>RGB፣ HEX እና HSL</h2>
+  <p>ሶስት ምልክቶች በትክክል አንድ አይነት ሻይ ይገልጻሉ። በ RGB ውስጥ፣ የመጨረሻዎቹ ሁለት ሰርጦች እኩል አስተዋፅዖ ያደርጋሉ።</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>የኤችቲኤምኤል ምንጭ</h3><pre dir="ltr"><code>&lt;b style=&quot;background:rgb(0,128,128)&quot;&gt;RGB&lt;/b&gt;
+&lt;b style=&quot;background:#008080&quot;&gt;HEX&lt;/b&gt;
+&lt;b style=&quot;background:hsl(180 100% 25%)&quot;&gt;HSL&lt;/b&gt;</code></pre></div>
+    <div class="topic-result"><h3>ሥዕላዊ መግለጫ</h3><iframe title="RGB፣ HEX እና HSL · ሥዕላዊ መግለጫ" src="/w3school/assets/demos/html/paint/color.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="alpha">
+  <h2>ግልጽነት እና ቀለም ሰርጦች</h2>
+  <p>ቀለሙን በቋሚነት ይያዙ. የአልፋ መጨመር የበስተጀርባው ያነሰ እንዲታይ ያደርገዋል።</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>የኤችቲኤምኤል ምንጭ</h3><pre dir="ltr"><code>&lt;div style=&quot;background:rgb(0 128 128 / .2)&quot;&gt;20%&lt;/div&gt;
+&lt;div style=&quot;background:rgb(0 128 128 / .5)&quot;&gt;50%&lt;/div&gt;
+&lt;div style=&quot;background:rgb(0 128 128 / 1)&quot;&gt;100%&lt;/div&gt;</code></pre><div class="topic-editor" hidden data-edit="HTML አርትዕ" data-run="ውጤቱን አሳይ" data-retry="እንደገና ይሞክሩ"><textarea aria-label="HTML አርትዕ" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTML አርትዕ</button><button type="button" data-reset-topic>ዳግም አስጀምር</button></div></div>
+    <div class="topic-result"><h3>የአሳሽ ቅድመ እይታ</h3><iframe title="ግልጽነት እና ቀለም ሰርጦች · የአሳሽ ቅድመ እይታ" src="/w3school/assets/demos/html/paint/alpha.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="sheets">
+  <h2>ውስጣዊ እና ውጫዊ CSS</h2>
+  <p>የቅጥ አካል በአንድ ሰነድ ውስጥ ይኖራል። የተገናኘ የቅጥ ሉህ ለብዙ ገጾች ተመሳሳይ ገጽታ ሊሰጥ ይችላል።</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>የኤችቲኤምኤል ምንጭ</h3><pre dir="ltr"><code>&lt;link rel=&quot;stylesheet&quot; href=&quot;atlas.css&quot;&gt;
+&lt;style&gt;p { color: teal }&lt;/style&gt;</code></pre></div>
+    <div class="topic-result"><h3>ሥዕላዊ መግለጫ</h3><iframe title="ውስጣዊ እና ውጫዊ CSS · ሥዕላዊ መግለጫ" src="/w3school/assets/demos/html/paint/sheets.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="classes">
+  <h2>ክፍሎች እና መታወቂያዎች</h2>
+  <p>አንድ ክፍል ብዙ ንጥረ ነገሮችን መቧደን ይችላል። መታወቂያ በገጹ ውስጥ ያለውን አንድ አካል ይለያል።</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>የኤችቲኤምኤል ምንጭ</h3><pre dir="ltr"><code>&lt;style&gt;.star{color:teal} #pole{border:2px solid}&lt;/style&gt;
+&lt;b class=&quot;star&quot;&gt;A&lt;/b&gt; &lt;b class=&quot;star&quot; id=&quot;pole&quot;&gt;B&lt;/b&gt;</code></pre><div class="topic-editor" hidden data-edit="HTML አርትዕ" data-run="ውጤቱን አሳይ" data-retry="እንደገና ይሞክሩ"><textarea aria-label="HTML አርትዕ" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTML አርትዕ</button><button type="button" data-reset-topic>ዳግም አስጀምር</button></div></div>
+    <div class="topic-result"><h3>የአሳሽ ቅድመ እይታ</h3><iframe title="ክፍሎች እና መታወቂያዎች · የአሳሽ ቅድመ እይታ" src="/w3school/assets/demos/html/paint/classes.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="link-state">
+  <h2>ቀለሞችን እና ግዛቶችን ያገናኙ</h2>
+  <p>የግዛቱን ለውጥ ለማየት በአገናኙ ላይ ያንዣብቡ ወይም ትርን በመጠቀም ያተኩሩ።</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>የኤችቲኤምኤል ምንጭ</h3><pre dir="ltr"><code>&lt;style&gt;a{color:teal} a:hover,a:focus{color:tomato}&lt;/style&gt;
+&lt;a href=&quot;#moon&quot;&gt;Moon ↓&lt;/a&gt;&lt;p id=&quot;moon&quot;&gt;☾&lt;/p&gt;</code></pre><div class="topic-editor" hidden data-edit="HTML አርትዕ" data-run="ውጤቱን አሳይ" data-retry="እንደገና ይሞክሩ"><textarea aria-label="HTML አርትዕ" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTML አርትዕ</button><button type="button" data-reset-topic>ዳግም አስጀምር</button></div></div>
+    <div class="topic-result"><h3>የአሳሽ ቅድመ እይታ</h3><iframe title="ቀለሞችን እና ግዛቶችን ያገናኙ · የአሳሽ ቅድመ እይታ" src="/w3school/assets/demos/html/paint/link-state.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<nav class="paging"><a href="/w3school/am/html/type-and-color/"><small>ያለፈው ትምህርት</small>የንባብ አይነት እና ቅልቅል ቀለሞች</a><a href="/w3school/am/html/paths/"><small>የሚቀጥለው ትምህርት</small>አገናኞች፣ ዱካዎች እና የተከተቱ ገጾች</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

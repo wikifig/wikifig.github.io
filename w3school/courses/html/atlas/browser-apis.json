@@ -1,0 +1,41 @@
+{
+  "id": "browser-apis",
+  "topics": [
+    {
+      "id": "javascript",
+      "code": "<button id=\"add\">+1</button> <output id=\"n\">0</output>\n<script>add.onclick = () => { n.value = Number(n.value) + 1 };</script>"
+    },
+    {
+      "id": "geolocation",
+      "code": "navigator.geolocation.getCurrentPosition(\n  p => draw(p.coords.latitude, p.coords.longitude),\n  e => showError(e.code)\n);",
+      "demo": "<div class=\"fork\"><b>getCurrentPosition()</b><div><b>✓ · 1.35°, 103.82°</b><b>✕ · PERMISSION_DENIED</b></div></div>",
+      "syntax": "JavaScript"
+    },
+    {
+      "id": "drag",
+      "code": "<button draggable=\"true\" id=\"star\">★</button>\n<button id=\"zone\">▢</button>\n<script>\nstar.ondragstart = e => e.dataTransfer.setData(\"text/plain\",\"★\");\nzone.ondragover = e => e.preventDefault();\nzone.ondrop = e => { e.preventDefault(); zone.textContent=e.dataTransfer.getData(\"text/plain\"); };\nstar.onclick = () => zone.focus(); zone.onclick = () => zone.textContent=\"★\";\n</script>"
+    },
+    {
+      "id": "popover",
+      "code": "<button popovertarget=\"note\">☾ ?</button>\n<div popover id=\"note\">☾　21:00 UTC</div>"
+    },
+    {
+      "id": "storage",
+      "code": "localStorage.setItem(\"sky\",\"Moon\");\nlocalStorage.getItem(\"sky\"); // \"Moon\"\nsessionStorage.setItem(\"step\",\"2\");",
+      "demo": "<div class=\"flow\"><b>setItem</b><i>→</i><b>sky</b><i>→</i><output id=\"store\">Moon</output></div><button id=\"moon\">Moon</button> <button id=\"mars\">Mars</button><script>const model=new Map([[\"sky\",\"Moon\"]]); for(const btn of [moon,mars])btn.onclick=()=>{model.set(\"sky\",btn.textContent);store.value=model.get(\"sky\")}</script>",
+      "syntax": "JavaScript"
+    },
+    {
+      "id": "worker",
+      "code": "// main.js\nconst w = new Worker(\"double.js\");\nw.onmessage = e => display(e.data);\nw.postMessage(21);\n// double.js\nonmessage = e => postMessage(e.data * 2);",
+      "demo": "<div class=\"flow\"><b>main → worker</b><i>×2</i><output id=\"result\">…</output></div><button id=\"send\">21 →</button><script>const url=URL.createObjectURL(new Blob([\"onmessage=e=>postMessage(e.data*2)\"],{type:\"text/javascript\"}));const worker=new Worker(url);worker.onmessage=e=>result.value=e.data;let x=21;send.onclick=()=>{worker.postMessage(x);send.textContent=(++x)+\" →\"}</script>",
+      "syntax": "JavaScript"
+    },
+    {
+      "id": "events",
+      "code": "const stream = new EventSource(\"/sky-stream\");\nstream.onmessage = e => display(e.data);\n// server: text/event-stream\n// data: 21:01 followed by a blank line",
+      "demo": "<div class=\"flow\"><b>Server</b><i>→</i><b>EventSource</b></div><button id=\"tick\">▶</button> <output id=\"clock\">21:00</output><script>let t=0;tick.onclick=()=>clock.value=\"21:\"+String(++t%60).padStart(2,\"0\")</script>",
+      "syntax": "JavaScript"
+    }
+  ]
+}

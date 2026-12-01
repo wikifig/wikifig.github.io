@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="uk" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>Вибір елемента керування форми · HTML в картинках · WikiFig</title>
+<meta name="description" content="Перемикачі з однаковою назвою мають один вибір. Можна встановити обидва прапорці.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/uk/html/form-controls/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/atlas.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/uk/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/uk/html/">HTML</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/uk/html/form-controls/">Вибір елемента керування форми</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="Конспект курсу"><i class="sidebar-icon" aria-hidden="true"></i><span>Конспект курсу</span></summary><nav aria-label="Конспект курсу"><a class="lesson-link" href="/w3school/uk/html/"><span>Огляд курсу</span></a><section><h3>Структура і текст</h3><a class="lesson-link" href="/w3school/uk/html/first-page/"><span class="ordinal">01</span><span>Де починається сторінка?</span></a><a class="lesson-link" href="/w3school/uk/html/dom-tree/"><span class="ordinal">02</span><span>Як теги стають деревом?</span></a><a class="lesson-link" href="/w3school/uk/html/text/"><span class="ordinal">03</span><span>Надайте словам ієрархію</span></a><a class="lesson-link" href="/w3school/uk/html/lists/"><span class="ordinal">04</span><span>Коли порядок має значення?</span></a></section><section><h3>Посилання та дані</h3><a class="lesson-link" href="/w3school/uk/html/links/"><span class="ordinal">05</span><span>Як посилання знаходить ціль?</span></a><a class="lesson-link" href="/w3school/uk/html/images/"><span class="ordinal">06</span><span>Що станеться, якщо зображення відсутнє?</span></a><a class="lesson-link" href="/w3school/uk/html/tables/"><span class="ordinal">07</span><span>Прочитайте таблицю по рядках і стовпчиках</span></a><a class="lesson-link" href="/w3school/uk/html/styles/"><span class="ordinal">08</span><span>Які елементи мають спільний стиль?</span></a></section><section><h3>Макет і взаємодія</h3><a class="lesson-link" href="/w3school/uk/html/landmarks/"><span class="ordinal">09</span><span>Надайте сторінці карту</span></a><a class="lesson-link" href="/w3school/uk/html/forms/"><span class="ordinal">10</span><span>З’єднайте мітку з полем</span></a><a class="lesson-link" href="/w3school/uk/html/details/"><span class="ordinal">11</span><span>Розкрити приховане спостереження</span></a><a class="lesson-link" href="/w3school/uk/html/field-guide/"><span class="ordinal">12</span><span>Створіть власний польовий посібник</span></a></section><section><h3>Ілюстровані розділи</h3><a class="lesson-link" href="/w3school/uk/html/markup/"><span class="ordinal">13</span><span>Файли, елементи та атрибути</span></a><a class="lesson-link" href="/w3school/uk/html/reading/"><span class="ordinal">14</span><span>Текст, цитати та символи</span></a><a class="lesson-link" href="/w3school/uk/html/type-and-color/"><span class="ordinal">15</span><span>Тип читання та змішування кольорів</span></a><a class="lesson-link" href="/w3school/uk/html/paint/"><span class="ordinal">16</span><span>Колір і CSS</span></a><a class="lesson-link" href="/w3school/uk/html/paths/"><span class="ordinal">17</span><span>Посилання, шляхи та вбудовані сторінки</span></a><a class="lesson-link" href="/w3school/uk/html/image-tools/"><span class="ordinal">18</span><span>Зображення та адаптивні джерела</span></a><a class="lesson-link" href="/w3school/uk/html/table-lab/"><span class="ordinal">19</span><span>Анатомія столу</span></a><a class="lesson-link" href="/w3school/uk/html/page-layout/"><span class="ordinal">20</span><span>Макет і адаптивний дизайн</span></a><a class="lesson-link" href="/w3school/uk/html/form-controls/" aria-current="page"><span class="ordinal">21</span><span>Вибір елемента керування форми</span></a><div class="topic-links" role="group" aria-label="Теми в цьому розділі"><a class="" href="#choices">Перемикачі та прапорці</a><a class="" href="#types">Типи введення</a><a class="" href="#fields">Виберіть, список даних і текстове поле</a><a class="" href="#fieldset">Групування пов’язаних полів</a><a class="" href="#validation">Необхідно, діапазон і довжина</a><a class="" href="#attributes">Можна редагувати, лише читати та вимкнено</a><a class="" href="#submission">Перевизначення дії, методу та форми</a><a class="" href="#button">Типи кнопок</a></div><a class="lesson-link" href="/w3school/uk/html/input-reference/"><span class="ordinal">22</span><span>Типи введення та деталі подання</span></a><a class="lesson-link" href="/w3school/uk/html/dialogs/"><span class="ordinal">23</span><span>Кнопки, діалоги та фокус</span></a><a class="lesson-link" href="/w3school/uk/html/vector-media/"><span class="ordinal">24</span><span>Графіка, відео та звук</span></a><a class="lesson-link" href="/w3school/uk/html/inclusive/"><span class="ordinal">25</span><span>Доступність шляхом взаємодії</span></a><a class="lesson-link" href="/w3school/uk/html/browser-apis/"><span class="ordinal">26</span><span>API браузера в картинках</span></a><a class="lesson-link" href="/w3school/uk/html/publishing/"><span class="ordinal">27</span><span>Продуктивність і відкриття</span></a></section><section><h3>Проекти та довідка</h3><a class="lesson-link" href="/w3school/uk/html/mini-projects/"><span class="ordinal">28</span><span>Вісім візуальних проектів</span></a><a class="lesson-link" href="/w3school/uk/html/field-reference/"><span class="ordinal">29</span><span>Візуальна довідка HTML</span></a><a class="lesson-link" href="/w3school/uk/html/reference-map/"><span class="ordinal">30</span><span>Від питання до посилання</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>Вибір елемента керування форми</h1></header><section class="topic-card" id="choices">
+  <h2>Перемикачі та прапорці</h2>
+  <p>Перемикачі з однаковою назвою мають один вибір. Можна встановити обидва прапорці.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Джерело HTML</h3><pre dir="ltr"><code>&lt;label&gt;&lt;input type=&quot;radio&quot; name=&quot;sky&quot; checked&gt; N&lt;/label&gt;
+&lt;label&gt;&lt;input type=&quot;radio&quot; name=&quot;sky&quot;&gt; S&lt;/label&gt;&lt;hr&gt;
+&lt;label&gt;&lt;input type=&quot;checkbox&quot;&gt; A&lt;/label&gt;
+&lt;label&gt;&lt;input type=&quot;checkbox&quot;&gt; B&lt;/label&gt;</code></pre><div class="topic-editor" hidden data-edit="Редагувати HTML" data-run="Показати результат" data-retry="Спробуйте знову"><textarea aria-label="Редагувати HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Редагувати HTML</button><button type="button" data-reset-topic>Скинути</button></div></div>
+    <div class="topic-result"><h3>Попередній перегляд браузера</h3><iframe title="Перемикачі та прапорці · Попередній перегляд браузера" src="/w3school/assets/demos/html/form-controls/choices.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="types">
+  <h2>Типи введення</h2>
+  <p>Дата, номер, діапазон і колір надають браузеру різні елементи керування. Спробуйте змінити кожне значення.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Джерело HTML</h3><pre dir="ltr"><code>&lt;input type=&quot;date&quot; aria-label=&quot;Date&quot;&gt;
+&lt;input type=&quot;number&quot; min=&quot;0&quot; value=&quot;3&quot; aria-label=&quot;Count&quot;&gt;
+&lt;input type=&quot;range&quot; aria-label=&quot;Angle&quot;&gt;
+&lt;input type=&quot;color&quot; value=&quot;#19786b&quot; aria-label=&quot;Color&quot;&gt;</code></pre><div class="topic-editor" hidden data-edit="Редагувати HTML" data-run="Показати результат" data-retry="Спробуйте знову"><textarea aria-label="Редагувати HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Редагувати HTML</button><button type="button" data-reset-topic>Скинути</button></div></div>
+    <div class="topic-result"><h3>Попередній перегляд браузера</h3><iframe title="Типи введення · Попередній перегляд браузера" src="/w3school/assets/demos/html/form-controls/types.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="fields">
+  <h2>Виберіть, список даних і текстове поле</h2>
+  <p>Вибір обмежує вибір. Список даних пропонує значення, але приймає інший текст. Текстове поле зберігає розриви рядків.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Джерело HTML</h3><pre dir="ltr"><code>&lt;select aria-label=&quot;Sky&quot;&gt;&lt;option&gt;Moon&lt;/option&gt;&lt;option&gt;Mars&lt;/option&gt;&lt;/select&gt;
+&lt;input aria-label=&quot;Sky search&quot; list=&quot;sky&quot;&gt;&lt;datalist id=&quot;sky&quot;&gt;&lt;option value=&quot;Moon&quot;&gt;&lt;/datalist&gt;
+&lt;textarea aria-label=&quot;Notes&quot;&gt;21:00
+Moonrise&lt;/textarea&gt;</code></pre><div class="topic-editor" hidden data-edit="Редагувати HTML" data-run="Показати результат" data-retry="Спробуйте знову"><textarea aria-label="Редагувати HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Редагувати HTML</button><button type="button" data-reset-topic>Скинути</button></div></div>
+    <div class="topic-result"><h3>Попередній перегляд браузера</h3><iframe title="Виберіть, список даних і текстове поле · Попередній перегляд браузера" src="/w3school/assets/demos/html/form-controls/fields.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="fieldset">
+  <h2>Групування пов’язаних полів</h2>
+  <p>Набір полів містить пов’язані елементи керування. Його легенда називає групу в цілому.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Джерело HTML</h3><pre dir="ltr"><code>&lt;fieldset&gt;&lt;legend&gt;UTC&lt;/legend&gt;
+&lt;label&gt;Start &lt;input type=&quot;time&quot;&gt;&lt;/label&gt;
+&lt;label&gt;End &lt;input type=&quot;time&quot;&gt;&lt;/label&gt;&lt;/fieldset&gt;</code></pre><div class="topic-editor" hidden data-edit="Редагувати HTML" data-run="Показати результат" data-retry="Спробуйте знову"><textarea aria-label="Редагувати HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Редагувати HTML</button><button type="button" data-reset-topic>Скинути</button></div></div>
+    <div class="topic-result"><h3>Попередній перегляд браузера</h3><iframe title="Групування пов’язаних полів · Попередній перегляд браузера" src="/w3school/assets/demos/html/form-controls/fieldset.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="validation">
+  <h2>Необхідно, діапазон і довжина</h2>
+  <p>Надішліть порожнє значення, а потім значення поза межами. Перевірка веб-переглядача зупиняє обидва.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Джерело HTML</h3><pre dir="ltr"><code>&lt;form&gt;&lt;label&gt;1–9 &lt;input type=&quot;number&quot; required min=&quot;1&quot; max=&quot;9&quot;&gt;&lt;/label&gt;
+&lt;button&gt;✓&lt;/button&gt;&lt;/form&gt;</code></pre><div class="topic-editor" hidden data-edit="Редагувати HTML" data-run="Показати результат" data-retry="Спробуйте знову"><textarea aria-label="Редагувати HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Редагувати HTML</button><button type="button" data-reset-topic>Скинути</button></div></div>
+    <div class="topic-result"><h3>Попередній перегляд браузера</h3><iframe title="Необхідно, діапазон і довжина · Попередній перегляд браузера" src="/w3school/assets/demos/html/form-controls/validation.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="attributes">
+  <h2>Можна редагувати, лише читати та вимкнено</h2>
+  <p>Редагувати можна лише перше поле. Надсилається поле лише для читання; неактивне поле опущено.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Джерело HTML</h3><pre dir="ltr"><code>&lt;input aria-label=&quot;A&quot; name=&quot;a&quot; value=&quot;A&quot;&gt;
+&lt;input aria-label=&quot;B&quot; name=&quot;b&quot; value=&quot;B&quot; readonly&gt;
+&lt;input aria-label=&quot;C&quot; name=&quot;c&quot; value=&quot;C&quot; disabled&gt;</code></pre><div class="topic-editor" hidden data-edit="Редагувати HTML" data-run="Показати результат" data-retry="Спробуйте знову"><textarea aria-label="Редагувати HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Редагувати HTML</button><button type="button" data-reset-topic>Скинути</button></div></div>
+    <div class="topic-result"><h3>Попередній перегляд браузера</h3><iframe title="Можна редагувати, лише читати та вимкнено · Попередній перегляд браузера" src="/w3school/assets/demos/html/form-controls/attributes.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="submission">
+  <h2>Перевизначення дії, методу та форми</h2>
+  <p>Дія вибирає пункт призначення. Кнопка надсилання може замінити метод форми та місце призначення лише для одного надсилання.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Джерело HTML</h3><pre dir="ltr"><code>&lt;form action=&quot;/search&quot; method=&quot;get&quot;&gt;
+ &lt;input name=&quot;q&quot; value=&quot;moon&quot;&gt;
+ &lt;button&gt;GET&lt;/button&gt;
+ &lt;button formaction=&quot;/save&quot; formmethod=&quot;post&quot;&gt;POST&lt;/button&gt;
+&lt;/form&gt;</code></pre></div>
+    <div class="topic-result"><h3>Діаграма</h3><iframe title="Перевизначення дії, методу та форми · Діаграма" src="/w3school/assets/demos/html/form-controls/submission.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="button">
+  <h2>Типи кнопок</h2>
+  <p>Введіть у поле, потім скиньте. Кнопка типу button не має вбудованої дії надсилання.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Джерело HTML</h3><pre dir="ltr"><code>&lt;form&gt;&lt;input aria-label=&quot;Name&quot; value=&quot;Io&quot;&gt;
+&lt;button type=&quot;reset&quot;&gt;Reset&lt;/button&gt;
+&lt;button type=&quot;button&quot;&gt;Button&lt;/button&gt;&lt;/form&gt;</code></pre><div class="topic-editor" hidden data-edit="Редагувати HTML" data-run="Показати результат" data-retry="Спробуйте знову"><textarea aria-label="Редагувати HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Редагувати HTML</button><button type="button" data-reset-topic>Скинути</button></div></div>
+    <div class="topic-result"><h3>Попередній перегляд браузера</h3><iframe title="Типи кнопок · Попередній перегляд браузера" src="/w3school/assets/demos/html/form-controls/button.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<nav class="paging"><a href="/w3school/uk/html/page-layout/"><small>Попередній урок</small>Макет і адаптивний дизайн</a><a href="/w3school/uk/html/input-reference/"><small>Наступний урок</small>Типи введення та деталі подання</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

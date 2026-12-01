@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="scn" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>API dû browser nta mmàggini · HTML &#x27;n mmàggini · WikiFig</title>
+<meta name="description" content="Clicca supra lu buttuni. Lu manijaturi cancia un nodu di uscita; lu restu dâ pàggina arrista ô so postu.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/scn/html/browser-apis/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/atlas.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/scn/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/scn/html/">HTML</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/scn/html/browser-apis/">API dû browser nta mmàggini</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="Schema dû cursu"><i class="sidebar-icon" aria-hidden="true"></i><span>Schema dû cursu</span></summary><nav aria-label="Schema dû cursu"><a class="lesson-link" href="/w3school/scn/html/"><span>Panoramica dû corsu</span></a><section><h3>Struttura e testu</h3><a class="lesson-link" href="/w3school/scn/html/first-page/"><span class="ordinal">01</span><span>Unni accumincia na pàggina?</span></a><a class="lesson-link" href="/w3school/scn/html/dom-tree/"><span class="ordinal">02</span><span>Comu li tag addivèntanu n&#x27;àrvuru?</span></a><a class="lesson-link" href="/w3school/scn/html/text/"><span class="ordinal">03</span><span>Dunari ê palori na girarchìa</span></a><a class="lesson-link" href="/w3school/scn/html/lists/"><span class="ordinal">04</span><span>Quannu importa l&#x27;ordini?</span></a></section><section><h3>Liami e dati</h3><a class="lesson-link" href="/w3school/scn/html/links/"><span class="ordinal">05</span><span>Comu nu link attrova lu so birsagghiu?</span></a><a class="lesson-link" href="/w3school/scn/html/images/"><span class="ordinal">06</span><span>Chi succedi si manca n&#x27;immaggini?</span></a><a class="lesson-link" href="/w3school/scn/html/tables/"><span class="ordinal">07</span><span>Leggi na tàvula pi riga e culonna</span></a><a class="lesson-link" href="/w3school/scn/html/styles/"><span class="ordinal">08</span><span>Quali elementi cunnivìdunu nu stili?</span></a></section><section><h3>Layout e ntirazzioni</h3><a class="lesson-link" href="/w3school/scn/html/landmarks/"><span class="ordinal">09</span><span>Dàricci na mappa â pàggina</span></a><a class="lesson-link" href="/w3school/scn/html/forms/"><span class="ordinal">10</span><span>Cunnetti n&#x27;etichetta a nu campu</span></a><a class="lesson-link" href="/w3school/scn/html/details/"><span class="ordinal">11</span><span>Rivilari n&#x27;ussirvazzioni ammucciata</span></a><a class="lesson-link" href="/w3school/scn/html/field-guide/"><span class="ordinal">12</span><span>Custruisci la tò guida dû campu</span></a></section><section><h3>Capituli illustrati</h3><a class="lesson-link" href="/w3school/scn/html/markup/"><span class="ordinal">13</span><span>File, elimenti e attribbuti</span></a><a class="lesson-link" href="/w3school/scn/html/reading/"><span class="ordinal">14</span><span>Testu, citazzioni e carattiri</span></a><a class="lesson-link" href="/w3school/scn/html/type-and-color/"><span class="ordinal">15</span><span>Tipu di littura e ammiscamentu di culura</span></a><a class="lesson-link" href="/w3school/scn/html/paint/"><span class="ordinal">16</span><span>Culuri e CSS</span></a><a class="lesson-link" href="/w3school/scn/html/paths/"><span class="ordinal">17</span><span>Liami, percorsi e pàggini ncorpurati</span></a><a class="lesson-link" href="/w3school/scn/html/image-tools/"><span class="ordinal">18</span><span>Mmàggini e funti rispunzàbbili</span></a><a class="lesson-link" href="/w3school/scn/html/table-lab/"><span class="ordinal">19</span><span>Anatumìa di na tàula</span></a><a class="lesson-link" href="/w3school/scn/html/page-layout/"><span class="ordinal">20</span><span>Layout e disignu rispunzàbbili</span></a><a class="lesson-link" href="/w3school/scn/html/form-controls/"><span class="ordinal">21</span><span>Scegghiri nu cuntrollu dâ furma</span></a><a class="lesson-link" href="/w3school/scn/html/input-reference/"><span class="ordinal">22</span><span>Tipi di input e dittagghi di prisintazzioni</span></a><a class="lesson-link" href="/w3school/scn/html/dialogs/"><span class="ordinal">23</span><span>Pulsanti, diàlughi e focus</span></a><a class="lesson-link" href="/w3school/scn/html/vector-media/"><span class="ordinal">24</span><span>Grafica, vìdiu e sonu</span></a><a class="lesson-link" href="/w3school/scn/html/inclusive/"><span class="ordinal">25</span><span>Accissibbilità pi ntirazzioni</span></a><a class="lesson-link" href="/w3school/scn/html/browser-apis/" aria-current="page"><span class="ordinal">26</span><span>API dû browser nta mmàggini</span></a><div class="topic-links" role="group" aria-label="Argumenti di stu capitulu"><a class="" href="#javascript">Marcatura, eventu, aggiornamentu</a><a class="" href="#geolocation">Giulucazzioni e pirmissu</a><a class="" href="#drag">Trascina e lassa</a><a class="" href="#popover">Apriri e scartari nu popover</a><a class="" href="#storage">Archiviazzioni lucali e di sissioni</a><a class="" href="#worker">Spustari lu travagghiu fora dû filu principali</a><a class="" href="#events">Eventi mannati dû sirver</a></div><a class="lesson-link" href="/w3school/scn/html/publishing/"><span class="ordinal">27</span><span>Rinnimentu e scuperta</span></a></section><section><h3>Pruggetti e rifirimentu</h3><a class="lesson-link" href="/w3school/scn/html/mini-projects/"><span class="ordinal">28</span><span>Ottu pruggetti visivi</span></a><a class="lesson-link" href="/w3school/scn/html/field-reference/"><span class="ordinal">29</span><span>Rifirimentu HTML visivu</span></a><a class="lesson-link" href="/w3school/scn/html/reference-map/"><span class="ordinal">30</span><span>Di dumanna a rifirimentu</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>API dû browser nta mmàggini</h1></header><section class="topic-card" id="javascript">
+  <h2>Marcatura, eventu, aggiornamentu</h2>
+  <p>Clicca supra lu buttuni. Lu manijaturi cancia un nodu di uscita; lu restu dâ pàggina arrista ô so postu.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Funti HTML</h3><pre dir="ltr"><code>&lt;button id=&quot;add&quot;&gt;+1&lt;/button&gt; &lt;output id=&quot;n&quot;&gt;0&lt;/output&gt;
+&lt;script&gt;add.onclick = () =&gt; { n.value = Number(n.value) + 1 };&lt;/script&gt;</code></pre><div class="topic-editor" hidden data-edit="Mudifica HTML" data-run="Mustra risurtatu" data-retry="Pruva n&#x27;autra vota"><textarea aria-label="Mudifica HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Mudifica HTML</button><button type="button" data-reset-topic>Rizzitta</button></div></div>
+    <div class="topic-result"><h3>Anteprima dû browser</h3><iframe title="Marcatura, eventu, aggiornamentu · Anteprima dû browser" src="/w3school/assets/demos/html/browser-apis/javascript.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="geolocation">
+  <h2>Giulucazzioni e pirmissu</h2>
+  <p>Lu browser dumanna lu pirmissu prima di riturnari li cuurdinati. Sti cuurdinati campioni illustranu na risposta a successu.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>JavaScript</h3><pre dir="ltr"><code>navigator.geolocation.getCurrentPosition(
+  p =&gt; draw(p.coords.latitude, p.coords.longitude),
+  e =&gt; showError(e.code)
+);</code></pre></div>
+    <div class="topic-result"><h3>Schema</h3><iframe title="Giulucazzioni e pirmissu · Schema" src="/w3school/assets/demos/html/browser-apis/geolocation.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="drag">
+  <h2>Trascina e lassa</h2>
+  <p>Trascina la stiḍḍa ô birsagghiu o scegghila cliccannu. Lu birsagghiu di caduta annulla lu dragover accussì po accittari la caduta.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Funti HTML</h3><pre dir="ltr"><code>&lt;button draggable=&quot;true&quot; id=&quot;star&quot;&gt;★&lt;/button&gt;
+&lt;button id=&quot;zone&quot;&gt;▢&lt;/button&gt;
+&lt;script&gt;
+star.ondragstart = e =&gt; e.dataTransfer.setData(&quot;text/plain&quot;,&quot;★&quot;);
+zone.ondragover = e =&gt; e.preventDefault();
+zone.ondrop = e =&gt; { e.preventDefault(); zone.textContent=e.dataTransfer.getData(&quot;text/plain&quot;); };
+star.onclick = () =&gt; zone.focus(); zone.onclick = () =&gt; zone.textContent=&quot;★&quot;;
+&lt;/script&gt;</code></pre><div class="topic-editor" hidden data-edit="Mudifica HTML" data-run="Mustra risurtatu" data-retry="Pruva n&#x27;autra vota"><textarea aria-label="Mudifica HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Mudifica HTML</button><button type="button" data-reset-topic>Rizzitta</button></div></div>
+    <div class="topic-result"><h3>Anteprima dû browser</h3><iframe title="Trascina e lassa · Anteprima dû browser" src="/w3school/assets/demos/html/browser-apis/drag.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="popover">
+  <h2>Apriri e scartari nu popover</h2>
+  <p>Apri la nota, poi premi Escape o clicca fora. Nu popup pò èssiri scartatu senza nu gesturi d&#x27;eventi pirsunalizzatu.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Funti HTML</h3><pre dir="ltr"><code>&lt;button popovertarget=&quot;note&quot;&gt;☾ ?&lt;/button&gt;
+&lt;div popover id=&quot;note&quot;&gt;☾　21:00 UTC&lt;/div&gt;</code></pre><div class="topic-editor" hidden data-edit="Mudifica HTML" data-run="Mustra risurtatu" data-retry="Pruva n&#x27;autra vota"><textarea aria-label="Mudifica HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Mudifica HTML</button><button type="button" data-reset-topic>Rizzitta</button></div></div>
+    <div class="topic-result"><h3>Anteprima dû browser</h3><iframe title="Apriri e scartari nu popover · Anteprima dû browser" src="/w3school/assets/demos/html/browser-apis/popover.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="storage">
+  <h2>Archiviazzioni lucali e di sissioni</h2>
+  <p>Tutti du&#x27; sarbanu li stringi pi chiavi. L&#x27;archiviazzioni lucali pò supravìviri â scheda; l&#x27;archiviazzioni dâ sissioni apparteni a ḍḍa sissioni dâ scheda. Li caselli mùstranu na chiavi sarbata e lu so valuri riturnatu.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>JavaScript</h3><pre dir="ltr"><code>localStorage.setItem(&quot;sky&quot;,&quot;Moon&quot;);
+localStorage.getItem(&quot;sky&quot;); // &quot;Moon&quot;
+sessionStorage.setItem(&quot;step&quot;,&quot;2&quot;);</code></pre></div>
+    <div class="topic-result"><h3>Schema</h3><iframe title="Archiviazzioni lucali e di sissioni · Schema" src="/w3school/assets/demos/html/browser-apis/storage.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="worker">
+  <h2>Spustari lu travagghiu fora dû filu principali</h2>
+  <p>Manna nu nùmmaru a nu travagghiaturi e ricivi u risultatu comu nu messaggiu. Lu travagghiaturi non pò agghiurnari direttamenti lu documentu.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>JavaScript</h3><pre dir="ltr"><code>// main.js
+const w = new Worker(&quot;double.js&quot;);
+w.onmessage = e =&gt; display(e.data);
+w.postMessage(21);
+// double.js
+onmessage = e =&gt; postMessage(e.data * 2);</code></pre></div>
+    <div class="topic-result"><h3>Schema</h3><iframe title="Spustari lu travagghiu fora dû filu principali · Schema" src="/w3school/assets/demos/html/browser-apis/worker.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="events">
+  <h2>Eventi mannati dû sirver</h2>
+  <p>Na cunnissioni pirsistenti porta cchiù eventi dô server ô browser. Clicca nnâ frèccia pi attravirsari n&#x27;illustrazzioni lucali dû flussu.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>JavaScript</h3><pre dir="ltr"><code>const stream = new EventSource(&quot;/sky-stream&quot;);
+stream.onmessage = e =&gt; display(e.data);
+// server: text/event-stream
+// data: 21:01 followed by a blank line</code></pre></div>
+    <div class="topic-result"><h3>Schema</h3><iframe title="Eventi mannati dû sirver · Schema" src="/w3school/assets/demos/html/browser-apis/events.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<nav class="paging"><a href="/w3school/scn/html/inclusive/"><small>Lizziuni pricidenti</small>Accissibbilità pi ntirazzioni</a><a href="/w3school/scn/html/publishing/"><small>Lizziuni appressu</small>Rinnimentu e scuperta</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

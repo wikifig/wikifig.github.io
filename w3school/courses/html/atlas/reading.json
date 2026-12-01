@@ -1,0 +1,31 @@
+{
+  "id": "reading",
+  "topics": [
+    {
+      "id": "paragraphs",
+      "code": "<p>A    B\nC    D</p>\n<pre>A    B\nC    D</pre>"
+    },
+    {
+      "id": "format",
+      "code": "<p>H<sub>2</sub>O · 2<sup>3</sup></p>\n<strong>Alert</strong> <em>now</em> <mark>12:30</mark>\n<del>3</del> <ins>4</ins> <small>km</small>"
+    },
+    {
+      "id": "quotes",
+      "code": "<p><q>Look up.</q> — <cite>Night Atlas</cite></p>\n<blockquote>One lamp, two shadows.</blockquote>"
+    },
+    {
+      "id": "computer-code",
+      "code": "<kbd>Enter</kbd> → <code>2 + 3</code> → <samp>5</samp>"
+    },
+    {
+      "id": "entities",
+      "code": "<p>&lt;h1&gt; · &amp; · &copy;</p>\n<p>&#9733; = ★</p>"
+    },
+    {
+      "id": "utf8",
+      "code": "<meta charset=\"utf-8\">\n<p>🌙</p>",
+      "demo": "<div class=\"flow\"><b>🌙</b><i>→</i><b>U+1F319</b><i>→</i><b>F0 9F 8C 99</b></div>",
+      "reference": "https://www.w3schools.com/tags/ref_charactersets.asp"
+    }
+  ]
+}

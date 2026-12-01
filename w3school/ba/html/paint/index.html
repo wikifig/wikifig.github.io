@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="ba" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>Төҫ һәм CSS · HTML һүрәттәрҙә · WikiFig</title>
+<meta name="description" content="Стиль атрибутын йөрөткән элемент ҡына төҫөн үҙгәртә.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/ba/html/paint/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/atlas.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/ba/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/ba/html/">HTML</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/ba/html/paint/">Төҫ һәм CSS</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="Курс планы ."><i class="sidebar-icon" aria-hidden="true"></i><span>Курс планы .</span></summary><nav aria-label="Курс планы ."><a class="lesson-link" href="/w3school/ba/html/"><span>Курсҡа күҙәтеү</span></a><section><h3>Төҙөлөшө һәм тексы .</h3><a class="lesson-link" href="/w3school/ba/html/first-page/"><span class="ordinal">01</span><span>Бит ҡайҙан башлана?</span></a><a class="lesson-link" href="/w3school/ba/html/dom-tree/"><span class="ordinal">02</span><span>Тегтар нисек ағасҡа әйләнә?</span></a><a class="lesson-link" href="/w3school/ba/html/text/"><span class="ordinal">03</span><span>Һүҙҙәргә иерархия биреү .</span></a><a class="lesson-link" href="/w3school/ba/html/lists/"><span class="ordinal">04</span><span>Ҡасан тәртип мөһим?</span></a></section><section><h3>Һылтанмалар һәм мәғлүмәттәр</h3><a class="lesson-link" href="/w3school/ba/html/links/"><span class="ordinal">05</span><span>Һылтанма нисек үҙ маҡсатын таба?</span></a><a class="lesson-link" href="/w3school/ba/html/images/"><span class="ordinal">06</span><span>Әгәр ҙә образ юҡ икән, нимә була?</span></a><a class="lesson-link" href="/w3school/ba/html/tables/"><span class="ordinal">07</span><span>Таблицаны рәт һәм бағана буйынса уҡыу .</span></a><a class="lesson-link" href="/w3school/ba/html/styles/"><span class="ordinal">08</span><span>Ниндәй элементтар стиль менән бүлешә?</span></a></section><section><h3>Макет һәм үҙ-ара эш итеү</h3><a class="lesson-link" href="/w3school/ba/html/landmarks/"><span class="ordinal">09</span><span>Биткә карта бирегеҙ .</span></a><a class="lesson-link" href="/w3school/ba/html/forms/"><span class="ordinal">10</span><span>Ярлыҡты яланға тоташтырыу</span></a><a class="lesson-link" href="/w3school/ba/html/details/"><span class="ordinal">11</span><span>Йәшерен күҙәтеүҙе асыу .</span></a><a class="lesson-link" href="/w3school/ba/html/field-guide/"><span class="ordinal">12</span><span>Үҙ ялан етәксеһе төҙөү</span></a></section><section><h3>Һүрәтле бүлектәр .</h3><a class="lesson-link" href="/w3school/ba/html/markup/"><span class="ordinal">13</span><span>Файлдар, элементтар һәм атрибуттар</span></a><a class="lesson-link" href="/w3school/ba/html/reading/"><span class="ordinal">14</span><span>Текст, цитаталар һәм персонаждар</span></a><a class="lesson-link" href="/w3school/ba/html/type-and-color/"><span class="ordinal">15</span><span>Уҡыу төрө һәм төҫтәрҙе ҡатыштырыу</span></a><a class="lesson-link" href="/w3school/ba/html/paint/" aria-current="page"><span class="ordinal">16</span><span>Төҫ һәм CSS</span></a><div class="topic-links" role="group" aria-label="Был бүлектәге темалар ."><a class="" href="#inline">Рәт эсендәге стилдәр</a><a class="" href="#color">RGB, HEX һәм HSL</a><a class="" href="#alpha">Непрозрачность һәм төҫ каналдары</a><a class="" href="#sheets">Эске һәм тышҡы CSS</a><a class="" href="#classes">Кластар һәм идентификаторҙар</a><a class="" href="#link-state">Һылтанма төҫтәре һәм хәлдәре</a></div><a class="lesson-link" href="/w3school/ba/html/paths/"><span class="ordinal">17</span><span>Һылтанмалар, юлдар һәм индерелгән биттәр</span></a><a class="lesson-link" href="/w3school/ba/html/image-tools/"><span class="ordinal">18</span><span>Һүрәттәр һәм яуаплы сығанаҡтар</span></a><a class="lesson-link" href="/w3school/ba/html/table-lab/"><span class="ordinal">19</span><span>Таблицаның анатомияһы .</span></a><a class="lesson-link" href="/w3school/ba/html/page-layout/"><span class="ordinal">20</span><span>Макет һәм яуаплы дизайн</span></a><a class="lesson-link" href="/w3school/ba/html/form-controls/"><span class="ordinal">21</span><span>Форма контролен һайлау</span></a><a class="lesson-link" href="/w3school/ba/html/input-reference/"><span class="ordinal">22</span><span>Типтары индереү һәм тапшырыу ентеклелеге</span></a><a class="lesson-link" href="/w3school/ba/html/dialogs/"><span class="ordinal">23</span><span>Төймәләр, диалогтар һәм фокус</span></a><a class="lesson-link" href="/w3school/ba/html/vector-media/"><span class="ordinal">24</span><span>Графика, видео һәм тауыш</span></a><a class="lesson-link" href="/w3school/ba/html/inclusive/"><span class="ordinal">25</span><span>Үҙ-ара эш итеү юлы менән ҡулланыу мөмкинлеге</span></a><a class="lesson-link" href="/w3school/ba/html/browser-apis/"><span class="ordinal">26</span><span>Браузер API-лары һүрәттәрҙә</span></a><a class="lesson-link" href="/w3school/ba/html/publishing/"><span class="ordinal">27</span><span>Башҡарыу һәм асыш</span></a></section><section><h3>Проекттар һәм белешмә</h3><a class="lesson-link" href="/w3school/ba/html/mini-projects/"><span class="ordinal">28</span><span>Һигеҙ визуаль проект .</span></a><a class="lesson-link" href="/w3school/ba/html/field-reference/"><span class="ordinal">29</span><span>Визуаль HTML һылтанмаһы</span></a><a class="lesson-link" href="/w3school/ba/html/reference-map/"><span class="ordinal">30</span><span>Һорауҙан белешмәгә тиклем .</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>Төҫ һәм CSS</h1></header><section class="topic-card" id="inline">
+  <h2>Рәт эсендәге стилдәр</h2>
+  <p>Стиль атрибутын йөрөткән элемент ҡына төҫөн үҙгәртә.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML сығанағы</h3><pre dir="ltr"><code>&lt;b&gt;Moon&lt;/b&gt; · &lt;b style=&quot;color:teal&quot;&gt;Moon&lt;/b&gt;</code></pre><div class="topic-editor" hidden data-edit="HTML мөхәррирләү" data-run="Һөҙөмтә күрһәтеү" data-retry="Яңынан тырышып ҡара"><textarea aria-label="HTML мөхәррирләү" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTML мөхәррирләү</button><button type="button" data-reset-topic>Сброс</button></div></div>
+    <div class="topic-result"><h3>Браузерҙы алдан ҡарау</h3><iframe title="Рәт эсендәге стилдәр · Браузерҙы алдан ҡарау" src="/w3school/assets/demos/html/paint/inline.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="color">
+  <h2>RGB, HEX һәм HSL</h2>
+  <p>Өс нотация тап шул уҡ ҡыҙыл төҫтө һүрәтләй. RGB-ла һуңғы ике канал тигеҙ өлөш индерә.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML сығанағы</h3><pre dir="ltr"><code>&lt;b style=&quot;background:rgb(0,128,128)&quot;&gt;RGB&lt;/b&gt;
+&lt;b style=&quot;background:#008080&quot;&gt;HEX&lt;/b&gt;
+&lt;b style=&quot;background:hsl(180 100% 25%)&quot;&gt;HSL&lt;/b&gt;</code></pre></div>
+    <div class="topic-result"><h3>Схема</h3><iframe title="RGB, HEX һәм HSL · Схема" src="/w3school/assets/demos/html/paint/color.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="alpha">
+  <h2>Непрозрачность һәм төҫ каналдары</h2>
+  <p>Төҫтө даими тотоғоҙ. Альфаны арттырыу фондың аҙыраҡ өлөшөн күрһәтергә мөмкинлек бирә.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML сығанағы</h3><pre dir="ltr"><code>&lt;div style=&quot;background:rgb(0 128 128 / .2)&quot;&gt;20%&lt;/div&gt;
+&lt;div style=&quot;background:rgb(0 128 128 / .5)&quot;&gt;50%&lt;/div&gt;
+&lt;div style=&quot;background:rgb(0 128 128 / 1)&quot;&gt;100%&lt;/div&gt;</code></pre><div class="topic-editor" hidden data-edit="HTML мөхәррирләү" data-run="Һөҙөмтә күрһәтеү" data-retry="Яңынан тырышып ҡара"><textarea aria-label="HTML мөхәррирләү" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTML мөхәррирләү</button><button type="button" data-reset-topic>Сброс</button></div></div>
+    <div class="topic-result"><h3>Браузерҙы алдан ҡарау</h3><iframe title="Непрозрачность һәм төҫ каналдары · Браузерҙы алдан ҡарау" src="/w3school/assets/demos/html/paint/alpha.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="sheets">
+  <h2>Эске һәм тышҡы CSS</h2>
+  <p>Стиль элементы бер документта йәшәй. Һылтанмалы стиль таблицаһы күп биттәргә бер үк тышҡы ҡиәфәт бирә ала.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML сығанағы</h3><pre dir="ltr"><code>&lt;link rel=&quot;stylesheet&quot; href=&quot;atlas.css&quot;&gt;
+&lt;style&gt;p { color: teal }&lt;/style&gt;</code></pre></div>
+    <div class="topic-result"><h3>Схема</h3><iframe title="Эске һәм тышҡы CSS · Схема" src="/w3school/assets/demos/html/paint/sheets.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="classes">
+  <h2>Кластар һәм идентификаторҙар</h2>
+  <p>Класс бер нисә элементты төркөмләй ала. Идентификатор бит эсендәге бер элементты билдәләй.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML сығанағы</h3><pre dir="ltr"><code>&lt;style&gt;.star{color:teal} #pole{border:2px solid}&lt;/style&gt;
+&lt;b class=&quot;star&quot;&gt;A&lt;/b&gt; &lt;b class=&quot;star&quot; id=&quot;pole&quot;&gt;B&lt;/b&gt;</code></pre><div class="topic-editor" hidden data-edit="HTML мөхәррирләү" data-run="Һөҙөмтә күрһәтеү" data-retry="Яңынан тырышып ҡара"><textarea aria-label="HTML мөхәррирләү" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTML мөхәррирләү</button><button type="button" data-reset-topic>Сброс</button></div></div>
+    <div class="topic-result"><h3>Браузерҙы алдан ҡарау</h3><iframe title="Кластар һәм идентификаторҙар · Браузерҙы алдан ҡарау" src="/w3school/assets/demos/html/paint/classes.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="link-state">
+  <h2>Һылтанма төҫтәре һәм хәлдәре</h2>
+  <p>Һылтанма өҫтөндә йәки уны фокусировать ярҙамында Tab дәүләт үҙгәрештәрен күрергә.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML сығанағы</h3><pre dir="ltr"><code>&lt;style&gt;a{color:teal} a:hover,a:focus{color:tomato}&lt;/style&gt;
+&lt;a href=&quot;#moon&quot;&gt;Moon ↓&lt;/a&gt;&lt;p id=&quot;moon&quot;&gt;☾&lt;/p&gt;</code></pre><div class="topic-editor" hidden data-edit="HTML мөхәррирләү" data-run="Һөҙөмтә күрһәтеү" data-retry="Яңынан тырышып ҡара"><textarea aria-label="HTML мөхәррирләү" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTML мөхәррирләү</button><button type="button" data-reset-topic>Сброс</button></div></div>
+    <div class="topic-result"><h3>Браузерҙы алдан ҡарау</h3><iframe title="Һылтанма төҫтәре һәм хәлдәре · Браузерҙы алдан ҡарау" src="/w3school/assets/demos/html/paint/link-state.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<nav class="paging"><a href="/w3school/ba/html/type-and-color/"><small>Үткән дәрес .</small>Уҡыу төрө һәм төҫтәрҙе ҡатыштырыу</a><a href="/w3school/ba/html/paths/"><small>Киләһе дәрес .</small>Һылтанмалар, юлдар һәм индерелгән биттәр</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

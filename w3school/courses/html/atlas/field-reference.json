@@ -1,0 +1,42 @@
+{
+  "id": "field-reference",
+  "topics": [
+    {
+      "id": "tags",
+      "code": "<h2>Moon</h2><p>21:00 UTC</p>\n<a href=\"#io\">Io ↓</a> <button id=\"io\">Io</button>",
+      "reference": "https://www.w3schools.com/tags/default.asp"
+    },
+    {
+      "id": "global",
+      "code": "<time id=\"rise\" class=\"utc\" title=\"Moonrise\" datetime=\"2030-05-08T21:00Z\">21:00 UTC</time>",
+      "reference": "https://www.w3schools.com/tags/ref_standardattributes.asp"
+    },
+    {
+      "id": "listeners",
+      "code": "<button id=\"tap\">☾</button> <input id=\"msg\" aria-label=\"Text\">\n<output id=\"evt\">…</output>\n<script>tap.onclick=e=>evt.value=e.type;\nmsg.oninput=e=>evt.value=e.type;</script>",
+      "reference": "https://www.w3schools.com/tags/ref_eventattributes.asp"
+    },
+    {
+      "id": "support",
+      "code": "<output id=\"result\"></output>\n<script>result.value = \"showPopover\" in HTMLElement.prototype ? \"popover ✓\" : \"fallback\";</script>",
+      "reference": "https://www.w3schools.com/tags/ref_html_browsersupport.asp"
+    },
+    {
+      "id": "keys",
+      "code": "<button onclick=\"this.textContent='A ✓'\">A</button>\n<button onclick=\"this.textContent='B ✓'\">B</button>",
+      "reference": "https://www.w3schools.com/tags/ref_keyboardshortcuts.asp"
+    },
+    {
+      "id": "doctype",
+      "code": "<!doctype html>\n<output id=\"mode\"></output>\n<script>mode.value=document.compatMode;</script>",
+      "reference": "https://www.w3schools.com/tags/ref_html_dtd.asp",
+      "demo": "<div class=\"fork\"><b>document.compatMode</b><div><b>&lt;!doctype html&gt; → CSS1Compat</b><b>∅ → BackCompat</b></div></div>"
+    },
+    {
+      "id": "color-names",
+      "code": "<span style=\"color:teal\">teal</span>\n<span style=\"color:coral\">coral</span>\n<span style=\"color:navy\">navy</span>",
+      "demo": "<div class=\"swatches\"><b style=\"background:teal\">teal</b><b style=\"background:coral;color:#222\">coral</b><b style=\"background:navy\">navy</b></div>",
+      "reference": "https://www.w3schools.com/tags/ref_colornames.asp"
+    }
+  ]
+}

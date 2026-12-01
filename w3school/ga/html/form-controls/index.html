@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="ga" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>Rialú foirm a roghnú · Html i pictiúir · WikiFig</title>
+<meta name="description" content="Roinneann cnaipí raidió leis an ainm céanna rogha amháin. Is féidir an dá bhosca tic a roghnú.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/ga/html/form-controls/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/atlas.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/ga/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/ga/html/">HTML</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/ga/html/form-controls/">Rialú foirm a roghnú</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="Imlíne an chúrsa"><i class="sidebar-icon" aria-hidden="true"></i><span>Imlíne an chúrsa</span></summary><nav aria-label="Imlíne an chúrsa"><a class="lesson-link" href="/w3school/ga/html/"><span>Forbhreathnú ar an gcúrsa</span></a><section><h3>Struchtúr agus téacs</h3><a class="lesson-link" href="/w3school/ga/html/first-page/"><span class="ordinal">01</span><span>Cá dtosaíonn leathanach?</span></a><a class="lesson-link" href="/w3school/ga/html/dom-tree/"><span class="ordinal">02</span><span>Conas a dhéantar clibeanna mar chrann?</span></a><a class="lesson-link" href="/w3school/ga/html/text/"><span class="ordinal">03</span><span>Tabhair ordlathas do na focail</span></a><a class="lesson-link" href="/w3school/ga/html/lists/"><span class="ordinal">04</span><span>Cathain a bhíonn an t-ordú tábhachtach?</span></a></section><section><h3>Naisc agus sonraí</h3><a class="lesson-link" href="/w3school/ga/html/links/"><span class="ordinal">05</span><span>Conas a aimsíonn nasc a sprioc?</span></a><a class="lesson-link" href="/w3school/ga/html/images/"><span class="ordinal">06</span><span>Cad a tharlaíonn má bhíonn íomhá ar iarraidh?</span></a><a class="lesson-link" href="/w3school/ga/html/tables/"><span class="ordinal">07</span><span>Léigh tábla de réir a chéile agus colúin</span></a><a class="lesson-link" href="/w3school/ga/html/styles/"><span class="ordinal">08</span><span>Cé na heilimintí a roinneann stíl?</span></a></section><section><h3>Leagan amach agus idirghníomhú</h3><a class="lesson-link" href="/w3school/ga/html/landmarks/"><span class="ordinal">09</span><span>Tabhair léarscáil don leathanach</span></a><a class="lesson-link" href="/w3school/ga/html/forms/"><span class="ordinal">10</span><span>Ceangail lipéad le réimse</span></a><a class="lesson-link" href="/w3school/ga/html/details/"><span class="ordinal">11</span><span>Nocht breathnóireacht i bhfolach</span></a><a class="lesson-link" href="/w3school/ga/html/field-guide/"><span class="ordinal">12</span><span>Tóg do threoir réimse féin</span></a></section><section><h3>Caibidlí léirithe</h3><a class="lesson-link" href="/w3school/ga/html/markup/"><span class="ordinal">13</span><span>Comhaid, gnéithe agus tréithe</span></a><a class="lesson-link" href="/w3school/ga/html/reading/"><span class="ordinal">14</span><span>Téacs, athfhriotail agus carachtair</span></a><a class="lesson-link" href="/w3school/ga/html/type-and-color/"><span class="ordinal">15</span><span>Cineál a léamh agus dathanna a mheascadh</span></a><a class="lesson-link" href="/w3school/ga/html/paint/"><span class="ordinal">16</span><span>Dath agus CSS</span></a><a class="lesson-link" href="/w3school/ga/html/paths/"><span class="ordinal">17</span><span>Naisc, cosáin agus leathanaigh leabaithe</span></a><a class="lesson-link" href="/w3school/ga/html/image-tools/"><span class="ordinal">18</span><span>Íomhánna agus foinsí sofhreagracha</span></a><a class="lesson-link" href="/w3school/ga/html/table-lab/"><span class="ordinal">19</span><span>Anatamaíocht tábla</span></a><a class="lesson-link" href="/w3school/ga/html/page-layout/"><span class="ordinal">20</span><span>Leagan amach agus dearadh sofhreagrach</span></a><a class="lesson-link" href="/w3school/ga/html/form-controls/" aria-current="page"><span class="ordinal">21</span><span>Rialú foirm a roghnú</span></a><div class="topic-links" role="group" aria-label="Ábhair sa chaibidil seo"><a class="" href="#choices">Cnaipí raidió agus ticbhoscaí</a><a class="" href="#types">Cineálacha ionchuir</a><a class="" href="#fields">Roghnaigh, datalist agus textarea</a><a class="" href="#fieldset">Réimsí gaolmhara a ghrúpáil</a><a class="" href="#validation">Riachtanach, raon agus fad</a><a class="" href="#attributes">In eagar, inléite amháin agus díchumasaithe</a><a class="" href="#submission">Sáraítear gníomh, modh agus foirm</a><a class="" href="#button">Cineálacha cnaipí</a></div><a class="lesson-link" href="/w3school/ga/html/input-reference/"><span class="ordinal">22</span><span>Cineálacha ionchuir agus sonraí aighneachta</span></a><a class="lesson-link" href="/w3school/ga/html/dialogs/"><span class="ordinal">23</span><span>Cnaipí, dialóga agus fócas</span></a><a class="lesson-link" href="/w3school/ga/html/vector-media/"><span class="ordinal">24</span><span>Grafaicí, físeáin agus fuaim</span></a><a class="lesson-link" href="/w3school/ga/html/inclusive/"><span class="ordinal">25</span><span>Inrochtaineacht trí idirghníomhú</span></a><a class="lesson-link" href="/w3school/ga/html/browser-apis/"><span class="ordinal">26</span><span>APIs brabhsálaí i pictiúir</span></a><a class="lesson-link" href="/w3school/ga/html/publishing/"><span class="ordinal">27</span><span>Feidhmíocht agus fionnachtain</span></a></section><section><h3>Tionscadail agus tagairt</h3><a class="lesson-link" href="/w3school/ga/html/mini-projects/"><span class="ordinal">28</span><span>Ocht dtionscadal amhairc</span></a><a class="lesson-link" href="/w3school/ga/html/field-reference/"><span class="ordinal">29</span><span>Tagairt HTML amhairc</span></a><a class="lesson-link" href="/w3school/ga/html/reference-map/"><span class="ordinal">30</span><span>Ó cheist go tagairt</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>Rialú foirm a roghnú</h1></header><section class="topic-card" id="choices">
+  <h2>Cnaipí raidió agus ticbhoscaí</h2>
+  <p>Roinneann cnaipí raidió leis an ainm céanna rogha amháin. Is féidir an dá bhosca tic a roghnú.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Foinse HTML</h3><pre dir="ltr"><code>&lt;label&gt;&lt;input type=&quot;radio&quot; name=&quot;sky&quot; checked&gt; N&lt;/label&gt;
+&lt;label&gt;&lt;input type=&quot;radio&quot; name=&quot;sky&quot;&gt; S&lt;/label&gt;&lt;hr&gt;
+&lt;label&gt;&lt;input type=&quot;checkbox&quot;&gt; A&lt;/label&gt;
+&lt;label&gt;&lt;input type=&quot;checkbox&quot;&gt; B&lt;/label&gt;</code></pre><div class="topic-editor" hidden data-edit="Cuir HTML in eagar" data-run="Taispeáin toradh" data-retry="Bain triail eile as"><textarea aria-label="Cuir HTML in eagar" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Cuir HTML in eagar</button><button type="button" data-reset-topic>Athshocraigh</button></div></div>
+    <div class="topic-result"><h3>Réamhamharc brabhsálaí</h3><iframe title="Cnaipí raidió agus ticbhoscaí · Réamhamharc brabhsálaí" src="/w3school/assets/demos/html/form-controls/choices.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="types">
+  <h2>Cineálacha ionchuir</h2>
+  <p>Tugann dáta, uimhir, raon agus dath gach ceann díobh rialú difriúil don bhrabhsálaí. Bain triail as gach luach a athrú.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Foinse HTML</h3><pre dir="ltr"><code>&lt;input type=&quot;date&quot; aria-label=&quot;Date&quot;&gt;
+&lt;input type=&quot;number&quot; min=&quot;0&quot; value=&quot;3&quot; aria-label=&quot;Count&quot;&gt;
+&lt;input type=&quot;range&quot; aria-label=&quot;Angle&quot;&gt;
+&lt;input type=&quot;color&quot; value=&quot;#19786b&quot; aria-label=&quot;Color&quot;&gt;</code></pre><div class="topic-editor" hidden data-edit="Cuir HTML in eagar" data-run="Taispeáin toradh" data-retry="Bain triail eile as"><textarea aria-label="Cuir HTML in eagar" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Cuir HTML in eagar</button><button type="button" data-reset-topic>Athshocraigh</button></div></div>
+    <div class="topic-result"><h3>Réamhamharc brabhsálaí</h3><iframe title="Cineálacha ionchuir · Réamhamharc brabhsálaí" src="/w3school/assets/demos/html/form-controls/types.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="fields">
+  <h2>Roghnaigh, datalist agus textarea</h2>
+  <p>Cuireann rogha srian leis an rogha. Molann datalist luachanna ach glacann sé le téacs eile. Caomhnaíonn textarea sosanna líne.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Foinse HTML</h3><pre dir="ltr"><code>&lt;select aria-label=&quot;Sky&quot;&gt;&lt;option&gt;Moon&lt;/option&gt;&lt;option&gt;Mars&lt;/option&gt;&lt;/select&gt;
+&lt;input aria-label=&quot;Sky search&quot; list=&quot;sky&quot;&gt;&lt;datalist id=&quot;sky&quot;&gt;&lt;option value=&quot;Moon&quot;&gt;&lt;/datalist&gt;
+&lt;textarea aria-label=&quot;Notes&quot;&gt;21:00
+Moonrise&lt;/textarea&gt;</code></pre><div class="topic-editor" hidden data-edit="Cuir HTML in eagar" data-run="Taispeáin toradh" data-retry="Bain triail eile as"><textarea aria-label="Cuir HTML in eagar" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Cuir HTML in eagar</button><button type="button" data-reset-topic>Athshocraigh</button></div></div>
+    <div class="topic-result"><h3>Réamhamharc brabhsálaí</h3><iframe title="Roghnaigh, datalist agus textarea · Réamhamharc brabhsálaí" src="/w3school/assets/demos/html/form-controls/fields.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="fieldset">
+  <h2>Réimsí gaolmhara a ghrúpáil</h2>
+  <p>Tá rialuithe gaolmhara faoi iamh ag tacar páirce. Ainmníonn a finscéal an grúpa ina iomláine.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Foinse HTML</h3><pre dir="ltr"><code>&lt;fieldset&gt;&lt;legend&gt;UTC&lt;/legend&gt;
+&lt;label&gt;Start &lt;input type=&quot;time&quot;&gt;&lt;/label&gt;
+&lt;label&gt;End &lt;input type=&quot;time&quot;&gt;&lt;/label&gt;&lt;/fieldset&gt;</code></pre><div class="topic-editor" hidden data-edit="Cuir HTML in eagar" data-run="Taispeáin toradh" data-retry="Bain triail eile as"><textarea aria-label="Cuir HTML in eagar" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Cuir HTML in eagar</button><button type="button" data-reset-topic>Athshocraigh</button></div></div>
+    <div class="topic-result"><h3>Réamhamharc brabhsálaí</h3><iframe title="Réimsí gaolmhara a ghrúpáil · Réamhamharc brabhsálaí" src="/w3school/assets/demos/html/form-controls/fieldset.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="validation">
+  <h2>Riachtanach, raon agus fad</h2>
+  <p>Cuir isteach luach folamh agus ansin luach lasmuigh de na teorainneacha. Stopann bailíochtú brabhsálaí an dá cheann.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Foinse HTML</h3><pre dir="ltr"><code>&lt;form&gt;&lt;label&gt;1–9 &lt;input type=&quot;number&quot; required min=&quot;1&quot; max=&quot;9&quot;&gt;&lt;/label&gt;
+&lt;button&gt;✓&lt;/button&gt;&lt;/form&gt;</code></pre><div class="topic-editor" hidden data-edit="Cuir HTML in eagar" data-run="Taispeáin toradh" data-retry="Bain triail eile as"><textarea aria-label="Cuir HTML in eagar" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Cuir HTML in eagar</button><button type="button" data-reset-topic>Athshocraigh</button></div></div>
+    <div class="topic-result"><h3>Réamhamharc brabhsálaí</h3><iframe title="Riachtanach, raon agus fad · Réamhamharc brabhsálaí" src="/w3school/assets/demos/html/form-controls/validation.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="attributes">
+  <h2>In eagar, inléite amháin agus díchumasaithe</h2>
+  <p>Ní féidir ach an chéad réimse a chur in eagar. Cuirtear isteach réimse inléite amháin; fágtar réimse faoi mhíchumas ar lár.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Foinse HTML</h3><pre dir="ltr"><code>&lt;input aria-label=&quot;A&quot; name=&quot;a&quot; value=&quot;A&quot;&gt;
+&lt;input aria-label=&quot;B&quot; name=&quot;b&quot; value=&quot;B&quot; readonly&gt;
+&lt;input aria-label=&quot;C&quot; name=&quot;c&quot; value=&quot;C&quot; disabled&gt;</code></pre><div class="topic-editor" hidden data-edit="Cuir HTML in eagar" data-run="Taispeáin toradh" data-retry="Bain triail eile as"><textarea aria-label="Cuir HTML in eagar" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Cuir HTML in eagar</button><button type="button" data-reset-topic>Athshocraigh</button></div></div>
+    <div class="topic-result"><h3>Réamhamharc brabhsálaí</h3><iframe title="In eagar, inléite amháin agus díchumasaithe · Réamhamharc brabhsálaí" src="/w3school/assets/demos/html/form-controls/attributes.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="submission">
+  <h2>Sáraítear gníomh, modh agus foirm</h2>
+  <p>Roghnaíonn Gníomh an ceann scríbe. Is féidir leis an gcnaipe seo an modh foirme agus an ceann scríbe a shárú le haghaidh aighneacht amháin.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Foinse HTML</h3><pre dir="ltr"><code>&lt;form action=&quot;/search&quot; method=&quot;get&quot;&gt;
+ &lt;input name=&quot;q&quot; value=&quot;moon&quot;&gt;
+ &lt;button&gt;GET&lt;/button&gt;
+ &lt;button formaction=&quot;/save&quot; formmethod=&quot;post&quot;&gt;POST&lt;/button&gt;
+&lt;/form&gt;</code></pre></div>
+    <div class="topic-result"><h3>Léaráid</h3><iframe title="Sáraítear gníomh, modh agus foirm · Léaráid" src="/w3school/assets/demos/html/form-controls/submission.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="button">
+  <h2>Cineálacha cnaipí</h2>
+  <p>Cineál sa réimse, ansin athshocrú. Níl aon ghníomh cuir isteach ionsuite ag cnaipe cineáil.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Foinse HTML</h3><pre dir="ltr"><code>&lt;form&gt;&lt;input aria-label=&quot;Name&quot; value=&quot;Io&quot;&gt;
+&lt;button type=&quot;reset&quot;&gt;Reset&lt;/button&gt;
+&lt;button type=&quot;button&quot;&gt;Button&lt;/button&gt;&lt;/form&gt;</code></pre><div class="topic-editor" hidden data-edit="Cuir HTML in eagar" data-run="Taispeáin toradh" data-retry="Bain triail eile as"><textarea aria-label="Cuir HTML in eagar" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Cuir HTML in eagar</button><button type="button" data-reset-topic>Athshocraigh</button></div></div>
+    <div class="topic-result"><h3>Réamhamharc brabhsálaí</h3><iframe title="Cineálacha cnaipí · Réamhamharc brabhsálaí" src="/w3school/assets/demos/html/form-controls/button.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<nav class="paging"><a href="/w3school/ga/html/page-layout/"><small>Ceacht roimhe seo</small>Leagan amach agus dearadh sofhreagrach</a><a href="/w3school/ga/html/input-reference/"><small>An chéad cheacht eile</small>Cineálacha ionchuir agus sonraí aighneachta</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

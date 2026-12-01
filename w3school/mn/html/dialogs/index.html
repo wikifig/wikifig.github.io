@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="mn" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>Товчлуур, харилцах цонх, фокус · Зурган дээрх HTML · WikiFig</title>
+<meta name="description" content="Харилцах цонхыг нээнэ үү. Энэ нь загварлаг боловч анхаарал нь дотроо үлддэг; хаах товчлуур эсвэл Escape нь таныг хуудас руу буцаана.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/mn/html/dialogs/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/atlas.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/mn/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/mn/html/">HTML</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/mn/html/dialogs/">Товчлуур, харилцах цонх, фокус</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="Хичээлийн тойм"><i class="sidebar-icon" aria-hidden="true"></i><span>Хичээлийн тойм</span></summary><nav aria-label="Хичээлийн тойм"><a class="lesson-link" href="/w3school/mn/html/"><span>Курсын тойм</span></a><section><h3>Бүтэц ба текст</h3><a class="lesson-link" href="/w3school/mn/html/first-page/"><span class="ordinal">01</span><span>Хуудас хаанаас эхэлдэг вэ?</span></a><a class="lesson-link" href="/w3school/mn/html/dom-tree/"><span class="ordinal">02</span><span>Шошго хэрхэн мод болдог вэ?</span></a><a class="lesson-link" href="/w3school/mn/html/text/"><span class="ordinal">03</span><span>Үгсийн шатлалыг өг</span></a><a class="lesson-link" href="/w3school/mn/html/lists/"><span class="ordinal">04</span><span>Захиалга хэзээ чухал вэ?</span></a></section><section><h3>Холбоос ба өгөгдөл</h3><a class="lesson-link" href="/w3school/mn/html/links/"><span class="ordinal">05</span><span>Холбоос зорилгоо хэрхэн олох вэ?</span></a><a class="lesson-link" href="/w3school/mn/html/images/"><span class="ordinal">06</span><span>Хэрэв зураг байхгүй бол яах вэ?</span></a><a class="lesson-link" href="/w3school/mn/html/tables/"><span class="ordinal">07</span><span>Хүснэгтийг мөр, баганаар уншина уу</span></a><a class="lesson-link" href="/w3school/mn/html/styles/"><span class="ordinal">08</span><span>Аль элементүүд нь хэв маягийг хуваалцдаг вэ?</span></a></section><section><h3>Зохион байгуулалт ба харилцан үйлчлэл</h3><a class="lesson-link" href="/w3school/mn/html/landmarks/"><span class="ordinal">09</span><span>Хуудсанд газрын зураг өг</span></a><a class="lesson-link" href="/w3school/mn/html/forms/"><span class="ordinal">10</span><span>Талбарт шошгыг холбоно уу</span></a><a class="lesson-link" href="/w3school/mn/html/details/"><span class="ordinal">11</span><span>Нуугдсан ажиглалтыг илчлэх</span></a><a class="lesson-link" href="/w3school/mn/html/field-guide/"><span class="ordinal">12</span><span>Өөрийнхөө талбайн хөтөчийг бүтээ</span></a></section><section><h3>Зурагтай бүлгүүд</h3><a class="lesson-link" href="/w3school/mn/html/markup/"><span class="ordinal">13</span><span>Файлууд, элементүүд болон шинж чанарууд</span></a><a class="lesson-link" href="/w3school/mn/html/reading/"><span class="ordinal">14</span><span>Текст, ишлэл, дүрүүд</span></a><a class="lesson-link" href="/w3school/mn/html/type-and-color/"><span class="ordinal">15</span><span>Унших төрөл ба өнгө холих</span></a><a class="lesson-link" href="/w3school/mn/html/paint/"><span class="ordinal">16</span><span>Өнгө ба CSS</span></a><a class="lesson-link" href="/w3school/mn/html/paths/"><span class="ordinal">17</span><span>Холбоосууд, замууд болон суулгагдсан хуудаснууд</span></a><a class="lesson-link" href="/w3school/mn/html/image-tools/"><span class="ordinal">18</span><span>Зураг болон хариу үйлдэл үзүүлэх эх сурвалжууд</span></a><a class="lesson-link" href="/w3school/mn/html/table-lab/"><span class="ordinal">19</span><span>Ширээний анатоми</span></a><a class="lesson-link" href="/w3school/mn/html/page-layout/"><span class="ordinal">20</span><span>Зохион байгуулалт, мэдрэмжтэй дизайн</span></a><a class="lesson-link" href="/w3school/mn/html/form-controls/"><span class="ordinal">21</span><span>Маягтын хяналтыг сонгох</span></a><a class="lesson-link" href="/w3school/mn/html/input-reference/"><span class="ordinal">22</span><span>Оролтын төрөл ба мэдүүлгийн дэлгэрэнгүй</span></a><a class="lesson-link" href="/w3school/mn/html/dialogs/" aria-current="page"><span class="ordinal">23</span><span>Товчлуур, харилцах цонх, фокус</span></a><div class="topic-links" role="group" aria-label="Энэ бүлгийн сэдвүүд"><a class="" href="#dialog">Модаль харилцах цонхнууд</a><a class="" href="#progress">Ахиц дэвшил ба хэмжилт</a><a class="" href="#output">Оролтоос гаралт хүртэл</a></div><a class="lesson-link" href="/w3school/mn/html/vector-media/"><span class="ordinal">24</span><span>График, видео, дуу</span></a><a class="lesson-link" href="/w3school/mn/html/inclusive/"><span class="ordinal">25</span><span>Харилцан үйлдлээр хүртээмжтэй байх</span></a><a class="lesson-link" href="/w3school/mn/html/browser-apis/"><span class="ordinal">26</span><span>Зураг дээрх хөтчийн API</span></a><a class="lesson-link" href="/w3school/mn/html/publishing/"><span class="ordinal">27</span><span>Гүйцэтгэл ба нээлт</span></a></section><section><h3>Төсөл ба лавлагаа</h3><a class="lesson-link" href="/w3school/mn/html/mini-projects/"><span class="ordinal">28</span><span>Найман харааны төсөл</span></a><a class="lesson-link" href="/w3school/mn/html/field-reference/"><span class="ordinal">29</span><span>Visual HTML лавлагаа</span></a><a class="lesson-link" href="/w3school/mn/html/reference-map/"><span class="ordinal">30</span><span>Асуултаас лавлагаа хүртэл</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>Товчлуур, харилцах цонх, фокус</h1></header><section class="topic-card" id="dialog">
+  <h2>Модаль харилцах цонхнууд</h2>
+  <p>Харилцах цонхыг нээнэ үү. Энэ нь загварлаг боловч анхаарал нь дотроо үлддэг; хаах товчлуур эсвэл Escape нь таныг хуудас руу буцаана.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML эх сурвалж</h3><pre dir="ltr"><code>&lt;button id=&quot;show&quot;&gt;☾ …&lt;/button&gt;
+&lt;dialog id=&quot;info&quot;&gt;&lt;p&gt;Moon · 21:00&lt;/p&gt;&lt;form method=&quot;dialog&quot;&gt;&lt;button&gt;×&lt;/button&gt;&lt;/form&gt;&lt;/dialog&gt;
+&lt;script&gt;show.onclick = () =&gt; info.showModal();&lt;/script&gt;</code></pre><div class="topic-editor" hidden data-edit="HTML засварлах" data-run="Үр дүнг харуулах" data-retry="Дахин оролдоно уу"><textarea aria-label="HTML засварлах" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTML засварлах</button><button type="button" data-reset-topic>Дахин тохируулах</button></div></div>
+    <div class="topic-result"><h3>Хөтөчийг урьдчилан үзэх</h3><iframe title="Модаль харилцах цонхнууд · Хөтөчийг урьдчилан үзэх" src="/w3school/assets/demos/html/dialogs/dialog.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="progress">
+  <h2>Ахиц дэвшил ба хэмжилт</h2>
+  <p>Явц нь дууссаныг хянадаг. Тоолуур нь харагдах байдал гэх мэт мэдэгдэж буй муж дахь утгыг хэмждэг.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML эх сурвалж</h3><pre dir="ltr"><code>&lt;label&gt;3/5 &lt;progress max=&quot;5&quot; value=&quot;3&quot;&gt;&lt;/progress&gt;&lt;/label&gt;&lt;br&gt;
+&lt;label&gt;7/10 &lt;meter min=&quot;0&quot; max=&quot;10&quot; value=&quot;7&quot;&gt;&lt;/meter&gt;&lt;/label&gt;</code></pre><div class="topic-editor" hidden data-edit="HTML засварлах" data-run="Үр дүнг харуулах" data-retry="Дахин оролдоно уу"><textarea aria-label="HTML засварлах" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTML засварлах</button><button type="button" data-reset-topic>Дахин тохируулах</button></div></div>
+    <div class="topic-result"><h3>Хөтөчийг урьдчилан үзэх</h3><iframe title="Ахиц дэвшил ба хэмжилт · Хөтөчийг урьдчилан үзэх" src="/w3school/assets/demos/html/dialogs/progress.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="output">
+  <h2>Оролтоос гаралт хүртэл</h2>
+  <p>Гулсагчийг хөдөлгө. Оролтын үйл явдал бүр шинэ утгыг гаралт руу хуулдаг.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML эх сурвалж</h3><pre dir="ltr"><code>&lt;input id=&quot;angle&quot; aria-label=&quot;Angle&quot; type=&quot;range&quot; min=&quot;0&quot; max=&quot;90&quot; value=&quot;30&quot;&gt;
+&lt;output id=&quot;deg&quot; for=&quot;angle&quot;&gt;30°&lt;/output&gt;
+&lt;script&gt;angle.oninput = () =&gt; deg.value = angle.value + &quot;°&quot;;&lt;/script&gt;</code></pre><div class="topic-editor" hidden data-edit="HTML засварлах" data-run="Үр дүнг харуулах" data-retry="Дахин оролдоно уу"><textarea aria-label="HTML засварлах" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTML засварлах</button><button type="button" data-reset-topic>Дахин тохируулах</button></div></div>
+    <div class="topic-result"><h3>Хөтөчийг урьдчилан үзэх</h3><iframe title="Оролтоос гаралт хүртэл · Хөтөчийг урьдчилан үзэх" src="/w3school/assets/demos/html/dialogs/output.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<nav class="paging"><a href="/w3school/mn/html/input-reference/"><small>Өмнөх хичээл</small>Оролтын төрөл ба мэдүүлгийн дэлгэрэнгүй</a><a href="/w3school/mn/html/vector-media/"><small>Дараагийн хичээл</small>График, видео, дуу</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="ace" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>API browser lam gamba · HTML lam gamba · WikiFig</title>
+<meta name="description" content="Klik tombol nyan. Peunangan geu ubah saboh node output; sisa halaman teutap bak teumpat.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/ace/html/browser-apis/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/atlas.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/ace/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/ace/html/">HTML</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/ace/html/browser-apis/">API browser lam gamba</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="Garis besar kursus"><i class="sidebar-icon" aria-hidden="true"></i><span>Garis besar kursus</span></summary><nav aria-label="Garis besar kursus"><a class="lesson-link" href="/w3school/ace/html/"><span>Ikhtisar kursus</span></a><section><h3>Struktur ngon teks .</h3><a class="lesson-link" href="/w3school/ace/html/first-page/"><span class="ordinal">01</span><span>Dipat mulai saboh halaman?</span></a><a class="lesson-link" href="/w3school/ace/html/dom-tree/"><span class="ordinal">02</span><span>Pakriban cara tag jeut keu bak kayee?</span></a><a class="lesson-link" href="/w3school/ace/html/text/"><span class="ordinal">03</span><span>Neubri hierarki keu kata-kata .</span></a><a class="lesson-link" href="/w3school/ace/html/lists/"><span class="ordinal">04</span><span>Pajan peukara peurintah?</span></a></section><section><h3>Tautan ngon data</h3><a class="lesson-link" href="/w3school/ace/html/links/"><span class="ordinal">05</span><span>Pakriban cara saboh link jiteumee target jih?</span></a><a class="lesson-link" href="/w3school/ace/html/images/"><span class="ordinal">06</span><span>Peue nyang teuka meunyo saboh gamba hana le?</span></a><a class="lesson-link" href="/w3school/ace/html/tables/"><span class="ordinal">07</span><span>Baca tabel meunurot bareh ngon kolom .</span></a><a class="lesson-link" href="/w3school/ace/html/styles/"><span class="ordinal">08</span><span>Unsur-unsur peu nyang na saboh gaya?</span></a></section><section><h3>Tata letak ngon interaksi .</h3><a class="lesson-link" href="/w3school/ace/html/landmarks/"><span class="ordinal">09</span><span>Neubri peta keu halaman .</span></a><a class="lesson-link" href="/w3school/ace/html/forms/"><span class="ordinal">10</span><span>Peusambong saboh label keu saboh bideuëng</span></a><a class="lesson-link" href="/w3school/ace/html/details/"><span class="ordinal">11</span><span>Peugah saboh pengamatan nyang teusöm</span></a><a class="lesson-link" href="/w3school/ace/html/field-guide/"><span class="ordinal">12</span><span>Bangun panduan lapangan droe .</span></a></section><section><h3>Bab-bab nyang meugamba</h3><a class="lesson-link" href="/w3school/ace/html/markup/"><span class="ordinal">13</span><span>Beureukaih, elemen ngon atribut</span></a><a class="lesson-link" href="/w3school/ace/html/reading/"><span class="ordinal">14</span><span>Teks, kutipan ngon aksara .</span></a><a class="lesson-link" href="/w3school/ace/html/type-and-color/"><span class="ordinal">15</span><span>Jeunèh bacaan ngon campuran warna .</span></a><a class="lesson-link" href="/w3school/ace/html/paint/"><span class="ordinal">16</span><span>Warna ngon CSS .</span></a><a class="lesson-link" href="/w3school/ace/html/paths/"><span class="ordinal">17</span><span>Tautan, jalan ngon laman nyang teuseubot</span></a><a class="lesson-link" href="/w3school/ace/html/image-tools/"><span class="ordinal">18</span><span>Gambar ngon sumber nyang responsif</span></a><a class="lesson-link" href="/w3school/ace/html/table-lab/"><span class="ordinal">19</span><span>Anatomi saboh meja</span></a><a class="lesson-link" href="/w3school/ace/html/page-layout/"><span class="ordinal">20</span><span>Tata letak ngon desain nyang responsif .</span></a><a class="lesson-link" href="/w3school/ace/html/form-controls/"><span class="ordinal">21</span><span>Memilih kontrol formulir .</span></a><a class="lesson-link" href="/w3school/ace/html/input-reference/"><span class="ordinal">22</span><span>Jeunèh input ngon rincian peusampoë .</span></a><a class="lesson-link" href="/w3school/ace/html/dialogs/"><span class="ordinal">23</span><span>Tombol, dialog ngon fokus .</span></a><a class="lesson-link" href="/w3school/ace/html/vector-media/"><span class="ordinal">24</span><span>Grafik, video ngon su</span></a><a class="lesson-link" href="/w3school/ace/html/inclusive/"><span class="ordinal">25</span><span>Aksesibilitas deungon interaksi</span></a><a class="lesson-link" href="/w3school/ace/html/browser-apis/" aria-current="page"><span class="ordinal">26</span><span>API browser lam gamba</span></a><div class="topic-links" role="group" aria-label="Topik lam bab nyoe ."><a class="" href="#javascript">Markup, acara, pembaroan</a><a class="" href="#geolocation">Geolokasi ngon izin</a><a class="" href="#drag">Seret dan drop</a><a class="" href="#popover">Meubuka ngon meupeuhah saboh popover .</a><a class="" href="#storage">Penyimpanan lokal ngon sesi .</a><a class="" href="#worker">Meugrak buet nibak benang utama .</a><a class="" href="#events">Acara nyang geukirém lé server</a></div><a class="lesson-link" href="/w3school/ace/html/publishing/"><span class="ordinal">27</span><span>Peunampilan ngon penemuan .</span></a></section><section><h3>Proyek ngon referensi .</h3><a class="lesson-link" href="/w3school/ace/html/mini-projects/"><span class="ordinal">28</span><span>Lapan boh proyek visual .</span></a><a class="lesson-link" href="/w3school/ace/html/field-reference/"><span class="ordinal">29</span><span>Rujukan HTML visual</span></a><a class="lesson-link" href="/w3school/ace/html/reference-map/"><span class="ordinal">30</span><span>Dari soalan keu referensi .</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>API browser lam gamba</h1></header><section class="topic-card" id="javascript">
+  <h2>Markup, acara, pembaroan</h2>
+  <p>Klik tombol nyan. Peunangan geu ubah saboh node output; sisa halaman teutap bak teumpat.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Sumber HTML</h3><pre dir="ltr"><code>&lt;button id=&quot;add&quot;&gt;+1&lt;/button&gt; &lt;output id=&quot;n&quot;&gt;0&lt;/output&gt;
+&lt;script&gt;add.onclick = () =&gt; { n.value = Number(n.value) + 1 };&lt;/script&gt;</code></pre><div class="topic-editor" hidden data-edit="Peugot HTML" data-run="Peuleumah hasee" data-retry="Neucuba lom"><textarea aria-label="Peugot HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Peugot HTML</button><button type="button" data-reset-topic>Reset</button></div></div>
+    <div class="topic-result"><h3>Pratinjau browser</h3><iframe title="Markup, acara, pembaroan · Pratinjau browser" src="/w3school/assets/demos/html/browser-apis/javascript.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="geolocation">
+  <h2>Geolokasi ngon izin</h2>
+  <p>Browser nyan geulakèe izin sigohlom geubri pulang koordinat. Koordinat sampel nyoe meugambakan respon keberhasilan.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>JavaScript</h3><pre dir="ltr"><code>navigator.geolocation.getCurrentPosition(
+  p =&gt; draw(p.coords.latitude, p.coords.longitude),
+  e =&gt; showError(e.code)
+);</code></pre></div>
+    <div class="topic-result"><h3>Diagram</h3><iframe title="Geolokasi ngon izin · Diagram" src="/w3school/assets/demos/html/browser-apis/geolocation.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="drag">
+  <h2>Seret dan drop</h2>
+  <p>Seret bintang nyan u target atawa pilih ngon cara neukliek. Target drop nyan ji batalkan dragover supaya jeut ji teurimong drop nyan.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Sumber HTML</h3><pre dir="ltr"><code>&lt;button draggable=&quot;true&quot; id=&quot;star&quot;&gt;★&lt;/button&gt;
+&lt;button id=&quot;zone&quot;&gt;▢&lt;/button&gt;
+&lt;script&gt;
+star.ondragstart = e =&gt; e.dataTransfer.setData(&quot;text/plain&quot;,&quot;★&quot;);
+zone.ondragover = e =&gt; e.preventDefault();
+zone.ondrop = e =&gt; { e.preventDefault(); zone.textContent=e.dataTransfer.getData(&quot;text/plain&quot;); };
+star.onclick = () =&gt; zone.focus(); zone.onclick = () =&gt; zone.textContent=&quot;★&quot;;
+&lt;/script&gt;</code></pre><div class="topic-editor" hidden data-edit="Peugot HTML" data-run="Peuleumah hasee" data-retry="Neucuba lom"><textarea aria-label="Peugot HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Peugot HTML</button><button type="button" data-reset-topic>Reset</button></div></div>
+    <div class="topic-result"><h3>Pratinjau browser</h3><iframe title="Seret dan drop · Pratinjau browser" src="/w3school/assets/demos/html/browser-apis/drag.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="popover">
+  <h2>Meubuka ngon meupeuhah saboh popover .</h2>
+  <p>Buka catatan nyan, lheuh nyan neu tekan Escape atawa neu klik di luwa. Saboh popover jeuet geubôh hana penangan acara khusus.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Sumber HTML</h3><pre dir="ltr"><code>&lt;button popovertarget=&quot;note&quot;&gt;☾ ?&lt;/button&gt;
+&lt;div popover id=&quot;note&quot;&gt;☾　21:00 UTC&lt;/div&gt;</code></pre><div class="topic-editor" hidden data-edit="Peugot HTML" data-run="Peuleumah hasee" data-retry="Neucuba lom"><textarea aria-label="Peugot HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Peugot HTML</button><button type="button" data-reset-topic>Reset</button></div></div>
+    <div class="topic-result"><h3>Pratinjau browser</h3><iframe title="Meubuka ngon meupeuhah saboh popover . · Pratinjau browser" src="/w3school/assets/demos/html/browser-apis/popover.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="storage">
+  <h2>Penyimpanan lokal ngon sesi .</h2>
+  <p>Boh simpan tali ngon kunci. Penyimpanan lokal jeuet leubeh udep nibak tab; teumpat simpan sesi nakeuh milik sesi tab nyan. Kotak-kotak nyan jipeuleumah saboh kunci nyang ka teusimpan ngon nilai nyang ka geubri pulang.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>JavaScript</h3><pre dir="ltr"><code>localStorage.setItem(&quot;sky&quot;,&quot;Moon&quot;);
+localStorage.getItem(&quot;sky&quot;); // &quot;Moon&quot;
+sessionStorage.setItem(&quot;step&quot;,&quot;2&quot;);</code></pre></div>
+    <div class="topic-result"><h3>Diagram</h3><iframe title="Penyimpanan lokal ngon sesi . · Diagram" src="/w3school/assets/demos/html/browser-apis/storage.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="worker">
+  <h2>Meugrak buet nibak benang utama .</h2>
+  <p>Neukirém saboh nomor keu sidroe pekerja dan neuteurimong hasé jih seubagoe peusan. Pekerja hana jeut geu update dokumen langsong.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>JavaScript</h3><pre dir="ltr"><code>// main.js
+const w = new Worker(&quot;double.js&quot;);
+w.onmessage = e =&gt; display(e.data);
+w.postMessage(21);
+// double.js
+onmessage = e =&gt; postMessage(e.data * 2);</code></pre></div>
+    <div class="topic-result"><h3>Diagram</h3><iframe title="Meugrak buet nibak benang utama . · Diagram" src="/w3school/assets/demos/html/browser-apis/worker.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="events">
+  <h2>Acara nyang geukirém lé server</h2>
+  <p>Saboh koneksi nyang teutap jiba padum-padum boh acara dari server u browser. Klik panah keu neujak rot ilustrasi lokal aliran.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>JavaScript</h3><pre dir="ltr"><code>const stream = new EventSource(&quot;/sky-stream&quot;);
+stream.onmessage = e =&gt; display(e.data);
+// server: text/event-stream
+// data: 21:01 followed by a blank line</code></pre></div>
+    <div class="topic-result"><h3>Diagram</h3><iframe title="Acara nyang geukirém lé server · Diagram" src="/w3school/assets/demos/html/browser-apis/events.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<nav class="paging"><a href="/w3school/ace/html/inclusive/"><small>Peulajaran nyang ka leupah</small>Aksesibilitas deungon interaksi</a><a href="/w3school/ace/html/publishing/"><small>Peulajaran selanjut jih</small>Peunampilan ngon penemuan .</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

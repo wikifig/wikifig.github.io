@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="vi" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>Hình ảnh và nguồn phản hồi · HTML trong hình ảnh · WikiFig</title>
+<meta name="description" content="Nhấp vào vùng bên trái hoặc bên phải của cùng một hình ảnh. Mỗi hình chữ nhật trỏ đến một đoạn khác nhau.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/vi/html/image-tools/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/atlas.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/vi/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/vi/html/">HTML</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/vi/html/image-tools/">Hình ảnh và nguồn phản hồi</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="Đề cương khóa học"><i class="sidebar-icon" aria-hidden="true"></i><span>Đề cương khóa học</span></summary><nav aria-label="Đề cương khóa học"><a class="lesson-link" href="/w3school/vi/html/"><span>Tổng quan về khóa học</span></a><section><h3>Cấu trúc và văn bản</h3><a class="lesson-link" href="/w3school/vi/html/first-page/"><span class="ordinal">01</span><span>Một trang bắt đầu từ đâu?</span></a><a class="lesson-link" href="/w3school/vi/html/dom-tree/"><span class="ordinal">02</span><span>Làm thế nào để thẻ trở thành một cái cây?</span></a><a class="lesson-link" href="/w3school/vi/html/text/"><span class="ordinal">03</span><span>Cung cấp cho các từ một hệ thống phân cấp</span></a><a class="lesson-link" href="/w3school/vi/html/lists/"><span class="ordinal">04</span><span>Khi nào thì trật tự quan trọng?</span></a></section><section><h3>Liên kết và dữ liệu</h3><a class="lesson-link" href="/w3school/vi/html/links/"><span class="ordinal">05</span><span>Làm thế nào để một liên kết tìm thấy mục tiêu của nó?</span></a><a class="lesson-link" href="/w3school/vi/html/images/"><span class="ordinal">06</span><span>Điều gì xảy ra nếu một hình ảnh bị thiếu?</span></a><a class="lesson-link" href="/w3school/vi/html/tables/"><span class="ordinal">07</span><span>Đọc bảng theo hàng và cột</span></a><a class="lesson-link" href="/w3school/vi/html/styles/"><span class="ordinal">08</span><span>Những yếu tố nào chia sẻ một phong cách?</span></a></section><section><h3>Bố cục và tương tác</h3><a class="lesson-link" href="/w3school/vi/html/landmarks/"><span class="ordinal">09</span><span>Cung cấp cho trang một bản đồ</span></a><a class="lesson-link" href="/w3school/vi/html/forms/"><span class="ordinal">10</span><span>Kết nối nhãn với một trường</span></a><a class="lesson-link" href="/w3school/vi/html/details/"><span class="ordinal">11</span><span>Tiết lộ một quan sát ẩn</span></a><a class="lesson-link" href="/w3school/vi/html/field-guide/"><span class="ordinal">12</span><span>Xây dựng hướng dẫn lĩnh vực của riêng bạn</span></a></section><section><h3>Chương minh họa</h3><a class="lesson-link" href="/w3school/vi/html/markup/"><span class="ordinal">13</span><span>Tệp, phần tử và thuộc tính</span></a><a class="lesson-link" href="/w3school/vi/html/reading/"><span class="ordinal">14</span><span>Văn bản, trích dẫn và ký tự</span></a><a class="lesson-link" href="/w3school/vi/html/type-and-color/"><span class="ordinal">15</span><span>Kiểu đọc và trộn màu</span></a><a class="lesson-link" href="/w3school/vi/html/paint/"><span class="ordinal">16</span><span>Màu sắc và CSS</span></a><a class="lesson-link" href="/w3school/vi/html/paths/"><span class="ordinal">17</span><span>Liên kết, đường dẫn và trang nhúng</span></a><a class="lesson-link" href="/w3school/vi/html/image-tools/" aria-current="page"><span class="ordinal">18</span><span>Hình ảnh và nguồn phản hồi</span></a><div class="topic-links" role="group" aria-label="Các chủ đề trong chương này"><a class="" href="#map">Bản đồ hình ảnh</a><a class="" href="#background">Hình nền</a><a class="" href="#picture">Hướng nghệ thuật bằng hình ảnh</a><a class="" href="#resolution">Độ phân giải và không gian dành riêng</a></div><a class="lesson-link" href="/w3school/vi/html/table-lab/"><span class="ordinal">19</span><span>Giải phẫu của một cái bàn</span></a><a class="lesson-link" href="/w3school/vi/html/page-layout/"><span class="ordinal">20</span><span>Bố cục và thiết kế đáp ứng</span></a><a class="lesson-link" href="/w3school/vi/html/form-controls/"><span class="ordinal">21</span><span>Chọn điều khiển biểu mẫu</span></a><a class="lesson-link" href="/w3school/vi/html/input-reference/"><span class="ordinal">22</span><span>Các loại đầu vào và chi tiết gửi</span></a><a class="lesson-link" href="/w3school/vi/html/dialogs/"><span class="ordinal">23</span><span>Các nút, hộp thoại và tiêu điểm</span></a><a class="lesson-link" href="/w3school/vi/html/vector-media/"><span class="ordinal">24</span><span>Đồ họa, video và âm thanh</span></a><a class="lesson-link" href="/w3school/vi/html/inclusive/"><span class="ordinal">25</span><span>Khả năng truy cập bằng cách tương tác</span></a><a class="lesson-link" href="/w3school/vi/html/browser-apis/"><span class="ordinal">26</span><span>API trình duyệt bằng hình ảnh</span></a><a class="lesson-link" href="/w3school/vi/html/publishing/"><span class="ordinal">27</span><span>Hiệu suất và khám phá</span></a></section><section><h3>Dự án và tài liệu tham khảo</h3><a class="lesson-link" href="/w3school/vi/html/mini-projects/"><span class="ordinal">28</span><span>Tám dự án trực quan</span></a><a class="lesson-link" href="/w3school/vi/html/field-reference/"><span class="ordinal">29</span><span>Tham chiếu HTML trực quan</span></a><a class="lesson-link" href="/w3school/vi/html/reference-map/"><span class="ordinal">30</span><span>Từ câu hỏi đến tài liệu tham khảo</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>Hình ảnh và nguồn phản hồi</h1></header><section class="topic-card" id="map">
+  <h2>Bản đồ hình ảnh</h2>
+  <p>Nhấp vào vùng bên trái hoặc bên phải của cùng một hình ảnh. Mỗi hình chữ nhật trỏ đến một đoạn khác nhau.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Nguồn HTML</h3><pre dir="ltr"><code>&lt;img src=&quot;/pages/home/blue-marble.webp&quot; width=&quot;180&quot; height=&quot;64&quot; usemap=&quot;#sky&quot; alt=&quot;Earth&quot;&gt;
+&lt;map name=&quot;sky&quot;&gt;
+ &lt;area shape=&quot;rect&quot; coords=&quot;0,0,90,64&quot; href=&quot;#W&quot; alt=&quot;West&quot;&gt;
+ &lt;area shape=&quot;rect&quot; coords=&quot;91,0,180,64&quot; href=&quot;#E&quot; alt=&quot;East&quot;&gt;
+&lt;/map&gt;
+&lt;span id=&quot;W&quot;&gt;West&lt;/span&gt; · &lt;span id=&quot;E&quot;&gt;East&lt;/span&gt;</code></pre><div class="topic-editor" hidden data-edit="Chỉnh sửa HTML" data-run="Hiển thị kết quả" data-retry="Thử lại"><textarea aria-label="Chỉnh sửa HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Chỉnh sửa HTML</button><button type="button" data-reset-topic>Đặt lại</button></div></div>
+    <div class="topic-result"><h3>Xem trước trình duyệt</h3><iframe title="Bản đồ hình ảnh · Xem trước trình duyệt" src="/w3school/assets/demos/html/image-tools/map.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="background">
+  <h2>Hình nền</h2>
+  <p>Nền có thể bao phủ một hộp phía sau văn bản của nó. Đặt những hình ảnh có ý nghĩa vào img để chúng có thể có văn bản thay thế.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Nguồn HTML</h3><pre dir="ltr"><code>&lt;div style=&quot;padding:24px;color:white;background:linear-gradient(#0007,#0007),url(/pages/home/blue-marble.webp) center/cover&quot;&gt;Earth&lt;/div&gt;</code></pre><div class="topic-editor" hidden data-edit="Chỉnh sửa HTML" data-run="Hiển thị kết quả" data-retry="Thử lại"><textarea aria-label="Chỉnh sửa HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Chỉnh sửa HTML</button><button type="button" data-reset-topic>Đặt lại</button></div></div>
+    <div class="topic-result"><h3>Xem trước trình duyệt</h3><iframe title="Hình nền · Xem trước trình duyệt" src="/w3school/assets/demos/html/image-tools/background.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="picture">
+  <h2>Hướng nghệ thuật bằng hình ảnh</h2>
+  <p>Nguồn phù hợp đầu tiên sẽ thắng. Hình ảnh cuối cùng cung cấp văn bản dự phòng và thay thế.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Nguồn HTML</h3><pre dir="ltr"><code>&lt;picture&gt;
+ &lt;source media=&quot;(min-width: 700px)&quot; srcset=&quot;wide.jpg&quot;&gt;
+ &lt;img src=&quot;crop.jpg&quot; alt=&quot;Moon&quot;&gt;
+&lt;/picture&gt;</code></pre></div>
+    <div class="topic-result"><h3>Sơ đồ</h3><iframe title="Hướng nghệ thuật bằng hình ảnh · Sơ đồ" src="/w3school/assets/demos/html/image-tools/picture.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="resolution">
+  <h2>Độ phân giải và không gian dành riêng</h2>
+  <p>Hai ứng cử viên hình ảnh có thể chiếm cùng chiều rộng CSS. Chiều rộng và chiều cao đặt trước tỷ lệ khung hình trước khi tải.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Nguồn HTML</h3><pre dir="ltr"><code>&lt;img src=&quot;moon.png&quot; srcset=&quot;moon.png 1x, moon-2x.png 2x&quot;
+ width=&quot;80&quot; height=&quot;40&quot; alt=&quot;Moon&quot;&gt;</code></pre></div>
+    <div class="topic-result"><h3>Sơ đồ</h3><iframe title="Độ phân giải và không gian dành riêng · Sơ đồ" src="/w3school/assets/demos/html/image-tools/resolution.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<nav class="paging"><a href="/w3school/vi/html/paths/"><small>Bài học trước</small>Liên kết, đường dẫn và trang nhúng</a><a href="/w3school/vi/html/table-lab/"><small>Bài học tiếp theo</small>Giải phẫu của một cái bàn</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

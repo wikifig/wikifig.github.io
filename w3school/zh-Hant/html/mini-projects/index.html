@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="zh-Hant" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>八個圖解小項目 · HTML 圖解教程 · WikiFig</title>
+<meta name="description" content="用標題標記姓名，用 time 標出觀測時間。觀察名片上的主次層次。">
+<link rel="canonical" href="https://wikifig.github.io/w3school/zh-Hant/html/mini-projects/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/atlas.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/zh-Hant/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/zh-Hant/html/">HTML</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/zh-Hant/html/mini-projects/">八個圖解小項目</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="課程目錄"><i class="sidebar-icon" aria-hidden="true"></i><span>課程目錄</span></summary><nav aria-label="課程目錄"><a class="lesson-link" href="/w3school/zh-Hant/html/"><span>課程概覽</span></a><section><h3>結構與文字</h3><a class="lesson-link" href="/w3school/zh-Hant/html/first-page/"><span class="ordinal">01</span><span>第一個 HTML 頁面怎麼寫？</span></a><a class="lesson-link" href="/w3school/zh-Hant/html/dom-tree/"><span class="ordinal">02</span><span>什麼是 DOM 樹？看懂標籤巢狀結構</span></a><a class="lesson-link" href="/w3school/zh-Hant/html/text/"><span class="ordinal">03</span><span>標題和段落怎樣區分？</span></a><a class="lesson-link" href="/w3school/zh-Hant/html/lists/"><span class="ordinal">04</span><span>有序清單和無序清單怎麼選？</span></a></section><section><h3>鏈接與數據</h3><a class="lesson-link" href="/w3school/zh-Hant/html/links/"><span class="ordinal">05</span><span>連結怎樣跳到指定位置？</span></a><a class="lesson-link" href="/w3school/zh-Hant/html/images/"><span class="ordinal">06</span><span>圖片載入失敗時，alt 有什麼用？</span></a><a class="lesson-link" href="/w3school/zh-Hant/html/tables/"><span class="ordinal">07</span><span>怎樣用列與欄呈現表格資料？</span></a><a class="lesson-link" href="/w3school/zh-Hant/html/styles/"><span class="ordinal">08</span><span>CSS 怎樣選取一組元素？</span></a></section><section><h3>佈局與交互</h3><a class="lesson-link" href="/w3school/zh-Hant/html/landmarks/"><span class="ordinal">09</span><span>怎樣用語意標籤劃分頁面？</span></a><a class="lesson-link" href="/w3school/zh-Hant/html/forms/"><span class="ordinal">10</span><span>怎樣把 label 和輸入欄位關聯起來？</span></a><a class="lesson-link" href="/w3school/zh-Hant/html/details/"><span class="ordinal">11</span><span>怎樣用 details 展開和收合內容？</span></a><a class="lesson-link" href="/w3school/zh-Hant/html/field-guide/"><span class="ordinal">12</span><span>用 HTML 做一本星空觀測手冊</span></a></section><section><h3>知識點圖解</h3><a class="lesson-link" href="/w3school/zh-Hant/html/markup/"><span class="ordinal">13</span><span>文件、元素與屬性</span></a><a class="lesson-link" href="/w3school/zh-Hant/html/reading/"><span class="ordinal">14</span><span>文字、引用與字符</span></a><a class="lesson-link" href="/w3school/zh-Hant/html/type-and-color/"><span class="ordinal">15</span><span>文字層級與顏色調配</span></a><a class="lesson-link" href="/w3school/zh-Hant/html/paint/"><span class="ordinal">16</span><span>顏色與樣式</span></a><a class="lesson-link" href="/w3school/zh-Hant/html/paths/"><span class="ordinal">17</span><span>鏈接、路徑與嵌入頁面</span></a><a class="lesson-link" href="/w3school/zh-Hant/html/image-tools/"><span class="ordinal">18</span><span>圖片選取與熱點</span></a><a class="lesson-link" href="/w3school/zh-Hant/html/table-lab/"><span class="ordinal">19</span><span>表格的結構與外觀</span></a><a class="lesson-link" href="/w3school/zh-Hant/html/page-layout/"><span class="ordinal">20</span><span>佈局與響應式設計</span></a><a class="lesson-link" href="/w3school/zh-Hant/html/form-controls/"><span class="ordinal">21</span><span>選擇表單控件</span></a><a class="lesson-link" href="/w3school/zh-Hant/html/input-reference/"><span class="ordinal">22</span><span>輸入類型與提交細節</span></a><a class="lesson-link" href="/w3school/zh-Hant/html/dialogs/"><span class="ordinal">23</span><span>按鈕、對話框與焦點</span></a><a class="lesson-link" href="/w3school/zh-Hant/html/vector-media/"><span class="ordinal">24</span><span>圖形、視頻與音頻</span></a><a class="lesson-link" href="/w3school/zh-Hant/html/inclusive/"><span class="ordinal">25</span><span>無障礙交互</span></a><a class="lesson-link" href="/w3school/zh-Hant/html/browser-apis/"><span class="ordinal">26</span><span>瀏覽器 API 圖解</span></a><a class="lesson-link" href="/w3school/zh-Hant/html/publishing/"><span class="ordinal">27</span><span>加載速度與搜索發現</span></a></section><section><h3>實作與速查</h3><a class="lesson-link" href="/w3school/zh-Hant/html/mini-projects/" aria-current="page"><span class="ordinal">28</span><span>八個圖解小項目</span></a><div class="topic-links" role="group" aria-label="本章知識點"><a class="" href="#profile">觀測者名片</a><a class="" href="#badge">帶文字的狀態標記</a><a class="" href="#log">觀測記錄表</a><a class="" href="#contents">帶書簽的筆記</a><a class="" href="#cards">自動換行的卡片集</a><a class="" href="#article">可導航的文章</a><a class="" href="#booking">觀測預約表</a><a class="" href="#player">有聲觀測明信片</a></div><a class="lesson-link" href="/w3school/zh-Hant/html/field-reference/"><span class="ordinal">29</span><span>HTML 圖解速查</span></a><a class="lesson-link" href="/w3school/zh-Hant/html/reference-map/"><span class="ordinal">30</span><span>從問題找到參考資料</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>八個圖解小項目</h1></header><section class="topic-card" id="profile">
+  <h2>觀測者名片</h2>
+  <p>用標題標記姓名，用 time 標出觀測時間。觀察名片上的主次層次。</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML 源碼</h3><pre dir="ltr"><code>&lt;article&gt;&lt;h2&gt;Lin&lt;/h2&gt;&lt;p&gt;☾ &lt;time datetime=&quot;21:00&quot;&gt;21:00 UTC&lt;/time&gt;&lt;/p&gt;&lt;/article&gt;</code></pre><div class="topic-editor" hidden data-edit="編輯 HTML" data-run="查看效果" data-retry="再試一次"><textarea aria-label="編輯 HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>編輯 HTML</button><button type="button" data-reset-topic>重置</button></div></div>
+    <div class="topic-result"><h3>瀏覽器預覽</h3><iframe title="觀測者名片 · 瀏覽器預覽" src="/w3school/assets/demos/html/mini-projects/profile.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="badge">
+  <h2>帶文字的狀態標記</h2>
+  <p>同時使用顏色、符號和文字，讓讀者即使分辨不出顏色也能讀懂狀態。</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML 源碼</h3><pre dir="ltr"><code>&lt;b style=&quot;color:#156049;background:#deeedf;padding:6px&quot;&gt;✓ Ready&lt;/b&gt;
+&lt;b style=&quot;color:#744716;background:#fff0cc;padding:6px&quot;&gt;… Wait&lt;/b&gt;</code></pre><div class="topic-editor" hidden data-edit="編輯 HTML" data-run="查看效果" data-retry="再試一次"><textarea aria-label="編輯 HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>編輯 HTML</button><button type="button" data-reset-topic>重置</button></div></div>
+    <div class="topic-result"><h3>瀏覽器預覽</h3><iframe title="帶文字的狀態標記 · 瀏覽器預覽" src="/w3school/assets/demos/html/mini-projects/badge.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="log">
+  <h2>觀測記錄表</h2>
+  <p>用列標題定位觀測時刻和目標，沿同一行讀出一次記錄。</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML 源碼</h3><pre dir="ltr"><code>&lt;table&gt;&lt;caption&gt;UTC&lt;/caption&gt;&lt;tr&gt;&lt;th&gt;Time&lt;/th&gt;&lt;th&gt;Target&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;20:10&lt;/td&gt;&lt;td&gt;Io&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;21:00&lt;/td&gt;&lt;td&gt;Moon&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</code></pre><div class="topic-editor" hidden data-edit="編輯 HTML" data-run="查看效果" data-retry="再試一次"><textarea aria-label="編輯 HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>編輯 HTML</button><button type="button" data-reset-topic>重置</button></div></div>
+    <div class="topic-result"><h3>瀏覽器預覽</h3><iframe title="觀測記錄表 · 瀏覽器預覽" src="/w3school/assets/demos/html/mini-projects/log.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="contents">
+  <h2>帶書簽的筆記</h2>
+  <p>點目錄跳到 id 對應的小節。目標小節會高亮。</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML 源碼</h3><pre dir="ltr"><code>&lt;nav&gt;&lt;a href=&quot;#io&quot;&gt;Io&lt;/a&gt; · &lt;a href=&quot;#eu&quot;&gt;Europa&lt;/a&gt;&lt;/nav&gt;
+&lt;p id=&quot;io&quot;&gt;Io · 1.77 d&lt;/p&gt;&lt;p id=&quot;eu&quot;&gt;Europa · 3.55 d&lt;/p&gt;</code></pre><div class="topic-editor" hidden data-edit="編輯 HTML" data-run="查看效果" data-retry="再試一次"><textarea aria-label="編輯 HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>編輯 HTML</button><button type="button" data-reset-topic>重置</button></div></div>
+    <div class="topic-result"><h3>瀏覽器預覽</h3><iframe title="帶書簽的筆記 · 瀏覽器預覽" src="/w3school/assets/demos/html/mini-projects/contents.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="cards">
+  <h2>自動換行的卡片集</h2>
+  <p>flex-wrap 讓放不下的卡片自動換行。拖動滑塊，找出發生換行的寬度。</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML 源碼</h3><pre dir="ltr"><code>&lt;input type=&quot;range&quot; aria-label=&quot;Width&quot; min=&quot;80&quot; max=&quot;250&quot; value=&quot;170&quot; oninput=&quot;cards.style.width=this.value+&#x27;px&#x27;&quot;&gt;
+&lt;div id=&quot;cards&quot; style=&quot;display:flex;flex-wrap:wrap;width:170px;gap:4px&quot;&gt;&lt;b&gt;☾ Moon&lt;/b&gt;&lt;b&gt;✦ Vega&lt;/b&gt;&lt;b&gt;◎ Mars&lt;/b&gt;&lt;/div&gt;</code></pre><div class="topic-editor" hidden data-edit="編輯 HTML" data-run="查看效果" data-retry="再試一次"><textarea aria-label="編輯 HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>編輯 HTML</button><button type="button" data-reset-topic>重置</button></div></div>
+    <div class="topic-result"><h3>瀏覽器預覽</h3><iframe title="自動換行的卡片集 · 瀏覽器預覽" src="/w3school/assets/demos/html/mini-projects/cards.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="article">
+  <h2>可導航的文章</h2>
+  <p>沿頁首、主體、頁腳閱讀。描述性的標題先說明文章主題，再展示觀測數據。</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML 源碼</h3><pre dir="ltr"><code>&lt;header&gt;Atlas&lt;/header&gt;&lt;main&gt;&lt;article&gt;&lt;h2&gt;Moonrise&lt;/h2&gt;&lt;p&gt;21:00 · East&lt;/p&gt;&lt;/article&gt;&lt;/main&gt;&lt;footer&gt;Lin&lt;/footer&gt;</code></pre><div class="topic-editor" hidden data-edit="編輯 HTML" data-run="查看效果" data-retry="再試一次"><textarea aria-label="編輯 HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>編輯 HTML</button><button type="button" data-reset-topic>重置</button></div></div>
+    <div class="topic-result"><h3>瀏覽器預覽</h3><iframe title="可導航的文章 · 瀏覽器預覽" src="/w3school/assets/demos/html/mini-projects/article.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="booking">
+  <h2>觀測預約表</h2>
+  <p>選擇觀測日期與目標。留空必填日期時，瀏覽器會攔住提交。</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML 源碼</h3><pre dir="ltr"><code>&lt;form&gt;&lt;label&gt;UTC &lt;input type=&quot;date&quot; required&gt;&lt;/label&gt;&lt;br&gt;&lt;label&gt;☾ &lt;select name=&quot;target&quot;&gt;&lt;option&gt;Moon&lt;/option&gt;&lt;option&gt;Io&lt;/option&gt;&lt;/select&gt;&lt;/label&gt; &lt;button&gt;✓&lt;/button&gt;&lt;/form&gt;</code></pre><div class="topic-editor" hidden data-edit="編輯 HTML" data-run="查看效果" data-retry="再試一次"><textarea aria-label="編輯 HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>編輯 HTML</button><button type="button" data-reset-topic>重置</button></div></div>
+    <div class="topic-result"><h3>瀏覽器預覽</h3><iframe title="觀測預約表 · 瀏覽器預覽" src="/w3school/assets/demos/html/mini-projects/booking.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="player">
+  <h2>有聲觀測明信片</h2>
+  <p>把有圖注的圖片和聲音放在一起，由讀者自行啓動播放。</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML 源碼</h3><pre dir="ltr"><code>&lt;figure&gt;&lt;img src=&quot;/pages/home/blue-marble.webp&quot; alt=&quot;Earth&quot; width=&quot;110&quot;&gt;&lt;figcaption&gt;Earth · 01&lt;/figcaption&gt;&lt;/figure&gt;
+&lt;audio controls src=&quot;/w3school/assets/media/orbit.wav&quot;&gt;&lt;/audio&gt;</code></pre><div class="topic-editor" hidden data-edit="編輯 HTML" data-run="查看效果" data-retry="再試一次"><textarea aria-label="編輯 HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>編輯 HTML</button><button type="button" data-reset-topic>重置</button></div></div>
+    <div class="topic-result"><h3>瀏覽器預覽</h3><iframe title="有聲觀測明信片 · 瀏覽器預覽" src="/w3school/assets/demos/html/mini-projects/player.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<nav class="paging"><a href="/w3school/zh-Hant/html/publishing/"><small>上一課</small>加載速度與搜索發現</a><a href="/w3school/zh-Hant/html/field-reference/"><small>下一課</small>HTML 圖解速查</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

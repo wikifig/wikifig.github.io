@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="hil" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>Mga API sang browser sa mga laragway · HTML sa mga laragway · WikiFig</title>
+<meta name="description" content="I-klik ang buton. Ang handler nagabag-o sang isa ka output node; ang nabilin nga bahin sang pahina nagapabilin sa lugar.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/hil/html/browser-apis/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/atlas.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/hil/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/hil/html/">HTML</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/hil/html/browser-apis/">Mga API sang browser sa mga laragway</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="Outline sang kurso"><i class="sidebar-icon" aria-hidden="true"></i><span>Outline sang kurso</span></summary><nav aria-label="Outline sang kurso"><a class="lesson-link" href="/w3school/hil/html/"><span>Pagtan-aw sa kurso</span></a><section><h3>Istruktura kag teksto</h3><a class="lesson-link" href="/w3school/hil/html/first-page/"><span class="ordinal">01</span><span>Diin nagasugod ang isa ka pahina?</span></a><a class="lesson-link" href="/w3school/hil/html/dom-tree/"><span class="ordinal">02</span><span>Paano ang mga tag nangin isa ka kahoy?</span></a><a class="lesson-link" href="/w3school/hil/html/text/"><span class="ordinal">03</span><span>Hatagi ang mga tinaga sang hirarkiya</span></a><a class="lesson-link" href="/w3school/hil/html/lists/"><span class="ordinal">04</span><span>San-o importante ang order?</span></a></section><section><h3>Mga link kag datos</h3><a class="lesson-link" href="/w3school/hil/html/links/"><span class="ordinal">05</span><span>Paano makita sang isa ka link ang iya target?</span></a><a class="lesson-link" href="/w3school/hil/html/images/"><span class="ordinal">06</span><span>Ano ang matabo kon ang isa ka laragway nadula?</span></a><a class="lesson-link" href="/w3school/hil/html/tables/"><span class="ordinal">07</span><span>Basaha ang isa ka lamesa paagi sa laray kag kolum</span></a><a class="lesson-link" href="/w3school/hil/html/styles/"><span class="ordinal">08</span><span>Ano nga mga elemento ang may pareho nga estilo?</span></a></section><section><h3>Layout kag interaksiyon</h3><a class="lesson-link" href="/w3school/hil/html/landmarks/"><span class="ordinal">09</span><span>Hatagi ang pahina sang mapa</span></a><a class="lesson-link" href="/w3school/hil/html/forms/"><span class="ordinal">10</span><span>Ikonektar ang isa ka label sa isa ka field</span></a><a class="lesson-link" href="/w3school/hil/html/details/"><span class="ordinal">11</span><span>Ipahayag ang isa ka natago nga obserbasyon</span></a><a class="lesson-link" href="/w3school/hil/html/field-guide/"><span class="ordinal">12</span><span>Maghimo sang imo kaugalingon nga giya sa latagon</span></a></section><section><h3>Mga kapitulo nga may laragway</h3><a class="lesson-link" href="/w3school/hil/html/markup/"><span class="ordinal">13</span><span>Mga file, mga elemento kag mga kinaiya</span></a><a class="lesson-link" href="/w3school/hil/html/reading/"><span class="ordinal">14</span><span>Teksto, mga kinutlo kag mga karakter</span></a><a class="lesson-link" href="/w3school/hil/html/type-and-color/"><span class="ordinal">15</span><span>Pagbasa sang sahi kag pagsagol sang mga kolor</span></a><a class="lesson-link" href="/w3school/hil/html/paint/"><span class="ordinal">16</span><span>Kolor kag CSS</span></a><a class="lesson-link" href="/w3school/hil/html/paths/"><span class="ordinal">17</span><span>Mga link, mga banas kag mga nakasulod nga mga pahina</span></a><a class="lesson-link" href="/w3school/hil/html/image-tools/"><span class="ordinal">18</span><span>Mga laragway kag mga ginhalinan nga nagasabat</span></a><a class="lesson-link" href="/w3school/hil/html/table-lab/"><span class="ordinal">19</span><span>Anatomiya sang isa ka lamesa</span></a><a class="lesson-link" href="/w3school/hil/html/page-layout/"><span class="ordinal">20</span><span>Layout kag nagasabat nga desinyo</span></a><a class="lesson-link" href="/w3school/hil/html/form-controls/"><span class="ordinal">21</span><span>Pagpili sang kontrol sang porma</span></a><a class="lesson-link" href="/w3school/hil/html/input-reference/"><span class="ordinal">22</span><span>Mga sahi sang input kag mga detalye sang pagsumiter</span></a><a class="lesson-link" href="/w3school/hil/html/dialogs/"><span class="ordinal">23</span><span>Mga buton, mga dayalogo kag pokus</span></a><a class="lesson-link" href="/w3school/hil/html/vector-media/"><span class="ordinal">24</span><span>Mga graphic, video kag tunog</span></a><a class="lesson-link" href="/w3school/hil/html/inclusive/"><span class="ordinal">25</span><span>Pagka-accessible paagi sa interaksyon</span></a><a class="lesson-link" href="/w3school/hil/html/browser-apis/" aria-current="page"><span class="ordinal">26</span><span>Mga API sang browser sa mga laragway</span></a><div class="topic-links" role="group" aria-label="Mga topiko sa sini nga kapitulo"><a class="" href="#javascript">Markup, event, update</a><a class="" href="#geolocation">Geolocation kag pahanugot</a><a class="" href="#drag">Iguyod kag ihulog</a><a class="" href="#popover">Pagbukas kag pagdula sang popover</a><a class="" href="#storage">Lokal kag sesyon nga pagtipig</a><a class="" href="#worker">Pagsaylo sang trabaho gikan sa panguna nga hilo</a><a class="" href="#events">Mga hitabo nga ginpadala sang server</a></div><a class="lesson-link" href="/w3school/hil/html/publishing/"><span class="ordinal">27</span><span>Pasundayag kag pagtukib</span></a></section><section><h3>Mga proyekto kag reperensya</h3><a class="lesson-link" href="/w3school/hil/html/mini-projects/"><span class="ordinal">28</span><span>Walo ka mga proyekto sa biswal</span></a><a class="lesson-link" href="/w3school/hil/html/field-reference/"><span class="ordinal">29</span><span>Biswal nga HTML nga reperensya</span></a><a class="lesson-link" href="/w3school/hil/html/reference-map/"><span class="ordinal">30</span><span>Gikan sa pamangkot pakadto sa reperensya</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>Mga API sang browser sa mga laragway</h1></header><section class="topic-card" id="javascript">
+  <h2>Markup, event, update</h2>
+  <p>I-klik ang buton. Ang handler nagabag-o sang isa ka output node; ang nabilin nga bahin sang pahina nagapabilin sa lugar.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML nga ginhalinan</h3><pre dir="ltr"><code>&lt;button id=&quot;add&quot;&gt;+1&lt;/button&gt; &lt;output id=&quot;n&quot;&gt;0&lt;/output&gt;
+&lt;script&gt;add.onclick = () =&gt; { n.value = Number(n.value) + 1 };&lt;/script&gt;</code></pre><div class="topic-editor" hidden data-edit="I-edit ang HTML" data-run="Ipakita ang resulta" data-retry="Tilawi liwat"><textarea aria-label="I-edit ang HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>I-edit ang HTML</button><button type="button" data-reset-topic>I-reset</button></div></div>
+    <div class="topic-result"><h3>Preview sang browser</h3><iframe title="Markup, event, update · Preview sang browser" src="/w3school/assets/demos/html/browser-apis/javascript.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="geolocation">
+  <h2>Geolocation kag pahanugot</h2>
+  <p>Ang browser nagapangayo sang pahanugot antes magbalik sang mga koordinado. Ining mga sampol nga mga koordinado nagalaragway sang isa ka sabat sang kadalag-an.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>JavaScript</h3><pre dir="ltr"><code>navigator.geolocation.getCurrentPosition(
+  p =&gt; draw(p.coords.latitude, p.coords.longitude),
+  e =&gt; showError(e.code)
+);</code></pre></div>
+    <div class="topic-result"><h3>Diagram</h3><iframe title="Geolocation kag pahanugot · Diagram" src="/w3school/assets/demos/html/browser-apis/geolocation.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="drag">
+  <h2>Iguyod kag ihulog</h2>
+  <p>I-drag ang bituon sa target ukon pilia ini paagi sa pag-klik. Ang drop target nagakanselar sang dragover agud mabaton sini ang drop.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML nga ginhalinan</h3><pre dir="ltr"><code>&lt;button draggable=&quot;true&quot; id=&quot;star&quot;&gt;★&lt;/button&gt;
+&lt;button id=&quot;zone&quot;&gt;▢&lt;/button&gt;
+&lt;script&gt;
+star.ondragstart = e =&gt; e.dataTransfer.setData(&quot;text/plain&quot;,&quot;★&quot;);
+zone.ondragover = e =&gt; e.preventDefault();
+zone.ondrop = e =&gt; { e.preventDefault(); zone.textContent=e.dataTransfer.getData(&quot;text/plain&quot;); };
+star.onclick = () =&gt; zone.focus(); zone.onclick = () =&gt; zone.textContent=&quot;★&quot;;
+&lt;/script&gt;</code></pre><div class="topic-editor" hidden data-edit="I-edit ang HTML" data-run="Ipakita ang resulta" data-retry="Tilawi liwat"><textarea aria-label="I-edit ang HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>I-edit ang HTML</button><button type="button" data-reset-topic>I-reset</button></div></div>
+    <div class="topic-result"><h3>Preview sang browser</h3><iframe title="Iguyod kag ihulog · Preview sang browser" src="/w3school/assets/demos/html/browser-apis/drag.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="popover">
+  <h2>Pagbukas kag pagdula sang popover</h2>
+  <p>Buksi ang nota, dayon i-press ang Escape ukon i-klik ang gwa. Ang popover mahimo nga ibasura nga wala sing custom event handler.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML nga ginhalinan</h3><pre dir="ltr"><code>&lt;button popovertarget=&quot;note&quot;&gt;☾ ?&lt;/button&gt;
+&lt;div popover id=&quot;note&quot;&gt;☾　21:00 UTC&lt;/div&gt;</code></pre><div class="topic-editor" hidden data-edit="I-edit ang HTML" data-run="Ipakita ang resulta" data-retry="Tilawi liwat"><textarea aria-label="I-edit ang HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>I-edit ang HTML</button><button type="button" data-reset-topic>I-reset</button></div></div>
+    <div class="topic-result"><h3>Preview sang browser</h3><iframe title="Pagbukas kag pagdula sang popover · Preview sang browser" src="/w3school/assets/demos/html/browser-apis/popover.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="storage">
+  <h2>Lokal kag sesyon nga pagtipig</h2>
+  <p>Ang duha nagatago sang mga higot paagi sa yabi. Ang lokal nga pagtipig mahimo nga maglabaw sa tab; ang pagtipig sang sesyon iya sang sesyon sang tab. Ang mga kahon nagapakita sang isa ka na-save nga yabi kag ang ginbalik nga balor sini.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>JavaScript</h3><pre dir="ltr"><code>localStorage.setItem(&quot;sky&quot;,&quot;Moon&quot;);
+localStorage.getItem(&quot;sky&quot;); // &quot;Moon&quot;
+sessionStorage.setItem(&quot;step&quot;,&quot;2&quot;);</code></pre></div>
+    <div class="topic-result"><h3>Diagram</h3><iframe title="Lokal kag sesyon nga pagtipig · Diagram" src="/w3school/assets/demos/html/browser-apis/storage.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="worker">
+  <h2>Pagsaylo sang trabaho gikan sa panguna nga hilo</h2>
+  <p>Magpadala sang numero sa isa ka trabahador kag batuna ang resulta bilang mensahe. Ang trabahador indi maka-update sang dokumento sing direkta.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>JavaScript</h3><pre dir="ltr"><code>// main.js
+const w = new Worker(&quot;double.js&quot;);
+w.onmessage = e =&gt; display(e.data);
+w.postMessage(21);
+// double.js
+onmessage = e =&gt; postMessage(e.data * 2);</code></pre></div>
+    <div class="topic-result"><h3>Diagram</h3><iframe title="Pagsaylo sang trabaho gikan sa panguna nga hilo · Diagram" src="/w3school/assets/demos/html/browser-apis/worker.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="events">
+  <h2>Mga hitabo nga ginpadala sang server</h2>
+  <p>Ang isa ka nagapadayon nga koneksyon nagadala sang madamo nga mga hitabo gikan sa server pakadto sa browser. I-klik ang pana sa pag-agi sa isa ka lokal nga ilustrasyon sang sapa.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>JavaScript</h3><pre dir="ltr"><code>const stream = new EventSource(&quot;/sky-stream&quot;);
+stream.onmessage = e =&gt; display(e.data);
+// server: text/event-stream
+// data: 21:01 followed by a blank line</code></pre></div>
+    <div class="topic-result"><h3>Diagram</h3><iframe title="Mga hitabo nga ginpadala sang server · Diagram" src="/w3school/assets/demos/html/browser-apis/events.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<nav class="paging"><a href="/w3school/hil/html/inclusive/"><small>Nauna nga leksyon</small>Pagka-accessible paagi sa interaksyon</a><a href="/w3school/hil/html/publishing/"><small>Masunod nga leksyon</small>Pasundayag kag pagtukib</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

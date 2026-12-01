@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="kha" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>Ki API jong u browser ha ki dur · HTML ha ki dur · WikiFig</title>
+<meta name="description" content="Klik ia u button. U nongpyniaid u pynkylla ia kawei ka node ba mih; ka sla kaba sah ka sah ha ka jaka jong ka.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/kha/html/browser-apis/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/atlas.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/kha/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/kha/html/">HTML</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/kha/html/browser-apis/">Ki API jong u browser ha ki dur</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="Ka jingthoh jong ka jinghikai"><i class="sidebar-icon" aria-hidden="true"></i><span>Ka jingthoh jong ka jinghikai</span></summary><nav aria-label="Ka jingthoh jong ka jinghikai"><a class="lesson-link" href="/w3school/kha/html/"><span>Ka jingpeit bniah ia ka jinghikai</span></a><section><h3>Ka jingtei bad ka jingthoh .</h3><a class="lesson-link" href="/w3school/kha/html/first-page/"><span class="ordinal">01</span><span>Naei ka page ka sdang?</span></a><a class="lesson-link" href="/w3school/kha/html/dom-tree/"><span class="ordinal">02</span><span>Kumno ki tag ki kylla long u dieng?</span></a><a class="lesson-link" href="/w3school/kha/html/text/"><span class="ordinal">03</span><span>Ai ia ki kyntien ia ka jinglong kyrdan .</span></a><a class="lesson-link" href="/w3school/kha/html/lists/"><span class="ordinal">04</span><span>Lano ka jingpynbeit ka long kaba kongsan?</span></a></section><section><h3>Ki jingpyniasoh bad ki jingtip</h3><a class="lesson-link" href="/w3school/kha/html/links/"><span class="ordinal">05</span><span>Kumno ka link ka shem ia ka thong jong ka?</span></a><a class="lesson-link" href="/w3school/kha/html/images/"><span class="ordinal">06</span><span>Kaei kaba jia lada ka dur ka jah?</span></a><a class="lesson-link" href="/w3school/kha/html/tables/"><span class="ordinal">07</span><span>Pule ia ka table da ki row bad ki column .</span></a><a class="lesson-link" href="/w3school/kha/html/styles/"><span class="ordinal">08</span><span>Kiei ki element kiba iasam ia ka rukom?</span></a></section><section><h3>Ka jingpynbeit bad ka jingiadei</h3><a class="lesson-link" href="/w3school/kha/html/landmarks/"><span class="ordinal">09</span><span>Ai ia ka sla ia ka map .</span></a><a class="lesson-link" href="/w3school/kha/html/forms/"><span class="ordinal">10</span><span>Pyniasoh ia ka label sha ka jaka .</span></a><a class="lesson-link" href="/w3school/kha/html/details/"><span class="ordinal">11</span><span>Pynpaw ia ka jingpeit bniah kaba buhrieh</span></a><a class="lesson-link" href="/w3school/kha/html/field-guide/"><span class="ordinal">12</span><span>Ka jingpyniaid ia ka lyngkha jong phi .</span></a></section><section><h3>Ki lynnong ba la pyni dur</h3><a class="lesson-link" href="/w3school/kha/html/markup/"><span class="ordinal">13</span><span>Ki file, ki bynta bad ki jinglong</span></a><a class="lesson-link" href="/w3school/kha/html/reading/"><span class="ordinal">14</span><span>Ki jingthoh, ki jingkynthoh bad ki dak</span></a><a class="lesson-link" href="/w3school/kha/html/type-and-color/"><span class="ordinal">15</span><span>Ka jait jingpule bad ka jingkhleh lang ia ki rong .</span></a><a class="lesson-link" href="/w3school/kha/html/paint/"><span class="ordinal">16</span><span>Ka rong bad ka CSS</span></a><a class="lesson-link" href="/w3school/kha/html/paths/"><span class="ordinal">17</span><span>Ki jingpyniasoh, ki lynti bad ki sla ba la buh</span></a><a class="lesson-link" href="/w3school/kha/html/image-tools/"><span class="ordinal">18</span><span>Ki dur bad ki tyllong kiba jubab</span></a><a class="lesson-link" href="/w3school/kha/html/table-lab/"><span class="ordinal">19</span><span>Ka jinglong jong ka met jong ka miej</span></a><a class="lesson-link" href="/w3school/kha/html/page-layout/"><span class="ordinal">20</span><span>Ka jingpynbeit bad ka jingpynwandur kaba iadei</span></a><a class="lesson-link" href="/w3school/kha/html/form-controls/"><span class="ordinal">21</span><span>Ka jingjied ia ka rukom pyniaid</span></a><a class="lesson-link" href="/w3school/kha/html/input-reference/"><span class="ordinal">22</span><span>Ki jait jingpynrung bad ki jingtip ba bniah jong ka jingpynrung</span></a><a class="lesson-link" href="/w3school/kha/html/dialogs/"><span class="ordinal">23</span><span>Ki button, ki jingiakren bad ka jingpyrkhat</span></a><a class="lesson-link" href="/w3school/kha/html/vector-media/"><span class="ordinal">24</span><span>Ki dur, ki video bad ki sur</span></a><a class="lesson-link" href="/w3school/kha/html/inclusive/"><span class="ordinal">25</span><span>Ka jinglah ban ioh da ka jingiadei</span></a><a class="lesson-link" href="/w3school/kha/html/browser-apis/" aria-current="page"><span class="ordinal">26</span><span>Ki API jong u browser ha ki dur</span></a><div class="topic-links" role="group" aria-label="Ki phang ha kane ka lynnong ."><a class="" href="#javascript">Ka jingpynbna, ka jingjia, ka jingpynthymmai</a><a class="" href="#geolocation">Ka jaka bad ka jingbit</a><a class="" href="#drag">Peit bad pynhap</a><a class="" href="#popover">Ka jingplie bad jingpynmih ia ka popover .</a><a class="" href="#storage">Ka jingbuh jingkynmaw ha ka jaka bad ka session</a><a class="" href="#worker">Ka jingpynkynriah ia ka kam na ka thread ba kongsan</a><a class="" href="#events">Ki jingjia ba la phah da u server</a></div><a class="lesson-link" href="/w3school/kha/html/publishing/"><span class="ordinal">27</span><span>Ka jingleh bad jinglap .</span></a></section><section><h3>Ki projek bad ki jingkynthoh</h3><a class="lesson-link" href="/w3school/kha/html/mini-projects/"><span class="ordinal">28</span><span>Ki 8 tylli ki projek ba lah ban iohi</span></a><a class="lesson-link" href="/w3school/kha/html/field-reference/"><span class="ordinal">29</span><span>Ka jingkdew HTML ba lah ban iohi</span></a><a class="lesson-link" href="/w3school/kha/html/reference-map/"><span class="ordinal">30</span><span>Na ka jingkylli sha ka jingkynthoh</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>Ki API jong u browser ha ki dur</h1></header><section class="topic-card" id="javascript">
+  <h2>Ka jingpynbna, ka jingjia, ka jingpynthymmai</h2>
+  <p>Klik ia u button. U nongpyniaid u pynkylla ia kawei ka node ba mih; ka sla kaba sah ka sah ha ka jaka jong ka.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Ka tyllong jong ka HTML</h3><pre dir="ltr"><code>&lt;button id=&quot;add&quot;&gt;+1&lt;/button&gt; &lt;output id=&quot;n&quot;&gt;0&lt;/output&gt;
+&lt;script&gt;add.onclick = () =&gt; { n.value = Number(n.value) + 1 };&lt;/script&gt;</code></pre><div class="topic-editor" hidden data-edit="Pynbeit ia ka HTML" data-run="Pyni ia ka jingmih" data-retry="Pyrshang biang"><textarea aria-label="Pynbeit ia ka HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Pynbeit ia ka HTML</button><button type="button" data-reset-topic>Pynbeit biang</button></div></div>
+    <div class="topic-result"><h3>Ka jingpyni lypa ia ka browser</h3><iframe title="Ka jingpynbna, ka jingjia, ka jingpynthymmai · Ka jingpyni lypa ia ka browser" src="/w3school/assets/demos/html/browser-apis/javascript.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="geolocation">
+  <h2>Ka jaka bad ka jingbit</h2>
+  <p>U browser u pan jingbit shwa ban pynphai ia ki coordinates. Kine ki nuksa coordinate ki pyni ia ka jingkynthoh kaba jop.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>JavaScript</h3><pre dir="ltr"><code>navigator.geolocation.getCurrentPosition(
+  p =&gt; draw(p.coords.latitude, p.coords.longitude),
+  e =&gt; showError(e.code)
+);</code></pre></div>
+    <div class="topic-result"><h3>Ka dur</h3><iframe title="Ka jaka bad ka jingbit · Ka dur" src="/w3school/assets/demos/html/browser-apis/geolocation.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="drag">
+  <h2>Peit bad pynhap</h2>
+  <p>Peit ia u khlur sha ka target lane jied ia u da kaba nion. Ka target jong ka jinghap ka pyndam noh ia ka dragover khnang ba kan lah ban pdiang ia ka jinghap.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Ka tyllong jong ka HTML</h3><pre dir="ltr"><code>&lt;button draggable=&quot;true&quot; id=&quot;star&quot;&gt;★&lt;/button&gt;
+&lt;button id=&quot;zone&quot;&gt;▢&lt;/button&gt;
+&lt;script&gt;
+star.ondragstart = e =&gt; e.dataTransfer.setData(&quot;text/plain&quot;,&quot;★&quot;);
+zone.ondragover = e =&gt; e.preventDefault();
+zone.ondrop = e =&gt; { e.preventDefault(); zone.textContent=e.dataTransfer.getData(&quot;text/plain&quot;); };
+star.onclick = () =&gt; zone.focus(); zone.onclick = () =&gt; zone.textContent=&quot;★&quot;;
+&lt;/script&gt;</code></pre><div class="topic-editor" hidden data-edit="Pynbeit ia ka HTML" data-run="Pyni ia ka jingmih" data-retry="Pyrshang biang"><textarea aria-label="Pynbeit ia ka HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Pynbeit ia ka HTML</button><button type="button" data-reset-topic>Pynbeit biang</button></div></div>
+    <div class="topic-result"><h3>Ka jingpyni lypa ia ka browser</h3><iframe title="Peit bad pynhap · Ka jingpyni lypa ia ka browser" src="/w3school/assets/demos/html/browser-apis/drag.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="popover">
+  <h2>Ka jingplie bad jingpynmih ia ka popover .</h2>
+  <p>Plie ia ka note, nangta nion Escape lane nion shabar. Ka popover lah ban pynduh khlem ka jingpyniaid ia ki jingjia ba la buh kyrpang.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Ka tyllong jong ka HTML</h3><pre dir="ltr"><code>&lt;button popovertarget=&quot;note&quot;&gt;☾ ?&lt;/button&gt;
+&lt;div popover id=&quot;note&quot;&gt;☾　21:00 UTC&lt;/div&gt;</code></pre><div class="topic-editor" hidden data-edit="Pynbeit ia ka HTML" data-run="Pyni ia ka jingmih" data-retry="Pyrshang biang"><textarea aria-label="Pynbeit ia ka HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Pynbeit ia ka HTML</button><button type="button" data-reset-topic>Pynbeit biang</button></div></div>
+    <div class="topic-result"><h3>Ka jingpyni lypa ia ka browser</h3><iframe title="Ka jingplie bad jingpynmih ia ka popover . · Ka jingpyni lypa ia ka browser" src="/w3school/assets/demos/html/browser-apis/popover.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="storage">
+  <h2>Ka jingbuh jingkynmaw ha ka jaka bad ka session</h2>
+  <p>Baroh ar ki buh ia ki string da ki shabi. Ka jingbuh jingkynmaw ha ka jaka ka lah ban im palat ia ka tab; ka jingbuh ia ka session ka dei jong kata ka session jong ka tab. Ki synduk ki pyni ia u key ba la buh bad ka dor ba la pynphai jong u.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>JavaScript</h3><pre dir="ltr"><code>localStorage.setItem(&quot;sky&quot;,&quot;Moon&quot;);
+localStorage.getItem(&quot;sky&quot;); // &quot;Moon&quot;
+sessionStorage.setItem(&quot;step&quot;,&quot;2&quot;);</code></pre></div>
+    <div class="topic-result"><h3>Ka dur</h3><iframe title="Ka jingbuh jingkynmaw ha ka jaka bad ka session · Ka dur" src="/w3school/assets/demos/html/browser-apis/storage.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="worker">
+  <h2>Ka jingpynkynriah ia ka kam na ka thread ba kongsan</h2>
+  <p>Phah ia u nombar sha u nongtrei bad ioh ia ka jingmih kum ka khubor. U nongtrei um lah ban pynthymmai ia ka kot beit.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>JavaScript</h3><pre dir="ltr"><code>// main.js
+const w = new Worker(&quot;double.js&quot;);
+w.onmessage = e =&gt; display(e.data);
+w.postMessage(21);
+// double.js
+onmessage = e =&gt; postMessage(e.data * 2);</code></pre></div>
+    <div class="topic-result"><h3>Ka dur</h3><iframe title="Ka jingpynkynriah ia ka kam na ka thread ba kongsan · Ka dur" src="/w3school/assets/demos/html/browser-apis/worker.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="events">
+  <h2>Ki jingjia ba la phah da u server</h2>
+  <p>Kawei ka jingpyniasoh kaba neh ka kit ia ki jingjia kiba bun na ka server sha ka browser. Nion ha u arrow ban step lyngba ka jingpyni jong ka jaka jong ka wah.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>JavaScript</h3><pre dir="ltr"><code>const stream = new EventSource(&quot;/sky-stream&quot;);
+stream.onmessage = e =&gt; display(e.data);
+// server: text/event-stream
+// data: 21:01 followed by a blank line</code></pre></div>
+    <div class="topic-result"><h3>Ka dur</h3><iframe title="Ki jingjia ba la phah da u server · Ka dur" src="/w3school/assets/demos/html/browser-apis/events.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<nav class="paging"><a href="/w3school/kha/html/inclusive/"><small>Ka jinghikai kaba mynshuwa</small>Ka jinglah ban ioh da ka jingiadei</a><a href="/w3school/kha/html/publishing/"><small>Ka jinghikai kaba bud</small>Ka jingleh bad jinglap .</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

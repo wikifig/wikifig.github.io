@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="bg" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>Типове въвеждане и подробности за изпращане · HTML в снимки · WikiFig</title>
+<meta name="description" content="Въведете полето за парола, за да видите маскирането. Полетата за имейл и URL проверяват форматите си, когато формулярът бъде изпратен.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/bg/html/input-reference/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/atlas.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/bg/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/bg/html/">HTML</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/bg/html/input-reference/">Типове въвеждане и подробности за изпращане</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="Схема на курса"><i class="sidebar-icon" aria-hidden="true"></i><span>Схема на курса</span></summary><nav aria-label="Схема на курса"><a class="lesson-link" href="/w3school/bg/html/"><span>Преглед на курса</span></a><section><h3>Структура и текст</h3><a class="lesson-link" href="/w3school/bg/html/first-page/"><span class="ordinal">01</span><span>Къде започва една страница?</span></a><a class="lesson-link" href="/w3school/bg/html/dom-tree/"><span class="ordinal">02</span><span>Как таговете се превръщат в дърво?</span></a><a class="lesson-link" href="/w3school/bg/html/text/"><span class="ordinal">03</span><span>Дайте на думите йерархия</span></a><a class="lesson-link" href="/w3school/bg/html/lists/"><span class="ordinal">04</span><span>Кога редът има значение?</span></a></section><section><h3>Връзки и данни</h3><a class="lesson-link" href="/w3school/bg/html/links/"><span class="ordinal">05</span><span>Как една връзка намира целта си?</span></a><a class="lesson-link" href="/w3school/bg/html/images/"><span class="ordinal">06</span><span>Какво се случва, ако изображение липсва?</span></a><a class="lesson-link" href="/w3school/bg/html/tables/"><span class="ordinal">07</span><span>Прочетете таблица по ред и колона</span></a><a class="lesson-link" href="/w3school/bg/html/styles/"><span class="ordinal">08</span><span>Кои елементи споделят стил?</span></a></section><section><h3>Оформление и взаимодействие</h3><a class="lesson-link" href="/w3school/bg/html/landmarks/"><span class="ordinal">09</span><span>Дайте на страницата карта</span></a><a class="lesson-link" href="/w3school/bg/html/forms/"><span class="ordinal">10</span><span>Свържете етикет с поле</span></a><a class="lesson-link" href="/w3school/bg/html/details/"><span class="ordinal">11</span><span>Разкрийте скрито наблюдение</span></a><a class="lesson-link" href="/w3school/bg/html/field-guide/"><span class="ordinal">12</span><span>Създайте свой собствен полеви водач</span></a></section><section><h3>Илюстрирани глави</h3><a class="lesson-link" href="/w3school/bg/html/markup/"><span class="ordinal">13</span><span>Файлове, елементи и атрибути</span></a><a class="lesson-link" href="/w3school/bg/html/reading/"><span class="ordinal">14</span><span>Текст, цитати и знаци</span></a><a class="lesson-link" href="/w3school/bg/html/type-and-color/"><span class="ordinal">15</span><span>Тип четене и смесване на цветове</span></a><a class="lesson-link" href="/w3school/bg/html/paint/"><span class="ordinal">16</span><span>Цвят и CSS</span></a><a class="lesson-link" href="/w3school/bg/html/paths/"><span class="ordinal">17</span><span>Връзки, пътища и вградени страници</span></a><a class="lesson-link" href="/w3school/bg/html/image-tools/"><span class="ordinal">18</span><span>Изображения и отзивчиви източници</span></a><a class="lesson-link" href="/w3school/bg/html/table-lab/"><span class="ordinal">19</span><span>Анатомия на маса</span></a><a class="lesson-link" href="/w3school/bg/html/page-layout/"><span class="ordinal">20</span><span>Оформление и адаптивен дизайн</span></a><a class="lesson-link" href="/w3school/bg/html/form-controls/"><span class="ordinal">21</span><span>Избор на контролна форма</span></a><a class="lesson-link" href="/w3school/bg/html/input-reference/" aria-current="page"><span class="ordinal">22</span><span>Типове въвеждане и подробности за изпращане</span></a><div class="topic-links" role="group" aria-label="Теми в тази глава"><a class="" href="#text-types">Текст, имейл, URL адрес и парола</a><a class="" href="#input-limits">Дължина, модел и стъпка</a><a class="" href="#extras">Файл, скрити и множество стойности</a><a class="" href="#form-owner">Свързване на външен контрол</a><a class="" href="#native-inputs">Час, месец, търсене и телефон</a></div><a class="lesson-link" href="/w3school/bg/html/dialogs/"><span class="ordinal">23</span><span>Бутони, диалогови прозорци и фокус</span></a><a class="lesson-link" href="/w3school/bg/html/vector-media/"><span class="ordinal">24</span><span>Графика, видео и звук</span></a><a class="lesson-link" href="/w3school/bg/html/inclusive/"><span class="ordinal">25</span><span>Достъпност чрез взаимодействие</span></a><a class="lesson-link" href="/w3school/bg/html/browser-apis/"><span class="ordinal">26</span><span>API на браузъра в снимки</span></a><a class="lesson-link" href="/w3school/bg/html/publishing/"><span class="ordinal">27</span><span>Изпълнение и откритие</span></a></section><section><h3>Проекти и справки</h3><a class="lesson-link" href="/w3school/bg/html/mini-projects/"><span class="ordinal">28</span><span>Осем визуални проекта</span></a><a class="lesson-link" href="/w3school/bg/html/field-reference/"><span class="ordinal">29</span><span>Визуална HTML справка</span></a><a class="lesson-link" href="/w3school/bg/html/reference-map/"><span class="ordinal">30</span><span>От въпрос към справка</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>Типове въвеждане и подробности за изпращане</h1></header><section class="topic-card" id="text-types">
+  <h2>Текст, имейл, URL адрес и парола</h2>
+  <p>Въведете полето за парола, за да видите маскирането. Полетата за имейл и URL проверяват форматите си, когато формулярът бъде изпратен.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML източник</h3><pre dir="ltr"><code>&lt;form&gt;&lt;input aria-label=&quot;Email&quot; type=&quot;email&quot; placeholder=&quot;a@example.org&quot;&gt;&lt;input aria-label=&quot;URL&quot; type=&quot;url&quot; placeholder=&quot;https://&quot;&gt;&lt;input aria-label=&quot;Password&quot; type=&quot;password&quot; autocomplete=&quot;new-password&quot; placeholder=&quot;••••&quot;&gt; &lt;button&gt;✓&lt;/button&gt;&lt;/form&gt;</code></pre><div class="topic-editor" hidden data-edit="Редактиране на HTML" data-run="Покажи резултата" data-retry="Опитайте отново"><textarea aria-label="Редактиране на HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Редактиране на HTML</button><button type="button" data-reset-topic>Нулиране</button></div></div>
+    <div class="topic-result"><h3>Предварителен преглед на браузъра</h3><iframe title="Текст, имейл, URL адрес и парола · Предварителен преглед на браузъра" src="/w3school/assets/demos/html/input-reference/text-types.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="input-limits">
+  <h2>Дължина, модел и стъпка</h2>
+  <p>Въведете двубуквен код. Текстовото поле ограничава дължината и проверява главните букви; числовото поле напредва на стъпки от две.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML източник</h3><pre dir="ltr"><code>&lt;form&gt;&lt;input aria-label=&quot;Code&quot; placeholder=&quot;AB&quot; required maxlength=&quot;2&quot; pattern=&quot;[A-Z]{2}&quot;&gt;
+&lt;input aria-label=&quot;Count&quot; type=&quot;number&quot; step=&quot;2&quot; value=&quot;0&quot;&gt; &lt;button&gt;✓&lt;/button&gt;&lt;/form&gt;</code></pre><div class="topic-editor" hidden data-edit="Редактиране на HTML" data-run="Покажи резултата" data-retry="Опитайте отново"><textarea aria-label="Редактиране на HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Редактиране на HTML</button><button type="button" data-reset-topic>Нулиране</button></div></div>
+    <div class="topic-result"><h3>Предварителен преглед на браузъра</h3><iframe title="Дължина, модел и стъпка · Предварителен преглед на браузъра" src="/w3school/assets/demos/html/input-reference/input-limits.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="extras">
+  <h2>Файл, скрити и множество стойности</h2>
+  <p>Инструмент за избор на файл може да приеме няколко файла. Скрито поле пътува с формуляра, въпреки че няма видим контрол.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML източник</h3><pre dir="ltr"><code>&lt;input aria-label=&quot;Images&quot; type=&quot;file&quot; accept=&quot;image/*&quot; multiple&gt;
+&lt;input type=&quot;hidden&quot; name=&quot;album&quot; value=&quot;sky&quot;&gt;</code></pre></div>
+    <div class="topic-result"><h3>Диаграма</h3><iframe title="Файл, скрити и множество стойности · Диаграма" src="/w3school/assets/demos/html/input-reference/extras.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="form-owner">
+  <h2>Свързване на външен контрол</h2>
+  <p>Контролът може да стои извън формуляр и все още да принадлежи към него. Неговият атрибут на форма сочи към ИД на формуляра.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML източник</h3><pre dir="ltr"><code>&lt;form id=&quot;log&quot;&gt;&lt;/form&gt;
+&lt;input form=&quot;log&quot; name=&quot;sky&quot; value=&quot;Moon&quot; aria-label=&quot;Sky&quot;&gt;
+&lt;button form=&quot;log&quot;&gt;✓&lt;/button&gt;</code></pre><div class="topic-editor" hidden data-edit="Редактиране на HTML" data-run="Покажи резултата" data-retry="Опитайте отново"><textarea aria-label="Редактиране на HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Редактиране на HTML</button><button type="button" data-reset-topic>Нулиране</button></div></div>
+    <div class="topic-result"><h3>Предварителен преглед на браузъра</h3><iframe title="Свързване на външен контрол · Предварителен преглед на браузъра" src="/w3school/assets/demos/html/input-reference/form-owner.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="native-inputs">
+  <h2>Час, месец, търсене и телефон</h2>
+  <p>Опитайте контролите. Типът на въвеждане дава на браузъра намек за инструмент за избор или клавиатура; точната джаджа варира според устройството.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML източник</h3><pre dir="ltr"><code>&lt;input aria-label=&quot;Time&quot; type=&quot;time&quot;&gt;&lt;input aria-label=&quot;Month&quot; type=&quot;month&quot;&gt;
+&lt;input aria-label=&quot;Search&quot; type=&quot;search&quot; placeholder=&quot;⌕&quot;&gt;&lt;input aria-label=&quot;Telephone&quot; type=&quot;tel&quot; placeholder=&quot;+65&quot;&gt;</code></pre><div class="topic-editor" hidden data-edit="Редактиране на HTML" data-run="Покажи резултата" data-retry="Опитайте отново"><textarea aria-label="Редактиране на HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Редактиране на HTML</button><button type="button" data-reset-topic>Нулиране</button></div></div>
+    <div class="topic-result"><h3>Предварителен преглед на браузъра</h3><iframe title="Час, месец, търсене и телефон · Предварителен преглед на браузъра" src="/w3school/assets/demos/html/input-reference/native-inputs.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<nav class="paging"><a href="/w3school/bg/html/form-controls/"><small>Предишен урок</small>Избор на контролна форма</a><a href="/w3school/bg/html/dialogs/"><small>Следващ урок</small>Бутони, диалогови прозорци и фокус</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

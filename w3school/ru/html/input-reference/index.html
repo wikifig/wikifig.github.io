@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="ru" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>Типы входных данных и сведения об отправке · HTML в картинках · WikiFig</title>
+<meta name="description" content="Введите поле пароля, чтобы увидеть маскировку. Поля электронной почты и URL-адреса проверяют свой формат при отправке формы.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/ru/html/input-reference/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/atlas.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/ru/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/ru/html/">HTML</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/ru/html/input-reference/">Типы входных данных и сведения об отправке</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="План курса"><i class="sidebar-icon" aria-hidden="true"></i><span>План курса</span></summary><nav aria-label="План курса"><a class="lesson-link" href="/w3school/ru/html/"><span>Обзор курса</span></a><section><h3>Структура и текст</h3><a class="lesson-link" href="/w3school/ru/html/first-page/"><span class="ordinal">01</span><span>Где начинается страница?</span></a><a class="lesson-link" href="/w3school/ru/html/dom-tree/"><span class="ordinal">02</span><span>Как теги становятся деревом?</span></a><a class="lesson-link" href="/w3school/ru/html/text/"><span class="ordinal">03</span><span>Придайте словам иерархию</span></a><a class="lesson-link" href="/w3school/ru/html/lists/"><span class="ordinal">04</span><span>Когда порядок имеет значение?</span></a></section><section><h3>Ссылки и данные</h3><a class="lesson-link" href="/w3school/ru/html/links/"><span class="ordinal">05</span><span>Как ссылка находит свою цель?</span></a><a class="lesson-link" href="/w3school/ru/html/images/"><span class="ordinal">06</span><span>Что произойдет, если изображение отсутствует?</span></a><a class="lesson-link" href="/w3school/ru/html/tables/"><span class="ordinal">07</span><span>Чтение таблицы по строкам и столбцам</span></a><a class="lesson-link" href="/w3school/ru/html/styles/"><span class="ordinal">08</span><span>Какие элементы имеют общий стиль?</span></a></section><section><h3>Компоновка и взаимодействие</h3><a class="lesson-link" href="/w3school/ru/html/landmarks/"><span class="ordinal">09</span><span>Дайте странице карту</span></a><a class="lesson-link" href="/w3school/ru/html/forms/"><span class="ordinal">10</span><span>Подключите метку к полю</span></a><a class="lesson-link" href="/w3school/ru/html/details/"><span class="ordinal">11</span><span>Раскройте скрытое наблюдение</span></a><a class="lesson-link" href="/w3school/ru/html/field-guide/"><span class="ordinal">12</span><span>Создайте свой собственный путеводитель</span></a></section><section><h3>Иллюстрированные главы</h3><a class="lesson-link" href="/w3school/ru/html/markup/"><span class="ordinal">13</span><span>Файлы, элементы и атрибуты</span></a><a class="lesson-link" href="/w3school/ru/html/reading/"><span class="ordinal">14</span><span>Текст, цитаты и символы</span></a><a class="lesson-link" href="/w3school/ru/html/type-and-color/"><span class="ordinal">15</span><span>Тип чтения и смешивание цветов</span></a><a class="lesson-link" href="/w3school/ru/html/paint/"><span class="ordinal">16</span><span>Цвет и CSS</span></a><a class="lesson-link" href="/w3school/ru/html/paths/"><span class="ordinal">17</span><span>Ссылки, пути и встроенные страницы</span></a><a class="lesson-link" href="/w3school/ru/html/image-tools/"><span class="ordinal">18</span><span>Изображения и адаптивные источники</span></a><a class="lesson-link" href="/w3school/ru/html/table-lab/"><span class="ordinal">19</span><span>Анатомия стола</span></a><a class="lesson-link" href="/w3school/ru/html/page-layout/"><span class="ordinal">20</span><span>Верстка и адаптивный дизайн</span></a><a class="lesson-link" href="/w3school/ru/html/form-controls/"><span class="ordinal">21</span><span>Выбор элемента управления формой</span></a><a class="lesson-link" href="/w3school/ru/html/input-reference/" aria-current="page"><span class="ordinal">22</span><span>Типы входных данных и сведения об отправке</span></a><div class="topic-links" role="group" aria-label="Темы в этой главе"><a class="" href="#text-types">Текст, адрес электронной почты, URL-адрес и пароль</a><a class="" href="#input-limits">Длина, рисунок и шаг</a><a class="" href="#extras">Файл, скрытые и множественные значения</a><a class="" href="#form-owner">Привязка внешнего элемента управления</a><a class="" href="#native-inputs">Время, месяц, поиск и телефон</a></div><a class="lesson-link" href="/w3school/ru/html/dialogs/"><span class="ordinal">23</span><span>Кнопки, диалоги и фокус</span></a><a class="lesson-link" href="/w3school/ru/html/vector-media/"><span class="ordinal">24</span><span>Графика, видео и звук</span></a><a class="lesson-link" href="/w3school/ru/html/inclusive/"><span class="ordinal">25</span><span>Доступность путем взаимодействия</span></a><a class="lesson-link" href="/w3school/ru/html/browser-apis/"><span class="ordinal">26</span><span>API браузера в картинках</span></a><a class="lesson-link" href="/w3school/ru/html/publishing/"><span class="ordinal">27</span><span>Производительность и открытия</span></a></section><section><h3>Проекты и ссылки</h3><a class="lesson-link" href="/w3school/ru/html/mini-projects/"><span class="ordinal">28</span><span>Восемь визуальных проектов</span></a><a class="lesson-link" href="/w3school/ru/html/field-reference/"><span class="ordinal">29</span><span>Визуальный справочник по HTML</span></a><a class="lesson-link" href="/w3school/ru/html/reference-map/"><span class="ordinal">30</span><span>От вопроса к ссылке</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>Типы входных данных и сведения об отправке</h1></header><section class="topic-card" id="text-types">
+  <h2>Текст, адрес электронной почты, URL-адрес и пароль</h2>
+  <p>Введите поле пароля, чтобы увидеть маскировку. Поля электронной почты и URL-адреса проверяют свой формат при отправке формы.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML-источник</h3><pre dir="ltr"><code>&lt;form&gt;&lt;input aria-label=&quot;Email&quot; type=&quot;email&quot; placeholder=&quot;a@example.org&quot;&gt;&lt;input aria-label=&quot;URL&quot; type=&quot;url&quot; placeholder=&quot;https://&quot;&gt;&lt;input aria-label=&quot;Password&quot; type=&quot;password&quot; autocomplete=&quot;new-password&quot; placeholder=&quot;••••&quot;&gt; &lt;button&gt;✓&lt;/button&gt;&lt;/form&gt;</code></pre><div class="topic-editor" hidden data-edit="Редактировать HTML" data-run="Показать результат" data-retry="Попробуйте еще раз"><textarea aria-label="Редактировать HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Редактировать HTML</button><button type="button" data-reset-topic>Сброс</button></div></div>
+    <div class="topic-result"><h3>Предварительный просмотр в браузере</h3><iframe title="Текст, адрес электронной почты, URL-адрес и пароль · Предварительный просмотр в браузере" src="/w3school/assets/demos/html/input-reference/text-types.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="input-limits">
+  <h2>Длина, рисунок и шаг</h2>
+  <p>Введите двухбуквенный код. Текстовое поле ограничивает длину и проверяет прописные буквы; числовое поле увеличивается с шагом по два.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML-источник</h3><pre dir="ltr"><code>&lt;form&gt;&lt;input aria-label=&quot;Code&quot; placeholder=&quot;AB&quot; required maxlength=&quot;2&quot; pattern=&quot;[A-Z]{2}&quot;&gt;
+&lt;input aria-label=&quot;Count&quot; type=&quot;number&quot; step=&quot;2&quot; value=&quot;0&quot;&gt; &lt;button&gt;✓&lt;/button&gt;&lt;/form&gt;</code></pre><div class="topic-editor" hidden data-edit="Редактировать HTML" data-run="Показать результат" data-retry="Попробуйте еще раз"><textarea aria-label="Редактировать HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Редактировать HTML</button><button type="button" data-reset-topic>Сброс</button></div></div>
+    <div class="topic-result"><h3>Предварительный просмотр в браузере</h3><iframe title="Длина, рисунок и шаг · Предварительный просмотр в браузере" src="/w3school/assets/demos/html/input-reference/input-limits.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="extras">
+  <h2>Файл, скрытые и множественные значения</h2>
+  <p>Средство выбора файлов может принимать несколько файлов. Скрытое поле перемещается вместе с формой, хотя у него нет видимого элемента управления.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML-источник</h3><pre dir="ltr"><code>&lt;input aria-label=&quot;Images&quot; type=&quot;file&quot; accept=&quot;image/*&quot; multiple&gt;
+&lt;input type=&quot;hidden&quot; name=&quot;album&quot; value=&quot;sky&quot;&gt;</code></pre></div>
+    <div class="topic-result"><h3>Диаграмма</h3><iframe title="Файл, скрытые и множественные значения · Диаграмма" src="/w3school/assets/demos/html/input-reference/extras.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="form-owner">
+  <h2>Привязка внешнего элемента управления</h2>
+  <p>Элемент управления может находиться вне формы и при этом принадлежать ей. Его атрибут формы указывает на идентификатор формы.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML-источник</h3><pre dir="ltr"><code>&lt;form id=&quot;log&quot;&gt;&lt;/form&gt;
+&lt;input form=&quot;log&quot; name=&quot;sky&quot; value=&quot;Moon&quot; aria-label=&quot;Sky&quot;&gt;
+&lt;button form=&quot;log&quot;&gt;✓&lt;/button&gt;</code></pre><div class="topic-editor" hidden data-edit="Редактировать HTML" data-run="Показать результат" data-retry="Попробуйте еще раз"><textarea aria-label="Редактировать HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Редактировать HTML</button><button type="button" data-reset-topic>Сброс</button></div></div>
+    <div class="topic-result"><h3>Предварительный просмотр в браузере</h3><iframe title="Привязка внешнего элемента управления · Предварительный просмотр в браузере" src="/w3school/assets/demos/html/input-reference/form-owner.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="native-inputs">
+  <h2>Время, месяц, поиск и телефон</h2>
+  <p>Попробуйте управление. Тип ввода дает браузеру подсказку для выбора или клавиатуры; точный виджет зависит от устройства.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML-источник</h3><pre dir="ltr"><code>&lt;input aria-label=&quot;Time&quot; type=&quot;time&quot;&gt;&lt;input aria-label=&quot;Month&quot; type=&quot;month&quot;&gt;
+&lt;input aria-label=&quot;Search&quot; type=&quot;search&quot; placeholder=&quot;⌕&quot;&gt;&lt;input aria-label=&quot;Telephone&quot; type=&quot;tel&quot; placeholder=&quot;+65&quot;&gt;</code></pre><div class="topic-editor" hidden data-edit="Редактировать HTML" data-run="Показать результат" data-retry="Попробуйте еще раз"><textarea aria-label="Редактировать HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Редактировать HTML</button><button type="button" data-reset-topic>Сброс</button></div></div>
+    <div class="topic-result"><h3>Предварительный просмотр в браузере</h3><iframe title="Время, месяц, поиск и телефон · Предварительный просмотр в браузере" src="/w3school/assets/demos/html/input-reference/native-inputs.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<nav class="paging"><a href="/w3school/ru/html/form-controls/"><small>Предыдущий урок</small>Выбор элемента управления формой</a><a href="/w3school/ru/html/dialogs/"><small>Следующий урок</small>Кнопки, диалоги и фокус</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

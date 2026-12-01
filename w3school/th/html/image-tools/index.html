@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="th" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>รูปภาพและแหล่งที่มาที่ตอบสนอง · HTML ในภาพ · WikiFig</title>
+<meta name="description" content="คลิกบริเวณด้านซ้ายหรือขวาของรูปภาพเดียวกัน แต่ละสี่เหลี่ยมจะชี้ไปยังส่วนต่างๆ">
+<link rel="canonical" href="https://wikifig.github.io/w3school/th/html/image-tools/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/atlas.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/th/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/th/html/">HTML</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/th/html/image-tools/">รูปภาพและแหล่งที่มาที่ตอบสนอง</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="โครงร่างหลักสูตร"><i class="sidebar-icon" aria-hidden="true"></i><span>โครงร่างหลักสูตร</span></summary><nav aria-label="โครงร่างหลักสูตร"><a class="lesson-link" href="/w3school/th/html/"><span>ภาพรวมหลักสูตร</span></a><section><h3>โครงสร้างและข้อความ</h3><a class="lesson-link" href="/w3school/th/html/first-page/"><span class="ordinal">01</span><span>เพจเริ่มต้นที่ไหน?</span></a><a class="lesson-link" href="/w3school/th/html/dom-tree/"><span class="ordinal">02</span><span>แท็กจะกลายเป็นต้นไม้ได้อย่างไร</span></a><a class="lesson-link" href="/w3school/th/html/text/"><span class="ordinal">03</span><span>ให้คำมีลำดับชั้น</span></a><a class="lesson-link" href="/w3school/th/html/lists/"><span class="ordinal">04</span><span>คำสั่งซื้อมีความสำคัญเมื่อใด?</span></a></section><section><h3>ลิงค์และข้อมูล</h3><a class="lesson-link" href="/w3school/th/html/links/"><span class="ordinal">05</span><span>ลิงค์ค้นหาเป้าหมายได้อย่างไร?</span></a><a class="lesson-link" href="/w3school/th/html/images/"><span class="ordinal">06</span><span>จะเกิดอะไรขึ้นหากภาพหายไป?</span></a><a class="lesson-link" href="/w3school/th/html/tables/"><span class="ordinal">07</span><span>อ่านตารางทีละแถวและคอลัมน์</span></a><a class="lesson-link" href="/w3school/th/html/styles/"><span class="ordinal">08</span><span>องค์ประกอบใดมีสไตล์เหมือนกัน?</span></a></section><section><h3>เค้าโครงและการโต้ตอบ</h3><a class="lesson-link" href="/w3school/th/html/landmarks/"><span class="ordinal">09</span><span>มอบแผนที่ให้กับเพจ</span></a><a class="lesson-link" href="/w3school/th/html/forms/"><span class="ordinal">10</span><span>เชื่อมต่อป้ายกำกับกับฟิลด์</span></a><a class="lesson-link" href="/w3school/th/html/details/"><span class="ordinal">11</span><span>เผยข้อสังเกตที่ซ่อนอยู่</span></a><a class="lesson-link" href="/w3school/th/html/field-guide/"><span class="ordinal">12</span><span>สร้างคู่มือภาคสนามของคุณเอง</span></a></section><section><h3>บทที่มีภาพประกอบ</h3><a class="lesson-link" href="/w3school/th/html/markup/"><span class="ordinal">13</span><span>ไฟล์ องค์ประกอบ และคุณลักษณะ</span></a><a class="lesson-link" href="/w3school/th/html/reading/"><span class="ordinal">14</span><span>ข้อความ คำพูด และตัวอักษร</span></a><a class="lesson-link" href="/w3school/th/html/type-and-color/"><span class="ordinal">15</span><span>ประเภทการอ่านและการผสมสี</span></a><a class="lesson-link" href="/w3school/th/html/paint/"><span class="ordinal">16</span><span>สีและ CSS</span></a><a class="lesson-link" href="/w3school/th/html/paths/"><span class="ordinal">17</span><span>ลิงก์ เส้นทาง และหน้าที่ฝังไว้</span></a><a class="lesson-link" href="/w3school/th/html/image-tools/" aria-current="page"><span class="ordinal">18</span><span>รูปภาพและแหล่งที่มาที่ตอบสนอง</span></a><div class="topic-links" role="group" aria-label="หัวข้อในบทนี้"><a class="" href="#map">แผนที่รูปภาพ</a><a class="" href="#background">ภาพพื้นหลัง</a><a class="" href="#picture">ทิศทางศิลปะด้วยภาพ</a><a class="" href="#resolution">ความละเอียดและพื้นที่สงวน</a></div><a class="lesson-link" href="/w3school/th/html/table-lab/"><span class="ordinal">19</span><span>กายวิภาคของตาราง</span></a><a class="lesson-link" href="/w3school/th/html/page-layout/"><span class="ordinal">20</span><span>เค้าโครงและการออกแบบที่ตอบสนอง</span></a><a class="lesson-link" href="/w3school/th/html/form-controls/"><span class="ordinal">21</span><span>การเลือกตัวควบคุมแบบฟอร์ม</span></a><a class="lesson-link" href="/w3school/th/html/input-reference/"><span class="ordinal">22</span><span>ประเภทอินพุตและรายละเอียดการส่ง</span></a><a class="lesson-link" href="/w3school/th/html/dialogs/"><span class="ordinal">23</span><span>ปุ่ม กล่องโต้ตอบ และโฟกัส</span></a><a class="lesson-link" href="/w3school/th/html/vector-media/"><span class="ordinal">24</span><span>กราฟิก วิดีโอ และเสียง</span></a><a class="lesson-link" href="/w3school/th/html/inclusive/"><span class="ordinal">25</span><span>การเข้าถึงโดยการโต้ตอบ</span></a><a class="lesson-link" href="/w3school/th/html/browser-apis/"><span class="ordinal">26</span><span>เบราว์เซอร์ API ในรูปภาพ</span></a><a class="lesson-link" href="/w3school/th/html/publishing/"><span class="ordinal">27</span><span>ประสิทธิภาพและการค้นพบ</span></a></section><section><h3>โครงการและการอ้างอิง</h3><a class="lesson-link" href="/w3school/th/html/mini-projects/"><span class="ordinal">28</span><span>แปดโครงการภาพ</span></a><a class="lesson-link" href="/w3school/th/html/field-reference/"><span class="ordinal">29</span><span>การอ้างอิง HTML แบบวิชวล</span></a><a class="lesson-link" href="/w3school/th/html/reference-map/"><span class="ordinal">30</span><span>จากคำถามสู่การอ้างอิง</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>รูปภาพและแหล่งที่มาที่ตอบสนอง</h1></header><section class="topic-card" id="map">
+  <h2>แผนที่รูปภาพ</h2>
+  <p>คลิกบริเวณด้านซ้ายหรือขวาของรูปภาพเดียวกัน แต่ละสี่เหลี่ยมจะชี้ไปยังส่วนต่างๆ</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>แหล่งที่มา HTML</h3><pre dir="ltr"><code>&lt;img src=&quot;/pages/home/blue-marble.webp&quot; width=&quot;180&quot; height=&quot;64&quot; usemap=&quot;#sky&quot; alt=&quot;Earth&quot;&gt;
+&lt;map name=&quot;sky&quot;&gt;
+ &lt;area shape=&quot;rect&quot; coords=&quot;0,0,90,64&quot; href=&quot;#W&quot; alt=&quot;West&quot;&gt;
+ &lt;area shape=&quot;rect&quot; coords=&quot;91,0,180,64&quot; href=&quot;#E&quot; alt=&quot;East&quot;&gt;
+&lt;/map&gt;
+&lt;span id=&quot;W&quot;&gt;West&lt;/span&gt; · &lt;span id=&quot;E&quot;&gt;East&lt;/span&gt;</code></pre><div class="topic-editor" hidden data-edit="แก้ไข HTML" data-run="แสดงผล" data-retry="ลองอีกครั้ง"><textarea aria-label="แก้ไข HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>แก้ไข HTML</button><button type="button" data-reset-topic>รีเซ็ต</button></div></div>
+    <div class="topic-result"><h3>การแสดงตัวอย่างเบราว์เซอร์</h3><iframe title="แผนที่รูปภาพ · การแสดงตัวอย่างเบราว์เซอร์" src="/w3school/assets/demos/html/image-tools/map.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="background">
+  <h2>ภาพพื้นหลัง</h2>
+  <p>พื้นหลังสามารถคลุมกล่องด้านหลังข้อความได้ ใส่ภาพที่มีความหมายใน img เพื่อให้สามารถมีข้อความแสดงแทนได้</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>แหล่งที่มา HTML</h3><pre dir="ltr"><code>&lt;div style=&quot;padding:24px;color:white;background:linear-gradient(#0007,#0007),url(/pages/home/blue-marble.webp) center/cover&quot;&gt;Earth&lt;/div&gt;</code></pre><div class="topic-editor" hidden data-edit="แก้ไข HTML" data-run="แสดงผล" data-retry="ลองอีกครั้ง"><textarea aria-label="แก้ไข HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>แก้ไข HTML</button><button type="button" data-reset-topic>รีเซ็ต</button></div></div>
+    <div class="topic-result"><h3>การแสดงตัวอย่างเบราว์เซอร์</h3><iframe title="ภาพพื้นหลัง · การแสดงตัวอย่างเบราว์เซอร์" src="/w3school/assets/demos/html/image-tools/background.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="picture">
+  <h2>ทิศทางศิลปะด้วยภาพ</h2>
+  <p>แหล่งที่มาที่ตรงกันแรกจะชนะ img สุดท้ายจะแสดงทางเลือกและข้อความแสดงแทน</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>แหล่งที่มา HTML</h3><pre dir="ltr"><code>&lt;picture&gt;
+ &lt;source media=&quot;(min-width: 700px)&quot; srcset=&quot;wide.jpg&quot;&gt;
+ &lt;img src=&quot;crop.jpg&quot; alt=&quot;Moon&quot;&gt;
+&lt;/picture&gt;</code></pre></div>
+    <div class="topic-result"><h3>แผนภาพ</h3><iframe title="ทิศทางศิลปะด้วยภาพ · แผนภาพ" src="/w3school/assets/demos/html/image-tools/picture.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="resolution">
+  <h2>ความละเอียดและพื้นที่สงวน</h2>
+  <p>ตัวเลือกรูปภาพสองตัวสามารถใช้ความกว้าง CSS เท่ากันได้ ความกว้างและความสูงจะสงวนอัตราส่วนไว้ก่อนที่จะโหลด</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>แหล่งที่มา HTML</h3><pre dir="ltr"><code>&lt;img src=&quot;moon.png&quot; srcset=&quot;moon.png 1x, moon-2x.png 2x&quot;
+ width=&quot;80&quot; height=&quot;40&quot; alt=&quot;Moon&quot;&gt;</code></pre></div>
+    <div class="topic-result"><h3>แผนภาพ</h3><iframe title="ความละเอียดและพื้นที่สงวน · แผนภาพ" src="/w3school/assets/demos/html/image-tools/resolution.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<nav class="paging"><a href="/w3school/th/html/paths/"><small>บทเรียนก่อนหน้า</small>ลิงก์ เส้นทาง และหน้าที่ฝังไว้</a><a href="/w3school/th/html/table-lab/"><small>บทเรียนถัดไป</small>กายวิภาคของตาราง</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

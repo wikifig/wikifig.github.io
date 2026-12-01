@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="nus" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>La̱tdɛ kɛnɛ jiekdɛ · HTML rɛy thurɛni̱ · WikiFig</title>
+<meta name="description" content="Lazy loading jakɛ braödha̱r kä bɛ thurɛ min te raar i̱thkri̱i̱nä woc. Reserve di̱mencini̱kɛ kɛ ɣöö bi̱ text cu te thi̱n.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/nus/html/publishing/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/atlas.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/nus/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/nus/html/">HTML</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/nus/html/publishing/">La̱tdɛ kɛnɛ jiekdɛ</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="Kä ŋi̱i̱cdɛ"><i class="sidebar-icon" aria-hidden="true"></i><span>Kä ŋi̱i̱cdɛ</span></summary><nav aria-label="Kä ŋi̱i̱cdɛ"><a class="lesson-link" href="/w3school/nus/html/"><span>Guäc ŋi̱i̱cä</span></a><section><h3>I̱thtra̱kciɛr kɛnɛ text</h3><a class="lesson-link" href="/w3school/nus/html/first-page/"><span class="ordinal">01</span><span>Kä pe̱k ɛmɔ tuɔɔkɛ nikä?</span></a><a class="lesson-link" href="/w3school/nus/html/dom-tree/"><span class="ordinal">02</span><span>Kä tagni̱ la jiɛnkɛ i̱di?</span></a><a class="lesson-link" href="/w3school/nus/html/text/"><span class="ordinal">03</span><span>Kämni rieet kɛ ta̱a̱ in guur kɛn rɔ̱</span></a><a class="lesson-link" href="/w3school/nus/html/lists/"><span class="ordinal">04</span><span>Ɛn gua̱a̱th in la la̱thkɛ ŋɔak thi̱n?</span></a></section><section><h3>Linkni̱ kɛnɛ data ni̱</h3><a class="lesson-link" href="/w3school/nus/html/links/"><span class="ordinal">05</span><span>Kä link la jiëkɛ targɛtdɛ i̱di̱?</span></a><a class="lesson-link" href="/w3school/nus/html/images/"><span class="ordinal">06</span><span>Ɛŋu mi de tuɔɔk mi ci thurɛ bath?</span></a><a class="lesson-link" href="/w3school/nus/html/tables/"><span class="ordinal">07</span><span>Kuɛn tɛbol kɛ ro̱w kɛnɛ kɔlömni̱</span></a><a class="lesson-link" href="/w3school/nus/html/styles/"><span class="ordinal">08</span><span>Ɛ ɛlɛmɛni̱ ŋukä tin nyuak ca̱a̱p?</span></a></section><section><h3>Layout kɛnɛ römdiɛn</h3><a class="lesson-link" href="/w3school/nus/html/landmarks/"><span class="ordinal">09</span><span>Kämni wargak map</span></a><a class="lesson-link" href="/w3school/nus/html/forms/"><span class="ordinal">10</span><span>Kämni lɛbel kɛɛl kɛ pi̱e̱l</span></a><a class="lesson-link" href="/w3school/nus/html/details/"><span class="ordinal">11</span><span>Nyuɔ̱th guäcdɛ min ca tɛ̱̈ɛ̱̈</span></a><a class="lesson-link" href="/w3school/nus/html/field-guide/"><span class="ordinal">12</span><span>La̱tdɛ ca̱p pi̱i̱lädu kärɔa</span></a></section><section><h3>Cio̱o̱kni ti ca thur</h3><a class="lesson-link" href="/w3school/nus/html/markup/"><span class="ordinal">13</span><span>Pai̱li̱, ɛlɛmɛni̱ kɛnɛ ciɛŋkiɛn</span></a><a class="lesson-link" href="/w3school/nus/html/reading/"><span class="ordinal">14</span><span>Tɛkth, kɔtɛciɔni̱ kɛnɛ ciɛŋ</span></a><a class="lesson-link" href="/w3school/nus/html/type-and-color/"><span class="ordinal">15</span><span>Kä ta̱a̱ kuën kɛnɛ mat biɛɛli̱</span></a><a class="lesson-link" href="/w3school/nus/html/paint/"><span class="ordinal">16</span><span>Biɛl kɛnɛ CSS</span></a><a class="lesson-link" href="/w3school/nus/html/paths/"><span class="ordinal">17</span><span>Linkni̱, dup kɛnɛ pecni̱ tin ca la̱th thi̱n</span></a><a class="lesson-link" href="/w3school/nus/html/image-tools/"><span class="ordinal">18</span><span>Thurɛni̱ kɛnɛ gua̱th tin jiëkɛ ŋɔak thi̱n</span></a><a class="lesson-link" href="/w3school/nus/html/table-lab/"><span class="ordinal">19</span><span>Anatömi̱ duŋ tɛbuɔlä</span></a><a class="lesson-link" href="/w3school/nus/html/page-layout/"><span class="ordinal">20</span><span>Layout kɛnɛ ri̱thpɔnthib di̱dhaany</span></a><a class="lesson-link" href="/w3school/nus/html/form-controls/"><span class="ordinal">21</span><span>Kuën puɔm kɔnti̱röl</span></a><a class="lesson-link" href="/w3school/nus/html/input-reference/"><span class="ordinal">22</span><span>Kä tin ca la̱th thi̱n kɛnɛ tin ca la̱th piny</span></a><a class="lesson-link" href="/w3school/nus/html/dialogs/"><span class="ordinal">23</span><span>Batɔnni̱, dialögni̱ kɛnɛ guic ŋɔaani̱</span></a><a class="lesson-link" href="/w3school/nus/html/vector-media/"><span class="ordinal">24</span><span>Gi̱ra̱pikni̱, bidiö kɛnɛ jɔw</span></a><a class="lesson-link" href="/w3school/nus/html/inclusive/"><span class="ordinal">25</span><span>Ɛn ɣöö dëë rɔ jek kɛ ruac</span></a><a class="lesson-link" href="/w3school/nus/html/browser-apis/"><span class="ordinal">26</span><span>Bröwthɛr APIni̱ rɛy thurɛni̱</span></a><a class="lesson-link" href="/w3school/nus/html/publishing/" aria-current="page"><span class="ordinal">27</span><span>La̱tdɛ kɛnɛ jiekdɛ</span></a><div class="topic-links" role="group" aria-label="Ci̱o̱o̱k tin te rɛy cio̱tdä ɛmɛ"><a class="" href="#loading">Load ɛntäämɛ kiɛ kɛ kɔrɛ</a><a class="" href="#search">Ɛn wargak rɛy kä tin ca jiek</a><a class="" href="#language">Thok, gɔ̱a̱r kɛnɛ rööl</a><a class="" href="#http">Thiecni̱, ca̱a̱p kɛnɛ ta̱a̱dɛ</a><a class="" href="#units">Gër pi̱dhi̱li̱ kɛnɛ ems</a></div></section><section><h3>Pöröjɛkni̱ kɛnɛ repi̱rɛn</h3><a class="lesson-link" href="/w3school/nus/html/mini-projects/"><span class="ordinal">28</span><span>Pöröjɛkni̱ bädäk ti̱ jɔc</span></a><a class="lesson-link" href="/w3school/nus/html/field-reference/"><span class="ordinal">29</span><span>Bi̱dhiöl HTML repi̱rɛn</span></a><a class="lesson-link" href="/w3school/nus/html/reference-map/"><span class="ordinal">30</span><span>Kä thiec ɛ wä kä ruac</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>La̱tdɛ kɛnɛ jiekdɛ</h1></header><section class="topic-card" id="loading">
+  <h2>Load ɛntäämɛ kiɛ kɛ kɔrɛ</h2>
+  <p>Lazy loading jakɛ braödha̱r kä bɛ thurɛ min te raar i̱thkri̱i̱nä woc. Reserve di̱mencini̱kɛ kɛ ɣöö bi̱ text cu te thi̱n.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML gua̱a̱th in tuɔɔkɛ thi̱n</h3><pre dir="ltr"><code>&lt;img src=&quot;moon.webp&quot; alt=&quot;Moon&quot;
+ width=&quot;320&quot; height=&quot;160&quot; loading=&quot;lazy&quot;&gt;</code></pre></div>
+    <div class="topic-result"><h3>Dai̱gram</h3><iframe title="Load ɛntäämɛ kiɛ kɛ kɔrɛ · Dai̱gram" src="/w3school/assets/demos/html/publishing/loading.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="search">
+  <h2>Ɛn wargak rɛy kä tin ca jiek</h2>
+  <p>Ciöt in ca lat kɛnɛ min ca lat kɛɛliw luäkɛ ram min kuɛn kɛ ɣöö bɛ ruac ŋa̱c. Kä cäätdɛ nyothɛ kɛl mi̱ de rɔ lot kɛ gör i̱thni̱pt.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML gua̱a̱th in tuɔɔkɛ thi̱n</h3><pre dir="ltr"><code>&lt;title&gt;Moonrise map · Atlas&lt;/title&gt;
+&lt;meta name=&quot;description&quot; content=&quot;Find the Moon at 21:00 UTC.&quot;&gt;</code></pre></div>
+    <div class="topic-result"><h3>Dai̱gram</h3><iframe title="Ɛn wargak rɛy kä tin ca jiek · Dai̱gram" src="/w3school/assets/demos/html/publishing/search.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="language">
+  <h2>Thok, gɔ̱a̱r kɛnɛ rööl</h2>
+  <p>Kä tha̱btag in nhiam nyothɛ thok. Ɛn opcinal i̱thki̱ri̱p kiɛ ri̱jin la jakɛ tag kä ŋa̱ckɛ ɛlɔ̱ŋ. Mark dup text ɛ gööli̱.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML gua̱a̱th in tuɔɔkɛ thi̱n</h3><pre dir="ltr"><code>&lt;p lang=&quot;zh-Hant&quot;&gt;月亮&lt;/p&gt;
+&lt;p lang=&quot;en-GB&quot;&gt;Moon&lt;/p&gt;
+&lt;p lang=&quot;ar&quot; dir=&quot;rtl&quot;&gt;القمر&lt;/p&gt;</code></pre><div class="topic-editor" hidden data-edit="HTML riali̱dɛ i̱kä" data-run="Nyuɔ̱th min ci̱ ben raar" data-retry="Ɣɔ̱nɛ ɛ nyɔk"><textarea aria-label="HTML riali̱dɛ i̱kä" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTML riali̱dɛ i̱kä</button><button type="button" data-reset-topic>Ri̱thɛt</button></div></div>
+    <div class="topic-result"><h3>Bröwthɛr prebiew</h3><iframe title="Thok, gɔ̱a̱r kɛnɛ rööl · Bröwthɛr prebiew" src="/w3school/assets/demos/html/publishing/language.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+<a class="topic-reference" href="https://www.w3schools.com/tags/ref_language_codes.asp">W3Schools · Thok, gɔ̱a̱r kɛnɛ rööl</a></section>
+<section class="topic-card" id="http">
+  <h2>Thiecni̱, ca̱a̱p kɛnɛ ta̱a̱dɛ</h2>
+  <p>GET bɛ rethɔɔr nööŋ. POST jäkɛ data ni̱ kɛ ɣöö ba kɛ kulɛ la̱t. Kä luɔcdɛ tekɛ ta̱a̱dɛ; päärɛ min ci̱ wä nhiam, redirect kɛnɛ resource min ci̱ bath.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTTP</h3><pre dir="ltr"><code>GET /moon.html HTTP/1.1
+Host: atlas.example</code></pre></div>
+    <div class="topic-result"><h3>Dai̱gram</h3><iframe title="Thiecni̱, ca̱a̱p kɛnɛ ta̱a̱dɛ · Dai̱gram" src="/w3school/assets/demos/html/publishing/http.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+<a class="topic-reference" href="https://www.w3schools.com/tags/ref_httpmessages.asp">W3Schools · Thiecni̱, ca̱a̱p kɛnɛ ta̱a̱dɛ</a></section>
+<section class="topic-card" id="units">
+  <h2>Gër pi̱dhi̱li̱ kɛnɛ ems</h2>
+  <p>Kɛ kui̱ font size, em lätdɛ kɛɛ font size in di̱i̱t. Gɛri pek gua̱ndɔŋdɛ kä guic paktɔr mi̱ cäät bɛ cu nööŋni̱ pi̱dhɛl mi̱ göl mi̱ ci̱ ben raar.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML gua̱a̱th in tuɔɔkɛ thi̱n</h3><pre dir="ltr"><code>&lt;div style=&quot;font-size:16px&quot;&gt;&lt;b style=&quot;font-size:1.5em&quot;&gt;Aa&lt;/b&gt;&lt;/div&gt;</code></pre></div>
+    <div class="topic-result"><h3>Dai̱gram</h3><iframe title="Gër pi̱dhi̱li̱ kɛnɛ ems · Dai̱gram" src="/w3school/assets/demos/html/publishing/units.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+<a class="topic-reference" href="https://www.w3schools.com/tags/ref_pxtoemconversion.asp">W3Schools · Gër pi̱dhi̱li̱ kɛnɛ ems</a></section>
+<nav class="paging"><a href="/w3school/nus/html/browser-apis/"><small>Ŋi̱i̱c ëë nhiam</small>Bröwthɛr APIni̱ rɛy thurɛni̱</a><a href="/w3school/nus/html/mini-projects/"><small>Ŋi̱i̱c in dɔ̱ŋ</small>Pöröjɛkni̱ bädäk ti̱ jɔc</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

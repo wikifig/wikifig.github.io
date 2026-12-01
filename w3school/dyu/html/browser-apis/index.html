@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="dyu" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>Navigatɛri APIw jaaw kɔnɔ · HTML jaaw kɔnɔ · WikiFig</title>
+<meta name="description" content="I ka butɔn digi. O baarakɛla be bɔyɔrɔ kelen yɛlɛma; sɛbɛ tɔ be to a nɔɔ na.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/dyu/html/browser-apis/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/atlas.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/dyu/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/dyu/html/">HTML</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/dyu/html/browser-apis/">Navigatɛri APIw jaaw kɔnɔ</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="Kalan labɛncogo"><i class="sidebar-icon" aria-hidden="true"></i><span>Kalan labɛncogo</span></summary><nav aria-label="Kalan labɛncogo"><a class="lesson-link" href="/w3school/dyu/html/"><span>Kalan lajɛcogo</span></a><section><h3>Labɛncogo ani sɛbɛri</h3><a class="lesson-link" href="/w3school/dyu/html/first-page/"><span class="ordinal">01</span><span>A ɲɛɛ be daminɛ min?</span></a><a class="lesson-link" href="/w3school/dyu/html/dom-tree/"><span class="ordinal">02</span><span>Tagamasiɲɛw be kɛ yiri ye cogo di?</span></a><a class="lesson-link" href="/w3school/dyu/html/text/"><span class="ordinal">03</span><span>Kumadenw ka ɲɔgɔndan di .</span></a><a class="lesson-link" href="/w3school/dyu/html/lists/"><span class="ordinal">04</span><span>Tuma juman lo labɛnni kɔrɔtanin lo?</span></a></section><section><h3>Linkiw ani kunnafoniw</h3><a class="lesson-link" href="/w3school/dyu/html/links/"><span class="ordinal">05</span><span>Linki b’a ka laɲinita sɔrɔ cogo di?</span></a><a class="lesson-link" href="/w3school/dyu/html/images/"><span class="ordinal">06</span><span>Ni jaa dɔ tununa, mun lo be kɛ?</span></a><a class="lesson-link" href="/w3school/dyu/html/tables/"><span class="ordinal">07</span><span>Tabali kalan yɔrɔ ni yɔrɔ</span></a><a class="lesson-link" href="/w3school/dyu/html/styles/"><span class="ordinal">08</span><span>Fɛɛn jumanw lo be style kelen lo yira?</span></a></section><section><h3>Labɛncogo ani jɛnɲɔgɔnya</h3><a class="lesson-link" href="/w3school/dyu/html/landmarks/"><span class="ordinal">09</span><span>Aw ye kariti dɔ di o ɲɛɛ ma .</span></a><a class="lesson-link" href="/w3school/dyu/html/forms/"><span class="ordinal">10</span><span>Tagamasiɲɛ dɔ siri foro dɔ la</span></a><a class="lesson-link" href="/w3school/dyu/html/details/"><span class="ordinal">11</span><span>Kɔlɔsili dogonin dɔ yira</span></a><a class="lesson-link" href="/w3school/dyu/html/field-guide/"><span class="ordinal">12</span><span>I yɛrɛ ka forobaara ɲɛminɛbaga dilan .</span></a></section><section><h3>Sapitiri minw be ni jaa ye .</h3><a class="lesson-link" href="/w3school/dyu/html/markup/"><span class="ordinal">13</span><span>Dosiyew, fɛɛnw ani jogow</span></a><a class="lesson-link" href="/w3school/dyu/html/reading/"><span class="ordinal">14</span><span>Sɛbɛnni, kumadenw ani tagamasiɲɛw</span></a><a class="lesson-link" href="/w3school/dyu/html/type-and-color/"><span class="ordinal">15</span><span>Kalan sifa ani ɲɛgɛnw ɲagaminin</span></a><a class="lesson-link" href="/w3school/dyu/html/paint/"><span class="ordinal">16</span><span>Kulɛri ani CSS</span></a><a class="lesson-link" href="/w3school/dyu/html/paths/"><span class="ordinal">17</span><span>Linkiw, siraw ani sɛbɛnfura minw donna a kɔnɔ</span></a><a class="lesson-link" href="/w3school/dyu/html/image-tools/"><span class="ordinal">18</span><span>Jaaw ani jaabili sɔrɔyɔrɔw</span></a><a class="lesson-link" href="/w3school/dyu/html/table-lab/"><span class="ordinal">19</span><span>Tabali farikolo cogoya</span></a><a class="lesson-link" href="/w3school/dyu/html/page-layout/"><span class="ordinal">20</span><span>Labɛncogo ani dilan cogo min be jaabi di</span></a><a class="lesson-link" href="/w3school/dyu/html/form-controls/"><span class="ordinal">21</span><span>Ka sɛbɛrikɛlan dɔ sugandi .</span></a><a class="lesson-link" href="/w3school/dyu/html/input-reference/"><span class="ordinal">22</span><span>Donni suguw ani cikanw</span></a><a class="lesson-link" href="/w3school/dyu/html/dialogs/"><span class="ordinal">23</span><span>Butɔnw, barokunw ani sinsinyɔrɔ</span></a><a class="lesson-link" href="/w3school/dyu/html/vector-media/"><span class="ordinal">24</span><span>Jaaw, videwow ani mankanw</span></a><a class="lesson-link" href="/w3school/dyu/html/inclusive/"><span class="ordinal">25</span><span>Ka se ka sɔrɔ ɲɔgɔn fɛ</span></a><a class="lesson-link" href="/w3school/dyu/html/browser-apis/" aria-current="page"><span class="ordinal">26</span><span>Navigatɛri APIw jaaw kɔnɔ</span></a><div class="topic-links" role="group" aria-label="Barokun minw be sɔrɔ sapitiri nin kɔnɔ ."><a class="" href="#javascript">Tagamasiɲɛ, koo, yɛlɛmani</a><a class="" href="#geolocation">Dugukolo sigiyɔrɔ ani yamaruya</a><a class="" href="#drag">A sama ka bila</a><a class="" href="#popover">Ka popover dɔ dayɛlɛ ani k’a labɔ</a><a class="" href="#storage">Sigida ani ɲɔgɔnye marayɔrɔ</a><a class="" href="#worker">Ka baara bɔ juruba kan</a><a class="" href="#events">Sɛrivɛri ka koow ci</a></div><a class="lesson-link" href="/w3school/dyu/html/publishing/"><span class="ordinal">27</span><span>Baarakɛcogo ani lɔnniya</span></a></section><section><h3>Porozɛw ani sɛgɛsɛgɛrikɛyɔrɔw</h3><a class="lesson-link" href="/w3school/dyu/html/mini-projects/"><span class="ordinal">28</span><span>Poroze ɲɛɛ seegi</span></a><a class="lesson-link" href="/w3school/dyu/html/field-reference/"><span class="ordinal">29</span><span>HTML yɔrɔ min be ye</span></a><a class="lesson-link" href="/w3school/dyu/html/reference-map/"><span class="ordinal">30</span><span>Ka bɔ ɲiningali la ka taga yɔrɔ wɛrɛ la</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>Navigatɛri APIw jaaw kɔnɔ</h1></header><section class="topic-card" id="javascript">
+  <h2>Tagamasiɲɛ, koo, yɛlɛmani</h2>
+  <p>I ka butɔn digi. O baarakɛla be bɔyɔrɔ kelen yɛlɛma; sɛbɛ tɔ be to a nɔɔ na.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML bɔyɔrɔ</h3><pre dir="ltr"><code>&lt;button id=&quot;add&quot;&gt;+1&lt;/button&gt; &lt;output id=&quot;n&quot;&gt;0&lt;/output&gt;
+&lt;script&gt;add.onclick = () =&gt; { n.value = Number(n.value) + 1 };&lt;/script&gt;</code></pre><div class="topic-editor" hidden data-edit="HTML yɛlɛma" data-run="Jaabi yira" data-retry="A ɲini ka segi"><textarea aria-label="HTML yɛlɛma" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTML yɛlɛma</button><button type="button" data-reset-topic>A labɛn kokura</button></div></div>
+    <div class="topic-result"><h3>Navigatɛri ɲɛyirali</h3><iframe title="Tagamasiɲɛ, koo, yɛlɛmani · Navigatɛri ɲɛyirali" src="/w3school/assets/demos/html/browser-apis/javascript.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="geolocation">
+  <h2>Dugukolo sigiyɔrɔ ani yamaruya</h2>
+  <p>Navigatɛri be sira ɲini sanni a ka koordinɛw segi. O misaliya koow be jaabili ɲuman yira.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>JavaScript</h3><pre dir="ltr"><code>navigator.geolocation.getCurrentPosition(
+  p =&gt; draw(p.coords.latitude, p.coords.longitude),
+  e =&gt; showError(e.code)
+);</code></pre></div>
+    <div class="topic-result"><h3>Jaa</h3><iframe title="Dugukolo sigiyɔrɔ ani yamaruya · Jaa" src="/w3school/assets/demos/html/browser-apis/geolocation.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="drag">
+  <h2>A sama ka bila</h2>
+  <p>Lolo sama ka taga yɔrɔ min laɲinina wala a sugandi n’i be digi a kan. O laɲinita be dragover bɔ yen walisa a ka se ka sɔn o ma.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML bɔyɔrɔ</h3><pre dir="ltr"><code>&lt;button draggable=&quot;true&quot; id=&quot;star&quot;&gt;★&lt;/button&gt;
+&lt;button id=&quot;zone&quot;&gt;▢&lt;/button&gt;
+&lt;script&gt;
+star.ondragstart = e =&gt; e.dataTransfer.setData(&quot;text/plain&quot;,&quot;★&quot;);
+zone.ondragover = e =&gt; e.preventDefault();
+zone.ondrop = e =&gt; { e.preventDefault(); zone.textContent=e.dataTransfer.getData(&quot;text/plain&quot;); };
+star.onclick = () =&gt; zone.focus(); zone.onclick = () =&gt; zone.textContent=&quot;★&quot;;
+&lt;/script&gt;</code></pre><div class="topic-editor" hidden data-edit="HTML yɛlɛma" data-run="Jaabi yira" data-retry="A ɲini ka segi"><textarea aria-label="HTML yɛlɛma" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTML yɛlɛma</button><button type="button" data-reset-topic>A labɛn kokura</button></div></div>
+    <div class="topic-result"><h3>Navigatɛri ɲɛyirali</h3><iframe title="A sama ka bila · Navigatɛri ɲɛyirali" src="/w3school/assets/demos/html/browser-apis/drag.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="popover">
+  <h2>Ka popover dɔ dayɛlɛ ani k’a labɔ</h2>
+  <p>I ka sɛbɛnin dayɛlɛ ani i ka Escape digi wala i ka outside digi. Popover be se ka bɔ yen ni koow ɲɛnabɔbaga tɛ yen.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML bɔyɔrɔ</h3><pre dir="ltr"><code>&lt;button popovertarget=&quot;note&quot;&gt;☾ ?&lt;/button&gt;
+&lt;div popover id=&quot;note&quot;&gt;☾　21:00 UTC&lt;/div&gt;</code></pre><div class="topic-editor" hidden data-edit="HTML yɛlɛma" data-run="Jaabi yira" data-retry="A ɲini ka segi"><textarea aria-label="HTML yɛlɛma" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTML yɛlɛma</button><button type="button" data-reset-topic>A labɛn kokura</button></div></div>
+    <div class="topic-result"><h3>Navigatɛri ɲɛyirali</h3><iframe title="Ka popover dɔ dayɛlɛ ani k’a labɔ · Navigatɛri ɲɛyirali" src="/w3school/assets/demos/html/browser-apis/popover.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="storage">
+  <h2>Sigida ani ɲɔgɔnye marayɔrɔ</h2>
+  <p>O fila bɛɛ be juru mara ni kilɛ ye. Sigida marayɔrɔ be se ka ɲɛnamaya kɛ ka tɛmɛ tablo kan; sesiyɔn marayɔrɔ be o tab sesiyɔn ta ye. Kalansenw be kilɛ dɔ yira min maranin lo ani a sɔngɔ min segira ka na.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>JavaScript</h3><pre dir="ltr"><code>localStorage.setItem(&quot;sky&quot;,&quot;Moon&quot;);
+localStorage.getItem(&quot;sky&quot;); // &quot;Moon&quot;
+sessionStorage.setItem(&quot;step&quot;,&quot;2&quot;);</code></pre></div>
+    <div class="topic-result"><h3>Jaa</h3><iframe title="Sigida ani ɲɔgɔnye marayɔrɔ · Jaa" src="/w3school/assets/demos/html/browser-apis/storage.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="worker">
+  <h2>Ka baara bɔ juruba kan</h2>
+  <p>I ka nimɔrɔ dɔ ci baarakɛla dɔ ma ani i k’a jaabi sɔrɔ i n’a fɔ cikan. Baarakɛla tɛ se ka sɛbɛ kurakuraya ka ɲɛ.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>JavaScript</h3><pre dir="ltr"><code>// main.js
+const w = new Worker(&quot;double.js&quot;);
+w.onmessage = e =&gt; display(e.data);
+w.postMessage(21);
+// double.js
+onmessage = e =&gt; postMessage(e.data * 2);</code></pre></div>
+    <div class="topic-result"><h3>Jaa</h3><iframe title="Ka baara bɔ juruba kan · Jaa" src="/w3school/assets/demos/html/browser-apis/worker.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="events">
+  <h2>Sɛrivɛri ka koow ci</h2>
+  <p>Konɛksiyɔn kelen min be to ka kɛ, o be koo caaman ta ka bɔ sɛrivɛri la ka taga navigatɛri la. I ka digi sɛrɛkili kan walisa ka tɛmɛ baji ɲɛyirali dɔ fɛ.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>JavaScript</h3><pre dir="ltr"><code>const stream = new EventSource(&quot;/sky-stream&quot;);
+stream.onmessage = e =&gt; display(e.data);
+// server: text/event-stream
+// data: 21:01 followed by a blank line</code></pre></div>
+    <div class="topic-result"><h3>Jaa</h3><iframe title="Sɛrivɛri ka koow ci · Jaa" src="/w3school/assets/demos/html/browser-apis/events.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<nav class="paging"><a href="/w3school/dyu/html/inclusive/"><small>Kalansen tɛmɛnin</small>Ka se ka sɔrɔ ɲɔgɔn fɛ</a><a href="/w3school/dyu/html/publishing/"><small>Kalansen nata</small>Baarakɛcogo ani lɔnniya</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="ny" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>Ma API osakatuli pazithunzi · HTML mu zithunzi · WikiFig</title>
+<meta name="description" content="Dinani batani. Wothandizira amasintha mfundo imodzi yotulutsa; tsamba lonse limakhalabe m&#x27;malo mwake.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/ny/html/browser-apis/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/atlas.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/ny/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/ny/html/">HTML</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/ny/html/browser-apis/">Ma API osakatuli pazithunzi</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="Ndondomeko ya maphunziro"><i class="sidebar-icon" aria-hidden="true"></i><span>Ndondomeko ya maphunziro</span></summary><nav aria-label="Ndondomeko ya maphunziro"><a class="lesson-link" href="/w3school/ny/html/"><span>Maphunziro mwachidule</span></a><section><h3>Kapangidwe ndi zolemba</h3><a class="lesson-link" href="/w3school/ny/html/first-page/"><span class="ordinal">01</span><span>Tsamba limayambira kuti?</span></a><a class="lesson-link" href="/w3school/ny/html/dom-tree/"><span class="ordinal">02</span><span>Kodi ma tag amakhala bwanji mtengo?</span></a><a class="lesson-link" href="/w3school/ny/html/text/"><span class="ordinal">03</span><span>Perekani mawu otsogola</span></a><a class="lesson-link" href="/w3school/ny/html/lists/"><span class="ordinal">04</span><span>Kodi kuyitanitsa kumakhala liti?</span></a></section><section><h3>Maulalo ndi data</h3><a class="lesson-link" href="/w3school/ny/html/links/"><span class="ordinal">05</span><span>Kodi ulalo umapeza bwanji chandamale?</span></a><a class="lesson-link" href="/w3school/ny/html/images/"><span class="ordinal">06</span><span>Kodi chimachitika ndi chiyani ngati chithunzi chikusowa?</span></a><a class="lesson-link" href="/w3school/ny/html/tables/"><span class="ordinal">07</span><span>Werengani tebulo ndi mzere ndi mzere</span></a><a class="lesson-link" href="/w3school/ny/html/styles/"><span class="ordinal">08</span><span>Ndi zinthu ziti zomwe zimagawana masitayilo?</span></a></section><section><h3>Kamangidwe ndi kuyanjana</h3><a class="lesson-link" href="/w3school/ny/html/landmarks/"><span class="ordinal">09</span><span>Perekani tsambali mapu</span></a><a class="lesson-link" href="/w3school/ny/html/forms/"><span class="ordinal">10</span><span>Lumikizani chizindikiro kumunda</span></a><a class="lesson-link" href="/w3school/ny/html/details/"><span class="ordinal">11</span><span>Vumbulutsani zowona zobisika</span></a><a class="lesson-link" href="/w3school/ny/html/field-guide/"><span class="ordinal">12</span><span>Pangani zolemba zanu zakumunda</span></a></section><section><h3>Mitu yokhala ndi zithunzi</h3><a class="lesson-link" href="/w3school/ny/html/markup/"><span class="ordinal">13</span><span>Mafayilo, zinthu ndi mawonekedwe</span></a><a class="lesson-link" href="/w3school/ny/html/reading/"><span class="ordinal">14</span><span>Mawu, mawu ndi zilembo</span></a><a class="lesson-link" href="/w3school/ny/html/type-and-color/"><span class="ordinal">15</span><span>Mtundu wowerenga ndi kusakaniza mitundu</span></a><a class="lesson-link" href="/w3school/ny/html/paint/"><span class="ordinal">16</span><span>Mtundu ndi CSS</span></a><a class="lesson-link" href="/w3school/ny/html/paths/"><span class="ordinal">17</span><span>Maulalo, njira ndi masamba ophatikizidwa</span></a><a class="lesson-link" href="/w3school/ny/html/image-tools/"><span class="ordinal">18</span><span>Zithunzi ndi magwero omvera</span></a><a class="lesson-link" href="/w3school/ny/html/table-lab/"><span class="ordinal">19</span><span>Anatomy ya tebulo</span></a><a class="lesson-link" href="/w3school/ny/html/page-layout/"><span class="ordinal">20</span><span>Kamangidwe ndi kamangidwe kake</span></a><a class="lesson-link" href="/w3school/ny/html/form-controls/"><span class="ordinal">21</span><span>Kusankha mawonekedwe owongolera</span></a><a class="lesson-link" href="/w3school/ny/html/input-reference/"><span class="ordinal">22</span><span>Mitundu yolowetsa ndi tsatanetsatane wa zotumiza</span></a><a class="lesson-link" href="/w3school/ny/html/dialogs/"><span class="ordinal">23</span><span>Mabatani, zokambirana ndi kuyang&#x27;ana</span></a><a class="lesson-link" href="/w3school/ny/html/vector-media/"><span class="ordinal">24</span><span>Zithunzi, makanema ndi mawu</span></a><a class="lesson-link" href="/w3school/ny/html/inclusive/"><span class="ordinal">25</span><span>Kufikika mwa kuyanjana</span></a><a class="lesson-link" href="/w3school/ny/html/browser-apis/" aria-current="page"><span class="ordinal">26</span><span>Ma API osakatuli pazithunzi</span></a><div class="topic-links" role="group" aria-label="Mitu mumutu uno"><a class="" href="#javascript">Markup, chochitika, update</a><a class="" href="#geolocation">Geolocation ndi chilolezo</a><a class="" href="#drag">Kokani ndikugwetsa</a><a class="" href="#popover">Kutsegula ndi kuchotsa popover</a><a class="" href="#storage">Kusungirako kwanuko ndi gawo</a><a class="" href="#worker">Kusuntha ntchito kuchokera pa ulusi waukulu</a><a class="" href="#events">Zochitika zotumizidwa ndi seva</a></div><a class="lesson-link" href="/w3school/ny/html/publishing/"><span class="ordinal">27</span><span>Magwiridwe ndi kupeza</span></a></section><section><h3>Ntchito ndi zofotokozera</h3><a class="lesson-link" href="/w3school/ny/html/mini-projects/"><span class="ordinal">28</span><span>Ntchito zowonera zisanu ndi zitatu</span></a><a class="lesson-link" href="/w3school/ny/html/field-reference/"><span class="ordinal">29</span><span>Mawonekedwe a HTML</span></a><a class="lesson-link" href="/w3school/ny/html/reference-map/"><span class="ordinal">30</span><span>Kuchokera pafunso kupita kutchuthi</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>Ma API osakatuli pazithunzi</h1></header><section class="topic-card" id="javascript">
+  <h2>Markup, chochitika, update</h2>
+  <p>Dinani batani. Wothandizira amasintha mfundo imodzi yotulutsa; tsamba lonse limakhalabe m&#x27;malo mwake.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Gwero la HTML</h3><pre dir="ltr"><code>&lt;button id=&quot;add&quot;&gt;+1&lt;/button&gt; &lt;output id=&quot;n&quot;&gt;0&lt;/output&gt;
+&lt;script&gt;add.onclick = () =&gt; { n.value = Number(n.value) + 1 };&lt;/script&gt;</code></pre><div class="topic-editor" hidden data-edit="Sinthani HTML" data-run="Onetsani zotsatira" data-retry="Yesaninso"><textarea aria-label="Sinthani HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Sinthani HTML</button><button type="button" data-reset-topic>Bwezerani</button></div></div>
+    <div class="topic-result"><h3>Kuwoneratu msakatuli</h3><iframe title="Markup, chochitika, update · Kuwoneratu msakatuli" src="/w3school/assets/demos/html/browser-apis/javascript.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="geolocation">
+  <h2>Geolocation ndi chilolezo</h2>
+  <p>Msakatuli amapempha chilolezo asanabwererenso ma coordinates. Zitsanzo zogwirizanitsa izi zikuwonetsa kuyankha bwino.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>JavaScript</h3><pre dir="ltr"><code>navigator.geolocation.getCurrentPosition(
+  p =&gt; draw(p.coords.latitude, p.coords.longitude),
+  e =&gt; showError(e.code)
+);</code></pre></div>
+    <div class="topic-result"><h3>Chithunzi</h3><iframe title="Geolocation ndi chilolezo · Chithunzi" src="/w3school/assets/demos/html/browser-apis/geolocation.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="drag">
+  <h2>Kokani ndikugwetsa</h2>
+  <p>Kokani nyenyezi ku chandamale kapena sankhani podina. Dontho chandamale kuletsa dragover kuti akhoza kuvomereza dontho.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Gwero la HTML</h3><pre dir="ltr"><code>&lt;button draggable=&quot;true&quot; id=&quot;star&quot;&gt;★&lt;/button&gt;
+&lt;button id=&quot;zone&quot;&gt;▢&lt;/button&gt;
+&lt;script&gt;
+star.ondragstart = e =&gt; e.dataTransfer.setData(&quot;text/plain&quot;,&quot;★&quot;);
+zone.ondragover = e =&gt; e.preventDefault();
+zone.ondrop = e =&gt; { e.preventDefault(); zone.textContent=e.dataTransfer.getData(&quot;text/plain&quot;); };
+star.onclick = () =&gt; zone.focus(); zone.onclick = () =&gt; zone.textContent=&quot;★&quot;;
+&lt;/script&gt;</code></pre><div class="topic-editor" hidden data-edit="Sinthani HTML" data-run="Onetsani zotsatira" data-retry="Yesaninso"><textarea aria-label="Sinthani HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Sinthani HTML</button><button type="button" data-reset-topic>Bwezerani</button></div></div>
+    <div class="topic-result"><h3>Kuwoneratu msakatuli</h3><iframe title="Kokani ndikugwetsa · Kuwoneratu msakatuli" src="/w3school/assets/demos/html/browser-apis/drag.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="popover">
+  <h2>Kutsegula ndi kuchotsa popover</h2>
+  <p>Tsegulani cholembacho, kenako dinani Escape kapena dinani kunja. Popover ikhoza kuthetsedwa popanda wowongolera zochitika.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Gwero la HTML</h3><pre dir="ltr"><code>&lt;button popovertarget=&quot;note&quot;&gt;☾ ?&lt;/button&gt;
+&lt;div popover id=&quot;note&quot;&gt;☾　21:00 UTC&lt;/div&gt;</code></pre><div class="topic-editor" hidden data-edit="Sinthani HTML" data-run="Onetsani zotsatira" data-retry="Yesaninso"><textarea aria-label="Sinthani HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Sinthani HTML</button><button type="button" data-reset-topic>Bwezerani</button></div></div>
+    <div class="topic-result"><h3>Kuwoneratu msakatuli</h3><iframe title="Kutsegula ndi kuchotsa popover · Kuwoneratu msakatuli" src="/w3school/assets/demos/html/browser-apis/popover.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="storage">
+  <h2>Kusungirako kwanuko ndi gawo</h2>
+  <p>Zingwe zonse sungani ndi kiyi. Kusungirako komweko kumatha kupitilira tabu; kusungirako gawo ndi kwa gawoli. Mabokosi amawonetsa kiyi yosungidwa ndi mtengo wake wobwezeredwa.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>JavaScript</h3><pre dir="ltr"><code>localStorage.setItem(&quot;sky&quot;,&quot;Moon&quot;);
+localStorage.getItem(&quot;sky&quot;); // &quot;Moon&quot;
+sessionStorage.setItem(&quot;step&quot;,&quot;2&quot;);</code></pre></div>
+    <div class="topic-result"><h3>Chithunzi</h3><iframe title="Kusungirako kwanuko ndi gawo · Chithunzi" src="/w3school/assets/demos/html/browser-apis/storage.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="worker">
+  <h2>Kusuntha ntchito kuchokera pa ulusi waukulu</h2>
+  <p>Tumizani nambala kwa wogwira ntchito ndikulandila zotsatira ngati uthenga. Wogwira ntchito sangasinthe chikalatacho mwachindunji.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>JavaScript</h3><pre dir="ltr"><code>// main.js
+const w = new Worker(&quot;double.js&quot;);
+w.onmessage = e =&gt; display(e.data);
+w.postMessage(21);
+// double.js
+onmessage = e =&gt; postMessage(e.data * 2);</code></pre></div>
+    <div class="topic-result"><h3>Chithunzi</h3><iframe title="Kusuntha ntchito kuchokera pa ulusi waukulu · Chithunzi" src="/w3school/assets/demos/html/browser-apis/worker.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="events">
+  <h2>Zochitika zotumizidwa ndi seva</h2>
+  <p>Kulumikizana kumodzi kosalekeza kumanyamula zochitika zingapo kuchokera pa seva kupita ku msakatuli. Dinani muvi kuti mudutse chithunzi chapafupi cha mtsinjewu.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>JavaScript</h3><pre dir="ltr"><code>const stream = new EventSource(&quot;/sky-stream&quot;);
+stream.onmessage = e =&gt; display(e.data);
+// server: text/event-stream
+// data: 21:01 followed by a blank line</code></pre></div>
+    <div class="topic-result"><h3>Chithunzi</h3><iframe title="Zochitika zotumizidwa ndi seva · Chithunzi" src="/w3school/assets/demos/html/browser-apis/events.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<nav class="paging"><a href="/w3school/ny/html/inclusive/"><small>Phunziro lapitalo</small>Kufikika mwa kuyanjana</a><a href="/w3school/ny/html/publishing/"><small>Phunziro lotsatira</small>Magwiridwe ndi kupeza</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

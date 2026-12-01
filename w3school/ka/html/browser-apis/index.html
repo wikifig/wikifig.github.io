@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="ka" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>ბრაუზერის API-ები სურათებში · HTML სურათებში · WikiFig</title>
+<meta name="description" content="დააჭირეთ ღილაკს. დამმუშავებელი ცვლის ერთ გამომავალ კვანძს; გვერდის დანარჩენი ნაწილი ადგილზე რჩება.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/ka/html/browser-apis/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/atlas.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/ka/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/ka/html/">HTML</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/ka/html/browser-apis/">ბრაუზერის API-ები სურათებში</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="კურსის მონახაზი"><i class="sidebar-icon" aria-hidden="true"></i><span>კურსის მონახაზი</span></summary><nav aria-label="კურსის მონახაზი"><a class="lesson-link" href="/w3school/ka/html/"><span>კურსის მიმოხილვა</span></a><section><h3>სტრუქტურა და ტექსტი</h3><a class="lesson-link" href="/w3school/ka/html/first-page/"><span class="ordinal">01</span><span>სად იწყება გვერდი?</span></a><a class="lesson-link" href="/w3school/ka/html/dom-tree/"><span class="ordinal">02</span><span>როგორ ხდება ტეგები ხედ?</span></a><a class="lesson-link" href="/w3school/ka/html/text/"><span class="ordinal">03</span><span>მიეცით სიტყვებს იერარქია</span></a><a class="lesson-link" href="/w3school/ka/html/lists/"><span class="ordinal">04</span><span>როდის აქვს მნიშვნელობა შეკვეთას?</span></a></section><section><h3>ბმულები და მონაცემები</h3><a class="lesson-link" href="/w3school/ka/html/links/"><span class="ordinal">05</span><span>როგორ პოულობს ბმული თავის სამიზნეს?</span></a><a class="lesson-link" href="/w3school/ka/html/images/"><span class="ordinal">06</span><span>რა მოხდება, თუ სურათი აკლია?</span></a><a class="lesson-link" href="/w3school/ka/html/tables/"><span class="ordinal">07</span><span>წაიკითხეთ ცხრილი მწკრივისა და სვეტის მიხედვით</span></a><a class="lesson-link" href="/w3school/ka/html/styles/"><span class="ordinal">08</span><span>რომელი ელემენტები იზიარებენ სტილს?</span></a></section><section><h3>განლაგება და ურთიერთქმედება</h3><a class="lesson-link" href="/w3school/ka/html/landmarks/"><span class="ordinal">09</span><span>მიეცით გვერდს რუკა</span></a><a class="lesson-link" href="/w3school/ka/html/forms/"><span class="ordinal">10</span><span>დააკავშირეთ ლეიბლი ველთან</span></a><a class="lesson-link" href="/w3school/ka/html/details/"><span class="ordinal">11</span><span>გამოავლინეთ ფარული დაკვირვება</span></a><a class="lesson-link" href="/w3school/ka/html/field-guide/"><span class="ordinal">12</span><span>შექმენით თქვენი საკუთარი საველე სახელმძღვანელო</span></a></section><section><h3>ილუსტრირებული თავები</h3><a class="lesson-link" href="/w3school/ka/html/markup/"><span class="ordinal">13</span><span>ფაილები, ელემენტები და ატრიბუტები</span></a><a class="lesson-link" href="/w3school/ka/html/reading/"><span class="ordinal">14</span><span>ტექსტი, ციტატები და სიმბოლოები</span></a><a class="lesson-link" href="/w3school/ka/html/type-and-color/"><span class="ordinal">15</span><span>კითხვის ტიპი და ფერების შერევა</span></a><a class="lesson-link" href="/w3school/ka/html/paint/"><span class="ordinal">16</span><span>ფერი და CSS</span></a><a class="lesson-link" href="/w3school/ka/html/paths/"><span class="ordinal">17</span><span>ბმულები, ბილიკები და ჩაშენებული გვერდები</span></a><a class="lesson-link" href="/w3school/ka/html/image-tools/"><span class="ordinal">18</span><span>სურათები და საპასუხო წყაროები</span></a><a class="lesson-link" href="/w3school/ka/html/table-lab/"><span class="ordinal">19</span><span>მაგიდის ანატომია</span></a><a class="lesson-link" href="/w3school/ka/html/page-layout/"><span class="ordinal">20</span><span>განლაგება და საპასუხო დიზაინი</span></a><a class="lesson-link" href="/w3school/ka/html/form-controls/"><span class="ordinal">21</span><span>ფორმის კონტროლის არჩევა</span></a><a class="lesson-link" href="/w3school/ka/html/input-reference/"><span class="ordinal">22</span><span>შეყვანის ტიპები და წარდგენის დეტალები</span></a><a class="lesson-link" href="/w3school/ka/html/dialogs/"><span class="ordinal">23</span><span>ღილაკები, დიალოგები და ფოკუსი</span></a><a class="lesson-link" href="/w3school/ka/html/vector-media/"><span class="ordinal">24</span><span>გრაფიკა, ვიდეო და ხმა</span></a><a class="lesson-link" href="/w3school/ka/html/inclusive/"><span class="ordinal">25</span><span>ხელმისაწვდომობა ურთიერთქმედებით</span></a><a class="lesson-link" href="/w3school/ka/html/browser-apis/" aria-current="page"><span class="ordinal">26</span><span>ბრაუზერის API-ები სურათებში</span></a><div class="topic-links" role="group" aria-label="თემები ამ თავში"><a class="" href="#javascript">მარკირება, ღონისძიება, განახლება</a><a class="" href="#geolocation">გეოლოკაცია და ნებართვა</a><a class="" href="#drag">გადაათრიეთ და ჩამოაგდეთ</a><a class="" href="#popover">პოპოვერის გახსნა და გაშვება</a><a class="" href="#storage">ლოკალური და სესიის საცავი</a><a class="" href="#worker">სამუშაოს გადატანა ძირითადი ძაფიდან</a><a class="" href="#events">სერვერის მიერ გაგზავნილი მოვლენები</a></div><a class="lesson-link" href="/w3school/ka/html/publishing/"><span class="ordinal">27</span><span>შესრულება და აღმოჩენა</span></a></section><section><h3>პროექტები და მითითებები</h3><a class="lesson-link" href="/w3school/ka/html/mini-projects/"><span class="ordinal">28</span><span>რვა ვიზუალური პროექტი</span></a><a class="lesson-link" href="/w3school/ka/html/field-reference/"><span class="ordinal">29</span><span>ვიზუალური HTML მითითება</span></a><a class="lesson-link" href="/w3school/ka/html/reference-map/"><span class="ordinal">30</span><span>კითხვიდან მითითებამდე</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>ბრაუზერის API-ები სურათებში</h1></header><section class="topic-card" id="javascript">
+  <h2>მარკირება, ღონისძიება, განახლება</h2>
+  <p>დააჭირეთ ღილაკს. დამმუშავებელი ცვლის ერთ გამომავალ კვანძს; გვერდის დანარჩენი ნაწილი ადგილზე რჩება.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML წყარო</h3><pre dir="ltr"><code>&lt;button id=&quot;add&quot;&gt;+1&lt;/button&gt; &lt;output id=&quot;n&quot;&gt;0&lt;/output&gt;
+&lt;script&gt;add.onclick = () =&gt; { n.value = Number(n.value) + 1 };&lt;/script&gt;</code></pre><div class="topic-editor" hidden data-edit="HTML-ის რედაქტირება" data-run="შედეგის ჩვენება" data-retry="სცადეთ ხელახლა"><textarea aria-label="HTML-ის რედაქტირება" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTML-ის რედაქტირება</button><button type="button" data-reset-topic>გადატვირთვა</button></div></div>
+    <div class="topic-result"><h3>ბრაუზერის გადახედვა</h3><iframe title="მარკირება, ღონისძიება, განახლება · ბრაუზერის გადახედვა" src="/w3school/assets/demos/html/browser-apis/javascript.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="geolocation">
+  <h2>გეოლოკაცია და ნებართვა</h2>
+  <p>ბრაუზერი ითხოვს ნებართვას კოორდინატების დაბრუნებამდე. ეს ნიმუშის კოორდინატები ასახავს წარმატების პასუხს.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>JavaScript</h3><pre dir="ltr"><code>navigator.geolocation.getCurrentPosition(
+  p =&gt; draw(p.coords.latitude, p.coords.longitude),
+  e =&gt; showError(e.code)
+);</code></pre></div>
+    <div class="topic-result"><h3>დიაგრამა</h3><iframe title="გეოლოკაცია და ნებართვა · დიაგრამა" src="/w3school/assets/demos/html/browser-apis/geolocation.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="drag">
+  <h2>გადაათრიეთ და ჩამოაგდეთ</h2>
+  <p>გადაიტანეთ ვარსკვლავი სამიზნეზე ან აირჩიეთ იგი დაწკაპუნებით. ვარდნის სამიზნე აუქმებს დრაგოვერს, რათა მას შეუძლია მიიღოს ვარდნა.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML წყარო</h3><pre dir="ltr"><code>&lt;button draggable=&quot;true&quot; id=&quot;star&quot;&gt;★&lt;/button&gt;
+&lt;button id=&quot;zone&quot;&gt;▢&lt;/button&gt;
+&lt;script&gt;
+star.ondragstart = e =&gt; e.dataTransfer.setData(&quot;text/plain&quot;,&quot;★&quot;);
+zone.ondragover = e =&gt; e.preventDefault();
+zone.ondrop = e =&gt; { e.preventDefault(); zone.textContent=e.dataTransfer.getData(&quot;text/plain&quot;); };
+star.onclick = () =&gt; zone.focus(); zone.onclick = () =&gt; zone.textContent=&quot;★&quot;;
+&lt;/script&gt;</code></pre><div class="topic-editor" hidden data-edit="HTML-ის რედაქტირება" data-run="შედეგის ჩვენება" data-retry="სცადეთ ხელახლა"><textarea aria-label="HTML-ის რედაქტირება" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTML-ის რედაქტირება</button><button type="button" data-reset-topic>გადატვირთვა</button></div></div>
+    <div class="topic-result"><h3>ბრაუზერის გადახედვა</h3><iframe title="გადაათრიეთ და ჩამოაგდეთ · ბრაუზერის გადახედვა" src="/w3school/assets/demos/html/browser-apis/drag.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="popover">
+  <h2>პოპოვერის გახსნა და გაშვება</h2>
+  <p>გახსენით შენიშვნა, შემდეგ დააჭირეთ Escape-ს ან დააჭირეთ გარეთ. პოპოვერის გაუქმება შესაძლებელია მორგებული მოვლენის დამმუშავებლის გარეშე.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML წყარო</h3><pre dir="ltr"><code>&lt;button popovertarget=&quot;note&quot;&gt;☾ ?&lt;/button&gt;
+&lt;div popover id=&quot;note&quot;&gt;☾　21:00 UTC&lt;/div&gt;</code></pre><div class="topic-editor" hidden data-edit="HTML-ის რედაქტირება" data-run="შედეგის ჩვენება" data-retry="სცადეთ ხელახლა"><textarea aria-label="HTML-ის რედაქტირება" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTML-ის რედაქტირება</button><button type="button" data-reset-topic>გადატვირთვა</button></div></div>
+    <div class="topic-result"><h3>ბრაუზერის გადახედვა</h3><iframe title="პოპოვერის გახსნა და გაშვება · ბრაუზერის გადახედვა" src="/w3school/assets/demos/html/browser-apis/popover.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="storage">
+  <h2>ლოკალური და სესიის საცავი</h2>
+  <p>ორივე ინახავს სტრიქონებს გასაღებით. ლოკალურ მეხსიერებას შეუძლია ჩანართს გადააჭარბოს; სესიის საცავი ეკუთვნის იმ ჩანართების სესიას. უჯრებში ნაჩვენებია შენახული გასაღები და მისი დაბრუნებული მნიშვნელობა.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>JavaScript</h3><pre dir="ltr"><code>localStorage.setItem(&quot;sky&quot;,&quot;Moon&quot;);
+localStorage.getItem(&quot;sky&quot;); // &quot;Moon&quot;
+sessionStorage.setItem(&quot;step&quot;,&quot;2&quot;);</code></pre></div>
+    <div class="topic-result"><h3>დიაგრამა</h3><iframe title="ლოკალური და სესიის საცავი · დიაგრამა" src="/w3school/assets/demos/html/browser-apis/storage.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="worker">
+  <h2>სამუშაოს გადატანა ძირითადი ძაფიდან</h2>
+  <p>გაუგზავნეთ ნომერი თანამშრომელს და მიიღეთ შედეგი მესიჯის სახით. მუშაკს არ შეუძლია უშუალოდ დოკუმენტის განახლება.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>JavaScript</h3><pre dir="ltr"><code>// main.js
+const w = new Worker(&quot;double.js&quot;);
+w.onmessage = e =&gt; display(e.data);
+w.postMessage(21);
+// double.js
+onmessage = e =&gt; postMessage(e.data * 2);</code></pre></div>
+    <div class="topic-result"><h3>დიაგრამა</h3><iframe title="სამუშაოს გადატანა ძირითადი ძაფიდან · დიაგრამა" src="/w3school/assets/demos/html/browser-apis/worker.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="events">
+  <h2>სერვერის მიერ გაგზავნილი მოვლენები</h2>
+  <p>ერთი მუდმივი კავშირი ახორციელებს მრავალ მოვლენას სერვერიდან ბრაუზერამდე. დააწკაპუნეთ ისარს ნაკადის ლოკალური ილუსტრაციის გასავლელად.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>JavaScript</h3><pre dir="ltr"><code>const stream = new EventSource(&quot;/sky-stream&quot;);
+stream.onmessage = e =&gt; display(e.data);
+// server: text/event-stream
+// data: 21:01 followed by a blank line</code></pre></div>
+    <div class="topic-result"><h3>დიაგრამა</h3><iframe title="სერვერის მიერ გაგზავნილი მოვლენები · დიაგრამა" src="/w3school/assets/demos/html/browser-apis/events.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<nav class="paging"><a href="/w3school/ka/html/inclusive/"><small>წინა გაკვეთილი</small>ხელმისაწვდომობა ურთიერთქმედებით</a><a href="/w3school/ka/html/publishing/"><small>შემდეგი გაკვეთილი</small>შესრულება და აღმოჩენა</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

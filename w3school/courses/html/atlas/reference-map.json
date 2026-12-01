@@ -1,0 +1,33 @@
+{
+  "id": "reference-map",
+  "topics": [
+    {
+      "id": "tag-lookup",
+      "code": "<img src=\"/pages/home/blue-marble.webp\" alt=\"Earth\" width=\"120\">",
+      "demo": "<div class=\"fork\"><b>&lt;img&gt;</b><div><b>src → /pages/home/blue-marble.webp</b><b>alt → Earth</b></div></div>",
+      "reference": "https://www.w3schools.com/tags/ref_attributes.asp"
+    },
+    {
+      "id": "graphics-lookup",
+      "code": "<canvas id=\"plot\" width=\"150\" height=\"75\"></canvas><script>const c=plot.getContext(\"2d\");c.strokeRect(1,1,148,73);c.fillStyle=\"teal\";c.fillRect(70,35,6,6);c.fillText(\"(70,35)\",82,42)</script>",
+      "reference": "https://www.w3schools.com/tags/ref_canvas.asp"
+    },
+    {
+      "id": "media-lookup",
+      "code": "<audio id=\"sound\" controls src=\"/w3school/assets/media/orbit.wav\"></audio>\n<output id=\"sec\">0 s</output><script>sound.ontimeupdate=()=>sec.value=sound.currentTime.toFixed(1)+\" s\"</script>",
+      "reference": "https://www.w3schools.com/tags/ref_av_dom.asp"
+    },
+    {
+      "id": "methods",
+      "code": "<form method=\"get\" action=\"/sky\"><input name=\"q\" value=\"Io\"></form>",
+      "demo": "<div class=\"fork\"><b>q=Io</b><div><b>GET /sky?q=Io</b><b>POST /sky<br>q=Io</b></div></div>",
+      "reference": "https://www.w3schools.com/tags/ref_httpmethods.asp"
+    },
+    {
+      "id": "codes",
+      "code": "<span lang=\"fr-CA\">Lune</span> · <span lang=\"en-CA\">Moon</span>",
+      "demo": "<div class=\"flow\"><b>fr + CA → fr-CA</b><i>→</i><b>en + CA → en-CA</b><i>→</i><b>fr + FR → fr-FR</b></div>",
+      "reference": "https://www.w3schools.com/tags/ref_country_codes.asp"
+    }
+  ]
+}

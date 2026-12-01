@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>تصاویر و منابع پاسخگو · HTML در تصاویر · WikiFig</title>
+<meta name="description" content="روی ناحیه چپ یا راست همان تصویر کلیک کنید. هر مستطیل به یک قطعه متفاوت اشاره می کند.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/fa/html/image-tools/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/atlas.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/fa/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/fa/html/">HTML</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/fa/html/image-tools/">تصاویر و منابع پاسخگو</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="طرح کلی دوره"><i class="sidebar-icon" aria-hidden="true"></i><span>طرح کلی دوره</span></summary><nav aria-label="طرح کلی دوره"><a class="lesson-link" href="/w3school/fa/html/"><span>نمای کلی دوره</span></a><section><h3>ساختار و متن</h3><a class="lesson-link" href="/w3school/fa/html/first-page/"><span class="ordinal">01</span><span>یک صفحه از کجا شروع می شود؟</span></a><a class="lesson-link" href="/w3school/fa/html/dom-tree/"><span class="ordinal">02</span><span>برچسب ها چگونه به درخت تبدیل می شوند؟</span></a><a class="lesson-link" href="/w3school/fa/html/text/"><span class="ordinal">03</span><span>به کلمات یک سلسله مراتب بدهید</span></a><a class="lesson-link" href="/w3school/fa/html/lists/"><span class="ordinal">04</span><span>چه زمانی سفارش مهم است؟</span></a></section><section><h3>پیوندها و داده ها</h3><a class="lesson-link" href="/w3school/fa/html/links/"><span class="ordinal">05</span><span>چگونه یک لینک هدف خود را پیدا می کند؟</span></a><a class="lesson-link" href="/w3school/fa/html/images/"><span class="ordinal">06</span><span>اگر تصویری گم شود چه اتفاقی می افتد؟</span></a><a class="lesson-link" href="/w3school/fa/html/tables/"><span class="ordinal">07</span><span>جدول به سطر و ستون را بخوانید</span></a><a class="lesson-link" href="/w3school/fa/html/styles/"><span class="ordinal">08</span><span>کدام عناصر یک سبک مشترک دارند؟</span></a></section><section><h3>چیدمان و تعامل</h3><a class="lesson-link" href="/w3school/fa/html/landmarks/"><span class="ordinal">09</span><span>به صفحه یک نقشه بدهید</span></a><a class="lesson-link" href="/w3school/fa/html/forms/"><span class="ordinal">10</span><span>یک برچسب را به یک فیلد وصل کنید</span></a><a class="lesson-link" href="/w3school/fa/html/details/"><span class="ordinal">11</span><span>یک مشاهده پنهان را آشکار کنید</span></a><a class="lesson-link" href="/w3school/fa/html/field-guide/"><span class="ordinal">12</span><span>راهنمای میدانی خود را بسازید</span></a></section><section><h3>فصل های مصور</h3><a class="lesson-link" href="/w3school/fa/html/markup/"><span class="ordinal">13</span><span>فایل ها، عناصر و ویژگی ها</span></a><a class="lesson-link" href="/w3school/fa/html/reading/"><span class="ordinal">14</span><span>متن، نقل قول ها و شخصیت ها</span></a><a class="lesson-link" href="/w3school/fa/html/type-and-color/"><span class="ordinal">15</span><span>نوع خواندن و ترکیب رنگ ها</span></a><a class="lesson-link" href="/w3school/fa/html/paint/"><span class="ordinal">16</span><span>رنگ و CSS</span></a><a class="lesson-link" href="/w3school/fa/html/paths/"><span class="ordinal">17</span><span>پیوندها، مسیرها و صفحات تعبیه شده</span></a><a class="lesson-link" href="/w3school/fa/html/image-tools/" aria-current="page"><span class="ordinal">18</span><span>تصاویر و منابع پاسخگو</span></a><div class="topic-links" role="group" aria-label="موضوعات این فصل"><a class="" href="#map">نقشه های تصویری</a><a class="" href="#background">تصاویر پس زمینه</a><a class="" href="#picture">جهت هنری با تصویر</a><a class="" href="#resolution">وضوح و فضای رزرو شده</a></div><a class="lesson-link" href="/w3school/fa/html/table-lab/"><span class="ordinal">19</span><span>آناتومی یک میز</span></a><a class="lesson-link" href="/w3school/fa/html/page-layout/"><span class="ordinal">20</span><span>طرح بندی و طراحی واکنش گرا</span></a><a class="lesson-link" href="/w3school/fa/html/form-controls/"><span class="ordinal">21</span><span>انتخاب یک کنترل فرم</span></a><a class="lesson-link" href="/w3school/fa/html/input-reference/"><span class="ordinal">22</span><span>انواع ورودی و جزئیات ارسال</span></a><a class="lesson-link" href="/w3school/fa/html/dialogs/"><span class="ordinal">23</span><span>دکمه ها، دیالوگ ها و فوکوس</span></a><a class="lesson-link" href="/w3school/fa/html/vector-media/"><span class="ordinal">24</span><span>گرافیک، ویدئو و صدا</span></a><a class="lesson-link" href="/w3school/fa/html/inclusive/"><span class="ordinal">25</span><span>دسترسی از طریق تعامل</span></a><a class="lesson-link" href="/w3school/fa/html/browser-apis/"><span class="ordinal">26</span><span>APIهای مرورگر در تصاویر</span></a><a class="lesson-link" href="/w3school/fa/html/publishing/"><span class="ordinal">27</span><span>عملکرد و کشف</span></a></section><section><h3>پروژه ها و مرجع</h3><a class="lesson-link" href="/w3school/fa/html/mini-projects/"><span class="ordinal">28</span><span>هشت پروژه بصری</span></a><a class="lesson-link" href="/w3school/fa/html/field-reference/"><span class="ordinal">29</span><span>مرجع HTML بصری</span></a><a class="lesson-link" href="/w3school/fa/html/reference-map/"><span class="ordinal">30</span><span>از سوال به مرجع</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>تصاویر و منابع پاسخگو</h1></header><section class="topic-card" id="map">
+  <h2>نقشه های تصویری</h2>
+  <p>روی ناحیه چپ یا راست همان تصویر کلیک کنید. هر مستطیل به یک قطعه متفاوت اشاره می کند.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>منبع HTML</h3><pre dir="ltr"><code>&lt;img src=&quot;/pages/home/blue-marble.webp&quot; width=&quot;180&quot; height=&quot;64&quot; usemap=&quot;#sky&quot; alt=&quot;Earth&quot;&gt;
+&lt;map name=&quot;sky&quot;&gt;
+ &lt;area shape=&quot;rect&quot; coords=&quot;0,0,90,64&quot; href=&quot;#W&quot; alt=&quot;West&quot;&gt;
+ &lt;area shape=&quot;rect&quot; coords=&quot;91,0,180,64&quot; href=&quot;#E&quot; alt=&quot;East&quot;&gt;
+&lt;/map&gt;
+&lt;span id=&quot;W&quot;&gt;West&lt;/span&gt; · &lt;span id=&quot;E&quot;&gt;East&lt;/span&gt;</code></pre><div class="topic-editor" hidden data-edit="HTML را ویرایش کنید" data-run="نمایش نتیجه" data-retry="دوباره امتحان کنید"><textarea aria-label="HTML را ویرایش کنید" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTML را ویرایش کنید</button><button type="button" data-reset-topic>بازنشانی کنید</button></div></div>
+    <div class="topic-result"><h3>پیش نمایش مرورگر</h3><iframe title="نقشه های تصویری · پیش نمایش مرورگر" src="/w3school/assets/demos/html/image-tools/map.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="background">
+  <h2>تصاویر پس زمینه</h2>
+  <p>پس زمینه می تواند کادری را در پشت متن خود بپوشاند. تصاویر معنی دار را در img قرار دهید تا متن جایگزین داشته باشند.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>منبع HTML</h3><pre dir="ltr"><code>&lt;div style=&quot;padding:24px;color:white;background:linear-gradient(#0007,#0007),url(/pages/home/blue-marble.webp) center/cover&quot;&gt;Earth&lt;/div&gt;</code></pre><div class="topic-editor" hidden data-edit="HTML را ویرایش کنید" data-run="نمایش نتیجه" data-retry="دوباره امتحان کنید"><textarea aria-label="HTML را ویرایش کنید" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTML را ویرایش کنید</button><button type="button" data-reset-topic>بازنشانی کنید</button></div></div>
+    <div class="topic-result"><h3>پیش نمایش مرورگر</h3><iframe title="تصاویر پس زمینه · پیش نمایش مرورگر" src="/w3school/assets/demos/html/image-tools/background.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="picture">
+  <h2>جهت هنری با تصویر</h2>
+  <p>اولین منبع منطبق برنده می شود. img نهایی متن بازگشتی و جایگزین را ارائه می دهد.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>منبع HTML</h3><pre dir="ltr"><code>&lt;picture&gt;
+ &lt;source media=&quot;(min-width: 700px)&quot; srcset=&quot;wide.jpg&quot;&gt;
+ &lt;img src=&quot;crop.jpg&quot; alt=&quot;Moon&quot;&gt;
+&lt;/picture&gt;</code></pre></div>
+    <div class="topic-result"><h3>نمودار</h3><iframe title="جهت هنری با تصویر · نمودار" src="/w3school/assets/demos/html/image-tools/picture.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="resolution">
+  <h2>وضوح و فضای رزرو شده</h2>
+  <p>دو نامزد تصویر می توانند یک عرض CSS را اشغال کنند. عرض و ارتفاع قبل از بارگذاری نسبت تصویر را رزرو می کنند.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>منبع HTML</h3><pre dir="ltr"><code>&lt;img src=&quot;moon.png&quot; srcset=&quot;moon.png 1x, moon-2x.png 2x&quot;
+ width=&quot;80&quot; height=&quot;40&quot; alt=&quot;Moon&quot;&gt;</code></pre></div>
+    <div class="topic-result"><h3>نمودار</h3><iframe title="وضوح و فضای رزرو شده · نمودار" src="/w3school/assets/demos/html/image-tools/resolution.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<nav class="paging"><a href="/w3school/fa/html/paths/"><small>درس قبلی</small>پیوندها، مسیرها و صفحات تعبیه شده</a><a href="/w3school/fa/html/table-lab/"><small>درس بعدی</small>آناتومی یک میز</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

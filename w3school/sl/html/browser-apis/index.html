@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="sl" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>API-ji brskalnika v slikah · HTML v slikah · WikiFig</title>
+<meta name="description" content="Kliknite gumb. Upravljavec spremeni eno izhodno vozlišče; preostali del strani ostane na mestu.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/sl/html/browser-apis/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/atlas.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/sl/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/sl/html/">HTML</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/sl/html/browser-apis/">API-ji brskalnika v slikah</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="Oris tečaja"><i class="sidebar-icon" aria-hidden="true"></i><span>Oris tečaja</span></summary><nav aria-label="Oris tečaja"><a class="lesson-link" href="/w3school/sl/html/"><span>Pregled tečaja</span></a><section><h3>Struktura in besedilo</h3><a class="lesson-link" href="/w3school/sl/html/first-page/"><span class="ordinal">01</span><span>Kje se začne stran?</span></a><a class="lesson-link" href="/w3school/sl/html/dom-tree/"><span class="ordinal">02</span><span>Kako oznake postanejo drevo?</span></a><a class="lesson-link" href="/w3school/sl/html/text/"><span class="ordinal">03</span><span>Daj besedam hierarhijo</span></a><a class="lesson-link" href="/w3school/sl/html/lists/"><span class="ordinal">04</span><span>Kdaj je vrstni red pomemben?</span></a></section><section><h3>Povezave in podatki</h3><a class="lesson-link" href="/w3school/sl/html/links/"><span class="ordinal">05</span><span>Kako povezava najde svoj cilj?</span></a><a class="lesson-link" href="/w3school/sl/html/images/"><span class="ordinal">06</span><span>Kaj se zgodi, če manjka slika?</span></a><a class="lesson-link" href="/w3school/sl/html/tables/"><span class="ordinal">07</span><span>Preberi tabelo po vrsticah in stolpcih</span></a><a class="lesson-link" href="/w3school/sl/html/styles/"><span class="ordinal">08</span><span>Kateri elementi imajo enak slog?</span></a></section><section><h3>Postavitev in interakcija</h3><a class="lesson-link" href="/w3school/sl/html/landmarks/"><span class="ordinal">09</span><span>Dajte strani zemljevid</span></a><a class="lesson-link" href="/w3school/sl/html/forms/"><span class="ordinal">10</span><span>Povežite oznako s poljem</span></a><a class="lesson-link" href="/w3school/sl/html/details/"><span class="ordinal">11</span><span>Razkrijte skrito opažanje</span></a><a class="lesson-link" href="/w3school/sl/html/field-guide/"><span class="ordinal">12</span><span>Sestavite si lastnega terenskega vodnika</span></a></section><section><h3>Ilustrirana poglavja</h3><a class="lesson-link" href="/w3school/sl/html/markup/"><span class="ordinal">13</span><span>Datoteke, elementi in atributi</span></a><a class="lesson-link" href="/w3school/sl/html/reading/"><span class="ordinal">14</span><span>Besedilo, citati in znaki</span></a><a class="lesson-link" href="/w3school/sl/html/type-and-color/"><span class="ordinal">15</span><span>Vrsta branja in mešanje barv</span></a><a class="lesson-link" href="/w3school/sl/html/paint/"><span class="ordinal">16</span><span>Barva in CSS</span></a><a class="lesson-link" href="/w3school/sl/html/paths/"><span class="ordinal">17</span><span>Povezave, poti in vdelane strani</span></a><a class="lesson-link" href="/w3school/sl/html/image-tools/"><span class="ordinal">18</span><span>Slike in odzivni viri</span></a><a class="lesson-link" href="/w3school/sl/html/table-lab/"><span class="ordinal">19</span><span>Anatomija mize</span></a><a class="lesson-link" href="/w3school/sl/html/page-layout/"><span class="ordinal">20</span><span>Postavitev in odziven dizajn</span></a><a class="lesson-link" href="/w3school/sl/html/form-controls/"><span class="ordinal">21</span><span>Izbira kontrolnika obrazca</span></a><a class="lesson-link" href="/w3school/sl/html/input-reference/"><span class="ordinal">22</span><span>Vrste vnosa in podrobnosti oddaje</span></a><a class="lesson-link" href="/w3school/sl/html/dialogs/"><span class="ordinal">23</span><span>Gumbi, pogovorna okna in fokus</span></a><a class="lesson-link" href="/w3school/sl/html/vector-media/"><span class="ordinal">24</span><span>Grafika, video in zvok</span></a><a class="lesson-link" href="/w3school/sl/html/inclusive/"><span class="ordinal">25</span><span>Dostopnost z interakcijo</span></a><a class="lesson-link" href="/w3school/sl/html/browser-apis/" aria-current="page"><span class="ordinal">26</span><span>API-ji brskalnika v slikah</span></a><div class="topic-links" role="group" aria-label="Teme v tem poglavju"><a class="" href="#javascript">Oznaka, dogodek, posodobitev</a><a class="" href="#geolocation">Geolokacija in dovoljenje</a><a class="" href="#drag">Povleci in spusti</a><a class="" href="#popover">Odpiranje in opuščanje popoverja</a><a class="" href="#storage">Lokalno in sejno shranjevanje</a><a class="" href="#worker">Premik dela z glavne niti</a><a class="" href="#events">Dogodki, poslani s strežnika</a></div><a class="lesson-link" href="/w3school/sl/html/publishing/"><span class="ordinal">27</span><span>Učinkovitost in odkritje</span></a></section><section><h3>Projekti in reference</h3><a class="lesson-link" href="/w3school/sl/html/mini-projects/"><span class="ordinal">28</span><span>Osem vizualnih projektov</span></a><a class="lesson-link" href="/w3school/sl/html/field-reference/"><span class="ordinal">29</span><span>Vizualna referenca HTML</span></a><a class="lesson-link" href="/w3school/sl/html/reference-map/"><span class="ordinal">30</span><span>Od vprašanja do reference</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>API-ji brskalnika v slikah</h1></header><section class="topic-card" id="javascript">
+  <h2>Oznaka, dogodek, posodobitev</h2>
+  <p>Kliknite gumb. Upravljavec spremeni eno izhodno vozlišče; preostali del strani ostane na mestu.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>vir HTML</h3><pre dir="ltr"><code>&lt;button id=&quot;add&quot;&gt;+1&lt;/button&gt; &lt;output id=&quot;n&quot;&gt;0&lt;/output&gt;
+&lt;script&gt;add.onclick = () =&gt; { n.value = Number(n.value) + 1 };&lt;/script&gt;</code></pre><div class="topic-editor" hidden data-edit="Uredi HTML" data-run="Pokaži rezultat" data-retry="poskusi ponovno"><textarea aria-label="Uredi HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Uredi HTML</button><button type="button" data-reset-topic>Ponastavi</button></div></div>
+    <div class="topic-result"><h3>Predogled brskalnika</h3><iframe title="Oznaka, dogodek, posodobitev · Predogled brskalnika" src="/w3school/assets/demos/html/browser-apis/javascript.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="geolocation">
+  <h2>Geolokacija in dovoljenje</h2>
+  <p>Brskalnik vpraša za dovoljenje, preden vrne koordinate. Te vzorčne koordinate ponazarjajo uspešen odgovor.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>JavaScript</h3><pre dir="ltr"><code>navigator.geolocation.getCurrentPosition(
+  p =&gt; draw(p.coords.latitude, p.coords.longitude),
+  e =&gt; showError(e.code)
+);</code></pre></div>
+    <div class="topic-result"><h3>Diagram</h3><iframe title="Geolokacija in dovoljenje · Diagram" src="/w3school/assets/demos/html/browser-apis/geolocation.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="drag">
+  <h2>Povleci in spusti</h2>
+  <p>Povlecite zvezdico do cilja ali jo izberite s klikom. Tarča padca prekliče dragoverja, tako da lahko sprejme padec.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>vir HTML</h3><pre dir="ltr"><code>&lt;button draggable=&quot;true&quot; id=&quot;star&quot;&gt;★&lt;/button&gt;
+&lt;button id=&quot;zone&quot;&gt;▢&lt;/button&gt;
+&lt;script&gt;
+star.ondragstart = e =&gt; e.dataTransfer.setData(&quot;text/plain&quot;,&quot;★&quot;);
+zone.ondragover = e =&gt; e.preventDefault();
+zone.ondrop = e =&gt; { e.preventDefault(); zone.textContent=e.dataTransfer.getData(&quot;text/plain&quot;); };
+star.onclick = () =&gt; zone.focus(); zone.onclick = () =&gt; zone.textContent=&quot;★&quot;;
+&lt;/script&gt;</code></pre><div class="topic-editor" hidden data-edit="Uredi HTML" data-run="Pokaži rezultat" data-retry="poskusi ponovno"><textarea aria-label="Uredi HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Uredi HTML</button><button type="button" data-reset-topic>Ponastavi</button></div></div>
+    <div class="topic-result"><h3>Predogled brskalnika</h3><iframe title="Povleci in spusti · Predogled brskalnika" src="/w3school/assets/demos/html/browser-apis/drag.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="popover">
+  <h2>Odpiranje in opuščanje popoverja</h2>
+  <p>Odprite zapisek, nato pritisnite Escape ali kliknite zunaj. Popover je mogoče opustiti brez obdelovalca dogodkov po meri.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>vir HTML</h3><pre dir="ltr"><code>&lt;button popovertarget=&quot;note&quot;&gt;☾ ?&lt;/button&gt;
+&lt;div popover id=&quot;note&quot;&gt;☾　21:00 UTC&lt;/div&gt;</code></pre><div class="topic-editor" hidden data-edit="Uredi HTML" data-run="Pokaži rezultat" data-retry="poskusi ponovno"><textarea aria-label="Uredi HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Uredi HTML</button><button type="button" data-reset-topic>Ponastavi</button></div></div>
+    <div class="topic-result"><h3>Predogled brskalnika</h3><iframe title="Odpiranje in opuščanje popoverja · Predogled brskalnika" src="/w3school/assets/demos/html/browser-apis/popover.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="storage">
+  <h2>Lokalno in sejno shranjevanje</h2>
+  <p>Oba shranjujeta nize po ključu. Lokalni pomnilnik lahko preživi zavihek; shranjevanje seje pripada tej seji zavihka. Polja prikazujejo shranjen ključ in njegovo vrnjeno vrednost.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>JavaScript</h3><pre dir="ltr"><code>localStorage.setItem(&quot;sky&quot;,&quot;Moon&quot;);
+localStorage.getItem(&quot;sky&quot;); // &quot;Moon&quot;
+sessionStorage.setItem(&quot;step&quot;,&quot;2&quot;);</code></pre></div>
+    <div class="topic-result"><h3>Diagram</h3><iframe title="Lokalno in sejno shranjevanje · Diagram" src="/w3school/assets/demos/html/browser-apis/storage.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="worker">
+  <h2>Premik dela z glavne niti</h2>
+  <p>Pošljite številko delavcu in prejmite rezultat kot sporočilo. Delavec ne more neposredno posodobiti dokumenta.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>JavaScript</h3><pre dir="ltr"><code>// main.js
+const w = new Worker(&quot;double.js&quot;);
+w.onmessage = e =&gt; display(e.data);
+w.postMessage(21);
+// double.js
+onmessage = e =&gt; postMessage(e.data * 2);</code></pre></div>
+    <div class="topic-result"><h3>Diagram</h3><iframe title="Premik dela z glavne niti · Diagram" src="/w3school/assets/demos/html/browser-apis/worker.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="events">
+  <h2>Dogodki, poslani s strežnika</h2>
+  <p>Ena obstojna povezava prenaša več dogodkov od strežnika do brskalnika. Kliknite puščico, da se pomaknete skozi lokalno ilustracijo toka.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>JavaScript</h3><pre dir="ltr"><code>const stream = new EventSource(&quot;/sky-stream&quot;);
+stream.onmessage = e =&gt; display(e.data);
+// server: text/event-stream
+// data: 21:01 followed by a blank line</code></pre></div>
+    <div class="topic-result"><h3>Diagram</h3><iframe title="Dogodki, poslani s strežnika · Diagram" src="/w3school/assets/demos/html/browser-apis/events.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<nav class="paging"><a href="/w3school/sl/html/inclusive/"><small>Prejšnja lekcija</small>Dostopnost z interakcijo</a><a href="/w3school/sl/html/publishing/"><small>Naslednja lekcija</small>Učinkovitost in odkritje</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

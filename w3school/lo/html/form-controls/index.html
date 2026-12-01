@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="lo" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>ການເລືອກການຄວບຄຸມແບບຟອມ · HTML ໃນຮູບ · WikiFig</title>
+<meta name="description" content="ປຸ່ມວິທະຍຸທີ່ມີຊື່ດຽວກັນແບ່ງປັນທາງເລືອກຫນຶ່ງ. ສາມາດເລືອກໄດ້ທັງສອງກ່ອງ.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/lo/html/form-controls/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/atlas.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/lo/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/lo/html/">HTML</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/lo/html/form-controls/">ການເລືອກການຄວບຄຸມແບບຟອມ</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="ໂຄງຮ່າງຫຼັກສູດ"><i class="sidebar-icon" aria-hidden="true"></i><span>ໂຄງຮ່າງຫຼັກສູດ</span></summary><nav aria-label="ໂຄງຮ່າງຫຼັກສູດ"><a class="lesson-link" href="/w3school/lo/html/"><span>ພາບລວມຂອງຫຼັກສູດ</span></a><section><h3>ໂຄງສ້າງແລະຂໍ້ຄວາມ</h3><a class="lesson-link" href="/w3school/lo/html/first-page/"><span class="ordinal">01</span><span>ໜ້າເລີ່ມຕົ້ນຢູ່ໃສ?</span></a><a class="lesson-link" href="/w3school/lo/html/dom-tree/"><span class="ordinal">02</span><span>ແທັກກາຍເປັນຕົ້ນໄມ້ໄດ້ແນວໃດ?</span></a><a class="lesson-link" href="/w3school/lo/html/text/"><span class="ordinal">03</span><span>ໃຫ້ຄຳສັບເປັນລຳດັບ</span></a><a class="lesson-link" href="/w3school/lo/html/lists/"><span class="ordinal">04</span><span>ເວລາໃດທີ່ຄໍາສັ່ງສໍາຄັນ?</span></a></section><section><h3>ການເຊື່ອມຕໍ່ແລະຂໍ້ມູນ</h3><a class="lesson-link" href="/w3school/lo/html/links/"><span class="ordinal">05</span><span>ການເຊື່ອມໂຍງຊອກຫາເປົ້າຫມາຍຂອງມັນໄດ້ແນວໃດ?</span></a><a class="lesson-link" href="/w3school/lo/html/images/"><span class="ordinal">06</span><span>ຈະເກີດຫຍັງຂຶ້ນຖ້າຮູບພາບຫາຍໄປ?</span></a><a class="lesson-link" href="/w3school/lo/html/tables/"><span class="ordinal">07</span><span>ອ່ານຕາຕະລາງໂດຍແຖວແລະຖັນ</span></a><a class="lesson-link" href="/w3school/lo/html/styles/"><span class="ordinal">08</span><span>ອົງປະກອບໃດແບ່ງປັນຮູບແບບ?</span></a></section><section><h3>ການຈັດວາງ ແລະການໂຕ້ຕອບ</h3><a class="lesson-link" href="/w3school/lo/html/landmarks/"><span class="ordinal">09</span><span>ເອົາແຜນທີ່ໃຫ້ໜ້າ</span></a><a class="lesson-link" href="/w3school/lo/html/forms/"><span class="ordinal">10</span><span>ເຊື່ອມຕໍ່ປ້າຍໃສ່ກັບຊ່ອງຂໍ້ມູນ</span></a><a class="lesson-link" href="/w3school/lo/html/details/"><span class="ordinal">11</span><span>ເປີດເຜີຍການສັງເກດການທີ່ເຊື່ອງໄວ້</span></a><a class="lesson-link" href="/w3school/lo/html/field-guide/"><span class="ordinal">12</span><span>ສ້າງຄູ່ມືພາກສະຫນາມຂອງທ່ານເອງ</span></a></section><section><h3>ບົດປະກອບຮູບ</h3><a class="lesson-link" href="/w3school/lo/html/markup/"><span class="ordinal">13</span><span>ໄຟລ໌, ອົງປະກອບແລະຄຸນລັກສະນະ</span></a><a class="lesson-link" href="/w3school/lo/html/reading/"><span class="ordinal">14</span><span>ຂໍ້ຄວາມ, ວົງຢືມ ແລະຕົວອັກສອນ</span></a><a class="lesson-link" href="/w3school/lo/html/type-and-color/"><span class="ordinal">15</span><span>ປະເພດການອ່ານແລະການປະສົມສີ</span></a><a class="lesson-link" href="/w3school/lo/html/paint/"><span class="ordinal">16</span><span>ສີ ແລະ CSS</span></a><a class="lesson-link" href="/w3school/lo/html/paths/"><span class="ordinal">17</span><span>ລິ້ງຄ໌, ເສັ້ນທາງ ແລະໜ້າຝັງຕົວ</span></a><a class="lesson-link" href="/w3school/lo/html/image-tools/"><span class="ordinal">18</span><span>ຮູບພາບແລະແຫຼ່ງທີ່ຕອບສະຫນອງ</span></a><a class="lesson-link" href="/w3school/lo/html/table-lab/"><span class="ordinal">19</span><span>ຮ່າງກາຍຂອງຕາຕະລາງ</span></a><a class="lesson-link" href="/w3school/lo/html/page-layout/"><span class="ordinal">20</span><span>Layout ແລະການອອກແບບຕອບສະຫນອງ</span></a><a class="lesson-link" href="/w3school/lo/html/form-controls/" aria-current="page"><span class="ordinal">21</span><span>ການເລືອກການຄວບຄຸມແບບຟອມ</span></a><div class="topic-links" role="group" aria-label="ຫົວຂໍ້ໃນບົດນີ້"><a class="" href="#choices">ປຸ່ມວິທະຍຸ ແລະກ່ອງກາໝາຍ</a><a class="" href="#types">ປະເພດການປ້ອນຂໍ້ມູນ</a><a class="" href="#fields">ເລືອກ, datalist ແລະ textarea</a><a class="" href="#fieldset">ການຈັດກຸ່ມສາຂາທີ່ກ່ຽວຂ້ອງ</a><a class="" href="#validation">ຕ້ອງການ, ໄລຍະແລະຄວາມຍາວ</a><a class="" href="#attributes">ສາມາດແກ້ໄຂໄດ້, ອ່ານເທົ່ານັ້ນ ແລະຖືກປິດການນຳໃຊ້</a><a class="" href="#submission">ການປະຕິບັດ, ວິທີການແລະການ overrides ແບບຟອມ</a><a class="" href="#button">ປະເພດປຸ່ມ</a></div><a class="lesson-link" href="/w3school/lo/html/input-reference/"><span class="ordinal">22</span><span>ປະເພດການປ້ອນຂໍ້ມູນ ແລະລາຍລະອຽດການຍື່ນສະເໜີ</span></a><a class="lesson-link" href="/w3school/lo/html/dialogs/"><span class="ordinal">23</span><span>ປຸ່ມ, ກ່ອງໂຕ້ຕອບ ແລະຈຸດສຸມ</span></a><a class="lesson-link" href="/w3school/lo/html/vector-media/"><span class="ordinal">24</span><span>ຮູບພາບ, ວິດີໂອ ແລະສຽງ</span></a><a class="lesson-link" href="/w3school/lo/html/inclusive/"><span class="ordinal">25</span><span>ການເຂົ້າເຖິງໂດຍການໂຕ້ຕອບ</span></a><a class="lesson-link" href="/w3school/lo/html/browser-apis/"><span class="ordinal">26</span><span>API ຂອງຕົວທ່ອງເວັບໃນຮູບພາບ</span></a><a class="lesson-link" href="/w3school/lo/html/publishing/"><span class="ordinal">27</span><span>ການປະຕິບັດແລະການຄົ້ນພົບ</span></a></section><section><h3>ໂຄງການແລະການອ້າງອີງ</h3><a class="lesson-link" href="/w3school/lo/html/mini-projects/"><span class="ordinal">28</span><span>ແປດໂຄງການສາຍຕາ</span></a><a class="lesson-link" href="/w3school/lo/html/field-reference/"><span class="ordinal">29</span><span>ການອ້າງອິງ HTML Visual</span></a><a class="lesson-link" href="/w3school/lo/html/reference-map/"><span class="ordinal">30</span><span>ຈາກຄໍາຖາມໄປຫາກະສານອ້າງອີງ</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>ການເລືອກການຄວບຄຸມແບບຟອມ</h1></header><section class="topic-card" id="choices">
+  <h2>ປຸ່ມວິທະຍຸ ແລະກ່ອງກາໝາຍ</h2>
+  <p>ປຸ່ມວິທະຍຸທີ່ມີຊື່ດຽວກັນແບ່ງປັນທາງເລືອກຫນຶ່ງ. ສາມາດເລືອກໄດ້ທັງສອງກ່ອງ.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>ແຫຼ່ງ HTML</h3><pre dir="ltr"><code>&lt;label&gt;&lt;input type=&quot;radio&quot; name=&quot;sky&quot; checked&gt; N&lt;/label&gt;
+&lt;label&gt;&lt;input type=&quot;radio&quot; name=&quot;sky&quot;&gt; S&lt;/label&gt;&lt;hr&gt;
+&lt;label&gt;&lt;input type=&quot;checkbox&quot;&gt; A&lt;/label&gt;
+&lt;label&gt;&lt;input type=&quot;checkbox&quot;&gt; B&lt;/label&gt;</code></pre><div class="topic-editor" hidden data-edit="ແກ້ໄຂ HTML" data-run="ສະແດງຜົນ" data-retry="ລອງອີກຄັ້ງ"><textarea aria-label="ແກ້ໄຂ HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>ແກ້ໄຂ HTML</button><button type="button" data-reset-topic>ຣີເຊັດ</button></div></div>
+    <div class="topic-result"><h3>ຕົວຢ່າງຂອງຕົວທ່ອງເວັບ</h3><iframe title="ປຸ່ມວິທະຍຸ ແລະກ່ອງກາໝາຍ · ຕົວຢ່າງຂອງຕົວທ່ອງເວັບ" src="/w3school/assets/demos/html/form-controls/choices.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="types">
+  <h2>ປະເພດການປ້ອນຂໍ້ມູນ</h2>
+  <p>ວັນທີ, ຕົວເລກ, ໄລຍະ ແລະສີແຕ່ລະອັນໃຫ້ຕົວທ່ອງເວັບຄວບຄຸມທີ່ແຕກຕ່າງກັນ. ລອງປ່ຽນແຕ່ລະຄ່າ.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>ແຫຼ່ງ HTML</h3><pre dir="ltr"><code>&lt;input type=&quot;date&quot; aria-label=&quot;Date&quot;&gt;
+&lt;input type=&quot;number&quot; min=&quot;0&quot; value=&quot;3&quot; aria-label=&quot;Count&quot;&gt;
+&lt;input type=&quot;range&quot; aria-label=&quot;Angle&quot;&gt;
+&lt;input type=&quot;color&quot; value=&quot;#19786b&quot; aria-label=&quot;Color&quot;&gt;</code></pre><div class="topic-editor" hidden data-edit="ແກ້ໄຂ HTML" data-run="ສະແດງຜົນ" data-retry="ລອງອີກຄັ້ງ"><textarea aria-label="ແກ້ໄຂ HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>ແກ້ໄຂ HTML</button><button type="button" data-reset-topic>ຣີເຊັດ</button></div></div>
+    <div class="topic-result"><h3>ຕົວຢ່າງຂອງຕົວທ່ອງເວັບ</h3><iframe title="ປະເພດການປ້ອນຂໍ້ມູນ · ຕົວຢ່າງຂອງຕົວທ່ອງເວັບ" src="/w3school/assets/demos/html/form-controls/types.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="fields">
+  <h2>ເລືອກ, datalist ແລະ textarea</h2>
+  <p>A ເລືອກຈໍາກັດທາງເລືອກ. ລາຍການຂໍ້ມູນແນະນຳຄ່າແຕ່ຍອມຮັບຂໍ້ຄວາມອື່ນ. ພື້ນທີ່ຂໍ້ຄວາມຮັກສາການແບ່ງແຖວ.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>ແຫຼ່ງ HTML</h3><pre dir="ltr"><code>&lt;select aria-label=&quot;Sky&quot;&gt;&lt;option&gt;Moon&lt;/option&gt;&lt;option&gt;Mars&lt;/option&gt;&lt;/select&gt;
+&lt;input aria-label=&quot;Sky search&quot; list=&quot;sky&quot;&gt;&lt;datalist id=&quot;sky&quot;&gt;&lt;option value=&quot;Moon&quot;&gt;&lt;/datalist&gt;
+&lt;textarea aria-label=&quot;Notes&quot;&gt;21:00
+Moonrise&lt;/textarea&gt;</code></pre><div class="topic-editor" hidden data-edit="ແກ້ໄຂ HTML" data-run="ສະແດງຜົນ" data-retry="ລອງອີກຄັ້ງ"><textarea aria-label="ແກ້ໄຂ HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>ແກ້ໄຂ HTML</button><button type="button" data-reset-topic>ຣີເຊັດ</button></div></div>
+    <div class="topic-result"><h3>ຕົວຢ່າງຂອງຕົວທ່ອງເວັບ</h3><iframe title="ເລືອກ, datalist ແລະ textarea · ຕົວຢ່າງຂອງຕົວທ່ອງເວັບ" src="/w3school/assets/demos/html/form-controls/fields.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="fieldset">
+  <h2>ການຈັດກຸ່ມສາຂາທີ່ກ່ຽວຂ້ອງ</h2>
+  <p>A fieldset ກວມເອົາການຄວບຄຸມທີ່ກ່ຽວຂ້ອງ. ນິທານຂອງມັນຕັ້ງຊື່ກຸ່ມທັງຫມົດ.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>ແຫຼ່ງ HTML</h3><pre dir="ltr"><code>&lt;fieldset&gt;&lt;legend&gt;UTC&lt;/legend&gt;
+&lt;label&gt;Start &lt;input type=&quot;time&quot;&gt;&lt;/label&gt;
+&lt;label&gt;End &lt;input type=&quot;time&quot;&gt;&lt;/label&gt;&lt;/fieldset&gt;</code></pre><div class="topic-editor" hidden data-edit="ແກ້ໄຂ HTML" data-run="ສະແດງຜົນ" data-retry="ລອງອີກຄັ້ງ"><textarea aria-label="ແກ້ໄຂ HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>ແກ້ໄຂ HTML</button><button type="button" data-reset-topic>ຣີເຊັດ</button></div></div>
+    <div class="topic-result"><h3>ຕົວຢ່າງຂອງຕົວທ່ອງເວັບ</h3><iframe title="ການຈັດກຸ່ມສາຂາທີ່ກ່ຽວຂ້ອງ · ຕົວຢ່າງຂອງຕົວທ່ອງເວັບ" src="/w3school/assets/demos/html/form-controls/fieldset.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="validation">
+  <h2>ຕ້ອງການ, ໄລຍະແລະຄວາມຍາວ</h2>
+  <p>ສົ່ງຄ່າຫວ່າງເປົ່າ ແລະຈາກນັ້ນຄ່າທີ່ຢູ່ນອກຂອບເຂດຈໍາກັດ. ການກວດສອບຄວາມຖືກຕ້ອງຂອງຕົວທ່ອງເວັບຢຸດທັງສອງ.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>ແຫຼ່ງ HTML</h3><pre dir="ltr"><code>&lt;form&gt;&lt;label&gt;1–9 &lt;input type=&quot;number&quot; required min=&quot;1&quot; max=&quot;9&quot;&gt;&lt;/label&gt;
+&lt;button&gt;✓&lt;/button&gt;&lt;/form&gt;</code></pre><div class="topic-editor" hidden data-edit="ແກ້ໄຂ HTML" data-run="ສະແດງຜົນ" data-retry="ລອງອີກຄັ້ງ"><textarea aria-label="ແກ້ໄຂ HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>ແກ້ໄຂ HTML</button><button type="button" data-reset-topic>ຣີເຊັດ</button></div></div>
+    <div class="topic-result"><h3>ຕົວຢ່າງຂອງຕົວທ່ອງເວັບ</h3><iframe title="ຕ້ອງການ, ໄລຍະແລະຄວາມຍາວ · ຕົວຢ່າງຂອງຕົວທ່ອງເວັບ" src="/w3school/assets/demos/html/form-controls/validation.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="attributes">
+  <h2>ສາມາດແກ້ໄຂໄດ້, ອ່ານເທົ່ານັ້ນ ແລະຖືກປິດການນຳໃຊ້</h2>
+  <p>ພຽງແຕ່ຊ່ອງທໍາອິດທີ່ສາມາດແກ້ໄຂໄດ້. ຊ່ອງຂໍ້ມູນອ່ານຢ່າງດຽວຖືກສົ່ງ; ຊ່ອງທີ່ພິການຖືກລະເວັ້ນ.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>ແຫຼ່ງ HTML</h3><pre dir="ltr"><code>&lt;input aria-label=&quot;A&quot; name=&quot;a&quot; value=&quot;A&quot;&gt;
+&lt;input aria-label=&quot;B&quot; name=&quot;b&quot; value=&quot;B&quot; readonly&gt;
+&lt;input aria-label=&quot;C&quot; name=&quot;c&quot; value=&quot;C&quot; disabled&gt;</code></pre><div class="topic-editor" hidden data-edit="ແກ້ໄຂ HTML" data-run="ສະແດງຜົນ" data-retry="ລອງອີກຄັ້ງ"><textarea aria-label="ແກ້ໄຂ HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>ແກ້ໄຂ HTML</button><button type="button" data-reset-topic>ຣີເຊັດ</button></div></div>
+    <div class="topic-result"><h3>ຕົວຢ່າງຂອງຕົວທ່ອງເວັບ</h3><iframe title="ສາມາດແກ້ໄຂໄດ້, ອ່ານເທົ່ານັ້ນ ແລະຖືກປິດການນຳໃຊ້ · ຕົວຢ່າງຂອງຕົວທ່ອງເວັບ" src="/w3school/assets/demos/html/form-controls/attributes.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="submission">
+  <h2>ການປະຕິບັດ, ວິທີການແລະການ overrides ແບບຟອມ</h2>
+  <p>ການປະຕິບັດເລືອກຈຸດຫມາຍປາຍທາງ. ປຸ່ມສົ່ງສາມາດ override ວິທີການແບບຟອມແລະຈຸດຫມາຍປາຍທາງສໍາລັບການຍື່ນສະເຫນີພຽງແຕ່ຫນຶ່ງ.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>ແຫຼ່ງ HTML</h3><pre dir="ltr"><code>&lt;form action=&quot;/search&quot; method=&quot;get&quot;&gt;
+ &lt;input name=&quot;q&quot; value=&quot;moon&quot;&gt;
+ &lt;button&gt;GET&lt;/button&gt;
+ &lt;button formaction=&quot;/save&quot; formmethod=&quot;post&quot;&gt;POST&lt;/button&gt;
+&lt;/form&gt;</code></pre></div>
+    <div class="topic-result"><h3>ແຜນວາດ</h3><iframe title="ການປະຕິບັດ, ວິທີການແລະການ overrides ແບບຟອມ · ແຜນວາດ" src="/w3school/assets/demos/html/form-controls/submission.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="button">
+  <h2>ປະເພດປຸ່ມ</h2>
+  <p>ພິມໃນຊ່ອງຂໍ້ມູນ, ຈາກນັ້ນຣີເຊັດ. ປຸ່ມປະເພດປຸ່ມບໍ່ມີການດໍາເນີນການສົ່ງໃນຕົວ.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>ແຫຼ່ງ HTML</h3><pre dir="ltr"><code>&lt;form&gt;&lt;input aria-label=&quot;Name&quot; value=&quot;Io&quot;&gt;
+&lt;button type=&quot;reset&quot;&gt;Reset&lt;/button&gt;
+&lt;button type=&quot;button&quot;&gt;Button&lt;/button&gt;&lt;/form&gt;</code></pre><div class="topic-editor" hidden data-edit="ແກ້ໄຂ HTML" data-run="ສະແດງຜົນ" data-retry="ລອງອີກຄັ້ງ"><textarea aria-label="ແກ້ໄຂ HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>ແກ້ໄຂ HTML</button><button type="button" data-reset-topic>ຣີເຊັດ</button></div></div>
+    <div class="topic-result"><h3>ຕົວຢ່າງຂອງຕົວທ່ອງເວັບ</h3><iframe title="ປະເພດປຸ່ມ · ຕົວຢ່າງຂອງຕົວທ່ອງເວັບ" src="/w3school/assets/demos/html/form-controls/button.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<nav class="paging"><a href="/w3school/lo/html/page-layout/"><small>ບົດຮຽນທີ່ຜ່ານມາ</small>Layout ແລະການອອກແບບຕອບສະຫນອງ</a><a href="/w3school/lo/html/input-reference/"><small>ບົດຮຽນຕໍ່ໄປ</small>ປະເພດການປ້ອນຂໍ້ມູນ ແລະລາຍລະອຽດການຍື່ນສະເໜີ</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

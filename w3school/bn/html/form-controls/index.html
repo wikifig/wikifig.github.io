@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="bn" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>একটি ফর্ম নিয়ন্ত্রণ নির্বাচন · ছবিতে এইচটিএমএল · WikiFig</title>
+<meta name="description" content="একই নামের রেডিও বোতাম একটি পছন্দ শেয়ার করুন। চেকবক্স উভয় নির্বাচন করা যেতে পারে.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/bn/html/form-controls/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/atlas.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/bn/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/bn/html/">HTML</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/bn/html/form-controls/">একটি ফর্ম নিয়ন্ত্রণ নির্বাচন</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="কোর্সের রূপরেখা"><i class="sidebar-icon" aria-hidden="true"></i><span>কোর্সের রূপরেখা</span></summary><nav aria-label="কোর্সের রূপরেখা"><a class="lesson-link" href="/w3school/bn/html/"><span>কোর্স ওভারভিউ</span></a><section><h3>কাঠামো এবং পাঠ্য</h3><a class="lesson-link" href="/w3school/bn/html/first-page/"><span class="ordinal">01</span><span>একটি পৃষ্ঠা কোথায় শুরু হয়?</span></a><a class="lesson-link" href="/w3school/bn/html/dom-tree/"><span class="ordinal">02</span><span>কিভাবে ট্যাগ একটি গাছ হয়?</span></a><a class="lesson-link" href="/w3school/bn/html/text/"><span class="ordinal">03</span><span>শব্দকে একটি শ্রেণিবিন্যাস দিন</span></a><a class="lesson-link" href="/w3school/bn/html/lists/"><span class="ordinal">04</span><span>আদেশ কখন গুরুত্বপূর্ণ?</span></a></section><section><h3>লিঙ্ক এবং ডেটা</h3><a class="lesson-link" href="/w3school/bn/html/links/"><span class="ordinal">05</span><span>কিভাবে একটি লিঙ্ক তার লক্ষ্য খুঁজে পায়?</span></a><a class="lesson-link" href="/w3school/bn/html/images/"><span class="ordinal">06</span><span>একটি ছবি অনুপস্থিত হলে কি হবে?</span></a><a class="lesson-link" href="/w3school/bn/html/tables/"><span class="ordinal">07</span><span>সারি এবং কলাম দ্বারা একটি টেবিল পড়ুন</span></a><a class="lesson-link" href="/w3school/bn/html/styles/"><span class="ordinal">08</span><span>কোন উপাদান একটি শৈলী ভাগ?</span></a></section><section><h3>বিন্যাস এবং মিথস্ক্রিয়া</h3><a class="lesson-link" href="/w3school/bn/html/landmarks/"><span class="ordinal">09</span><span>পৃষ্ঠাটিকে একটি মানচিত্র দিন</span></a><a class="lesson-link" href="/w3school/bn/html/forms/"><span class="ordinal">10</span><span>একটি ক্ষেত্রে একটি লেবেল সংযুক্ত করুন</span></a><a class="lesson-link" href="/w3school/bn/html/details/"><span class="ordinal">11</span><span>একটি লুকানো পর্যবেক্ষণ প্রকাশ করুন</span></a><a class="lesson-link" href="/w3school/bn/html/field-guide/"><span class="ordinal">12</span><span>আপনার নিজস্ব ক্ষেত্র গাইড তৈরি করুন</span></a></section><section><h3>সচিত্র অধ্যায়</h3><a class="lesson-link" href="/w3school/bn/html/markup/"><span class="ordinal">13</span><span>ফাইল, উপাদান এবং বৈশিষ্ট্য</span></a><a class="lesson-link" href="/w3school/bn/html/reading/"><span class="ordinal">14</span><span>পাঠ্য, উদ্ধৃতি এবং অক্ষর</span></a><a class="lesson-link" href="/w3school/bn/html/type-and-color/"><span class="ordinal">15</span><span>পড়ার ধরন এবং রং মেশানো</span></a><a class="lesson-link" href="/w3school/bn/html/paint/"><span class="ordinal">16</span><span>রঙ এবং CSS</span></a><a class="lesson-link" href="/w3school/bn/html/paths/"><span class="ordinal">17</span><span>লিঙ্ক, পাথ এবং এমবেডেড পৃষ্ঠা</span></a><a class="lesson-link" href="/w3school/bn/html/image-tools/"><span class="ordinal">18</span><span>ছবি এবং প্রতিক্রিয়াশীল উত্স</span></a><a class="lesson-link" href="/w3school/bn/html/table-lab/"><span class="ordinal">19</span><span>একটি টেবিলের অ্যানাটমি</span></a><a class="lesson-link" href="/w3school/bn/html/page-layout/"><span class="ordinal">20</span><span>বিন্যাস এবং প্রতিক্রিয়াশীল নকশা</span></a><a class="lesson-link" href="/w3school/bn/html/form-controls/" aria-current="page"><span class="ordinal">21</span><span>একটি ফর্ম নিয়ন্ত্রণ নির্বাচন</span></a><div class="topic-links" role="group" aria-label="এই অধ্যায়ে বিষয়"><a class="" href="#choices">রেডিও বোতাম এবং চেকবক্স</a><a class="" href="#types">ইনপুট প্রকার</a><a class="" href="#fields">নির্বাচন করুন, ডেটালিস্ট এবং টেক্সটেরিয়া</a><a class="" href="#fieldset">গ্রুপিং সম্পর্কিত ক্ষেত্র</a><a class="" href="#validation">প্রয়োজনীয়, পরিসীমা এবং দৈর্ঘ্য</a><a class="" href="#attributes">সম্পাদনাযোগ্য, শুধুমাত্র পঠনযোগ্য এবং অক্ষম</a><a class="" href="#submission">কর্ম, পদ্ধতি এবং ফর্ম ওভাররাইড</a><a class="" href="#button">বোতাম প্রকার</a></div><a class="lesson-link" href="/w3school/bn/html/input-reference/"><span class="ordinal">22</span><span>ইনপুট প্রকার এবং জমা বিবরণ</span></a><a class="lesson-link" href="/w3school/bn/html/dialogs/"><span class="ordinal">23</span><span>বোতাম, ডায়ালগ এবং ফোকাস</span></a><a class="lesson-link" href="/w3school/bn/html/vector-media/"><span class="ordinal">24</span><span>গ্রাফিক্স, ভিডিও এবং সাউন্ড</span></a><a class="lesson-link" href="/w3school/bn/html/inclusive/"><span class="ordinal">25</span><span>মিথস্ক্রিয়া দ্বারা অ্যাক্সেসযোগ্যতা</span></a><a class="lesson-link" href="/w3school/bn/html/browser-apis/"><span class="ordinal">26</span><span>ছবিতে ব্রাউজার API</span></a><a class="lesson-link" href="/w3school/bn/html/publishing/"><span class="ordinal">27</span><span>কর্মক্ষমতা এবং আবিষ্কার</span></a></section><section><h3>প্রকল্প এবং রেফারেন্স</h3><a class="lesson-link" href="/w3school/bn/html/mini-projects/"><span class="ordinal">28</span><span>আটটি চাক্ষুষ প্রকল্প</span></a><a class="lesson-link" href="/w3school/bn/html/field-reference/"><span class="ordinal">29</span><span>ভিজ্যুয়াল HTML রেফারেন্স</span></a><a class="lesson-link" href="/w3school/bn/html/reference-map/"><span class="ordinal">30</span><span>প্রশ্ন থেকে রেফারেন্স পর্যন্ত</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>একটি ফর্ম নিয়ন্ত্রণ নির্বাচন</h1></header><section class="topic-card" id="choices">
+  <h2>রেডিও বোতাম এবং চেকবক্স</h2>
+  <p>একই নামের রেডিও বোতাম একটি পছন্দ শেয়ার করুন। চেকবক্স উভয় নির্বাচন করা যেতে পারে.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>এইচটিএমএল উৎস</h3><pre dir="ltr"><code>&lt;label&gt;&lt;input type=&quot;radio&quot; name=&quot;sky&quot; checked&gt; N&lt;/label&gt;
+&lt;label&gt;&lt;input type=&quot;radio&quot; name=&quot;sky&quot;&gt; S&lt;/label&gt;&lt;hr&gt;
+&lt;label&gt;&lt;input type=&quot;checkbox&quot;&gt; A&lt;/label&gt;
+&lt;label&gt;&lt;input type=&quot;checkbox&quot;&gt; B&lt;/label&gt;</code></pre><div class="topic-editor" hidden data-edit="HTML সম্পাদনা করুন" data-run="ফলাফল দেখান" data-retry="আবার চেষ্টা করুন"><textarea aria-label="HTML সম্পাদনা করুন" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTML সম্পাদনা করুন</button><button type="button" data-reset-topic>রিসেট করুন</button></div></div>
+    <div class="topic-result"><h3>ব্রাউজার পূর্বরূপ</h3><iframe title="রেডিও বোতাম এবং চেকবক্স · ব্রাউজার পূর্বরূপ" src="/w3school/assets/demos/html/form-controls/choices.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="types">
+  <h2>ইনপুট প্রকার</h2>
+  <p>তারিখ, সংখ্যা, পরিসীমা এবং রঙ প্রতিটি ব্রাউজারকে আলাদা নিয়ন্ত্রণ দেয়। প্রতিটি মান পরিবর্তন করার চেষ্টা করুন।</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>এইচটিএমএল উৎস</h3><pre dir="ltr"><code>&lt;input type=&quot;date&quot; aria-label=&quot;Date&quot;&gt;
+&lt;input type=&quot;number&quot; min=&quot;0&quot; value=&quot;3&quot; aria-label=&quot;Count&quot;&gt;
+&lt;input type=&quot;range&quot; aria-label=&quot;Angle&quot;&gt;
+&lt;input type=&quot;color&quot; value=&quot;#19786b&quot; aria-label=&quot;Color&quot;&gt;</code></pre><div class="topic-editor" hidden data-edit="HTML সম্পাদনা করুন" data-run="ফলাফল দেখান" data-retry="আবার চেষ্টা করুন"><textarea aria-label="HTML সম্পাদনা করুন" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTML সম্পাদনা করুন</button><button type="button" data-reset-topic>রিসেট করুন</button></div></div>
+    <div class="topic-result"><h3>ব্রাউজার পূর্বরূপ</h3><iframe title="ইনপুট প্রকার · ব্রাউজার পূর্বরূপ" src="/w3school/assets/demos/html/form-controls/types.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="fields">
+  <h2>নির্বাচন করুন, ডেটালিস্ট এবং টেক্সটেরিয়া</h2>
+  <p>একটি নির্বাচন পছন্দকে সীমাবদ্ধ করে। একটি ডেটালিস্ট মান প্রস্তাব করে কিন্তু অন্য পাঠ্য গ্রহণ করে। একটি textarea লাইন বিরতি সংরক্ষণ করে.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>এইচটিএমএল উৎস</h3><pre dir="ltr"><code>&lt;select aria-label=&quot;Sky&quot;&gt;&lt;option&gt;Moon&lt;/option&gt;&lt;option&gt;Mars&lt;/option&gt;&lt;/select&gt;
+&lt;input aria-label=&quot;Sky search&quot; list=&quot;sky&quot;&gt;&lt;datalist id=&quot;sky&quot;&gt;&lt;option value=&quot;Moon&quot;&gt;&lt;/datalist&gt;
+&lt;textarea aria-label=&quot;Notes&quot;&gt;21:00
+Moonrise&lt;/textarea&gt;</code></pre><div class="topic-editor" hidden data-edit="HTML সম্পাদনা করুন" data-run="ফলাফল দেখান" data-retry="আবার চেষ্টা করুন"><textarea aria-label="HTML সম্পাদনা করুন" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTML সম্পাদনা করুন</button><button type="button" data-reset-topic>রিসেট করুন</button></div></div>
+    <div class="topic-result"><h3>ব্রাউজার পূর্বরূপ</h3><iframe title="নির্বাচন করুন, ডেটালিস্ট এবং টেক্সটেরিয়া · ব্রাউজার পূর্বরূপ" src="/w3school/assets/demos/html/form-controls/fields.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="fieldset">
+  <h2>গ্রুপিং সম্পর্কিত ক্ষেত্র</h2>
+  <p>একটি ফিল্ডসেট সম্পর্কিত নিয়ন্ত্রণগুলিকে আবদ্ধ করে। এর কিংবদন্তি পুরো গ্রুপটির নাম দেয়।</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>এইচটিএমএল উৎস</h3><pre dir="ltr"><code>&lt;fieldset&gt;&lt;legend&gt;UTC&lt;/legend&gt;
+&lt;label&gt;Start &lt;input type=&quot;time&quot;&gt;&lt;/label&gt;
+&lt;label&gt;End &lt;input type=&quot;time&quot;&gt;&lt;/label&gt;&lt;/fieldset&gt;</code></pre><div class="topic-editor" hidden data-edit="HTML সম্পাদনা করুন" data-run="ফলাফল দেখান" data-retry="আবার চেষ্টা করুন"><textarea aria-label="HTML সম্পাদনা করুন" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTML সম্পাদনা করুন</button><button type="button" data-reset-topic>রিসেট করুন</button></div></div>
+    <div class="topic-result"><h3>ব্রাউজার পূর্বরূপ</h3><iframe title="গ্রুপিং সম্পর্কিত ক্ষেত্র · ব্রাউজার পূর্বরূপ" src="/w3school/assets/demos/html/form-controls/fieldset.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="validation">
+  <h2>প্রয়োজনীয়, পরিসীমা এবং দৈর্ঘ্য</h2>
+  <p>একটি খালি মান এবং তারপর সীমার বাইরে একটি মান জমা দিন। ব্রাউজার যাচাইকরণ উভয়ই বন্ধ করে দেয়।</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>এইচটিএমএল উৎস</h3><pre dir="ltr"><code>&lt;form&gt;&lt;label&gt;1–9 &lt;input type=&quot;number&quot; required min=&quot;1&quot; max=&quot;9&quot;&gt;&lt;/label&gt;
+&lt;button&gt;✓&lt;/button&gt;&lt;/form&gt;</code></pre><div class="topic-editor" hidden data-edit="HTML সম্পাদনা করুন" data-run="ফলাফল দেখান" data-retry="আবার চেষ্টা করুন"><textarea aria-label="HTML সম্পাদনা করুন" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTML সম্পাদনা করুন</button><button type="button" data-reset-topic>রিসেট করুন</button></div></div>
+    <div class="topic-result"><h3>ব্রাউজার পূর্বরূপ</h3><iframe title="প্রয়োজনীয়, পরিসীমা এবং দৈর্ঘ্য · ব্রাউজার পূর্বরূপ" src="/w3school/assets/demos/html/form-controls/validation.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="attributes">
+  <h2>সম্পাদনাযোগ্য, শুধুমাত্র পঠনযোগ্য এবং অক্ষম</h2>
+  <p>শুধুমাত্র প্রথম ক্ষেত্র সম্পাদনা করা যাবে. একটি শুধুমাত্র পঠন ক্ষেত্র জমা দেওয়া হয়; একটি অক্ষম ক্ষেত্র বাদ দেওয়া হয়েছে।</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>এইচটিএমএল উৎস</h3><pre dir="ltr"><code>&lt;input aria-label=&quot;A&quot; name=&quot;a&quot; value=&quot;A&quot;&gt;
+&lt;input aria-label=&quot;B&quot; name=&quot;b&quot; value=&quot;B&quot; readonly&gt;
+&lt;input aria-label=&quot;C&quot; name=&quot;c&quot; value=&quot;C&quot; disabled&gt;</code></pre><div class="topic-editor" hidden data-edit="HTML সম্পাদনা করুন" data-run="ফলাফল দেখান" data-retry="আবার চেষ্টা করুন"><textarea aria-label="HTML সম্পাদনা করুন" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTML সম্পাদনা করুন</button><button type="button" data-reset-topic>রিসেট করুন</button></div></div>
+    <div class="topic-result"><h3>ব্রাউজার পূর্বরূপ</h3><iframe title="সম্পাদনাযোগ্য, শুধুমাত্র পঠনযোগ্য এবং অক্ষম · ব্রাউজার পূর্বরূপ" src="/w3school/assets/demos/html/form-controls/attributes.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="submission">
+  <h2>কর্ম, পদ্ধতি এবং ফর্ম ওভাররাইড</h2>
+  <p>কর্মই গন্তব্য বেছে নেয়। জমা বোতামটি শুধুমাত্র একটি জমা দেওয়ার জন্য ফর্ম পদ্ধতি এবং গন্তব্যকে ওভাররাইড করতে পারে।</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>এইচটিএমএল উৎস</h3><pre dir="ltr"><code>&lt;form action=&quot;/search&quot; method=&quot;get&quot;&gt;
+ &lt;input name=&quot;q&quot; value=&quot;moon&quot;&gt;
+ &lt;button&gt;GET&lt;/button&gt;
+ &lt;button formaction=&quot;/save&quot; formmethod=&quot;post&quot;&gt;POST&lt;/button&gt;
+&lt;/form&gt;</code></pre></div>
+    <div class="topic-result"><h3>ডায়াগ্রাম</h3><iframe title="কর্ম, পদ্ধতি এবং ফর্ম ওভাররাইড · ডায়াগ্রাম" src="/w3school/assets/demos/html/form-controls/submission.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="button">
+  <h2>বোতাম প্রকার</h2>
+  <p>ফিল্ডে টাইপ করুন, তারপর রিসেট করুন। টাইপ বোতামের একটি বোতামে বিল্ট-ইন সাবমিট অ্যাকশন নেই।</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>এইচটিএমএল উৎস</h3><pre dir="ltr"><code>&lt;form&gt;&lt;input aria-label=&quot;Name&quot; value=&quot;Io&quot;&gt;
+&lt;button type=&quot;reset&quot;&gt;Reset&lt;/button&gt;
+&lt;button type=&quot;button&quot;&gt;Button&lt;/button&gt;&lt;/form&gt;</code></pre><div class="topic-editor" hidden data-edit="HTML সম্পাদনা করুন" data-run="ফলাফল দেখান" data-retry="আবার চেষ্টা করুন"><textarea aria-label="HTML সম্পাদনা করুন" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTML সম্পাদনা করুন</button><button type="button" data-reset-topic>রিসেট করুন</button></div></div>
+    <div class="topic-result"><h3>ব্রাউজার পূর্বরূপ</h3><iframe title="বোতাম প্রকার · ব্রাউজার পূর্বরূপ" src="/w3school/assets/demos/html/form-controls/button.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<nav class="paging"><a href="/w3school/bn/html/page-layout/"><small>পূর্ববর্তী পাঠ</small>বিন্যাস এবং প্রতিক্রিয়াশীল নকশা</a><a href="/w3school/bn/html/input-reference/"><small>পরবর্তী পাঠ</small>ইনপুট প্রকার এবং জমা বিবরণ</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

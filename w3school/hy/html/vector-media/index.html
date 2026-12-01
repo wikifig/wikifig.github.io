@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="hy" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>Գրաֆիկա, վիդեո և ձայն · HTML նկարներում · WikiFig</title>
+<meta name="description" content="Տող, շրջանակ և տեքստ, յուրաքանչյուրը պահպանում է իր սեփական հանգույցը և մասշտաբը viewBox-ով:">
+<link rel="canonical" href="https://wikifig.github.io/w3school/hy/html/vector-media/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/atlas.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/hy/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/hy/html/">HTML</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/hy/html/vector-media/">Գրաֆիկա, վիդեո և ձայն</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="Դասընթացի ուրվագիծ"><i class="sidebar-icon" aria-hidden="true"></i><span>Դասընթացի ուրվագիծ</span></summary><nav aria-label="Դասընթացի ուրվագիծ"><a class="lesson-link" href="/w3school/hy/html/"><span>Դասընթացի ակնարկ</span></a><section><h3>Կառուցվածք և տեքստ</h3><a class="lesson-link" href="/w3school/hy/html/first-page/"><span class="ordinal">01</span><span>Որտեղ է սկսվում էջը:</span></a><a class="lesson-link" href="/w3school/hy/html/dom-tree/"><span class="ordinal">02</span><span>Ինչպե՞ս են պիտակները դառնում ծառ:</span></a><a class="lesson-link" href="/w3school/hy/html/text/"><span class="ordinal">03</span><span>Բառերին տվեք հիերարխիա</span></a><a class="lesson-link" href="/w3school/hy/html/lists/"><span class="ordinal">04</span><span>Ե՞րբ է կարևոր պատվերը:</span></a></section><section><h3>Հղումներ և տվյալներ</h3><a class="lesson-link" href="/w3school/hy/html/links/"><span class="ordinal">05</span><span>Ինչպե՞ս է հղումը գտնում իր թիրախը:</span></a><a class="lesson-link" href="/w3school/hy/html/images/"><span class="ordinal">06</span><span>Ի՞նչ է տեղի ունենում, եթե պատկերը բացակայում է:</span></a><a class="lesson-link" href="/w3school/hy/html/tables/"><span class="ordinal">07</span><span>Կարդացեք աղյուսակը տողով և սյունակով</span></a><a class="lesson-link" href="/w3school/hy/html/styles/"><span class="ordinal">08</span><span>Ո՞ր տարրերն են կիսում ոճը:</span></a></section><section><h3>Դասավորություն և փոխազդեցություն</h3><a class="lesson-link" href="/w3school/hy/html/landmarks/"><span class="ordinal">09</span><span>Տվեք էջին քարտեզ</span></a><a class="lesson-link" href="/w3school/hy/html/forms/"><span class="ordinal">10</span><span>Միացրեք պիտակը դաշտին</span></a><a class="lesson-link" href="/w3school/hy/html/details/"><span class="ordinal">11</span><span>Բացահայտեք թաքնված դիտարկումը</span></a><a class="lesson-link" href="/w3school/hy/html/field-guide/"><span class="ordinal">12</span><span>Կառուցեք ձեր սեփական դաշտային ուղեցույցը</span></a></section><section><h3>Պատկերազարդ գլուխներ</h3><a class="lesson-link" href="/w3school/hy/html/markup/"><span class="ordinal">13</span><span>Ֆայլեր, տարրեր և ատրիբուտներ</span></a><a class="lesson-link" href="/w3school/hy/html/reading/"><span class="ordinal">14</span><span>Տեքստ, մեջբերումներ և կերպարներ</span></a><a class="lesson-link" href="/w3school/hy/html/type-and-color/"><span class="ordinal">15</span><span>Ընթերցանության տեսակ և գույների խառնում</span></a><a class="lesson-link" href="/w3school/hy/html/paint/"><span class="ordinal">16</span><span>Գույն և CSS</span></a><a class="lesson-link" href="/w3school/hy/html/paths/"><span class="ordinal">17</span><span>Հղումներ, ուղիներ և ներկառուցված էջեր</span></a><a class="lesson-link" href="/w3school/hy/html/image-tools/"><span class="ordinal">18</span><span>Պատկերներ և պատասխանող աղբյուրներ</span></a><a class="lesson-link" href="/w3school/hy/html/table-lab/"><span class="ordinal">19</span><span>Սեղանի անատոմիա</span></a><a class="lesson-link" href="/w3school/hy/html/page-layout/"><span class="ordinal">20</span><span>Դասավորություն և արձագանքող դիզայն</span></a><a class="lesson-link" href="/w3school/hy/html/form-controls/"><span class="ordinal">21</span><span>Ձևի վերահսկման ընտրություն</span></a><a class="lesson-link" href="/w3school/hy/html/input-reference/"><span class="ordinal">22</span><span>Ներածման տեսակները և ներկայացման մանրամասները</span></a><a class="lesson-link" href="/w3school/hy/html/dialogs/"><span class="ordinal">23</span><span>Կոճակներ, երկխոսություններ և ֆոկուս</span></a><a class="lesson-link" href="/w3school/hy/html/vector-media/" aria-current="page"><span class="ordinal">24</span><span>Գրաֆիկա, վիդեո և ձայն</span></a><div class="topic-links" role="group" aria-label="Թեմաներ այս գլխում"><a class="" href="#svg">SVG-ն ձևերի ծառ է</a><a class="" href="#canvas">Կտավը նկարում է պիքսելներ</a><a class="" href="#video">Տեսանյութ, պաստառ և կառավարում</a><a class="" href="#audio">Ձայնային և մեդիա ձևաչափեր</a><a class="" href="#tracks">Ենթագրեր և այլընտրանքային աղբյուրներ</a></div><a class="lesson-link" href="/w3school/hy/html/inclusive/"><span class="ordinal">25</span><span>Մատչելիություն փոխազդեցության միջոցով</span></a><a class="lesson-link" href="/w3school/hy/html/browser-apis/"><span class="ordinal">26</span><span>Բրաուզերի API-ները նկարներում</span></a><a class="lesson-link" href="/w3school/hy/html/publishing/"><span class="ordinal">27</span><span>Կատարում և բացահայտում</span></a></section><section><h3>Նախագծեր և հղումներ</h3><a class="lesson-link" href="/w3school/hy/html/mini-projects/"><span class="ordinal">28</span><span>Ութ վիզուալ նախագիծ</span></a><a class="lesson-link" href="/w3school/hy/html/field-reference/"><span class="ordinal">29</span><span>Տեսողական HTML հղում</span></a><a class="lesson-link" href="/w3school/hy/html/reference-map/"><span class="ordinal">30</span><span>Հարցից հղում</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>Գրաֆիկա, վիդեո և ձայն</h1></header><section class="topic-card" id="svg">
+  <h2>SVG-ն ձևերի ծառ է</h2>
+  <p>Տող, շրջանակ և տեքստ, յուրաքանչյուրը պահպանում է իր սեփական հանգույցը և մասշտաբը viewBox-ով:</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML աղբյուր</h3><pre dir="ltr"><code>&lt;svg viewBox=&quot;0 0 160 50&quot; width=&quot;160&quot; role=&quot;img&quot; aria-label=&quot;Orbit&quot;&gt;&lt;path d=&quot;M0 25H160&quot; stroke=&quot;teal&quot;/&gt;&lt;circle cx=&quot;70&quot; cy=&quot;25&quot; r=&quot;16&quot; fill=&quot;#e9a657&quot;/&gt;&lt;text x=&quot;95&quot; y=&quot;30&quot;&gt;Io&lt;/text&gt;&lt;/svg&gt;</code></pre><div class="topic-editor" hidden data-edit="Խմբագրել HTML" data-run="Ցույց տալ արդյունքը" data-retry="Նորից փորձեք"><textarea aria-label="Խմբագրել HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Խմբագրել HTML</button><button type="button" data-reset-topic>Վերականգնել</button></div></div>
+    <div class="topic-result"><h3>Բրաուզերի նախադիտում</h3><iframe title="SVG-ն ձևերի ծառ է · Բրաուզերի նախադիտում" src="/w3school/assets/demos/html/vector-media/svg.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="canvas">
+  <h2>Կտավը նկարում է պիքսելներ</h2>
+  <p>Սցենարը նկարում է մեկ ուղղանկյուն բիթքարտեզում: Ուղղանկյունը առանձին HTML տարր չէ:</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML աղբյուր</h3><pre dir="ltr"><code>&lt;canvas id=&quot;sky&quot; width=&quot;140&quot; height=&quot;65&quot;&gt;&lt;/canvas&gt;
+&lt;script&gt;const ctx = sky.getContext(&quot;2d&quot;);
+ctx.fillStyle = &quot;teal&quot;;
+ctx.fillRect(15, 10, 90, 40);&lt;/script&gt;</code></pre><div class="topic-editor" hidden data-edit="Խմբագրել HTML" data-run="Ցույց տալ արդյունքը" data-retry="Նորից փորձեք"><textarea aria-label="Խմբագրել HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Խմբագրել HTML</button><button type="button" data-reset-topic>Վերականգնել</button></div></div>
+    <div class="topic-result"><h3>Բրաուզերի նախադիտում</h3><iframe title="Կտավը նկարում է պիքսելներ · Բրաուզերի նախադիտում" src="/w3school/assets/demos/html/vector-media/canvas.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="video">
+  <h2>Տեսանյութ, պաստառ և կառավարում</h2>
+  <p>Սեղմեք «play»՝ մոլորակի շարժը տեսնելու համար: Պաստառը հայտնվում է նվագարկումը սկսելուց առաջ:</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML աղբյուր</h3><pre dir="ltr"><code>&lt;video controls playsinline width=&quot;180&quot; poster=&quot;/pages/home/blue-marble.webp&quot; src=&quot;/w3school/assets/media/orbit.webm&quot;&gt;&lt;/video&gt;</code></pre><div class="topic-editor" hidden data-edit="Խմբագրել HTML" data-run="Ցույց տալ արդյունքը" data-retry="Նորից փորձեք"><textarea aria-label="Խմբագրել HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Խմբագրել HTML</button><button type="button" data-reset-topic>Վերականգնել</button></div></div>
+    <div class="topic-result"><h3>Բրաուզերի նախադիտում</h3><iframe title="Տեսանյութ, պաստառ և կառավարում · Բրաուզերի նախադիտում" src="/w3school/assets/demos/html/vector-media/video.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="audio">
+  <h2>Ձայնային և մեդիա ձևաչափեր</h2>
+  <p>Սեղմեք նվագարկումը՝ երկու տարբեր նշումներ լսելու համար: Աղբյուրը զննարկիչին հայտնում է ֆայլի տեսակը նախքան այն բեռնել աուդիո:</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML աղբյուր</h3><pre dir="ltr"><code>&lt;audio controls&gt;&lt;source src=&quot;/w3school/assets/media/orbit.wav&quot; type=&quot;audio/wav&quot;&gt;&lt;/audio&gt;</code></pre><div class="topic-editor" hidden data-edit="Խմբագրել HTML" data-run="Ցույց տալ արդյունքը" data-retry="Նորից փորձեք"><textarea aria-label="Խմբագրել HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Խմբագրել HTML</button><button type="button" data-reset-topic>Վերականգնել</button></div></div>
+    <div class="topic-result"><h3>Բրաուզերի նախադիտում</h3><iframe title="Ձայնային և մեդիա ձևաչափեր · Բրաուզերի նախադիտում" src="/w3school/assets/demos/html/vector-media/audio.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="tracks">
+  <h2>Ենթագրեր և այլընտրանքային աղբյուրներ</h2>
+  <p>Ընթացիկ նվագարկման ժամանակն ընտրում է ենթագրերի ազդանշան: Աղբյուրի մի քանի տարրեր թույլ են տալիս խաղացողին ընտրել աջակցվող ձևաչափը:</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML աղբյուր</h3><pre dir="ltr"><code>&lt;video controls&gt;&lt;source src=&quot;orbit.webm&quot; type=&quot;video/webm&quot;&gt;
+&lt;source src=&quot;orbit.mp4&quot; type=&quot;video/mp4&quot;&gt;
+&lt;track kind=&quot;captions&quot; src=&quot;sky.vtt&quot; srclang=&quot;en&quot; label=&quot;English&quot;&gt;&lt;/video&gt;</code></pre></div>
+    <div class="topic-result"><h3>Դիագրամ</h3><iframe title="Ենթագրեր և այլընտրանքային աղբյուրներ · Դիագրամ" src="/w3school/assets/demos/html/vector-media/tracks.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<nav class="paging"><a href="/w3school/hy/html/dialogs/"><small>Նախորդ դաս</small>Կոճակներ, երկխոսություններ և ֆոկուս</a><a href="/w3school/hy/html/inclusive/"><small>Հաջորդ դասը</small>Մատչելիություն փոխազդեցության միջոցով</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="yi" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>בלעטערער אַפּיס אין בילדער · HTML אין בילדער · WikiFig</title>
+<meta name="description" content="דריקט דעם קנעפּל. דער האַנדלער ענדערונגען איין רעזולטאַט נאָדע; די רעשט פון די בלאַט סטייז אין פּלאַץ.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/yi/html/browser-apis/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/atlas.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/yi/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/yi/html/">HTML</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/yi/html/browser-apis/">בלעטערער אַפּיס אין בילדער</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="קורס אַוטלוק"><i class="sidebar-icon" aria-hidden="true"></i><span>קורס אַוטלוק</span></summary><nav aria-label="קורס אַוטלוק"><a class="lesson-link" href="/w3school/yi/html/"><span>קורס איבערבליק</span></a><section><h3>סטרוקטור און טעקסט</h3><a class="lesson-link" href="/w3school/yi/html/first-page/"><span class="ordinal">01</span><span>וואו הייבט מען אן א בלאט?</span></a><a class="lesson-link" href="/w3school/yi/html/dom-tree/"><span class="ordinal">02</span><span>ווי טאָן טאַגס ווערן אַ בוים?</span></a><a class="lesson-link" href="/w3school/yi/html/text/"><span class="ordinal">03</span><span>געבן ווערטער אַ כייעראַרקי</span></a><a class="lesson-link" href="/w3school/yi/html/lists/"><span class="ordinal">04</span><span>ווען איז סדר?</span></a></section><section><h3>לינקס און דאַטן</h3><a class="lesson-link" href="/w3school/yi/html/links/"><span class="ordinal">05</span><span>ווי קען אַ לינק געפֿינען זיין ציל?</span></a><a class="lesson-link" href="/w3school/yi/html/images/"><span class="ordinal">06</span><span>וואָס כאַפּאַנז אויב אַ בילד איז פעלנדיק?</span></a><a class="lesson-link" href="/w3school/yi/html/tables/"><span class="ordinal">07</span><span>לייענען אַ טיש דורך רודערן און זייַל</span></a><a class="lesson-link" href="/w3school/yi/html/styles/"><span class="ordinal">08</span><span>וואָס עלעמענטן טיילן אַ סטיל?</span></a></section><section><h3>אויסלייג און ינטעראַקשאַן</h3><a class="lesson-link" href="/w3school/yi/html/landmarks/"><span class="ordinal">09</span><span>געבן דעם בלאַט אַ מאַפּע</span></a><a class="lesson-link" href="/w3school/yi/html/forms/"><span class="ordinal">10</span><span>פאַרבינדן אַ פירמע צו אַ פעלד</span></a><a class="lesson-link" href="/w3school/yi/html/details/"><span class="ordinal">11</span><span>אַנטדעקן אַ פאַרבאָרגן אָבסערוואַציע</span></a><a class="lesson-link" href="/w3school/yi/html/field-guide/"><span class="ordinal">12</span><span>בויען דיין אייגענע פעלד פירער</span></a></section><section><h3>אילוסטרירטע קאפיטלען</h3><a class="lesson-link" href="/w3school/yi/html/markup/"><span class="ordinal">13</span><span>טעקעס, עלעמענטן און אַטריביוץ</span></a><a class="lesson-link" href="/w3school/yi/html/reading/"><span class="ordinal">14</span><span>טעקסט, ציטאטן און אותיות</span></a><a class="lesson-link" href="/w3school/yi/html/type-and-color/"><span class="ordinal">15</span><span>לייענען טיפּ און מיקסינג פארבן</span></a><a class="lesson-link" href="/w3school/yi/html/paint/"><span class="ordinal">16</span><span>קאָליר און קסס</span></a><a class="lesson-link" href="/w3school/yi/html/paths/"><span class="ordinal">17</span><span>לינקס, פּאַטס און עמבעדיד בלעטער</span></a><a class="lesson-link" href="/w3school/yi/html/image-tools/"><span class="ordinal">18</span><span>בילדער און אָפּרופיק מקורים</span></a><a class="lesson-link" href="/w3school/yi/html/table-lab/"><span class="ordinal">19</span><span>אַנאַטאָמי פון אַ טיש</span></a><a class="lesson-link" href="/w3school/yi/html/page-layout/"><span class="ordinal">20</span><span>אויסלייג און אָפּרופיק פּלאַן</span></a><a class="lesson-link" href="/w3school/yi/html/form-controls/"><span class="ordinal">21</span><span>טשוזינג אַ פאָרעם קאָנטראָל</span></a><a class="lesson-link" href="/w3school/yi/html/input-reference/"><span class="ordinal">22</span><span>אַרייַנשרייַב טייפּס און סאַבמישאַן דעטאַילס</span></a><a class="lesson-link" href="/w3school/yi/html/dialogs/"><span class="ordinal">23</span><span>קנעפּלעך, דיאַלאָגס און פאָקוס</span></a><a class="lesson-link" href="/w3school/yi/html/vector-media/"><span class="ordinal">24</span><span>גראַפיקס, ווידעא און געזונט</span></a><a class="lesson-link" href="/w3school/yi/html/inclusive/"><span class="ordinal">25</span><span>אַקסעסאַביליטי דורך ינטעראַקשאַן</span></a><a class="lesson-link" href="/w3school/yi/html/browser-apis/" aria-current="page"><span class="ordinal">26</span><span>בלעטערער אַפּיס אין בילדער</span></a><div class="topic-links" role="group" aria-label="טעמעס אין דעם קאַפּיטל"><a class="" href="#javascript">מאַרקאַפּ, געשעעניש, דערהייַנטיקן</a><a class="" href="#geolocation">געאָלאָקאַטיאָן און דערלויבעניש</a><a class="" href="#drag">שלעפּן און פאַלן</a><a class="" href="#popover">עפן און דיסמיסינג אַ פּאָפּאָווער</a><a class="" href="#storage">לאקאלע און סעסיע סטאָרידזש</a><a class="" href="#worker">מאָווינג אַרבעט אַוועק די הויפּט פאָדעם</a><a class="" href="#events">סערווער-געשיקט געשעענישן</a></div><a class="lesson-link" href="/w3school/yi/html/publishing/"><span class="ordinal">27</span><span>פאָרשטעלונג און ופדעקונג</span></a></section><section><h3>פּראַדזשעקס און רעפֿערענץ</h3><a class="lesson-link" href="/w3school/yi/html/mini-projects/"><span class="ordinal">28</span><span>אַכט וויזשאַוואַל פּראַדזשעקס</span></a><a class="lesson-link" href="/w3school/yi/html/field-reference/"><span class="ordinal">29</span><span>וויסואַל HTML רעפֿערענץ</span></a><a class="lesson-link" href="/w3school/yi/html/reference-map/"><span class="ordinal">30</span><span>פון קשיא צו רעפֿערענץ</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>בלעטערער אַפּיס אין בילדער</h1></header><section class="topic-card" id="javascript">
+  <h2>מאַרקאַפּ, געשעעניש, דערהייַנטיקן</h2>
+  <p>דריקט דעם קנעפּל. דער האַנדלער ענדערונגען איין רעזולטאַט נאָדע; די רעשט פון די בלאַט סטייז אין פּלאַץ.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML מקור</h3><pre dir="ltr"><code>&lt;button id=&quot;add&quot;&gt;+1&lt;/button&gt; &lt;output id=&quot;n&quot;&gt;0&lt;/output&gt;
+&lt;script&gt;add.onclick = () =&gt; { n.value = Number(n.value) + 1 };&lt;/script&gt;</code></pre><div class="topic-editor" hidden data-edit="רעדאַגירן HTML" data-run="ווייַזן רעזולטאַט" data-retry="פּרוּווט ווידער"><textarea aria-label="רעדאַגירן HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>רעדאַגירן HTML</button><button type="button" data-reset-topic>באַשטעטיק</button></div></div>
+    <div class="topic-result"><h3>בלעטערער פאָרויסיקע ווייַזונג</h3><iframe title="מאַרקאַפּ, געשעעניש, דערהייַנטיקן · בלעטערער פאָרויסיקע ווייַזונג" src="/w3school/assets/demos/html/browser-apis/javascript.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="geolocation">
+  <h2>געאָלאָקאַטיאָן און דערלויבעניש</h2>
+  <p>דער בלעטערער בעט פֿאַר דערלויבעניש איידער צוריקקומען קאָואָרדאַנאַץ. די מוסטער קאָואָרדאַנאַץ אילוסטרירן אַ הצלחה ענטפער.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>JavaScript</h3><pre dir="ltr"><code>navigator.geolocation.getCurrentPosition(
+  p =&gt; draw(p.coords.latitude, p.coords.longitude),
+  e =&gt; showError(e.code)
+);</code></pre></div>
+    <div class="topic-result"><h3>דיאַגראַמע</h3><iframe title="געאָלאָקאַטיאָן און דערלויבעניש · דיאַגראַמע" src="/w3school/assets/demos/html/browser-apis/geolocation.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="drag">
+  <h2>שלעפּן און פאַלן</h2>
+  <p>שלעפּן די שטערן צו די ציל אָדער סעלעקטירן עס דורך געבן אַ קליק. דער קאַפּ ציל קאַנסאַלז דראַגאָווער אַזוי עס קענען אָננעמען די קאַפּ.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML מקור</h3><pre dir="ltr"><code>&lt;button draggable=&quot;true&quot; id=&quot;star&quot;&gt;★&lt;/button&gt;
+&lt;button id=&quot;zone&quot;&gt;▢&lt;/button&gt;
+&lt;script&gt;
+star.ondragstart = e =&gt; e.dataTransfer.setData(&quot;text/plain&quot;,&quot;★&quot;);
+zone.ondragover = e =&gt; e.preventDefault();
+zone.ondrop = e =&gt; { e.preventDefault(); zone.textContent=e.dataTransfer.getData(&quot;text/plain&quot;); };
+star.onclick = () =&gt; zone.focus(); zone.onclick = () =&gt; zone.textContent=&quot;★&quot;;
+&lt;/script&gt;</code></pre><div class="topic-editor" hidden data-edit="רעדאַגירן HTML" data-run="ווייַזן רעזולטאַט" data-retry="פּרוּווט ווידער"><textarea aria-label="רעדאַגירן HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>רעדאַגירן HTML</button><button type="button" data-reset-topic>באַשטעטיק</button></div></div>
+    <div class="topic-result"><h3>בלעטערער פאָרויסיקע ווייַזונג</h3><iframe title="שלעפּן און פאַלן · בלעטערער פאָרויסיקע ווייַזונג" src="/w3school/assets/demos/html/browser-apis/drag.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="popover">
+  <h2>עפן און דיסמיסינג אַ פּאָפּאָווער</h2>
+  <p>עפֿענען די נאָטיץ, און דריקן עסקאַפּע אָדער גיט אַרויס. א פּאָפּאָווער קענען זיין דיסמיסט אָן אַ מנהג געשעעניש האַנדלער.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML מקור</h3><pre dir="ltr"><code>&lt;button popovertarget=&quot;note&quot;&gt;☾ ?&lt;/button&gt;
+&lt;div popover id=&quot;note&quot;&gt;☾　21:00 UTC&lt;/div&gt;</code></pre><div class="topic-editor" hidden data-edit="רעדאַגירן HTML" data-run="ווייַזן רעזולטאַט" data-retry="פּרוּווט ווידער"><textarea aria-label="רעדאַגירן HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>רעדאַגירן HTML</button><button type="button" data-reset-topic>באַשטעטיק</button></div></div>
+    <div class="topic-result"><h3>בלעטערער פאָרויסיקע ווייַזונג</h3><iframe title="עפן און דיסמיסינג אַ פּאָפּאָווער · בלעטערער פאָרויסיקע ווייַזונג" src="/w3school/assets/demos/html/browser-apis/popover.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="storage">
+  <h2>לאקאלע און סעסיע סטאָרידזש</h2>
+  <p>ביידע קראָם סטרינגס דורך שליסל. לאקאלע סטאָרידזש קענען איבערלעבן די קוויטל; סעסיע סטאָרידזש געהערט צו דעם קוויטל סעסיע. די באָקסעס ווייַזן אַ געראטעוועט שליסל און זיין אומגעקערט ווערט.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>JavaScript</h3><pre dir="ltr"><code>localStorage.setItem(&quot;sky&quot;,&quot;Moon&quot;);
+localStorage.getItem(&quot;sky&quot;); // &quot;Moon&quot;
+sessionStorage.setItem(&quot;step&quot;,&quot;2&quot;);</code></pre></div>
+    <div class="topic-result"><h3>דיאַגראַמע</h3><iframe title="לאקאלע און סעסיע סטאָרידזש · דיאַגראַמע" src="/w3school/assets/demos/html/browser-apis/storage.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="worker">
+  <h2>מאָווינג אַרבעט אַוועק די הויפּט פאָדעם</h2>
+  <p>שיקן אַ נומער צו אַ אַרבעטער און באַקומען די רעזולטאַט ווי אַ אָנזאָג. דער אַרבעטער קען נישט דערהייַנטיקן דעם דאָקומענט גלייַך.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>JavaScript</h3><pre dir="ltr"><code>// main.js
+const w = new Worker(&quot;double.js&quot;);
+w.onmessage = e =&gt; display(e.data);
+w.postMessage(21);
+// double.js
+onmessage = e =&gt; postMessage(e.data * 2);</code></pre></div>
+    <div class="topic-result"><h3>דיאַגראַמע</h3><iframe title="מאָווינג אַרבעט אַוועק די הויפּט פאָדעם · דיאַגראַמע" src="/w3school/assets/demos/html/browser-apis/worker.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="events">
+  <h2>סערווער-געשיקט געשעענישן</h2>
+  <p>איין פּערסיסטענט קשר קאַריז קייפל געשעענישן פון סערווער צו בלעטערער. דריקט דעם פייַל צו גיין דורך אַ היגע געמעל פון דעם טייַך.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>JavaScript</h3><pre dir="ltr"><code>const stream = new EventSource(&quot;/sky-stream&quot;);
+stream.onmessage = e =&gt; display(e.data);
+// server: text/event-stream
+// data: 21:01 followed by a blank line</code></pre></div>
+    <div class="topic-result"><h3>דיאַגראַמע</h3><iframe title="סערווער-געשיקט געשעענישן · דיאַגראַמע" src="/w3school/assets/demos/html/browser-apis/events.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<nav class="paging"><a href="/w3school/yi/html/inclusive/"><small>פריערדיקע לעקציע</small>אַקסעסאַביליטי דורך ינטעראַקשאַן</a><a href="/w3school/yi/html/publishing/"><small>ווייַטער לעקציע</small>פאָרשטעלונג און ופדעקונג</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

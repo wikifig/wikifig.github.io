@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="az" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>Layout və cavab verən dizayn · Şəkillərdə HTML · WikiFig</title>
+<meta name="description" content="Defolt olaraq bölmələr yeni sətirlərdən başlayır. Aralıqlar qonşuları ilə bir xətti bölüşürlər.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/az/html/page-layout/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/atlas.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/az/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/az/html/">HTML</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/az/html/page-layout/">Layout və cavab verən dizayn</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="Kursun xülasəsi"><i class="sidebar-icon" aria-hidden="true"></i><span>Kursun xülasəsi</span></summary><nav aria-label="Kursun xülasəsi"><a class="lesson-link" href="/w3school/az/html/"><span>Kursun icmalı</span></a><section><h3>Struktur və mətn</h3><a class="lesson-link" href="/w3school/az/html/first-page/"><span class="ordinal">01</span><span>Səhifə haradan başlayır?</span></a><a class="lesson-link" href="/w3school/az/html/dom-tree/"><span class="ordinal">02</span><span>Etiketlər necə ağaca çevrilir?</span></a><a class="lesson-link" href="/w3school/az/html/text/"><span class="ordinal">03</span><span>Sözlərə bir iyerarxiya verin</span></a><a class="lesson-link" href="/w3school/az/html/lists/"><span class="ordinal">04</span><span>Sifariş nə vaxt vacibdir?</span></a></section><section><h3>Bağlantılar və məlumatlar</h3><a class="lesson-link" href="/w3school/az/html/links/"><span class="ordinal">05</span><span>Link öz hədəfini necə tapır?</span></a><a class="lesson-link" href="/w3school/az/html/images/"><span class="ordinal">06</span><span>Şəkil yoxdursa nə olar?</span></a><a class="lesson-link" href="/w3school/az/html/tables/"><span class="ordinal">07</span><span>Cədvəli satır və sütun oxuyun</span></a><a class="lesson-link" href="/w3school/az/html/styles/"><span class="ordinal">08</span><span>Hansı elementlər üslubu bölüşür?</span></a></section><section><h3>Layout və qarşılıqlı əlaqə</h3><a class="lesson-link" href="/w3school/az/html/landmarks/"><span class="ordinal">09</span><span>Səhifəyə xəritə verin</span></a><a class="lesson-link" href="/w3school/az/html/forms/"><span class="ordinal">10</span><span>Etiketi sahəyə qoşun</span></a><a class="lesson-link" href="/w3school/az/html/details/"><span class="ordinal">11</span><span>Gizli müşahidəni üzə çıxarın</span></a><a class="lesson-link" href="/w3school/az/html/field-guide/"><span class="ordinal">12</span><span>Öz sahə bələdçinizi yaradın</span></a></section><section><h3>Təsvirli fəsillər</h3><a class="lesson-link" href="/w3school/az/html/markup/"><span class="ordinal">13</span><span>Fayllar, elementlər və atributlar</span></a><a class="lesson-link" href="/w3school/az/html/reading/"><span class="ordinal">14</span><span>Mətn, sitatlar və simvollar</span></a><a class="lesson-link" href="/w3school/az/html/type-and-color/"><span class="ordinal">15</span><span>Oxuma növü və rənglərin qarışdırılması</span></a><a class="lesson-link" href="/w3school/az/html/paint/"><span class="ordinal">16</span><span>Rəng və CSS</span></a><a class="lesson-link" href="/w3school/az/html/paths/"><span class="ordinal">17</span><span>Linklər, yollar və daxil edilmiş səhifələr</span></a><a class="lesson-link" href="/w3school/az/html/image-tools/"><span class="ordinal">18</span><span>Şəkillər və cavab verən mənbələr</span></a><a class="lesson-link" href="/w3school/az/html/table-lab/"><span class="ordinal">19</span><span>Masanın anatomiyası</span></a><a class="lesson-link" href="/w3school/az/html/page-layout/" aria-current="page"><span class="ordinal">20</span><span>Layout və cavab verən dizayn</span></a><div class="topic-links" role="group" aria-label="Bu fəsildəki mövzular"><a class="" href="#block">Blok və daxili</a><a class="" href="#float">Şəklin ətrafında üzən</a><a class="" href="#flex">Flexbox ilə bir ox</a><a class="" href="#grid">Şəbəkə ilə iki ox</a><a class="" href="#responsive">Bir layout, iki ekran ölçüsü</a><a class="" href="#regions">Semantik səhifə bölgələri</a></div><a class="lesson-link" href="/w3school/az/html/form-controls/"><span class="ordinal">21</span><span>Forma nəzarətinin seçilməsi</span></a><a class="lesson-link" href="/w3school/az/html/input-reference/"><span class="ordinal">22</span><span>Daxiletmə növləri və təqdimetmə təfərrüatları</span></a><a class="lesson-link" href="/w3school/az/html/dialogs/"><span class="ordinal">23</span><span>Düymələr, dialoqlar və diqqət</span></a><a class="lesson-link" href="/w3school/az/html/vector-media/"><span class="ordinal">24</span><span>Qrafik, video və səs</span></a><a class="lesson-link" href="/w3school/az/html/inclusive/"><span class="ordinal">25</span><span>Qarşılıqlı əlaqə ilə əlçatanlıq</span></a><a class="lesson-link" href="/w3school/az/html/browser-apis/"><span class="ordinal">26</span><span>Şəkillərdəki brauzer API-ləri</span></a><a class="lesson-link" href="/w3school/az/html/publishing/"><span class="ordinal">27</span><span>Performans və kəşf</span></a></section><section><h3>Layihələr və istinad</h3><a class="lesson-link" href="/w3school/az/html/mini-projects/"><span class="ordinal">28</span><span>Səkkiz vizual layihə</span></a><a class="lesson-link" href="/w3school/az/html/field-reference/"><span class="ordinal">29</span><span>Vizual HTML arayışı</span></a><a class="lesson-link" href="/w3school/az/html/reference-map/"><span class="ordinal">30</span><span>Sualdan istinada</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>Layout və cavab verən dizayn</h1></header><section class="topic-card" id="block">
+  <h2>Blok və daxili</h2>
+  <p>Defolt olaraq bölmələr yeni sətirlərdən başlayır. Aralıqlar qonşuları ilə bir xətti bölüşürlər.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML mənbəyi</h3><pre dir="ltr"><code>&lt;div style=&quot;background:#c5e4d3&quot;&gt;A&lt;/div&gt;
+&lt;div style=&quot;background:#f4deb3&quot;&gt;B&lt;/div&gt;
+&lt;span style=&quot;background:#c5e4d3&quot;&gt;A&lt;/span&gt; &lt;span style=&quot;background:#f4deb3&quot;&gt;B&lt;/span&gt;</code></pre><div class="topic-editor" hidden data-edit="HTML redaktə edin" data-run="Nəticəni göstər" data-retry="Yenidən cəhd edin"><textarea aria-label="HTML redaktə edin" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTML redaktə edin</button><button type="button" data-reset-topic>Sıfırlayın</button></div></div>
+    <div class="topic-result"><h3>Brauzerə baxış</h3><iframe title="Blok və daxili · Brauzerə baxış" src="/w3school/assets/demos/html/page-layout/block.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="float">
+  <h2>Şəklin ətrafında üzən</h2>
+  <p>Float qutunu kənara aparır; aşağıdakı mətn sətirləri onun ətrafına sarılır.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML mənbəyi</h3><pre dir="ltr"><code>&lt;b style=&quot;float:left;font-size:2rem;margin-right:.5rem&quot;&gt;☾&lt;/b&gt;
+&lt;p&gt;Moonrise · 20:12 · East · 4° · Horizon · 21:04 · 12°&lt;/p&gt;</code></pre><div class="topic-editor" hidden data-edit="HTML redaktə edin" data-run="Nəticəni göstər" data-retry="Yenidən cəhd edin"><textarea aria-label="HTML redaktə edin" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTML redaktə edin</button><button type="button" data-reset-topic>Sıfırlayın</button></div></div>
+    <div class="topic-result"><h3>Brauzerə baxış</h3><iframe title="Şəklin ətrafında üzən · Brauzerə baxış" src="/w3school/assets/demos/html/page-layout/float.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="flex">
+  <h2>Flexbox ilə bir ox</h2>
+  <p>Flex sıra boyunca boş yer paylayır. Mərkəzi element boşluğu doldurmaq üçün böyüyür.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML mənbəyi</h3><pre dir="ltr"><code>&lt;div style=&quot;display:flex;gap:4px&quot;&gt;
+&lt;b&gt;A&lt;/b&gt;&lt;b style=&quot;flex:1;background:#b9dfcd&quot;&gt;B&lt;/b&gt;&lt;b&gt;C&lt;/b&gt;
+&lt;/div&gt;</code></pre><div class="topic-editor" hidden data-edit="HTML redaktə edin" data-run="Nəticəni göstər" data-retry="Yenidən cəhd edin"><textarea aria-label="HTML redaktə edin" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTML redaktə edin</button><button type="button" data-reset-topic>Sıfırlayın</button></div></div>
+    <div class="topic-result"><h3>Brauzerə baxış</h3><iframe title="Flexbox ilə bir ox · Brauzerə baxış" src="/w3school/assets/demos/html/page-layout/flex.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="grid">
+  <h2>Şəbəkə ilə iki ox</h2>
+  <p>Grid hər sətirdə eyni sütun izlərini təkrarlayır. İkinci sütun mövcud yerdən iki dəfə çox pay alır.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML mənbəyi</h3><pre dir="ltr"><code>&lt;div style=&quot;display:grid;grid-template-columns:1fr 2fr;gap:3px;background:#cadbd2&quot;&gt;
+&lt;b&gt;A&lt;/b&gt;&lt;b&gt;B&lt;/b&gt;&lt;b&gt;C&lt;/b&gt;&lt;b&gt;D&lt;/b&gt;&lt;/div&gt;</code></pre><div class="topic-editor" hidden data-edit="HTML redaktə edin" data-run="Nəticəni göstər" data-retry="Yenidən cəhd edin"><textarea aria-label="HTML redaktə edin" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTML redaktə edin</button><button type="button" data-reset-topic>Sıfırlayın</button></div></div>
+    <div class="topic-result"><h3>Brauzerə baxış</h3><iframe title="Şəbəkə ilə iki ox · Brauzerə baxış" src="/w3school/assets/demos/html/page-layout/grid.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="responsive">
+  <h2>Bir layout, iki ekran ölçüsü</h2>
+  <p>Media sorğusu kifayət qədər yer olduqda sütun sayını dəyişir. Dar və geniş konturları müqayisə edin.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML mənbəyi</h3><pre dir="ltr"><code>&lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot;&gt;
+&lt;style&gt;.sky{display:grid}@media(min-width:600px){.sky{grid-template-columns:1fr 1fr}}&lt;/style&gt;</code></pre></div>
+    <div class="topic-result"><h3>Diaqram</h3><iframe title="Bir layout, iki ekran ölçüsü · Diaqram" src="/w3school/assets/demos/html/page-layout/responsive.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="regions">
+  <h2>Semantik səhifə bölgələri</h2>
+  <p>Başlıq səhifəni təqdim edir, naviqasiya naviqasiyanı saxlayır, əsas əsas məzmunu ehtiva edir və altbilgi səhifəni bağlayır.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML mənbəyi</h3><pre dir="ltr"><code>&lt;header&gt;Atlas&lt;/header&gt;&lt;nav&gt;Moon · Mars&lt;/nav&gt;
+&lt;main&gt;&lt;article&gt;☾ Moon&lt;/article&gt;&lt;/main&gt;&lt;footer&gt;© Atlas&lt;/footer&gt;</code></pre><div class="topic-editor" hidden data-edit="HTML redaktə edin" data-run="Nəticəni göstər" data-retry="Yenidən cəhd edin"><textarea aria-label="HTML redaktə edin" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTML redaktə edin</button><button type="button" data-reset-topic>Sıfırlayın</button></div></div>
+    <div class="topic-result"><h3>Brauzerə baxış</h3><iframe title="Semantik səhifə bölgələri · Brauzerə baxış" src="/w3school/assets/demos/html/page-layout/regions.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<nav class="paging"><a href="/w3school/az/html/table-lab/"><small>Əvvəlki dərs</small>Masanın anatomiyası</a><a href="/w3school/az/html/form-controls/"><small>Növbəti dərs</small>Forma nəzarətinin seçilməsi</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

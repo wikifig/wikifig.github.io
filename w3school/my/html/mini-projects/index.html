@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="my" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>အမြင်ဆိုင်ရာ ပရောဂျက်ရှစ်ခု · ပုံများတွင် HTML · WikiFig</title>
+<meta name="description" content="ကတ်ကို ခေါင်းစဉ်တစ်ခုပေးပြီး စောင့်ကြည့်နေသည့်အချိန်ကို အမှတ်အသားပြုပါ။ ခေါင်းစဉ်နှင့် ၎င်း၏ပံ့ပိုးမှုအသေးစိတ်ကို နှိုင်းယှဉ်ပါ။">
+<link rel="canonical" href="https://wikifig.github.io/w3school/my/html/mini-projects/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/atlas.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/my/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/my/html/">HTML</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/my/html/mini-projects/">အမြင်ဆိုင်ရာ ပရောဂျက်ရှစ်ခု</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="သင်တန်းကောက်ကြောင်း"><i class="sidebar-icon" aria-hidden="true"></i><span>သင်တန်းကောက်ကြောင်း</span></summary><nav aria-label="သင်တန်းကောက်ကြောင်း"><a class="lesson-link" href="/w3school/my/html/"><span>သင်တန်းသုံးသပ်ချက်</span></a><section><h3>ဖွဲ့စည်းပုံနှင့် စာသား</h3><a class="lesson-link" href="/w3school/my/html/first-page/"><span class="ordinal">01</span><span>စာမျက်နှာတစ်ခုဘယ်မှာစတင်သနည်း။</span></a><a class="lesson-link" href="/w3school/my/html/dom-tree/"><span class="ordinal">02</span><span>tags တွေက ဘယ်လိုသစ်ပင်ဖြစ်လာတာလဲ။</span></a><a class="lesson-link" href="/w3school/my/html/text/"><span class="ordinal">03</span><span>စကားလုံးများကို အထက်အောက် ထားပေးပါ။</span></a><a class="lesson-link" href="/w3school/my/html/lists/"><span class="ordinal">04</span><span>အော်ဒါက ဘယ်အချိန်မှာ အရေးကြီးတာလဲ။</span></a></section><section><h3>လင့်များနှင့်ဒေတာ</h3><a class="lesson-link" href="/w3school/my/html/links/"><span class="ordinal">05</span><span>လင့်ခ်တစ်ခုသည် ၎င်း၏ပစ်မှတ်ကို မည်သို့ရှာဖွေသနည်း။</span></a><a class="lesson-link" href="/w3school/my/html/images/"><span class="ordinal">06</span><span>ပုံတစ်ပုံ ပျောက်သွားရင် ဘာဖြစ်မလဲ။</span></a><a class="lesson-link" href="/w3school/my/html/tables/"><span class="ordinal">07</span><span>ဇယားကို အတန်းလိုက်၊ ကော်လံအလိုက် ဖတ်ပါ။</span></a><a class="lesson-link" href="/w3school/my/html/styles/"><span class="ordinal">08</span><span>ဘယ်အချက်တွေက စတိုင်လ်ကို မျှဝေတာလဲ။</span></a></section><section><h3>အပြင်အဆင်နှင့် အပြန်အလှန်ဆက်သွယ်မှု</h3><a class="lesson-link" href="/w3school/my/html/landmarks/"><span class="ordinal">09</span><span>စာမျက်နှာကိုမြေပုံပေးပါ။</span></a><a class="lesson-link" href="/w3school/my/html/forms/"><span class="ordinal">10</span><span>အညွှန်းတစ်ခုကို အကွက်တစ်ခုသို့ ချိတ်ဆက်ပါ။</span></a><a class="lesson-link" href="/w3school/my/html/details/"><span class="ordinal">11</span><span>လျှို့ဝှက်စောင့်ကြည့်မှုကို ဖော်ထုတ်ပါ။</span></a><a class="lesson-link" href="/w3school/my/html/field-guide/"><span class="ordinal">12</span><span>သင်၏ကိုယ်ပိုင်နယ်ပယ်လမ်းညွှန်ကိုတည်ဆောက်ပါ။</span></a></section><section><h3>ရုပ်ပြအခန်းများ</h3><a class="lesson-link" href="/w3school/my/html/markup/"><span class="ordinal">13</span><span>ဖိုင်များ၊ ဒြပ်စင်များနှင့် ဂုဏ်တော်များ</span></a><a class="lesson-link" href="/w3school/my/html/reading/"><span class="ordinal">14</span><span>စာသား၊ ကိုးကားချက်များနှင့် စာလုံးများ</span></a><a class="lesson-link" href="/w3school/my/html/type-and-color/"><span class="ordinal">15</span><span>စာဖတ်ခြင်းအမျိုးအစားနှင့် အရောင်များ ရောစပ်ခြင်း။</span></a><a class="lesson-link" href="/w3school/my/html/paint/"><span class="ordinal">16</span><span>အရောင်နှင့် CSS</span></a><a class="lesson-link" href="/w3school/my/html/paths/"><span class="ordinal">17</span><span>လင့်ခ်များ၊ လမ်းကြောင်းများနှင့် မြှုပ်သွင်းထားသော စာမျက်နှာများ</span></a><a class="lesson-link" href="/w3school/my/html/image-tools/"><span class="ordinal">18</span><span>ပုံများနှင့် တုံ့ပြန်မှု အရင်းအမြစ်များ</span></a><a class="lesson-link" href="/w3school/my/html/table-lab/"><span class="ordinal">19</span><span>ဇယားတစ်ခု၏ခန္ဓာဗေဒ</span></a><a class="lesson-link" href="/w3school/my/html/page-layout/"><span class="ordinal">20</span><span>အပြင်အဆင်နှင့် တုံ့ပြန်မှုဒီဇိုင်း</span></a><a class="lesson-link" href="/w3school/my/html/form-controls/"><span class="ordinal">21</span><span>ပုံစံထိန်းချုပ်မှုရွေးချယ်ခြင်း။</span></a><a class="lesson-link" href="/w3school/my/html/input-reference/"><span class="ordinal">22</span><span>ထည့်သွင်းမှုအမျိုးအစားများနှင့် တင်ပြမှုအသေးစိတ်</span></a><a class="lesson-link" href="/w3school/my/html/dialogs/"><span class="ordinal">23</span><span>ခလုတ်များ၊ ဒိုင်ယာလော့ခ်များနှင့် အာရုံစူးစိုက်မှု</span></a><a class="lesson-link" href="/w3school/my/html/vector-media/"><span class="ordinal">24</span><span>ဂရပ်ဖစ်၊ ဗီဒီယိုနှင့် အသံ</span></a><a class="lesson-link" href="/w3school/my/html/inclusive/"><span class="ordinal">25</span><span>အပြန်အလှန်အားဖြင့် သုံးစွဲနိုင်မှု</span></a><a class="lesson-link" href="/w3school/my/html/browser-apis/"><span class="ordinal">26</span><span>ပုံများတွင် ဘရောက်ဆာ API များ</span></a><a class="lesson-link" href="/w3school/my/html/publishing/"><span class="ordinal">27</span><span>စွမ်းဆောင်ရည်နှင့် ရှာဖွေတွေ့ရှိမှု</span></a></section><section><h3>ပရောဂျက်များနှင့်ကိုးကား</h3><a class="lesson-link" href="/w3school/my/html/mini-projects/" aria-current="page"><span class="ordinal">28</span><span>အမြင်ဆိုင်ရာ ပရောဂျက်ရှစ်ခု</span></a><div class="topic-links" role="group" aria-label="ဤအခန်းတွင် အကြောင်းအရာများ"><a class="" href="#profile">လေ့လာသူကတ်</a><a class="" href="#badge">ရောင်စုံ ကုဒ်ရေးထားသော အခြေအနေ</a><a class="" href="#log">ကျစ်လျစ်သော လေ့လာမှတ်သားမှုမှတ်တမ်း</a><a class="" href="#contents">ချိတ်ဆက်ထားသော မှတ်စုစာအုပ်</a><a class="" href="#cards">ပြောင်းလွယ်ပြင်လွယ် ပြခန်း</a><a class="" href="#article">ရနိုင်သောဆောင်းပါးတစ်ပုဒ်</a><a class="" href="#booking">ဘွတ်ကင်ပုံစံ</a><a class="" href="#player">အသံပို့စကတ်တစ်ခု</a></div><a class="lesson-link" href="/w3school/my/html/field-reference/"><span class="ordinal">29</span><span>Visual HTML အကိုးအကား</span></a><a class="lesson-link" href="/w3school/my/html/reference-map/"><span class="ordinal">30</span><span>မေးခွန်းမှကိုးကား</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>အမြင်ဆိုင်ရာ ပရောဂျက်ရှစ်ခု</h1></header><section class="topic-card" id="profile">
+  <h2>လေ့လာသူကတ်</h2>
+  <p>ကတ်ကို ခေါင်းစဉ်တစ်ခုပေးပြီး စောင့်ကြည့်နေသည့်အချိန်ကို အမှတ်အသားပြုပါ။ ခေါင်းစဉ်နှင့် ၎င်း၏ပံ့ပိုးမှုအသေးစိတ်ကို နှိုင်းယှဉ်ပါ။</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML အရင်းအမြစ်</h3><pre dir="ltr"><code>&lt;article&gt;&lt;h2&gt;Lin&lt;/h2&gt;&lt;p&gt;☾ &lt;time datetime=&quot;21:00&quot;&gt;21:00 UTC&lt;/time&gt;&lt;/p&gt;&lt;/article&gt;</code></pre><div class="topic-editor" hidden data-edit="HTML ကို တည်းဖြတ်ပါ။" data-run="ရလဒ်ကိုပြပါ။" data-retry="ထပ်စမ်းကြည့်ပါ။"><textarea aria-label="HTML ကို တည်းဖြတ်ပါ။" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTML ကို တည်းဖြတ်ပါ။</button><button type="button" data-reset-topic>ပြန်လည်သတ်မှတ်ပါ။</button></div></div>
+    <div class="topic-result"><h3>ဘရောက်ဆာ အစမ်းကြည့်ရှုခြင်း။</h3><iframe title="လေ့လာသူကတ် · ဘရောက်ဆာ အစမ်းကြည့်ရှုခြင်း။" src="/w3school/assets/demos/html/mini-projects/profile.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="badge">
+  <h2>ရောင်စုံ ကုဒ်ရေးထားသော အခြေအနေ</h2>
+  <p>သင်္ကေတ နှင့် စကားလုံး နှစ်မျိုးလုံးကို အသုံးပြုပါ ၊ သို့မှသာ အဓိပ္ပါယ်သည် အရောင်မရှိဘဲ ရှင်သန်နေပါသည်။</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML အရင်းအမြစ်</h3><pre dir="ltr"><code>&lt;b style=&quot;color:#156049;background:#deeedf;padding:6px&quot;&gt;✓ Ready&lt;/b&gt;
+&lt;b style=&quot;color:#744716;background:#fff0cc;padding:6px&quot;&gt;… Wait&lt;/b&gt;</code></pre><div class="topic-editor" hidden data-edit="HTML ကို တည်းဖြတ်ပါ။" data-run="ရလဒ်ကိုပြပါ။" data-retry="ထပ်စမ်းကြည့်ပါ။"><textarea aria-label="HTML ကို တည်းဖြတ်ပါ။" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTML ကို တည်းဖြတ်ပါ။</button><button type="button" data-reset-topic>ပြန်လည်သတ်မှတ်ပါ။</button></div></div>
+    <div class="topic-result"><h3>ဘရောက်ဆာ အစမ်းကြည့်ရှုခြင်း။</h3><iframe title="ရောင်စုံ ကုဒ်ရေးထားသော အခြေအနေ · ဘရောက်ဆာ အစမ်းကြည့်ရှုခြင်း။" src="/w3school/assets/demos/html/mini-projects/badge.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="log">
+  <h2>ကျစ်လျစ်သော လေ့လာမှတ်သားမှုမှတ်တမ်း</h2>
+  <p>ဝင်ရောက်မှုတစ်ခုစီအတွက် အချိန်နှင့် ပစ်မှတ်ကို ရှာဖွေရန် ကော်လံခေါင်းစီးများကို အသုံးပြုပါ။</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML အရင်းအမြစ်</h3><pre dir="ltr"><code>&lt;table&gt;&lt;caption&gt;UTC&lt;/caption&gt;&lt;tr&gt;&lt;th&gt;Time&lt;/th&gt;&lt;th&gt;Target&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;20:10&lt;/td&gt;&lt;td&gt;Io&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;21:00&lt;/td&gt;&lt;td&gt;Moon&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</code></pre><div class="topic-editor" hidden data-edit="HTML ကို တည်းဖြတ်ပါ။" data-run="ရလဒ်ကိုပြပါ။" data-retry="ထပ်စမ်းကြည့်ပါ။"><textarea aria-label="HTML ကို တည်းဖြတ်ပါ။" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTML ကို တည်းဖြတ်ပါ။</button><button type="button" data-reset-topic>ပြန်လည်သတ်မှတ်ပါ။</button></div></div>
+    <div class="topic-result"><h3>ဘရောက်ဆာ အစမ်းကြည့်ရှုခြင်း။</h3><iframe title="ကျစ်လျစ်သော လေ့လာမှတ်သားမှုမှတ်တမ်း · ဘရောက်ဆာ အစမ်းကြည့်ရှုခြင်း။" src="/w3school/assets/demos/html/mini-projects/log.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="contents">
+  <h2>ချိတ်ဆက်ထားသော မှတ်စုစာအုပ်</h2>
+  <p>အကြောင်းအရာများမှ ကိုက်ညီသော ကဏ္ဍ ID တစ်ခုသို့ ခုန်ပါ။ ဦးတည်ရာကို မီးမောင်းထိုးပြသည်။</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML အရင်းအမြစ်</h3><pre dir="ltr"><code>&lt;nav&gt;&lt;a href=&quot;#io&quot;&gt;Io&lt;/a&gt; · &lt;a href=&quot;#eu&quot;&gt;Europa&lt;/a&gt;&lt;/nav&gt;
+&lt;p id=&quot;io&quot;&gt;Io · 1.77 d&lt;/p&gt;&lt;p id=&quot;eu&quot;&gt;Europa · 3.55 d&lt;/p&gt;</code></pre><div class="topic-editor" hidden data-edit="HTML ကို တည်းဖြတ်ပါ။" data-run="ရလဒ်ကိုပြပါ။" data-retry="ထပ်စမ်းကြည့်ပါ။"><textarea aria-label="HTML ကို တည်းဖြတ်ပါ။" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTML ကို တည်းဖြတ်ပါ။</button><button type="button" data-reset-topic>ပြန်လည်သတ်မှတ်ပါ။</button></div></div>
+    <div class="topic-result"><h3>ဘရောက်ဆာ အစမ်းကြည့်ရှုခြင်း။</h3><iframe title="ချိတ်ဆက်ထားသော မှတ်စုစာအုပ် · ဘရောက်ဆာ အစမ်းကြည့်ရှုခြင်း။" src="/w3school/assets/demos/html/mini-projects/contents.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="cards">
+  <h2>ပြောင်းလွယ်ပြင်လွယ် ပြခန်း</h2>
+  <p>Flex wrap သည် ပြခန်းတစ်ခုအား အပိုကတ်များကို အတန်းအသစ်သို့ ရွှေ့ခွင့်ပေးသည်။ အကွက်ကို slider ဖြင့် အရွယ်အစားပြောင်းပါ။</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML အရင်းအမြစ်</h3><pre dir="ltr"><code>&lt;input type=&quot;range&quot; aria-label=&quot;Width&quot; min=&quot;80&quot; max=&quot;250&quot; value=&quot;170&quot; oninput=&quot;cards.style.width=this.value+&#x27;px&#x27;&quot;&gt;
+&lt;div id=&quot;cards&quot; style=&quot;display:flex;flex-wrap:wrap;width:170px;gap:4px&quot;&gt;&lt;b&gt;☾ Moon&lt;/b&gt;&lt;b&gt;✦ Vega&lt;/b&gt;&lt;b&gt;◎ Mars&lt;/b&gt;&lt;/div&gt;</code></pre><div class="topic-editor" hidden data-edit="HTML ကို တည်းဖြတ်ပါ။" data-run="ရလဒ်ကိုပြပါ။" data-retry="ထပ်စမ်းကြည့်ပါ။"><textarea aria-label="HTML ကို တည်းဖြတ်ပါ။" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTML ကို တည်းဖြတ်ပါ။</button><button type="button" data-reset-topic>ပြန်လည်သတ်မှတ်ပါ။</button></div></div>
+    <div class="topic-result"><h3>ဘရောက်ဆာ အစမ်းကြည့်ရှုခြင်း။</h3><iframe title="ပြောင်းလွယ်ပြင်လွယ် ပြခန်း · ဘရောက်ဆာ အစမ်းကြည့်ရှုခြင်း။" src="/w3school/assets/demos/html/mini-projects/cards.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="article">
+  <h2>ရနိုင်သောဆောင်းပါးတစ်ပုဒ်</h2>
+  <p>မှတ်တိုင်အမှတ်အသားကို လိုက်နာပါ။ ဖော်ပြရန် စာမျက်နှာတစ်ခုသည် ဆောင်းပါးကို ၎င်း၏ လေ့လာတွေ့ရှိချက်များမတိုင်မီ အမည်ပေးသည်။</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML အရင်းအမြစ်</h3><pre dir="ltr"><code>&lt;header&gt;Atlas&lt;/header&gt;&lt;main&gt;&lt;article&gt;&lt;h2&gt;Moonrise&lt;/h2&gt;&lt;p&gt;21:00 · East&lt;/p&gt;&lt;/article&gt;&lt;/main&gt;&lt;footer&gt;Lin&lt;/footer&gt;</code></pre><div class="topic-editor" hidden data-edit="HTML ကို တည်းဖြတ်ပါ။" data-run="ရလဒ်ကိုပြပါ။" data-retry="ထပ်စမ်းကြည့်ပါ။"><textarea aria-label="HTML ကို တည်းဖြတ်ပါ။" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTML ကို တည်းဖြတ်ပါ။</button><button type="button" data-reset-topic>ပြန်လည်သတ်မှတ်ပါ။</button></div></div>
+    <div class="topic-result"><h3>ဘရောက်ဆာ အစမ်းကြည့်ရှုခြင်း။</h3><iframe title="ရနိုင်သောဆောင်းပါးတစ်ပုဒ် · ဘရောက်ဆာ အစမ်းကြည့်ရှုခြင်း။" src="/w3school/assets/demos/html/mini-projects/article.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="booking">
+  <h2>ဘွတ်ကင်ပုံစံ</h2>
+  <p>စောင့်ကြည့်ရမည့်ရက်စွဲနှင့် ပစ်မှတ်ကို ရွေးချယ်ပါ။ လိုအပ်သောရက်စွဲသည် အလွတ်တင်ပြမှုကို တားဆီးသည်။</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML အရင်းအမြစ်</h3><pre dir="ltr"><code>&lt;form&gt;&lt;label&gt;UTC &lt;input type=&quot;date&quot; required&gt;&lt;/label&gt;&lt;br&gt;&lt;label&gt;☾ &lt;select name=&quot;target&quot;&gt;&lt;option&gt;Moon&lt;/option&gt;&lt;option&gt;Io&lt;/option&gt;&lt;/select&gt;&lt;/label&gt; &lt;button&gt;✓&lt;/button&gt;&lt;/form&gt;</code></pre><div class="topic-editor" hidden data-edit="HTML ကို တည်းဖြတ်ပါ။" data-run="ရလဒ်ကိုပြပါ။" data-retry="ထပ်စမ်းကြည့်ပါ။"><textarea aria-label="HTML ကို တည်းဖြတ်ပါ။" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTML ကို တည်းဖြတ်ပါ။</button><button type="button" data-reset-topic>ပြန်လည်သတ်မှတ်ပါ။</button></div></div>
+    <div class="topic-result"><h3>ဘရောက်ဆာ အစမ်းကြည့်ရှုခြင်း။</h3><iframe title="ဘွတ်ကင်ပုံစံ · ဘရောက်ဆာ အစမ်းကြည့်ရှုခြင်း။" src="/w3school/assets/demos/html/mini-projects/booking.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="player">
+  <h2>အသံပို့စကတ်တစ်ခု</h2>
+  <p>စာတန်းထိုးထားသောပုံကို အသံတိုတိုဖြင့် တွဲပါ။ ပြန်ဖွင့်သည့်အခါ ကြည့်ရှုသူသည် ရွေးချယ်သည်။</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML အရင်းအမြစ်</h3><pre dir="ltr"><code>&lt;figure&gt;&lt;img src=&quot;/pages/home/blue-marble.webp&quot; alt=&quot;Earth&quot; width=&quot;110&quot;&gt;&lt;figcaption&gt;Earth · 01&lt;/figcaption&gt;&lt;/figure&gt;
+&lt;audio controls src=&quot;/w3school/assets/media/orbit.wav&quot;&gt;&lt;/audio&gt;</code></pre><div class="topic-editor" hidden data-edit="HTML ကို တည်းဖြတ်ပါ။" data-run="ရလဒ်ကိုပြပါ။" data-retry="ထပ်စမ်းကြည့်ပါ။"><textarea aria-label="HTML ကို တည်းဖြတ်ပါ။" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTML ကို တည်းဖြတ်ပါ။</button><button type="button" data-reset-topic>ပြန်လည်သတ်မှတ်ပါ။</button></div></div>
+    <div class="topic-result"><h3>ဘရောက်ဆာ အစမ်းကြည့်ရှုခြင်း။</h3><iframe title="အသံပို့စကတ်တစ်ခု · ဘရောက်ဆာ အစမ်းကြည့်ရှုခြင်း။" src="/w3school/assets/demos/html/mini-projects/player.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<nav class="paging"><a href="/w3school/my/html/publishing/"><small>ယခင်သင်ခန်းစာ</small>စွမ်းဆောင်ရည်နှင့် ရှာဖွေတွေ့ရှိမှု</a><a href="/w3school/my/html/field-reference/"><small>နောက်သင်ခန်းစာ</small>Visual HTML အကိုးအကား</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

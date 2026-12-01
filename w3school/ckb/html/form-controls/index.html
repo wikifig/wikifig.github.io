@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="ckb" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>هەڵبژاردنی کۆنترۆڵی فۆڕم · HTML لە وێنەکاندا · WikiFig</title>
+<meta name="description" content="دوگمەکانی ڕادیۆ بە هەمان ناو یەک هەڵبژاردنیان هەیە. دەتوانرێت هەردوو سندوقی هەڵبژاردن هەڵبژێردرێت.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/ckb/html/form-controls/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/atlas.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/ckb/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/ckb/html/">HTML</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/ckb/html/form-controls/">هەڵبژاردنی کۆنترۆڵی فۆڕم</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="هێڵکاری کۆرس"><i class="sidebar-icon" aria-hidden="true"></i><span>هێڵکاری کۆرس</span></summary><nav aria-label="هێڵکاری کۆرس"><a class="lesson-link" href="/w3school/ckb/html/"><span>تێڕوانینێکی گشتی بۆ کۆرسەکە</span></a><section><h3>پێکهاتە و دەق</h3><a class="lesson-link" href="/w3school/ckb/html/first-page/"><span class="ordinal">01</span><span>لاپەڕەیەک لە کوێوە دەست پێدەکات؟</span></a><a class="lesson-link" href="/w3school/ckb/html/dom-tree/"><span class="ordinal">02</span><span>چۆن تاگەکان دەبنە دار؟</span></a><a class="lesson-link" href="/w3school/ckb/html/text/"><span class="ordinal">03</span><span>پلەبەندییەک بە وشەکان بدە</span></a><a class="lesson-link" href="/w3school/ckb/html/lists/"><span class="ordinal">04</span><span>کەی فەرمان گرنگە؟</span></a></section><section><h3>بەستەر و داتا</h3><a class="lesson-link" href="/w3school/ckb/html/links/"><span class="ordinal">05</span><span>چۆن بەستەرێک ئامانجی خۆی دەدۆزێتەوە؟</span></a><a class="lesson-link" href="/w3school/ckb/html/images/"><span class="ordinal">06</span><span>ئەگەر وێنەیەک نەما چی ڕوودەدات؟</span></a><a class="lesson-link" href="/w3school/ckb/html/tables/"><span class="ordinal">07</span><span>خشتەیەک بە ڕیز و ستوونی بخوێنەرەوە</span></a><a class="lesson-link" href="/w3school/ckb/html/styles/"><span class="ordinal">08</span><span>کام توخمەکان ستایلێکیان هاوبەشە؟</span></a></section><section><h3>داڕشتن و کارلێککردن</h3><a class="lesson-link" href="/w3school/ckb/html/landmarks/"><span class="ordinal">09</span><span>نەخشەیەک بدە بە لاپەڕەکە</span></a><a class="lesson-link" href="/w3school/ckb/html/forms/"><span class="ordinal">10</span><span>لیبێڵێک بە مەیدانێکەوە ببەستە</span></a><a class="lesson-link" href="/w3school/ckb/html/details/"><span class="ordinal">11</span><span>تێبینییەکی شاراوە ئاشکرا بکە</span></a><a class="lesson-link" href="/w3school/ckb/html/field-guide/"><span class="ordinal">12</span><span>ڕێبەری مەیدانی خۆت دروست بکە</span></a></section><section><h3>بابەتی وێنادار</h3><a class="lesson-link" href="/w3school/ckb/html/markup/"><span class="ordinal">13</span><span>فایل و توخم و تایبەتمەندییەکان</span></a><a class="lesson-link" href="/w3school/ckb/html/reading/"><span class="ordinal">14</span><span>دەق و وەرگێڕان و کارەکتەرەکان</span></a><a class="lesson-link" href="/w3school/ckb/html/type-and-color/"><span class="ordinal">15</span><span>جۆری خوێندنەوە و تێکەڵکردنی ڕەنگەکان</span></a><a class="lesson-link" href="/w3school/ckb/html/paint/"><span class="ordinal">16</span><span>ڕەنگ و CSS</span></a><a class="lesson-link" href="/w3school/ckb/html/paths/"><span class="ordinal">17</span><span>بەستەر و ڕێڕەو و لاپەڕەی جێگیرکراو</span></a><a class="lesson-link" href="/w3school/ckb/html/image-tools/"><span class="ordinal">18</span><span>وێنە و سەرچاوەی وەڵامدەرەوە</span></a><a class="lesson-link" href="/w3school/ckb/html/table-lab/"><span class="ordinal">19</span><span>ئەناتۆمی خشتەیەک</span></a><a class="lesson-link" href="/w3school/ckb/html/page-layout/"><span class="ordinal">20</span><span>نەخشە و دیزاینی وەڵامدەرەوە</span></a><a class="lesson-link" href="/w3school/ckb/html/form-controls/" aria-current="page"><span class="ordinal">21</span><span>هەڵبژاردنی کۆنترۆڵی فۆڕم</span></a><div class="topic-links" role="group" aria-label="بابەتەکانی ئەم بابەتە"><a class="" href="#choices">دوگمەی ڕادیۆ و بۆکسەکانی هەڵبژاردن</a><a class="" href="#types">جۆرەکانی هاتنە ژوورەوە</a><a class="" href="#fields">هەڵبژێرە، لیستی داتا و ناوچەی دەق</a><a class="" href="#fieldset">گروپکردنی بوارە پەیوەندیدارەکان</a><a class="" href="#validation">پێویستە، مەودا و درێژی</a><a class="" href="#attributes">دەستکاری دەکرێت، تەنها بۆ خوێندنەوە و لەکارخراوە</a><a class="" href="#submission">کردار و شێواز و فۆرم سەرپێچی دەکات</a><a class="" href="#button">جۆرەکانی دوگمە</a></div><a class="lesson-link" href="/w3school/ckb/html/input-reference/"><span class="ordinal">22</span><span>جۆرەکانی ئینپوت و وردەکارییەکانی پێشکەشکردن</span></a><a class="lesson-link" href="/w3school/ckb/html/dialogs/"><span class="ordinal">23</span><span>دوگمە و دیالۆگ و فۆکەس</span></a><a class="lesson-link" href="/w3school/ckb/html/vector-media/"><span class="ordinal">24</span><span>گرافیک و ڤیدیۆ و دەنگ</span></a><a class="lesson-link" href="/w3school/ckb/html/inclusive/"><span class="ordinal">25</span><span>دەستڕاگەیشتن بە کارلێککردن</span></a><a class="lesson-link" href="/w3school/ckb/html/browser-apis/"><span class="ordinal">26</span><span>API ی وێبگەڕ لە وێنەکاندا</span></a><a class="lesson-link" href="/w3school/ckb/html/publishing/"><span class="ordinal">27</span><span>ئەنجامدان و دۆزینەوە</span></a></section><section><h3>پڕۆژە و ئاماژە</h3><a class="lesson-link" href="/w3school/ckb/html/mini-projects/"><span class="ordinal">28</span><span>هەشت پڕۆژەی بینراو</span></a><a class="lesson-link" href="/w3school/ckb/html/field-reference/"><span class="ordinal">29</span><span>ئاماژەی HTML بینراو</span></a><a class="lesson-link" href="/w3school/ckb/html/reference-map/"><span class="ordinal">30</span><span>لە پرسیارەوە بۆ ئاماژە</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>هەڵبژاردنی کۆنترۆڵی فۆڕم</h1></header><section class="topic-card" id="choices">
+  <h2>دوگمەی ڕادیۆ و بۆکسەکانی هەڵبژاردن</h2>
+  <p>دوگمەکانی ڕادیۆ بە هەمان ناو یەک هەڵبژاردنیان هەیە. دەتوانرێت هەردوو سندوقی هەڵبژاردن هەڵبژێردرێت.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>سەرچاوەی HTML</h3><pre dir="ltr"><code>&lt;label&gt;&lt;input type=&quot;radio&quot; name=&quot;sky&quot; checked&gt; N&lt;/label&gt;
+&lt;label&gt;&lt;input type=&quot;radio&quot; name=&quot;sky&quot;&gt; S&lt;/label&gt;&lt;hr&gt;
+&lt;label&gt;&lt;input type=&quot;checkbox&quot;&gt; A&lt;/label&gt;
+&lt;label&gt;&lt;input type=&quot;checkbox&quot;&gt; B&lt;/label&gt;</code></pre><div class="topic-editor" hidden data-edit="دەستکاری HTML بکە" data-run="ئەنجام پیشان بدە" data-retry="دووبارە هەوڵبدەرەوە"><textarea aria-label="دەستکاری HTML بکە" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>دەستکاری HTML بکە</button><button type="button" data-reset-topic>ڕێستکردنەوە</button></div></div>
+    <div class="topic-result"><h3>پێشبینی وێبگەڕ</h3><iframe title="دوگمەی ڕادیۆ و بۆکسەکانی هەڵبژاردن · پێشبینی وێبگەڕ" src="/w3school/assets/demos/html/form-controls/choices.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="types">
+  <h2>جۆرەکانی هاتنە ژوورەوە</h2>
+  <p>بەروار و ژمارە و مەودا و ڕەنگ هەریەکەیان کۆنتڕۆڵێکی جیاواز بە وێبگەڕەکە دەبەخشن. هەوڵبدە هەر بەهایەک بگۆڕیت.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>سەرچاوەی HTML</h3><pre dir="ltr"><code>&lt;input type=&quot;date&quot; aria-label=&quot;Date&quot;&gt;
+&lt;input type=&quot;number&quot; min=&quot;0&quot; value=&quot;3&quot; aria-label=&quot;Count&quot;&gt;
+&lt;input type=&quot;range&quot; aria-label=&quot;Angle&quot;&gt;
+&lt;input type=&quot;color&quot; value=&quot;#19786b&quot; aria-label=&quot;Color&quot;&gt;</code></pre><div class="topic-editor" hidden data-edit="دەستکاری HTML بکە" data-run="ئەنجام پیشان بدە" data-retry="دووبارە هەوڵبدەرەوە"><textarea aria-label="دەستکاری HTML بکە" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>دەستکاری HTML بکە</button><button type="button" data-reset-topic>ڕێستکردنەوە</button></div></div>
+    <div class="topic-result"><h3>پێشبینی وێبگەڕ</h3><iframe title="جۆرەکانی هاتنە ژوورەوە · پێشبینی وێبگەڕ" src="/w3school/assets/demos/html/form-controls/types.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="fields">
+  <h2>هەڵبژێرە، لیستی داتا و ناوچەی دەق</h2>
+  <p>هەڵبژێردراوێک هەڵبژاردنەکە سنووردار دەکات. لیستی داتا بەهاکان پێشنیار دەکات بەڵام دەقی تر قبوڵ دەکات. ناوچەیەکی دەق بڕینی هێڵەکان دەپارێزێت.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>سەرچاوەی HTML</h3><pre dir="ltr"><code>&lt;select aria-label=&quot;Sky&quot;&gt;&lt;option&gt;Moon&lt;/option&gt;&lt;option&gt;Mars&lt;/option&gt;&lt;/select&gt;
+&lt;input aria-label=&quot;Sky search&quot; list=&quot;sky&quot;&gt;&lt;datalist id=&quot;sky&quot;&gt;&lt;option value=&quot;Moon&quot;&gt;&lt;/datalist&gt;
+&lt;textarea aria-label=&quot;Notes&quot;&gt;21:00
+Moonrise&lt;/textarea&gt;</code></pre><div class="topic-editor" hidden data-edit="دەستکاری HTML بکە" data-run="ئەنجام پیشان بدە" data-retry="دووبارە هەوڵبدەرەوە"><textarea aria-label="دەستکاری HTML بکە" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>دەستکاری HTML بکە</button><button type="button" data-reset-topic>ڕێستکردنەوە</button></div></div>
+    <div class="topic-result"><h3>پێشبینی وێبگەڕ</h3><iframe title="هەڵبژێرە، لیستی داتا و ناوچەی دەق · پێشبینی وێبگەڕ" src="/w3school/assets/demos/html/form-controls/fields.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="fieldset">
+  <h2>گروپکردنی بوارە پەیوەندیدارەکان</h2>
+  <p>کۆمەڵەیەکی مەیدان کۆنتڕۆڵە پەیوەندیدارەکان دەگرێتەوە. ئەفسانەکەی ناوی ئەو گروپە بە گشتی هێناوە.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>سەرچاوەی HTML</h3><pre dir="ltr"><code>&lt;fieldset&gt;&lt;legend&gt;UTC&lt;/legend&gt;
+&lt;label&gt;Start &lt;input type=&quot;time&quot;&gt;&lt;/label&gt;
+&lt;label&gt;End &lt;input type=&quot;time&quot;&gt;&lt;/label&gt;&lt;/fieldset&gt;</code></pre><div class="topic-editor" hidden data-edit="دەستکاری HTML بکە" data-run="ئەنجام پیشان بدە" data-retry="دووبارە هەوڵبدەرەوە"><textarea aria-label="دەستکاری HTML بکە" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>دەستکاری HTML بکە</button><button type="button" data-reset-topic>ڕێستکردنەوە</button></div></div>
+    <div class="topic-result"><h3>پێشبینی وێبگەڕ</h3><iframe title="گروپکردنی بوارە پەیوەندیدارەکان · پێشبینی وێبگەڕ" src="/w3school/assets/demos/html/form-controls/fieldset.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="validation">
+  <h2>پێویستە، مەودا و درێژی</h2>
+  <p>بەهایەکی بەتاڵ و پاشان بەهایەکی دەرەوەی سنوورەکان پێشکەش بکە. چەسپاندنی وێبگەڕ هەردووکی دەواسێت.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>سەرچاوەی HTML</h3><pre dir="ltr"><code>&lt;form&gt;&lt;label&gt;1–9 &lt;input type=&quot;number&quot; required min=&quot;1&quot; max=&quot;9&quot;&gt;&lt;/label&gt;
+&lt;button&gt;✓&lt;/button&gt;&lt;/form&gt;</code></pre><div class="topic-editor" hidden data-edit="دەستکاری HTML بکە" data-run="ئەنجام پیشان بدە" data-retry="دووبارە هەوڵبدەرەوە"><textarea aria-label="دەستکاری HTML بکە" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>دەستکاری HTML بکە</button><button type="button" data-reset-topic>ڕێستکردنەوە</button></div></div>
+    <div class="topic-result"><h3>پێشبینی وێبگەڕ</h3><iframe title="پێویستە، مەودا و درێژی · پێشبینی وێبگەڕ" src="/w3school/assets/demos/html/form-controls/validation.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="attributes">
+  <h2>دەستکاری دەکرێت، تەنها بۆ خوێندنەوە و لەکارخراوە</h2>
+  <p>تەنها مەیدانی یەکەم دەتوانرێت دەستکاری بکرێت. مەیدانێکی تەنها خوێندنەوە پێشکەش دەکرێت؛ مەیدانێکی لەکارکەوتوو لابراوە.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>سەرچاوەی HTML</h3><pre dir="ltr"><code>&lt;input aria-label=&quot;A&quot; name=&quot;a&quot; value=&quot;A&quot;&gt;
+&lt;input aria-label=&quot;B&quot; name=&quot;b&quot; value=&quot;B&quot; readonly&gt;
+&lt;input aria-label=&quot;C&quot; name=&quot;c&quot; value=&quot;C&quot; disabled&gt;</code></pre><div class="topic-editor" hidden data-edit="دەستکاری HTML بکە" data-run="ئەنجام پیشان بدە" data-retry="دووبارە هەوڵبدەرەوە"><textarea aria-label="دەستکاری HTML بکە" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>دەستکاری HTML بکە</button><button type="button" data-reset-topic>ڕێستکردنەوە</button></div></div>
+    <div class="topic-result"><h3>پێشبینی وێبگەڕ</h3><iframe title="دەستکاری دەکرێت، تەنها بۆ خوێندنەوە و لەکارخراوە · پێشبینی وێبگەڕ" src="/w3school/assets/demos/html/form-controls/attributes.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="submission">
+  <h2>کردار و شێواز و فۆرم سەرپێچی دەکات</h2>
+  <p>کردار شوێنی مەبەست هەڵدەبژێرێت. دوگمەی پێشکەشکردن دەتوانێت شێوازی فۆڕم و شوێنی مەبەست تەنها بۆ یەک پێشکەشکردن جێبەجێ بکات.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>سەرچاوەی HTML</h3><pre dir="ltr"><code>&lt;form action=&quot;/search&quot; method=&quot;get&quot;&gt;
+ &lt;input name=&quot;q&quot; value=&quot;moon&quot;&gt;
+ &lt;button&gt;GET&lt;/button&gt;
+ &lt;button formaction=&quot;/save&quot; formmethod=&quot;post&quot;&gt;POST&lt;/button&gt;
+&lt;/form&gt;</code></pre></div>
+    <div class="topic-result"><h3>دیاگرام</h3><iframe title="کردار و شێواز و فۆرم سەرپێچی دەکات · دیاگرام" src="/w3school/assets/demos/html/form-controls/submission.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="button">
+  <h2>جۆرەکانی دوگمە</h2>
+  <p>لە مەیدانەکەدا بنووسە، پاشان ڕێست بکە. دوگمەی دوگمەی جۆر هیچ کردارێکی پێشکەشکردنی ناوەکی نییە.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>سەرچاوەی HTML</h3><pre dir="ltr"><code>&lt;form&gt;&lt;input aria-label=&quot;Name&quot; value=&quot;Io&quot;&gt;
+&lt;button type=&quot;reset&quot;&gt;Reset&lt;/button&gt;
+&lt;button type=&quot;button&quot;&gt;Button&lt;/button&gt;&lt;/form&gt;</code></pre><div class="topic-editor" hidden data-edit="دەستکاری HTML بکە" data-run="ئەنجام پیشان بدە" data-retry="دووبارە هەوڵبدەرەوە"><textarea aria-label="دەستکاری HTML بکە" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>دەستکاری HTML بکە</button><button type="button" data-reset-topic>ڕێستکردنەوە</button></div></div>
+    <div class="topic-result"><h3>پێشبینی وێبگەڕ</h3><iframe title="جۆرەکانی دوگمە · پێشبینی وێبگەڕ" src="/w3school/assets/demos/html/form-controls/button.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<nav class="paging"><a href="/w3school/ckb/html/page-layout/"><small>وانەی پێشوو</small>نەخشە و دیزاینی وەڵامدەرەوە</a><a href="/w3school/ckb/html/input-reference/"><small>وانەی داهاتوو</small>جۆرەکانی ئینپوت و وردەکارییەکانی پێشکەشکردن</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

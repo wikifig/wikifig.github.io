@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="tg" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>API-ҳои браузер дар тасвирҳо · HTML дар тасвирҳо · WikiFig</title>
+<meta name="description" content="Тугмаро пахш кунед. Дастгир як гиреҳи баромадро иваз мекунад; қисми боқимондаи саҳифа дар ҷои худ мемонад.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/tg/html/browser-apis/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/atlas.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/tg/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/tg/html/">HTML</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/tg/html/browser-apis/">API-ҳои браузер дар тасвирҳо</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="Нақшаи курс"><i class="sidebar-icon" aria-hidden="true"></i><span>Нақшаи курс</span></summary><nav aria-label="Нақшаи курс"><a class="lesson-link" href="/w3school/tg/html/"><span>Шарҳи курс</span></a><section><h3>Сохтор ва матн</h3><a class="lesson-link" href="/w3school/tg/html/first-page/"><span class="ordinal">01</span><span>Саҳифа аз куҷо оғоз мешавад?</span></a><a class="lesson-link" href="/w3school/tg/html/dom-tree/"><span class="ordinal">02</span><span>Чӣ тавр барчаспҳо ба дарахт табдил меёбанд?</span></a><a class="lesson-link" href="/w3school/tg/html/text/"><span class="ordinal">03</span><span>Ба калимаҳо иерархия диҳед</span></a><a class="lesson-link" href="/w3school/tg/html/lists/"><span class="ordinal">04</span><span>Тартиб кай муҳим аст?</span></a></section><section><h3>Пайвандҳо ва маълумот</h3><a class="lesson-link" href="/w3school/tg/html/links/"><span class="ordinal">05</span><span>Чӣ тавр пайванд ҳадафи худро пайдо мекунад?</span></a><a class="lesson-link" href="/w3school/tg/html/images/"><span class="ordinal">06</span><span>Агар тасвир мавҷуд набошад, чӣ мешавад?</span></a><a class="lesson-link" href="/w3school/tg/html/tables/"><span class="ordinal">07</span><span>Ҷадвалро ба сатр ва сутун хонед</span></a><a class="lesson-link" href="/w3school/tg/html/styles/"><span class="ordinal">08</span><span>Кадом унсурҳо як услубро мубодила мекунанд?</span></a></section><section><h3>Тарҳ ва ҳамкорӣ</h3><a class="lesson-link" href="/w3school/tg/html/landmarks/"><span class="ordinal">09</span><span>Ба саҳифа харита диҳед</span></a><a class="lesson-link" href="/w3school/tg/html/forms/"><span class="ordinal">10</span><span>Нишонро ба майдон пайваст кунед</span></a><a class="lesson-link" href="/w3school/tg/html/details/"><span class="ordinal">11</span><span>Мушоҳидаи пинҳоншударо ошкор кунед</span></a><a class="lesson-link" href="/w3school/tg/html/field-guide/"><span class="ordinal">12</span><span>Роҳнамои майдони худро созед</span></a></section><section><h3>Бобҳои тасвиршуда</h3><a class="lesson-link" href="/w3school/tg/html/markup/"><span class="ordinal">13</span><span>Файлҳо, элементҳо ва атрибутҳо</span></a><a class="lesson-link" href="/w3school/tg/html/reading/"><span class="ordinal">14</span><span>Матн, иқтибосҳо ва аломатҳо</span></a><a class="lesson-link" href="/w3school/tg/html/type-and-color/"><span class="ordinal">15</span><span>Навъи хониш ва рангҳои омехта</span></a><a class="lesson-link" href="/w3school/tg/html/paint/"><span class="ordinal">16</span><span>Ранг ва CSS</span></a><a class="lesson-link" href="/w3school/tg/html/paths/"><span class="ordinal">17</span><span>Пайвандҳо, роҳҳо ва саҳифаҳои дарунсохт</span></a><a class="lesson-link" href="/w3school/tg/html/image-tools/"><span class="ordinal">18</span><span>Тасвирҳо ва манбаъҳои ҷавобгӯ</span></a><a class="lesson-link" href="/w3school/tg/html/table-lab/"><span class="ordinal">19</span><span>Анатомияи ҷадвал</span></a><a class="lesson-link" href="/w3school/tg/html/page-layout/"><span class="ordinal">20</span><span>Тарҳрезӣ ва тарҳрезии ҷавобгӯ</span></a><a class="lesson-link" href="/w3school/tg/html/form-controls/"><span class="ordinal">21</span><span>Интихоби идоракунии форма</span></a><a class="lesson-link" href="/w3school/tg/html/input-reference/"><span class="ordinal">22</span><span>Намудҳои воридот ва тафсилоти пешниҳод</span></a><a class="lesson-link" href="/w3school/tg/html/dialogs/"><span class="ordinal">23</span><span>Тугмаҳо, муколамаҳо ва фокус</span></a><a class="lesson-link" href="/w3school/tg/html/vector-media/"><span class="ordinal">24</span><span>Графика, видео ва садо</span></a><a class="lesson-link" href="/w3school/tg/html/inclusive/"><span class="ordinal">25</span><span>Дастрасӣ тавассути ҳамкорӣ</span></a><a class="lesson-link" href="/w3school/tg/html/browser-apis/" aria-current="page"><span class="ordinal">26</span><span>API-ҳои браузер дар тасвирҳо</span></a><div class="topic-links" role="group" aria-label="Мавзӯъҳо дар ин боб"><a class="" href="#javascript">Нишондиҳӣ, ҳодиса, навсозӣ</a><a class="" href="#geolocation">Ҷойгиршавӣ ва иҷозат</a><a class="" href="#drag">Кашола карда партофтан</a><a class="" href="#popover">Кушодан ва барканор кардани popover</a><a class="" href="#storage">Захираи маҳаллӣ ва сессия</a><a class="" href="#worker">Гузаронидани кор аз риштаи асосӣ</a><a class="" href="#events">Ҳодисаҳои аз сервер фиристодашуда</a></div><a class="lesson-link" href="/w3school/tg/html/publishing/"><span class="ordinal">27</span><span>Фаъолият ва кашфиёт</span></a></section><section><h3>Лоиҳаҳо ва истинодҳо</h3><a class="lesson-link" href="/w3school/tg/html/mini-projects/"><span class="ordinal">28</span><span>Ҳашт лоиҳаи визуалӣ</span></a><a class="lesson-link" href="/w3school/tg/html/field-reference/"><span class="ordinal">29</span><span>Истиноди визуалии HTML</span></a><a class="lesson-link" href="/w3school/tg/html/reference-map/"><span class="ordinal">30</span><span>Аз савол ба истинод</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>API-ҳои браузер дар тасвирҳо</h1></header><section class="topic-card" id="javascript">
+  <h2>Нишондиҳӣ, ҳодиса, навсозӣ</h2>
+  <p>Тугмаро пахш кунед. Дастгир як гиреҳи баромадро иваз мекунад; қисми боқимондаи саҳифа дар ҷои худ мемонад.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Манбаи HTML</h3><pre dir="ltr"><code>&lt;button id=&quot;add&quot;&gt;+1&lt;/button&gt; &lt;output id=&quot;n&quot;&gt;0&lt;/output&gt;
+&lt;script&gt;add.onclick = () =&gt; { n.value = Number(n.value) + 1 };&lt;/script&gt;</code></pre><div class="topic-editor" hidden data-edit="Таҳрири HTML" data-run="Натича нишон додан" data-retry="Боз кӯшиш кунед"><textarea aria-label="Таҳрири HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Таҳрири HTML</button><button type="button" data-reset-topic>Бозсозӣ</button></div></div>
+    <div class="topic-result"><h3>Пешнамоиши браузер</h3><iframe title="Нишондиҳӣ, ҳодиса, навсозӣ · Пешнамоиши браузер" src="/w3school/assets/demos/html/browser-apis/javascript.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="geolocation">
+  <h2>Ҷойгиршавӣ ва иҷозат</h2>
+  <p>Браузер пеш аз баргардонидани координатҳо иҷозат мепурсад. Ин координатҳои намунавӣ аксуламали муваффақро нишон медиҳанд.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>JavaScript</h3><pre dir="ltr"><code>navigator.geolocation.getCurrentPosition(
+  p =&gt; draw(p.coords.latitude, p.coords.longitude),
+  e =&gt; showError(e.code)
+);</code></pre></div>
+    <div class="topic-result"><h3>Диаграмма</h3><iframe title="Ҷойгиршавӣ ва иҷозат · Диаграмма" src="/w3school/assets/demos/html/browser-apis/geolocation.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="drag">
+  <h2>Кашола карда партофтан</h2>
+  <p>Ситораро ба ҳадаф кашед ё бо клик онро интихоб кунед. Ҳадафи тарккунӣ dragover-ро бекор мекунад, то он тарки онро қабул кунад.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Манбаи HTML</h3><pre dir="ltr"><code>&lt;button draggable=&quot;true&quot; id=&quot;star&quot;&gt;★&lt;/button&gt;
+&lt;button id=&quot;zone&quot;&gt;▢&lt;/button&gt;
+&lt;script&gt;
+star.ondragstart = e =&gt; e.dataTransfer.setData(&quot;text/plain&quot;,&quot;★&quot;);
+zone.ondragover = e =&gt; e.preventDefault();
+zone.ondrop = e =&gt; { e.preventDefault(); zone.textContent=e.dataTransfer.getData(&quot;text/plain&quot;); };
+star.onclick = () =&gt; zone.focus(); zone.onclick = () =&gt; zone.textContent=&quot;★&quot;;
+&lt;/script&gt;</code></pre><div class="topic-editor" hidden data-edit="Таҳрири HTML" data-run="Натича нишон додан" data-retry="Боз кӯшиш кунед"><textarea aria-label="Таҳрири HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Таҳрири HTML</button><button type="button" data-reset-topic>Бозсозӣ</button></div></div>
+    <div class="topic-result"><h3>Пешнамоиши браузер</h3><iframe title="Кашола карда партофтан · Пешнамоиши браузер" src="/w3school/assets/demos/html/browser-apis/drag.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="popover">
+  <h2>Кушодан ва барканор кардани popover</h2>
+  <p>Қайдро кушоед, пас Escape-ро пахш кунед ё берунро клик кунед. Поповро бе коркарди рӯйдодҳои фармоишӣ рад кардан мумкин аст.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Манбаи HTML</h3><pre dir="ltr"><code>&lt;button popovertarget=&quot;note&quot;&gt;☾ ?&lt;/button&gt;
+&lt;div popover id=&quot;note&quot;&gt;☾　21:00 UTC&lt;/div&gt;</code></pre><div class="topic-editor" hidden data-edit="Таҳрири HTML" data-run="Натича нишон додан" data-retry="Боз кӯшиш кунед"><textarea aria-label="Таҳрири HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Таҳрири HTML</button><button type="button" data-reset-topic>Бозсозӣ</button></div></div>
+    <div class="topic-result"><h3>Пешнамоиши браузер</h3><iframe title="Кушодан ва барканор кардани popover · Пешнамоиши браузер" src="/w3school/assets/demos/html/browser-apis/popover.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="storage">
+  <h2>Захираи маҳаллӣ ва сессия</h2>
+  <p>Ҳарду сатрҳоро аз рӯи калид нигоҳ медоранд. Нигоҳдории маҳаллӣ метавонад аз ҷадвал зиёдтар бошад; нигаҳдории сессия ба он сессияи ҷадвал тааллуқ дорад. Қуттиҳо калиди захирашуда ва арзиши баргардонидашудаи онро нишон медиҳанд.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>JavaScript</h3><pre dir="ltr"><code>localStorage.setItem(&quot;sky&quot;,&quot;Moon&quot;);
+localStorage.getItem(&quot;sky&quot;); // &quot;Moon&quot;
+sessionStorage.setItem(&quot;step&quot;,&quot;2&quot;);</code></pre></div>
+    <div class="topic-result"><h3>Диаграмма</h3><iframe title="Захираи маҳаллӣ ва сессия · Диаграмма" src="/w3school/assets/demos/html/browser-apis/storage.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="worker">
+  <h2>Гузаронидани кор аз риштаи асосӣ</h2>
+  <p>Рақамро ба коргар фиристед ва натиҷаро ҳамчун паём қабул кунед. Коргар наметавонад ҳуҷҷатро мустақиман навсозӣ кунад.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>JavaScript</h3><pre dir="ltr"><code>// main.js
+const w = new Worker(&quot;double.js&quot;);
+w.onmessage = e =&gt; display(e.data);
+w.postMessage(21);
+// double.js
+onmessage = e =&gt; postMessage(e.data * 2);</code></pre></div>
+    <div class="topic-result"><h3>Диаграмма</h3><iframe title="Гузаронидани кор аз риштаи асосӣ · Диаграмма" src="/w3school/assets/demos/html/browser-apis/worker.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="events">
+  <h2>Ҳодисаҳои аз сервер фиристодашуда</h2>
+  <p>Як пайвасти доимӣ рӯйдодҳои зиёдеро аз сервер ба браузер интиқол медиҳад. Барои гузаштан аз тасвири маҳаллии ҷараён, тирчаро клик кунед.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>JavaScript</h3><pre dir="ltr"><code>const stream = new EventSource(&quot;/sky-stream&quot;);
+stream.onmessage = e =&gt; display(e.data);
+// server: text/event-stream
+// data: 21:01 followed by a blank line</code></pre></div>
+    <div class="topic-result"><h3>Диаграмма</h3><iframe title="Ҳодисаҳои аз сервер фиристодашуда · Диаграмма" src="/w3school/assets/demos/html/browser-apis/events.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<nav class="paging"><a href="/w3school/tg/html/inclusive/"><small>Дарси гузашта</small>Дастрасӣ тавассути ҳамкорӣ</a><a href="/w3school/tg/html/publishing/"><small>Дарси оянда</small>Фаъолият ва кашфиёт</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

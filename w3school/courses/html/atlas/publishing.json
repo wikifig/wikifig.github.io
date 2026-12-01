@@ -1,0 +1,33 @@
+{
+  "id": "publishing",
+  "topics": [
+    {
+      "id": "loading",
+      "code": "<img src=\"moon.webp\" alt=\"Moon\"\n width=\"320\" height=\"160\" loading=\"lazy\">",
+      "demo": "<div class=\"flow\"><b>320 × 160</b><i>→</i><b>↓ scroll</b><i>→</i><b>moon.webp</b></div>"
+    },
+    {
+      "id": "search",
+      "code": "<title>Moonrise map · Atlas</title>\n<meta name=\"description\" content=\"Find the Moon at 21:00 UTC.\">",
+      "demo": "<div class=\"search-card\"><small>atlas.example / moon</small><h3>Moonrise map · Atlas</h3><p>Find the Moon at 21:00 UTC.</p></div>"
+    },
+    {
+      "id": "language",
+      "code": "<p lang=\"zh-Hant\">月亮</p>\n<p lang=\"en-GB\">Moon</p>\n<p lang=\"ar\" dir=\"rtl\">القمر</p>",
+      "reference": "https://www.w3schools.com/tags/ref_language_codes.asp"
+    },
+    {
+      "id": "http",
+      "code": "GET /moon.html HTTP/1.1\nHost: atlas.example",
+      "demo": "<div class=\"fork\"><b>GET /moon</b><div><b>200 · OK</b><b>301 · Moved Permanently</b><b>404 · Not Found</b></div></div>",
+      "reference": "https://www.w3schools.com/tags/ref_httpmessages.asp",
+      "syntax": "HTTP"
+    },
+    {
+      "id": "units",
+      "code": "<div style=\"font-size:16px\"><b style=\"font-size:1.5em\">Aa</b></div>",
+      "demo": "<input id=\"size\" aria-label=\"px\" type=\"range\" min=\"10\" max=\"28\" value=\"16\"><output id=\"px\">16 × 1.5 = 24 px</output><div id=\"sample\" style=\"font-size:16px\"><b style=\"font-size:1.5em\">Aa</b></div><script>size.oninput=()=>{sample.style.fontSize=size.value+\"px\";px.value=size.value+\" × 1.5 = \"+size.value*1.5+\" px\"}</script>",
+      "reference": "https://www.w3schools.com/tags/ref_pxtoemconversion.asp"
+    }
+  ]
+}

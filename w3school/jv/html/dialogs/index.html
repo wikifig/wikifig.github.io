@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="jv" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>Tombol, dialog lan fokus · HTML ing gambar · WikiFig</title>
+<meta name="description" content="Bukak dialog. Nalika iku modal, fokus tetep nang; tombol cedhak utawa Uwal bali menyang kaca.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/jv/html/dialogs/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/atlas.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/jv/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/jv/html/">HTML</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/jv/html/dialogs/">Tombol, dialog lan fokus</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="outline kursus"><i class="sidebar-icon" aria-hidden="true"></i><span>outline kursus</span></summary><nav aria-label="outline kursus"><a class="lesson-link" href="/w3school/jv/html/"><span>Ringkesan kursus</span></a><section><h3>Struktur lan teks</h3><a class="lesson-link" href="/w3school/jv/html/first-page/"><span class="ordinal">01</span><span>Ngendi kaca diwiwiti?</span></a><a class="lesson-link" href="/w3school/jv/html/dom-tree/"><span class="ordinal">02</span><span>Kepiye tag dadi wit?</span></a><a class="lesson-link" href="/w3school/jv/html/text/"><span class="ordinal">03</span><span>Menehi hirarki tembung</span></a><a class="lesson-link" href="/w3school/jv/html/lists/"><span class="ordinal">04</span><span>Nalika pesenan penting?</span></a></section><section><h3>Link lan data</h3><a class="lesson-link" href="/w3school/jv/html/links/"><span class="ordinal">05</span><span>Kepiye link nemokake target?</span></a><a class="lesson-link" href="/w3school/jv/html/images/"><span class="ordinal">06</span><span>Apa sing kedadeyan yen gambar ilang?</span></a><a class="lesson-link" href="/w3school/jv/html/tables/"><span class="ordinal">07</span><span>Maca tabel kanthi baris lan kolom</span></a><a class="lesson-link" href="/w3school/jv/html/styles/"><span class="ordinal">08</span><span>Unsur sing nuduhake gaya?</span></a></section><section><h3>Tata letak lan interaksi</h3><a class="lesson-link" href="/w3school/jv/html/landmarks/"><span class="ordinal">09</span><span>Menehi kaca peta</span></a><a class="lesson-link" href="/w3school/jv/html/forms/"><span class="ordinal">10</span><span>Sambungake label menyang lapangan</span></a><a class="lesson-link" href="/w3school/jv/html/details/"><span class="ordinal">11</span><span>Mbukak pengamatan sing didhelikake</span></a><a class="lesson-link" href="/w3school/jv/html/field-guide/"><span class="ordinal">12</span><span>Gawe pandhuan lapangan dhewe</span></a></section><section><h3>Bab sing digambarake</h3><a class="lesson-link" href="/w3school/jv/html/markup/"><span class="ordinal">13</span><span>File, unsur lan atribut</span></a><a class="lesson-link" href="/w3school/jv/html/reading/"><span class="ordinal">14</span><span>Teks, kutipan lan karakter</span></a><a class="lesson-link" href="/w3school/jv/html/type-and-color/"><span class="ordinal">15</span><span>Jinis maca lan warna campuran</span></a><a class="lesson-link" href="/w3school/jv/html/paint/"><span class="ordinal">16</span><span>Warna lan CSS</span></a><a class="lesson-link" href="/w3school/jv/html/paths/"><span class="ordinal">17</span><span>Link, path lan kaca sing dipasang</span></a><a class="lesson-link" href="/w3school/jv/html/image-tools/"><span class="ordinal">18</span><span>Gambar lan sumber responsif</span></a><a class="lesson-link" href="/w3school/jv/html/table-lab/"><span class="ordinal">19</span><span>Anatomi meja</span></a><a class="lesson-link" href="/w3school/jv/html/page-layout/"><span class="ordinal">20</span><span>Tata letak lan desain responsif</span></a><a class="lesson-link" href="/w3school/jv/html/form-controls/"><span class="ordinal">21</span><span>Milih kontrol formulir</span></a><a class="lesson-link" href="/w3school/jv/html/input-reference/"><span class="ordinal">22</span><span>Jinis input lan rincian kiriman</span></a><a class="lesson-link" href="/w3school/jv/html/dialogs/" aria-current="page"><span class="ordinal">23</span><span>Tombol, dialog lan fokus</span></a><div class="topic-links" role="group" aria-label="Topik ing bab iki"><a class="" href="#dialog">Dialog modal</a><a class="" href="#progress">Kemajuan lan pangukuran</a><a class="" href="#output">Saka input kanggo output</a></div><a class="lesson-link" href="/w3school/jv/html/vector-media/"><span class="ordinal">24</span><span>Graphics, video lan swara</span></a><a class="lesson-link" href="/w3school/jv/html/inclusive/"><span class="ordinal">25</span><span>Aksesibilitas kanthi interaksi</span></a><a class="lesson-link" href="/w3school/jv/html/browser-apis/"><span class="ordinal">26</span><span>Browser API ing gambar</span></a><a class="lesson-link" href="/w3school/jv/html/publishing/"><span class="ordinal">27</span><span>Kinerja lan panemuan</span></a></section><section><h3>Proyek lan referensi</h3><a class="lesson-link" href="/w3school/jv/html/mini-projects/"><span class="ordinal">28</span><span>Wolung proyek visual</span></a><a class="lesson-link" href="/w3school/jv/html/field-reference/"><span class="ordinal">29</span><span>Referensi HTML visual</span></a><a class="lesson-link" href="/w3school/jv/html/reference-map/"><span class="ordinal">30</span><span>Saka pitakonan kanggo referensi</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>Tombol, dialog lan fokus</h1></header><section class="topic-card" id="dialog">
+  <h2>Dialog modal</h2>
+  <p>Bukak dialog. Nalika iku modal, fokus tetep nang; tombol cedhak utawa Uwal bali menyang kaca.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>sumber HTML</h3><pre dir="ltr"><code>&lt;button id=&quot;show&quot;&gt;☾ …&lt;/button&gt;
+&lt;dialog id=&quot;info&quot;&gt;&lt;p&gt;Moon · 21:00&lt;/p&gt;&lt;form method=&quot;dialog&quot;&gt;&lt;button&gt;×&lt;/button&gt;&lt;/form&gt;&lt;/dialog&gt;
+&lt;script&gt;show.onclick = () =&gt; info.showModal();&lt;/script&gt;</code></pre><div class="topic-editor" hidden data-edit="Sunting HTML" data-run="Tampilake asil" data-retry="Coba maneh"><textarea aria-label="Sunting HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Sunting HTML</button><button type="button" data-reset-topic>Reset</button></div></div>
+    <div class="topic-result"><h3>Pratinjau browser</h3><iframe title="Dialog modal · Pratinjau browser" src="/w3school/assets/demos/html/dialogs/dialog.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="progress">
+  <h2>Kemajuan lan pangukuran</h2>
+  <p>Rampung trek kemajuan. Meter ngukur nilai ing jarak sing dikenal, kayata visibilitas.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>sumber HTML</h3><pre dir="ltr"><code>&lt;label&gt;3/5 &lt;progress max=&quot;5&quot; value=&quot;3&quot;&gt;&lt;/progress&gt;&lt;/label&gt;&lt;br&gt;
+&lt;label&gt;7/10 &lt;meter min=&quot;0&quot; max=&quot;10&quot; value=&quot;7&quot;&gt;&lt;/meter&gt;&lt;/label&gt;</code></pre><div class="topic-editor" hidden data-edit="Sunting HTML" data-run="Tampilake asil" data-retry="Coba maneh"><textarea aria-label="Sunting HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Sunting HTML</button><button type="button" data-reset-topic>Reset</button></div></div>
+    <div class="topic-result"><h3>Pratinjau browser</h3><iframe title="Kemajuan lan pangukuran · Pratinjau browser" src="/w3school/assets/demos/html/dialogs/progress.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="output">
+  <h2>Saka input kanggo output</h2>
+  <p>Pindhah panggeser. Saben acara input nyalin nilai anyar menyang output.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>sumber HTML</h3><pre dir="ltr"><code>&lt;input id=&quot;angle&quot; aria-label=&quot;Angle&quot; type=&quot;range&quot; min=&quot;0&quot; max=&quot;90&quot; value=&quot;30&quot;&gt;
+&lt;output id=&quot;deg&quot; for=&quot;angle&quot;&gt;30°&lt;/output&gt;
+&lt;script&gt;angle.oninput = () =&gt; deg.value = angle.value + &quot;°&quot;;&lt;/script&gt;</code></pre><div class="topic-editor" hidden data-edit="Sunting HTML" data-run="Tampilake asil" data-retry="Coba maneh"><textarea aria-label="Sunting HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Sunting HTML</button><button type="button" data-reset-topic>Reset</button></div></div>
+    <div class="topic-result"><h3>Pratinjau browser</h3><iframe title="Saka input kanggo output · Pratinjau browser" src="/w3school/assets/demos/html/dialogs/output.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<nav class="paging"><a href="/w3school/jv/html/input-reference/"><small>wulangan sadurunge</small>Jinis input lan rincian kiriman</a><a href="/w3school/jv/html/vector-media/"><small>wulangan sabanjuré</small>Graphics, video lan swara</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

@@ -1,0 +1,17 @@
+{
+  "id": "dialogs",
+  "topics": [
+    {
+      "id": "dialog",
+      "code": "<button id=\"show\">☾ …</button>\n<dialog id=\"info\"><p>Moon · 21:00</p><form method=\"dialog\"><button>×</button></form></dialog>\n<script>show.onclick = () => info.showModal();</script>"
+    },
+    {
+      "id": "progress",
+      "code": "<label>3/5 <progress max=\"5\" value=\"3\"></progress></label><br>\n<label>7/10 <meter min=\"0\" max=\"10\" value=\"7\"></meter></label>"
+    },
+    {
+      "id": "output",
+      "code": "<input id=\"angle\" aria-label=\"Angle\" type=\"range\" min=\"0\" max=\"90\" value=\"30\">\n<output id=\"deg\" for=\"angle\">30°</output>\n<script>angle.oninput = () => deg.value = angle.value + \"°\";</script>"
+    }
+  ]
+}

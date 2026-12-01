@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="id" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>API Browser dalam gambar · HTML dalam gambar · WikiFig</title>
+<meta name="description" content="Klik tombolnya. Penangan mengubah satu simpul keluaran; sisa halaman tetap di tempatnya.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/id/html/browser-apis/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/atlas.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/id/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/id/html/">HTML</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/id/html/browser-apis/">API Browser dalam gambar</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="Garis besar kursus"><i class="sidebar-icon" aria-hidden="true"></i><span>Garis besar kursus</span></summary><nav aria-label="Garis besar kursus"><a class="lesson-link" href="/w3school/id/html/"><span>Ikhtisar kursus</span></a><section><h3>Struktur dan teks</h3><a class="lesson-link" href="/w3school/id/html/first-page/"><span class="ordinal">01</span><span>Di mana sebuah halaman dimulai?</span></a><a class="lesson-link" href="/w3school/id/html/dom-tree/"><span class="ordinal">02</span><span>Bagaimana tag menjadi pohon?</span></a><a class="lesson-link" href="/w3school/id/html/text/"><span class="ordinal">03</span><span>Berikan kata-kata hierarki</span></a><a class="lesson-link" href="/w3school/id/html/lists/"><span class="ordinal">04</span><span>Kapan ketertiban penting?</span></a></section><section><h3>Tautan dan data</h3><a class="lesson-link" href="/w3school/id/html/links/"><span class="ordinal">05</span><span>Bagaimana cara sebuah tautan menemukan targetnya?</span></a><a class="lesson-link" href="/w3school/id/html/images/"><span class="ordinal">06</span><span>Apa yang terjadi jika ada gambar yang hilang?</span></a><a class="lesson-link" href="/w3school/id/html/tables/"><span class="ordinal">07</span><span>Membaca tabel per baris dan kolom</span></a><a class="lesson-link" href="/w3school/id/html/styles/"><span class="ordinal">08</span><span>Elemen mana yang memiliki gaya yang sama?</span></a></section><section><h3>Tata letak dan interaksi</h3><a class="lesson-link" href="/w3school/id/html/landmarks/"><span class="ordinal">09</span><span>Berikan halaman itu peta</span></a><a class="lesson-link" href="/w3school/id/html/forms/"><span class="ordinal">10</span><span>Hubungkan label ke bidang</span></a><a class="lesson-link" href="/w3school/id/html/details/"><span class="ordinal">11</span><span>Mengungkapkan pengamatan tersembunyi</span></a><a class="lesson-link" href="/w3school/id/html/field-guide/"><span class="ordinal">12</span><span>Buat panduan lapangan Anda sendiri</span></a></section><section><h3>Bab bergambar</h3><a class="lesson-link" href="/w3school/id/html/markup/"><span class="ordinal">13</span><span>File, elemen, dan atribut</span></a><a class="lesson-link" href="/w3school/id/html/reading/"><span class="ordinal">14</span><span>Teks, kutipan dan karakter</span></a><a class="lesson-link" href="/w3school/id/html/type-and-color/"><span class="ordinal">15</span><span>Jenis membaca dan mencampur warna</span></a><a class="lesson-link" href="/w3school/id/html/paint/"><span class="ordinal">16</span><span>Warna dan CSS</span></a><a class="lesson-link" href="/w3school/id/html/paths/"><span class="ordinal">17</span><span>Tautan, jalur, dan halaman yang disematkan</span></a><a class="lesson-link" href="/w3school/id/html/image-tools/"><span class="ordinal">18</span><span>Gambar dan sumber responsif</span></a><a class="lesson-link" href="/w3school/id/html/table-lab/"><span class="ordinal">19</span><span>Anatomi sebuah tabel</span></a><a class="lesson-link" href="/w3school/id/html/page-layout/"><span class="ordinal">20</span><span>Tata letak dan desain responsif</span></a><a class="lesson-link" href="/w3school/id/html/form-controls/"><span class="ordinal">21</span><span>Memilih kontrol formulir</span></a><a class="lesson-link" href="/w3school/id/html/input-reference/"><span class="ordinal">22</span><span>Jenis masukan dan detail pengiriman</span></a><a class="lesson-link" href="/w3school/id/html/dialogs/"><span class="ordinal">23</span><span>Tombol, dialog, dan fokus</span></a><a class="lesson-link" href="/w3school/id/html/vector-media/"><span class="ordinal">24</span><span>Grafik, video dan suara</span></a><a class="lesson-link" href="/w3school/id/html/inclusive/"><span class="ordinal">25</span><span>Aksesibilitas melalui interaksi</span></a><a class="lesson-link" href="/w3school/id/html/browser-apis/" aria-current="page"><span class="ordinal">26</span><span>API Browser dalam gambar</span></a><div class="topic-links" role="group" aria-label="Topik dalam bab ini"><a class="" href="#javascript">Markup, acara, pembaruan</a><a class="" href="#geolocation">Geolokasi dan izin</a><a class="" href="#drag">Seret dan lepas</a><a class="" href="#popover">Membuka dan menutup popover</a><a class="" href="#storage">Penyimpanan lokal dan sesi</a><a class="" href="#worker">Memindahkan pekerjaan dari thread utama</a><a class="" href="#events">Acara yang dikirim server</a></div><a class="lesson-link" href="/w3school/id/html/publishing/"><span class="ordinal">27</span><span>Kinerja dan penemuan</span></a></section><section><h3>Proyek dan referensi</h3><a class="lesson-link" href="/w3school/id/html/mini-projects/"><span class="ordinal">28</span><span>Delapan proyek visual</span></a><a class="lesson-link" href="/w3school/id/html/field-reference/"><span class="ordinal">29</span><span>Referensi visual HTML</span></a><a class="lesson-link" href="/w3school/id/html/reference-map/"><span class="ordinal">30</span><span>Dari pertanyaan hingga referensi</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>API Browser dalam gambar</h1></header><section class="topic-card" id="javascript">
+  <h2>Markup, acara, pembaruan</h2>
+  <p>Klik tombolnya. Penangan mengubah satu simpul keluaran; sisa halaman tetap di tempatnya.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Sumber HTML</h3><pre dir="ltr"><code>&lt;button id=&quot;add&quot;&gt;+1&lt;/button&gt; &lt;output id=&quot;n&quot;&gt;0&lt;/output&gt;
+&lt;script&gt;add.onclick = () =&gt; { n.value = Number(n.value) + 1 };&lt;/script&gt;</code></pre><div class="topic-editor" hidden data-edit="Mengedit HTML" data-run="Tunjukkan hasilnya" data-retry="Coba lagi"><textarea aria-label="Mengedit HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Mengedit HTML</button><button type="button" data-reset-topic>Setel ulang</button></div></div>
+    <div class="topic-result"><h3>Pratinjau peramban</h3><iframe title="Markup, acara, pembaruan · Pratinjau peramban" src="/w3school/assets/demos/html/browser-apis/javascript.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="geolocation">
+  <h2>Geolokasi dan izin</h2>
+  <p>Browser meminta izin sebelum mengembalikan koordinat. Koordinat sampel ini menggambarkan respons sukses.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>JavaScript</h3><pre dir="ltr"><code>navigator.geolocation.getCurrentPosition(
+  p =&gt; draw(p.coords.latitude, p.coords.longitude),
+  e =&gt; showError(e.code)
+);</code></pre></div>
+    <div class="topic-result"><h3>Diagram</h3><iframe title="Geolokasi dan izin · Diagram" src="/w3school/assets/demos/html/browser-apis/geolocation.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="drag">
+  <h2>Seret dan lepas</h2>
+  <p>Seret bintang ke target atau pilih dengan mengklik. Target penurunan membatalkan dragover sehingga dapat menerima penurunan.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Sumber HTML</h3><pre dir="ltr"><code>&lt;button draggable=&quot;true&quot; id=&quot;star&quot;&gt;★&lt;/button&gt;
+&lt;button id=&quot;zone&quot;&gt;▢&lt;/button&gt;
+&lt;script&gt;
+star.ondragstart = e =&gt; e.dataTransfer.setData(&quot;text/plain&quot;,&quot;★&quot;);
+zone.ondragover = e =&gt; e.preventDefault();
+zone.ondrop = e =&gt; { e.preventDefault(); zone.textContent=e.dataTransfer.getData(&quot;text/plain&quot;); };
+star.onclick = () =&gt; zone.focus(); zone.onclick = () =&gt; zone.textContent=&quot;★&quot;;
+&lt;/script&gt;</code></pre><div class="topic-editor" hidden data-edit="Mengedit HTML" data-run="Tunjukkan hasilnya" data-retry="Coba lagi"><textarea aria-label="Mengedit HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Mengedit HTML</button><button type="button" data-reset-topic>Setel ulang</button></div></div>
+    <div class="topic-result"><h3>Pratinjau peramban</h3><iframe title="Seret dan lepas · Pratinjau peramban" src="/w3school/assets/demos/html/browser-apis/drag.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="popover">
+  <h2>Membuka dan menutup popover</h2>
+  <p>Buka catatan, lalu tekan Escape atau klik di luar. Popover dapat ditutup tanpa event handler khusus.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Sumber HTML</h3><pre dir="ltr"><code>&lt;button popovertarget=&quot;note&quot;&gt;☾ ?&lt;/button&gt;
+&lt;div popover id=&quot;note&quot;&gt;☾　21:00 UTC&lt;/div&gt;</code></pre><div class="topic-editor" hidden data-edit="Mengedit HTML" data-run="Tunjukkan hasilnya" data-retry="Coba lagi"><textarea aria-label="Mengedit HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Mengedit HTML</button><button type="button" data-reset-topic>Setel ulang</button></div></div>
+    <div class="topic-result"><h3>Pratinjau peramban</h3><iframe title="Membuka dan menutup popover · Pratinjau peramban" src="/w3school/assets/demos/html/browser-apis/popover.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="storage">
+  <h2>Penyimpanan lokal dan sesi</h2>
+  <p>Keduanya menyimpan string berdasarkan kunci. Penyimpanan lokal dapat bertahan lebih lama dari tab; penyimpanan sesi milik sesi tab itu. Kotak tersebut memperlihatkan kunci yang disimpan dan nilai yang dikembalikan.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>JavaScript</h3><pre dir="ltr"><code>localStorage.setItem(&quot;sky&quot;,&quot;Moon&quot;);
+localStorage.getItem(&quot;sky&quot;); // &quot;Moon&quot;
+sessionStorage.setItem(&quot;step&quot;,&quot;2&quot;);</code></pre></div>
+    <div class="topic-result"><h3>Diagram</h3><iframe title="Penyimpanan lokal dan sesi · Diagram" src="/w3school/assets/demos/html/browser-apis/storage.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="worker">
+  <h2>Memindahkan pekerjaan dari thread utama</h2>
+  <p>Kirim nomor ke pekerja dan terima hasilnya sebagai pesan. Pekerja tidak dapat memperbarui dokumen secara langsung.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>JavaScript</h3><pre dir="ltr"><code>// main.js
+const w = new Worker(&quot;double.js&quot;);
+w.onmessage = e =&gt; display(e.data);
+w.postMessage(21);
+// double.js
+onmessage = e =&gt; postMessage(e.data * 2);</code></pre></div>
+    <div class="topic-result"><h3>Diagram</h3><iframe title="Memindahkan pekerjaan dari thread utama · Diagram" src="/w3school/assets/demos/html/browser-apis/worker.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="events">
+  <h2>Acara yang dikirim server</h2>
+  <p>Satu koneksi persisten membawa banyak peristiwa dari server ke browser. Klik panah untuk melihat ilustrasi lokal aliran tersebut.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>JavaScript</h3><pre dir="ltr"><code>const stream = new EventSource(&quot;/sky-stream&quot;);
+stream.onmessage = e =&gt; display(e.data);
+// server: text/event-stream
+// data: 21:01 followed by a blank line</code></pre></div>
+    <div class="topic-result"><h3>Diagram</h3><iframe title="Acara yang dikirim server · Diagram" src="/w3school/assets/demos/html/browser-apis/events.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<nav class="paging"><a href="/w3school/id/html/inclusive/"><small>Pelajaran sebelumnya</small>Aksesibilitas melalui interaksi</a><a href="/w3school/id/html/publishing/"><small>Pelajaran selanjutnya</small>Kinerja dan penemuan</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

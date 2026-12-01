@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="sq" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>Layout dhe dizajn i përgjegjshëm · HTML në foto · WikiFig</title>
+<meta name="description" content="Ndarjet fillojnë në linja të reja si parazgjedhje. Hapësirat ndajnë një linjë me fqinjët e tyre.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/sq/html/page-layout/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/atlas.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/sq/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/sq/html/">HTML</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/sq/html/page-layout/">Layout dhe dizajn i përgjegjshëm</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="Skica e kursit"><i class="sidebar-icon" aria-hidden="true"></i><span>Skica e kursit</span></summary><nav aria-label="Skica e kursit"><a class="lesson-link" href="/w3school/sq/html/"><span>Pasqyrë e kursit</span></a><section><h3>Struktura dhe teksti</h3><a class="lesson-link" href="/w3school/sq/html/first-page/"><span class="ordinal">01</span><span>Ku fillon një faqe?</span></a><a class="lesson-link" href="/w3school/sq/html/dom-tree/"><span class="ordinal">02</span><span>Si bëhen etiketat një pemë?</span></a><a class="lesson-link" href="/w3school/sq/html/text/"><span class="ordinal">03</span><span>Jepini fjalëve një hierarki</span></a><a class="lesson-link" href="/w3school/sq/html/lists/"><span class="ordinal">04</span><span>Kur ka rëndësi porosia?</span></a></section><section><h3>Lidhjet dhe të dhënat</h3><a class="lesson-link" href="/w3school/sq/html/links/"><span class="ordinal">05</span><span>Si e gjen një lidhje objektivin e saj?</span></a><a class="lesson-link" href="/w3school/sq/html/images/"><span class="ordinal">06</span><span>Çfarë ndodh nëse një imazh mungon?</span></a><a class="lesson-link" href="/w3school/sq/html/tables/"><span class="ordinal">07</span><span>Lexoni një tabelë për rresht dhe kolonë</span></a><a class="lesson-link" href="/w3school/sq/html/styles/"><span class="ordinal">08</span><span>Cilët elementë ndajnë një stil?</span></a></section><section><h3>Paraqitja dhe ndërveprimi</h3><a class="lesson-link" href="/w3school/sq/html/landmarks/"><span class="ordinal">09</span><span>Jepini faqes një hartë</span></a><a class="lesson-link" href="/w3school/sq/html/forms/"><span class="ordinal">10</span><span>Lidhni një etiketë me një fushë</span></a><a class="lesson-link" href="/w3school/sq/html/details/"><span class="ordinal">11</span><span>Zbuloni një vëzhgim të fshehur</span></a><a class="lesson-link" href="/w3school/sq/html/field-guide/"><span class="ordinal">12</span><span>Ndërtoni udhëzuesin tuaj në terren</span></a></section><section><h3>Kapituj të ilustruar</h3><a class="lesson-link" href="/w3school/sq/html/markup/"><span class="ordinal">13</span><span>Skedarët, elementët dhe atributet</span></a><a class="lesson-link" href="/w3school/sq/html/reading/"><span class="ordinal">14</span><span>Teksti, citate dhe karaktere</span></a><a class="lesson-link" href="/w3school/sq/html/type-and-color/"><span class="ordinal">15</span><span>Lloji i leximit dhe përzierja e ngjyrave</span></a><a class="lesson-link" href="/w3school/sq/html/paint/"><span class="ordinal">16</span><span>Ngjyra dhe CSS</span></a><a class="lesson-link" href="/w3school/sq/html/paths/"><span class="ordinal">17</span><span>Lidhjet, shtigjet dhe faqet e ngulitura</span></a><a class="lesson-link" href="/w3school/sq/html/image-tools/"><span class="ordinal">18</span><span>Imazhet dhe burimet e përgjegjshme</span></a><a class="lesson-link" href="/w3school/sq/html/table-lab/"><span class="ordinal">19</span><span>Anatomia e një tavoline</span></a><a class="lesson-link" href="/w3school/sq/html/page-layout/" aria-current="page"><span class="ordinal">20</span><span>Layout dhe dizajn i përgjegjshëm</span></a><div class="topic-links" role="group" aria-label="Temat në këtë kapitull"><a class="" href="#block">Blloko dhe inline</a><a class="" href="#float">Duke lundruar rreth një imazhi</a><a class="" href="#flex">Një aks me flexbox</a><a class="" href="#grid">Dy akse me rrjetë</a><a class="" href="#responsive">Një plan urbanistik, dy madhësi ekrani</a><a class="" href="#regions">Rajonet e faqeve semantike</a></div><a class="lesson-link" href="/w3school/sq/html/form-controls/"><span class="ordinal">21</span><span>Zgjedhja e një kontrolli të formës</span></a><a class="lesson-link" href="/w3school/sq/html/input-reference/"><span class="ordinal">22</span><span>Llojet e hyrjes dhe detajet e paraqitjes</span></a><a class="lesson-link" href="/w3school/sq/html/dialogs/"><span class="ordinal">23</span><span>Butonat, dialogët dhe fokusi</span></a><a class="lesson-link" href="/w3school/sq/html/vector-media/"><span class="ordinal">24</span><span>Grafikë, video dhe zë</span></a><a class="lesson-link" href="/w3school/sq/html/inclusive/"><span class="ordinal">25</span><span>Aksesueshmëria nga ndërveprimi</span></a><a class="lesson-link" href="/w3school/sq/html/browser-apis/"><span class="ordinal">26</span><span>API-të e shfletuesit në foto</span></a><a class="lesson-link" href="/w3school/sq/html/publishing/"><span class="ordinal">27</span><span>Performanca dhe zbulimi</span></a></section><section><h3>Projektet dhe referenca</h3><a class="lesson-link" href="/w3school/sq/html/mini-projects/"><span class="ordinal">28</span><span>Tetë projekte vizuale</span></a><a class="lesson-link" href="/w3school/sq/html/field-reference/"><span class="ordinal">29</span><span>Referencë vizuale HTML</span></a><a class="lesson-link" href="/w3school/sq/html/reference-map/"><span class="ordinal">30</span><span>Nga pyetja në referencë</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>Layout dhe dizajn i përgjegjshëm</h1></header><section class="topic-card" id="block">
+  <h2>Blloko dhe inline</h2>
+  <p>Ndarjet fillojnë në linja të reja si parazgjedhje. Hapësirat ndajnë një linjë me fqinjët e tyre.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Burimi HTML</h3><pre dir="ltr"><code>&lt;div style=&quot;background:#c5e4d3&quot;&gt;A&lt;/div&gt;
+&lt;div style=&quot;background:#f4deb3&quot;&gt;B&lt;/div&gt;
+&lt;span style=&quot;background:#c5e4d3&quot;&gt;A&lt;/span&gt; &lt;span style=&quot;background:#f4deb3&quot;&gt;B&lt;/span&gt;</code></pre><div class="topic-editor" hidden data-edit="Redakto HTML" data-run="Trego rezultatin" data-retry="Provo sërish"><textarea aria-label="Redakto HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Redakto HTML</button><button type="button" data-reset-topic>Rivendos</button></div></div>
+    <div class="topic-result"><h3>Pamja paraprake e shfletuesit</h3><iframe title="Blloko dhe inline · Pamja paraprake e shfletuesit" src="/w3school/assets/demos/html/page-layout/block.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="float">
+  <h2>Duke lundruar rreth një imazhi</h2>
+  <p>Float e lëviz kutinë në një skaj; rreshtat e mëposhtëm të tekstit mbështillen rreth tij.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Burimi HTML</h3><pre dir="ltr"><code>&lt;b style=&quot;float:left;font-size:2rem;margin-right:.5rem&quot;&gt;☾&lt;/b&gt;
+&lt;p&gt;Moonrise · 20:12 · East · 4° · Horizon · 21:04 · 12°&lt;/p&gt;</code></pre><div class="topic-editor" hidden data-edit="Redakto HTML" data-run="Trego rezultatin" data-retry="Provo sërish"><textarea aria-label="Redakto HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Redakto HTML</button><button type="button" data-reset-topic>Rivendos</button></div></div>
+    <div class="topic-result"><h3>Pamja paraprake e shfletuesit</h3><iframe title="Duke lundruar rreth një imazhi · Pamja paraprake e shfletuesit" src="/w3school/assets/demos/html/page-layout/float.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="flex">
+  <h2>Një aks me flexbox</h2>
+  <p>Flex shpërndan hapësirën e lirë përgjatë rreshtit. Artikulli qendror rritet për të mbushur boshllëkun.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Burimi HTML</h3><pre dir="ltr"><code>&lt;div style=&quot;display:flex;gap:4px&quot;&gt;
+&lt;b&gt;A&lt;/b&gt;&lt;b style=&quot;flex:1;background:#b9dfcd&quot;&gt;B&lt;/b&gt;&lt;b&gt;C&lt;/b&gt;
+&lt;/div&gt;</code></pre><div class="topic-editor" hidden data-edit="Redakto HTML" data-run="Trego rezultatin" data-retry="Provo sërish"><textarea aria-label="Redakto HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Redakto HTML</button><button type="button" data-reset-topic>Rivendos</button></div></div>
+    <div class="topic-result"><h3>Pamja paraprake e shfletuesit</h3><iframe title="Një aks me flexbox · Pamja paraprake e shfletuesit" src="/w3school/assets/demos/html/page-layout/flex.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="grid">
+  <h2>Dy akse me rrjetë</h2>
+  <p>Rrjeti përsërit të njëjtat gjurmë kolonash në çdo rresht. Kolona e dytë merr dyfishin e hapësirës së disponueshme.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Burimi HTML</h3><pre dir="ltr"><code>&lt;div style=&quot;display:grid;grid-template-columns:1fr 2fr;gap:3px;background:#cadbd2&quot;&gt;
+&lt;b&gt;A&lt;/b&gt;&lt;b&gt;B&lt;/b&gt;&lt;b&gt;C&lt;/b&gt;&lt;b&gt;D&lt;/b&gt;&lt;/div&gt;</code></pre><div class="topic-editor" hidden data-edit="Redakto HTML" data-run="Trego rezultatin" data-retry="Provo sërish"><textarea aria-label="Redakto HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Redakto HTML</button><button type="button" data-reset-topic>Rivendos</button></div></div>
+    <div class="topic-result"><h3>Pamja paraprake e shfletuesit</h3><iframe title="Dy akse me rrjetë · Pamja paraprake e shfletuesit" src="/w3school/assets/demos/html/page-layout/grid.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="responsive">
+  <h2>Një plan urbanistik, dy madhësi ekrani</h2>
+  <p>Një pyetje mediatike ndryshon numrin e kolonave kur ka vend të mjaftueshëm. Krahasoni skicat e ngushta dhe të gjera.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Burimi HTML</h3><pre dir="ltr"><code>&lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot;&gt;
+&lt;style&gt;.sky{display:grid}@media(min-width:600px){.sky{grid-template-columns:1fr 1fr}}&lt;/style&gt;</code></pre></div>
+    <div class="topic-result"><h3>Diagrami</h3><iframe title="Një plan urbanistik, dy madhësi ekrani · Diagrami" src="/w3school/assets/demos/html/page-layout/responsive.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="regions">
+  <h2>Rajonet e faqeve semantike</h2>
+  <p>Header prezanton faqen, navi mban navigimin, main përmban përmbajtjen kryesore dhe fundi mbyll faqen.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Burimi HTML</h3><pre dir="ltr"><code>&lt;header&gt;Atlas&lt;/header&gt;&lt;nav&gt;Moon · Mars&lt;/nav&gt;
+&lt;main&gt;&lt;article&gt;☾ Moon&lt;/article&gt;&lt;/main&gt;&lt;footer&gt;© Atlas&lt;/footer&gt;</code></pre><div class="topic-editor" hidden data-edit="Redakto HTML" data-run="Trego rezultatin" data-retry="Provo sërish"><textarea aria-label="Redakto HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Redakto HTML</button><button type="button" data-reset-topic>Rivendos</button></div></div>
+    <div class="topic-result"><h3>Pamja paraprake e shfletuesit</h3><iframe title="Rajonet e faqeve semantike · Pamja paraprake e shfletuesit" src="/w3school/assets/demos/html/page-layout/regions.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<nav class="paging"><a href="/w3school/sq/html/table-lab/"><small>Mësimi i mëparshëm</small>Anatomia e një tavoline</a><a href="/w3school/sq/html/form-controls/"><small>Mësimi tjetër</small>Zgjedhja e një kontrolli të formës</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>APIهای مرورگر در تصاویر · HTML در تصاویر · WikiFig</title>
+<meta name="description" content="روی دکمه کلیک کنید. کنترل کننده یک گره خروجی را تغییر می دهد. بقیه صفحه در جای خود باقی می ماند.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/fa/html/browser-apis/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/atlas.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/fa/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/fa/html/">HTML</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/fa/html/browser-apis/">APIهای مرورگر در تصاویر</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="طرح کلی دوره"><i class="sidebar-icon" aria-hidden="true"></i><span>طرح کلی دوره</span></summary><nav aria-label="طرح کلی دوره"><a class="lesson-link" href="/w3school/fa/html/"><span>نمای کلی دوره</span></a><section><h3>ساختار و متن</h3><a class="lesson-link" href="/w3school/fa/html/first-page/"><span class="ordinal">01</span><span>یک صفحه از کجا شروع می شود؟</span></a><a class="lesson-link" href="/w3school/fa/html/dom-tree/"><span class="ordinal">02</span><span>برچسب ها چگونه به درخت تبدیل می شوند؟</span></a><a class="lesson-link" href="/w3school/fa/html/text/"><span class="ordinal">03</span><span>به کلمات یک سلسله مراتب بدهید</span></a><a class="lesson-link" href="/w3school/fa/html/lists/"><span class="ordinal">04</span><span>چه زمانی سفارش مهم است؟</span></a></section><section><h3>پیوندها و داده ها</h3><a class="lesson-link" href="/w3school/fa/html/links/"><span class="ordinal">05</span><span>چگونه یک لینک هدف خود را پیدا می کند؟</span></a><a class="lesson-link" href="/w3school/fa/html/images/"><span class="ordinal">06</span><span>اگر تصویری گم شود چه اتفاقی می افتد؟</span></a><a class="lesson-link" href="/w3school/fa/html/tables/"><span class="ordinal">07</span><span>جدول به سطر و ستون را بخوانید</span></a><a class="lesson-link" href="/w3school/fa/html/styles/"><span class="ordinal">08</span><span>کدام عناصر یک سبک مشترک دارند؟</span></a></section><section><h3>چیدمان و تعامل</h3><a class="lesson-link" href="/w3school/fa/html/landmarks/"><span class="ordinal">09</span><span>به صفحه یک نقشه بدهید</span></a><a class="lesson-link" href="/w3school/fa/html/forms/"><span class="ordinal">10</span><span>یک برچسب را به یک فیلد وصل کنید</span></a><a class="lesson-link" href="/w3school/fa/html/details/"><span class="ordinal">11</span><span>یک مشاهده پنهان را آشکار کنید</span></a><a class="lesson-link" href="/w3school/fa/html/field-guide/"><span class="ordinal">12</span><span>راهنمای میدانی خود را بسازید</span></a></section><section><h3>فصل های مصور</h3><a class="lesson-link" href="/w3school/fa/html/markup/"><span class="ordinal">13</span><span>فایل ها، عناصر و ویژگی ها</span></a><a class="lesson-link" href="/w3school/fa/html/reading/"><span class="ordinal">14</span><span>متن، نقل قول ها و شخصیت ها</span></a><a class="lesson-link" href="/w3school/fa/html/type-and-color/"><span class="ordinal">15</span><span>نوع خواندن و ترکیب رنگ ها</span></a><a class="lesson-link" href="/w3school/fa/html/paint/"><span class="ordinal">16</span><span>رنگ و CSS</span></a><a class="lesson-link" href="/w3school/fa/html/paths/"><span class="ordinal">17</span><span>پیوندها، مسیرها و صفحات تعبیه شده</span></a><a class="lesson-link" href="/w3school/fa/html/image-tools/"><span class="ordinal">18</span><span>تصاویر و منابع پاسخگو</span></a><a class="lesson-link" href="/w3school/fa/html/table-lab/"><span class="ordinal">19</span><span>آناتومی یک میز</span></a><a class="lesson-link" href="/w3school/fa/html/page-layout/"><span class="ordinal">20</span><span>طرح بندی و طراحی واکنش گرا</span></a><a class="lesson-link" href="/w3school/fa/html/form-controls/"><span class="ordinal">21</span><span>انتخاب یک کنترل فرم</span></a><a class="lesson-link" href="/w3school/fa/html/input-reference/"><span class="ordinal">22</span><span>انواع ورودی و جزئیات ارسال</span></a><a class="lesson-link" href="/w3school/fa/html/dialogs/"><span class="ordinal">23</span><span>دکمه ها، دیالوگ ها و فوکوس</span></a><a class="lesson-link" href="/w3school/fa/html/vector-media/"><span class="ordinal">24</span><span>گرافیک، ویدئو و صدا</span></a><a class="lesson-link" href="/w3school/fa/html/inclusive/"><span class="ordinal">25</span><span>دسترسی از طریق تعامل</span></a><a class="lesson-link" href="/w3school/fa/html/browser-apis/" aria-current="page"><span class="ordinal">26</span><span>APIهای مرورگر در تصاویر</span></a><div class="topic-links" role="group" aria-label="موضوعات این فصل"><a class="" href="#javascript">نشانه گذاری، رویداد، به روز رسانی</a><a class="" href="#geolocation">موقعیت جغرافیایی و مجوز</a><a class="" href="#drag">بکشید و رها کنید</a><a class="" href="#popover">باز کردن و اخراج یک پاپاور</a><a class="" href="#storage">ذخیره سازی محلی و جلسه</a><a class="" href="#worker">حرکت کار از موضوع اصلی</a><a class="" href="#events">رویدادهای ارسال شده توسط سرور</a></div><a class="lesson-link" href="/w3school/fa/html/publishing/"><span class="ordinal">27</span><span>عملکرد و کشف</span></a></section><section><h3>پروژه ها و مرجع</h3><a class="lesson-link" href="/w3school/fa/html/mini-projects/"><span class="ordinal">28</span><span>هشت پروژه بصری</span></a><a class="lesson-link" href="/w3school/fa/html/field-reference/"><span class="ordinal">29</span><span>مرجع HTML بصری</span></a><a class="lesson-link" href="/w3school/fa/html/reference-map/"><span class="ordinal">30</span><span>از سوال به مرجع</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>APIهای مرورگر در تصاویر</h1></header><section class="topic-card" id="javascript">
+  <h2>نشانه گذاری، رویداد، به روز رسانی</h2>
+  <p>روی دکمه کلیک کنید. کنترل کننده یک گره خروجی را تغییر می دهد. بقیه صفحه در جای خود باقی می ماند.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>منبع HTML</h3><pre dir="ltr"><code>&lt;button id=&quot;add&quot;&gt;+1&lt;/button&gt; &lt;output id=&quot;n&quot;&gt;0&lt;/output&gt;
+&lt;script&gt;add.onclick = () =&gt; { n.value = Number(n.value) + 1 };&lt;/script&gt;</code></pre><div class="topic-editor" hidden data-edit="HTML را ویرایش کنید" data-run="نمایش نتیجه" data-retry="دوباره امتحان کنید"><textarea aria-label="HTML را ویرایش کنید" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTML را ویرایش کنید</button><button type="button" data-reset-topic>بازنشانی کنید</button></div></div>
+    <div class="topic-result"><h3>پیش نمایش مرورگر</h3><iframe title="نشانه گذاری، رویداد، به روز رسانی · پیش نمایش مرورگر" src="/w3school/assets/demos/html/browser-apis/javascript.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="geolocation">
+  <h2>موقعیت جغرافیایی و مجوز</h2>
+  <p>مرورگر قبل از بازگرداندن مختصات، اجازه می‌خواهد. این مختصات نمونه یک پاسخ موفقیت آمیز را نشان می دهد.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>JavaScript</h3><pre dir="ltr"><code>navigator.geolocation.getCurrentPosition(
+  p =&gt; draw(p.coords.latitude, p.coords.longitude),
+  e =&gt; showError(e.code)
+);</code></pre></div>
+    <div class="topic-result"><h3>نمودار</h3><iframe title="موقعیت جغرافیایی و مجوز · نمودار" src="/w3school/assets/demos/html/browser-apis/geolocation.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="drag">
+  <h2>بکشید و رها کنید</h2>
+  <p>ستاره را به هدف بکشید یا با کلیک کردن آن را انتخاب کنید. هدف drop dragover را لغو می کند تا بتواند افت را بپذیرد.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>منبع HTML</h3><pre dir="ltr"><code>&lt;button draggable=&quot;true&quot; id=&quot;star&quot;&gt;★&lt;/button&gt;
+&lt;button id=&quot;zone&quot;&gt;▢&lt;/button&gt;
+&lt;script&gt;
+star.ondragstart = e =&gt; e.dataTransfer.setData(&quot;text/plain&quot;,&quot;★&quot;);
+zone.ondragover = e =&gt; e.preventDefault();
+zone.ondrop = e =&gt; { e.preventDefault(); zone.textContent=e.dataTransfer.getData(&quot;text/plain&quot;); };
+star.onclick = () =&gt; zone.focus(); zone.onclick = () =&gt; zone.textContent=&quot;★&quot;;
+&lt;/script&gt;</code></pre><div class="topic-editor" hidden data-edit="HTML را ویرایش کنید" data-run="نمایش نتیجه" data-retry="دوباره امتحان کنید"><textarea aria-label="HTML را ویرایش کنید" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTML را ویرایش کنید</button><button type="button" data-reset-topic>بازنشانی کنید</button></div></div>
+    <div class="topic-result"><h3>پیش نمایش مرورگر</h3><iframe title="بکشید و رها کنید · پیش نمایش مرورگر" src="/w3school/assets/demos/html/browser-apis/drag.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="popover">
+  <h2>باز کردن و اخراج یک پاپاور</h2>
+  <p>یادداشت را باز کنید، سپس Escape را فشار دهید یا در خارج کلیک کنید. پاپاور را می توان بدون کنترل کننده رویداد سفارشی رد کرد.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>منبع HTML</h3><pre dir="ltr"><code>&lt;button popovertarget=&quot;note&quot;&gt;☾ ?&lt;/button&gt;
+&lt;div popover id=&quot;note&quot;&gt;☾　21:00 UTC&lt;/div&gt;</code></pre><div class="topic-editor" hidden data-edit="HTML را ویرایش کنید" data-run="نمایش نتیجه" data-retry="دوباره امتحان کنید"><textarea aria-label="HTML را ویرایش کنید" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTML را ویرایش کنید</button><button type="button" data-reset-topic>بازنشانی کنید</button></div></div>
+    <div class="topic-result"><h3>پیش نمایش مرورگر</h3><iframe title="باز کردن و اخراج یک پاپاور · پیش نمایش مرورگر" src="/w3school/assets/demos/html/browser-apis/popover.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="storage">
+  <h2>ذخیره سازی محلی و جلسه</h2>
+  <p>هر دو رشته به کلید ذخیره می شوند. ذخیره‌سازی محلی می‌تواند بیشتر از برگه زنده بماند. ذخیره‌سازی جلسه متعلق به آن جلسه برگه است. کادرها یک کلید ذخیره شده و مقدار بازگشتی آن را نشان می دهند.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>JavaScript</h3><pre dir="ltr"><code>localStorage.setItem(&quot;sky&quot;,&quot;Moon&quot;);
+localStorage.getItem(&quot;sky&quot;); // &quot;Moon&quot;
+sessionStorage.setItem(&quot;step&quot;,&quot;2&quot;);</code></pre></div>
+    <div class="topic-result"><h3>نمودار</h3><iframe title="ذخیره سازی محلی و جلسه · نمودار" src="/w3school/assets/demos/html/browser-apis/storage.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="worker">
+  <h2>حرکت کار از موضوع اصلی</h2>
+  <p>یک شماره برای کارگر ارسال کنید و نتیجه را به صورت پیام دریافت کنید. کارگر نمی تواند به طور مستقیم سند را به روز کند.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>JavaScript</h3><pre dir="ltr"><code>// main.js
+const w = new Worker(&quot;double.js&quot;);
+w.onmessage = e =&gt; display(e.data);
+w.postMessage(21);
+// double.js
+onmessage = e =&gt; postMessage(e.data * 2);</code></pre></div>
+    <div class="topic-result"><h3>نمودار</h3><iframe title="حرکت کار از موضوع اصلی · نمودار" src="/w3school/assets/demos/html/browser-apis/worker.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="events">
+  <h2>رویدادهای ارسال شده توسط سرور</h2>
+  <p>یک اتصال دائمی چندین رویداد را از سروری به مرورگر دیگر منتقل می کند. برای گذر از یک تصویر محلی از جریان، روی پیکان کلیک کنید.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>JavaScript</h3><pre dir="ltr"><code>const stream = new EventSource(&quot;/sky-stream&quot;);
+stream.onmessage = e =&gt; display(e.data);
+// server: text/event-stream
+// data: 21:01 followed by a blank line</code></pre></div>
+    <div class="topic-result"><h3>نمودار</h3><iframe title="رویدادهای ارسال شده توسط سرور · نمودار" src="/w3school/assets/demos/html/browser-apis/events.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<nav class="paging"><a href="/w3school/fa/html/inclusive/"><small>درس قبلی</small>دسترسی از طریق تعامل</a><a href="/w3school/fa/html/publishing/"><small>درس بعدی</small>عملکرد و کشف</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="sk" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>Obrázky a responzívne zdroje · HTML v obrázkoch · WikiFig</title>
+<meta name="description" content="Click the left or right region of the same image. Každý obdĺžnik ukazuje na iný fragment.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/sk/html/image-tools/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/atlas.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/sk/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/sk/html/">HTML</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/sk/html/image-tools/">Obrázky a responzívne zdroje</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="Osnova kurzu"><i class="sidebar-icon" aria-hidden="true"></i><span>Osnova kurzu</span></summary><nav aria-label="Osnova kurzu"><a class="lesson-link" href="/w3school/sk/html/"><span>Prehľad kurzu</span></a><section><h3>Štruktúra a text</h3><a class="lesson-link" href="/w3school/sk/html/first-page/"><span class="ordinal">01</span><span>Kde začína stránka?</span></a><a class="lesson-link" href="/w3school/sk/html/dom-tree/"><span class="ordinal">02</span><span>Ako sa z tagov stane strom?</span></a><a class="lesson-link" href="/w3school/sk/html/text/"><span class="ordinal">03</span><span>Dajte slovám hierarchiu</span></a><a class="lesson-link" href="/w3school/sk/html/lists/"><span class="ordinal">04</span><span>Kedy na poradí záleží?</span></a></section><section><h3>Odkazy a údaje</h3><a class="lesson-link" href="/w3school/sk/html/links/"><span class="ordinal">05</span><span>Ako nájde odkaz svoj cieľ?</span></a><a class="lesson-link" href="/w3school/sk/html/images/"><span class="ordinal">06</span><span>Čo sa stane, ak obrázok chýba?</span></a><a class="lesson-link" href="/w3school/sk/html/tables/"><span class="ordinal">07</span><span>Prečítajte si tabuľku podľa riadkov a stĺpcov</span></a><a class="lesson-link" href="/w3school/sk/html/styles/"><span class="ordinal">08</span><span>Ktoré prvky zdieľajú štýl?</span></a></section><section><h3>Rozloženie a interakcia</h3><a class="lesson-link" href="/w3school/sk/html/landmarks/"><span class="ordinal">09</span><span>Dajte stránke mapu</span></a><a class="lesson-link" href="/w3school/sk/html/forms/"><span class="ordinal">10</span><span>Pripojte štítok k poľu</span></a><a class="lesson-link" href="/w3school/sk/html/details/"><span class="ordinal">11</span><span>Odhaliť skrytý postreh</span></a><a class="lesson-link" href="/w3school/sk/html/field-guide/"><span class="ordinal">12</span><span>Zostavte si vlastného poľného sprievodcu</span></a></section><section><h3>Ilustrované kapitoly</h3><a class="lesson-link" href="/w3school/sk/html/markup/"><span class="ordinal">13</span><span>Súbory, prvky a atribúty</span></a><a class="lesson-link" href="/w3school/sk/html/reading/"><span class="ordinal">14</span><span>Text, citácie a znaky</span></a><a class="lesson-link" href="/w3school/sk/html/type-and-color/"><span class="ordinal">15</span><span>Čítanie typu a miešanie farieb</span></a><a class="lesson-link" href="/w3school/sk/html/paint/"><span class="ordinal">16</span><span>Farba a CSS</span></a><a class="lesson-link" href="/w3school/sk/html/paths/"><span class="ordinal">17</span><span>Odkazy, cesty a vložené stránky</span></a><a class="lesson-link" href="/w3school/sk/html/image-tools/" aria-current="page"><span class="ordinal">18</span><span>Obrázky a responzívne zdroje</span></a><div class="topic-links" role="group" aria-label="Témy v tejto kapitole"><a class="" href="#map">Obrazové mapy</a><a class="" href="#background">Obrázky na pozadí</a><a class="" href="#picture">Umelecký smer s obrázkom</a><a class="" href="#resolution">Rozlíšenie a vyhradený priestor</a></div><a class="lesson-link" href="/w3school/sk/html/table-lab/"><span class="ordinal">19</span><span>Anatómia stola</span></a><a class="lesson-link" href="/w3school/sk/html/page-layout/"><span class="ordinal">20</span><span>Rozloženie a responzívny dizajn</span></a><a class="lesson-link" href="/w3school/sk/html/form-controls/"><span class="ordinal">21</span><span>Výber ovládacieho prvku formulára</span></a><a class="lesson-link" href="/w3school/sk/html/input-reference/"><span class="ordinal">22</span><span>Typy vstupov a podrobnosti o odoslaní</span></a><a class="lesson-link" href="/w3school/sk/html/dialogs/"><span class="ordinal">23</span><span>Tlačidlá, dialógy a zameranie</span></a><a class="lesson-link" href="/w3school/sk/html/vector-media/"><span class="ordinal">24</span><span>Grafika, video a zvuk</span></a><a class="lesson-link" href="/w3school/sk/html/inclusive/"><span class="ordinal">25</span><span>Dostupnosť interakciou</span></a><a class="lesson-link" href="/w3school/sk/html/browser-apis/"><span class="ordinal">26</span><span>Rozhrania API prehliadača v obrázkoch</span></a><a class="lesson-link" href="/w3school/sk/html/publishing/"><span class="ordinal">27</span><span>Výkon a objavovanie</span></a></section><section><h3>Projekty a referencie</h3><a class="lesson-link" href="/w3school/sk/html/mini-projects/"><span class="ordinal">28</span><span>Osem vizuálnych projektov</span></a><a class="lesson-link" href="/w3school/sk/html/field-reference/"><span class="ordinal">29</span><span>Vizuálna HTML referencia</span></a><a class="lesson-link" href="/w3school/sk/html/reference-map/"><span class="ordinal">30</span><span>Od otázky k referencii</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>Obrázky a responzívne zdroje</h1></header><section class="topic-card" id="map">
+  <h2>Obrazové mapy</h2>
+  <p>Click the left or right region of the same image. Každý obdĺžnik ukazuje na iný fragment.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>zdroj HTML</h3><pre dir="ltr"><code>&lt;img src=&quot;/pages/home/blue-marble.webp&quot; width=&quot;180&quot; height=&quot;64&quot; usemap=&quot;#sky&quot; alt=&quot;Earth&quot;&gt;
+&lt;map name=&quot;sky&quot;&gt;
+ &lt;area shape=&quot;rect&quot; coords=&quot;0,0,90,64&quot; href=&quot;#W&quot; alt=&quot;West&quot;&gt;
+ &lt;area shape=&quot;rect&quot; coords=&quot;91,0,180,64&quot; href=&quot;#E&quot; alt=&quot;East&quot;&gt;
+&lt;/map&gt;
+&lt;span id=&quot;W&quot;&gt;West&lt;/span&gt; · &lt;span id=&quot;E&quot;&gt;East&lt;/span&gt;</code></pre><div class="topic-editor" hidden data-edit="Upraviť HTML" data-run="Zobraziť výsledok" data-retry="Skúste to znova"><textarea aria-label="Upraviť HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Upraviť HTML</button><button type="button" data-reset-topic>Resetovať</button></div></div>
+    <div class="topic-result"><h3>Ukážka prehliadača</h3><iframe title="Obrazové mapy · Ukážka prehliadača" src="/w3school/assets/demos/html/image-tools/map.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="background">
+  <h2>Obrázky na pozadí</h2>
+  <p>Pozadie môže zakrývať rámček za textom. Put meaningful images in img so they can have alternative text.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>zdroj HTML</h3><pre dir="ltr"><code>&lt;div style=&quot;padding:24px;color:white;background:linear-gradient(#0007,#0007),url(/pages/home/blue-marble.webp) center/cover&quot;&gt;Earth&lt;/div&gt;</code></pre><div class="topic-editor" hidden data-edit="Upraviť HTML" data-run="Zobraziť výsledok" data-retry="Skúste to znova"><textarea aria-label="Upraviť HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Upraviť HTML</button><button type="button" data-reset-topic>Resetovať</button></div></div>
+    <div class="topic-result"><h3>Ukážka prehliadača</h3><iframe title="Obrázky na pozadí · Ukážka prehliadača" src="/w3school/assets/demos/html/image-tools/background.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="picture">
+  <h2>Umelecký smer s obrázkom</h2>
+  <p>Prvý zodpovedajúci zdroj vyhráva. The final img provides the fallback and alternative text.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>zdroj HTML</h3><pre dir="ltr"><code>&lt;picture&gt;
+ &lt;source media=&quot;(min-width: 700px)&quot; srcset=&quot;wide.jpg&quot;&gt;
+ &lt;img src=&quot;crop.jpg&quot; alt=&quot;Moon&quot;&gt;
+&lt;/picture&gt;</code></pre></div>
+    <div class="topic-result"><h3>Diagram</h3><iframe title="Umelecký smer s obrázkom · Diagram" src="/w3school/assets/demos/html/image-tools/picture.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="resolution">
+  <h2>Rozlíšenie a vyhradený priestor</h2>
+  <p>Two image candidates can occupy the same CSS width. Width and height reserve the aspect ratio before loading.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>zdroj HTML</h3><pre dir="ltr"><code>&lt;img src=&quot;moon.png&quot; srcset=&quot;moon.png 1x, moon-2x.png 2x&quot;
+ width=&quot;80&quot; height=&quot;40&quot; alt=&quot;Moon&quot;&gt;</code></pre></div>
+    <div class="topic-result"><h3>Diagram</h3><iframe title="Rozlíšenie a vyhradený priestor · Diagram" src="/w3school/assets/demos/html/image-tools/resolution.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<nav class="paging"><a href="/w3school/sk/html/paths/"><small>Predchádzajúca lekcia</small>Odkazy, cesty a vložené stránky</a><a href="/w3school/sk/html/table-lab/"><small>Ďalšia lekcia</small>Anatómia stola</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

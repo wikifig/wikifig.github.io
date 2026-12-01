@@ -1,0 +1,37 @@
+{
+  "id": "mini-projects",
+  "topics": [
+    {
+      "id": "profile",
+      "code": "<article><h2>Lin</h2><p>☾ <time datetime=\"21:00\">21:00 UTC</time></p></article>"
+    },
+    {
+      "id": "badge",
+      "code": "<b style=\"color:#156049;background:#deeedf;padding:6px\">✓ Ready</b>\n<b style=\"color:#744716;background:#fff0cc;padding:6px\">… Wait</b>"
+    },
+    {
+      "id": "log",
+      "code": "<table><caption>UTC</caption><tr><th>Time</th><th>Target</th></tr><tr><td>20:10</td><td>Io</td></tr><tr><td>21:00</td><td>Moon</td></tr></table>"
+    },
+    {
+      "id": "contents",
+      "code": "<nav><a href=\"#io\">Io</a> · <a href=\"#eu\">Europa</a></nav>\n<p id=\"io\">Io · 1.77 d</p><p id=\"eu\">Europa · 3.55 d</p>"
+    },
+    {
+      "id": "cards",
+      "code": "<input type=\"range\" aria-label=\"Width\" min=\"80\" max=\"250\" value=\"170\" oninput=\"cards.style.width=this.value+'px'\">\n<div id=\"cards\" style=\"display:flex;flex-wrap:wrap;width:170px;gap:4px\"><b>☾ Moon</b><b>✦ Vega</b><b>◎ Mars</b></div>"
+    },
+    {
+      "id": "article",
+      "code": "<header>Atlas</header><main><article><h2>Moonrise</h2><p>21:00 · East</p></article></main><footer>Lin</footer>"
+    },
+    {
+      "id": "booking",
+      "code": "<form><label>UTC <input type=\"date\" required></label><br><label>☾ <select name=\"target\"><option>Moon</option><option>Io</option></select></label> <button>✓</button></form>"
+    },
+    {
+      "id": "player",
+      "code": "<figure><img src=\"/pages/home/blue-marble.webp\" alt=\"Earth\" width=\"110\"><figcaption>Earth · 01</figcaption></figure>\n<audio controls src=\"/w3school/assets/media/orbit.wav\"></audio>"
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="fi" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>Grafiikka, video ja ääni · HTML kuvissa · WikiFig</title>
+<meta name="description" content="Viiva, ympyrä ja teksti säilyttävät kukin oman solmunsa ja mittakaavansa viewBoxissa.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/fi/html/vector-media/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/atlas.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/fi/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/fi/html/">HTML</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/fi/html/vector-media/">Grafiikka, video ja ääni</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="Kurssin hahmotelma"><i class="sidebar-icon" aria-hidden="true"></i><span>Kurssin hahmotelma</span></summary><nav aria-label="Kurssin hahmotelma"><a class="lesson-link" href="/w3school/fi/html/"><span>Kurssin yleiskatsaus</span></a><section><h3>Rakenne ja teksti</h3><a class="lesson-link" href="/w3school/fi/html/first-page/"><span class="ordinal">01</span><span>Mistä sivu alkaa?</span></a><a class="lesson-link" href="/w3school/fi/html/dom-tree/"><span class="ordinal">02</span><span>Miten tunnisteista tulee puu?</span></a><a class="lesson-link" href="/w3school/fi/html/text/"><span class="ordinal">03</span><span>Anna sanoille hierarkia</span></a><a class="lesson-link" href="/w3school/fi/html/lists/"><span class="ordinal">04</span><span>Milloin järjestyksellä on väliä?</span></a></section><section><h3>Linkkejä ja dataa</h3><a class="lesson-link" href="/w3school/fi/html/links/"><span class="ordinal">05</span><span>Miten linkki löytää kohteensa?</span></a><a class="lesson-link" href="/w3school/fi/html/images/"><span class="ordinal">06</span><span>Mitä tapahtuu, jos kuva puuttuu?</span></a><a class="lesson-link" href="/w3school/fi/html/tables/"><span class="ordinal">07</span><span>Lue taulukko riviltä ja sarakkeelta</span></a><a class="lesson-link" href="/w3school/fi/html/styles/"><span class="ordinal">08</span><span>Millä elementeillä on yhteinen tyyli?</span></a></section><section><h3>Asettelu ja vuorovaikutus</h3><a class="lesson-link" href="/w3school/fi/html/landmarks/"><span class="ordinal">09</span><span>Anna sivulle kartta</span></a><a class="lesson-link" href="/w3school/fi/html/forms/"><span class="ordinal">10</span><span>Yhdistä tarra kenttään</span></a><a class="lesson-link" href="/w3school/fi/html/details/"><span class="ordinal">11</span><span>Paljasta piilotettu havainto</span></a><a class="lesson-link" href="/w3school/fi/html/field-guide/"><span class="ordinal">12</span><span>Rakenna oma kenttäopas</span></a></section><section><h3>Kuvitetut luvut</h3><a class="lesson-link" href="/w3school/fi/html/markup/"><span class="ordinal">13</span><span>Tiedostot, elementit ja attribuutit</span></a><a class="lesson-link" href="/w3school/fi/html/reading/"><span class="ordinal">14</span><span>Tekstiä, lainauksia ja hahmoja</span></a><a class="lesson-link" href="/w3school/fi/html/type-and-color/"><span class="ordinal">15</span><span>Lukutyyppi ja värien sekoitus</span></a><a class="lesson-link" href="/w3school/fi/html/paint/"><span class="ordinal">16</span><span>Väri ja CSS</span></a><a class="lesson-link" href="/w3school/fi/html/paths/"><span class="ordinal">17</span><span>Linkit, polut ja upotetut sivut</span></a><a class="lesson-link" href="/w3school/fi/html/image-tools/"><span class="ordinal">18</span><span>Kuvat ja reagoivat lähteet</span></a><a class="lesson-link" href="/w3school/fi/html/table-lab/"><span class="ordinal">19</span><span>Pöydän anatomia</span></a><a class="lesson-link" href="/w3school/fi/html/page-layout/"><span class="ordinal">20</span><span>Ulkoasu ja responsiivinen suunnittelu</span></a><a class="lesson-link" href="/w3school/fi/html/form-controls/"><span class="ordinal">21</span><span>Lomakkeen ohjausobjektin valinta</span></a><a class="lesson-link" href="/w3school/fi/html/input-reference/"><span class="ordinal">22</span><span>Syöttötyypit ja lähetyksen tiedot</span></a><a class="lesson-link" href="/w3school/fi/html/dialogs/"><span class="ordinal">23</span><span>Painikkeet, valintaikkunat ja tarkennus</span></a><a class="lesson-link" href="/w3school/fi/html/vector-media/" aria-current="page"><span class="ordinal">24</span><span>Grafiikka, video ja ääni</span></a><div class="topic-links" role="group" aria-label="Aiheet tässä luvussa"><a class="" href="#svg">SVG on muotojen puu</a><a class="" href="#canvas">Canvas maalaa pikseleitä</a><a class="" href="#video">Video, juliste ja säätimet</a><a class="" href="#audio">Ääni- ja mediamuodot</a><a class="" href="#tracks">Tekstitykset ja vaihtoehtoiset lähteet</a></div><a class="lesson-link" href="/w3school/fi/html/inclusive/"><span class="ordinal">25</span><span>Saavutettavuus vuorovaikutuksen kautta</span></a><a class="lesson-link" href="/w3school/fi/html/browser-apis/"><span class="ordinal">26</span><span>Selainsovellusliittymät kuvissa</span></a><a class="lesson-link" href="/w3school/fi/html/publishing/"><span class="ordinal">27</span><span>Suorituskyky ja löytö</span></a></section><section><h3>Projektit ja referenssit</h3><a class="lesson-link" href="/w3school/fi/html/mini-projects/"><span class="ordinal">28</span><span>Kahdeksan visuaalista projektia</span></a><a class="lesson-link" href="/w3school/fi/html/field-reference/"><span class="ordinal">29</span><span>Visuaalinen HTML-viittaus</span></a><a class="lesson-link" href="/w3school/fi/html/reference-map/"><span class="ordinal">30</span><span>Kysymyksestä viittaukseen</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>Grafiikka, video ja ääni</h1></header><section class="topic-card" id="svg">
+  <h2>SVG on muotojen puu</h2>
+  <p>Viiva, ympyrä ja teksti säilyttävät kukin oman solmunsa ja mittakaavansa viewBoxissa.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML-lähde</h3><pre dir="ltr"><code>&lt;svg viewBox=&quot;0 0 160 50&quot; width=&quot;160&quot; role=&quot;img&quot; aria-label=&quot;Orbit&quot;&gt;&lt;path d=&quot;M0 25H160&quot; stroke=&quot;teal&quot;/&gt;&lt;circle cx=&quot;70&quot; cy=&quot;25&quot; r=&quot;16&quot; fill=&quot;#e9a657&quot;/&gt;&lt;text x=&quot;95&quot; y=&quot;30&quot;&gt;Io&lt;/text&gt;&lt;/svg&gt;</code></pre><div class="topic-editor" hidden data-edit="Muokkaa HTML-koodia" data-run="Näytä tulos" data-retry="Yritä uudelleen"><textarea aria-label="Muokkaa HTML-koodia" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Muokkaa HTML-koodia</button><button type="button" data-reset-topic>Nollaa</button></div></div>
+    <div class="topic-result"><h3>Selaimen esikatselu</h3><iframe title="SVG on muotojen puu · Selaimen esikatselu" src="/w3school/assets/demos/html/vector-media/svg.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="canvas">
+  <h2>Canvas maalaa pikseleitä</h2>
+  <p>Käsikirjoitus maalaa yhden suorakulmion bittikarttaan. Suorakulmio ei ole erillinen HTML-elementti.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML-lähde</h3><pre dir="ltr"><code>&lt;canvas id=&quot;sky&quot; width=&quot;140&quot; height=&quot;65&quot;&gt;&lt;/canvas&gt;
+&lt;script&gt;const ctx = sky.getContext(&quot;2d&quot;);
+ctx.fillStyle = &quot;teal&quot;;
+ctx.fillRect(15, 10, 90, 40);&lt;/script&gt;</code></pre><div class="topic-editor" hidden data-edit="Muokkaa HTML-koodia" data-run="Näytä tulos" data-retry="Yritä uudelleen"><textarea aria-label="Muokkaa HTML-koodia" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Muokkaa HTML-koodia</button><button type="button" data-reset-topic>Nollaa</button></div></div>
+    <div class="topic-result"><h3>Selaimen esikatselu</h3><iframe title="Canvas maalaa pikseleitä · Selaimen esikatselu" src="/w3school/assets/demos/html/vector-media/canvas.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="video">
+  <h2>Video, juliste ja säätimet</h2>
+  <p>Paina play nähdäksesi planeetan liikkeen. Juliste tulee näkyviin ennen toiston alkamista.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML-lähde</h3><pre dir="ltr"><code>&lt;video controls playsinline width=&quot;180&quot; poster=&quot;/pages/home/blue-marble.webp&quot; src=&quot;/w3school/assets/media/orbit.webm&quot;&gt;&lt;/video&gt;</code></pre><div class="topic-editor" hidden data-edit="Muokkaa HTML-koodia" data-run="Näytä tulos" data-retry="Yritä uudelleen"><textarea aria-label="Muokkaa HTML-koodia" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Muokkaa HTML-koodia</button><button type="button" data-reset-topic>Nollaa</button></div></div>
+    <div class="topic-result"><h3>Selaimen esikatselu</h3><iframe title="Video, juliste ja säätimet · Selaimen esikatselu" src="/w3school/assets/demos/html/vector-media/video.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="audio">
+  <h2>Ääni- ja mediamuodot</h2>
+  <p>Paina toistopainiketta kuullaksesi kaksi erilaista nuottia. Lähde kertoo selaimelle tiedostotyypin ennen kuin se lataa äänen.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML-lähde</h3><pre dir="ltr"><code>&lt;audio controls&gt;&lt;source src=&quot;/w3school/assets/media/orbit.wav&quot; type=&quot;audio/wav&quot;&gt;&lt;/audio&gt;</code></pre><div class="topic-editor" hidden data-edit="Muokkaa HTML-koodia" data-run="Näytä tulos" data-retry="Yritä uudelleen"><textarea aria-label="Muokkaa HTML-koodia" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Muokkaa HTML-koodia</button><button type="button" data-reset-topic>Nollaa</button></div></div>
+    <div class="topic-result"><h3>Selaimen esikatselu</h3><iframe title="Ääni- ja mediamuodot · Selaimen esikatselu" src="/w3school/assets/demos/html/vector-media/audio.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="tracks">
+  <h2>Tekstitykset ja vaihtoehtoiset lähteet</h2>
+  <p>Nykyinen toistoaika valitsee tekstitysmerkin. Useiden lähdeelementtien ansiosta pelaaja voi valita tuetun muodon.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML-lähde</h3><pre dir="ltr"><code>&lt;video controls&gt;&lt;source src=&quot;orbit.webm&quot; type=&quot;video/webm&quot;&gt;
+&lt;source src=&quot;orbit.mp4&quot; type=&quot;video/mp4&quot;&gt;
+&lt;track kind=&quot;captions&quot; src=&quot;sky.vtt&quot; srclang=&quot;en&quot; label=&quot;English&quot;&gt;&lt;/video&gt;</code></pre></div>
+    <div class="topic-result"><h3>Kaavio</h3><iframe title="Tekstitykset ja vaihtoehtoiset lähteet · Kaavio" src="/w3school/assets/demos/html/vector-media/tracks.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<nav class="paging"><a href="/w3school/fi/html/dialogs/"><small>Edellinen oppitunti</small>Painikkeet, valintaikkunat ja tarkennus</a><a href="/w3school/fi/html/inclusive/"><small>Seuraava oppitunti</small>Saavutettavuus vuorovaikutuksen kautta</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

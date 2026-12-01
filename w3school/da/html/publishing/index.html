@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="da" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>Ydeevne og opdagelse · HTML i billeder · WikiFig</title>
+<meta name="description" content="Doven indlæsning lader browseren udsætte et billede uden for skærmen. Reserver dens dimensioner, så teksten bliver siddende.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/da/html/publishing/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/atlas.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/da/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/da/html/">HTML</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/da/html/publishing/">Ydeevne og opdagelse</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="Kursusoversigt"><i class="sidebar-icon" aria-hidden="true"></i><span>Kursusoversigt</span></summary><nav aria-label="Kursusoversigt"><a class="lesson-link" href="/w3school/da/html/"><span>Kursusoversigt</span></a><section><h3>Struktur og tekst</h3><a class="lesson-link" href="/w3school/da/html/first-page/"><span class="ordinal">01</span><span>Hvor begynder en side?</span></a><a class="lesson-link" href="/w3school/da/html/dom-tree/"><span class="ordinal">02</span><span>Hvordan bliver tags til et træ?</span></a><a class="lesson-link" href="/w3school/da/html/text/"><span class="ordinal">03</span><span>Giv ordene et hierarki</span></a><a class="lesson-link" href="/w3school/da/html/lists/"><span class="ordinal">04</span><span>Hvornår betyder rækkefølgen noget?</span></a></section><section><h3>Links og data</h3><a class="lesson-link" href="/w3school/da/html/links/"><span class="ordinal">05</span><span>Hvordan finder et link sit mål?</span></a><a class="lesson-link" href="/w3school/da/html/images/"><span class="ordinal">06</span><span>Hvad sker der, hvis et billede mangler?</span></a><a class="lesson-link" href="/w3school/da/html/tables/"><span class="ordinal">07</span><span>Læs en tabel for række og kolonne</span></a><a class="lesson-link" href="/w3school/da/html/styles/"><span class="ordinal">08</span><span>Hvilke elementer deler en stil?</span></a></section><section><h3>Layout og interaktion</h3><a class="lesson-link" href="/w3school/da/html/landmarks/"><span class="ordinal">09</span><span>Giv siden et kort</span></a><a class="lesson-link" href="/w3school/da/html/forms/"><span class="ordinal">10</span><span>Tilslut en etiket til et felt</span></a><a class="lesson-link" href="/w3school/da/html/details/"><span class="ordinal">11</span><span>Afslør en skjult observation</span></a><a class="lesson-link" href="/w3school/da/html/field-guide/"><span class="ordinal">12</span><span>Byg din egen feltguide</span></a></section><section><h3>Illustrerede kapitler</h3><a class="lesson-link" href="/w3school/da/html/markup/"><span class="ordinal">13</span><span>Filer, elementer og attributter</span></a><a class="lesson-link" href="/w3school/da/html/reading/"><span class="ordinal">14</span><span>Tekst, citater og karakterer</span></a><a class="lesson-link" href="/w3school/da/html/type-and-color/"><span class="ordinal">15</span><span>Læsetype og blanding af farver</span></a><a class="lesson-link" href="/w3school/da/html/paint/"><span class="ordinal">16</span><span>Farve og CSS</span></a><a class="lesson-link" href="/w3school/da/html/paths/"><span class="ordinal">17</span><span>Links, stier og indlejrede sider</span></a><a class="lesson-link" href="/w3school/da/html/image-tools/"><span class="ordinal">18</span><span>Billeder og responsive kilder</span></a><a class="lesson-link" href="/w3school/da/html/table-lab/"><span class="ordinal">19</span><span>Anatomi af et bord</span></a><a class="lesson-link" href="/w3school/da/html/page-layout/"><span class="ordinal">20</span><span>Layout og responsivt design</span></a><a class="lesson-link" href="/w3school/da/html/form-controls/"><span class="ordinal">21</span><span>Valg af en formularkontrol</span></a><a class="lesson-link" href="/w3school/da/html/input-reference/"><span class="ordinal">22</span><span>Inputtyper og indsendelsesdetaljer</span></a><a class="lesson-link" href="/w3school/da/html/dialogs/"><span class="ordinal">23</span><span>Knapper, dialoger og fokus</span></a><a class="lesson-link" href="/w3school/da/html/vector-media/"><span class="ordinal">24</span><span>Grafik, video og lyd</span></a><a class="lesson-link" href="/w3school/da/html/inclusive/"><span class="ordinal">25</span><span>Tilgængelighed ved interaktion</span></a><a class="lesson-link" href="/w3school/da/html/browser-apis/"><span class="ordinal">26</span><span>Browser API&#x27;er i billeder</span></a><a class="lesson-link" href="/w3school/da/html/publishing/" aria-current="page"><span class="ordinal">27</span><span>Ydeevne og opdagelse</span></a><div class="topic-links" role="group" aria-label="Emner i dette kapitel"><a class="" href="#loading">Indlæs nu eller senere</a><a class="" href="#search">En side i søgeresultaterne</a><a class="" href="#language">Sprog, skrift og region</a><a class="" href="#http">Forespørgsler, metoder og status</a><a class="" href="#units">Konvertering af pixels og ems</a></div></section><section><h3>Projekter og reference</h3><a class="lesson-link" href="/w3school/da/html/mini-projects/"><span class="ordinal">28</span><span>Otte visuelle projekter</span></a><a class="lesson-link" href="/w3school/da/html/field-reference/"><span class="ordinal">29</span><span>Visuel HTML-reference</span></a><a class="lesson-link" href="/w3school/da/html/reference-map/"><span class="ordinal">30</span><span>Fra spørgsmål til reference</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>Ydeevne og opdagelse</h1></header><section class="topic-card" id="loading">
+  <h2>Indlæs nu eller senere</h2>
+  <p>Doven indlæsning lader browseren udsætte et billede uden for skærmen. Reserver dens dimensioner, så teksten bliver siddende.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML-kilde</h3><pre dir="ltr"><code>&lt;img src=&quot;moon.webp&quot; alt=&quot;Moon&quot;
+ width=&quot;320&quot; height=&quot;160&quot; loading=&quot;lazy&quot;&gt;</code></pre></div>
+    <div class="topic-result"><h3>Diagram</h3><iframe title="Indlæs nu eller senere · Diagram" src="/w3school/assets/demos/html/publishing/loading.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="search">
+  <h2>En side i søgeresultaterne</h2>
+  <p>En beskrivende titel og et resumé hjælper en læser med at genkende emnet. Eksemplet viser et muligt søgeuddrag.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML-kilde</h3><pre dir="ltr"><code>&lt;title&gt;Moonrise map · Atlas&lt;/title&gt;
+&lt;meta name=&quot;description&quot; content=&quot;Find the Moon at 21:00 UTC.&quot;&gt;</code></pre></div>
+    <div class="topic-result"><h3>Diagram</h3><iframe title="En side i søgeresultaterne · Diagram" src="/w3school/assets/demos/html/publishing/search.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="language">
+  <h2>Sprog, skrift og region</h2>
+  <p>Det første undertag identificerer sproget. Et valgfrit script eller område gør tagget mere specifikt. Marker tekstretning separat.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML-kilde</h3><pre dir="ltr"><code>&lt;p lang=&quot;zh-Hant&quot;&gt;月亮&lt;/p&gt;
+&lt;p lang=&quot;en-GB&quot;&gt;Moon&lt;/p&gt;
+&lt;p lang=&quot;ar&quot; dir=&quot;rtl&quot;&gt;القمر&lt;/p&gt;</code></pre><div class="topic-editor" hidden data-edit="Rediger HTML" data-run="Vis resultat" data-retry="Prøv igen"><textarea aria-label="Rediger HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Rediger HTML</button><button type="button" data-reset-topic>Nulstil</button></div></div>
+    <div class="topic-result"><h3>Browser forhåndsvisning</h3><iframe title="Sprog, skrift og region · Browser forhåndsvisning" src="/w3school/assets/demos/html/publishing/language.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+<a class="topic-reference" href="https://www.w3schools.com/tags/ref_language_codes.asp">W3Schools · Sprog, skrift og region</a></section>
+<section class="topic-card" id="http">
+  <h2>Forespørgsler, metoder og status</h2>
+  <p>GET henter en ressource. POST sender data til behandling. Svaret har en status; sammenligne succes, omdirigering og manglende ressource.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTTP</h3><pre dir="ltr"><code>GET /moon.html HTTP/1.1
+Host: atlas.example</code></pre></div>
+    <div class="topic-result"><h3>Diagram</h3><iframe title="Forespørgsler, metoder og status · Diagram" src="/w3school/assets/demos/html/publishing/http.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+<a class="topic-reference" href="https://www.w3schools.com/tags/ref_httpmessages.asp">W3Schools · Forespørgsler, metoder og status</a></section>
+<section class="topic-card" id="units">
+  <h2>Konvertering af pixels og ems</h2>
+  <p>For skriftstørrelse bruger em den overordnede skriftstørrelse. Skift forældrestørrelsen og se, at den samme faktor giver et andet pixelresultat.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML-kilde</h3><pre dir="ltr"><code>&lt;div style=&quot;font-size:16px&quot;&gt;&lt;b style=&quot;font-size:1.5em&quot;&gt;Aa&lt;/b&gt;&lt;/div&gt;</code></pre></div>
+    <div class="topic-result"><h3>Diagram</h3><iframe title="Konvertering af pixels og ems · Diagram" src="/w3school/assets/demos/html/publishing/units.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+<a class="topic-reference" href="https://www.w3schools.com/tags/ref_pxtoemconversion.asp">W3Schools · Konvertering af pixels og ems</a></section>
+<nav class="paging"><a href="/w3school/da/html/browser-apis/"><small>Forrige lektion</small>Browser API&#x27;er i billeder</a><a href="/w3school/da/html/mini-projects/"><small>Næste lektion</small>Otte visuelle projekter</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

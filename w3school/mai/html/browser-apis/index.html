@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="mai" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>चित्र मे ब्राउज़र एपीआई · चित्र में एचटीएमएल · WikiFig</title>
+<meta name="description" content="बटन पर क्लिक करू। हैंडलर एकटा आउटपुट नोड बदलैत अछि; बाकी पृष्ठ अपन जगह पर रहैत अछि।">
+<link rel="canonical" href="https://wikifig.github.io/w3school/mai/html/browser-apis/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/atlas.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/mai/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/mai/html/">HTML</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/mai/html/browser-apis/">चित्र मे ब्राउज़र एपीआई</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="पाठ्यक्रम के रूपरेखा"><i class="sidebar-icon" aria-hidden="true"></i><span>पाठ्यक्रम के रूपरेखा</span></summary><nav aria-label="पाठ्यक्रम के रूपरेखा"><a class="lesson-link" href="/w3school/mai/html/"><span>पाठ्यक्रम अवलोकन</span></a><section><h3>संरचना एवं पाठ</h3><a class="lesson-link" href="/w3school/mai/html/first-page/"><span class="ordinal">01</span><span>कोनो पन्ना कतय सँ शुरू होइत अछि ?</span></a><a class="lesson-link" href="/w3school/mai/html/dom-tree/"><span class="ordinal">02</span><span>टैग कोना गाछ बनि जाइत अछि ?</span></a><a class="lesson-link" href="/w3school/mai/html/text/"><span class="ordinal">03</span><span>शब्दक पदानुक्रम दियौक</span></a><a class="lesson-link" href="/w3school/mai/html/lists/"><span class="ordinal">04</span><span>आदेश कहिया मायने रखैत अछि?</span></a></section><section><h3>लिंक आ डाटा</h3><a class="lesson-link" href="/w3school/mai/html/links/"><span class="ordinal">05</span><span>कोनो कड़ी के अपन लक्ष्य कोना भेटैत छैक?</span></a><a class="lesson-link" href="/w3school/mai/html/images/"><span class="ordinal">06</span><span>जँ कोनो छवि गायब भ&#x27; जाय त&#x27; की होयत?</span></a><a class="lesson-link" href="/w3school/mai/html/tables/"><span class="ordinal">07</span><span>कोनो तालिकाकेँ पंक्ति आ स्तम्भसँ पढ़ू</span></a><a class="lesson-link" href="/w3school/mai/html/styles/"><span class="ordinal">08</span><span>कोन-कोन तत्व कोनो शैली के साझा करैत अछि ?</span></a></section><section><h3>लेआउट आ बातचीत</h3><a class="lesson-link" href="/w3school/mai/html/landmarks/"><span class="ordinal">09</span><span>पृष्ठ के नक्शा दे</span></a><a class="lesson-link" href="/w3school/mai/html/forms/"><span class="ordinal">10</span><span>कोनो लेबलकेँ कोनो फील्डसँ जोड़ू</span></a><a class="lesson-link" href="/w3school/mai/html/details/"><span class="ordinal">11</span><span>एकटा नुकायल अवलोकन उजागर करू</span></a><a class="lesson-link" href="/w3school/mai/html/field-guide/"><span class="ordinal">12</span><span>अपन फील्ड गाइड बनाउ</span></a></section><section><h3>सचित्र अध्याय</h3><a class="lesson-link" href="/w3school/mai/html/markup/"><span class="ordinal">13</span><span>फाइल, तत्व आ विशेषता</span></a><a class="lesson-link" href="/w3school/mai/html/reading/"><span class="ordinal">14</span><span>पाठ, उद्धरण एवं वर्ण</span></a><a class="lesson-link" href="/w3school/mai/html/type-and-color/"><span class="ordinal">15</span><span>पढ़बाक प्रकार आ रंग मिलाब</span></a><a class="lesson-link" href="/w3school/mai/html/paint/"><span class="ordinal">16</span><span>रंग आ सीएसएस</span></a><a class="lesson-link" href="/w3school/mai/html/paths/"><span class="ordinal">17</span><span>लिंक, पथ एवं एम्बेडेड पेज</span></a><a class="lesson-link" href="/w3school/mai/html/image-tools/"><span class="ordinal">18</span><span>छवि आ उत्तरदायी स्रोत</span></a><a class="lesson-link" href="/w3school/mai/html/table-lab/"><span class="ordinal">19</span><span>एक तालिका के शरीर रचना विज्ञान</span></a><a class="lesson-link" href="/w3school/mai/html/page-layout/"><span class="ordinal">20</span><span>लेआउट आ रिस्पांसिव डिजाइन</span></a><a class="lesson-link" href="/w3school/mai/html/form-controls/"><span class="ordinal">21</span><span>एकटा फॉर्म कंट्रोल चुनब</span></a><a class="lesson-link" href="/w3school/mai/html/input-reference/"><span class="ordinal">22</span><span>इनपुट प्रकार एवं सबमिशन विवरण</span></a><a class="lesson-link" href="/w3school/mai/html/dialogs/"><span class="ordinal">23</span><span>बटन, संवाद आ फोकस</span></a><a class="lesson-link" href="/w3school/mai/html/vector-media/"><span class="ordinal">24</span><span>ग्राफिक्स, वीडियो आ साउंड</span></a><a class="lesson-link" href="/w3school/mai/html/inclusive/"><span class="ordinal">25</span><span>बातचीत द्वारा सुलभता</span></a><a class="lesson-link" href="/w3school/mai/html/browser-apis/" aria-current="page"><span class="ordinal">26</span><span>चित्र मे ब्राउज़र एपीआई</span></a><div class="topic-links" role="group" aria-label="एहि अध्याय मे विषय"><a class="" href="#javascript">मार्कअप, घटना, अपडेट</a><a class="" href="#geolocation">भू-स्थान एवं अनुमति</a><a class="" href="#drag">घसीटब आ छोड़ू</a><a class="" href="#popover">एकटा पॉपओवर खोलब आ बर्खास्त करब</a><a class="" href="#storage">स्थानीय आ सत्र भंडारण</a><a class="" href="#worker">मुख्य धागा स काज के स्थानांतरित करब</a><a class="" href="#events">सर्वर द्वारा भेजल गेल घटना</a></div><a class="lesson-link" href="/w3school/mai/html/publishing/"><span class="ordinal">27</span><span>प्रदर्शन एवं खोज</span></a></section><section><h3>परियोजना एवं सन्दर्भ</h3><a class="lesson-link" href="/w3school/mai/html/mini-projects/"><span class="ordinal">28</span><span>आठ दृश्य परियोजना</span></a><a class="lesson-link" href="/w3school/mai/html/field-reference/"><span class="ordinal">29</span><span>दृश्य एचटीएमएल संदर्भ</span></a><a class="lesson-link" href="/w3school/mai/html/reference-map/"><span class="ordinal">30</span><span>प्रश्न स सन्दर्भ तक</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>चित्र मे ब्राउज़र एपीआई</h1></header><section class="topic-card" id="javascript">
+  <h2>मार्कअप, घटना, अपडेट</h2>
+  <p>बटन पर क्लिक करू। हैंडलर एकटा आउटपुट नोड बदलैत अछि; बाकी पृष्ठ अपन जगह पर रहैत अछि।</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>एचटीएमएल स्रोत</h3><pre dir="ltr"><code>&lt;button id=&quot;add&quot;&gt;+1&lt;/button&gt; &lt;output id=&quot;n&quot;&gt;0&lt;/output&gt;
+&lt;script&gt;add.onclick = () =&gt; { n.value = Number(n.value) + 1 };&lt;/script&gt;</code></pre><div class="topic-editor" hidden data-edit="एचटीएमएल संपादित करू" data-run="परिणाम दिखाएँ" data-retry="फेर कोशिश करू"><textarea aria-label="एचटीएमएल संपादित करू" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>एचटीएमएल संपादित करू</button><button type="button" data-reset-topic>रीसेट करू</button></div></div>
+    <div class="topic-result"><h3>ब्राउज़र पूर्वावलोकन</h3><iframe title="मार्कअप, घटना, अपडेट · ब्राउज़र पूर्वावलोकन" src="/w3school/assets/demos/html/browser-apis/javascript.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="geolocation">
+  <h2>भू-स्थान एवं अनुमति</h2>
+  <p>ब्राउज़र निर्देशांक वापस करय सं पहिने अनुमति मांगैत अछि. ई नमूना निर्देशांक सफलता के प्रतिक्रिया के दर्शाबै छै.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>JavaScript</h3><pre dir="ltr"><code>navigator.geolocation.getCurrentPosition(
+  p =&gt; draw(p.coords.latitude, p.coords.longitude),
+  e =&gt; showError(e.code)
+);</code></pre></div>
+    <div class="topic-result"><h3>आरेख</h3><iframe title="भू-स्थान एवं अनुमति · आरेख" src="/w3school/assets/demos/html/browser-apis/geolocation.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="drag">
+  <h2>घसीटब आ छोड़ू</h2>
+  <p>तारा के लक्ष्य पर खींचू या क्लिक क के चुनू। ड्रॉप टारगेट ड्रैगओवर रद्द क&#x27; दैत अछि जाहि सँ ओ ड्रॉप केँ स्वीकार क&#x27; सकैत अछि.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>एचटीएमएल स्रोत</h3><pre dir="ltr"><code>&lt;button draggable=&quot;true&quot; id=&quot;star&quot;&gt;★&lt;/button&gt;
+&lt;button id=&quot;zone&quot;&gt;▢&lt;/button&gt;
+&lt;script&gt;
+star.ondragstart = e =&gt; e.dataTransfer.setData(&quot;text/plain&quot;,&quot;★&quot;);
+zone.ondragover = e =&gt; e.preventDefault();
+zone.ondrop = e =&gt; { e.preventDefault(); zone.textContent=e.dataTransfer.getData(&quot;text/plain&quot;); };
+star.onclick = () =&gt; zone.focus(); zone.onclick = () =&gt; zone.textContent=&quot;★&quot;;
+&lt;/script&gt;</code></pre><div class="topic-editor" hidden data-edit="एचटीएमएल संपादित करू" data-run="परिणाम दिखाएँ" data-retry="फेर कोशिश करू"><textarea aria-label="एचटीएमएल संपादित करू" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>एचटीएमएल संपादित करू</button><button type="button" data-reset-topic>रीसेट करू</button></div></div>
+    <div class="topic-result"><h3>ब्राउज़र पूर्वावलोकन</h3><iframe title="घसीटब आ छोड़ू · ब्राउज़र पूर्वावलोकन" src="/w3school/assets/demos/html/browser-apis/drag.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="popover">
+  <h2>एकटा पॉपओवर खोलब आ बर्खास्त करब</h2>
+  <p>नोट खोलू, फेर एस्केप दबाउ अथवा बाहर क्लिक करू। कोनों पॉपओवर कें बिना कस्टम इवेंट हैंडलर कें बर्खास्त कैल जा सकय छै.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>एचटीएमएल स्रोत</h3><pre dir="ltr"><code>&lt;button popovertarget=&quot;note&quot;&gt;☾ ?&lt;/button&gt;
+&lt;div popover id=&quot;note&quot;&gt;☾　21:00 UTC&lt;/div&gt;</code></pre><div class="topic-editor" hidden data-edit="एचटीएमएल संपादित करू" data-run="परिणाम दिखाएँ" data-retry="फेर कोशिश करू"><textarea aria-label="एचटीएमएल संपादित करू" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>एचटीएमएल संपादित करू</button><button type="button" data-reset-topic>रीसेट करू</button></div></div>
+    <div class="topic-result"><h3>ब्राउज़र पूर्वावलोकन</h3><iframe title="एकटा पॉपओवर खोलब आ बर्खास्त करब · ब्राउज़र पूर्वावलोकन" src="/w3school/assets/demos/html/browser-apis/popover.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="storage">
+  <h2>स्थानीय आ सत्र भंडारण</h2>
+  <p>दुनू कुंजी द्वारा स्ट्रिंग संग्रहीत करैत अछि। स्थानीय भंडारण टैब सं बेसी दिन जीवित भ सकैत अछि; सत्र भंडारण ओहि टैब सत्रक अछि. बक्सा मे एकटा सहेजल गेल कुंजी आओर ओकर वापस कएल गेल मान देखाओल गेल अछि.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>JavaScript</h3><pre dir="ltr"><code>localStorage.setItem(&quot;sky&quot;,&quot;Moon&quot;);
+localStorage.getItem(&quot;sky&quot;); // &quot;Moon&quot;
+sessionStorage.setItem(&quot;step&quot;,&quot;2&quot;);</code></pre></div>
+    <div class="topic-result"><h3>आरेख</h3><iframe title="स्थानीय आ सत्र भंडारण · आरेख" src="/w3school/assets/demos/html/browser-apis/storage.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="worker">
+  <h2>मुख्य धागा स काज के स्थानांतरित करब</h2>
+  <p>कोनो मजदूर के नंबर भेजू आ रिजल्ट मैसेज के रूप में प्राप्त करू। मजदूर सीधा दस्तावेज कें अपडेट नहि कयर सकय छै.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>JavaScript</h3><pre dir="ltr"><code>// main.js
+const w = new Worker(&quot;double.js&quot;);
+w.onmessage = e =&gt; display(e.data);
+w.postMessage(21);
+// double.js
+onmessage = e =&gt; postMessage(e.data * 2);</code></pre></div>
+    <div class="topic-result"><h3>आरेख</h3><iframe title="मुख्य धागा स काज के स्थानांतरित करब · आरेख" src="/w3school/assets/demos/html/browser-apis/worker.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="events">
+  <h2>सर्वर द्वारा भेजल गेल घटना</h2>
+  <p>एकटा लगातार कनेक्शन सर्वर सं ब्राउज़र मे अनेक घटनाक कें ल क चलएयत छै. धारा के स्थानीय चित्रण के माध्यम स कदम रखबाक लेल तीर पर क्लिक करू.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>JavaScript</h3><pre dir="ltr"><code>const stream = new EventSource(&quot;/sky-stream&quot;);
+stream.onmessage = e =&gt; display(e.data);
+// server: text/event-stream
+// data: 21:01 followed by a blank line</code></pre></div>
+    <div class="topic-result"><h3>आरेख</h3><iframe title="सर्वर द्वारा भेजल गेल घटना · आरेख" src="/w3school/assets/demos/html/browser-apis/events.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<nav class="paging"><a href="/w3school/mai/html/inclusive/"><small>पिछला पाठ</small>बातचीत द्वारा सुलभता</a><a href="/w3school/mai/html/publishing/"><small>अगिला पाठ</small>प्रदर्शन एवं खोज</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

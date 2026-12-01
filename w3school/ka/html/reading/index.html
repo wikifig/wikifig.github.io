@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="ka" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>ტექსტი, ციტატები და სიმბოლოები · HTML სურათებში · WikiFig</title>
+<meta name="description" content="შეადარეთ ჩვეულებრივი ტექსტი იმავე სივრცეებით და სტრიქონის წყვეტა წინა.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/ka/html/reading/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/atlas.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/ka/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/ka/html/">HTML</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/ka/html/reading/">ტექსტი, ციტატები და სიმბოლოები</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="კურსის მონახაზი"><i class="sidebar-icon" aria-hidden="true"></i><span>კურსის მონახაზი</span></summary><nav aria-label="კურსის მონახაზი"><a class="lesson-link" href="/w3school/ka/html/"><span>კურსის მიმოხილვა</span></a><section><h3>სტრუქტურა და ტექსტი</h3><a class="lesson-link" href="/w3school/ka/html/first-page/"><span class="ordinal">01</span><span>სად იწყება გვერდი?</span></a><a class="lesson-link" href="/w3school/ka/html/dom-tree/"><span class="ordinal">02</span><span>როგორ ხდება ტეგები ხედ?</span></a><a class="lesson-link" href="/w3school/ka/html/text/"><span class="ordinal">03</span><span>მიეცით სიტყვებს იერარქია</span></a><a class="lesson-link" href="/w3school/ka/html/lists/"><span class="ordinal">04</span><span>როდის აქვს მნიშვნელობა შეკვეთას?</span></a></section><section><h3>ბმულები და მონაცემები</h3><a class="lesson-link" href="/w3school/ka/html/links/"><span class="ordinal">05</span><span>როგორ პოულობს ბმული თავის სამიზნეს?</span></a><a class="lesson-link" href="/w3school/ka/html/images/"><span class="ordinal">06</span><span>რა მოხდება, თუ სურათი აკლია?</span></a><a class="lesson-link" href="/w3school/ka/html/tables/"><span class="ordinal">07</span><span>წაიკითხეთ ცხრილი მწკრივისა და სვეტის მიხედვით</span></a><a class="lesson-link" href="/w3school/ka/html/styles/"><span class="ordinal">08</span><span>რომელი ელემენტები იზიარებენ სტილს?</span></a></section><section><h3>განლაგება და ურთიერთქმედება</h3><a class="lesson-link" href="/w3school/ka/html/landmarks/"><span class="ordinal">09</span><span>მიეცით გვერდს რუკა</span></a><a class="lesson-link" href="/w3school/ka/html/forms/"><span class="ordinal">10</span><span>დააკავშირეთ ლეიბლი ველთან</span></a><a class="lesson-link" href="/w3school/ka/html/details/"><span class="ordinal">11</span><span>გამოავლინეთ ფარული დაკვირვება</span></a><a class="lesson-link" href="/w3school/ka/html/field-guide/"><span class="ordinal">12</span><span>შექმენით თქვენი საკუთარი საველე სახელმძღვანელო</span></a></section><section><h3>ილუსტრირებული თავები</h3><a class="lesson-link" href="/w3school/ka/html/markup/"><span class="ordinal">13</span><span>ფაილები, ელემენტები და ატრიბუტები</span></a><a class="lesson-link" href="/w3school/ka/html/reading/" aria-current="page"><span class="ordinal">14</span><span>ტექსტი, ციტატები და სიმბოლოები</span></a><div class="topic-links" role="group" aria-label="თემები ამ თავში"><a class="" href="#paragraphs">აბზაცები, წყვეტები და წინასწარ ფორმატირებული ტექსტი</a><a class="" href="#format">მნიშვნელობა და ფორმატირება</a><a class="" href="#quotes">მოკლე და გრძელი ციტატები</a><a class="" href="#computer-code">შეყვანა, კოდი და გამომავალი</a><a class="" href="#entities">სუბიექტები და სიმბოლოები</a><a class="" href="#utf8">კოდირება და emoji</a></div><a class="lesson-link" href="/w3school/ka/html/type-and-color/"><span class="ordinal">15</span><span>კითხვის ტიპი და ფერების შერევა</span></a><a class="lesson-link" href="/w3school/ka/html/paint/"><span class="ordinal">16</span><span>ფერი და CSS</span></a><a class="lesson-link" href="/w3school/ka/html/paths/"><span class="ordinal">17</span><span>ბმულები, ბილიკები და ჩაშენებული გვერდები</span></a><a class="lesson-link" href="/w3school/ka/html/image-tools/"><span class="ordinal">18</span><span>სურათები და საპასუხო წყაროები</span></a><a class="lesson-link" href="/w3school/ka/html/table-lab/"><span class="ordinal">19</span><span>მაგიდის ანატომია</span></a><a class="lesson-link" href="/w3school/ka/html/page-layout/"><span class="ordinal">20</span><span>განლაგება და საპასუხო დიზაინი</span></a><a class="lesson-link" href="/w3school/ka/html/form-controls/"><span class="ordinal">21</span><span>ფორმის კონტროლის არჩევა</span></a><a class="lesson-link" href="/w3school/ka/html/input-reference/"><span class="ordinal">22</span><span>შეყვანის ტიპები და წარდგენის დეტალები</span></a><a class="lesson-link" href="/w3school/ka/html/dialogs/"><span class="ordinal">23</span><span>ღილაკები, დიალოგები და ფოკუსი</span></a><a class="lesson-link" href="/w3school/ka/html/vector-media/"><span class="ordinal">24</span><span>გრაფიკა, ვიდეო და ხმა</span></a><a class="lesson-link" href="/w3school/ka/html/inclusive/"><span class="ordinal">25</span><span>ხელმისაწვდომობა ურთიერთქმედებით</span></a><a class="lesson-link" href="/w3school/ka/html/browser-apis/"><span class="ordinal">26</span><span>ბრაუზერის API-ები სურათებში</span></a><a class="lesson-link" href="/w3school/ka/html/publishing/"><span class="ordinal">27</span><span>შესრულება და აღმოჩენა</span></a></section><section><h3>პროექტები და მითითებები</h3><a class="lesson-link" href="/w3school/ka/html/mini-projects/"><span class="ordinal">28</span><span>რვა ვიზუალური პროექტი</span></a><a class="lesson-link" href="/w3school/ka/html/field-reference/"><span class="ordinal">29</span><span>ვიზუალური HTML მითითება</span></a><a class="lesson-link" href="/w3school/ka/html/reference-map/"><span class="ordinal">30</span><span>კითხვიდან მითითებამდე</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>ტექსტი, ციტატები და სიმბოლოები</h1></header><section class="topic-card" id="paragraphs">
+  <h2>აბზაცები, წყვეტები და წინასწარ ფორმატირებული ტექსტი</h2>
+  <p>შეადარეთ ჩვეულებრივი ტექსტი იმავე სივრცეებით და სტრიქონის წყვეტა წინა.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML წყარო</h3><pre dir="ltr"><code>&lt;p&gt;A    B
+C    D&lt;/p&gt;
+&lt;pre&gt;A    B
+C    D&lt;/pre&gt;</code></pre><div class="topic-editor" hidden data-edit="HTML-ის რედაქტირება" data-run="შედეგის ჩვენება" data-retry="სცადეთ ხელახლა"><textarea aria-label="HTML-ის რედაქტირება" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTML-ის რედაქტირება</button><button type="button" data-reset-topic>გადატვირთვა</button></div></div>
+    <div class="topic-result"><h3>ბრაუზერის გადახედვა</h3><iframe title="აბზაცები, წყვეტები და წინასწარ ფორმატირებული ტექსტი · ბრაუზერის გადახედვა" src="/w3school/assets/demos/html/reading/paragraphs.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="format">
+  <h2>მნიშვნელობა და ფორმატირება</h2>
+  <p>სუბსკრიპტი ზის საბაზისო ხაზის ქვემოთ და მაჩვენებელი მის ზემოთ. ძლიერი და em გადმოსცემენ მნიშვნელობას და აქცენტს.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML წყარო</h3><pre dir="ltr"><code>&lt;p&gt;H&lt;sub&gt;2&lt;/sub&gt;O · 2&lt;sup&gt;3&lt;/sup&gt;&lt;/p&gt;
+&lt;strong&gt;Alert&lt;/strong&gt; &lt;em&gt;now&lt;/em&gt; &lt;mark&gt;12:30&lt;/mark&gt;
+&lt;del&gt;3&lt;/del&gt; &lt;ins&gt;4&lt;/ins&gt; &lt;small&gt;km&lt;/small&gt;</code></pre><div class="topic-editor" hidden data-edit="HTML-ის რედაქტირება" data-run="შედეგის ჩვენება" data-retry="სცადეთ ხელახლა"><textarea aria-label="HTML-ის რედაქტირება" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTML-ის რედაქტირება</button><button type="button" data-reset-topic>გადატვირთვა</button></div></div>
+    <div class="topic-result"><h3>ბრაუზერის გადახედვა</h3><iframe title="მნიშვნელობა და ფორმატირება · ბრაუზერის გადახედვა" src="/w3school/assets/demos/html/reading/format.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="quotes">
+  <h2>მოკლე და გრძელი ციტატები</h2>
+  <p>მოკლე ციტატა რჩება ხაზზე. ბლოკის ციტატა იწყებს ცალკე ბლოკს; დაასახელეთ ნაწარმოების სახელები.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML წყარო</h3><pre dir="ltr"><code>&lt;p&gt;&lt;q&gt;Look up.&lt;/q&gt; — &lt;cite&gt;Night Atlas&lt;/cite&gt;&lt;/p&gt;
+&lt;blockquote&gt;One lamp, two shadows.&lt;/blockquote&gt;</code></pre><div class="topic-editor" hidden data-edit="HTML-ის რედაქტირება" data-run="შედეგის ჩვენება" data-retry="სცადეთ ხელახლა"><textarea aria-label="HTML-ის რედაქტირება" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTML-ის რედაქტირება</button><button type="button" data-reset-topic>გადატვირთვა</button></div></div>
+    <div class="topic-result"><h3>ბრაუზერის გადახედვა</h3><iframe title="მოკლე და გრძელი ციტატები · ბრაუზერის გადახედვა" src="/w3school/assets/demos/html/reading/quotes.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="computer-code">
+  <h2>შეყვანა, კოდი და გამომავალი</h2>
+  <p>გასაღებს, პროგრამის ფრაგმენტს და შედეგს განსხვავებული როლები აქვთ, მაშინაც კი, თუ მათი შრიფტები ერთმანეთს ჰგავს.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML წყარო</h3><pre dir="ltr"><code>&lt;kbd&gt;Enter&lt;/kbd&gt; → &lt;code&gt;2 + 3&lt;/code&gt; → &lt;samp&gt;5&lt;/samp&gt;</code></pre><div class="topic-editor" hidden data-edit="HTML-ის რედაქტირება" data-run="შედეგის ჩვენება" data-retry="სცადეთ ხელახლა"><textarea aria-label="HTML-ის რედაქტირება" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTML-ის რედაქტირება</button><button type="button" data-reset-topic>გადატვირთვა</button></div></div>
+    <div class="topic-result"><h3>ბრაუზერის გადახედვა</h3><iframe title="შეყვანა, კოდი და გამომავალი · ბრაუზერის გადახედვა" src="/w3school/assets/demos/html/reading/computer-code.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="entities">
+  <h2>სუბიექტები და სიმბოლოები</h2>
+  <p>გაქცევის ნაკლები ნიშანი გამოჩნდება ტექსტად. რიცხვითი მითითება და პირდაპირი ვარსკვლავი აჩვენებს ერთსა და იმავე სიმბოლოს.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML წყარო</h3><pre dir="ltr"><code>&lt;p&gt;&amp;lt;h1&amp;gt; · &amp;amp; · &amp;copy;&lt;/p&gt;
+&lt;p&gt;&amp;#9733; = ★&lt;/p&gt;</code></pre><div class="topic-editor" hidden data-edit="HTML-ის რედაქტირება" data-run="შედეგის ჩვენება" data-retry="სცადეთ ხელახლა"><textarea aria-label="HTML-ის რედაქტირება" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTML-ის რედაქტირება</button><button type="button" data-reset-topic>გადატვირთვა</button></div></div>
+    <div class="topic-result"><h3>ბრაუზერის გადახედვა</h3><iframe title="სუბიექტები და სიმბოლოები · ბრაუზერის გადახედვა" src="/w3school/assets/demos/html/reading/entities.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="utf8">
+  <h2>კოდირება და emoji</h2>
+  <p>UTF-8 წარმოადგენს სიმბოლოს ერთი ან მეტი ბაიტით. მთვარე იყენებს ოთხ ბაიტს.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML წყარო</h3><pre dir="ltr"><code>&lt;meta charset=&quot;utf-8&quot;&gt;
+&lt;p&gt;🌙&lt;/p&gt;</code></pre></div>
+    <div class="topic-result"><h3>დიაგრამა</h3><iframe title="კოდირება და emoji · დიაგრამა" src="/w3school/assets/demos/html/reading/utf8.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+<a class="topic-reference" href="https://www.w3schools.com/tags/ref_charactersets.asp">W3Schools · კოდირება და emoji</a></section>
+<nav class="paging"><a href="/w3school/ka/html/markup/"><small>წინა გაკვეთილი</small>ფაილები, ელემენტები და ატრიბუტები</a><a href="/w3school/ka/html/type-and-color/"><small>შემდეგი გაკვეთილი</small>კითხვის ტიპი და ფერების შერევა</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

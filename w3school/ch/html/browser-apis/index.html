@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="ch" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>APIs gi i browser gi i litråtu siha · HTML gi i litråtu siha · WikiFig</title>
+<meta name="description" content="Påcha i boton. I manehante ha na&#x27;lå&#x27;la&#x27; un nodu gi i output; i pumalu na påtten i pahina gaige ha&#x27; gi i lugat-ña.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/ch/html/browser-apis/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/atlas.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/ch/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/ch/html/">HTML</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/ch/html/browser-apis/">APIs gi i browser gi i litråtu siha</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="Esplikan i klas"><i class="sidebar-icon" aria-hidden="true"></i><span>Esplikan i klas</span></summary><nav aria-label="Esplikan i klas"><a class="lesson-link" href="/w3school/ch/html/"><span>Inatan i kurso</span></a><section><h3>Estruktura yan tinige&#x27;</h3><a class="lesson-link" href="/w3school/ch/html/first-page/"><span class="ordinal">01</span><span>Manu nai ha tutuhon i pahina?</span></a><a class="lesson-link" href="/w3school/ch/html/dom-tree/"><span class="ordinal">02</span><span>taimanu na i tag siha manmafa&#x27;tinas trongko?</span></a><a class="lesson-link" href="/w3school/ch/html/text/"><span class="ordinal">03</span><span>Na&#x27;i i palabras un lina&#x27;la&#x27;</span></a><a class="lesson-link" href="/w3school/ch/html/lists/"><span class="ordinal">04</span><span>Håfa na tiempo na impottånte i otden?</span></a></section><section><h3>I lina&#x27;la&#x27; yan i dañu</h3><a class="lesson-link" href="/w3school/ch/html/links/"><span class="ordinal">05</span><span>taimanu na siña i lina&#x27;la&#x27; ha sodda&#x27; i puntan-ña?</span></a><a class="lesson-link" href="/w3school/ch/html/images/"><span class="ordinal">06</span><span>Hafa masusedi yanggen malingu i litråtu?</span></a><a class="lesson-link" href="/w3school/ch/html/tables/"><span class="ordinal">07</span><span>Taitai un lamasa gi kada linå&#x27;la&#x27; yan kada kolumna</span></a><a class="lesson-link" href="/w3school/ch/html/styles/"><span class="ordinal">08</span><span>Håfa na elementu siha parehu i estilo-niha?</span></a></section><section><h3>I ma&#x27;pos yan i inetnon</h3><a class="lesson-link" href="/w3school/ch/html/landmarks/"><span class="ordinal">09</span><span>Na&#x27;i i pahina un mapa</span></a><a class="lesson-link" href="/w3school/ch/html/forms/"><span class="ordinal">10</span><span>Na&#x27;daña&#x27; un lepblo gi un lugåt</span></a><a class="lesson-link" href="/w3school/ch/html/details/"><span class="ordinal">11</span><span>Na&#x27;tungo&#x27; un ma&#x27;a&#x27;atan na inatan</span></a><a class="lesson-link" href="/w3school/ch/html/field-guide/"><span class="ordinal">12</span><span>Fa&#x27;tinas i propiu na guinaiyan-mu</span></a></section><section><h3>I kapitulu siha ni&#x27; ma&#x27;ilustra</h3><a class="lesson-link" href="/w3school/ch/html/markup/"><span class="ordinal">13</span><span>File siha, elementu siha yan atributu siha</span></a><a class="lesson-link" href="/w3school/ch/html/reading/"><span class="ordinal">14</span><span>tinige&#x27;, sinangan yan letra siha</span></a><a class="lesson-link" href="/w3school/ch/html/type-and-color/"><span class="ordinal">15</span><span>tinige&#x27; yan håfa na kulot siha</span></a><a class="lesson-link" href="/w3school/ch/html/paint/"><span class="ordinal">16</span><span>Kulot yan CSS</span></a><a class="lesson-link" href="/w3school/ch/html/paths/"><span class="ordinal">17</span><span>I lina&#x27;la&#x27;, i chalan yan i ma&#x27;a&#x27;atan na pahina siha</span></a><a class="lesson-link" href="/w3school/ch/html/image-tools/"><span class="ordinal">18</span><span>I litråtu yan i manma&#x27;å&#x27;ñao na fuetsan-ñiha</span></a><a class="lesson-link" href="/w3school/ch/html/table-lab/"><span class="ordinal">19</span><span>Anatomian i lamasa</span></a><a class="lesson-link" href="/w3school/ch/html/page-layout/"><span class="ordinal">20</span><span>Layout yan disision ni&#x27; siña ma&#x27;usa</span></a><a class="lesson-link" href="/w3school/ch/html/form-controls/"><span class="ordinal">21</span><span>Inayek i form para u makontrola</span></a><a class="lesson-link" href="/w3school/ch/html/input-reference/"><span class="ordinal">22</span><span>Klasin input yan i detalle put i ma&#x27;entrega</span></a><a class="lesson-link" href="/w3school/ch/html/dialogs/"><span class="ordinal">23</span><span>Boton siha, dinanña&#x27; yan focus</span></a><a class="lesson-link" href="/w3school/ch/html/vector-media/"><span class="ordinal">24</span><span>Grafiku, video yan bos</span></a><a class="lesson-link" href="/w3school/ch/html/inclusive/"><span class="ordinal">25</span><span>I inañadi gi i inetnon</span></a><a class="lesson-link" href="/w3school/ch/html/browser-apis/" aria-current="page"><span class="ordinal">26</span><span>APIs gi i browser gi i litråtu siha</span></a><div class="topic-links" role="group" aria-label="I asunto siha gi este na kapitulu"><a class="" href="#javascript">Markup, event, update</a><a class="" href="#geolocation">I lugat yan i permiso</a><a class="" href="#drag">Laknos ya un na&#x27;halom</a><a class="" href="#popover">Ha abri yan ha na&#x27;suha i popover</a><a class="" href="#storage">I lugåt yan i sesion na inatan</a><a class="" href="#worker">Ma na&#x27;suha i che&#x27;cho&#x27; ginen i mas takhilo&#x27; na hilo&#x27;</a><a class="" href="#events">I manmafa&#x27;na&#x27;an na ineppen-ñiha</a></div><a class="lesson-link" href="/w3school/ch/html/publishing/"><span class="ordinal">27</span><span>I fina&#x27;tinas yan i deskubrimiento</span></a></section><section><h3>Prohektos yan referensia</h3><a class="lesson-link" href="/w3school/ch/html/mini-projects/"><span class="ordinal">28</span><span>Ocho na prohektos bisuåt</span></a><a class="lesson-link" href="/w3school/ch/html/field-reference/"><span class="ordinal">29</span><span>HTML na referensia ni&#x27; ma li&#x27;e&#x27;</span></a><a class="lesson-link" href="/w3school/ch/html/reference-map/"><span class="ordinal">30</span><span>ginen i kuestion asta i referensia</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>APIs gi i browser gi i litråtu siha</h1></header><section class="topic-card" id="javascript">
+  <h2>Markup, event, update</h2>
+  <p>Påcha i boton. I manehante ha na&#x27;lå&#x27;la&#x27; un nodu gi i output; i pumalu na påtten i pahina gaige ha&#x27; gi i lugat-ña.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML na fuetsa</h3><pre dir="ltr"><code>&lt;button id=&quot;add&quot;&gt;+1&lt;/button&gt; &lt;output id=&quot;n&quot;&gt;0&lt;/output&gt;
+&lt;script&gt;add.onclick = () =&gt; { n.value = Number(n.value) + 1 };&lt;/script&gt;</code></pre><div class="topic-editor" hidden data-edit="Na&#x27;lå&#x27;la&#x27; i HTML" data-run="Fa&#x27;nu&#x27;i i risulta" data-retry="Påtte ta&#x27;lo"><textarea aria-label="Na&#x27;lå&#x27;la&#x27; i HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Na&#x27;lå&#x27;la&#x27; i HTML</button><button type="button" data-reset-topic>Na&#x27;lå&#x27;la&#x27; ta&#x27;lo</button></div></div>
+    <div class="topic-result"><h3>Preview gi i browser</h3><iframe title="Markup, event, update · Preview gi i browser" src="/w3school/assets/demos/html/browser-apis/javascript.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="geolocation">
+  <h2>I lugat yan i permiso</h2>
+  <p>I browser ha faisen para permisu antes di u na&#x27;hånao i coordinates. Este na sample na koordinat siha ha ilustra un ineppe ni&#x27; maolek.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>JavaScript</h3><pre dir="ltr"><code>navigator.geolocation.getCurrentPosition(
+  p =&gt; draw(p.coords.latitude, p.coords.longitude),
+  e =&gt; showError(e.code)
+);</code></pre></div>
+    <div class="topic-result"><h3>Diagrama</h3><iframe title="I lugat yan i permiso · Diagrama" src="/w3school/assets/demos/html/browser-apis/geolocation.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="drag">
+  <h2>Laknos ya un na&#x27;halom</h2>
+  <p>Laknos i estreyas asta i punta pat un selekta yanggen un ågang. I drop target ha kansela i dragover ya siña ha aksepta i drop.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML na fuetsa</h3><pre dir="ltr"><code>&lt;button draggable=&quot;true&quot; id=&quot;star&quot;&gt;★&lt;/button&gt;
+&lt;button id=&quot;zone&quot;&gt;▢&lt;/button&gt;
+&lt;script&gt;
+star.ondragstart = e =&gt; e.dataTransfer.setData(&quot;text/plain&quot;,&quot;★&quot;);
+zone.ondragover = e =&gt; e.preventDefault();
+zone.ondrop = e =&gt; { e.preventDefault(); zone.textContent=e.dataTransfer.getData(&quot;text/plain&quot;); };
+star.onclick = () =&gt; zone.focus(); zone.onclick = () =&gt; zone.textContent=&quot;★&quot;;
+&lt;/script&gt;</code></pre><div class="topic-editor" hidden data-edit="Na&#x27;lå&#x27;la&#x27; i HTML" data-run="Fa&#x27;nu&#x27;i i risulta" data-retry="Påtte ta&#x27;lo"><textarea aria-label="Na&#x27;lå&#x27;la&#x27; i HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Na&#x27;lå&#x27;la&#x27; i HTML</button><button type="button" data-reset-topic>Na&#x27;lå&#x27;la&#x27; ta&#x27;lo</button></div></div>
+    <div class="topic-result"><h3>Preview gi i browser</h3><iframe title="Laknos ya un na&#x27;halom · Preview gi i browser" src="/w3school/assets/demos/html/browser-apis/drag.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="popover">
+  <h2>Ha abri yan ha na&#x27;suha i popover</h2>
+  <p>Abri i nota, pues chagi Escape pat chagi gi sanhiyong. Siña ma na&#x27;suha i popover yanggen taya&#x27; un kustumbren event handler.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML na fuetsa</h3><pre dir="ltr"><code>&lt;button popovertarget=&quot;note&quot;&gt;☾ ?&lt;/button&gt;
+&lt;div popover id=&quot;note&quot;&gt;☾　21:00 UTC&lt;/div&gt;</code></pre><div class="topic-editor" hidden data-edit="Na&#x27;lå&#x27;la&#x27; i HTML" data-run="Fa&#x27;nu&#x27;i i risulta" data-retry="Påtte ta&#x27;lo"><textarea aria-label="Na&#x27;lå&#x27;la&#x27; i HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Na&#x27;lå&#x27;la&#x27; i HTML</button><button type="button" data-reset-topic>Na&#x27;lå&#x27;la&#x27; ta&#x27;lo</button></div></div>
+    <div class="topic-result"><h3>Preview gi i browser</h3><iframe title="Ha abri yan ha na&#x27;suha i popover · Preview gi i browser" src="/w3school/assets/demos/html/browser-apis/popover.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="storage">
+  <h2>I lugåt yan i sesion na inatan</h2>
+  <p>Todu i dos ma na&#x27;setbe i kuåtton-ñiha gi i låhi. I lugåt na tåya&#x27; siña lå&#x27;la&#x27; ki i tab; i sesion na inatan gaige gi ayu na sesion gi i tab. I kahon siha ma fa&#x27;nu&#x27;i i ma na&#x27;setbe na låhi yan i balotu-ña ni&#x27; ma na&#x27;hånao.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>JavaScript</h3><pre dir="ltr"><code>localStorage.setItem(&quot;sky&quot;,&quot;Moon&quot;);
+localStorage.getItem(&quot;sky&quot;); // &quot;Moon&quot;
+sessionStorage.setItem(&quot;step&quot;,&quot;2&quot;);</code></pre></div>
+    <div class="topic-result"><h3>Diagrama</h3><iframe title="I lugåt yan i sesion na inatan · Diagrama" src="/w3school/assets/demos/html/browser-apis/storage.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="worker">
+  <h2>Ma na&#x27;suha i che&#x27;cho&#x27; ginen i mas takhilo&#x27; na hilo&#x27;</h2>
+  <p>Na&#x27;i un numero para un cho&#x27;cho&#x27; ya un risibi i risulta komo mensåhi. Ti siña i cho&#x27;cho&#x27; ha na&#x27;lå&#x27;la&#x27; i dukumento direktamente.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>JavaScript</h3><pre dir="ltr"><code>// main.js
+const w = new Worker(&quot;double.js&quot;);
+w.onmessage = e =&gt; display(e.data);
+w.postMessage(21);
+// double.js
+onmessage = e =&gt; postMessage(e.data * 2);</code></pre></div>
+    <div class="topic-result"><h3>Diagrama</h3><iframe title="Ma na&#x27;suha i che&#x27;cho&#x27; ginen i mas takhilo&#x27; na hilo&#x27; · Diagrama" src="/w3school/assets/demos/html/browser-apis/worker.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="events">
+  <h2>I manmafa&#x27;na&#x27;an na ineppen-ñiha</h2>
+  <p>Un koneksion ni&#x27; sigi ha&#x27; ha na&#x27;halom meggai na asunto ginen i setbiente asta i browser. Påcha i flecha para un li&#x27;e&#x27; i ilustrasion i hånom.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>JavaScript</h3><pre dir="ltr"><code>const stream = new EventSource(&quot;/sky-stream&quot;);
+stream.onmessage = e =&gt; display(e.data);
+// server: text/event-stream
+// data: 21:01 followed by a blank line</code></pre></div>
+    <div class="topic-result"><h3>Diagrama</h3><iframe title="I manmafa&#x27;na&#x27;an na ineppen-ñiha · Diagrama" src="/w3school/assets/demos/html/browser-apis/events.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<nav class="paging"><a href="/w3school/ch/html/inclusive/"><small>Leksion antes</small>I inañadi gi i inetnon</a><a href="/w3school/ch/html/publishing/"><small>sigiente na leksion</small>I fina&#x27;tinas yan i deskubrimiento</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

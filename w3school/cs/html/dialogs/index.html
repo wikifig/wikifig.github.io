@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="cs" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>Tlačítka, dialogy a zaměření · HTML v obrázcích · WikiFig</title>
+<meta name="description" content="Otevřete dialog. Zatímco je modální, zaměření zůstává uvnitř; tlačítko Zavřít nebo Escape vás vrátí na stránku.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/cs/html/dialogs/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/atlas.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/cs/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/cs/html/">HTML</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/cs/html/dialogs/">Tlačítka, dialogy a zaměření</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="Osnova kurzu"><i class="sidebar-icon" aria-hidden="true"></i><span>Osnova kurzu</span></summary><nav aria-label="Osnova kurzu"><a class="lesson-link" href="/w3school/cs/html/"><span>Přehled kurzu</span></a><section><h3>Struktura a text</h3><a class="lesson-link" href="/w3school/cs/html/first-page/"><span class="ordinal">01</span><span>Kde začíná stránka?</span></a><a class="lesson-link" href="/w3school/cs/html/dom-tree/"><span class="ordinal">02</span><span>Jak se z tagů stane strom?</span></a><a class="lesson-link" href="/w3school/cs/html/text/"><span class="ordinal">03</span><span>Dejte slovům hierarchii</span></a><a class="lesson-link" href="/w3school/cs/html/lists/"><span class="ordinal">04</span><span>Kdy na pořadí záleží?</span></a></section><section><h3>Odkazy a data</h3><a class="lesson-link" href="/w3school/cs/html/links/"><span class="ordinal">05</span><span>Jak odkaz najde svůj cíl?</span></a><a class="lesson-link" href="/w3school/cs/html/images/"><span class="ordinal">06</span><span>Co se stane, když obrázek chybí?</span></a><a class="lesson-link" href="/w3school/cs/html/tables/"><span class="ordinal">07</span><span>Přečtěte si tabulku po řádcích a sloupcích</span></a><a class="lesson-link" href="/w3school/cs/html/styles/"><span class="ordinal">08</span><span>Které prvky sdílejí styl?</span></a></section><section><h3>Rozložení a interakce</h3><a class="lesson-link" href="/w3school/cs/html/landmarks/"><span class="ordinal">09</span><span>Dejte stránce mapu</span></a><a class="lesson-link" href="/w3school/cs/html/forms/"><span class="ordinal">10</span><span>Připojte štítek k poli</span></a><a class="lesson-link" href="/w3school/cs/html/details/"><span class="ordinal">11</span><span>Odhalte skryté pozorování</span></a><a class="lesson-link" href="/w3school/cs/html/field-guide/"><span class="ordinal">12</span><span>Sestavte si svého vlastního terénního průvodce</span></a></section><section><h3>Ilustrované kapitoly</h3><a class="lesson-link" href="/w3school/cs/html/markup/"><span class="ordinal">13</span><span>Soubory, prvky a atributy</span></a><a class="lesson-link" href="/w3school/cs/html/reading/"><span class="ordinal">14</span><span>Text, citace a znaky</span></a><a class="lesson-link" href="/w3school/cs/html/type-and-color/"><span class="ordinal">15</span><span>Čtení typu a míchání barev</span></a><a class="lesson-link" href="/w3school/cs/html/paint/"><span class="ordinal">16</span><span>Barva a CSS</span></a><a class="lesson-link" href="/w3school/cs/html/paths/"><span class="ordinal">17</span><span>Odkazy, cesty a vložené stránky</span></a><a class="lesson-link" href="/w3school/cs/html/image-tools/"><span class="ordinal">18</span><span>Obrázky a responzivní zdroje</span></a><a class="lesson-link" href="/w3school/cs/html/table-lab/"><span class="ordinal">19</span><span>Anatomie stolu</span></a><a class="lesson-link" href="/w3school/cs/html/page-layout/"><span class="ordinal">20</span><span>Rozložení a responzivní design</span></a><a class="lesson-link" href="/w3school/cs/html/form-controls/"><span class="ordinal">21</span><span>Výběr ovládacího prvku formuláře</span></a><a class="lesson-link" href="/w3school/cs/html/input-reference/"><span class="ordinal">22</span><span>Typy vstupů a podrobnosti odeslání</span></a><a class="lesson-link" href="/w3school/cs/html/dialogs/" aria-current="page"><span class="ordinal">23</span><span>Tlačítka, dialogy a zaměření</span></a><div class="topic-links" role="group" aria-label="Témata v této kapitole"><a class="" href="#dialog">Modální dialogy</a><a class="" href="#progress">Pokrok a měření</a><a class="" href="#output">Od vstupu k výstupu</a></div><a class="lesson-link" href="/w3school/cs/html/vector-media/"><span class="ordinal">24</span><span>Grafika, video a zvuk</span></a><a class="lesson-link" href="/w3school/cs/html/inclusive/"><span class="ordinal">25</span><span>Přístupnost interakcí</span></a><a class="lesson-link" href="/w3school/cs/html/browser-apis/"><span class="ordinal">26</span><span>Rozhraní API prohlížeče v obrázcích</span></a><a class="lesson-link" href="/w3school/cs/html/publishing/"><span class="ordinal">27</span><span>Výkon a objevování</span></a></section><section><h3>Projekty a reference</h3><a class="lesson-link" href="/w3school/cs/html/mini-projects/"><span class="ordinal">28</span><span>Osm vizuálních projektů</span></a><a class="lesson-link" href="/w3school/cs/html/field-reference/"><span class="ordinal">29</span><span>Vizuální HTML reference</span></a><a class="lesson-link" href="/w3school/cs/html/reference-map/"><span class="ordinal">30</span><span>Od otázky k referenci</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>Tlačítka, dialogy a zaměření</h1></header><section class="topic-card" id="dialog">
+  <h2>Modální dialogy</h2>
+  <p>Otevřete dialog. Zatímco je modální, zaměření zůstává uvnitř; tlačítko Zavřít nebo Escape vás vrátí na stránku.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>zdroj HTML</h3><pre dir="ltr"><code>&lt;button id=&quot;show&quot;&gt;☾ …&lt;/button&gt;
+&lt;dialog id=&quot;info&quot;&gt;&lt;p&gt;Moon · 21:00&lt;/p&gt;&lt;form method=&quot;dialog&quot;&gt;&lt;button&gt;×&lt;/button&gt;&lt;/form&gt;&lt;/dialog&gt;
+&lt;script&gt;show.onclick = () =&gt; info.showModal();&lt;/script&gt;</code></pre><div class="topic-editor" hidden data-edit="Upravit HTML" data-run="Zobrazit výsledek" data-retry="Zkuste to znovu"><textarea aria-label="Upravit HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Upravit HTML</button><button type="button" data-reset-topic>Resetovat</button></div></div>
+    <div class="topic-result"><h3>Náhled prohlížeče</h3><iframe title="Modální dialogy · Náhled prohlížeče" src="/w3school/assets/demos/html/dialogs/dialog.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="progress">
+  <h2>Pokrok a měření</h2>
+  <p>Pokrok sleduje dokončení. Měřič měří hodnotu ve známém rozsahu, jako je viditelnost.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>zdroj HTML</h3><pre dir="ltr"><code>&lt;label&gt;3/5 &lt;progress max=&quot;5&quot; value=&quot;3&quot;&gt;&lt;/progress&gt;&lt;/label&gt;&lt;br&gt;
+&lt;label&gt;7/10 &lt;meter min=&quot;0&quot; max=&quot;10&quot; value=&quot;7&quot;&gt;&lt;/meter&gt;&lt;/label&gt;</code></pre><div class="topic-editor" hidden data-edit="Upravit HTML" data-run="Zobrazit výsledek" data-retry="Zkuste to znovu"><textarea aria-label="Upravit HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Upravit HTML</button><button type="button" data-reset-topic>Resetovat</button></div></div>
+    <div class="topic-result"><h3>Náhled prohlížeče</h3><iframe title="Pokrok a měření · Náhled prohlížeče" src="/w3school/assets/demos/html/dialogs/progress.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="output">
+  <h2>Od vstupu k výstupu</h2>
+  <p>Posuňte posuvník. Každá vstupní událost zkopíruje novou hodnotu do výstupu.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>zdroj HTML</h3><pre dir="ltr"><code>&lt;input id=&quot;angle&quot; aria-label=&quot;Angle&quot; type=&quot;range&quot; min=&quot;0&quot; max=&quot;90&quot; value=&quot;30&quot;&gt;
+&lt;output id=&quot;deg&quot; for=&quot;angle&quot;&gt;30°&lt;/output&gt;
+&lt;script&gt;angle.oninput = () =&gt; deg.value = angle.value + &quot;°&quot;;&lt;/script&gt;</code></pre><div class="topic-editor" hidden data-edit="Upravit HTML" data-run="Zobrazit výsledek" data-retry="Zkuste to znovu"><textarea aria-label="Upravit HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Upravit HTML</button><button type="button" data-reset-topic>Resetovat</button></div></div>
+    <div class="topic-result"><h3>Náhled prohlížeče</h3><iframe title="Od vstupu k výstupu · Náhled prohlížeče" src="/w3school/assets/demos/html/dialogs/output.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<nav class="paging"><a href="/w3school/cs/html/input-reference/"><small>Předchozí lekce</small>Typy vstupů a podrobnosti odeslání</a><a href="/w3school/cs/html/vector-media/"><small>Další lekce</small>Grafika, video a zvuk</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

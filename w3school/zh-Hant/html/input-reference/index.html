@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="zh-Hant" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>輸入類型與提交細節 · HTML 圖解教程 · WikiFig</title>
+<meta name="description" content="密碼輸入會遮蓋字符。提交時瀏覽器會檢查非空郵箱和網址的格式。">
+<link rel="canonical" href="https://wikifig.github.io/w3school/zh-Hant/html/input-reference/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/atlas.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/zh-Hant/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/zh-Hant/html/">HTML</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/zh-Hant/html/input-reference/">輸入類型與提交細節</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="課程目錄"><i class="sidebar-icon" aria-hidden="true"></i><span>課程目錄</span></summary><nav aria-label="課程目錄"><a class="lesson-link" href="/w3school/zh-Hant/html/"><span>課程概覽</span></a><section><h3>結構與文字</h3><a class="lesson-link" href="/w3school/zh-Hant/html/first-page/"><span class="ordinal">01</span><span>第一個 HTML 頁面怎麼寫？</span></a><a class="lesson-link" href="/w3school/zh-Hant/html/dom-tree/"><span class="ordinal">02</span><span>什麼是 DOM 樹？看懂標籤巢狀結構</span></a><a class="lesson-link" href="/w3school/zh-Hant/html/text/"><span class="ordinal">03</span><span>標題和段落怎樣區分？</span></a><a class="lesson-link" href="/w3school/zh-Hant/html/lists/"><span class="ordinal">04</span><span>有序清單和無序清單怎麼選？</span></a></section><section><h3>鏈接與數據</h3><a class="lesson-link" href="/w3school/zh-Hant/html/links/"><span class="ordinal">05</span><span>連結怎樣跳到指定位置？</span></a><a class="lesson-link" href="/w3school/zh-Hant/html/images/"><span class="ordinal">06</span><span>圖片載入失敗時，alt 有什麼用？</span></a><a class="lesson-link" href="/w3school/zh-Hant/html/tables/"><span class="ordinal">07</span><span>怎樣用列與欄呈現表格資料？</span></a><a class="lesson-link" href="/w3school/zh-Hant/html/styles/"><span class="ordinal">08</span><span>CSS 怎樣選取一組元素？</span></a></section><section><h3>佈局與交互</h3><a class="lesson-link" href="/w3school/zh-Hant/html/landmarks/"><span class="ordinal">09</span><span>怎樣用語意標籤劃分頁面？</span></a><a class="lesson-link" href="/w3school/zh-Hant/html/forms/"><span class="ordinal">10</span><span>怎樣把 label 和輸入欄位關聯起來？</span></a><a class="lesson-link" href="/w3school/zh-Hant/html/details/"><span class="ordinal">11</span><span>怎樣用 details 展開和收合內容？</span></a><a class="lesson-link" href="/w3school/zh-Hant/html/field-guide/"><span class="ordinal">12</span><span>用 HTML 做一本星空觀測手冊</span></a></section><section><h3>知識點圖解</h3><a class="lesson-link" href="/w3school/zh-Hant/html/markup/"><span class="ordinal">13</span><span>文件、元素與屬性</span></a><a class="lesson-link" href="/w3school/zh-Hant/html/reading/"><span class="ordinal">14</span><span>文字、引用與字符</span></a><a class="lesson-link" href="/w3school/zh-Hant/html/type-and-color/"><span class="ordinal">15</span><span>文字層級與顏色調配</span></a><a class="lesson-link" href="/w3school/zh-Hant/html/paint/"><span class="ordinal">16</span><span>顏色與樣式</span></a><a class="lesson-link" href="/w3school/zh-Hant/html/paths/"><span class="ordinal">17</span><span>鏈接、路徑與嵌入頁面</span></a><a class="lesson-link" href="/w3school/zh-Hant/html/image-tools/"><span class="ordinal">18</span><span>圖片選取與熱點</span></a><a class="lesson-link" href="/w3school/zh-Hant/html/table-lab/"><span class="ordinal">19</span><span>表格的結構與外觀</span></a><a class="lesson-link" href="/w3school/zh-Hant/html/page-layout/"><span class="ordinal">20</span><span>佈局與響應式設計</span></a><a class="lesson-link" href="/w3school/zh-Hant/html/form-controls/"><span class="ordinal">21</span><span>選擇表單控件</span></a><a class="lesson-link" href="/w3school/zh-Hant/html/input-reference/" aria-current="page"><span class="ordinal">22</span><span>輸入類型與提交細節</span></a><div class="topic-links" role="group" aria-label="本章知識點"><a class="" href="#text-types">文本、郵箱、網址與密碼</a><a class="" href="#input-limits">長度、格式與步長</a><a class="" href="#extras">文件、多值與隱藏字段</a><a class="" href="#form-owner">連接表單外的控件</a><a class="" href="#native-inputs">時間、月份、搜索與電話</a></div><a class="lesson-link" href="/w3school/zh-Hant/html/dialogs/"><span class="ordinal">23</span><span>按鈕、對話框與焦點</span></a><a class="lesson-link" href="/w3school/zh-Hant/html/vector-media/"><span class="ordinal">24</span><span>圖形、視頻與音頻</span></a><a class="lesson-link" href="/w3school/zh-Hant/html/inclusive/"><span class="ordinal">25</span><span>無障礙交互</span></a><a class="lesson-link" href="/w3school/zh-Hant/html/browser-apis/"><span class="ordinal">26</span><span>瀏覽器 API 圖解</span></a><a class="lesson-link" href="/w3school/zh-Hant/html/publishing/"><span class="ordinal">27</span><span>加載速度與搜索發現</span></a></section><section><h3>實作與速查</h3><a class="lesson-link" href="/w3school/zh-Hant/html/mini-projects/"><span class="ordinal">28</span><span>八個圖解小項目</span></a><a class="lesson-link" href="/w3school/zh-Hant/html/field-reference/"><span class="ordinal">29</span><span>HTML 圖解速查</span></a><a class="lesson-link" href="/w3school/zh-Hant/html/reference-map/"><span class="ordinal">30</span><span>從問題找到參考資料</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>輸入類型與提交細節</h1></header><section class="topic-card" id="text-types">
+  <h2>文本、郵箱、網址與密碼</h2>
+  <p>密碼輸入會遮蓋字符。提交時瀏覽器會檢查非空郵箱和網址的格式。</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML 源碼</h3><pre dir="ltr"><code>&lt;form&gt;&lt;input aria-label=&quot;Email&quot; type=&quot;email&quot; placeholder=&quot;a@example.org&quot;&gt;&lt;input aria-label=&quot;URL&quot; type=&quot;url&quot; placeholder=&quot;https://&quot;&gt;&lt;input aria-label=&quot;Password&quot; type=&quot;password&quot; autocomplete=&quot;new-password&quot; placeholder=&quot;••••&quot;&gt; &lt;button&gt;✓&lt;/button&gt;&lt;/form&gt;</code></pre><div class="topic-editor" hidden data-edit="編輯 HTML" data-run="查看效果" data-retry="再試一次"><textarea aria-label="編輯 HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>編輯 HTML</button><button type="button" data-reset-topic>重置</button></div></div>
+    <div class="topic-result"><h3>瀏覽器預覽</h3><iframe title="文本、郵箱、網址與密碼 · 瀏覽器預覽" src="/w3school/assets/demos/html/input-reference/text-types.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="input-limits">
+  <h2>長度、格式與步長</h2>
+  <p>文本框限定兩個大寫字母，數字框按 2 遞增。試填小寫字母后提交。</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML 源碼</h3><pre dir="ltr"><code>&lt;form&gt;&lt;input aria-label=&quot;Code&quot; placeholder=&quot;AB&quot; required maxlength=&quot;2&quot; pattern=&quot;[A-Z]{2}&quot;&gt;
+&lt;input aria-label=&quot;Count&quot; type=&quot;number&quot; step=&quot;2&quot; value=&quot;0&quot;&gt; &lt;button&gt;✓&lt;/button&gt;&lt;/form&gt;</code></pre><div class="topic-editor" hidden data-edit="編輯 HTML" data-run="查看效果" data-retry="再試一次"><textarea aria-label="編輯 HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>編輯 HTML</button><button type="button" data-reset-topic>重置</button></div></div>
+    <div class="topic-result"><h3>瀏覽器預覽</h3><iframe title="長度、格式與步長 · 瀏覽器預覽" src="/w3school/assets/demos/html/input-reference/input-limits.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="extras">
+  <h2>文件、多值與隱藏字段</h2>
+  <p>文件選擇框可接收多個文件。hidden 在頁面上沒有輸入框，仍會隨表單提交。</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML 源碼</h3><pre dir="ltr"><code>&lt;input aria-label=&quot;Images&quot; type=&quot;file&quot; accept=&quot;image/*&quot; multiple&gt;
+&lt;input type=&quot;hidden&quot; name=&quot;album&quot; value=&quot;sky&quot;&gt;</code></pre></div>
+    <div class="topic-result"><h3>原理示意</h3><iframe title="文件、多值與隱藏字段 · 原理示意" src="/w3school/assets/demos/html/input-reference/extras.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="form-owner">
+  <h2>連接表單外的控件</h2>
+  <p>控件可以寫在 form 外面。form 屬性指向表單的 id，提交時仍會攜帶它的值。</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML 源碼</h3><pre dir="ltr"><code>&lt;form id=&quot;log&quot;&gt;&lt;/form&gt;
+&lt;input form=&quot;log&quot; name=&quot;sky&quot; value=&quot;Moon&quot; aria-label=&quot;Sky&quot;&gt;
+&lt;button form=&quot;log&quot;&gt;✓&lt;/button&gt;</code></pre><div class="topic-editor" hidden data-edit="編輯 HTML" data-run="查看效果" data-retry="再試一次"><textarea aria-label="編輯 HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>編輯 HTML</button><button type="button" data-reset-topic>重置</button></div></div>
+    <div class="topic-result"><h3>瀏覽器預覽</h3><iframe title="連接表單外的控件 · 瀏覽器預覽" src="/w3school/assets/demos/html/input-reference/form-owner.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="native-inputs">
+  <h2>時間、月份、搜索與電話</h2>
+  <p>嘗試這些控件。type 可以提示瀏覽器選擇哪種鍵盤或選取器，實際外觀取決於設備。</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML 源碼</h3><pre dir="ltr"><code>&lt;input aria-label=&quot;Time&quot; type=&quot;time&quot;&gt;&lt;input aria-label=&quot;Month&quot; type=&quot;month&quot;&gt;
+&lt;input aria-label=&quot;Search&quot; type=&quot;search&quot; placeholder=&quot;⌕&quot;&gt;&lt;input aria-label=&quot;Telephone&quot; type=&quot;tel&quot; placeholder=&quot;+65&quot;&gt;</code></pre><div class="topic-editor" hidden data-edit="編輯 HTML" data-run="查看效果" data-retry="再試一次"><textarea aria-label="編輯 HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>編輯 HTML</button><button type="button" data-reset-topic>重置</button></div></div>
+    <div class="topic-result"><h3>瀏覽器預覽</h3><iframe title="時間、月份、搜索與電話 · 瀏覽器預覽" src="/w3school/assets/demos/html/input-reference/native-inputs.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<nav class="paging"><a href="/w3school/zh-Hant/html/form-controls/"><small>上一課</small>選擇表單控件</a><a href="/w3school/zh-Hant/html/dialogs/"><small>下一課</small>按鈕、對話框與焦點</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

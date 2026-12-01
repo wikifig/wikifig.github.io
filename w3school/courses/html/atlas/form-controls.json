@@ -1,0 +1,38 @@
+{
+  "id": "form-controls",
+  "topics": [
+    {
+      "id": "choices",
+      "code": "<label><input type=\"radio\" name=\"sky\" checked> N</label>\n<label><input type=\"radio\" name=\"sky\"> S</label><hr>\n<label><input type=\"checkbox\"> A</label>\n<label><input type=\"checkbox\"> B</label>"
+    },
+    {
+      "id": "types",
+      "code": "<input type=\"date\" aria-label=\"Date\">\n<input type=\"number\" min=\"0\" value=\"3\" aria-label=\"Count\">\n<input type=\"range\" aria-label=\"Angle\">\n<input type=\"color\" value=\"#19786b\" aria-label=\"Color\">"
+    },
+    {
+      "id": "fields",
+      "code": "<select aria-label=\"Sky\"><option>Moon</option><option>Mars</option></select>\n<input aria-label=\"Sky search\" list=\"sky\"><datalist id=\"sky\"><option value=\"Moon\"></datalist>\n<textarea aria-label=\"Notes\">21:00\nMoonrise</textarea>"
+    },
+    {
+      "id": "fieldset",
+      "code": "<fieldset><legend>UTC</legend>\n<label>Start <input type=\"time\"></label>\n<label>End <input type=\"time\"></label></fieldset>"
+    },
+    {
+      "id": "validation",
+      "code": "<form><label>1–9 <input type=\"number\" required min=\"1\" max=\"9\"></label>\n<button>✓</button></form>"
+    },
+    {
+      "id": "attributes",
+      "code": "<input aria-label=\"A\" name=\"a\" value=\"A\">\n<input aria-label=\"B\" name=\"b\" value=\"B\" readonly>\n<input aria-label=\"C\" name=\"c\" value=\"C\" disabled>"
+    },
+    {
+      "id": "submission",
+      "code": "<form action=\"/search\" method=\"get\">\n <input name=\"q\" value=\"moon\">\n <button>GET</button>\n <button formaction=\"/save\" formmethod=\"post\">POST</button>\n</form>",
+      "demo": "<div class=\"fork\"><b>q=moon</b><div><b>GET /search?q=moon</b><b>POST /save<br>q=moon</b></div></div>"
+    },
+    {
+      "id": "button",
+      "code": "<form><input aria-label=\"Name\" value=\"Io\">\n<button type=\"reset\">Reset</button>\n<button type=\"button\">Button</button></form>"
+    }
+  ]
+}

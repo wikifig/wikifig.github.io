@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="sah" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>Браузер API-лара хаартыскаҕа · HTML хаартыскаларга · WikiFig</title>
+<meta name="description" content="Кнопканы баттаа. Обработчик биир тахсар түмүккэ уларыйар; сирэй хаалбыт өттө миэстэтигэр хаалар.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/sah/html/browser-apis/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/atlas.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/sah/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/sah/html/">HTML</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/sah/html/browser-apis/">Браузер API-лара хаартыскаҕа</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="Куурус былаана"><i class="sidebar-icon" aria-hidden="true"></i><span>Куурус былаана</span></summary><nav aria-label="Куурус былаана"><a class="lesson-link" href="/w3school/sah/html/"><span>Куурус ырытыыта</span></a><section><h3>Тутуута уонна тиэкис</h3><a class="lesson-link" href="/w3school/sah/html/first-page/"><span class="ordinal">01</span><span>Страница хантан саҕаланарый?</span></a><a class="lesson-link" href="/w3school/sah/html/dom-tree/"><span class="ordinal">02</span><span>Тегтар хайдах мас буолалларый?</span></a><a class="lesson-link" href="/w3school/sah/html/text/"><span class="ordinal">03</span><span>Тылларга иерархияны биэр</span></a><a class="lesson-link" href="/w3school/sah/html/lists/"><span class="ordinal">04</span><span>Сакаас хаһан суолталаах буоларый?</span></a></section><section><h3>Ссылкалар уонна даннайдар</h3><a class="lesson-link" href="/w3school/sah/html/links/"><span class="ordinal">05</span><span>Ссылка сыалын хайдах булар?</span></a><a class="lesson-link" href="/w3school/sah/html/images/"><span class="ordinal">06</span><span>Хаартыска суох буоллаҕына туох буоларый?</span></a><a class="lesson-link" href="/w3school/sah/html/tables/"><span class="ordinal">07</span><span>Таблицаны строканан уонна столбецынан аах</span></a><a class="lesson-link" href="/w3school/sah/html/styles/"><span class="ordinal">08</span><span>Ханнык элеменнар биир стиллээхтэрий?</span></a></section><section><h3>Макет уонна дьайыы</h3><a class="lesson-link" href="/w3school/sah/html/landmarks/"><span class="ordinal">09</span><span>Страницаҕа хартыынаны биэр</span></a><a class="lesson-link" href="/w3school/sah/html/forms/"><span class="ordinal">10</span><span>Бэлиэни сиргэ холбоо</span></a><a class="lesson-link" href="/w3school/sah/html/details/"><span class="ordinal">11</span><span>Кистэлэҥ көрүүнү арый</span></a><a class="lesson-link" href="/w3school/sah/html/field-guide/"><span class="ordinal">12</span><span>Бэйэҥ сиргэ ыйынньыккын оҥор</span></a></section><section><h3>Иллюстрациялаах чаастар</h3><a class="lesson-link" href="/w3school/sah/html/markup/"><span class="ordinal">13</span><span>Файлы, элемены и атрибуты</span></a><a class="lesson-link" href="/w3school/sah/html/reading/"><span class="ordinal">14</span><span>Тиэкис, цитаталар уонна персонажтар</span></a><a class="lesson-link" href="/w3school/sah/html/type-and-color/"><span class="ordinal">15</span><span>Ааҕыы көрүҥэ уонна өҥнөрү булкуйуу</span></a><a class="lesson-link" href="/w3school/sah/html/paint/"><span class="ordinal">16</span><span>Өҥ уонна CSS</span></a><a class="lesson-link" href="/w3school/sah/html/paths/"><span class="ordinal">17</span><span>Ссылкалар, суоллар уонна киллэриллибит сирэйдэр</span></a><a class="lesson-link" href="/w3school/sah/html/image-tools/"><span class="ordinal">18</span><span>Хаартыскалар уонна эппиэттиир источниктар</span></a><a class="lesson-link" href="/w3school/sah/html/table-lab/"><span class="ordinal">19</span><span>Остуол анатомията</span></a><a class="lesson-link" href="/w3school/sah/html/page-layout/"><span class="ordinal">20</span><span>Макет уонна эппиэттиир дизайн</span></a><a class="lesson-link" href="/w3school/sah/html/form-controls/"><span class="ordinal">21</span><span>Форма хонтуруолун талыы</span></a><a class="lesson-link" href="/w3school/sah/html/input-reference/"><span class="ordinal">22</span><span>Киирии көрүҥнэрэ уонна ыытыы сиһилиитэ</span></a><a class="lesson-link" href="/w3school/sah/html/dialogs/"><span class="ordinal">23</span><span>Кнопкалар, диалогтар уонна фокус</span></a><a class="lesson-link" href="/w3school/sah/html/vector-media/"><span class="ordinal">24</span><span>Графика, видео уонна тыас</span></a><a class="lesson-link" href="/w3school/sah/html/inclusive/"><span class="ordinal">25</span><span>Взаимодействие көмөтүнэн доступность</span></a><a class="lesson-link" href="/w3school/sah/html/browser-apis/" aria-current="page"><span class="ordinal">26</span><span>Браузер API-лара хаартыскаҕа</span></a><div class="topic-links" role="group" aria-label="Бу чааска тиэмэлэр"><a class="" href="#javascript">Бэлиэтээһин, түгэн, саҥардыы</a><a class="" href="#geolocation">Геолокация уонна көҥүл</a><a class="" href="#drag">Тардан быраҕан кэбиһиҥ</a><a class="" href="#popover">Поповеры арыйыы уонна ууратыы</a><a class="" href="#storage">Олохтоох уонна сеанс хранилищета</a><a class="" href="#worker">Үлэни сүрүн тиэмэттэн көһөрүү</a><a class="" href="#events">Сервер ыыппыт түгэннэрэ</a></div><a class="lesson-link" href="/w3school/sah/html/publishing/"><span class="ordinal">27</span><span>Толоруу уонна арыйыы</span></a></section><section><h3>Бырайыактар уонна ыйынньык</h3><a class="lesson-link" href="/w3school/sah/html/mini-projects/"><span class="ordinal">28</span><span>Аҕыс көрдөрөр бырайыак</span></a><a class="lesson-link" href="/w3school/sah/html/field-reference/"><span class="ordinal">29</span><span>Көрдөрөр HTML-сыһыарыы</span></a><a class="lesson-link" href="/w3school/sah/html/reference-map/"><span class="ordinal">30</span><span>От вопроса к ссылке</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>Браузер API-лара хаартыскаҕа</h1></header><section class="topic-card" id="javascript">
+  <h2>Бэлиэтээһин, түгэн, саҥардыы</h2>
+  <p>Кнопканы баттаа. Обработчик биир тахсар түмүккэ уларыйар; сирэй хаалбыт өттө миэстэтигэр хаалар.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML источник</h3><pre dir="ltr"><code>&lt;button id=&quot;add&quot;&gt;+1&lt;/button&gt; &lt;output id=&quot;n&quot;&gt;0&lt;/output&gt;
+&lt;script&gt;add.onclick = () =&gt; { n.value = Number(n.value) + 1 };&lt;/script&gt;</code></pre><div class="topic-editor" hidden data-edit="HTML-ы уларытыы" data-run="Түмүгү көрдөр" data-retry="Эмиэ сатаан көр"><textarea aria-label="HTML-ы уларытыы" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTML-ы уларытыы</button><button type="button" data-reset-topic>Сброс</button></div></div>
+    <div class="topic-result"><h3>Браузер көрүүтэ</h3><iframe title="Бэлиэтээһин, түгэн, саҥардыы · Браузер көрүүтэ" src="/w3school/assets/demos/html/browser-apis/javascript.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="geolocation">
+  <h2>Геолокация уонна көҥүл</h2>
+  <p>Браузер координаталары төнүннэриэн иннинэ көҥүлү ирдиир. Бу холобур координаталар ситиһиилээх эппиэти көрдөрөллөр.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>JavaScript</h3><pre dir="ltr"><code>navigator.geolocation.getCurrentPosition(
+  p =&gt; draw(p.coords.latitude, p.coords.longitude),
+  e =&gt; showError(e.code)
+);</code></pre></div>
+    <div class="topic-result"><h3>Диаграмма</h3><iframe title="Геолокация уонна көҥүл · Диаграмма" src="/w3school/assets/demos/html/browser-apis/geolocation.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="drag">
+  <h2>Тардан быраҕан кэбиһиҥ</h2>
+  <p>Сулуһу сыалга тардыҥ эбэтэр баттаан талыҥ. Дроп-таргет драговеры суох оҥорор, онон дроп ылыан сөп.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML источник</h3><pre dir="ltr"><code>&lt;button draggable=&quot;true&quot; id=&quot;star&quot;&gt;★&lt;/button&gt;
+&lt;button id=&quot;zone&quot;&gt;▢&lt;/button&gt;
+&lt;script&gt;
+star.ondragstart = e =&gt; e.dataTransfer.setData(&quot;text/plain&quot;,&quot;★&quot;);
+zone.ondragover = e =&gt; e.preventDefault();
+zone.ondrop = e =&gt; { e.preventDefault(); zone.textContent=e.dataTransfer.getData(&quot;text/plain&quot;); };
+star.onclick = () =&gt; zone.focus(); zone.onclick = () =&gt; zone.textContent=&quot;★&quot;;
+&lt;/script&gt;</code></pre><div class="topic-editor" hidden data-edit="HTML-ы уларытыы" data-run="Түмүгү көрдөр" data-retry="Эмиэ сатаан көр"><textarea aria-label="HTML-ы уларытыы" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTML-ы уларытыы</button><button type="button" data-reset-topic>Сброс</button></div></div>
+    <div class="topic-result"><h3>Браузер көрүүтэ</h3><iframe title="Тардан быраҕан кэбиһиҥ · Браузер көрүүтэ" src="/w3school/assets/demos/html/browser-apis/drag.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="popover">
+  <h2>Поповеры арыйыы уонна ууратыы</h2>
+  <p>Бэлиэтээһини арый, онтон Escape баттаа эбэтэр outside баттаа. Поповер туспа түгэн обработчига суох суох оҥоһуллуон сөп.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML источник</h3><pre dir="ltr"><code>&lt;button popovertarget=&quot;note&quot;&gt;☾ ?&lt;/button&gt;
+&lt;div popover id=&quot;note&quot;&gt;☾　21:00 UTC&lt;/div&gt;</code></pre><div class="topic-editor" hidden data-edit="HTML-ы уларытыы" data-run="Түмүгү көрдөр" data-retry="Эмиэ сатаан көр"><textarea aria-label="HTML-ы уларытыы" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTML-ы уларытыы</button><button type="button" data-reset-topic>Сброс</button></div></div>
+    <div class="topic-result"><h3>Браузер көрүүтэ</h3><iframe title="Поповеры арыйыы уонна ууратыы · Браузер көрүүтэ" src="/w3school/assets/demos/html/browser-apis/popover.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="storage">
+  <h2>Олохтоох уонна сеанс хранилищета</h2>
+  <p>Иккиэн строкалары тылынан харайаллар. Олохтоох хранилище вкладканы ааһан хаалыан сөп; сеанс хранилищета ол вкладка сессиятыгар киирэр. Кутуйахтар харыстанар тылы уонна кини төннөрүллүбүт сыанатын көрдөрөллөр.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>JavaScript</h3><pre dir="ltr"><code>localStorage.setItem(&quot;sky&quot;,&quot;Moon&quot;);
+localStorage.getItem(&quot;sky&quot;); // &quot;Moon&quot;
+sessionStorage.setItem(&quot;step&quot;,&quot;2&quot;);</code></pre></div>
+    <div class="topic-result"><h3>Диаграмма</h3><iframe title="Олохтоох уонна сеанс хранилищета · Диаграмма" src="/w3school/assets/demos/html/browser-apis/storage.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="worker">
+  <h2>Үлэни сүрүн тиэмэттэн көһөрүү</h2>
+  <p>Үлэһиккэ нүөмэри ыыт уонна түмүгү сурук быһыытынан ыл. Үлэһит докумуону быһаччы саҥардар кыаҕа суох.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>JavaScript</h3><pre dir="ltr"><code>// main.js
+const w = new Worker(&quot;double.js&quot;);
+w.onmessage = e =&gt; display(e.data);
+w.postMessage(21);
+// double.js
+onmessage = e =&gt; postMessage(e.data * 2);</code></pre></div>
+    <div class="topic-result"><h3>Диаграмма</h3><iframe title="Үлэни сүрүн тиэмэттэн көһөрүү · Диаграмма" src="/w3school/assets/demos/html/browser-apis/worker.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="events">
+  <h2>Сервер ыыппыт түгэннэрэ</h2>
+  <p>Биир уларыйбат сибээс сервертэн браузерга диэри элбэх түгэни илдьэр. Сүүрүү олохтоох иллюстрациятын көрөргө стрелканы баттаа.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>JavaScript</h3><pre dir="ltr"><code>const stream = new EventSource(&quot;/sky-stream&quot;);
+stream.onmessage = e =&gt; display(e.data);
+// server: text/event-stream
+// data: 21:01 followed by a blank line</code></pre></div>
+    <div class="topic-result"><h3>Диаграмма</h3><iframe title="Сервер ыыппыт түгэннэрэ · Диаграмма" src="/w3school/assets/demos/html/browser-apis/events.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<nav class="paging"><a href="/w3school/sah/html/inclusive/"><small>Урукку уруок</small>Взаимодействие көмөтүнэн доступность</a><a href="/w3school/sah/html/publishing/"><small>Кэлэр уруок</small>Толоруу уонна арыйыы</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

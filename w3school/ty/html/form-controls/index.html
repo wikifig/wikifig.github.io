@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="ty" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>Te ma&#x27;itiraa i te hoê faatereraa · HTML i roto i te mau hoho&#x27;a · WikiFig</title>
+<meta name="description" content="Hoê â maitiraa ta te mau pato&#x27;i ratio e hoê â i&#x27;oa to ratou. E nehenehe e maiti i na afata e piti.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/ty/html/form-controls/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/atlas.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/ty/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/ty/html/">HTML</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/ty/html/form-controls/">Te ma&#x27;itiraa i te hoê faatereraa</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="Hoho&#x27;a o te haapiiraa"><i class="sidebar-icon" aria-hidden="true"></i><span>Hoho&#x27;a o te haapiiraa</span></summary><nav aria-label="Hoho&#x27;a o te haapiiraa"><a class="lesson-link" href="/w3school/ty/html/"><span>Hi&#x27;opo&#x27;araa no ni&#x27;a i te haapiiraa</span></a><section><h3>Te haamauraa e te papa&#x27;iraa</h3><a class="lesson-link" href="/w3school/ty/html/first-page/"><span class="ordinal">01</span><span>E haamata te hoê api i hea?</span></a><a class="lesson-link" href="/w3school/ty/html/dom-tree/"><span class="ordinal">02</span><span>Nafea te mau tapao e riro ai ei tumu raau?</span></a><a class="lesson-link" href="/w3school/ty/html/text/"><span class="ordinal">03</span><span>A horo&#x27;a i te mau parau i te hoê hi&#x27;oraa</span></a><a class="lesson-link" href="/w3school/ty/html/lists/"><span class="ordinal">04</span><span>Eaha te taime e faufaa ai te faanahoraa?</span></a></section><section><h3>Nga hononga me nga korero</h3><a class="lesson-link" href="/w3school/ty/html/links/"><span class="ordinal">05</span><span>Nafea te hoê taairaa ia ite i ta &#x27; na tapao?</span></a><a class="lesson-link" href="/w3school/ty/html/images/"><span class="ordinal">06</span><span>Eaha te tupu mai te peu e e erehia te hoê hoho&#x27;a?</span></a><a class="lesson-link" href="/w3school/ty/html/tables/"><span class="ordinal">07</span><span>A tai&#x27;o i te hoê tabula na roto i te ana&#x27;iraa e te ti&#x27;a</span></a><a class="lesson-link" href="/w3school/ty/html/styles/"><span class="ordinal">08</span><span>Eaha te mau tuhaa o te hoê huru?</span></a></section><section><h3>Te faanahoraa e te taairaa</h3><a class="lesson-link" href="/w3school/ty/html/landmarks/"><span class="ordinal">09</span><span>A horo&#x27;a i te api i te hoê hoho&#x27;a fenua</span></a><a class="lesson-link" href="/w3school/ty/html/forms/"><span class="ordinal">10</span><span>A taati i te hoê tapa&#x27;o i te hoê vahi</span></a><a class="lesson-link" href="/w3school/ty/html/details/"><span class="ordinal">11</span><span>Faaite i te hoê mana&#x27;o huna</span></a><a class="lesson-link" href="/w3school/ty/html/field-guide/"><span class="ordinal">12</span><span>A hamani i ta oe iho buka arata&#x27;i</span></a></section><section><h3>Te mau pene hoho&#x27;a</h3><a class="lesson-link" href="/w3school/ty/html/markup/"><span class="ordinal">13</span><span>Te mau hoho&#x27;a, te mau hu&#x27;ahu&#x27;a e te mau huru</span></a><a class="lesson-link" href="/w3school/ty/html/reading/"><span class="ordinal">14</span><span>Te mau papa&#x27;iraa, te mau faahitiraa parau, e te mau huru</span></a><a class="lesson-link" href="/w3school/ty/html/type-and-color/"><span class="ordinal">15</span><span>Te huru taioraa e te anoiraa i te mau tao&#x27;a</span></a><a class="lesson-link" href="/w3school/ty/html/paint/"><span class="ordinal">16</span><span>Tae e te CSS</span></a><a class="lesson-link" href="/w3school/ty/html/paths/"><span class="ordinal">17</span><span>Nga hononga, nga e&#x27;a, me nga api tomo</span></a><a class="lesson-link" href="/w3school/ty/html/image-tools/"><span class="ordinal">18</span><span>Te mau hoho&#x27;a e te mau pu</span></a><a class="lesson-link" href="/w3school/ty/html/table-lab/"><span class="ordinal">19</span><span>Anatomy o te hoê ai&#x27;a</span></a><a class="lesson-link" href="/w3school/ty/html/page-layout/"><span class="ordinal">20</span><span>Te faanahoraa e te hoê hoho&#x27;a</span></a><a class="lesson-link" href="/w3school/ty/html/form-controls/" aria-current="page"><span class="ordinal">21</span><span>Te ma&#x27;itiraa i te hoê faatereraa</span></a><div class="topic-links" role="group" aria-label="Te mau tumu parau i roto i teie pene"><a class="" href="#choices">Te mau pato&#x27;i ratio e te mau afata hi&#x27;opo&#x27;araa</a><a class="" href="#types">Ngā huru whakauru</a><a class="" href="#fields">Ma&#x27;iti, tapura haamaramaramaraa e vahi papa&#x27;iraa</a><a class="" href="#fieldset">Te faanahoraa i te mau vahi taa ê</a><a class="" href="#validation">E mea titauhia, te faito e te roaraa</a><a class="" href="#attributes">E nehenehe e faaafaro, e tai&#x27;o-noa, e e tape&#x27;ahia</a><a class="" href="#submission">Te ohipa, te rave&#x27;a, e te huru</a><a class="" href="#button">Te mau huru pato&#x27;i</a></div><a class="lesson-link" href="/w3school/ty/html/input-reference/"><span class="ordinal">22</span><span>Te mau huru tomoraa e te mau haamaramaramaraa taa maitai</span></a><a class="lesson-link" href="/w3school/ty/html/dialogs/"><span class="ordinal">23</span><span>Te mau pato&#x27;i, te mau paraparauraa e te faatumuraa</span></a><a class="lesson-link" href="/w3school/ty/html/vector-media/"><span class="ordinal">24</span><span>Te mau hoho&#x27;a, te mau hoho&#x27;a, e te mau reo</span></a><a class="lesson-link" href="/w3school/ty/html/inclusive/"><span class="ordinal">25</span><span>E nehenehe e farii na roto i te taairaa</span></a><a class="lesson-link" href="/w3school/ty/html/browser-apis/"><span class="ordinal">26</span><span>Te mau API i roto i te mau hoho&#x27;a</span></a><a class="lesson-link" href="/w3school/ty/html/publishing/"><span class="ordinal">27</span><span>Te ha&#x27;utiraa e te iteraa</span></a></section><section><h3>Te mau opuaraa e te mau faahororaa</h3><a class="lesson-link" href="/w3school/ty/html/mini-projects/"><span class="ordinal">28</span><span>E va&#x27;u opuaraa hoho&#x27;a</span></a><a class="lesson-link" href="/w3school/ty/html/field-reference/"><span class="ordinal">29</span><span>Faahororaa HTML hoho&#x27;a</span></a><a class="lesson-link" href="/w3school/ty/html/reference-map/"><span class="ordinal">30</span><span>Mai te uiraa e tae atu i te hoê faahororaa</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>Te ma&#x27;itiraa i te hoê faatereraa</h1></header><section class="topic-card" id="choices">
+  <h2>Te mau pato&#x27;i ratio e te mau afata hi&#x27;opo&#x27;araa</h2>
+  <p>Hoê â maitiraa ta te mau pato&#x27;i ratio e hoê â i&#x27;oa to ratou. E nehenehe e maiti i na afata e piti.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Puna HTML</h3><pre dir="ltr"><code>&lt;label&gt;&lt;input type=&quot;radio&quot; name=&quot;sky&quot; checked&gt; N&lt;/label&gt;
+&lt;label&gt;&lt;input type=&quot;radio&quot; name=&quot;sky&quot;&gt; S&lt;/label&gt;&lt;hr&gt;
+&lt;label&gt;&lt;input type=&quot;checkbox&quot;&gt; A&lt;/label&gt;
+&lt;label&gt;&lt;input type=&quot;checkbox&quot;&gt; B&lt;/label&gt;</code></pre><div class="topic-editor" hidden data-edit="A taui i te HTML" data-run="Faaite i te hopea" data-retry="A tamata faahou"><textarea aria-label="A taui i te HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>A taui i te HTML</button><button type="button" data-reset-topic>Faahou faahou</button></div></div>
+    <div class="topic-result"><h3>Hi&#x27;opo&#x27;araa i te rave&#x27;a hi&#x27;opo&#x27;araa</h3><iframe title="Te mau pato&#x27;i ratio e te mau afata hi&#x27;opo&#x27;araa · Hi&#x27;opo&#x27;araa i te rave&#x27;a hi&#x27;opo&#x27;araa" src="/w3school/assets/demos/html/form-controls/choices.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="types">
+  <h2>Ngā huru whakauru</h2>
+  <p>E horoa te mahana, te numera, te faito, e te tae tataitahi i te hoê faatereraa taa ê i te ravea hi&#x27;opoaraa. A tamata i te taui i te mau faufaa atoa.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Puna HTML</h3><pre dir="ltr"><code>&lt;input type=&quot;date&quot; aria-label=&quot;Date&quot;&gt;
+&lt;input type=&quot;number&quot; min=&quot;0&quot; value=&quot;3&quot; aria-label=&quot;Count&quot;&gt;
+&lt;input type=&quot;range&quot; aria-label=&quot;Angle&quot;&gt;
+&lt;input type=&quot;color&quot; value=&quot;#19786b&quot; aria-label=&quot;Color&quot;&gt;</code></pre><div class="topic-editor" hidden data-edit="A taui i te HTML" data-run="Faaite i te hopea" data-retry="A tamata faahou"><textarea aria-label="A taui i te HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>A taui i te HTML</button><button type="button" data-reset-topic>Faahou faahou</button></div></div>
+    <div class="topic-result"><h3>Hi&#x27;opo&#x27;araa i te rave&#x27;a hi&#x27;opo&#x27;araa</h3><iframe title="Ngā huru whakauru · Hi&#x27;opo&#x27;araa i te rave&#x27;a hi&#x27;opo&#x27;araa" src="/w3school/assets/demos/html/form-controls/types.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="fields">
+  <h2>Ma&#x27;iti, tapura haamaramaramaraa e vahi papa&#x27;iraa</h2>
+  <p>E taotia te hoê maitiraa i te maitiraa. E farii te hoê tabula haamaramaramaraa i te mau mana&#x27;o tumu, tera râ, e farii oia i te tahi atu mau irava. E paruru te hoê vahi papa&#x27;iraa i te mau reni.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Puna HTML</h3><pre dir="ltr"><code>&lt;select aria-label=&quot;Sky&quot;&gt;&lt;option&gt;Moon&lt;/option&gt;&lt;option&gt;Mars&lt;/option&gt;&lt;/select&gt;
+&lt;input aria-label=&quot;Sky search&quot; list=&quot;sky&quot;&gt;&lt;datalist id=&quot;sky&quot;&gt;&lt;option value=&quot;Moon&quot;&gt;&lt;/datalist&gt;
+&lt;textarea aria-label=&quot;Notes&quot;&gt;21:00
+Moonrise&lt;/textarea&gt;</code></pre><div class="topic-editor" hidden data-edit="A taui i te HTML" data-run="Faaite i te hopea" data-retry="A tamata faahou"><textarea aria-label="A taui i te HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>A taui i te HTML</button><button type="button" data-reset-topic>Faahou faahou</button></div></div>
+    <div class="topic-result"><h3>Hi&#x27;opo&#x27;araa i te rave&#x27;a hi&#x27;opo&#x27;araa</h3><iframe title="Ma&#x27;iti, tapura haamaramaramaraa e vahi papa&#x27;iraa · Hi&#x27;opo&#x27;araa i te rave&#x27;a hi&#x27;opo&#x27;araa" src="/w3school/assets/demos/html/form-controls/fields.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="fieldset">
+  <h2>Te faanahoraa i te mau vahi taa ê</h2>
+  <p>I roto i te hoê vahi, te vai ra te mau faatereraa i taaihia i te reira. Te faataa ra ta &#x27; na aai i te pǔpǔ taatoa.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Puna HTML</h3><pre dir="ltr"><code>&lt;fieldset&gt;&lt;legend&gt;UTC&lt;/legend&gt;
+&lt;label&gt;Start &lt;input type=&quot;time&quot;&gt;&lt;/label&gt;
+&lt;label&gt;End &lt;input type=&quot;time&quot;&gt;&lt;/label&gt;&lt;/fieldset&gt;</code></pre><div class="topic-editor" hidden data-edit="A taui i te HTML" data-run="Faaite i te hopea" data-retry="A tamata faahou"><textarea aria-label="A taui i te HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>A taui i te HTML</button><button type="button" data-reset-topic>Faahou faahou</button></div></div>
+    <div class="topic-result"><h3>Hi&#x27;opo&#x27;araa i te rave&#x27;a hi&#x27;opo&#x27;araa</h3><iframe title="Te faanahoraa i te mau vahi taa ê · Hi&#x27;opo&#x27;araa i te rave&#x27;a hi&#x27;opo&#x27;araa" src="/w3school/assets/demos/html/form-controls/fieldset.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="validation">
+  <h2>E mea titauhia, te faito e te roaraa</h2>
+  <p>A hapono i te hoê uaraa ta&#x27;e e i muri iho i te hoê uaraa i rapae i te mau oti&#x27;a. E tapea te haapapuraa o te browser i na mea e piti.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Puna HTML</h3><pre dir="ltr"><code>&lt;form&gt;&lt;label&gt;1–9 &lt;input type=&quot;number&quot; required min=&quot;1&quot; max=&quot;9&quot;&gt;&lt;/label&gt;
+&lt;button&gt;✓&lt;/button&gt;&lt;/form&gt;</code></pre><div class="topic-editor" hidden data-edit="A taui i te HTML" data-run="Faaite i te hopea" data-retry="A tamata faahou"><textarea aria-label="A taui i te HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>A taui i te HTML</button><button type="button" data-reset-topic>Faahou faahou</button></div></div>
+    <div class="topic-result"><h3>Hi&#x27;opo&#x27;araa i te rave&#x27;a hi&#x27;opo&#x27;araa</h3><iframe title="E mea titauhia, te faito e te roaraa · Hi&#x27;opo&#x27;araa i te rave&#x27;a hi&#x27;opo&#x27;araa" src="/w3school/assets/demos/html/form-controls/validation.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="attributes">
+  <h2>E nehenehe e faaafaro, e tai&#x27;o-noa, e e tape&#x27;ahia</h2>
+  <p>Te vahi matamua ana&#x27;e e nehenehe e tauihia. E horo&#x27;ahia te hoê vahi tai&#x27;oraa noa; Ua haapaehia te hoê vahi tape&#x27;ahia.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Puna HTML</h3><pre dir="ltr"><code>&lt;input aria-label=&quot;A&quot; name=&quot;a&quot; value=&quot;A&quot;&gt;
+&lt;input aria-label=&quot;B&quot; name=&quot;b&quot; value=&quot;B&quot; readonly&gt;
+&lt;input aria-label=&quot;C&quot; name=&quot;c&quot; value=&quot;C&quot; disabled&gt;</code></pre><div class="topic-editor" hidden data-edit="A taui i te HTML" data-run="Faaite i te hopea" data-retry="A tamata faahou"><textarea aria-label="A taui i te HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>A taui i te HTML</button><button type="button" data-reset-topic>Faahou faahou</button></div></div>
+    <div class="topic-result"><h3>Hi&#x27;opo&#x27;araa i te rave&#x27;a hi&#x27;opo&#x27;araa</h3><iframe title="E nehenehe e faaafaro, e tai&#x27;o-noa, e e tape&#x27;ahia · Hi&#x27;opo&#x27;araa i te rave&#x27;a hi&#x27;opo&#x27;araa" src="/w3school/assets/demos/html/form-controls/attributes.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="submission">
+  <h2>Te ohipa, te rave&#x27;a, e te huru</h2>
+  <p>Na te ohipa e maiti i te vahi e haerehia. No te hoê noa tonoraa, e nehenehe te patoi haponoraa e mono i te ravea e te vahi e haerehia &#x27; i.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Puna HTML</h3><pre dir="ltr"><code>&lt;form action=&quot;/search&quot; method=&quot;get&quot;&gt;
+ &lt;input name=&quot;q&quot; value=&quot;moon&quot;&gt;
+ &lt;button&gt;GET&lt;/button&gt;
+ &lt;button formaction=&quot;/save&quot; formmethod=&quot;post&quot;&gt;POST&lt;/button&gt;
+&lt;/form&gt;</code></pre></div>
+    <div class="topic-result"><h3>Hoho&#x27;a</h3><iframe title="Te ohipa, te rave&#x27;a, e te huru · Hoho&#x27;a" src="/w3school/assets/demos/html/form-controls/submission.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="button">
+  <h2>Te mau huru pato&#x27;i</h2>
+  <p>Hi&#x27;opo&#x27;a i te vahi, e i muri iho a faaho&#x27;i faahou. Aita e ohipa tono i roto i te hoê pato&#x27;i huru.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Puna HTML</h3><pre dir="ltr"><code>&lt;form&gt;&lt;input aria-label=&quot;Name&quot; value=&quot;Io&quot;&gt;
+&lt;button type=&quot;reset&quot;&gt;Reset&lt;/button&gt;
+&lt;button type=&quot;button&quot;&gt;Button&lt;/button&gt;&lt;/form&gt;</code></pre><div class="topic-editor" hidden data-edit="A taui i te HTML" data-run="Faaite i te hopea" data-retry="A tamata faahou"><textarea aria-label="A taui i te HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>A taui i te HTML</button><button type="button" data-reset-topic>Faahou faahou</button></div></div>
+    <div class="topic-result"><h3>Hi&#x27;opo&#x27;araa i te rave&#x27;a hi&#x27;opo&#x27;araa</h3><iframe title="Te mau huru pato&#x27;i · Hi&#x27;opo&#x27;araa i te rave&#x27;a hi&#x27;opo&#x27;araa" src="/w3school/assets/demos/html/form-controls/button.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<nav class="paging"><a href="/w3school/ty/html/page-layout/"><small>Lesoni na mua &#x27; tu</small>Te faanahoraa e te hoê hoho&#x27;a</a><a href="/w3school/ty/html/input-reference/"><small>Te haapiiraa i muri iho</small>Te mau huru tomoraa e te mau haamaramaramaraa taa maitai</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="be" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>Выявы і спагадныя крыніцы · HTML у малюнках · WikiFig</title>
+<meta name="description" content="Пстрыкніце левую або правую вобласць таго ж малюнка. Кожны прамавугольнік паказвае на іншы фрагмент.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/be/html/image-tools/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/atlas.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/be/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/be/html/">HTML</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/be/html/image-tools/">Выявы і спагадныя крыніцы</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="Канспект курса"><i class="sidebar-icon" aria-hidden="true"></i><span>Канспект курса</span></summary><nav aria-label="Канспект курса"><a class="lesson-link" href="/w3school/be/html/"><span>Агляд курса</span></a><section><h3>Структура і тэкст</h3><a class="lesson-link" href="/w3school/be/html/first-page/"><span class="ordinal">01</span><span>Дзе пачынаецца старонка?</span></a><a class="lesson-link" href="/w3school/be/html/dom-tree/"><span class="ordinal">02</span><span>Як тэгі становяцца дрэвам?</span></a><a class="lesson-link" href="/w3school/be/html/text/"><span class="ordinal">03</span><span>Надайце словам іерархію</span></a><a class="lesson-link" href="/w3school/be/html/lists/"><span class="ordinal">04</span><span>Калі парадак мае значэнне?</span></a></section><section><h3>Спасылкі і дадзеныя</h3><a class="lesson-link" href="/w3school/be/html/links/"><span class="ordinal">05</span><span>Як спасылка знаходзіць мэта?</span></a><a class="lesson-link" href="/w3school/be/html/images/"><span class="ordinal">06</span><span>Што адбудзецца, калі выява адсутнічае?</span></a><a class="lesson-link" href="/w3school/be/html/tables/"><span class="ordinal">07</span><span>Прачытайце табліцу па радках і слупках</span></a><a class="lesson-link" href="/w3school/be/html/styles/"><span class="ordinal">08</span><span>Якія элементы маюць агульны стыль?</span></a></section><section><h3>Макет і ўзаемадзеянне</h3><a class="lesson-link" href="/w3school/be/html/landmarks/"><span class="ordinal">09</span><span>Дайце старонцы карту</span></a><a class="lesson-link" href="/w3school/be/html/forms/"><span class="ordinal">10</span><span>Злучыце ярлык з полем</span></a><a class="lesson-link" href="/w3school/be/html/details/"><span class="ordinal">11</span><span>Выявіць схаванае назіранне</span></a><a class="lesson-link" href="/w3school/be/html/field-guide/"><span class="ordinal">12</span><span>Стварыце свой уласны палявы гід</span></a></section><section><h3>Ілюстраваныя раздзелы</h3><a class="lesson-link" href="/w3school/be/html/markup/"><span class="ordinal">13</span><span>Файлы, элементы і атрыбуты</span></a><a class="lesson-link" href="/w3school/be/html/reading/"><span class="ordinal">14</span><span>Тэкст, цытаты і сімвалы</span></a><a class="lesson-link" href="/w3school/be/html/type-and-color/"><span class="ordinal">15</span><span>Тып чытання і змешванне колераў</span></a><a class="lesson-link" href="/w3school/be/html/paint/"><span class="ordinal">16</span><span>Колер і CSS</span></a><a class="lesson-link" href="/w3school/be/html/paths/"><span class="ordinal">17</span><span>Спасылкі, шляхі і ўбудаваныя старонкі</span></a><a class="lesson-link" href="/w3school/be/html/image-tools/" aria-current="page"><span class="ordinal">18</span><span>Выявы і спагадныя крыніцы</span></a><div class="topic-links" role="group" aria-label="Тэмы ў гэтым раздзеле"><a class="" href="#map">Карты малюнкаў</a><a class="" href="#background">Фонавыя выявы</a><a class="" href="#picture">Арт-кірунак з малюнкам</a><a class="" href="#resolution">Раздзяленне і зарэзерваванае месца</a></div><a class="lesson-link" href="/w3school/be/html/table-lab/"><span class="ordinal">19</span><span>Анатомія стала</span></a><a class="lesson-link" href="/w3school/be/html/page-layout/"><span class="ordinal">20</span><span>Макет і адаптыўны дызайн</span></a><a class="lesson-link" href="/w3school/be/html/form-controls/"><span class="ordinal">21</span><span>Выбар формы кіравання</span></a><a class="lesson-link" href="/w3school/be/html/input-reference/"><span class="ordinal">22</span><span>Тыпы ўводу і дэталі адпраўкі</span></a><a class="lesson-link" href="/w3school/be/html/dialogs/"><span class="ordinal">23</span><span>Кнопкі, дыялогі і фокус</span></a><a class="lesson-link" href="/w3school/be/html/vector-media/"><span class="ordinal">24</span><span>Графіка, відэа і гук</span></a><a class="lesson-link" href="/w3school/be/html/inclusive/"><span class="ordinal">25</span><span>Даступнасць праз узаемадзеянне</span></a><a class="lesson-link" href="/w3school/be/html/browser-apis/"><span class="ordinal">26</span><span>API браўзэра ў малюнках</span></a><a class="lesson-link" href="/w3school/be/html/publishing/"><span class="ordinal">27</span><span>Прадукцыйнасць і адкрыццё</span></a></section><section><h3>Праекты і даведка</h3><a class="lesson-link" href="/w3school/be/html/mini-projects/"><span class="ordinal">28</span><span>Восем візуальных праектаў</span></a><a class="lesson-link" href="/w3school/be/html/field-reference/"><span class="ordinal">29</span><span>Візуальная даведка HTML</span></a><a class="lesson-link" href="/w3school/be/html/reference-map/"><span class="ordinal">30</span><span>Ад пытання да даведкі</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>Выявы і спагадныя крыніцы</h1></header><section class="topic-card" id="map">
+  <h2>Карты малюнкаў</h2>
+  <p>Пстрыкніце левую або правую вобласць таго ж малюнка. Кожны прамавугольнік паказвае на іншы фрагмент.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Крыніца HTML</h3><pre dir="ltr"><code>&lt;img src=&quot;/pages/home/blue-marble.webp&quot; width=&quot;180&quot; height=&quot;64&quot; usemap=&quot;#sky&quot; alt=&quot;Earth&quot;&gt;
+&lt;map name=&quot;sky&quot;&gt;
+ &lt;area shape=&quot;rect&quot; coords=&quot;0,0,90,64&quot; href=&quot;#W&quot; alt=&quot;West&quot;&gt;
+ &lt;area shape=&quot;rect&quot; coords=&quot;91,0,180,64&quot; href=&quot;#E&quot; alt=&quot;East&quot;&gt;
+&lt;/map&gt;
+&lt;span id=&quot;W&quot;&gt;West&lt;/span&gt; · &lt;span id=&quot;E&quot;&gt;East&lt;/span&gt;</code></pre><div class="topic-editor" hidden data-edit="Рэдагаваць HTML" data-run="Паказаць вынік" data-retry="Паспрабуйце яшчэ раз"><textarea aria-label="Рэдагаваць HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Рэдагаваць HTML</button><button type="button" data-reset-topic>Скінуць</button></div></div>
+    <div class="topic-result"><h3>Папярэдні прагляд браўзера</h3><iframe title="Карты малюнкаў · Папярэдні прагляд браўзера" src="/w3school/assets/demos/html/image-tools/map.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="background">
+  <h2>Фонавыя выявы</h2>
+  <p>Фон можа пакрываць рамку за тэкстам. Змяшчайце значныя выявы ў img, каб яны маглі мець альтэрнатыўны тэкст.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Крыніца HTML</h3><pre dir="ltr"><code>&lt;div style=&quot;padding:24px;color:white;background:linear-gradient(#0007,#0007),url(/pages/home/blue-marble.webp) center/cover&quot;&gt;Earth&lt;/div&gt;</code></pre><div class="topic-editor" hidden data-edit="Рэдагаваць HTML" data-run="Паказаць вынік" data-retry="Паспрабуйце яшчэ раз"><textarea aria-label="Рэдагаваць HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Рэдагаваць HTML</button><button type="button" data-reset-topic>Скінуць</button></div></div>
+    <div class="topic-result"><h3>Папярэдні прагляд браўзера</h3><iframe title="Фонавыя выявы · Папярэдні прагляд браўзера" src="/w3school/assets/demos/html/image-tools/background.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="picture">
+  <h2>Арт-кірунак з малюнкам</h2>
+  <p>Першая адпаведная крыніца выйграе. Канчатковы малюнак змяшчае запасны і альтэрнатыўны тэкст.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Крыніца HTML</h3><pre dir="ltr"><code>&lt;picture&gt;
+ &lt;source media=&quot;(min-width: 700px)&quot; srcset=&quot;wide.jpg&quot;&gt;
+ &lt;img src=&quot;crop.jpg&quot; alt=&quot;Moon&quot;&gt;
+&lt;/picture&gt;</code></pre></div>
+    <div class="topic-result"><h3>Дыяграма</h3><iframe title="Арт-кірунак з малюнкам · Дыяграма" src="/w3school/assets/demos/html/image-tools/picture.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="resolution">
+  <h2>Раздзяленне і зарэзерваванае месца</h2>
+  <p>Два відарысы-кандыдаты могуць займаць аднолькавую шырыню CSS. Шырыня і вышыня захоўваюць суадносіны бакоў перад загрузкай.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Крыніца HTML</h3><pre dir="ltr"><code>&lt;img src=&quot;moon.png&quot; srcset=&quot;moon.png 1x, moon-2x.png 2x&quot;
+ width=&quot;80&quot; height=&quot;40&quot; alt=&quot;Moon&quot;&gt;</code></pre></div>
+    <div class="topic-result"><h3>Дыяграма</h3><iframe title="Раздзяленне і зарэзерваванае месца · Дыяграма" src="/w3school/assets/demos/html/image-tools/resolution.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<nav class="paging"><a href="/w3school/be/html/paths/"><small>Папярэдні ўрок</small>Спасылкі, шляхі і ўбудаваныя старонкі</a><a href="/w3school/be/html/table-lab/"><small>Наступны ўрок</small>Анатомія стала</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

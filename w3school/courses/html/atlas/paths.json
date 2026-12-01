@@ -1,0 +1,31 @@
+{
+  "id": "paths",
+  "topics": [
+    {
+      "id": "relative",
+      "code": "<!-- /sky/pages/moon.html -->\n<img src=\"../img/moon.png\" alt=\"Moon\">",
+      "demo": "<div class=\"flow\"><b>/sky/pages/</b><i>→</i><b>../img/</b><i>→</i><b>/sky/img/moon.png</b></div>"
+    },
+    {
+      "id": "urls",
+      "code": "<a href=\"/maps/blue%20moon.html\">Blue Moon</a>",
+      "demo": "<div class=\"flow\"><b>blue moon</b><i>→</i><b>blue%20moon</b><i>→</i><b>/maps/blue%20moon.html</b></div>",
+      "reference": "https://www.w3schools.com/tags/ref_urlencode.asp"
+    },
+    {
+      "id": "frame",
+      "code": "<iframe title=\"Moon card\" srcdoc=\"<h2>Moon</h2>\"></iframe>",
+      "demo": "<div class=\"mini-window\"><small>atlas.html</small><div><fieldset><legend>iframe</legend><h2>Moon</h2></fieldset></div></div>"
+    },
+    {
+      "id": "head",
+      "code": "<title>Night Atlas</title>\n<link rel=\"icon\" href=\"/moon.png\">\n<meta name=\"description\" content=\"Moon maps\">",
+      "demo": "<div class=\"mini-window\"><small>☾　Night Atlas　×</small><div>Moon maps</div></div>"
+    },
+    {
+      "id": "embed-video",
+      "code": "<iframe title=\"Sky film\"\n src=\"https://www.youtube.com/embed/VIDEO_ID\"\n allowfullscreen></iframe>",
+      "demo": "<div class=\"flow\"><b>atlas.html</b><i>→</i><b>&lt;iframe&gt;</b><i>→</i><b>▶ YouTube</b></div>"
+    }
+  ]
+}

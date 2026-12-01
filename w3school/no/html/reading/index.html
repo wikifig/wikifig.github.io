@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="no" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>Tekst, sitater og tegn · HTML i bilder · WikiFig</title>
+<meta name="description" content="Sammenlign vanlig tekst med samme mellomrom og linjeskift inne i pre.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/no/html/reading/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/atlas.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/no/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/no/html/">HTML</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/no/html/reading/">Tekst, sitater og tegn</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="Kursoversikt"><i class="sidebar-icon" aria-hidden="true"></i><span>Kursoversikt</span></summary><nav aria-label="Kursoversikt"><a class="lesson-link" href="/w3school/no/html/"><span>Kursoversikt</span></a><section><h3>Struktur og tekst</h3><a class="lesson-link" href="/w3school/no/html/first-page/"><span class="ordinal">01</span><span>Hvor begynner en side?</span></a><a class="lesson-link" href="/w3school/no/html/dom-tree/"><span class="ordinal">02</span><span>Hvordan blir tagger til et tre?</span></a><a class="lesson-link" href="/w3school/no/html/text/"><span class="ordinal">03</span><span>Gi ordene et hierarki</span></a><a class="lesson-link" href="/w3school/no/html/lists/"><span class="ordinal">04</span><span>Når er rekkefølgen viktig?</span></a></section><section><h3>Lenker og data</h3><a class="lesson-link" href="/w3school/no/html/links/"><span class="ordinal">05</span><span>Hvordan finner en lenke målet sitt?</span></a><a class="lesson-link" href="/w3school/no/html/images/"><span class="ordinal">06</span><span>Hva skjer hvis et bilde mangler?</span></a><a class="lesson-link" href="/w3school/no/html/tables/"><span class="ordinal">07</span><span>Les en tabell for rad og kolonne</span></a><a class="lesson-link" href="/w3school/no/html/styles/"><span class="ordinal">08</span><span>Hvilke elementer deler en stil?</span></a></section><section><h3>Layout og samhandling</h3><a class="lesson-link" href="/w3school/no/html/landmarks/"><span class="ordinal">09</span><span>Gi siden et kart</span></a><a class="lesson-link" href="/w3school/no/html/forms/"><span class="ordinal">10</span><span>Koble en etikett til et felt</span></a><a class="lesson-link" href="/w3school/no/html/details/"><span class="ordinal">11</span><span>Avslør en skjult observasjon</span></a><a class="lesson-link" href="/w3school/no/html/field-guide/"><span class="ordinal">12</span><span>Bygg din egen feltguide</span></a></section><section><h3>Illustrerte kapitler</h3><a class="lesson-link" href="/w3school/no/html/markup/"><span class="ordinal">13</span><span>Filer, elementer og attributter</span></a><a class="lesson-link" href="/w3school/no/html/reading/" aria-current="page"><span class="ordinal">14</span><span>Tekst, sitater og tegn</span></a><div class="topic-links" role="group" aria-label="Emner i dette kapittelet"><a class="" href="#paragraphs">Avsnitt, brudd og forhåndsformatert tekst</a><a class="" href="#format">Betydning og formatering</a><a class="" href="#quotes">Korte og lange sitater</a><a class="" href="#computer-code">Inngang, kode og utgang</a><a class="" href="#entities">Entiteter og symboler</a><a class="" href="#utf8">Koding og emoji</a></div><a class="lesson-link" href="/w3school/no/html/type-and-color/"><span class="ordinal">15</span><span>Lesetype og blandingsfarger</span></a><a class="lesson-link" href="/w3school/no/html/paint/"><span class="ordinal">16</span><span>Farge og CSS</span></a><a class="lesson-link" href="/w3school/no/html/paths/"><span class="ordinal">17</span><span>Lenker, stier og innebygde sider</span></a><a class="lesson-link" href="/w3school/no/html/image-tools/"><span class="ordinal">18</span><span>Bilder og responsive kilder</span></a><a class="lesson-link" href="/w3school/no/html/table-lab/"><span class="ordinal">19</span><span>Anatomi av et bord</span></a><a class="lesson-link" href="/w3school/no/html/page-layout/"><span class="ordinal">20</span><span>Layout og responsivt design</span></a><a class="lesson-link" href="/w3school/no/html/form-controls/"><span class="ordinal">21</span><span>Velge en skjemakontroll</span></a><a class="lesson-link" href="/w3school/no/html/input-reference/"><span class="ordinal">22</span><span>Inndatatyper og innsendingsdetaljer</span></a><a class="lesson-link" href="/w3school/no/html/dialogs/"><span class="ordinal">23</span><span>Knapper, dialoger og fokus</span></a><a class="lesson-link" href="/w3school/no/html/vector-media/"><span class="ordinal">24</span><span>Grafikk, video og lyd</span></a><a class="lesson-link" href="/w3school/no/html/inclusive/"><span class="ordinal">25</span><span>Tilgjengelighet ved interaksjon</span></a><a class="lesson-link" href="/w3school/no/html/browser-apis/"><span class="ordinal">26</span><span>Nettleser-API-er i bilder</span></a><a class="lesson-link" href="/w3school/no/html/publishing/"><span class="ordinal">27</span><span>Ytelse og oppdagelse</span></a></section><section><h3>Prosjekter og referanse</h3><a class="lesson-link" href="/w3school/no/html/mini-projects/"><span class="ordinal">28</span><span>Åtte visuelle prosjekter</span></a><a class="lesson-link" href="/w3school/no/html/field-reference/"><span class="ordinal">29</span><span>Visuell HTML-referanse</span></a><a class="lesson-link" href="/w3school/no/html/reference-map/"><span class="ordinal">30</span><span>Fra spørsmål til referanse</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>Tekst, sitater og tegn</h1></header><section class="topic-card" id="paragraphs">
+  <h2>Avsnitt, brudd og forhåndsformatert tekst</h2>
+  <p>Sammenlign vanlig tekst med samme mellomrom og linjeskift inne i pre.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML-kilde</h3><pre dir="ltr"><code>&lt;p&gt;A    B
+C    D&lt;/p&gt;
+&lt;pre&gt;A    B
+C    D&lt;/pre&gt;</code></pre><div class="topic-editor" hidden data-edit="Rediger HTML" data-run="Vis resultat" data-retry="Prøv igjen"><textarea aria-label="Rediger HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Rediger HTML</button><button type="button" data-reset-topic>Tilbakestill</button></div></div>
+    <div class="topic-result"><h3>Forhåndsvisning av nettleser</h3><iframe title="Avsnitt, brudd og forhåndsformatert tekst · Forhåndsvisning av nettleser" src="/w3school/assets/demos/html/reading/paragraphs.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="format">
+  <h2>Betydning og formatering</h2>
+  <p>Subskriptet sitter under grunnlinjen og eksponenten over den. Sterk og em formidler viktighet og vekt.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML-kilde</h3><pre dir="ltr"><code>&lt;p&gt;H&lt;sub&gt;2&lt;/sub&gt;O · 2&lt;sup&gt;3&lt;/sup&gt;&lt;/p&gt;
+&lt;strong&gt;Alert&lt;/strong&gt; &lt;em&gt;now&lt;/em&gt; &lt;mark&gt;12:30&lt;/mark&gt;
+&lt;del&gt;3&lt;/del&gt; &lt;ins&gt;4&lt;/ins&gt; &lt;small&gt;km&lt;/small&gt;</code></pre><div class="topic-editor" hidden data-edit="Rediger HTML" data-run="Vis resultat" data-retry="Prøv igjen"><textarea aria-label="Rediger HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Rediger HTML</button><button type="button" data-reset-topic>Tilbakestill</button></div></div>
+    <div class="topic-result"><h3>Forhåndsvisning av nettleser</h3><iframe title="Betydning og formatering · Forhåndsvisning av nettleser" src="/w3school/assets/demos/html/reading/format.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="quotes">
+  <h2>Korte og lange sitater</h2>
+  <p>Det korte sitatet forblir på linjen. Blokktilbudet starter en egen blokk; oppgi navn på et verk.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML-kilde</h3><pre dir="ltr"><code>&lt;p&gt;&lt;q&gt;Look up.&lt;/q&gt; — &lt;cite&gt;Night Atlas&lt;/cite&gt;&lt;/p&gt;
+&lt;blockquote&gt;One lamp, two shadows.&lt;/blockquote&gt;</code></pre><div class="topic-editor" hidden data-edit="Rediger HTML" data-run="Vis resultat" data-retry="Prøv igjen"><textarea aria-label="Rediger HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Rediger HTML</button><button type="button" data-reset-topic>Tilbakestill</button></div></div>
+    <div class="topic-result"><h3>Forhåndsvisning av nettleser</h3><iframe title="Korte og lange sitater · Forhåndsvisning av nettleser" src="/w3school/assets/demos/html/reading/quotes.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="computer-code">
+  <h2>Inngang, kode og utgang</h2>
+  <p>En nøkkel, et programfragment og et resultat har forskjellige roller selv om skrifttypene deres ser like ut.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML-kilde</h3><pre dir="ltr"><code>&lt;kbd&gt;Enter&lt;/kbd&gt; → &lt;code&gt;2 + 3&lt;/code&gt; → &lt;samp&gt;5&lt;/samp&gt;</code></pre><div class="topic-editor" hidden data-edit="Rediger HTML" data-run="Vis resultat" data-retry="Prøv igjen"><textarea aria-label="Rediger HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Rediger HTML</button><button type="button" data-reset-topic>Tilbakestill</button></div></div>
+    <div class="topic-result"><h3>Forhåndsvisning av nettleser</h3><iframe title="Inngang, kode og utgang · Forhåndsvisning av nettleser" src="/w3school/assets/demos/html/reading/computer-code.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="entities">
+  <h2>Entiteter og symboler</h2>
+  <p>Et escaped mindre enn-skilt vises som tekst. En numerisk referanse og en bokstavelig stjerne viser det samme tegnet.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML-kilde</h3><pre dir="ltr"><code>&lt;p&gt;&amp;lt;h1&amp;gt; · &amp;amp; · &amp;copy;&lt;/p&gt;
+&lt;p&gt;&amp;#9733; = ★&lt;/p&gt;</code></pre><div class="topic-editor" hidden data-edit="Rediger HTML" data-run="Vis resultat" data-retry="Prøv igjen"><textarea aria-label="Rediger HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Rediger HTML</button><button type="button" data-reset-topic>Tilbakestill</button></div></div>
+    <div class="topic-result"><h3>Forhåndsvisning av nettleser</h3><iframe title="Entiteter og symboler · Forhåndsvisning av nettleser" src="/w3school/assets/demos/html/reading/entities.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="utf8">
+  <h2>Koding og emoji</h2>
+  <p>UTF-8 representerer et tegn med en eller flere byte. Månen bruker fire byte.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML-kilde</h3><pre dir="ltr"><code>&lt;meta charset=&quot;utf-8&quot;&gt;
+&lt;p&gt;🌙&lt;/p&gt;</code></pre></div>
+    <div class="topic-result"><h3>Diagram</h3><iframe title="Koding og emoji · Diagram" src="/w3school/assets/demos/html/reading/utf8.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+<a class="topic-reference" href="https://www.w3schools.com/tags/ref_charactersets.asp">W3Schools · Koding og emoji</a></section>
+<nav class="paging"><a href="/w3school/no/html/markup/"><small>Forrige leksjon</small>Filer, elementer og attributter</a><a href="/w3school/no/html/type-and-color/"><small>Neste leksjon</small>Lesetype og blandingsfarger</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

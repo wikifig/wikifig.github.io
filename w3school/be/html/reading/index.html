@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="be" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>Тэкст, цытаты і сімвалы · HTML у малюнках · WikiFig</title>
+<meta name="description" content="Параўнайце звычайны тэкст з такімі ж прабеламі і разрывам радка ўнутры pre.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/be/html/reading/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/atlas.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/be/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/be/html/">HTML</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/be/html/reading/">Тэкст, цытаты і сімвалы</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="Канспект курса"><i class="sidebar-icon" aria-hidden="true"></i><span>Канспект курса</span></summary><nav aria-label="Канспект курса"><a class="lesson-link" href="/w3school/be/html/"><span>Агляд курса</span></a><section><h3>Структура і тэкст</h3><a class="lesson-link" href="/w3school/be/html/first-page/"><span class="ordinal">01</span><span>Дзе пачынаецца старонка?</span></a><a class="lesson-link" href="/w3school/be/html/dom-tree/"><span class="ordinal">02</span><span>Як тэгі становяцца дрэвам?</span></a><a class="lesson-link" href="/w3school/be/html/text/"><span class="ordinal">03</span><span>Надайце словам іерархію</span></a><a class="lesson-link" href="/w3school/be/html/lists/"><span class="ordinal">04</span><span>Калі парадак мае значэнне?</span></a></section><section><h3>Спасылкі і дадзеныя</h3><a class="lesson-link" href="/w3school/be/html/links/"><span class="ordinal">05</span><span>Як спасылка знаходзіць мэта?</span></a><a class="lesson-link" href="/w3school/be/html/images/"><span class="ordinal">06</span><span>Што адбудзецца, калі выява адсутнічае?</span></a><a class="lesson-link" href="/w3school/be/html/tables/"><span class="ordinal">07</span><span>Прачытайце табліцу па радках і слупках</span></a><a class="lesson-link" href="/w3school/be/html/styles/"><span class="ordinal">08</span><span>Якія элементы маюць агульны стыль?</span></a></section><section><h3>Макет і ўзаемадзеянне</h3><a class="lesson-link" href="/w3school/be/html/landmarks/"><span class="ordinal">09</span><span>Дайце старонцы карту</span></a><a class="lesson-link" href="/w3school/be/html/forms/"><span class="ordinal">10</span><span>Злучыце ярлык з полем</span></a><a class="lesson-link" href="/w3school/be/html/details/"><span class="ordinal">11</span><span>Выявіць схаванае назіранне</span></a><a class="lesson-link" href="/w3school/be/html/field-guide/"><span class="ordinal">12</span><span>Стварыце свой уласны палявы гід</span></a></section><section><h3>Ілюстраваныя раздзелы</h3><a class="lesson-link" href="/w3school/be/html/markup/"><span class="ordinal">13</span><span>Файлы, элементы і атрыбуты</span></a><a class="lesson-link" href="/w3school/be/html/reading/" aria-current="page"><span class="ordinal">14</span><span>Тэкст, цытаты і сімвалы</span></a><div class="topic-links" role="group" aria-label="Тэмы ў гэтым раздзеле"><a class="" href="#paragraphs">Абзацы, разрывы і папярэдне адфарматаваны тэкст</a><a class="" href="#format">Сэнс і афармленне</a><a class="" href="#quotes">Кароткія і доўгія цытаты</a><a class="" href="#computer-code">Увод, код і вывад</a><a class="" href="#entities">Сутнасці і сімвалы</a><a class="" href="#utf8">Кадзіроўка і эмодзі</a></div><a class="lesson-link" href="/w3school/be/html/type-and-color/"><span class="ordinal">15</span><span>Тып чытання і змешванне колераў</span></a><a class="lesson-link" href="/w3school/be/html/paint/"><span class="ordinal">16</span><span>Колер і CSS</span></a><a class="lesson-link" href="/w3school/be/html/paths/"><span class="ordinal">17</span><span>Спасылкі, шляхі і ўбудаваныя старонкі</span></a><a class="lesson-link" href="/w3school/be/html/image-tools/"><span class="ordinal">18</span><span>Выявы і спагадныя крыніцы</span></a><a class="lesson-link" href="/w3school/be/html/table-lab/"><span class="ordinal">19</span><span>Анатомія стала</span></a><a class="lesson-link" href="/w3school/be/html/page-layout/"><span class="ordinal">20</span><span>Макет і адаптыўны дызайн</span></a><a class="lesson-link" href="/w3school/be/html/form-controls/"><span class="ordinal">21</span><span>Выбар формы кіравання</span></a><a class="lesson-link" href="/w3school/be/html/input-reference/"><span class="ordinal">22</span><span>Тыпы ўводу і дэталі адпраўкі</span></a><a class="lesson-link" href="/w3school/be/html/dialogs/"><span class="ordinal">23</span><span>Кнопкі, дыялогі і фокус</span></a><a class="lesson-link" href="/w3school/be/html/vector-media/"><span class="ordinal">24</span><span>Графіка, відэа і гук</span></a><a class="lesson-link" href="/w3school/be/html/inclusive/"><span class="ordinal">25</span><span>Даступнасць праз узаемадзеянне</span></a><a class="lesson-link" href="/w3school/be/html/browser-apis/"><span class="ordinal">26</span><span>API браўзэра ў малюнках</span></a><a class="lesson-link" href="/w3school/be/html/publishing/"><span class="ordinal">27</span><span>Прадукцыйнасць і адкрыццё</span></a></section><section><h3>Праекты і даведка</h3><a class="lesson-link" href="/w3school/be/html/mini-projects/"><span class="ordinal">28</span><span>Восем візуальных праектаў</span></a><a class="lesson-link" href="/w3school/be/html/field-reference/"><span class="ordinal">29</span><span>Візуальная даведка HTML</span></a><a class="lesson-link" href="/w3school/be/html/reference-map/"><span class="ordinal">30</span><span>Ад пытання да даведкі</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>Тэкст, цытаты і сімвалы</h1></header><section class="topic-card" id="paragraphs">
+  <h2>Абзацы, разрывы і папярэдне адфарматаваны тэкст</h2>
+  <p>Параўнайце звычайны тэкст з такімі ж прабеламі і разрывам радка ўнутры pre.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Крыніца HTML</h3><pre dir="ltr"><code>&lt;p&gt;A    B
+C    D&lt;/p&gt;
+&lt;pre&gt;A    B
+C    D&lt;/pre&gt;</code></pre><div class="topic-editor" hidden data-edit="Рэдагаваць HTML" data-run="Паказаць вынік" data-retry="Паспрабуйце яшчэ раз"><textarea aria-label="Рэдагаваць HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Рэдагаваць HTML</button><button type="button" data-reset-topic>Скінуць</button></div></div>
+    <div class="topic-result"><h3>Папярэдні прагляд браўзера</h3><iframe title="Абзацы, разрывы і папярэдне адфарматаваны тэкст · Папярэдні прагляд браўзера" src="/w3school/assets/demos/html/reading/paragraphs.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="format">
+  <h2>Сэнс і афармленне</h2>
+  <p>Ніжні індэкс знаходзіцца пад базавай лініяй, а паказчык вышэй за яе. Strong і em перадаюць важнасць і акцэнт.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Крыніца HTML</h3><pre dir="ltr"><code>&lt;p&gt;H&lt;sub&gt;2&lt;/sub&gt;O · 2&lt;sup&gt;3&lt;/sup&gt;&lt;/p&gt;
+&lt;strong&gt;Alert&lt;/strong&gt; &lt;em&gt;now&lt;/em&gt; &lt;mark&gt;12:30&lt;/mark&gt;
+&lt;del&gt;3&lt;/del&gt; &lt;ins&gt;4&lt;/ins&gt; &lt;small&gt;km&lt;/small&gt;</code></pre><div class="topic-editor" hidden data-edit="Рэдагаваць HTML" data-run="Паказаць вынік" data-retry="Паспрабуйце яшчэ раз"><textarea aria-label="Рэдагаваць HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Рэдагаваць HTML</button><button type="button" data-reset-topic>Скінуць</button></div></div>
+    <div class="topic-result"><h3>Папярэдні прагляд браўзера</h3><iframe title="Сэнс і афармленне · Папярэдні прагляд браўзера" src="/w3school/assets/demos/html/reading/format.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="quotes">
+  <h2>Кароткія і доўгія цытаты</h2>
+  <p>Кароткая цытата застаецца ў радку. Каціроўка блока пачынаецца асобным блокам; прывесці назвы твора.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Крыніца HTML</h3><pre dir="ltr"><code>&lt;p&gt;&lt;q&gt;Look up.&lt;/q&gt; — &lt;cite&gt;Night Atlas&lt;/cite&gt;&lt;/p&gt;
+&lt;blockquote&gt;One lamp, two shadows.&lt;/blockquote&gt;</code></pre><div class="topic-editor" hidden data-edit="Рэдагаваць HTML" data-run="Паказаць вынік" data-retry="Паспрабуйце яшчэ раз"><textarea aria-label="Рэдагаваць HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Рэдагаваць HTML</button><button type="button" data-reset-topic>Скінуць</button></div></div>
+    <div class="topic-result"><h3>Папярэдні прагляд браўзера</h3><iframe title="Кароткія і доўгія цытаты · Папярэдні прагляд браўзера" src="/w3school/assets/demos/html/reading/quotes.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="computer-code">
+  <h2>Увод, код і вывад</h2>
+  <p>Ключ, фрагмент праграмы і вынік выконваюць розныя ролі, нават калі іх шрыфты падобныя.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Крыніца HTML</h3><pre dir="ltr"><code>&lt;kbd&gt;Enter&lt;/kbd&gt; → &lt;code&gt;2 + 3&lt;/code&gt; → &lt;samp&gt;5&lt;/samp&gt;</code></pre><div class="topic-editor" hidden data-edit="Рэдагаваць HTML" data-run="Паказаць вынік" data-retry="Паспрабуйце яшчэ раз"><textarea aria-label="Рэдагаваць HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Рэдагаваць HTML</button><button type="button" data-reset-topic>Скінуць</button></div></div>
+    <div class="topic-result"><h3>Папярэдні прагляд браўзера</h3><iframe title="Увод, код і вывад · Папярэдні прагляд браўзера" src="/w3school/assets/demos/html/reading/computer-code.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="entities">
+  <h2>Сутнасці і сімвалы</h2>
+  <p>Экранаваны знак &quot;менш чым&quot; адлюстроўваецца ў выглядзе тэксту. Лічбавая спасылка і літаральная зорка адлюстроўваюць адзін і той жа сімвал.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Крыніца HTML</h3><pre dir="ltr"><code>&lt;p&gt;&amp;lt;h1&amp;gt; · &amp;amp; · &amp;copy;&lt;/p&gt;
+&lt;p&gt;&amp;#9733; = ★&lt;/p&gt;</code></pre><div class="topic-editor" hidden data-edit="Рэдагаваць HTML" data-run="Паказаць вынік" data-retry="Паспрабуйце яшчэ раз"><textarea aria-label="Рэдагаваць HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Рэдагаваць HTML</button><button type="button" data-reset-topic>Скінуць</button></div></div>
+    <div class="topic-result"><h3>Папярэдні прагляд браўзера</h3><iframe title="Сутнасці і сімвалы · Папярэдні прагляд браўзера" src="/w3school/assets/demos/html/reading/entities.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="utf8">
+  <h2>Кадзіроўка і эмодзі</h2>
+  <p>UTF-8 прадстаўляе сімвал з адным або некалькімі байтамі. Месяц выкарыстоўвае чатыры байта.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Крыніца HTML</h3><pre dir="ltr"><code>&lt;meta charset=&quot;utf-8&quot;&gt;
+&lt;p&gt;🌙&lt;/p&gt;</code></pre></div>
+    <div class="topic-result"><h3>Дыяграма</h3><iframe title="Кадзіроўка і эмодзі · Дыяграма" src="/w3school/assets/demos/html/reading/utf8.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+<a class="topic-reference" href="https://www.w3schools.com/tags/ref_charactersets.asp">W3Schools · Кадзіроўка і эмодзі</a></section>
+<nav class="paging"><a href="/w3school/be/html/markup/"><small>Папярэдні ўрок</small>Файлы, элементы і атрыбуты</a><a href="/w3school/be/html/type-and-color/"><small>Наступны ўрок</small>Тып чытання і змешванне колераў</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>اختيار عنصر تحكم النموذج · HTML في الصور · WikiFig</title>
+<meta name="description" content="تتشارك أزرار الاختيار التي تحمل نفس الاسم في خيار واحد. يمكن تحديد مربعي الاختيار.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/ar/html/form-controls/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/atlas.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/ar/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/ar/html/">HTML</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/ar/html/form-controls/">اختيار عنصر تحكم النموذج</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="الخطوط العريضة للدورة"><i class="sidebar-icon" aria-hidden="true"></i><span>الخطوط العريضة للدورة</span></summary><nav aria-label="الخطوط العريضة للدورة"><a class="lesson-link" href="/w3school/ar/html/"><span>نظرة عامة على الدورة</span></a><section><h3>الهيكل والنص</h3><a class="lesson-link" href="/w3school/ar/html/first-page/"><span class="ordinal">01</span><span>أين تبدأ الصفحة؟</span></a><a class="lesson-link" href="/w3school/ar/html/dom-tree/"><span class="ordinal">02</span><span>كيف تصبح العلامات شجرة؟</span></a><a class="lesson-link" href="/w3school/ar/html/text/"><span class="ordinal">03</span><span>إعطاء الكلمات التسلسل الهرمي</span></a><a class="lesson-link" href="/w3school/ar/html/lists/"><span class="ordinal">04</span><span>متى يهم النظام؟</span></a></section><section><h3>الروابط والبيانات</h3><a class="lesson-link" href="/w3school/ar/html/links/"><span class="ordinal">05</span><span>كيف يجد الرابط هدفه؟</span></a><a class="lesson-link" href="/w3school/ar/html/images/"><span class="ordinal">06</span><span>ماذا يحدث إذا كانت الصورة مفقودة؟</span></a><a class="lesson-link" href="/w3school/ar/html/tables/"><span class="ordinal">07</span><span>قراءة الجدول حسب الصف والعمود</span></a><a class="lesson-link" href="/w3school/ar/html/styles/"><span class="ordinal">08</span><span>ما هي العناصر التي تشترك في النمط؟</span></a></section><section><h3>التخطيط والتفاعل</h3><a class="lesson-link" href="/w3school/ar/html/landmarks/"><span class="ordinal">09</span><span>إعطاء الصفحة خريطة</span></a><a class="lesson-link" href="/w3school/ar/html/forms/"><span class="ordinal">10</span><span>قم بتوصيل تسمية إلى حقل</span></a><a class="lesson-link" href="/w3school/ar/html/details/"><span class="ordinal">11</span><span>كشف الملاحظة الخفية</span></a><a class="lesson-link" href="/w3school/ar/html/field-guide/"><span class="ordinal">12</span><span>قم ببناء الدليل الميداني الخاص بك</span></a></section><section><h3>الفصول المصورة</h3><a class="lesson-link" href="/w3school/ar/html/markup/"><span class="ordinal">13</span><span>الملفات والعناصر والصفات</span></a><a class="lesson-link" href="/w3school/ar/html/reading/"><span class="ordinal">14</span><span>النص والاقتباسات والشخصيات</span></a><a class="lesson-link" href="/w3school/ar/html/type-and-color/"><span class="ordinal">15</span><span>نوع القراءة ومزج الألوان</span></a><a class="lesson-link" href="/w3school/ar/html/paint/"><span class="ordinal">16</span><span>اللون وCSS</span></a><a class="lesson-link" href="/w3school/ar/html/paths/"><span class="ordinal">17</span><span>الروابط والمسارات والصفحات المضمنة</span></a><a class="lesson-link" href="/w3school/ar/html/image-tools/"><span class="ordinal">18</span><span>الصور والمصادر استجابة</span></a><a class="lesson-link" href="/w3school/ar/html/table-lab/"><span class="ordinal">19</span><span>تشريح الجدول</span></a><a class="lesson-link" href="/w3school/ar/html/page-layout/"><span class="ordinal">20</span><span>التخطيط والتصميم سريع الاستجابة</span></a><a class="lesson-link" href="/w3school/ar/html/form-controls/" aria-current="page"><span class="ordinal">21</span><span>اختيار عنصر تحكم النموذج</span></a><div class="topic-links" role="group" aria-label="المواضيع في هذا الفصل"><a class="" href="#choices">أزرار الاختيار ومربعات الاختيار</a><a class="" href="#types">أنواع الإدخال</a><a class="" href="#fields">حدد وقائمة البيانات ومنطقة النص</a><a class="" href="#fieldset">تجميع الحقول ذات الصلة</a><a class="" href="#validation">المطلوبة والمدى والطول</a><a class="" href="#attributes">قابل للتحرير، للقراءة فقط، ومعطل</a><a class="" href="#submission">تجاوزات الإجراء والطريقة والشكل</a><a class="" href="#button">أنواع الأزرار</a></div><a class="lesson-link" href="/w3school/ar/html/input-reference/"><span class="ordinal">22</span><span>أنواع الإدخال وتفاصيل التقديم</span></a><a class="lesson-link" href="/w3school/ar/html/dialogs/"><span class="ordinal">23</span><span>الأزرار ومربعات الحوار والتركيز</span></a><a class="lesson-link" href="/w3school/ar/html/vector-media/"><span class="ordinal">24</span><span>الرسومات والفيديو والصوت</span></a><a class="lesson-link" href="/w3school/ar/html/inclusive/"><span class="ordinal">25</span><span>إمكانية الوصول عن طريق التفاعل</span></a><a class="lesson-link" href="/w3school/ar/html/browser-apis/"><span class="ordinal">26</span><span>واجهات برمجة التطبيقات للمتصفح في الصور</span></a><a class="lesson-link" href="/w3school/ar/html/publishing/"><span class="ordinal">27</span><span>الأداء والاكتشاف</span></a></section><section><h3>المشاريع والمراجع</h3><a class="lesson-link" href="/w3school/ar/html/mini-projects/"><span class="ordinal">28</span><span>ثمانية مشاريع بصرية</span></a><a class="lesson-link" href="/w3school/ar/html/field-reference/"><span class="ordinal">29</span><span>مرجع HTML المرئي</span></a><a class="lesson-link" href="/w3school/ar/html/reference-map/"><span class="ordinal">30</span><span>من السؤال إلى المرجع</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>اختيار عنصر تحكم النموذج</h1></header><section class="topic-card" id="choices">
+  <h2>أزرار الاختيار ومربعات الاختيار</h2>
+  <p>تتشارك أزرار الاختيار التي تحمل نفس الاسم في خيار واحد. يمكن تحديد مربعي الاختيار.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>مصدر HTML</h3><pre dir="ltr"><code>&lt;label&gt;&lt;input type=&quot;radio&quot; name=&quot;sky&quot; checked&gt; N&lt;/label&gt;
+&lt;label&gt;&lt;input type=&quot;radio&quot; name=&quot;sky&quot;&gt; S&lt;/label&gt;&lt;hr&gt;
+&lt;label&gt;&lt;input type=&quot;checkbox&quot;&gt; A&lt;/label&gt;
+&lt;label&gt;&lt;input type=&quot;checkbox&quot;&gt; B&lt;/label&gt;</code></pre><div class="topic-editor" hidden data-edit="تحرير HTML" data-run="عرض النتيجة" data-retry="حاول مرة أخرى"><textarea aria-label="تحرير HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>تحرير HTML</button><button type="button" data-reset-topic>إعادة تعيين</button></div></div>
+    <div class="topic-result"><h3>معاينة المتصفح</h3><iframe title="أزرار الاختيار ومربعات الاختيار · معاينة المتصفح" src="/w3school/assets/demos/html/form-controls/choices.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="types">
+  <h2>أنواع الإدخال</h2>
+  <p>يمنح كل من التاريخ والرقم والنطاق واللون المتصفح تحكمًا مختلفًا. حاول تغيير كل قيمة.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>مصدر HTML</h3><pre dir="ltr"><code>&lt;input type=&quot;date&quot; aria-label=&quot;Date&quot;&gt;
+&lt;input type=&quot;number&quot; min=&quot;0&quot; value=&quot;3&quot; aria-label=&quot;Count&quot;&gt;
+&lt;input type=&quot;range&quot; aria-label=&quot;Angle&quot;&gt;
+&lt;input type=&quot;color&quot; value=&quot;#19786b&quot; aria-label=&quot;Color&quot;&gt;</code></pre><div class="topic-editor" hidden data-edit="تحرير HTML" data-run="عرض النتيجة" data-retry="حاول مرة أخرى"><textarea aria-label="تحرير HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>تحرير HTML</button><button type="button" data-reset-topic>إعادة تعيين</button></div></div>
+    <div class="topic-result"><h3>معاينة المتصفح</h3><iframe title="أنواع الإدخال · معاينة المتصفح" src="/w3school/assets/demos/html/form-controls/types.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="fields">
+  <h2>حدد وقائمة البيانات ومنطقة النص</h2>
+  <p>التحديد يقيد الاختيار. يقترح Datalist قيمًا ولكنه يقبل نصًا آخر. تحافظ منطقة النص على فواصل الأسطر.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>مصدر HTML</h3><pre dir="ltr"><code>&lt;select aria-label=&quot;Sky&quot;&gt;&lt;option&gt;Moon&lt;/option&gt;&lt;option&gt;Mars&lt;/option&gt;&lt;/select&gt;
+&lt;input aria-label=&quot;Sky search&quot; list=&quot;sky&quot;&gt;&lt;datalist id=&quot;sky&quot;&gt;&lt;option value=&quot;Moon&quot;&gt;&lt;/datalist&gt;
+&lt;textarea aria-label=&quot;Notes&quot;&gt;21:00
+Moonrise&lt;/textarea&gt;</code></pre><div class="topic-editor" hidden data-edit="تحرير HTML" data-run="عرض النتيجة" data-retry="حاول مرة أخرى"><textarea aria-label="تحرير HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>تحرير HTML</button><button type="button" data-reset-topic>إعادة تعيين</button></div></div>
+    <div class="topic-result"><h3>معاينة المتصفح</h3><iframe title="حدد وقائمة البيانات ومنطقة النص · معاينة المتصفح" src="/w3school/assets/demos/html/form-controls/fields.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="fieldset">
+  <h2>تجميع الحقول ذات الصلة</h2>
+  <p>تحتوي مجموعة الحقول على عناصر التحكم ذات الصلة. تسمي أسطورتها المجموعة ككل.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>مصدر HTML</h3><pre dir="ltr"><code>&lt;fieldset&gt;&lt;legend&gt;UTC&lt;/legend&gt;
+&lt;label&gt;Start &lt;input type=&quot;time&quot;&gt;&lt;/label&gt;
+&lt;label&gt;End &lt;input type=&quot;time&quot;&gt;&lt;/label&gt;&lt;/fieldset&gt;</code></pre><div class="topic-editor" hidden data-edit="تحرير HTML" data-run="عرض النتيجة" data-retry="حاول مرة أخرى"><textarea aria-label="تحرير HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>تحرير HTML</button><button type="button" data-reset-topic>إعادة تعيين</button></div></div>
+    <div class="topic-result"><h3>معاينة المتصفح</h3><iframe title="تجميع الحقول ذات الصلة · معاينة المتصفح" src="/w3school/assets/demos/html/form-controls/fieldset.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="validation">
+  <h2>المطلوبة والمدى والطول</h2>
+  <p>أرسل قيمة فارغة ثم قيمة خارج الحدود. التحقق من صحة المتصفح يوقف كليهما.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>مصدر HTML</h3><pre dir="ltr"><code>&lt;form&gt;&lt;label&gt;1–9 &lt;input type=&quot;number&quot; required min=&quot;1&quot; max=&quot;9&quot;&gt;&lt;/label&gt;
+&lt;button&gt;✓&lt;/button&gt;&lt;/form&gt;</code></pre><div class="topic-editor" hidden data-edit="تحرير HTML" data-run="عرض النتيجة" data-retry="حاول مرة أخرى"><textarea aria-label="تحرير HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>تحرير HTML</button><button type="button" data-reset-topic>إعادة تعيين</button></div></div>
+    <div class="topic-result"><h3>معاينة المتصفح</h3><iframe title="المطلوبة والمدى والطول · معاينة المتصفح" src="/w3school/assets/demos/html/form-controls/validation.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="attributes">
+  <h2>قابل للتحرير، للقراءة فقط، ومعطل</h2>
+  <p>يمكن تحرير الحقل الأول فقط. يتم إرسال حقل للقراءة فقط؛ تم حذف الحقل المعطل.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>مصدر HTML</h3><pre dir="ltr"><code>&lt;input aria-label=&quot;A&quot; name=&quot;a&quot; value=&quot;A&quot;&gt;
+&lt;input aria-label=&quot;B&quot; name=&quot;b&quot; value=&quot;B&quot; readonly&gt;
+&lt;input aria-label=&quot;C&quot; name=&quot;c&quot; value=&quot;C&quot; disabled&gt;</code></pre><div class="topic-editor" hidden data-edit="تحرير HTML" data-run="عرض النتيجة" data-retry="حاول مرة أخرى"><textarea aria-label="تحرير HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>تحرير HTML</button><button type="button" data-reset-topic>إعادة تعيين</button></div></div>
+    <div class="topic-result"><h3>معاينة المتصفح</h3><iframe title="قابل للتحرير، للقراءة فقط، ومعطل · معاينة المتصفح" src="/w3school/assets/demos/html/form-controls/attributes.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="submission">
+  <h2>تجاوزات الإجراء والطريقة والشكل</h2>
+  <p>الإجراء يختار الوجهة. يمكن لزر الإرسال أن يتجاوز طريقة النموذج ووجهته لإرسال واحد فقط.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>مصدر HTML</h3><pre dir="ltr"><code>&lt;form action=&quot;/search&quot; method=&quot;get&quot;&gt;
+ &lt;input name=&quot;q&quot; value=&quot;moon&quot;&gt;
+ &lt;button&gt;GET&lt;/button&gt;
+ &lt;button formaction=&quot;/save&quot; formmethod=&quot;post&quot;&gt;POST&lt;/button&gt;
+&lt;/form&gt;</code></pre></div>
+    <div class="topic-result"><h3>رسم تخطيطي</h3><iframe title="تجاوزات الإجراء والطريقة والشكل · رسم تخطيطي" src="/w3school/assets/demos/html/form-controls/submission.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="button">
+  <h2>أنواع الأزرار</h2>
+  <p>اكتب في الحقل، ثم أعد التعيين. لا يحتوي زر الكتابة على إجراء إرسال مضمن.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>مصدر HTML</h3><pre dir="ltr"><code>&lt;form&gt;&lt;input aria-label=&quot;Name&quot; value=&quot;Io&quot;&gt;
+&lt;button type=&quot;reset&quot;&gt;Reset&lt;/button&gt;
+&lt;button type=&quot;button&quot;&gt;Button&lt;/button&gt;&lt;/form&gt;</code></pre><div class="topic-editor" hidden data-edit="تحرير HTML" data-run="عرض النتيجة" data-retry="حاول مرة أخرى"><textarea aria-label="تحرير HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>تحرير HTML</button><button type="button" data-reset-topic>إعادة تعيين</button></div></div>
+    <div class="topic-result"><h3>معاينة المتصفح</h3><iframe title="أنواع الأزرار · معاينة المتصفح" src="/w3school/assets/demos/html/form-controls/button.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<nav class="paging"><a href="/w3school/ar/html/page-layout/"><small>الدرس السابق</small>التخطيط والتصميم سريع الاستجابة</a><a href="/w3school/ar/html/input-reference/"><small>الدرس القادم</small>أنواع الإدخال وتفاصيل التقديم</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

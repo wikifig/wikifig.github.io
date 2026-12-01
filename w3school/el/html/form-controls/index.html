@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="el" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>Επιλογή ελέγχου φόρμας · HTML σε εικόνες · WikiFig</title>
+<meta name="description" content="Τα κουμπιά επιλογής με το ίδιο όνομα μοιράζονται μία επιλογή. Τα πλαίσια ελέγχου μπορούν να επιλεγούν και τα δύο.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/el/html/form-controls/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/atlas.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/el/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/el/html/">HTML</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/el/html/form-controls/">Επιλογή ελέγχου φόρμας</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="Περίγραμμα μαθήματος"><i class="sidebar-icon" aria-hidden="true"></i><span>Περίγραμμα μαθήματος</span></summary><nav aria-label="Περίγραμμα μαθήματος"><a class="lesson-link" href="/w3school/el/html/"><span>Επισκόπηση μαθήματος</span></a><section><h3>Δομή και κείμενο</h3><a class="lesson-link" href="/w3school/el/html/first-page/"><span class="ordinal">01</span><span>Από πού ξεκινά μια σελίδα;</span></a><a class="lesson-link" href="/w3school/el/html/dom-tree/"><span class="ordinal">02</span><span>Πώς οι ετικέτες γίνονται δέντρο;</span></a><a class="lesson-link" href="/w3school/el/html/text/"><span class="ordinal">03</span><span>Δώστε στις λέξεις μια ιεραρχία</span></a><a class="lesson-link" href="/w3school/el/html/lists/"><span class="ordinal">04</span><span>Πότε έχει σημασία η παραγγελία;</span></a></section><section><h3>Σύνδεσμοι και δεδομένα</h3><a class="lesson-link" href="/w3school/el/html/links/"><span class="ordinal">05</span><span>Πώς βρίσκει ένας σύνδεσμος τον στόχο του;</span></a><a class="lesson-link" href="/w3school/el/html/images/"><span class="ordinal">06</span><span>Τι συμβαίνει εάν λείπει μια εικόνα;</span></a><a class="lesson-link" href="/w3school/el/html/tables/"><span class="ordinal">07</span><span>Διαβάστε έναν πίνακα ανά γραμμή και στήλη</span></a><a class="lesson-link" href="/w3school/el/html/styles/"><span class="ordinal">08</span><span>Ποια στοιχεία μοιράζονται ένα στυλ;</span></a></section><section><h3>Διάταξη και αλληλεπίδραση</h3><a class="lesson-link" href="/w3school/el/html/landmarks/"><span class="ordinal">09</span><span>Δώστε στη σελίδα έναν χάρτη</span></a><a class="lesson-link" href="/w3school/el/html/forms/"><span class="ordinal">10</span><span>Συνδέστε μια ετικέτα σε ένα πεδίο</span></a><a class="lesson-link" href="/w3school/el/html/details/"><span class="ordinal">11</span><span>Αποκαλύψτε μια κρυφή παρατήρηση</span></a><a class="lesson-link" href="/w3school/el/html/field-guide/"><span class="ordinal">12</span><span>Φτιάξτε τον δικό σας οδηγό πεδίου</span></a></section><section><h3>Εικονογραφημένα κεφάλαια</h3><a class="lesson-link" href="/w3school/el/html/markup/"><span class="ordinal">13</span><span>Αρχεία, στοιχεία και χαρακτηριστικά</span></a><a class="lesson-link" href="/w3school/el/html/reading/"><span class="ordinal">14</span><span>Κείμενο, αποσπάσματα και χαρακτήρες</span></a><a class="lesson-link" href="/w3school/el/html/type-and-color/"><span class="ordinal">15</span><span>Τύπος ανάγνωσης και ανάμειξη χρωμάτων</span></a><a class="lesson-link" href="/w3school/el/html/paint/"><span class="ordinal">16</span><span>Χρώμα και CSS</span></a><a class="lesson-link" href="/w3school/el/html/paths/"><span class="ordinal">17</span><span>Σύνδεσμοι, διαδρομές και ενσωματωμένες σελίδες</span></a><a class="lesson-link" href="/w3school/el/html/image-tools/"><span class="ordinal">18</span><span>Εικόνες και αποκριτικές πηγές</span></a><a class="lesson-link" href="/w3school/el/html/table-lab/"><span class="ordinal">19</span><span>Ανατομία τραπεζιού</span></a><a class="lesson-link" href="/w3school/el/html/page-layout/"><span class="ordinal">20</span><span>Διάταξη και σχεδιασμός με απόκριση</span></a><a class="lesson-link" href="/w3school/el/html/form-controls/" aria-current="page"><span class="ordinal">21</span><span>Επιλογή ελέγχου φόρμας</span></a><div class="topic-links" role="group" aria-label="Θέματα σε αυτό το κεφάλαιο"><a class="" href="#choices">Κουμπιά επιλογής και πλαίσια ελέγχου</a><a class="" href="#types">Τύποι εισόδου</a><a class="" href="#fields">Επιλογή, λίστα δεδομένων και περιοχή κειμένου</a><a class="" href="#fieldset">Ομαδοποίηση σχετικών πεδίων</a><a class="" href="#validation">Απαιτούμενο, εύρος και μήκος</a><a class="" href="#attributes">Επεξεργάσιμο, μόνο για ανάγνωση και απενεργοποιημένο</a><a class="" href="#submission">Η δράση, η μέθοδος και η μορφή υπερισχύουν</a><a class="" href="#button">Τύποι κουμπιών</a></div><a class="lesson-link" href="/w3school/el/html/input-reference/"><span class="ordinal">22</span><span>Τύποι εισαγωγής και λεπτομέρειες υποβολής</span></a><a class="lesson-link" href="/w3school/el/html/dialogs/"><span class="ordinal">23</span><span>Κουμπιά, διάλογοι και εστίαση</span></a><a class="lesson-link" href="/w3school/el/html/vector-media/"><span class="ordinal">24</span><span>Γραφικά, βίντεο και ήχος</span></a><a class="lesson-link" href="/w3school/el/html/inclusive/"><span class="ordinal">25</span><span>Προσβασιμότητα μέσω αλληλεπίδρασης</span></a><a class="lesson-link" href="/w3school/el/html/browser-apis/"><span class="ordinal">26</span><span>API προγράμματος περιήγησης σε εικόνες</span></a><a class="lesson-link" href="/w3school/el/html/publishing/"><span class="ordinal">27</span><span>Απόδοση και ανακάλυψη</span></a></section><section><h3>Έργα και αναφορά</h3><a class="lesson-link" href="/w3school/el/html/mini-projects/"><span class="ordinal">28</span><span>Οκτώ εικαστικά έργα</span></a><a class="lesson-link" href="/w3school/el/html/field-reference/"><span class="ordinal">29</span><span>Οπτική αναφορά HTML</span></a><a class="lesson-link" href="/w3school/el/html/reference-map/"><span class="ordinal">30</span><span>Από ερώτηση σε αναφορά</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>Επιλογή ελέγχου φόρμας</h1></header><section class="topic-card" id="choices">
+  <h2>Κουμπιά επιλογής και πλαίσια ελέγχου</h2>
+  <p>Τα κουμπιά επιλογής με το ίδιο όνομα μοιράζονται μία επιλογή. Τα πλαίσια ελέγχου μπορούν να επιλεγούν και τα δύο.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Πηγή HTML</h3><pre dir="ltr"><code>&lt;label&gt;&lt;input type=&quot;radio&quot; name=&quot;sky&quot; checked&gt; N&lt;/label&gt;
+&lt;label&gt;&lt;input type=&quot;radio&quot; name=&quot;sky&quot;&gt; S&lt;/label&gt;&lt;hr&gt;
+&lt;label&gt;&lt;input type=&quot;checkbox&quot;&gt; A&lt;/label&gt;
+&lt;label&gt;&lt;input type=&quot;checkbox&quot;&gt; B&lt;/label&gt;</code></pre><div class="topic-editor" hidden data-edit="Επεξεργασία HTML" data-run="Εμφάνιση αποτελέσματος" data-retry="Προσπαθήστε ξανά"><textarea aria-label="Επεξεργασία HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Επεξεργασία HTML</button><button type="button" data-reset-topic>Επαναφορά</button></div></div>
+    <div class="topic-result"><h3>Προεπισκόπηση προγράμματος περιήγησης</h3><iframe title="Κουμπιά επιλογής και πλαίσια ελέγχου · Προεπισκόπηση προγράμματος περιήγησης" src="/w3school/assets/demos/html/form-controls/choices.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="types">
+  <h2>Τύποι εισόδου</h2>
+  <p>Η ημερομηνία, ο αριθμός, το εύρος και το χρώμα δίνουν στο πρόγραμμα περιήγησης διαφορετικό έλεγχο. Δοκιμάστε να αλλάξετε κάθε τιμή.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Πηγή HTML</h3><pre dir="ltr"><code>&lt;input type=&quot;date&quot; aria-label=&quot;Date&quot;&gt;
+&lt;input type=&quot;number&quot; min=&quot;0&quot; value=&quot;3&quot; aria-label=&quot;Count&quot;&gt;
+&lt;input type=&quot;range&quot; aria-label=&quot;Angle&quot;&gt;
+&lt;input type=&quot;color&quot; value=&quot;#19786b&quot; aria-label=&quot;Color&quot;&gt;</code></pre><div class="topic-editor" hidden data-edit="Επεξεργασία HTML" data-run="Εμφάνιση αποτελέσματος" data-retry="Προσπαθήστε ξανά"><textarea aria-label="Επεξεργασία HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Επεξεργασία HTML</button><button type="button" data-reset-topic>Επαναφορά</button></div></div>
+    <div class="topic-result"><h3>Προεπισκόπηση προγράμματος περιήγησης</h3><iframe title="Τύποι εισόδου · Προεπισκόπηση προγράμματος περιήγησης" src="/w3school/assets/demos/html/form-controls/types.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="fields">
+  <h2>Επιλογή, λίστα δεδομένων και περιοχή κειμένου</h2>
+  <p>Μια επιλογή περιορίζει την επιλογή. Μια λίστα δεδομένων προτείνει τιμές αλλά δέχεται άλλο κείμενο. Μια περιοχή κειμένου διατηρεί διακοπές γραμμής.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Πηγή HTML</h3><pre dir="ltr"><code>&lt;select aria-label=&quot;Sky&quot;&gt;&lt;option&gt;Moon&lt;/option&gt;&lt;option&gt;Mars&lt;/option&gt;&lt;/select&gt;
+&lt;input aria-label=&quot;Sky search&quot; list=&quot;sky&quot;&gt;&lt;datalist id=&quot;sky&quot;&gt;&lt;option value=&quot;Moon&quot;&gt;&lt;/datalist&gt;
+&lt;textarea aria-label=&quot;Notes&quot;&gt;21:00
+Moonrise&lt;/textarea&gt;</code></pre><div class="topic-editor" hidden data-edit="Επεξεργασία HTML" data-run="Εμφάνιση αποτελέσματος" data-retry="Προσπαθήστε ξανά"><textarea aria-label="Επεξεργασία HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Επεξεργασία HTML</button><button type="button" data-reset-topic>Επαναφορά</button></div></div>
+    <div class="topic-result"><h3>Προεπισκόπηση προγράμματος περιήγησης</h3><iframe title="Επιλογή, λίστα δεδομένων και περιοχή κειμένου · Προεπισκόπηση προγράμματος περιήγησης" src="/w3school/assets/demos/html/form-controls/fields.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="fieldset">
+  <h2>Ομαδοποίηση σχετικών πεδίων</h2>
+  <p>Ένα σύνολο πεδίων περικλείει σχετικά στοιχεία ελέγχου. Ο μύθος του ονομάζει την ομάδα ως σύνολο.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Πηγή HTML</h3><pre dir="ltr"><code>&lt;fieldset&gt;&lt;legend&gt;UTC&lt;/legend&gt;
+&lt;label&gt;Start &lt;input type=&quot;time&quot;&gt;&lt;/label&gt;
+&lt;label&gt;End &lt;input type=&quot;time&quot;&gt;&lt;/label&gt;&lt;/fieldset&gt;</code></pre><div class="topic-editor" hidden data-edit="Επεξεργασία HTML" data-run="Εμφάνιση αποτελέσματος" data-retry="Προσπαθήστε ξανά"><textarea aria-label="Επεξεργασία HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Επεξεργασία HTML</button><button type="button" data-reset-topic>Επαναφορά</button></div></div>
+    <div class="topic-result"><h3>Προεπισκόπηση προγράμματος περιήγησης</h3><iframe title="Ομαδοποίηση σχετικών πεδίων · Προεπισκόπηση προγράμματος περιήγησης" src="/w3school/assets/demos/html/form-controls/fieldset.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="validation">
+  <h2>Απαιτούμενο, εύρος και μήκος</h2>
+  <p>Υποβάλετε μια κενή τιμή και στη συνέχεια μια τιμή εκτός των ορίων. Η επικύρωση του προγράμματος περιήγησης σταματά και τα δύο.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Πηγή HTML</h3><pre dir="ltr"><code>&lt;form&gt;&lt;label&gt;1–9 &lt;input type=&quot;number&quot; required min=&quot;1&quot; max=&quot;9&quot;&gt;&lt;/label&gt;
+&lt;button&gt;✓&lt;/button&gt;&lt;/form&gt;</code></pre><div class="topic-editor" hidden data-edit="Επεξεργασία HTML" data-run="Εμφάνιση αποτελέσματος" data-retry="Προσπαθήστε ξανά"><textarea aria-label="Επεξεργασία HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Επεξεργασία HTML</button><button type="button" data-reset-topic>Επαναφορά</button></div></div>
+    <div class="topic-result"><h3>Προεπισκόπηση προγράμματος περιήγησης</h3><iframe title="Απαιτούμενο, εύρος και μήκος · Προεπισκόπηση προγράμματος περιήγησης" src="/w3school/assets/demos/html/form-controls/validation.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="attributes">
+  <h2>Επεξεργάσιμο, μόνο για ανάγνωση και απενεργοποιημένο</h2>
+  <p>Μόνο το πρώτο πεδίο μπορεί να επεξεργαστεί. Υποβάλλεται πεδίο μόνο για ανάγνωση. ένα απενεργοποιημένο πεδίο παραλείπεται.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Πηγή HTML</h3><pre dir="ltr"><code>&lt;input aria-label=&quot;A&quot; name=&quot;a&quot; value=&quot;A&quot;&gt;
+&lt;input aria-label=&quot;B&quot; name=&quot;b&quot; value=&quot;B&quot; readonly&gt;
+&lt;input aria-label=&quot;C&quot; name=&quot;c&quot; value=&quot;C&quot; disabled&gt;</code></pre><div class="topic-editor" hidden data-edit="Επεξεργασία HTML" data-run="Εμφάνιση αποτελέσματος" data-retry="Προσπαθήστε ξανά"><textarea aria-label="Επεξεργασία HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Επεξεργασία HTML</button><button type="button" data-reset-topic>Επαναφορά</button></div></div>
+    <div class="topic-result"><h3>Προεπισκόπηση προγράμματος περιήγησης</h3><iframe title="Επεξεργάσιμο, μόνο για ανάγνωση και απενεργοποιημένο · Προεπισκόπηση προγράμματος περιήγησης" src="/w3school/assets/demos/html/form-controls/attributes.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="submission">
+  <h2>Η δράση, η μέθοδος και η μορφή υπερισχύουν</h2>
+  <p>Η ενέργεια επιλέγει τον προορισμό. Το κουμπί υποβολής μπορεί να παρακάμψει τη μέθοδο φόρμας και τον προορισμό για μία μόνο υποβολή.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Πηγή HTML</h3><pre dir="ltr"><code>&lt;form action=&quot;/search&quot; method=&quot;get&quot;&gt;
+ &lt;input name=&quot;q&quot; value=&quot;moon&quot;&gt;
+ &lt;button&gt;GET&lt;/button&gt;
+ &lt;button formaction=&quot;/save&quot; formmethod=&quot;post&quot;&gt;POST&lt;/button&gt;
+&lt;/form&gt;</code></pre></div>
+    <div class="topic-result"><h3>Διάγραμμα</h3><iframe title="Η δράση, η μέθοδος και η μορφή υπερισχύουν · Διάγραμμα" src="/w3school/assets/demos/html/form-controls/submission.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="button">
+  <h2>Τύποι κουμπιών</h2>
+  <p>Πληκτρολογήστε στο πεδίο και μετά επαναφέρετε. Ένα κουμπί τύπου κουμπιού δεν έχει ενσωματωμένη ενέργεια υποβολής.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Πηγή HTML</h3><pre dir="ltr"><code>&lt;form&gt;&lt;input aria-label=&quot;Name&quot; value=&quot;Io&quot;&gt;
+&lt;button type=&quot;reset&quot;&gt;Reset&lt;/button&gt;
+&lt;button type=&quot;button&quot;&gt;Button&lt;/button&gt;&lt;/form&gt;</code></pre><div class="topic-editor" hidden data-edit="Επεξεργασία HTML" data-run="Εμφάνιση αποτελέσματος" data-retry="Προσπαθήστε ξανά"><textarea aria-label="Επεξεργασία HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Επεξεργασία HTML</button><button type="button" data-reset-topic>Επαναφορά</button></div></div>
+    <div class="topic-result"><h3>Προεπισκόπηση προγράμματος περιήγησης</h3><iframe title="Τύποι κουμπιών · Προεπισκόπηση προγράμματος περιήγησης" src="/w3school/assets/demos/html/form-controls/button.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<nav class="paging"><a href="/w3school/el/html/page-layout/"><small>Προηγούμενο μάθημα</small>Διάταξη και σχεδιασμός με απόκριση</a><a href="/w3school/el/html/input-reference/"><small>Επόμενο μάθημα</small>Τύποι εισαγωγής και λεπτομέρειες υποβολής</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

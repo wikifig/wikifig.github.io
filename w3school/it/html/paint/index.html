@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="it" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>Colore e CSS · HTML nelle immagini · WikiFig</title>
+<meta name="description" content="Solo l&#x27;elemento che porta l&#x27;attributo style cambia colore.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/it/html/paint/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/atlas.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/it/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/it/html/">HTML</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/it/html/paint/">Colore e CSS</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="Schema del corso"><i class="sidebar-icon" aria-hidden="true"></i><span>Schema del corso</span></summary><nav aria-label="Schema del corso"><a class="lesson-link" href="/w3school/it/html/"><span>Panoramica del corso</span></a><section><h3>Struttura e testo</h3><a class="lesson-link" href="/w3school/it/html/first-page/"><span class="ordinal">01</span><span>Dove inizia una pagina?</span></a><a class="lesson-link" href="/w3school/it/html/dom-tree/"><span class="ordinal">02</span><span>Come fanno i tag a diventare un albero?</span></a><a class="lesson-link" href="/w3school/it/html/text/"><span class="ordinal">03</span><span>Dai alle parole una gerarchia</span></a><a class="lesson-link" href="/w3school/it/html/lists/"><span class="ordinal">04</span><span>Quando conta l&#x27;ordine?</span></a></section><section><h3>Collegamenti e dati</h3><a class="lesson-link" href="/w3school/it/html/links/"><span class="ordinal">05</span><span>Come fa un collegamento a trovare il suo target?</span></a><a class="lesson-link" href="/w3school/it/html/images/"><span class="ordinal">06</span><span>Cosa succede se manca un&#x27;immagine?</span></a><a class="lesson-link" href="/w3school/it/html/tables/"><span class="ordinal">07</span><span>Leggere una tabella per riga e colonna</span></a><a class="lesson-link" href="/w3school/it/html/styles/"><span class="ordinal">08</span><span>Quali elementi condividono uno stile?</span></a></section><section><h3>Layout e interazione</h3><a class="lesson-link" href="/w3school/it/html/landmarks/"><span class="ordinal">09</span><span>Dai alla pagina una mappa</span></a><a class="lesson-link" href="/w3school/it/html/forms/"><span class="ordinal">10</span><span>Collega un&#x27;etichetta a un campo</span></a><a class="lesson-link" href="/w3school/it/html/details/"><span class="ordinal">11</span><span>Rivela un&#x27;osservazione nascosta</span></a><a class="lesson-link" href="/w3school/it/html/field-guide/"><span class="ordinal">12</span><span>Costruisci la tua guida sul campo</span></a></section><section><h3>Capitoli illustrati</h3><a class="lesson-link" href="/w3school/it/html/markup/"><span class="ordinal">13</span><span>File, elementi e attributi</span></a><a class="lesson-link" href="/w3school/it/html/reading/"><span class="ordinal">14</span><span>Testo, citazioni e caratteri</span></a><a class="lesson-link" href="/w3school/it/html/type-and-color/"><span class="ordinal">15</span><span>Tipo di lettura e miscelazione dei colori</span></a><a class="lesson-link" href="/w3school/it/html/paint/" aria-current="page"><span class="ordinal">16</span><span>Colore e CSS</span></a><div class="topic-links" role="group" aria-label="Argomenti in questo capitolo"><a class="" href="#inline">Stili in linea</a><a class="" href="#color">RGB, ESAGONALE e HSL</a><a class="" href="#alpha">Opacità e canali di colore</a><a class="" href="#sheets">CSS interni ed esterni</a><a class="" href="#classes">Classi e ID</a><a class="" href="#link-state">Collega colori e stati</a></div><a class="lesson-link" href="/w3school/it/html/paths/"><span class="ordinal">17</span><span>Collegamenti, percorsi e pagine incorporate</span></a><a class="lesson-link" href="/w3school/it/html/image-tools/"><span class="ordinal">18</span><span>Immagini e fonti responsive</span></a><a class="lesson-link" href="/w3school/it/html/table-lab/"><span class="ordinal">19</span><span>Anatomia di un tavolo</span></a><a class="lesson-link" href="/w3school/it/html/page-layout/"><span class="ordinal">20</span><span>Layout e design reattivo</span></a><a class="lesson-link" href="/w3school/it/html/form-controls/"><span class="ordinal">21</span><span>Scelta di un controllo del modulo</span></a><a class="lesson-link" href="/w3school/it/html/input-reference/"><span class="ordinal">22</span><span>Tipi di input e dettagli di invio</span></a><a class="lesson-link" href="/w3school/it/html/dialogs/"><span class="ordinal">23</span><span>Pulsanti, finestre di dialogo e focus</span></a><a class="lesson-link" href="/w3school/it/html/vector-media/"><span class="ordinal">24</span><span>Grafica, video e suono</span></a><a class="lesson-link" href="/w3school/it/html/inclusive/"><span class="ordinal">25</span><span>Accessibilità tramite interazione</span></a><a class="lesson-link" href="/w3school/it/html/browser-apis/"><span class="ordinal">26</span><span>API del browser nelle immagini</span></a><a class="lesson-link" href="/w3school/it/html/publishing/"><span class="ordinal">27</span><span>Performance e scoperta</span></a></section><section><h3>Progetti e riferimenti</h3><a class="lesson-link" href="/w3school/it/html/mini-projects/"><span class="ordinal">28</span><span>Otto progetti visivi</span></a><a class="lesson-link" href="/w3school/it/html/field-reference/"><span class="ordinal">29</span><span>Riferimento HTML visivo</span></a><a class="lesson-link" href="/w3school/it/html/reference-map/"><span class="ordinal">30</span><span>Dalla domanda al riferimento</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>Colore e CSS</h1></header><section class="topic-card" id="inline">
+  <h2>Stili in linea</h2>
+  <p>Solo l&#x27;elemento che porta l&#x27;attributo style cambia colore.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Sorgente HTML</h3><pre dir="ltr"><code>&lt;b&gt;Moon&lt;/b&gt; · &lt;b style=&quot;color:teal&quot;&gt;Moon&lt;/b&gt;</code></pre><div class="topic-editor" hidden data-edit="Modifica HTML" data-run="Mostra risultato" data-retry="Riprova"><textarea aria-label="Modifica HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Modifica HTML</button><button type="button" data-reset-topic>Ripristina</button></div></div>
+    <div class="topic-result"><h3>Anteprima del browser</h3><iframe title="Stili in linea · Anteprima del browser" src="/w3school/assets/demos/html/paint/inline.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="color">
+  <h2>RGB, ESAGONALE e HSL</h2>
+  <p>Tre notazioni descrivono esattamente la stessa alzavola. In RGB, gli ultimi due canali contribuiscono equamente.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Sorgente HTML</h3><pre dir="ltr"><code>&lt;b style=&quot;background:rgb(0,128,128)&quot;&gt;RGB&lt;/b&gt;
+&lt;b style=&quot;background:#008080&quot;&gt;HEX&lt;/b&gt;
+&lt;b style=&quot;background:hsl(180 100% 25%)&quot;&gt;HSL&lt;/b&gt;</code></pre></div>
+    <div class="topic-result"><h3>Diagramma</h3><iframe title="RGB, ESAGONALE e HSL · Diagramma" src="/w3school/assets/demos/html/paint/color.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="alpha">
+  <h2>Opacità e canali di colore</h2>
+  <p>Mantieni il colore costante. Aumentando l&#x27;alfa si lascia intravedere meno sfondo.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Sorgente HTML</h3><pre dir="ltr"><code>&lt;div style=&quot;background:rgb(0 128 128 / .2)&quot;&gt;20%&lt;/div&gt;
+&lt;div style=&quot;background:rgb(0 128 128 / .5)&quot;&gt;50%&lt;/div&gt;
+&lt;div style=&quot;background:rgb(0 128 128 / 1)&quot;&gt;100%&lt;/div&gt;</code></pre><div class="topic-editor" hidden data-edit="Modifica HTML" data-run="Mostra risultato" data-retry="Riprova"><textarea aria-label="Modifica HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Modifica HTML</button><button type="button" data-reset-topic>Ripristina</button></div></div>
+    <div class="topic-result"><h3>Anteprima del browser</h3><iframe title="Opacità e canali di colore · Anteprima del browser" src="/w3school/assets/demos/html/paint/alpha.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="sheets">
+  <h2>CSS interni ed esterni</h2>
+  <p>Un elemento di stile risiede in un documento. Un foglio di stile collegato può dare a molte pagine lo stesso aspetto.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Sorgente HTML</h3><pre dir="ltr"><code>&lt;link rel=&quot;stylesheet&quot; href=&quot;atlas.css&quot;&gt;
+&lt;style&gt;p { color: teal }&lt;/style&gt;</code></pre></div>
+    <div class="topic-result"><h3>Diagramma</h3><iframe title="CSS interni ed esterni · Diagramma" src="/w3school/assets/demos/html/paint/sheets.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="classes">
+  <h2>Classi e ID</h2>
+  <p>Una classe può raggruppare più elementi. Un ID identifica un elemento all&#x27;interno della pagina.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Sorgente HTML</h3><pre dir="ltr"><code>&lt;style&gt;.star{color:teal} #pole{border:2px solid}&lt;/style&gt;
+&lt;b class=&quot;star&quot;&gt;A&lt;/b&gt; &lt;b class=&quot;star&quot; id=&quot;pole&quot;&gt;B&lt;/b&gt;</code></pre><div class="topic-editor" hidden data-edit="Modifica HTML" data-run="Mostra risultato" data-retry="Riprova"><textarea aria-label="Modifica HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Modifica HTML</button><button type="button" data-reset-topic>Ripristina</button></div></div>
+    <div class="topic-result"><h3>Anteprima del browser</h3><iframe title="Classi e ID · Anteprima del browser" src="/w3school/assets/demos/html/paint/classes.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="link-state">
+  <h2>Collega colori e stati</h2>
+  <p>Passa il mouse sopra il collegamento o focalizzalo utilizzando Tab per vedere il cambiamento di stato.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Sorgente HTML</h3><pre dir="ltr"><code>&lt;style&gt;a{color:teal} a:hover,a:focus{color:tomato}&lt;/style&gt;
+&lt;a href=&quot;#moon&quot;&gt;Moon ↓&lt;/a&gt;&lt;p id=&quot;moon&quot;&gt;☾&lt;/p&gt;</code></pre><div class="topic-editor" hidden data-edit="Modifica HTML" data-run="Mostra risultato" data-retry="Riprova"><textarea aria-label="Modifica HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Modifica HTML</button><button type="button" data-reset-topic>Ripristina</button></div></div>
+    <div class="topic-result"><h3>Anteprima del browser</h3><iframe title="Collega colori e stati · Anteprima del browser" src="/w3school/assets/demos/html/paint/link-state.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<nav class="paging"><a href="/w3school/it/html/type-and-color/"><small>Lezione precedente</small>Tipo di lettura e miscelazione dei colori</a><a href="/w3school/it/html/paths/"><small>Prossima lezione</small>Collegamenti, percorsi e pagine incorporate</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

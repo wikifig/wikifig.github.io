@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="ps" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>د فارم کنټرول غوره کول · په انځورونو کې HTML · WikiFig</title>
+<meta name="description" content="د ورته نوم سره راډیو بټن یو انتخاب شریکوي. چیک باکسونه دواړه غوره کیدی شي.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/ps/html/form-controls/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/atlas.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/ps/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/ps/html/">HTML</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/ps/html/form-controls/">د فارم کنټرول غوره کول</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="د کورس بڼه"><i class="sidebar-icon" aria-hidden="true"></i><span>د کورس بڼه</span></summary><nav aria-label="د کورس بڼه"><a class="lesson-link" href="/w3school/ps/html/"><span>د کورس عمومي کتنه</span></a><section><h3>جوړښت او متن</h3><a class="lesson-link" href="/w3school/ps/html/first-page/"><span class="ordinal">01</span><span>یوه پاڼه چیرته پیل کیږي؟</span></a><a class="lesson-link" href="/w3school/ps/html/dom-tree/"><span class="ordinal">02</span><span>ټاګونه څنګه ونه شي؟</span></a><a class="lesson-link" href="/w3school/ps/html/text/"><span class="ordinal">03</span><span>د کلمو درجه بندي ورکړئ</span></a><a class="lesson-link" href="/w3school/ps/html/lists/"><span class="ordinal">04</span><span>امر کله مهم دی؟</span></a></section><section><h3>لینکونه او ډاټا</h3><a class="lesson-link" href="/w3school/ps/html/links/"><span class="ordinal">05</span><span>یو لینک څنګه خپل هدف پیدا کوي؟</span></a><a class="lesson-link" href="/w3school/ps/html/images/"><span class="ordinal">06</span><span>که چیرې یو انځور ورک وي نو څه کیږي؟</span></a><a class="lesson-link" href="/w3school/ps/html/tables/"><span class="ordinal">07</span><span>د قطار او کالم په واسطه یو جدول ولولئ</span></a><a class="lesson-link" href="/w3school/ps/html/styles/"><span class="ordinal">08</span><span>کوم عناصر یو سټایل شریکوي؟</span></a></section><section><h3>ترتیب او تعامل</h3><a class="lesson-link" href="/w3school/ps/html/landmarks/"><span class="ordinal">09</span><span>پاڼې ته نقشه ورکړئ</span></a><a class="lesson-link" href="/w3school/ps/html/forms/"><span class="ordinal">10</span><span>یو لیبل د ساحې سره وصل کړئ</span></a><a class="lesson-link" href="/w3school/ps/html/details/"><span class="ordinal">11</span><span>پټ مشاهده ښکاره کړئ</span></a><a class="lesson-link" href="/w3school/ps/html/field-guide/"><span class="ordinal">12</span><span>خپل د ساحې لارښود جوړ کړئ</span></a></section><section><h3>انځور شوي فصلونه</h3><a class="lesson-link" href="/w3school/ps/html/markup/"><span class="ordinal">13</span><span>فایلونه، عناصر او ځانګړتیاوې</span></a><a class="lesson-link" href="/w3school/ps/html/reading/"><span class="ordinal">14</span><span>متن، اقتباسات او حروف</span></a><a class="lesson-link" href="/w3school/ps/html/type-and-color/"><span class="ordinal">15</span><span>د لوستلو ډول او د رنګونو مخلوط کول</span></a><a class="lesson-link" href="/w3school/ps/html/paint/"><span class="ordinal">16</span><span>رنګ او سی ایس ایس</span></a><a class="lesson-link" href="/w3school/ps/html/paths/"><span class="ordinal">17</span><span>لینکونه، لارې او سرایت شوي پاڼې</span></a><a class="lesson-link" href="/w3school/ps/html/image-tools/"><span class="ordinal">18</span><span>عکسونه او ځواب ورکوونکي سرچینې</span></a><a class="lesson-link" href="/w3school/ps/html/table-lab/"><span class="ordinal">19</span><span>د میز اناتومي</span></a><a class="lesson-link" href="/w3school/ps/html/page-layout/"><span class="ordinal">20</span><span>ترتیب او ځواب ویونکی ډیزاین</span></a><a class="lesson-link" href="/w3school/ps/html/form-controls/" aria-current="page"><span class="ordinal">21</span><span>د فارم کنټرول غوره کول</span></a><div class="topic-links" role="group" aria-label="په دې څپرکي کې موضوعات"><a class="" href="#choices">د راډیو بټونو او چک بکسونه</a><a class="" href="#types">د ننوتلو ډولونه</a><a class="" href="#fields">وټاکئ، ډاټا لیست او متنیریا</a><a class="" href="#fieldset">د اړوندو برخو ګروپ کول</a><a class="" href="#validation">اړین، حد او اوږدوالی</a><a class="" href="#attributes">د تدوین وړ، یوازې د لوستلو وړ او غیر فعال</a><a class="" href="#submission">عمل، طريقه او فورمه له منځه ځي</a><a class="" href="#button">د تڼۍ ډولونه</a></div><a class="lesson-link" href="/w3school/ps/html/input-reference/"><span class="ordinal">22</span><span>د ننوتلو ډولونه او د سپارلو توضیحات</span></a><a class="lesson-link" href="/w3school/ps/html/dialogs/"><span class="ordinal">23</span><span>تڼۍ، ډیالوګونه او تمرکز</span></a><a class="lesson-link" href="/w3school/ps/html/vector-media/"><span class="ordinal">24</span><span>ګرافیک، ویډیو او غږ</span></a><a class="lesson-link" href="/w3school/ps/html/inclusive/"><span class="ordinal">25</span><span>د تعامل له لارې لاسرسی</span></a><a class="lesson-link" href="/w3school/ps/html/browser-apis/"><span class="ordinal">26</span><span>په انځورونو کې د لټونګر APIs</span></a><a class="lesson-link" href="/w3school/ps/html/publishing/"><span class="ordinal">27</span><span>فعالیت او کشف</span></a></section><section><h3>پروژې او حواله</h3><a class="lesson-link" href="/w3school/ps/html/mini-projects/"><span class="ordinal">28</span><span>اته بصری پروژې</span></a><a class="lesson-link" href="/w3school/ps/html/field-reference/"><span class="ordinal">29</span><span>د بصری HTML حواله</span></a><a class="lesson-link" href="/w3school/ps/html/reference-map/"><span class="ordinal">30</span><span>له پوښتنې څخه تر حوالې پورې</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>د فارم کنټرول غوره کول</h1></header><section class="topic-card" id="choices">
+  <h2>د راډیو بټونو او چک بکسونه</h2>
+  <p>د ورته نوم سره راډیو بټن یو انتخاب شریکوي. چیک باکسونه دواړه غوره کیدی شي.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>د HTML سرچینه</h3><pre dir="ltr"><code>&lt;label&gt;&lt;input type=&quot;radio&quot; name=&quot;sky&quot; checked&gt; N&lt;/label&gt;
+&lt;label&gt;&lt;input type=&quot;radio&quot; name=&quot;sky&quot;&gt; S&lt;/label&gt;&lt;hr&gt;
+&lt;label&gt;&lt;input type=&quot;checkbox&quot;&gt; A&lt;/label&gt;
+&lt;label&gt;&lt;input type=&quot;checkbox&quot;&gt; B&lt;/label&gt;</code></pre><div class="topic-editor" hidden data-edit="HTML ترمیم کړئ" data-run="پایله ښکاره کړئ" data-retry="بیا هڅه وکړئ"><textarea aria-label="HTML ترمیم کړئ" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTML ترمیم کړئ</button><button type="button" data-reset-topic>بیا تنظیم کړئ</button></div></div>
+    <div class="topic-result"><h3>د براوزر مخکتنه</h3><iframe title="د راډیو بټونو او چک بکسونه · د براوزر مخکتنه" src="/w3school/assets/demos/html/form-controls/choices.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="types">
+  <h2>د ننوتلو ډولونه</h2>
+  <p>نیټه، شمیره، حد او رنګ هر یو براوزر ته مختلف کنټرول ورکوي. د هر ارزښت بدلولو هڅه وکړئ.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>د HTML سرچینه</h3><pre dir="ltr"><code>&lt;input type=&quot;date&quot; aria-label=&quot;Date&quot;&gt;
+&lt;input type=&quot;number&quot; min=&quot;0&quot; value=&quot;3&quot; aria-label=&quot;Count&quot;&gt;
+&lt;input type=&quot;range&quot; aria-label=&quot;Angle&quot;&gt;
+&lt;input type=&quot;color&quot; value=&quot;#19786b&quot; aria-label=&quot;Color&quot;&gt;</code></pre><div class="topic-editor" hidden data-edit="HTML ترمیم کړئ" data-run="پایله ښکاره کړئ" data-retry="بیا هڅه وکړئ"><textarea aria-label="HTML ترمیم کړئ" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTML ترمیم کړئ</button><button type="button" data-reset-topic>بیا تنظیم کړئ</button></div></div>
+    <div class="topic-result"><h3>د براوزر مخکتنه</h3><iframe title="د ننوتلو ډولونه · د براوزر مخکتنه" src="/w3school/assets/demos/html/form-controls/types.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="fields">
+  <h2>وټاکئ، ډاټا لیست او متنیریا</h2>
+  <p>یو انتخاب انتخاب محدودوي. یو ډاټا لیست ارزښتونه وړاندیز کوي مګر بل متن مني. د متن ساحه د لاین وقفې ساتي.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>د HTML سرچینه</h3><pre dir="ltr"><code>&lt;select aria-label=&quot;Sky&quot;&gt;&lt;option&gt;Moon&lt;/option&gt;&lt;option&gt;Mars&lt;/option&gt;&lt;/select&gt;
+&lt;input aria-label=&quot;Sky search&quot; list=&quot;sky&quot;&gt;&lt;datalist id=&quot;sky&quot;&gt;&lt;option value=&quot;Moon&quot;&gt;&lt;/datalist&gt;
+&lt;textarea aria-label=&quot;Notes&quot;&gt;21:00
+Moonrise&lt;/textarea&gt;</code></pre><div class="topic-editor" hidden data-edit="HTML ترمیم کړئ" data-run="پایله ښکاره کړئ" data-retry="بیا هڅه وکړئ"><textarea aria-label="HTML ترمیم کړئ" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTML ترمیم کړئ</button><button type="button" data-reset-topic>بیا تنظیم کړئ</button></div></div>
+    <div class="topic-result"><h3>د براوزر مخکتنه</h3><iframe title="وټاکئ، ډاټا لیست او متنیریا · د براوزر مخکتنه" src="/w3school/assets/demos/html/form-controls/fields.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="fieldset">
+  <h2>د اړوندو برخو ګروپ کول</h2>
+  <p>د فیلډ سیټ اړوند کنټرولونه تړلي دي. د هغې افسانه د ټولیز په توګه ډلې نوموي.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>د HTML سرچینه</h3><pre dir="ltr"><code>&lt;fieldset&gt;&lt;legend&gt;UTC&lt;/legend&gt;
+&lt;label&gt;Start &lt;input type=&quot;time&quot;&gt;&lt;/label&gt;
+&lt;label&gt;End &lt;input type=&quot;time&quot;&gt;&lt;/label&gt;&lt;/fieldset&gt;</code></pre><div class="topic-editor" hidden data-edit="HTML ترمیم کړئ" data-run="پایله ښکاره کړئ" data-retry="بیا هڅه وکړئ"><textarea aria-label="HTML ترمیم کړئ" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTML ترمیم کړئ</button><button type="button" data-reset-topic>بیا تنظیم کړئ</button></div></div>
+    <div class="topic-result"><h3>د براوزر مخکتنه</h3><iframe title="د اړوندو برخو ګروپ کول · د براوزر مخکتنه" src="/w3school/assets/demos/html/form-controls/fieldset.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="validation">
+  <h2>اړین، حد او اوږدوالی</h2>
+  <p>یو خالي ارزښت وسپارئ او بیا د حد څخه بهر ارزښت. د براوزر تایید دواړه ودروي.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>د HTML سرچینه</h3><pre dir="ltr"><code>&lt;form&gt;&lt;label&gt;1–9 &lt;input type=&quot;number&quot; required min=&quot;1&quot; max=&quot;9&quot;&gt;&lt;/label&gt;
+&lt;button&gt;✓&lt;/button&gt;&lt;/form&gt;</code></pre><div class="topic-editor" hidden data-edit="HTML ترمیم کړئ" data-run="پایله ښکاره کړئ" data-retry="بیا هڅه وکړئ"><textarea aria-label="HTML ترمیم کړئ" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTML ترمیم کړئ</button><button type="button" data-reset-topic>بیا تنظیم کړئ</button></div></div>
+    <div class="topic-result"><h3>د براوزر مخکتنه</h3><iframe title="اړین، حد او اوږدوالی · د براوزر مخکتنه" src="/w3school/assets/demos/html/form-controls/validation.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="attributes">
+  <h2>د تدوین وړ، یوازې د لوستلو وړ او غیر فعال</h2>
+  <p>یوازې لومړی ساحه ترمیم کیدی شي. یوازې د لوستلو ساحه سپارل شوې؛ یو معیوب ساحه پریښودل کیږي.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>د HTML سرچینه</h3><pre dir="ltr"><code>&lt;input aria-label=&quot;A&quot; name=&quot;a&quot; value=&quot;A&quot;&gt;
+&lt;input aria-label=&quot;B&quot; name=&quot;b&quot; value=&quot;B&quot; readonly&gt;
+&lt;input aria-label=&quot;C&quot; name=&quot;c&quot; value=&quot;C&quot; disabled&gt;</code></pre><div class="topic-editor" hidden data-edit="HTML ترمیم کړئ" data-run="پایله ښکاره کړئ" data-retry="بیا هڅه وکړئ"><textarea aria-label="HTML ترمیم کړئ" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTML ترمیم کړئ</button><button type="button" data-reset-topic>بیا تنظیم کړئ</button></div></div>
+    <div class="topic-result"><h3>د براوزر مخکتنه</h3><iframe title="د تدوین وړ، یوازې د لوستلو وړ او غیر فعال · د براوزر مخکتنه" src="/w3school/assets/demos/html/form-controls/attributes.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="submission">
+  <h2>عمل، طريقه او فورمه له منځه ځي</h2>
+  <p>عمل منزل ټاکي. د سپارلو تڼۍ کولی شي یوازې د یوې سپارنې لپاره د فورمې طریقه او منزل بیرته راولي.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>د HTML سرچینه</h3><pre dir="ltr"><code>&lt;form action=&quot;/search&quot; method=&quot;get&quot;&gt;
+ &lt;input name=&quot;q&quot; value=&quot;moon&quot;&gt;
+ &lt;button&gt;GET&lt;/button&gt;
+ &lt;button formaction=&quot;/save&quot; formmethod=&quot;post&quot;&gt;POST&lt;/button&gt;
+&lt;/form&gt;</code></pre></div>
+    <div class="topic-result"><h3>ډياګرام</h3><iframe title="عمل، طريقه او فورمه له منځه ځي · ډياګرام" src="/w3school/assets/demos/html/form-controls/submission.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="button">
+  <h2>د تڼۍ ډولونه</h2>
+  <p>په ساحه کې ټایپ کړئ، بیا تنظیم کړئ. د ډول تڼۍ تڼۍ هیڅ جوړ شوی سپارلی عمل نلري.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>د HTML سرچینه</h3><pre dir="ltr"><code>&lt;form&gt;&lt;input aria-label=&quot;Name&quot; value=&quot;Io&quot;&gt;
+&lt;button type=&quot;reset&quot;&gt;Reset&lt;/button&gt;
+&lt;button type=&quot;button&quot;&gt;Button&lt;/button&gt;&lt;/form&gt;</code></pre><div class="topic-editor" hidden data-edit="HTML ترمیم کړئ" data-run="پایله ښکاره کړئ" data-retry="بیا هڅه وکړئ"><textarea aria-label="HTML ترمیم کړئ" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTML ترمیم کړئ</button><button type="button" data-reset-topic>بیا تنظیم کړئ</button></div></div>
+    <div class="topic-result"><h3>د براوزر مخکتنه</h3><iframe title="د تڼۍ ډولونه · د براوزر مخکتنه" src="/w3school/assets/demos/html/form-controls/button.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<nav class="paging"><a href="/w3school/ps/html/page-layout/"><small>مخکینی درس</small>ترتیب او ځواب ویونکی ډیزاین</a><a href="/w3school/ps/html/input-reference/"><small>راتلونکی درس</small>د ننوتلو ډولونه او د سپارلو توضیحات</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

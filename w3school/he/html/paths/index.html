@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>קישורים, נתיבים ודפים משובצים · HTML בתמונות · WikiFig</title>
+<meta name="description" content="מדף שיעור, שתי נקודות זזות למעלה תיקייה אחת. קו נטוי מוביל מתחיל בשורש האתר.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/he/html/paths/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/atlas.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/he/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/he/html/">HTML</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/he/html/paths/">קישורים, נתיבים ודפים משובצים</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="מתווה הקורס"><i class="sidebar-icon" aria-hidden="true"></i><span>מתווה הקורס</span></summary><nav aria-label="מתווה הקורס"><a class="lesson-link" href="/w3school/he/html/"><span>סקירת הקורס</span></a><section><h3>מבנה וטקסט</h3><a class="lesson-link" href="/w3school/he/html/first-page/"><span class="ordinal">01</span><span>איפה מתחיל דף?</span></a><a class="lesson-link" href="/w3school/he/html/dom-tree/"><span class="ordinal">02</span><span>איך תגים הופכים לעץ?</span></a><a class="lesson-link" href="/w3school/he/html/text/"><span class="ordinal">03</span><span>תן למילים היררכיה</span></a><a class="lesson-link" href="/w3school/he/html/lists/"><span class="ordinal">04</span><span>מתי הסדר משנה?</span></a></section><section><h3>קישורים ונתונים</h3><a class="lesson-link" href="/w3school/he/html/links/"><span class="ordinal">05</span><span>איך קישור מוצא את היעד שלו?</span></a><a class="lesson-link" href="/w3school/he/html/images/"><span class="ordinal">06</span><span>מה קורה אם חסרה תמונה?</span></a><a class="lesson-link" href="/w3school/he/html/tables/"><span class="ordinal">07</span><span>קרא טבלה לפי שורה ועמודה</span></a><a class="lesson-link" href="/w3school/he/html/styles/"><span class="ordinal">08</span><span>אילו אלמנטים חולקים סגנון?</span></a></section><section><h3>פריסה ואינטראקציה</h3><a class="lesson-link" href="/w3school/he/html/landmarks/"><span class="ordinal">09</span><span>תן לדף מפה</span></a><a class="lesson-link" href="/w3school/he/html/forms/"><span class="ordinal">10</span><span>חבר תווית לשדה</span></a><a class="lesson-link" href="/w3school/he/html/details/"><span class="ordinal">11</span><span>חשוף תצפית נסתרת</span></a><a class="lesson-link" href="/w3school/he/html/field-guide/"><span class="ordinal">12</span><span>בנה מדריך שטח משלך</span></a></section><section><h3>פרקים מאוירים</h3><a class="lesson-link" href="/w3school/he/html/markup/"><span class="ordinal">13</span><span>קבצים, אלמנטים ותכונות</span></a><a class="lesson-link" href="/w3school/he/html/reading/"><span class="ordinal">14</span><span>טקסט, ציטוטים ודמויות</span></a><a class="lesson-link" href="/w3school/he/html/type-and-color/"><span class="ordinal">15</span><span>סוג קריאה וערבוב צבעים</span></a><a class="lesson-link" href="/w3school/he/html/paint/"><span class="ordinal">16</span><span>צבע ו-CSS</span></a><a class="lesson-link" href="/w3school/he/html/paths/" aria-current="page"><span class="ordinal">17</span><span>קישורים, נתיבים ודפים משובצים</span></a><div class="topic-links" role="group" aria-label="נושאים בפרק זה"><a class="" href="#relative">נתיבים יחסיים ושורשיים</a><a class="" href="#urls">כתובות אתרים וקידוד אחוז</a><a class="" href="#frame">דף בתוך דף</a><a class="" href="#head">כותרת, favicon ומטא נתונים</a><a class="" href="#embed-video">הטמעת נגן יוטיוב</a></div><a class="lesson-link" href="/w3school/he/html/image-tools/"><span class="ordinal">18</span><span>תמונות ומקורות רספונסיביים</span></a><a class="lesson-link" href="/w3school/he/html/table-lab/"><span class="ordinal">19</span><span>אנטומיה של שולחן</span></a><a class="lesson-link" href="/w3school/he/html/page-layout/"><span class="ordinal">20</span><span>פריסה ועיצוב רספונסיבי</span></a><a class="lesson-link" href="/w3school/he/html/form-controls/"><span class="ordinal">21</span><span>בחירת פקד טופס</span></a><a class="lesson-link" href="/w3school/he/html/input-reference/"><span class="ordinal">22</span><span>סוגי קלט ופרטי הגשה</span></a><a class="lesson-link" href="/w3school/he/html/dialogs/"><span class="ordinal">23</span><span>כפתורים, דיאלוגים ומיקוד</span></a><a class="lesson-link" href="/w3school/he/html/vector-media/"><span class="ordinal">24</span><span>גרפיקה, וידאו וסאונד</span></a><a class="lesson-link" href="/w3school/he/html/inclusive/"><span class="ordinal">25</span><span>נגישות על ידי אינטראקציה</span></a><a class="lesson-link" href="/w3school/he/html/browser-apis/"><span class="ordinal">26</span><span>ממשקי API של דפדפן בתמונות</span></a><a class="lesson-link" href="/w3school/he/html/publishing/"><span class="ordinal">27</span><span>ביצועים וגילוי</span></a></section><section><h3>פרויקטים והתייחסות</h3><a class="lesson-link" href="/w3school/he/html/mini-projects/"><span class="ordinal">28</span><span>שמונה פרויקטים ויזואליים</span></a><a class="lesson-link" href="/w3school/he/html/field-reference/"><span class="ordinal">29</span><span>הפניה ל-HTML ויזואלית</span></a><a class="lesson-link" href="/w3school/he/html/reference-map/"><span class="ordinal">30</span><span>משאלה להתייחסות</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>קישורים, נתיבים ודפים משובצים</h1></header><section class="topic-card" id="relative">
+  <h2>נתיבים יחסיים ושורשיים</h2>
+  <p>מדף שיעור, שתי נקודות זזות למעלה תיקייה אחת. קו נטוי מוביל מתחיל בשורש האתר.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>מקור HTML</h3><pre dir="ltr"><code>&lt;!-- /sky/pages/moon.html --&gt;
+&lt;img src=&quot;../img/moon.png&quot; alt=&quot;Moon&quot;&gt;</code></pre></div>
+    <div class="topic-result"><h3>תרשים</h3><iframe title="נתיבים יחסיים ושורשיים · תרשים" src="/w3school/assets/demos/html/paths/relative.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="urls">
+  <h2>כתובות אתרים וקידוד אחוז</h2>
+  <p>קידוד אחוז מייצג בתים בכתובת אתר. רווח בקטע נתיב זה הופך ל-%20.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>מקור HTML</h3><pre dir="ltr"><code>&lt;a href=&quot;/maps/blue%20moon.html&quot;&gt;Blue Moon&lt;/a&gt;</code></pre></div>
+    <div class="topic-result"><h3>תרשים</h3><iframe title="כתובות אתרים וקידוד אחוז · תרשים" src="/w3school/assets/demos/html/paths/urls.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+<a class="topic-reference" href="https://www.w3schools.com/tags/ref_urlencode.asp">W3Schools · כתובות אתרים וקידוד אחוז</a></section>
+<section class="topic-card" id="frame">
+  <h2>דף בתוך דף</h2>
+  <p>הגבול החיצוני שייך למסגרת. The heading inside belongs to a separate document.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>מקור HTML</h3><pre dir="ltr"><code>&lt;iframe title=&quot;Moon card&quot; srcdoc=&quot;&lt;h2&gt;Moon&lt;/h2&gt;&quot;&gt;&lt;/iframe&gt;</code></pre></div>
+    <div class="topic-result"><h3>תרשים</h3><iframe title="דף בתוך דף · תרשים" src="/w3school/assets/demos/html/paths/frame.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="head">
+  <h2>כותרת, favicon ומטא נתונים</h2>
+  <p>הסמל והכותרת מופיעים בלשונית הדפדפן. A description summarizes the page for other tools.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>מקור HTML</h3><pre dir="ltr"><code>&lt;title&gt;Night Atlas&lt;/title&gt;
+&lt;link rel=&quot;icon&quot; href=&quot;/moon.png&quot;&gt;
+&lt;meta name=&quot;description&quot; content=&quot;Moon maps&quot;&gt;</code></pre></div>
+    <div class="topic-result"><h3>תרשים</h3><iframe title="כותרת, favicon ומטא נתונים · תרשים" src="/w3school/assets/demos/html/paths/head.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="embed-video">
+  <h2>הטמעת נגן יוטיוב</h2>
+  <p>כתובת האתר להטמעה טוענת נגן בתוך מסגרת. The illustration shows the boundary between the page and the provider.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>מקור HTML</h3><pre dir="ltr"><code>&lt;iframe title=&quot;Sky film&quot;
+ src=&quot;https://www.youtube.com/embed/VIDEO_ID&quot;
+ allowfullscreen&gt;&lt;/iframe&gt;</code></pre></div>
+    <div class="topic-result"><h3>תרשים</h3><iframe title="הטמעת נגן יוטיוב · תרשים" src="/w3school/assets/demos/html/paths/embed-video.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<nav class="paging"><a href="/w3school/he/html/paint/"><small>שיעור קודם</small>צבע ו-CSS</a><a href="/w3school/he/html/image-tools/"><small>השיעור הבא</small>תמונות ומקורות רספונסיביים</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

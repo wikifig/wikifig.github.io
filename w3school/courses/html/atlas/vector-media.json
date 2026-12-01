@@ -1,0 +1,26 @@
+{
+  "id": "vector-media",
+  "topics": [
+    {
+      "id": "svg",
+      "code": "<svg viewBox=\"0 0 160 50\" width=\"160\" role=\"img\" aria-label=\"Orbit\"><path d=\"M0 25H160\" stroke=\"teal\"/><circle cx=\"70\" cy=\"25\" r=\"16\" fill=\"#e9a657\"/><text x=\"95\" y=\"30\">Io</text></svg>"
+    },
+    {
+      "id": "canvas",
+      "code": "<canvas id=\"sky\" width=\"140\" height=\"65\"></canvas>\n<script>const ctx = sky.getContext(\"2d\");\nctx.fillStyle = \"teal\";\nctx.fillRect(15, 10, 90, 40);</script>"
+    },
+    {
+      "id": "video",
+      "code": "<video controls playsinline width=\"180\" poster=\"/pages/home/blue-marble.webp\" src=\"/w3school/assets/media/orbit.webm\"></video>"
+    },
+    {
+      "id": "audio",
+      "code": "<audio controls><source src=\"/w3school/assets/media/orbit.wav\" type=\"audio/wav\"></audio>"
+    },
+    {
+      "id": "tracks",
+      "code": "<video controls><source src=\"orbit.webm\" type=\"video/webm\">\n<source src=\"orbit.mp4\" type=\"video/mp4\">\n<track kind=\"captions\" src=\"sky.vtt\" srclang=\"en\" label=\"English\"></video>",
+      "demo": "<div class=\"flow\"><b>00:00 → 00:01</b><i>→</i><b>☾ Moon</b><i>→</i><b>00:01 → 00:02　✦ Star</b></div>"
+    }
+  ]
+}

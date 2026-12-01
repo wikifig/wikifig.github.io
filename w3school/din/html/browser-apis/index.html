@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="din" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>APIs ke kë yenë käŋ tïŋ në thuraai · HTML në thuraai · WikiFig</title>
+<meta name="description" content="Tuany ë button. Raan ye käŋ mac ee node tök ë bɔ̈ bei waar; ku ë tɔ̈ në thɛɛr kɔ̈k yiic.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/din/html/browser-apis/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/atlas.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/din/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/din/html/">HTML</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/din/html/browser-apis/">APIs ke kë yenë käŋ tïŋ në thuraai</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="Kë cï gɔ̈t në kuɛ̈n yic"><i class="sidebar-icon" aria-hidden="true"></i><span>Kë cï gɔ̈t në kuɛ̈n yic</span></summary><nav aria-label="Kë cï gɔ̈t në kuɛ̈n yic"><a class="lesson-link" href="/w3school/din/html/"><span>Tïŋ de kë cï kueen</span></a><section><h3>Luɔɔi ku wël</h3><a class="lesson-link" href="/w3school/din/html/first-page/"><span class="ordinal">01</span><span>Ye të yïndë yen ye athör jɔɔk thïn?</span></a><a class="lesson-link" href="/w3school/din/html/dom-tree/"><span class="ordinal">02</span><span>Ye tags yök yedi ke ye tim?</span></a><a class="lesson-link" href="/w3school/din/html/text/"><span class="ordinal">03</span><span>Ye wël gäm thöŋ</span></a><a class="lesson-link" href="/w3school/din/html/lists/"><span class="ordinal">04</span><span>Ye nɛn yen ye lööŋ tääu thïn?</span></a></section><section><h3>Kä ye rek ku wël</h3><a class="lesson-link" href="/w3school/din/html/links/"><span class="ordinal">05</span><span>Ye link yök yedi ke kë wïc?</span></a><a class="lesson-link" href="/w3school/din/html/images/"><span class="ordinal">06</span><span>Yeŋö ye rot looi të cïn thura yök?</span></a><a class="lesson-link" href="/w3school/din/html/tables/"><span class="ordinal">07</span><span>Kuen tharabenh në thäm ku thäm</span></a><a class="lesson-link" href="/w3school/din/html/styles/"><span class="ordinal">08</span><span>Ye käŋ yïndë ke style rɔm?</span></a></section><section><h3>Të tɔ̈u yen thïn ku jam</h3><a class="lesson-link" href="/w3school/din/html/landmarks/"><span class="ordinal">09</span><span>Ye apäm gäm kë ye piny nyuɔɔth</span></a><a class="lesson-link" href="/w3school/din/html/forms/"><span class="ordinal">10</span><span>Cɔk kë cï gɔ̈t tääu tëdɛ̈t</span></a><a class="lesson-link" href="/w3school/din/html/details/"><span class="ordinal">11</span><span>Nyuɔɔthë kë cï thiaan cï tïŋ</span></a><a class="lesson-link" href="/w3school/din/html/field-guide/"><span class="ordinal">12</span><span>Yïk ë dhöldu ë pïïrdu</span></a></section><section><h3>Aköl cï thuur</h3><a class="lesson-link" href="/w3school/din/html/markup/"><span class="ordinal">13</span><span>Kä cï gɔ̈t, käŋ ku kä ye keek nyuɔɔth</span></a><a class="lesson-link" href="/w3school/din/html/reading/"><span class="ordinal">14</span><span>Wël, wël cï ke lueel ku kä ye gɔ̈t</span></a><a class="lesson-link" href="/w3school/din/html/type-and-color/"><span class="ordinal">15</span><span>Nuɔɔr de kuɛ̈n ku liääp de kïït</span></a><a class="lesson-link" href="/w3school/din/html/paint/"><span class="ordinal">16</span><span>Kïït ku CSS</span></a><a class="lesson-link" href="/w3school/din/html/paths/"><span class="ordinal">17</span><span>Kä ye rek, kuɛɛr ku apäm cïke tääu thïn</span></a><a class="lesson-link" href="/w3school/din/html/image-tools/"><span class="ordinal">18</span><span>Thuraa ku ɣän yenë ke dhuknhïïm thïn</span></a><a class="lesson-link" href="/w3school/din/html/table-lab/"><span class="ordinal">19</span><span>Käke guɔ̈p de tharabenh</span></a><a class="lesson-link" href="/w3school/din/html/page-layout/"><span class="ordinal">20</span><span>Tɛ̈u ë käŋ thïn ku thuɔ̈ɔ̈r ye dhuknhom</span></a><a class="lesson-link" href="/w3school/din/html/form-controls/"><span class="ordinal">21</span><span>Kuɛ̈ny de gël de form</span></a><a class="lesson-link" href="/w3school/din/html/input-reference/"><span class="ordinal">22</span><span>Kä ye keek tääu thïn ku kä ye keek tuɔɔc</span></a><a class="lesson-link" href="/w3school/din/html/dialogs/"><span class="ordinal">23</span><span>Batton, jam ku nhom</span></a><a class="lesson-link" href="/w3school/din/html/vector-media/"><span class="ordinal">24</span><span>Thura, bidiö ku röl</span></a><a class="lesson-link" href="/w3school/din/html/inclusive/"><span class="ordinal">25</span><span>Yök de käŋ në jam</span></a><a class="lesson-link" href="/w3school/din/html/browser-apis/" aria-current="page"><span class="ordinal">26</span><span>APIs ke kë yenë käŋ tïŋ në thuraai</span></a><div class="topic-links" role="group" aria-label="Kä tɔ̈ në ye athöör kënë yic ."><a class="" href="#javascript">Gät, kë loi, cɔ̈kpiny</a><a class="" href="#geolocation">Të tɔ̈u yïn thïn ku puɔ̈l</a><a class="" href="#drag">Dhɔ̈l ku tääu piny</a><a class="" href="#popover">Liep ku nyaai kë cï yök</a><a class="" href="#storage">Të yenë käŋ tɔ̈ɔ̈u thïn ku të yenë käŋ tɔ̈ɔ̈u thïn</a><a class="" href="#worker">Cɔl luɔi wei në kë dït yic</a><a class="" href="#events">Kä cï röt tuɔɔc cïke tuɔɔc</a></div><a class="lesson-link" href="/w3school/din/html/publishing/"><span class="ordinal">27</span><span>Luɔɔi ku yök</span></a></section><section><h3>Kä loi keek ku kä ye keek tïŋ</h3><a class="lesson-link" href="/w3school/din/html/mini-projects/"><span class="ordinal">28</span><span>Käŋ kaa bɛ̈t ye tïŋ</span></a><a class="lesson-link" href="/w3school/din/html/field-reference/"><span class="ordinal">29</span><span>Kë ye tïŋ de HTML</span></a><a class="lesson-link" href="/w3school/din/html/reference-map/"><span class="ordinal">30</span><span>Tënë thiɛ̈c agut cï të yenë ye nyuɔɔth thïn</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>APIs ke kë yenë käŋ tïŋ në thuraai</h1></header><section class="topic-card" id="javascript">
+  <h2>Gät, kë loi, cɔ̈kpiny</h2>
+  <p>Tuany ë button. Raan ye käŋ mac ee node tök ë bɔ̈ bei waar; ku ë tɔ̈ në thɛɛr kɔ̈k yiic.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Të bïï ë HTML thïn</h3><pre dir="ltr"><code>&lt;button id=&quot;add&quot;&gt;+1&lt;/button&gt; &lt;output id=&quot;n&quot;&gt;0&lt;/output&gt;
+&lt;script&gt;add.onclick = () =&gt; { n.value = Number(n.value) + 1 };&lt;/script&gt;</code></pre><div class="topic-editor" hidden data-edit="Cɔ̈k HTML" data-run="Nyuɔɔthë kë cï yök" data-retry="Them ku bɛɛr"><textarea aria-label="Cɔ̈k HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Cɔ̈k HTML</button><button type="button" data-reset-topic>Tääu ë nhom ciëën</button></div></div>
+    <div class="topic-result"><h3>Kë yenë käŋ tïŋ tueŋ</h3><iframe title="Gät, kë loi, cɔ̈kpiny · Kë yenë käŋ tïŋ tueŋ" src="/w3school/assets/demos/html/browser-apis/javascript.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="geolocation">
+  <h2>Të tɔ̈u yïn thïn ku puɔ̈l</h2>
+  <p>Browser ee thiëc bï puɔ̈l ke këc thök ë thök dhuɔ̈kciëën. Kä ye nyuɔɔth käkë aye dhuŋ de nhom de tiɛ̈m nyuɔɔth.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>JavaScript</h3><pre dir="ltr"><code>navigator.geolocation.getCurrentPosition(
+  p =&gt; draw(p.coords.latitude, p.coords.longitude),
+  e =&gt; showError(e.code)
+);</code></pre></div>
+    <div class="topic-result"><h3>Thura</h3><iframe title="Të tɔ̈u yïn thïn ku puɔ̈l · Thura" src="/w3school/assets/demos/html/browser-apis/geolocation.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="drag">
+  <h2>Dhɔ̈l ku tääu piny</h2>
+  <p>Dhɔ̈l ë thëm ë thëm ë thëm wala kuany ë thëm. Kë cï tääu piny acï dragover puɔ̈l ago kë cï tääu piny gam.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Të bïï ë HTML thïn</h3><pre dir="ltr"><code>&lt;button draggable=&quot;true&quot; id=&quot;star&quot;&gt;★&lt;/button&gt;
+&lt;button id=&quot;zone&quot;&gt;▢&lt;/button&gt;
+&lt;script&gt;
+star.ondragstart = e =&gt; e.dataTransfer.setData(&quot;text/plain&quot;,&quot;★&quot;);
+zone.ondragover = e =&gt; e.preventDefault();
+zone.ondrop = e =&gt; { e.preventDefault(); zone.textContent=e.dataTransfer.getData(&quot;text/plain&quot;); };
+star.onclick = () =&gt; zone.focus(); zone.onclick = () =&gt; zone.textContent=&quot;★&quot;;
+&lt;/script&gt;</code></pre><div class="topic-editor" hidden data-edit="Cɔ̈k HTML" data-run="Nyuɔɔthë kë cï yök" data-retry="Them ku bɛɛr"><textarea aria-label="Cɔ̈k HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Cɔ̈k HTML</button><button type="button" data-reset-topic>Tääu ë nhom ciëën</button></div></div>
+    <div class="topic-result"><h3>Kë yenë käŋ tïŋ tueŋ</h3><iframe title="Dhɔ̈l ku tääu piny · Kë yenë käŋ tïŋ tueŋ" src="/w3school/assets/demos/html/browser-apis/drag.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="popover">
+  <h2>Liep ku nyaai kë cï yök</h2>
+  <p>Löny ë athör, ku tääu Escape wala tääu aɣeer. Popover alëu bï jäl ke cïn kën ë thäät ë thäät ë thäät.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Të bïï ë HTML thïn</h3><pre dir="ltr"><code>&lt;button popovertarget=&quot;note&quot;&gt;☾ ?&lt;/button&gt;
+&lt;div popover id=&quot;note&quot;&gt;☾　21:00 UTC&lt;/div&gt;</code></pre><div class="topic-editor" hidden data-edit="Cɔ̈k HTML" data-run="Nyuɔɔthë kë cï yök" data-retry="Them ku bɛɛr"><textarea aria-label="Cɔ̈k HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Cɔ̈k HTML</button><button type="button" data-reset-topic>Tääu ë nhom ciëën</button></div></div>
+    <div class="topic-result"><h3>Kë yenë käŋ tïŋ tueŋ</h3><iframe title="Liep ku nyaai kë cï yök · Kë yenë käŋ tïŋ tueŋ" src="/w3school/assets/demos/html/browser-apis/popover.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="storage">
+  <h2>Të yenë käŋ tɔ̈ɔ̈u thïn ku të yenë käŋ tɔ̈ɔ̈u thïn</h2>
+  <p>Keek kaarou aye tɔ̈ɔ̈u në key. Tɔ̈ɔ̈u de käŋ tɔ̈ baai alëu bï pïïr në tab; tɔ̈ɔ̈u de thää ee këde thää de tab kënë. Käk ë thäät aye nyuɔɔth ë thäät cï tɔ̈ɔ̈u ku thäät cï dhuɔ̈kciëën.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>JavaScript</h3><pre dir="ltr"><code>localStorage.setItem(&quot;sky&quot;,&quot;Moon&quot;);
+localStorage.getItem(&quot;sky&quot;); // &quot;Moon&quot;
+sessionStorage.setItem(&quot;step&quot;,&quot;2&quot;);</code></pre></div>
+    <div class="topic-result"><h3>Thura</h3><iframe title="Të yenë käŋ tɔ̈ɔ̈u thïn ku të yenë käŋ tɔ̈ɔ̈u thïn · Thura" src="/w3school/assets/demos/html/browser-apis/storage.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="worker">
+  <h2>Cɔl luɔi wei në kë dït yic</h2>
+  <p>Tuɔɔc namba tënë raan lui ku yök kë cï yök ke ye wɛ̈t. Raan lui acïï lëu bï athör ë lööŋ tääu-pïny ë thäät yiic.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>JavaScript</h3><pre dir="ltr"><code>// main.js
+const w = new Worker(&quot;double.js&quot;);
+w.onmessage = e =&gt; display(e.data);
+w.postMessage(21);
+// double.js
+onmessage = e =&gt; postMessage(e.data * 2);</code></pre></div>
+    <div class="topic-result"><h3>Thura</h3><iframe title="Cɔl luɔi wei në kë dït yic · Thura" src="/w3school/assets/demos/html/browser-apis/worker.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="events">
+  <h2>Kä cï röt tuɔɔc cïke tuɔɔc</h2>
+  <p>Töŋ de kä ye röt rek ee kä juëc ye röt looi muk tënë kë ye käŋ tɔ̈ɔ̈u agut cï kë ye käŋ tïŋ. Tuany arrow ba tëëk në thura de pïu yiic.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>JavaScript</h3><pre dir="ltr"><code>const stream = new EventSource(&quot;/sky-stream&quot;);
+stream.onmessage = e =&gt; display(e.data);
+// server: text/event-stream
+// data: 21:01 followed by a blank line</code></pre></div>
+    <div class="topic-result"><h3>Thura</h3><iframe title="Kä cï röt tuɔɔc cïke tuɔɔc · Thura" src="/w3school/assets/demos/html/browser-apis/events.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<nav class="paging"><a href="/w3school/din/html/inclusive/"><small>Piööc thɛɛr</small>Yök de käŋ në jam</a><a href="/w3school/din/html/publishing/"><small>Piööc dɛ̈t</small>Luɔɔi ku yök</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="el" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>Χρώμα και CSS · HTML σε εικόνες · WikiFig</title>
+<meta name="description" content="Μόνο το στοιχείο που φέρει το χαρακτηριστικό στυλ αλλάζει χρώμα.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/el/html/paint/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/atlas.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/el/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/el/html/">HTML</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/el/html/paint/">Χρώμα και CSS</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="Περίγραμμα μαθήματος"><i class="sidebar-icon" aria-hidden="true"></i><span>Περίγραμμα μαθήματος</span></summary><nav aria-label="Περίγραμμα μαθήματος"><a class="lesson-link" href="/w3school/el/html/"><span>Επισκόπηση μαθήματος</span></a><section><h3>Δομή και κείμενο</h3><a class="lesson-link" href="/w3school/el/html/first-page/"><span class="ordinal">01</span><span>Από πού ξεκινά μια σελίδα;</span></a><a class="lesson-link" href="/w3school/el/html/dom-tree/"><span class="ordinal">02</span><span>Πώς οι ετικέτες γίνονται δέντρο;</span></a><a class="lesson-link" href="/w3school/el/html/text/"><span class="ordinal">03</span><span>Δώστε στις λέξεις μια ιεραρχία</span></a><a class="lesson-link" href="/w3school/el/html/lists/"><span class="ordinal">04</span><span>Πότε έχει σημασία η παραγγελία;</span></a></section><section><h3>Σύνδεσμοι και δεδομένα</h3><a class="lesson-link" href="/w3school/el/html/links/"><span class="ordinal">05</span><span>Πώς βρίσκει ένας σύνδεσμος τον στόχο του;</span></a><a class="lesson-link" href="/w3school/el/html/images/"><span class="ordinal">06</span><span>Τι συμβαίνει εάν λείπει μια εικόνα;</span></a><a class="lesson-link" href="/w3school/el/html/tables/"><span class="ordinal">07</span><span>Διαβάστε έναν πίνακα ανά γραμμή και στήλη</span></a><a class="lesson-link" href="/w3school/el/html/styles/"><span class="ordinal">08</span><span>Ποια στοιχεία μοιράζονται ένα στυλ;</span></a></section><section><h3>Διάταξη και αλληλεπίδραση</h3><a class="lesson-link" href="/w3school/el/html/landmarks/"><span class="ordinal">09</span><span>Δώστε στη σελίδα έναν χάρτη</span></a><a class="lesson-link" href="/w3school/el/html/forms/"><span class="ordinal">10</span><span>Συνδέστε μια ετικέτα σε ένα πεδίο</span></a><a class="lesson-link" href="/w3school/el/html/details/"><span class="ordinal">11</span><span>Αποκαλύψτε μια κρυφή παρατήρηση</span></a><a class="lesson-link" href="/w3school/el/html/field-guide/"><span class="ordinal">12</span><span>Φτιάξτε τον δικό σας οδηγό πεδίου</span></a></section><section><h3>Εικονογραφημένα κεφάλαια</h3><a class="lesson-link" href="/w3school/el/html/markup/"><span class="ordinal">13</span><span>Αρχεία, στοιχεία και χαρακτηριστικά</span></a><a class="lesson-link" href="/w3school/el/html/reading/"><span class="ordinal">14</span><span>Κείμενο, αποσπάσματα και χαρακτήρες</span></a><a class="lesson-link" href="/w3school/el/html/type-and-color/"><span class="ordinal">15</span><span>Τύπος ανάγνωσης και ανάμειξη χρωμάτων</span></a><a class="lesson-link" href="/w3school/el/html/paint/" aria-current="page"><span class="ordinal">16</span><span>Χρώμα και CSS</span></a><div class="topic-links" role="group" aria-label="Θέματα σε αυτό το κεφάλαιο"><a class="" href="#inline">Ενσωματωμένα στυλ</a><a class="" href="#color">RGB, HEX και HSL</a><a class="" href="#alpha">Αδιαφάνεια και κανάλια χρώματος</a><a class="" href="#sheets">Εσωτερικό και εξωτερικό CSS</a><a class="" href="#classes">Τάξεις και ταυτότητες</a><a class="" href="#link-state">Σύνδεση χρωμάτων και καταστάσεων</a></div><a class="lesson-link" href="/w3school/el/html/paths/"><span class="ordinal">17</span><span>Σύνδεσμοι, διαδρομές και ενσωματωμένες σελίδες</span></a><a class="lesson-link" href="/w3school/el/html/image-tools/"><span class="ordinal">18</span><span>Εικόνες και αποκριτικές πηγές</span></a><a class="lesson-link" href="/w3school/el/html/table-lab/"><span class="ordinal">19</span><span>Ανατομία τραπεζιού</span></a><a class="lesson-link" href="/w3school/el/html/page-layout/"><span class="ordinal">20</span><span>Διάταξη και σχεδιασμός με απόκριση</span></a><a class="lesson-link" href="/w3school/el/html/form-controls/"><span class="ordinal">21</span><span>Επιλογή ελέγχου φόρμας</span></a><a class="lesson-link" href="/w3school/el/html/input-reference/"><span class="ordinal">22</span><span>Τύποι εισαγωγής και λεπτομέρειες υποβολής</span></a><a class="lesson-link" href="/w3school/el/html/dialogs/"><span class="ordinal">23</span><span>Κουμπιά, διάλογοι και εστίαση</span></a><a class="lesson-link" href="/w3school/el/html/vector-media/"><span class="ordinal">24</span><span>Γραφικά, βίντεο και ήχος</span></a><a class="lesson-link" href="/w3school/el/html/inclusive/"><span class="ordinal">25</span><span>Προσβασιμότητα μέσω αλληλεπίδρασης</span></a><a class="lesson-link" href="/w3school/el/html/browser-apis/"><span class="ordinal">26</span><span>API προγράμματος περιήγησης σε εικόνες</span></a><a class="lesson-link" href="/w3school/el/html/publishing/"><span class="ordinal">27</span><span>Απόδοση και ανακάλυψη</span></a></section><section><h3>Έργα και αναφορά</h3><a class="lesson-link" href="/w3school/el/html/mini-projects/"><span class="ordinal">28</span><span>Οκτώ εικαστικά έργα</span></a><a class="lesson-link" href="/w3school/el/html/field-reference/"><span class="ordinal">29</span><span>Οπτική αναφορά HTML</span></a><a class="lesson-link" href="/w3school/el/html/reference-map/"><span class="ordinal">30</span><span>Από ερώτηση σε αναφορά</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>Χρώμα και CSS</h1></header><section class="topic-card" id="inline">
+  <h2>Ενσωματωμένα στυλ</h2>
+  <p>Μόνο το στοιχείο που φέρει το χαρακτηριστικό στυλ αλλάζει χρώμα.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Πηγή HTML</h3><pre dir="ltr"><code>&lt;b&gt;Moon&lt;/b&gt; · &lt;b style=&quot;color:teal&quot;&gt;Moon&lt;/b&gt;</code></pre><div class="topic-editor" hidden data-edit="Επεξεργασία HTML" data-run="Εμφάνιση αποτελέσματος" data-retry="Προσπαθήστε ξανά"><textarea aria-label="Επεξεργασία HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Επεξεργασία HTML</button><button type="button" data-reset-topic>Επαναφορά</button></div></div>
+    <div class="topic-result"><h3>Προεπισκόπηση προγράμματος περιήγησης</h3><iframe title="Ενσωματωμένα στυλ · Προεπισκόπηση προγράμματος περιήγησης" src="/w3school/assets/demos/html/paint/inline.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="color">
+  <h2>RGB, HEX και HSL</h2>
+  <p>Τρεις σημειώσεις περιγράφουν ακριβώς το ίδιο κιρκίρι. Στο RGB, τα δύο τελευταία κανάλια συνεισφέρουν εξίσου.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Πηγή HTML</h3><pre dir="ltr"><code>&lt;b style=&quot;background:rgb(0,128,128)&quot;&gt;RGB&lt;/b&gt;
+&lt;b style=&quot;background:#008080&quot;&gt;HEX&lt;/b&gt;
+&lt;b style=&quot;background:hsl(180 100% 25%)&quot;&gt;HSL&lt;/b&gt;</code></pre></div>
+    <div class="topic-result"><h3>Διάγραμμα</h3><iframe title="RGB, HEX και HSL · Διάγραμμα" src="/w3school/assets/demos/html/paint/color.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="alpha">
+  <h2>Αδιαφάνεια και κανάλια χρώματος</h2>
+  <p>Κρατήστε σταθερό το χρώμα. Η αύξηση του άλφα επιτρέπει να εμφανίζεται λιγότερο το φόντο.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Πηγή HTML</h3><pre dir="ltr"><code>&lt;div style=&quot;background:rgb(0 128 128 / .2)&quot;&gt;20%&lt;/div&gt;
+&lt;div style=&quot;background:rgb(0 128 128 / .5)&quot;&gt;50%&lt;/div&gt;
+&lt;div style=&quot;background:rgb(0 128 128 / 1)&quot;&gt;100%&lt;/div&gt;</code></pre><div class="topic-editor" hidden data-edit="Επεξεργασία HTML" data-run="Εμφάνιση αποτελέσματος" data-retry="Προσπαθήστε ξανά"><textarea aria-label="Επεξεργασία HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Επεξεργασία HTML</button><button type="button" data-reset-topic>Επαναφορά</button></div></div>
+    <div class="topic-result"><h3>Προεπισκόπηση προγράμματος περιήγησης</h3><iframe title="Αδιαφάνεια και κανάλια χρώματος · Προεπισκόπηση προγράμματος περιήγησης" src="/w3school/assets/demos/html/paint/alpha.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="sheets">
+  <h2>Εσωτερικό και εξωτερικό CSS</h2>
+  <p>Ένα στοιχείο στυλ ζει σε ένα έγγραφο. Ένα συνδεδεμένο φύλλο στυλ μπορεί να δώσει σε πολλές σελίδες την ίδια εμφάνιση.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Πηγή HTML</h3><pre dir="ltr"><code>&lt;link rel=&quot;stylesheet&quot; href=&quot;atlas.css&quot;&gt;
+&lt;style&gt;p { color: teal }&lt;/style&gt;</code></pre></div>
+    <div class="topic-result"><h3>Διάγραμμα</h3><iframe title="Εσωτερικό και εξωτερικό CSS · Διάγραμμα" src="/w3school/assets/demos/html/paint/sheets.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="classes">
+  <h2>Τάξεις και ταυτότητες</h2>
+  <p>Μια τάξη μπορεί να ομαδοποιήσει πολλά στοιχεία. Ένα αναγνωριστικό προσδιορίζει ένα στοιχείο μέσα στη σελίδα.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Πηγή HTML</h3><pre dir="ltr"><code>&lt;style&gt;.star{color:teal} #pole{border:2px solid}&lt;/style&gt;
+&lt;b class=&quot;star&quot;&gt;A&lt;/b&gt; &lt;b class=&quot;star&quot; id=&quot;pole&quot;&gt;B&lt;/b&gt;</code></pre><div class="topic-editor" hidden data-edit="Επεξεργασία HTML" data-run="Εμφάνιση αποτελέσματος" data-retry="Προσπαθήστε ξανά"><textarea aria-label="Επεξεργασία HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Επεξεργασία HTML</button><button type="button" data-reset-topic>Επαναφορά</button></div></div>
+    <div class="topic-result"><h3>Προεπισκόπηση προγράμματος περιήγησης</h3><iframe title="Τάξεις και ταυτότητες · Προεπισκόπηση προγράμματος περιήγησης" src="/w3school/assets/demos/html/paint/classes.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="link-state">
+  <h2>Σύνδεση χρωμάτων και καταστάσεων</h2>
+  <p>Τοποθετήστε το δείκτη του ποντικιού πάνω από τον σύνδεσμο ή εστιάστε τον χρησιμοποιώντας το Tab για να δείτε την αλλαγή κατάστασης.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Πηγή HTML</h3><pre dir="ltr"><code>&lt;style&gt;a{color:teal} a:hover,a:focus{color:tomato}&lt;/style&gt;
+&lt;a href=&quot;#moon&quot;&gt;Moon ↓&lt;/a&gt;&lt;p id=&quot;moon&quot;&gt;☾&lt;/p&gt;</code></pre><div class="topic-editor" hidden data-edit="Επεξεργασία HTML" data-run="Εμφάνιση αποτελέσματος" data-retry="Προσπαθήστε ξανά"><textarea aria-label="Επεξεργασία HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Επεξεργασία HTML</button><button type="button" data-reset-topic>Επαναφορά</button></div></div>
+    <div class="topic-result"><h3>Προεπισκόπηση προγράμματος περιήγησης</h3><iframe title="Σύνδεση χρωμάτων και καταστάσεων · Προεπισκόπηση προγράμματος περιήγησης" src="/w3school/assets/demos/html/paint/link-state.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<nav class="paging"><a href="/w3school/el/html/type-and-color/"><small>Προηγούμενο μάθημα</small>Τύπος ανάγνωσης και ανάμειξη χρωμάτων</a><a href="/w3school/el/html/paths/"><small>Επόμενο μάθημα</small>Σύνδεσμοι, διαδρομές και ενσωματωμένες σελίδες</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

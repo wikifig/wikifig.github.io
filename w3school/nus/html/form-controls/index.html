@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="nus" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>Kuën puɔm kɔnti̱röl · HTML rɛy thurɛni̱ · WikiFig</title>
+<meta name="description" content="Radiö buttonni̱ tin tekɛ ciöt mi̱ cäät nyuak kɛn kuëny kɛl. Checkboxni̱ kɛn da̱ŋ rɛw dëë kɛ kuany.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/nus/html/form-controls/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/atlas.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/nus/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/nus/html/">HTML</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/nus/html/form-controls/">Kuën puɔm kɔnti̱röl</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="Kä ŋi̱i̱cdɛ"><i class="sidebar-icon" aria-hidden="true"></i><span>Kä ŋi̱i̱cdɛ</span></summary><nav aria-label="Kä ŋi̱i̱cdɛ"><a class="lesson-link" href="/w3school/nus/html/"><span>Guäc ŋi̱i̱cä</span></a><section><h3>I̱thtra̱kciɛr kɛnɛ text</h3><a class="lesson-link" href="/w3school/nus/html/first-page/"><span class="ordinal">01</span><span>Kä pe̱k ɛmɔ tuɔɔkɛ nikä?</span></a><a class="lesson-link" href="/w3school/nus/html/dom-tree/"><span class="ordinal">02</span><span>Kä tagni̱ la jiɛnkɛ i̱di?</span></a><a class="lesson-link" href="/w3school/nus/html/text/"><span class="ordinal">03</span><span>Kämni rieet kɛ ta̱a̱ in guur kɛn rɔ̱</span></a><a class="lesson-link" href="/w3school/nus/html/lists/"><span class="ordinal">04</span><span>Ɛn gua̱a̱th in la la̱thkɛ ŋɔak thi̱n?</span></a></section><section><h3>Linkni̱ kɛnɛ data ni̱</h3><a class="lesson-link" href="/w3school/nus/html/links/"><span class="ordinal">05</span><span>Kä link la jiëkɛ targɛtdɛ i̱di̱?</span></a><a class="lesson-link" href="/w3school/nus/html/images/"><span class="ordinal">06</span><span>Ɛŋu mi de tuɔɔk mi ci thurɛ bath?</span></a><a class="lesson-link" href="/w3school/nus/html/tables/"><span class="ordinal">07</span><span>Kuɛn tɛbol kɛ ro̱w kɛnɛ kɔlömni̱</span></a><a class="lesson-link" href="/w3school/nus/html/styles/"><span class="ordinal">08</span><span>Ɛ ɛlɛmɛni̱ ŋukä tin nyuak ca̱a̱p?</span></a></section><section><h3>Layout kɛnɛ römdiɛn</h3><a class="lesson-link" href="/w3school/nus/html/landmarks/"><span class="ordinal">09</span><span>Kämni wargak map</span></a><a class="lesson-link" href="/w3school/nus/html/forms/"><span class="ordinal">10</span><span>Kämni lɛbel kɛɛl kɛ pi̱e̱l</span></a><a class="lesson-link" href="/w3school/nus/html/details/"><span class="ordinal">11</span><span>Nyuɔ̱th guäcdɛ min ca tɛ̱̈ɛ̱̈</span></a><a class="lesson-link" href="/w3school/nus/html/field-guide/"><span class="ordinal">12</span><span>La̱tdɛ ca̱p pi̱i̱lädu kärɔa</span></a></section><section><h3>Cio̱o̱kni ti ca thur</h3><a class="lesson-link" href="/w3school/nus/html/markup/"><span class="ordinal">13</span><span>Pai̱li̱, ɛlɛmɛni̱ kɛnɛ ciɛŋkiɛn</span></a><a class="lesson-link" href="/w3school/nus/html/reading/"><span class="ordinal">14</span><span>Tɛkth, kɔtɛciɔni̱ kɛnɛ ciɛŋ</span></a><a class="lesson-link" href="/w3school/nus/html/type-and-color/"><span class="ordinal">15</span><span>Kä ta̱a̱ kuën kɛnɛ mat biɛɛli̱</span></a><a class="lesson-link" href="/w3school/nus/html/paint/"><span class="ordinal">16</span><span>Biɛl kɛnɛ CSS</span></a><a class="lesson-link" href="/w3school/nus/html/paths/"><span class="ordinal">17</span><span>Linkni̱, dup kɛnɛ pecni̱ tin ca la̱th thi̱n</span></a><a class="lesson-link" href="/w3school/nus/html/image-tools/"><span class="ordinal">18</span><span>Thurɛni̱ kɛnɛ gua̱th tin jiëkɛ ŋɔak thi̱n</span></a><a class="lesson-link" href="/w3school/nus/html/table-lab/"><span class="ordinal">19</span><span>Anatömi̱ duŋ tɛbuɔlä</span></a><a class="lesson-link" href="/w3school/nus/html/page-layout/"><span class="ordinal">20</span><span>Layout kɛnɛ ri̱thpɔnthib di̱dhaany</span></a><a class="lesson-link" href="/w3school/nus/html/form-controls/" aria-current="page"><span class="ordinal">21</span><span>Kuën puɔm kɔnti̱röl</span></a><div class="topic-links" role="group" aria-label="Ci̱o̱o̱k tin te rɛy cio̱tdä ɛmɛ"><a class="" href="#choices">Radiö buttonni̱ kɛnɛ thëm ŋɔaani̱</a><a class="" href="#types">Input ta̱a̱dɛ</a><a class="" href="#fields">Kuɛn, datali̱th kɛnɛ tɛkthria</a><a class="" href="#fieldset">Bun pi̱e̱li̱ ti̱ thi̱ääk</a><a class="" href="#validation">Min görkɛ, pekdɛ kɛnɛ bäärädɛ</a><a class="" href="#attributes">Ɛditɛbɔl, kuɛn-kärɔa kɛnɛ min ca pën lät</a><a class="" href="#submission">Lät, ca̱p kɛnɛ ta̱a̱dɛ</a><a class="" href="#button">Ta̱a̱ buttonni̱</a></div><a class="lesson-link" href="/w3school/nus/html/input-reference/"><span class="ordinal">22</span><span>Kä tin ca la̱th thi̱n kɛnɛ tin ca la̱th piny</span></a><a class="lesson-link" href="/w3school/nus/html/dialogs/"><span class="ordinal">23</span><span>Batɔnni̱, dialögni̱ kɛnɛ guic ŋɔaani̱</span></a><a class="lesson-link" href="/w3school/nus/html/vector-media/"><span class="ordinal">24</span><span>Gi̱ra̱pikni̱, bidiö kɛnɛ jɔw</span></a><a class="lesson-link" href="/w3school/nus/html/inclusive/"><span class="ordinal">25</span><span>Ɛn ɣöö dëë rɔ jek kɛ ruac</span></a><a class="lesson-link" href="/w3school/nus/html/browser-apis/"><span class="ordinal">26</span><span>Bröwthɛr APIni̱ rɛy thurɛni̱</span></a><a class="lesson-link" href="/w3school/nus/html/publishing/"><span class="ordinal">27</span><span>La̱tdɛ kɛnɛ jiekdɛ</span></a></section><section><h3>Pöröjɛkni̱ kɛnɛ repi̱rɛn</h3><a class="lesson-link" href="/w3school/nus/html/mini-projects/"><span class="ordinal">28</span><span>Pöröjɛkni̱ bädäk ti̱ jɔc</span></a><a class="lesson-link" href="/w3school/nus/html/field-reference/"><span class="ordinal">29</span><span>Bi̱dhiöl HTML repi̱rɛn</span></a><a class="lesson-link" href="/w3school/nus/html/reference-map/"><span class="ordinal">30</span><span>Kä thiec ɛ wä kä ruac</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>Kuën puɔm kɔnti̱röl</h1></header><section class="topic-card" id="choices">
+  <h2>Radiö buttonni̱ kɛnɛ thëm ŋɔaani̱</h2>
+  <p>Radiö buttonni̱ tin tekɛ ciöt mi̱ cäät nyuak kɛn kuëny kɛl. Checkboxni̱ kɛn da̱ŋ rɛw dëë kɛ kuany.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML gua̱a̱th in tuɔɔkɛ thi̱n</h3><pre dir="ltr"><code>&lt;label&gt;&lt;input type=&quot;radio&quot; name=&quot;sky&quot; checked&gt; N&lt;/label&gt;
+&lt;label&gt;&lt;input type=&quot;radio&quot; name=&quot;sky&quot;&gt; S&lt;/label&gt;&lt;hr&gt;
+&lt;label&gt;&lt;input type=&quot;checkbox&quot;&gt; A&lt;/label&gt;
+&lt;label&gt;&lt;input type=&quot;checkbox&quot;&gt; B&lt;/label&gt;</code></pre><div class="topic-editor" hidden data-edit="HTML riali̱dɛ i̱kä" data-run="Nyuɔ̱th min ci̱ ben raar" data-retry="Ɣɔ̱nɛ ɛ nyɔk"><textarea aria-label="HTML riali̱dɛ i̱kä" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTML riali̱dɛ i̱kä</button><button type="button" data-reset-topic>Ri̱thɛt</button></div></div>
+    <div class="topic-result"><h3>Bröwthɛr prebiew</h3><iframe title="Radiö buttonni̱ kɛnɛ thëm ŋɔaani̱ · Bröwthɛr prebiew" src="/w3school/assets/demos/html/form-controls/choices.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="types">
+  <h2>Input ta̱a̱dɛ</h2>
+  <p>Cäŋ, nämbär, rɛŋ kɛnɛ biɛl kɛl kɛɛli̱ la ŋunɛ bröwthɛr kɔnti̱röl mi̱ göl. Ɣɔ̱nɛ ɛn ɣöö bi ba̱li̱ö kɛl gɛr.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML gua̱a̱th in tuɔɔkɛ thi̱n</h3><pre dir="ltr"><code>&lt;input type=&quot;date&quot; aria-label=&quot;Date&quot;&gt;
+&lt;input type=&quot;number&quot; min=&quot;0&quot; value=&quot;3&quot; aria-label=&quot;Count&quot;&gt;
+&lt;input type=&quot;range&quot; aria-label=&quot;Angle&quot;&gt;
+&lt;input type=&quot;color&quot; value=&quot;#19786b&quot; aria-label=&quot;Color&quot;&gt;</code></pre><div class="topic-editor" hidden data-edit="HTML riali̱dɛ i̱kä" data-run="Nyuɔ̱th min ci̱ ben raar" data-retry="Ɣɔ̱nɛ ɛ nyɔk"><textarea aria-label="HTML riali̱dɛ i̱kä" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTML riali̱dɛ i̱kä</button><button type="button" data-reset-topic>Ri̱thɛt</button></div></div>
+    <div class="topic-result"><h3>Bröwthɛr prebiew</h3><iframe title="Input ta̱a̱dɛ · Bröwthɛr prebiew" src="/w3school/assets/demos/html/form-controls/types.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="fields">
+  <h2>Kuɛn, datali̱th kɛnɛ tɛkthria</h2>
+  <p>Ɛn thɛlɛkt la gaŋɛ min ca kuany. Ɛ datali̱th cuɛ lat i̱ ba̱liömmi̱ duŋni̱ ɣöö nhɔkɛ tɛkthni̱ kɔ̱kiɛn. Ɛn textarea laa gaŋɛ bëër tin ci̱ rɔ̱ da̱a̱k.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML gua̱a̱th in tuɔɔkɛ thi̱n</h3><pre dir="ltr"><code>&lt;select aria-label=&quot;Sky&quot;&gt;&lt;option&gt;Moon&lt;/option&gt;&lt;option&gt;Mars&lt;/option&gt;&lt;/select&gt;
+&lt;input aria-label=&quot;Sky search&quot; list=&quot;sky&quot;&gt;&lt;datalist id=&quot;sky&quot;&gt;&lt;option value=&quot;Moon&quot;&gt;&lt;/datalist&gt;
+&lt;textarea aria-label=&quot;Notes&quot;&gt;21:00
+Moonrise&lt;/textarea&gt;</code></pre><div class="topic-editor" hidden data-edit="HTML riali̱dɛ i̱kä" data-run="Nyuɔ̱th min ci̱ ben raar" data-retry="Ɣɔ̱nɛ ɛ nyɔk"><textarea aria-label="HTML riali̱dɛ i̱kä" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTML riali̱dɛ i̱kä</button><button type="button" data-reset-topic>Ri̱thɛt</button></div></div>
+    <div class="topic-result"><h3>Bröwthɛr prebiew</h3><iframe title="Kuɛn, datali̱th kɛnɛ tɛkthria · Bröwthɛr prebiew" src="/w3school/assets/demos/html/form-controls/fields.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="fieldset">
+  <h2>Bun pi̱e̱li̱ ti̱ thi̱ääk</h2>
+  <p>Ɛn pi̱e̱lthɛt cuɛ kɔnti̱röli̱ ti̱ thi̱ääk go̱l. Ɛn ciötdɛ min wal cɛ buɔ̱n ɛmɔ moc kɛ ciöt kɛɛliw.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML gua̱a̱th in tuɔɔkɛ thi̱n</h3><pre dir="ltr"><code>&lt;fieldset&gt;&lt;legend&gt;UTC&lt;/legend&gt;
+&lt;label&gt;Start &lt;input type=&quot;time&quot;&gt;&lt;/label&gt;
+&lt;label&gt;End &lt;input type=&quot;time&quot;&gt;&lt;/label&gt;&lt;/fieldset&gt;</code></pre><div class="topic-editor" hidden data-edit="HTML riali̱dɛ i̱kä" data-run="Nyuɔ̱th min ci̱ ben raar" data-retry="Ɣɔ̱nɛ ɛ nyɔk"><textarea aria-label="HTML riali̱dɛ i̱kä" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTML riali̱dɛ i̱kä</button><button type="button" data-reset-topic>Ri̱thɛt</button></div></div>
+    <div class="topic-result"><h3>Bröwthɛr prebiew</h3><iframe title="Bun pi̱e̱li̱ ti̱ thi̱ääk · Bröwthɛr prebiew" src="/w3school/assets/demos/html/form-controls/fieldset.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="validation">
+  <h2>Min görkɛ, pekdɛ kɛnɛ bäärädɛ</h2>
+  <p>Thɔ̱mni̱ ba̱li̱ö mi̱ baŋ kä kɛ kɔrɛ ba̱li̱ö min te raar kä li̱mitni̱. Bröwthɛr ba̱li̱dɛciɔn cuɛ kɛn da̱ŋ rɛw cuɔ̱ŋ.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML gua̱a̱th in tuɔɔkɛ thi̱n</h3><pre dir="ltr"><code>&lt;form&gt;&lt;label&gt;1–9 &lt;input type=&quot;number&quot; required min=&quot;1&quot; max=&quot;9&quot;&gt;&lt;/label&gt;
+&lt;button&gt;✓&lt;/button&gt;&lt;/form&gt;</code></pre><div class="topic-editor" hidden data-edit="HTML riali̱dɛ i̱kä" data-run="Nyuɔ̱th min ci̱ ben raar" data-retry="Ɣɔ̱nɛ ɛ nyɔk"><textarea aria-label="HTML riali̱dɛ i̱kä" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTML riali̱dɛ i̱kä</button><button type="button" data-reset-topic>Ri̱thɛt</button></div></div>
+    <div class="topic-result"><h3>Bröwthɛr prebiew</h3><iframe title="Min görkɛ, pekdɛ kɛnɛ bäärädɛ · Bröwthɛr prebiew" src="/w3school/assets/demos/html/form-controls/validation.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="attributes">
+  <h2>Ɛditɛbɔl, kuɛn-kärɔa kɛnɛ min ca pën lät</h2>
+  <p>Ɛ pi̱e̱l in nhiam kärɔa min ba riali̱kä. Ɛn pi̱e̱l mi̱ ca kuɛn kärɔa ɛ mi̱ ca thöp; ɛ pi̱e̱l mi̱ ca pën lät ɛ mi̱ ca woc.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML gua̱a̱th in tuɔɔkɛ thi̱n</h3><pre dir="ltr"><code>&lt;input aria-label=&quot;A&quot; name=&quot;a&quot; value=&quot;A&quot;&gt;
+&lt;input aria-label=&quot;B&quot; name=&quot;b&quot; value=&quot;B&quot; readonly&gt;
+&lt;input aria-label=&quot;C&quot; name=&quot;c&quot; value=&quot;C&quot; disabled&gt;</code></pre><div class="topic-editor" hidden data-edit="HTML riali̱dɛ i̱kä" data-run="Nyuɔ̱th min ci̱ ben raar" data-retry="Ɣɔ̱nɛ ɛ nyɔk"><textarea aria-label="HTML riali̱dɛ i̱kä" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTML riali̱dɛ i̱kä</button><button type="button" data-reset-topic>Ri̱thɛt</button></div></div>
+    <div class="topic-result"><h3>Bröwthɛr prebiew</h3><iframe title="Ɛditɛbɔl, kuɛn-kärɔa kɛnɛ min ca pën lät · Bröwthɛr prebiew" src="/w3school/assets/demos/html/form-controls/attributes.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="submission">
+  <h2>Lät, ca̱p kɛnɛ ta̱a̱dɛ</h2>
+  <p>La̱t la kuanyɛ gua̱a̱th in bɛ wä thi̱n. Kä button submit derɛ ca̱p in ca gɔ̱r piny kɛnɛ gua̱a̱th in bɛ wä thi̱n woc kɛ kui̱ submit kɛl kärɔa.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML gua̱a̱th in tuɔɔkɛ thi̱n</h3><pre dir="ltr"><code>&lt;form action=&quot;/search&quot; method=&quot;get&quot;&gt;
+ &lt;input name=&quot;q&quot; value=&quot;moon&quot;&gt;
+ &lt;button&gt;GET&lt;/button&gt;
+ &lt;button formaction=&quot;/save&quot; formmethod=&quot;post&quot;&gt;POST&lt;/button&gt;
+&lt;/form&gt;</code></pre></div>
+    <div class="topic-result"><h3>Dai̱gram</h3><iframe title="Lät, ca̱p kɛnɛ ta̱a̱dɛ · Dai̱gram" src="/w3school/assets/demos/html/form-controls/submission.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="button">
+  <h2>Ta̱a̱ buttonni̱</h2>
+  <p>Taap rɛy pi̱e̱lä, kɛ kɔrɛ nyɔkɛ jɛ. Ɛn button in la ta̱a̱ button /thiɛlɛ jɛ mi̱ caa la̱th rɛydɛ mi̱ laa lät kɛ jɛ.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML gua̱a̱th in tuɔɔkɛ thi̱n</h3><pre dir="ltr"><code>&lt;form&gt;&lt;input aria-label=&quot;Name&quot; value=&quot;Io&quot;&gt;
+&lt;button type=&quot;reset&quot;&gt;Reset&lt;/button&gt;
+&lt;button type=&quot;button&quot;&gt;Button&lt;/button&gt;&lt;/form&gt;</code></pre><div class="topic-editor" hidden data-edit="HTML riali̱dɛ i̱kä" data-run="Nyuɔ̱th min ci̱ ben raar" data-retry="Ɣɔ̱nɛ ɛ nyɔk"><textarea aria-label="HTML riali̱dɛ i̱kä" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTML riali̱dɛ i̱kä</button><button type="button" data-reset-topic>Ri̱thɛt</button></div></div>
+    <div class="topic-result"><h3>Bröwthɛr prebiew</h3><iframe title="Ta̱a̱ buttonni̱ · Bröwthɛr prebiew" src="/w3school/assets/demos/html/form-controls/button.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<nav class="paging"><a href="/w3school/nus/html/page-layout/"><small>Ŋi̱i̱c ëë nhiam</small>Layout kɛnɛ ri̱thpɔnthib di̱dhaany</a><a href="/w3school/nus/html/input-reference/"><small>Ŋi̱i̱c in dɔ̱ŋ</small>Kä tin ca la̱th thi̱n kɛnɛ tin ca la̱th piny</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

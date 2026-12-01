@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="pap" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>Aksesibilidat pa medio di interakshon · HTML den potrèt · WikiFig</title>
+<meta name="description" content="Un símbolo so ta bisa poko na un lektor di pantaya. E nòmber aksesibel ta etiketá su akshon. Preferá kòntròlnan nativo.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/pap/html/inclusive/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/atlas.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/pap/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/pap/html/">HTML</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/pap/html/inclusive/">Aksesibilidat pa medio di interakshon</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="Skema di kurso"><i class="sidebar-icon" aria-hidden="true"></i><span>Skema di kurso</span></summary><nav aria-label="Skema di kurso"><a class="lesson-link" href="/w3school/pap/html/"><span>Bista general di e kurso</span></a><section><h3>Struktura i teksto</h3><a class="lesson-link" href="/w3school/pap/html/first-page/"><span class="ordinal">01</span><span>Unda un página ta kuminsá?</span></a><a class="lesson-link" href="/w3school/pap/html/dom-tree/"><span class="ordinal">02</span><span>Kon e tagnan ta bira un palu?</span></a><a class="lesson-link" href="/w3school/pap/html/text/"><span class="ordinal">03</span><span>Duna palabranan un herarkia</span></a><a class="lesson-link" href="/w3school/pap/html/lists/"><span class="ordinal">04</span><span>Ki ora òrdu ta importante?</span></a></section><section><h3>Link i dato</h3><a class="lesson-link" href="/w3school/pap/html/links/"><span class="ordinal">05</span><span>Kon un link ta haña su meta?</span></a><a class="lesson-link" href="/w3school/pap/html/images/"><span class="ordinal">06</span><span>Kiko ta pasa si un imágen ta falta?</span></a><a class="lesson-link" href="/w3school/pap/html/tables/"><span class="ordinal">07</span><span>Lesa un tabel pa fila i kolumna</span></a><a class="lesson-link" href="/w3school/pap/html/styles/"><span class="ordinal">08</span><span>Kua elementonan ta kompartí un estilo?</span></a></section><section><h3>Diseño i interakshon</h3><a class="lesson-link" href="/w3school/pap/html/landmarks/"><span class="ordinal">09</span><span>Duna e página un mapa</span></a><a class="lesson-link" href="/w3school/pap/html/forms/"><span class="ordinal">10</span><span>Konektá un label na un kampo</span></a><a class="lesson-link" href="/w3school/pap/html/details/"><span class="ordinal">11</span><span>Revelá un opservashon skondí</span></a><a class="lesson-link" href="/w3school/pap/html/field-guide/"><span class="ordinal">12</span><span>Konstruí bo mes guia di tereno</span></a></section><section><h3>Kapítulonan ilustrá</h3><a class="lesson-link" href="/w3school/pap/html/markup/"><span class="ordinal">13</span><span>Archivonan, elementonan i atributonan</span></a><a class="lesson-link" href="/w3school/pap/html/reading/"><span class="ordinal">14</span><span>Teksto, sitashonnan i personahenan</span></a><a class="lesson-link" href="/w3school/pap/html/type-and-color/"><span class="ordinal">15</span><span>Tipo di lesamentu i meskla di koló</span></a><a class="lesson-link" href="/w3school/pap/html/paint/"><span class="ordinal">16</span><span>Koló i CSS</span></a><a class="lesson-link" href="/w3school/pap/html/paths/"><span class="ordinal">17</span><span>Linknan, kamindanan i páginanan inkorporá</span></a><a class="lesson-link" href="/w3school/pap/html/image-tools/"><span class="ordinal">18</span><span>Imágennan i fuentenan responsivo</span></a><a class="lesson-link" href="/w3school/pap/html/table-lab/"><span class="ordinal">19</span><span>Anatomia di un mesa</span></a><a class="lesson-link" href="/w3school/pap/html/page-layout/"><span class="ordinal">20</span><span>Diseño i diseño responsivo</span></a><a class="lesson-link" href="/w3school/pap/html/form-controls/"><span class="ordinal">21</span><span>Skohe un kòntròl di formulario</span></a><a class="lesson-link" href="/w3school/pap/html/input-reference/"><span class="ordinal">22</span><span>Tipo di entrada i detayenan di entrega</span></a><a class="lesson-link" href="/w3school/pap/html/dialogs/"><span class="ordinal">23</span><span>Botonnan, diálogonan i enfoke</span></a><a class="lesson-link" href="/w3school/pap/html/vector-media/"><span class="ordinal">24</span><span>Gráfiko, video i zonido</span></a><a class="lesson-link" href="/w3school/pap/html/inclusive/" aria-current="page"><span class="ordinal">25</span><span>Aksesibilidat pa medio di interakshon</span></a><div class="topic-links" role="group" aria-label="Tópikonan den e kapítulo aki"><a class="" href="#names">Nombernan aksesibel i ARIA</a><a class="" href="#state">Kontenido estatal i ekspandé</a><a class="" href="#focus">Enfoke di klaviatura i tabindex</a><a class="" href="#skip">Salta nabegashon</a><a class="" href="#contrast">Kontraste bo por mira</a><a class="" href="#landmarks">Puntonan di referensia pa nabegashon</a></div><a class="lesson-link" href="/w3school/pap/html/browser-apis/"><span class="ordinal">26</span><span>APInan di browser den potrèt</span></a><a class="lesson-link" href="/w3school/pap/html/publishing/"><span class="ordinal">27</span><span>Prestashon i deskubrimentu</span></a></section><section><h3>Proyektonan i referensia</h3><a class="lesson-link" href="/w3school/pap/html/mini-projects/"><span class="ordinal">28</span><span>Ocho proyekto visual</span></a><a class="lesson-link" href="/w3school/pap/html/field-reference/"><span class="ordinal">29</span><span>Referensia HTML visual</span></a><a class="lesson-link" href="/w3school/pap/html/reference-map/"><span class="ordinal">30</span><span>Di pregunta pa referensia</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>Aksesibilidat pa medio di interakshon</h1></header><section class="topic-card" id="names">
+  <h2>Nombernan aksesibel i ARIA</h2>
+  <p>Un símbolo so ta bisa poko na un lektor di pantaya. E nòmber aksesibel ta etiketá su akshon. Preferá kòntròlnan nativo.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Fuente di HTML</h3><pre dir="ltr"><code>&lt;button aria-label=&quot;Play audio&quot;&gt;▶&lt;/button&gt;</code></pre></div>
+    <div class="topic-result"><h3>Diagram</h3><iframe title="Nombernan aksesibel i ARIA · Diagram" src="/w3school/assets/demos/html/inclusive/names.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="state">
+  <h2>Kontenido estatal i ekspandé</h2>
+  <p>Prensa e divulgashon. E resumen nativo ta sostené aktivashon di klaviatura i ta informá si e ta wòrdu ekspandé.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Fuente di HTML</h3><pre dir="ltr"><code>&lt;details&gt;&lt;summary&gt;☾ Moon&lt;/summary&gt;&lt;p&gt;21:00 UTC&lt;/p&gt;&lt;/details&gt;</code></pre><div class="topic-editor" hidden data-edit="Editá HTML" data-run="Mustra resultado" data-retry="Purba atrobe"><textarea aria-label="Editá HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Editá HTML</button><button type="button" data-reset-topic>Reset</button></div></div>
+    <div class="topic-result"><h3>Previsualisashon di browser</h3><iframe title="Kontenido estatal i ekspandé · Previsualisashon di browser" src="/w3school/assets/demos/html/inclusive/state.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="focus">
+  <h2>Enfoke di klaviatura i tabindex</h2>
+  <p>Tab ta move dor di e kòntròlnan aki den òrdu di dokumento. Un tabindex di sero ta agregá un elemento personalisá na e sekuensia.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Fuente di HTML</h3><pre dir="ltr"><code>&lt;button&gt;A&lt;/button&gt; &lt;span tabindex=&quot;0&quot;&gt;B&lt;/span&gt; &lt;button&gt;C&lt;/button&gt;</code></pre><div class="topic-editor" hidden data-edit="Editá HTML" data-run="Mustra resultado" data-retry="Purba atrobe"><textarea aria-label="Editá HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Editá HTML</button><button type="button" data-reset-topic>Reset</button></div></div>
+    <div class="topic-result"><h3>Previsualisashon di browser</h3><iframe title="Enfoke di klaviatura i tabindex · Previsualisashon di browser" src="/w3school/assets/demos/html/inclusive/focus.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="skip">
+  <h2>Salta nabegashon</h2>
+  <p>E puntonan di skip link na prinsipal. Aktiv’é pa move enfoke mas leu ku e nabegashon.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Fuente di HTML</h3><pre dir="ltr"><code>&lt;a href=&quot;#story&quot;&gt;↓ Main&lt;/a&gt;&lt;nav&gt;A · B · C&lt;/nav&gt;
+&lt;main id=&quot;story&quot; tabindex=&quot;-1&quot;&gt;☾ Moon&lt;/main&gt;</code></pre><div class="topic-editor" hidden data-edit="Editá HTML" data-run="Mustra resultado" data-retry="Purba atrobe"><textarea aria-label="Editá HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Editá HTML</button><button type="button" data-reset-topic>Reset</button></div></div>
+    <div class="topic-result"><h3>Previsualisashon di browser</h3><iframe title="Salta nabegashon · Previsualisashon di browser" src="/w3school/assets/demos/html/inclusive/skip.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="contrast">
+  <h2>Kontraste bo por mira</h2>
+  <p>Kompará e mesun teksto riba blanku. E ink mas skur ta mas fásil pa distinguí.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Fuente di HTML</h3><pre dir="ltr"><code>&lt;p style=&quot;color:#aaa;background:white&quot;&gt;Aa · 21:00&lt;/p&gt;
+&lt;p style=&quot;color:#243934;background:white&quot;&gt;Aa · 21:00&lt;/p&gt;</code></pre><div class="topic-editor" hidden data-edit="Editá HTML" data-run="Mustra resultado" data-retry="Purba atrobe"><textarea aria-label="Editá HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Editá HTML</button><button type="button" data-reset-topic>Reset</button></div></div>
+    <div class="topic-result"><h3>Previsualisashon di browser</h3><iframe title="Kontraste bo por mira · Previsualisashon di browser" src="/w3school/assets/demos/html/inclusive/contrast.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="landmarks">
+  <h2>Puntonan di referensia pa nabegashon</h2>
+  <p>Dos punto di referensia di nabegashon mester di nòmbernan distinto. E punto di referensia prinsipal ta proveé ​​un meta di salto pa teknologia di asistensia.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Fuente di HTML</h3><pre dir="ltr"><code>&lt;nav aria-label=&quot;Courses&quot;&gt;HTML · CSS&lt;/nav&gt;
+&lt;main&gt;☾ Moon&lt;/main&gt;
+&lt;nav aria-label=&quot;Chapters&quot;&gt;01 · 02&lt;/nav&gt;</code></pre><div class="topic-editor" hidden data-edit="Editá HTML" data-run="Mustra resultado" data-retry="Purba atrobe"><textarea aria-label="Editá HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Editá HTML</button><button type="button" data-reset-topic>Reset</button></div></div>
+    <div class="topic-result"><h3>Previsualisashon di browser</h3><iframe title="Puntonan di referensia pa nabegashon · Previsualisashon di browser" src="/w3school/assets/demos/html/inclusive/landmarks.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<nav class="paging"><a href="/w3school/pap/html/vector-media/"><small>Lès anterior</small>Gráfiko, video i zonido</a><a href="/w3school/pap/html/browser-apis/"><small>Siguiente lès</small>APInan di browser den potrèt</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

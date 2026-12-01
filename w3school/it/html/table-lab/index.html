@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="it" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>Anatomia di un tavolo · HTML nelle immagini · WikiFig</title>
+<meta name="description" content="Leggi dall&#x27;intestazione di una riga e dall&#x27;intestazione di una colonna. La loro intersezione è un&#x27;osservazione.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/it/html/table-lab/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/atlas.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/it/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/it/html/">HTML</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/it/html/table-lab/">Anatomia di un tavolo</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="Schema del corso"><i class="sidebar-icon" aria-hidden="true"></i><span>Schema del corso</span></summary><nav aria-label="Schema del corso"><a class="lesson-link" href="/w3school/it/html/"><span>Panoramica del corso</span></a><section><h3>Struttura e testo</h3><a class="lesson-link" href="/w3school/it/html/first-page/"><span class="ordinal">01</span><span>Dove inizia una pagina?</span></a><a class="lesson-link" href="/w3school/it/html/dom-tree/"><span class="ordinal">02</span><span>Come fanno i tag a diventare un albero?</span></a><a class="lesson-link" href="/w3school/it/html/text/"><span class="ordinal">03</span><span>Dai alle parole una gerarchia</span></a><a class="lesson-link" href="/w3school/it/html/lists/"><span class="ordinal">04</span><span>Quando conta l&#x27;ordine?</span></a></section><section><h3>Collegamenti e dati</h3><a class="lesson-link" href="/w3school/it/html/links/"><span class="ordinal">05</span><span>Come fa un collegamento a trovare il suo target?</span></a><a class="lesson-link" href="/w3school/it/html/images/"><span class="ordinal">06</span><span>Cosa succede se manca un&#x27;immagine?</span></a><a class="lesson-link" href="/w3school/it/html/tables/"><span class="ordinal">07</span><span>Leggere una tabella per riga e colonna</span></a><a class="lesson-link" href="/w3school/it/html/styles/"><span class="ordinal">08</span><span>Quali elementi condividono uno stile?</span></a></section><section><h3>Layout e interazione</h3><a class="lesson-link" href="/w3school/it/html/landmarks/"><span class="ordinal">09</span><span>Dai alla pagina una mappa</span></a><a class="lesson-link" href="/w3school/it/html/forms/"><span class="ordinal">10</span><span>Collega un&#x27;etichetta a un campo</span></a><a class="lesson-link" href="/w3school/it/html/details/"><span class="ordinal">11</span><span>Rivela un&#x27;osservazione nascosta</span></a><a class="lesson-link" href="/w3school/it/html/field-guide/"><span class="ordinal">12</span><span>Costruisci la tua guida sul campo</span></a></section><section><h3>Capitoli illustrati</h3><a class="lesson-link" href="/w3school/it/html/markup/"><span class="ordinal">13</span><span>File, elementi e attributi</span></a><a class="lesson-link" href="/w3school/it/html/reading/"><span class="ordinal">14</span><span>Testo, citazioni e caratteri</span></a><a class="lesson-link" href="/w3school/it/html/type-and-color/"><span class="ordinal">15</span><span>Tipo di lettura e miscelazione dei colori</span></a><a class="lesson-link" href="/w3school/it/html/paint/"><span class="ordinal">16</span><span>Colore e CSS</span></a><a class="lesson-link" href="/w3school/it/html/paths/"><span class="ordinal">17</span><span>Collegamenti, percorsi e pagine incorporate</span></a><a class="lesson-link" href="/w3school/it/html/image-tools/"><span class="ordinal">18</span><span>Immagini e fonti responsive</span></a><a class="lesson-link" href="/w3school/it/html/table-lab/" aria-current="page"><span class="ordinal">19</span><span>Anatomia di un tavolo</span></a><div class="topic-links" role="group" aria-label="Argomenti in questo capitolo"><a class="" href="#headers">Didascalie e intestazioni</a><a class="" href="#span">Unione di celle</a><a class="" href="#space">Bordi, imbottitura e spaziatura</a><a class="" href="#columns">Gruppi e dimensioni di colonne</a><a class="" href="#stripes">Righe a strisce</a><a class="" href="#glossary">Elenchi di descrizione</a></div><a class="lesson-link" href="/w3school/it/html/page-layout/"><span class="ordinal">20</span><span>Layout e design reattivo</span></a><a class="lesson-link" href="/w3school/it/html/form-controls/"><span class="ordinal">21</span><span>Scelta di un controllo del modulo</span></a><a class="lesson-link" href="/w3school/it/html/input-reference/"><span class="ordinal">22</span><span>Tipi di input e dettagli di invio</span></a><a class="lesson-link" href="/w3school/it/html/dialogs/"><span class="ordinal">23</span><span>Pulsanti, finestre di dialogo e focus</span></a><a class="lesson-link" href="/w3school/it/html/vector-media/"><span class="ordinal">24</span><span>Grafica, video e suono</span></a><a class="lesson-link" href="/w3school/it/html/inclusive/"><span class="ordinal">25</span><span>Accessibilità tramite interazione</span></a><a class="lesson-link" href="/w3school/it/html/browser-apis/"><span class="ordinal">26</span><span>API del browser nelle immagini</span></a><a class="lesson-link" href="/w3school/it/html/publishing/"><span class="ordinal">27</span><span>Performance e scoperta</span></a></section><section><h3>Progetti e riferimenti</h3><a class="lesson-link" href="/w3school/it/html/mini-projects/"><span class="ordinal">28</span><span>Otto progetti visivi</span></a><a class="lesson-link" href="/w3school/it/html/field-reference/"><span class="ordinal">29</span><span>Riferimento HTML visivo</span></a><a class="lesson-link" href="/w3school/it/html/reference-map/"><span class="ordinal">30</span><span>Dalla domanda al riferimento</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>Anatomia di un tavolo</h1></header><section class="topic-card" id="headers">
+  <h2>Didascalie e intestazioni</h2>
+  <p>Leggi dall&#x27;intestazione di una riga e dall&#x27;intestazione di una colonna. La loro intersezione è un&#x27;osservazione.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Sorgente HTML</h3><pre dir="ltr"><code>&lt;table&gt;&lt;caption&gt;Orbit log&lt;/caption&gt;
+&lt;tr&gt;&lt;th scope=&quot;col&quot;&gt;Sky&lt;/th&gt;&lt;th scope=&quot;col&quot;&gt;UTC&lt;/th&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;th scope=&quot;row&quot;&gt;Moon&lt;/th&gt;&lt;td&gt;21:00&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</code></pre><div class="topic-editor" hidden data-edit="Modifica HTML" data-run="Mostra risultato" data-retry="Riprova"><textarea aria-label="Modifica HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Modifica HTML</button><button type="button" data-reset-topic>Ripristina</button></div></div>
+    <div class="topic-result"><h3>Anteprima del browser</h3><iframe title="Didascalie e intestazioni · Anteprima del browser" src="/w3school/assets/demos/html/table-lab/headers.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="span">
+  <h2>Unione di celle</h2>
+  <p>Un colspan si estende su colonne. Un intervallo di righe occupa la stessa colonna su due righe.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Sorgente HTML</h3><pre dir="ltr"><code>&lt;table&gt;&lt;tr&gt;&lt;th colspan=&quot;3&quot;&gt;A&lt;/th&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;th rowspan=&quot;2&quot;&gt;B&lt;/th&gt;&lt;td&gt;C&lt;/td&gt;&lt;td&gt;D&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;E&lt;/td&gt;&lt;td&gt;F&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</code></pre><div class="topic-editor" hidden data-edit="Modifica HTML" data-run="Mostra risultato" data-retry="Riprova"><textarea aria-label="Modifica HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Modifica HTML</button><button type="button" data-reset-topic>Ripristina</button></div></div>
+    <div class="topic-result"><h3>Anteprima del browser</h3><iframe title="Unione di celle · Anteprima del browser" src="/w3school/assets/demos/html/table-lab/span.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="space">
+  <h2>Bordi, imbottitura e spaziatura</h2>
+  <p>L&#x27;imbottitura lascia spazio all&#x27;interno di una cella. La spaziatura dei bordi lascia spazio tra bordi separati.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Sorgente HTML</h3><pre dir="ltr"><code>&lt;style&gt;table{border-collapse:separate;border-spacing:8px;background:#cadbd2} td{border:1px solid teal;padding:12px;background:white}&lt;/style&gt;
+&lt;table&gt;&lt;tr&gt;&lt;td&gt;A&lt;/td&gt;&lt;td&gt;B&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</code></pre><div class="topic-editor" hidden data-edit="Modifica HTML" data-run="Mostra risultato" data-retry="Riprova"><textarea aria-label="Modifica HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Modifica HTML</button><button type="button" data-reset-topic>Ripristina</button></div></div>
+    <div class="topic-result"><h3>Anteprima del browser</h3><iframe title="Bordi, imbottitura e spaziatura · Anteprima del browser" src="/w3school/assets/demos/html/table-lab/space.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="columns">
+  <h2>Gruppi e dimensioni di colonne</h2>
+  <p>Il colgroup colora un&#x27;intera colonna. La sua larghezza si applica alle celle di tutte le righe.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Sorgente HTML</h3><pre dir="ltr"><code>&lt;table style=&quot;width:100%&quot;&gt;&lt;colgroup&gt;
+&lt;col style=&quot;width:70%;background:#b9dfcd&quot;&gt;&lt;col&gt;
+&lt;/colgroup&gt;&lt;tr&gt;&lt;td&gt;A&lt;/td&gt;&lt;td&gt;B&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;C&lt;/td&gt;&lt;td&gt;D&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</code></pre><div class="topic-editor" hidden data-edit="Modifica HTML" data-run="Mostra risultato" data-retry="Riprova"><textarea aria-label="Modifica HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Modifica HTML</button><button type="button" data-reset-topic>Ripristina</button></div></div>
+    <div class="topic-result"><h3>Anteprima del browser</h3><iframe title="Gruppi e dimensioni di colonne · Anteprima del browser" src="/w3school/assets/demos/html/table-lab/columns.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="stripes">
+  <h2>Righe a strisce</h2>
+  <p>Anche le righe corrispondono al selettore e ricevono uno sfondo condiviso.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Sorgente HTML</h3><pre dir="ltr"><code>&lt;style&gt;tr:nth-child(even){background:#badfce}&lt;/style&gt;
+&lt;table&gt;&lt;tr&gt;&lt;td&gt;01&lt;/td&gt;&lt;td&gt;Io&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;02&lt;/td&gt;&lt;td&gt;Europa&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;03&lt;/td&gt;&lt;td&gt;Ganymede&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</code></pre><div class="topic-editor" hidden data-edit="Modifica HTML" data-run="Mostra risultato" data-retry="Riprova"><textarea aria-label="Modifica HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Modifica HTML</button><button type="button" data-reset-topic>Ripristina</button></div></div>
+    <div class="topic-result"><h3>Anteprima del browser</h3><iframe title="Righe a strisce · Anteprima del browser" src="/w3school/assets/demos/html/table-lab/stripes.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="glossary">
+  <h2>Elenchi di descrizione</h2>
+  <p>Ogni termine è seguito da una descrizione. Un termine può avere più di una descrizione.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Sorgente HTML</h3><pre dir="ltr"><code>&lt;dl&gt;&lt;dt&gt;AU&lt;/dt&gt;&lt;dd&gt;149 597 870.7 km&lt;/dd&gt;
+&lt;dt&gt;UTC&lt;/dt&gt;&lt;dd&gt;+00:00&lt;/dd&gt;&lt;/dl&gt;</code></pre><div class="topic-editor" hidden data-edit="Modifica HTML" data-run="Mostra risultato" data-retry="Riprova"><textarea aria-label="Modifica HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Modifica HTML</button><button type="button" data-reset-topic>Ripristina</button></div></div>
+    <div class="topic-result"><h3>Anteprima del browser</h3><iframe title="Elenchi di descrizione · Anteprima del browser" src="/w3school/assets/demos/html/table-lab/glossary.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<nav class="paging"><a href="/w3school/it/html/image-tools/"><small>Lezione precedente</small>Immagini e fonti responsive</a><a href="/w3school/it/html/page-layout/"><small>Prossima lezione</small>Layout e design reattivo</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

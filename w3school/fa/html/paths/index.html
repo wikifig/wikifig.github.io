@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>پیوندها، مسیرها و صفحات تعبیه شده · HTML در تصاویر · WikiFig</title>
+<meta name="description" content="از یک صفحه درس، دو نقطه در یک پوشه به سمت بالا حرکت می کنند. یک اسلش پیشرو از ریشه سایت شروع می شود.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/fa/html/paths/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/atlas.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/fa/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/fa/html/">HTML</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/fa/html/paths/">پیوندها، مسیرها و صفحات تعبیه شده</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="طرح کلی دوره"><i class="sidebar-icon" aria-hidden="true"></i><span>طرح کلی دوره</span></summary><nav aria-label="طرح کلی دوره"><a class="lesson-link" href="/w3school/fa/html/"><span>نمای کلی دوره</span></a><section><h3>ساختار و متن</h3><a class="lesson-link" href="/w3school/fa/html/first-page/"><span class="ordinal">01</span><span>یک صفحه از کجا شروع می شود؟</span></a><a class="lesson-link" href="/w3school/fa/html/dom-tree/"><span class="ordinal">02</span><span>برچسب ها چگونه به درخت تبدیل می شوند؟</span></a><a class="lesson-link" href="/w3school/fa/html/text/"><span class="ordinal">03</span><span>به کلمات یک سلسله مراتب بدهید</span></a><a class="lesson-link" href="/w3school/fa/html/lists/"><span class="ordinal">04</span><span>چه زمانی سفارش مهم است؟</span></a></section><section><h3>پیوندها و داده ها</h3><a class="lesson-link" href="/w3school/fa/html/links/"><span class="ordinal">05</span><span>چگونه یک لینک هدف خود را پیدا می کند؟</span></a><a class="lesson-link" href="/w3school/fa/html/images/"><span class="ordinal">06</span><span>اگر تصویری گم شود چه اتفاقی می افتد؟</span></a><a class="lesson-link" href="/w3school/fa/html/tables/"><span class="ordinal">07</span><span>جدول به سطر و ستون را بخوانید</span></a><a class="lesson-link" href="/w3school/fa/html/styles/"><span class="ordinal">08</span><span>کدام عناصر یک سبک مشترک دارند؟</span></a></section><section><h3>چیدمان و تعامل</h3><a class="lesson-link" href="/w3school/fa/html/landmarks/"><span class="ordinal">09</span><span>به صفحه یک نقشه بدهید</span></a><a class="lesson-link" href="/w3school/fa/html/forms/"><span class="ordinal">10</span><span>یک برچسب را به یک فیلد وصل کنید</span></a><a class="lesson-link" href="/w3school/fa/html/details/"><span class="ordinal">11</span><span>یک مشاهده پنهان را آشکار کنید</span></a><a class="lesson-link" href="/w3school/fa/html/field-guide/"><span class="ordinal">12</span><span>راهنمای میدانی خود را بسازید</span></a></section><section><h3>فصل های مصور</h3><a class="lesson-link" href="/w3school/fa/html/markup/"><span class="ordinal">13</span><span>فایل ها، عناصر و ویژگی ها</span></a><a class="lesson-link" href="/w3school/fa/html/reading/"><span class="ordinal">14</span><span>متن، نقل قول ها و شخصیت ها</span></a><a class="lesson-link" href="/w3school/fa/html/type-and-color/"><span class="ordinal">15</span><span>نوع خواندن و ترکیب رنگ ها</span></a><a class="lesson-link" href="/w3school/fa/html/paint/"><span class="ordinal">16</span><span>رنگ و CSS</span></a><a class="lesson-link" href="/w3school/fa/html/paths/" aria-current="page"><span class="ordinal">17</span><span>پیوندها، مسیرها و صفحات تعبیه شده</span></a><div class="topic-links" role="group" aria-label="موضوعات این فصل"><a class="" href="#relative">مسیرهای نسبی و ریشه ای</a><a class="" href="#urls">URL ها و درصد رمزگذاری</a><a class="" href="#frame">یک صفحه در یک صفحه</a><a class="" href="#head">عنوان، فاویکون و ابرداده</a><a class="" href="#embed-video">جاسازی یک پخش کننده YouTube</a></div><a class="lesson-link" href="/w3school/fa/html/image-tools/"><span class="ordinal">18</span><span>تصاویر و منابع پاسخگو</span></a><a class="lesson-link" href="/w3school/fa/html/table-lab/"><span class="ordinal">19</span><span>آناتومی یک میز</span></a><a class="lesson-link" href="/w3school/fa/html/page-layout/"><span class="ordinal">20</span><span>طرح بندی و طراحی واکنش گرا</span></a><a class="lesson-link" href="/w3school/fa/html/form-controls/"><span class="ordinal">21</span><span>انتخاب یک کنترل فرم</span></a><a class="lesson-link" href="/w3school/fa/html/input-reference/"><span class="ordinal">22</span><span>انواع ورودی و جزئیات ارسال</span></a><a class="lesson-link" href="/w3school/fa/html/dialogs/"><span class="ordinal">23</span><span>دکمه ها، دیالوگ ها و فوکوس</span></a><a class="lesson-link" href="/w3school/fa/html/vector-media/"><span class="ordinal">24</span><span>گرافیک، ویدئو و صدا</span></a><a class="lesson-link" href="/w3school/fa/html/inclusive/"><span class="ordinal">25</span><span>دسترسی از طریق تعامل</span></a><a class="lesson-link" href="/w3school/fa/html/browser-apis/"><span class="ordinal">26</span><span>APIهای مرورگر در تصاویر</span></a><a class="lesson-link" href="/w3school/fa/html/publishing/"><span class="ordinal">27</span><span>عملکرد و کشف</span></a></section><section><h3>پروژه ها و مرجع</h3><a class="lesson-link" href="/w3school/fa/html/mini-projects/"><span class="ordinal">28</span><span>هشت پروژه بصری</span></a><a class="lesson-link" href="/w3school/fa/html/field-reference/"><span class="ordinal">29</span><span>مرجع HTML بصری</span></a><a class="lesson-link" href="/w3school/fa/html/reference-map/"><span class="ordinal">30</span><span>از سوال به مرجع</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>پیوندها، مسیرها و صفحات تعبیه شده</h1></header><section class="topic-card" id="relative">
+  <h2>مسیرهای نسبی و ریشه ای</h2>
+  <p>از یک صفحه درس، دو نقطه در یک پوشه به سمت بالا حرکت می کنند. یک اسلش پیشرو از ریشه سایت شروع می شود.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>منبع HTML</h3><pre dir="ltr"><code>&lt;!-- /sky/pages/moon.html --&gt;
+&lt;img src=&quot;../img/moon.png&quot; alt=&quot;Moon&quot;&gt;</code></pre></div>
+    <div class="topic-result"><h3>نمودار</h3><iframe title="مسیرهای نسبی و ریشه ای · نمودار" src="/w3school/assets/demos/html/paths/relative.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="urls">
+  <h2>URL ها و درصد رمزگذاری</h2>
+  <p>رمزگذاری درصد نشان دهنده بایت ها در یک URL است. یک فاصله در این بخش مسیر 20% می شود.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>منبع HTML</h3><pre dir="ltr"><code>&lt;a href=&quot;/maps/blue%20moon.html&quot;&gt;Blue Moon&lt;/a&gt;</code></pre></div>
+    <div class="topic-result"><h3>نمودار</h3><iframe title="URL ها و درصد رمزگذاری · نمودار" src="/w3school/assets/demos/html/paths/urls.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+<a class="topic-reference" href="https://www.w3schools.com/tags/ref_urlencode.asp">W3Schools · URL ها و درصد رمزگذاری</a></section>
+<section class="topic-card" id="frame">
+  <h2>یک صفحه در یک صفحه</h2>
+  <p>حاشیه بیرونی متعلق به قاب است. عنوان داخل متعلق به یک سند جداگانه است.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>منبع HTML</h3><pre dir="ltr"><code>&lt;iframe title=&quot;Moon card&quot; srcdoc=&quot;&lt;h2&gt;Moon&lt;/h2&gt;&quot;&gt;&lt;/iframe&gt;</code></pre></div>
+    <div class="topic-result"><h3>نمودار</h3><iframe title="یک صفحه در یک صفحه · نمودار" src="/w3school/assets/demos/html/paths/frame.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="head">
+  <h2>عنوان، فاویکون و ابرداده</h2>
+  <p>نماد و عنوان در تب مرورگر ظاهر می شود. توضیحات صفحه را برای سایر ابزارها خلاصه می کند.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>منبع HTML</h3><pre dir="ltr"><code>&lt;title&gt;Night Atlas&lt;/title&gt;
+&lt;link rel=&quot;icon&quot; href=&quot;/moon.png&quot;&gt;
+&lt;meta name=&quot;description&quot; content=&quot;Moon maps&quot;&gt;</code></pre></div>
+    <div class="topic-result"><h3>نمودار</h3><iframe title="عنوان، فاویکون و ابرداده · نمودار" src="/w3school/assets/demos/html/paths/head.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="embed-video">
+  <h2>جاسازی یک پخش کننده YouTube</h2>
+  <p>URL جاسازی یک پخش کننده را در یک قاب بارگیری می کند. تصویر مرز بین صفحه و ارائه دهنده را نشان می دهد.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>منبع HTML</h3><pre dir="ltr"><code>&lt;iframe title=&quot;Sky film&quot;
+ src=&quot;https://www.youtube.com/embed/VIDEO_ID&quot;
+ allowfullscreen&gt;&lt;/iframe&gt;</code></pre></div>
+    <div class="topic-result"><h3>نمودار</h3><iframe title="جاسازی یک پخش کننده YouTube · نمودار" src="/w3school/assets/demos/html/paths/embed-video.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<nav class="paging"><a href="/w3school/fa/html/paint/"><small>درس قبلی</small>رنگ و CSS</a><a href="/w3school/fa/html/image-tools/"><small>درس بعدی</small>تصاویر و منابع پاسخگو</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

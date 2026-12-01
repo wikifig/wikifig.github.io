@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="ms" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>Grafik, video dan bunyi · HTML dalam gambar · WikiFig</title>
+<meta name="description" content="Satu baris, bulatan dan teks masing-masing mengekalkan nod dan skala mereka sendiri dengan ViewBox.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/ms/html/vector-media/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/atlas.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/ms/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/ms/html/">HTML</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/ms/html/vector-media/">Grafik, video dan bunyi</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="Rangka kursus"><i class="sidebar-icon" aria-hidden="true"></i><span>Rangka kursus</span></summary><nav aria-label="Rangka kursus"><a class="lesson-link" href="/w3school/ms/html/"><span>Gambaran keseluruhan kursus</span></a><section><h3>Struktur dan teks</h3><a class="lesson-link" href="/w3school/ms/html/first-page/"><span class="ordinal">01</span><span>Di manakah halaman bermula?</span></a><a class="lesson-link" href="/w3school/ms/html/dom-tree/"><span class="ordinal">02</span><span>Bagaimanakah tag menjadi pokok?</span></a><a class="lesson-link" href="/w3school/ms/html/text/"><span class="ordinal">03</span><span>Berikan perkataan satu hierarki</span></a><a class="lesson-link" href="/w3school/ms/html/lists/"><span class="ordinal">04</span><span>Bilakah pesanan penting?</span></a></section><section><h3>Pautan dan data</h3><a class="lesson-link" href="/w3school/ms/html/links/"><span class="ordinal">05</span><span>Bagaimanakah pautan menemui sasarannya?</span></a><a class="lesson-link" href="/w3school/ms/html/images/"><span class="ordinal">06</span><span>Apa yang berlaku jika imej tiada?</span></a><a class="lesson-link" href="/w3school/ms/html/tables/"><span class="ordinal">07</span><span>Baca jadual mengikut baris dan lajur</span></a><a class="lesson-link" href="/w3school/ms/html/styles/"><span class="ordinal">08</span><span>Unsur yang manakah berkongsi gaya?</span></a></section><section><h3>Susun atur dan interaksi</h3><a class="lesson-link" href="/w3school/ms/html/landmarks/"><span class="ordinal">09</span><span>Berikan halaman itu peta</span></a><a class="lesson-link" href="/w3school/ms/html/forms/"><span class="ordinal">10</span><span>Sambungkan label ke medan</span></a><a class="lesson-link" href="/w3school/ms/html/details/"><span class="ordinal">11</span><span>Mendedahkan pemerhatian tersembunyi</span></a><a class="lesson-link" href="/w3school/ms/html/field-guide/"><span class="ordinal">12</span><span>Bina panduan lapangan anda sendiri</span></a></section><section><h3>Bab bergambar</h3><a class="lesson-link" href="/w3school/ms/html/markup/"><span class="ordinal">13</span><span>Fail, elemen dan atribut</span></a><a class="lesson-link" href="/w3school/ms/html/reading/"><span class="ordinal">14</span><span>Teks, petikan dan aksara</span></a><a class="lesson-link" href="/w3school/ms/html/type-and-color/"><span class="ordinal">15</span><span>Jenis bacaan dan mencampur warna</span></a><a class="lesson-link" href="/w3school/ms/html/paint/"><span class="ordinal">16</span><span>Warna dan CSS</span></a><a class="lesson-link" href="/w3school/ms/html/paths/"><span class="ordinal">17</span><span>Pautan, laluan dan halaman terbenam</span></a><a class="lesson-link" href="/w3school/ms/html/image-tools/"><span class="ordinal">18</span><span>Imej dan sumber responsif</span></a><a class="lesson-link" href="/w3school/ms/html/table-lab/"><span class="ordinal">19</span><span>Anatomi jadual</span></a><a class="lesson-link" href="/w3school/ms/html/page-layout/"><span class="ordinal">20</span><span>Reka bentuk dan reka bentuk responsif</span></a><a class="lesson-link" href="/w3school/ms/html/form-controls/"><span class="ordinal">21</span><span>Memilih kawalan borang</span></a><a class="lesson-link" href="/w3school/ms/html/input-reference/"><span class="ordinal">22</span><span>Jenis input dan butiran penyerahan</span></a><a class="lesson-link" href="/w3school/ms/html/dialogs/"><span class="ordinal">23</span><span>Butang, dialog dan fokus</span></a><a class="lesson-link" href="/w3school/ms/html/vector-media/" aria-current="page"><span class="ordinal">24</span><span>Grafik, video dan bunyi</span></a><div class="topic-links" role="group" aria-label="Topik dalam bab ini"><a class="" href="#svg">SVG ialah pokok bentuk</a><a class="" href="#canvas">Kanvas melukis piksel</a><a class="" href="#video">Video, poster dan kawalan</a><a class="" href="#audio">Format bunyi dan media</a><a class="" href="#tracks">Kapsyen dan sumber alternatif</a></div><a class="lesson-link" href="/w3school/ms/html/inclusive/"><span class="ordinal">25</span><span>Kebolehcapaian melalui interaksi</span></a><a class="lesson-link" href="/w3school/ms/html/browser-apis/"><span class="ordinal">26</span><span>API pelayar dalam gambar</span></a><a class="lesson-link" href="/w3school/ms/html/publishing/"><span class="ordinal">27</span><span>Prestasi dan penemuan</span></a></section><section><h3>Projek dan rujukan</h3><a class="lesson-link" href="/w3school/ms/html/mini-projects/"><span class="ordinal">28</span><span>Lapan projek visual</span></a><a class="lesson-link" href="/w3school/ms/html/field-reference/"><span class="ordinal">29</span><span>Rujukan HTML visual</span></a><a class="lesson-link" href="/w3school/ms/html/reference-map/"><span class="ordinal">30</span><span>Daripada soalan kepada rujukan</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>Grafik, video dan bunyi</h1></header><section class="topic-card" id="svg">
+  <h2>SVG ialah pokok bentuk</h2>
+  <p>Satu baris, bulatan dan teks masing-masing mengekalkan nod dan skala mereka sendiri dengan ViewBox.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>sumber HTML</h3><pre dir="ltr"><code>&lt;svg viewBox=&quot;0 0 160 50&quot; width=&quot;160&quot; role=&quot;img&quot; aria-label=&quot;Orbit&quot;&gt;&lt;path d=&quot;M0 25H160&quot; stroke=&quot;teal&quot;/&gt;&lt;circle cx=&quot;70&quot; cy=&quot;25&quot; r=&quot;16&quot; fill=&quot;#e9a657&quot;/&gt;&lt;text x=&quot;95&quot; y=&quot;30&quot;&gt;Io&lt;/text&gt;&lt;/svg&gt;</code></pre><div class="topic-editor" hidden data-edit="Edit HTML" data-run="Tunjukkan hasil" data-retry="Cuba lagi"><textarea aria-label="Edit HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Edit HTML</button><button type="button" data-reset-topic>Tetapkan semula</button></div></div>
+    <div class="topic-result"><h3>Pratonton penyemak imbas</h3><iframe title="SVG ialah pokok bentuk · Pratonton penyemak imbas" src="/w3school/assets/demos/html/vector-media/svg.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="canvas">
+  <h2>Kanvas melukis piksel</h2>
+  <p>Skrip melukis satu segi empat tepat dalam peta bit. Segi empat tepat bukan elemen HTML yang berasingan.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>sumber HTML</h3><pre dir="ltr"><code>&lt;canvas id=&quot;sky&quot; width=&quot;140&quot; height=&quot;65&quot;&gt;&lt;/canvas&gt;
+&lt;script&gt;const ctx = sky.getContext(&quot;2d&quot;);
+ctx.fillStyle = &quot;teal&quot;;
+ctx.fillRect(15, 10, 90, 40);&lt;/script&gt;</code></pre><div class="topic-editor" hidden data-edit="Edit HTML" data-run="Tunjukkan hasil" data-retry="Cuba lagi"><textarea aria-label="Edit HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Edit HTML</button><button type="button" data-reset-topic>Tetapkan semula</button></div></div>
+    <div class="topic-result"><h3>Pratonton penyemak imbas</h3><iframe title="Kanvas melukis piksel · Pratonton penyemak imbas" src="/w3school/assets/demos/html/vector-media/canvas.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="video">
+  <h2>Video, poster dan kawalan</h2>
+  <p>Tekan main untuk melihat planet bergerak. Poster muncul sebelum main balik bermula.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>sumber HTML</h3><pre dir="ltr"><code>&lt;video controls playsinline width=&quot;180&quot; poster=&quot;/pages/home/blue-marble.webp&quot; src=&quot;/w3school/assets/media/orbit.webm&quot;&gt;&lt;/video&gt;</code></pre><div class="topic-editor" hidden data-edit="Edit HTML" data-run="Tunjukkan hasil" data-retry="Cuba lagi"><textarea aria-label="Edit HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Edit HTML</button><button type="button" data-reset-topic>Tetapkan semula</button></div></div>
+    <div class="topic-result"><h3>Pratonton penyemak imbas</h3><iframe title="Video, poster dan kawalan · Pratonton penyemak imbas" src="/w3school/assets/demos/html/vector-media/video.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="audio">
+  <h2>Format bunyi dan media</h2>
+  <p>Tekan main untuk mendengar dua nota berbeza. Sumber memberitahu penyemak imbas jenis fail sebelum ia memuatkan audio.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>sumber HTML</h3><pre dir="ltr"><code>&lt;audio controls&gt;&lt;source src=&quot;/w3school/assets/media/orbit.wav&quot; type=&quot;audio/wav&quot;&gt;&lt;/audio&gt;</code></pre><div class="topic-editor" hidden data-edit="Edit HTML" data-run="Tunjukkan hasil" data-retry="Cuba lagi"><textarea aria-label="Edit HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Edit HTML</button><button type="button" data-reset-topic>Tetapkan semula</button></div></div>
+    <div class="topic-result"><h3>Pratonton penyemak imbas</h3><iframe title="Format bunyi dan media · Pratonton penyemak imbas" src="/w3school/assets/demos/html/vector-media/audio.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="tracks">
+  <h2>Kapsyen dan sumber alternatif</h2>
+  <p>Masa main balik semasa memilih isyarat kapsyen. Elemen sumber berbilang membenarkan pemain memilih format yang disokong.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>sumber HTML</h3><pre dir="ltr"><code>&lt;video controls&gt;&lt;source src=&quot;orbit.webm&quot; type=&quot;video/webm&quot;&gt;
+&lt;source src=&quot;orbit.mp4&quot; type=&quot;video/mp4&quot;&gt;
+&lt;track kind=&quot;captions&quot; src=&quot;sky.vtt&quot; srclang=&quot;en&quot; label=&quot;English&quot;&gt;&lt;/video&gt;</code></pre></div>
+    <div class="topic-result"><h3>Gambar rajah</h3><iframe title="Kapsyen dan sumber alternatif · Gambar rajah" src="/w3school/assets/demos/html/vector-media/tracks.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<nav class="paging"><a href="/w3school/ms/html/dialogs/"><small>Pelajaran sebelumnya</small>Butang, dialog dan fokus</a><a href="/w3school/ms/html/inclusive/"><small>Pelajaran seterusnya</small>Kebolehcapaian melalui interaksi</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

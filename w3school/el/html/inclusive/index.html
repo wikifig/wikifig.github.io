@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="el" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>Προσβασιμότητα μέσω αλληλεπίδρασης · HTML σε εικόνες · WikiFig</title>
+<meta name="description" content="Μόνο ένα εικονίδιο λέει λίγα σε ένα πρόγραμμα ανάγνωσης οθόνης. Το προσβάσιμο όνομα επισημαίνει τη δράση του. Προτιμήστε εγγενή στοιχεία ελέγχου.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/el/html/inclusive/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/atlas.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/el/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/el/html/">HTML</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/el/html/inclusive/">Προσβασιμότητα μέσω αλληλεπίδρασης</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="Περίγραμμα μαθήματος"><i class="sidebar-icon" aria-hidden="true"></i><span>Περίγραμμα μαθήματος</span></summary><nav aria-label="Περίγραμμα μαθήματος"><a class="lesson-link" href="/w3school/el/html/"><span>Επισκόπηση μαθήματος</span></a><section><h3>Δομή και κείμενο</h3><a class="lesson-link" href="/w3school/el/html/first-page/"><span class="ordinal">01</span><span>Από πού ξεκινά μια σελίδα;</span></a><a class="lesson-link" href="/w3school/el/html/dom-tree/"><span class="ordinal">02</span><span>Πώς οι ετικέτες γίνονται δέντρο;</span></a><a class="lesson-link" href="/w3school/el/html/text/"><span class="ordinal">03</span><span>Δώστε στις λέξεις μια ιεραρχία</span></a><a class="lesson-link" href="/w3school/el/html/lists/"><span class="ordinal">04</span><span>Πότε έχει σημασία η παραγγελία;</span></a></section><section><h3>Σύνδεσμοι και δεδομένα</h3><a class="lesson-link" href="/w3school/el/html/links/"><span class="ordinal">05</span><span>Πώς βρίσκει ένας σύνδεσμος τον στόχο του;</span></a><a class="lesson-link" href="/w3school/el/html/images/"><span class="ordinal">06</span><span>Τι συμβαίνει εάν λείπει μια εικόνα;</span></a><a class="lesson-link" href="/w3school/el/html/tables/"><span class="ordinal">07</span><span>Διαβάστε έναν πίνακα ανά γραμμή και στήλη</span></a><a class="lesson-link" href="/w3school/el/html/styles/"><span class="ordinal">08</span><span>Ποια στοιχεία μοιράζονται ένα στυλ;</span></a></section><section><h3>Διάταξη και αλληλεπίδραση</h3><a class="lesson-link" href="/w3school/el/html/landmarks/"><span class="ordinal">09</span><span>Δώστε στη σελίδα έναν χάρτη</span></a><a class="lesson-link" href="/w3school/el/html/forms/"><span class="ordinal">10</span><span>Συνδέστε μια ετικέτα σε ένα πεδίο</span></a><a class="lesson-link" href="/w3school/el/html/details/"><span class="ordinal">11</span><span>Αποκαλύψτε μια κρυφή παρατήρηση</span></a><a class="lesson-link" href="/w3school/el/html/field-guide/"><span class="ordinal">12</span><span>Φτιάξτε τον δικό σας οδηγό πεδίου</span></a></section><section><h3>Εικονογραφημένα κεφάλαια</h3><a class="lesson-link" href="/w3school/el/html/markup/"><span class="ordinal">13</span><span>Αρχεία, στοιχεία και χαρακτηριστικά</span></a><a class="lesson-link" href="/w3school/el/html/reading/"><span class="ordinal">14</span><span>Κείμενο, αποσπάσματα και χαρακτήρες</span></a><a class="lesson-link" href="/w3school/el/html/type-and-color/"><span class="ordinal">15</span><span>Τύπος ανάγνωσης και ανάμειξη χρωμάτων</span></a><a class="lesson-link" href="/w3school/el/html/paint/"><span class="ordinal">16</span><span>Χρώμα και CSS</span></a><a class="lesson-link" href="/w3school/el/html/paths/"><span class="ordinal">17</span><span>Σύνδεσμοι, διαδρομές και ενσωματωμένες σελίδες</span></a><a class="lesson-link" href="/w3school/el/html/image-tools/"><span class="ordinal">18</span><span>Εικόνες και αποκριτικές πηγές</span></a><a class="lesson-link" href="/w3school/el/html/table-lab/"><span class="ordinal">19</span><span>Ανατομία τραπεζιού</span></a><a class="lesson-link" href="/w3school/el/html/page-layout/"><span class="ordinal">20</span><span>Διάταξη και σχεδιασμός με απόκριση</span></a><a class="lesson-link" href="/w3school/el/html/form-controls/"><span class="ordinal">21</span><span>Επιλογή ελέγχου φόρμας</span></a><a class="lesson-link" href="/w3school/el/html/input-reference/"><span class="ordinal">22</span><span>Τύποι εισαγωγής και λεπτομέρειες υποβολής</span></a><a class="lesson-link" href="/w3school/el/html/dialogs/"><span class="ordinal">23</span><span>Κουμπιά, διάλογοι και εστίαση</span></a><a class="lesson-link" href="/w3school/el/html/vector-media/"><span class="ordinal">24</span><span>Γραφικά, βίντεο και ήχος</span></a><a class="lesson-link" href="/w3school/el/html/inclusive/" aria-current="page"><span class="ordinal">25</span><span>Προσβασιμότητα μέσω αλληλεπίδρασης</span></a><div class="topic-links" role="group" aria-label="Θέματα σε αυτό το κεφάλαιο"><a class="" href="#names">Προσβάσιμα ονόματα και ARIA</a><a class="" href="#state">Κρατικό και διευρυμένο περιεχόμενο</a><a class="" href="#focus">Εστίαση πληκτρολογίου και ευρετήριο καρτελών</a><a class="" href="#skip">Παράλειψη πλοήγησης</a><a class="" href="#contrast">Αντίθεση μπορείτε να δείτε</a><a class="" href="#landmarks">Ορόσημα για πλοήγηση</a></div><a class="lesson-link" href="/w3school/el/html/browser-apis/"><span class="ordinal">26</span><span>API προγράμματος περιήγησης σε εικόνες</span></a><a class="lesson-link" href="/w3school/el/html/publishing/"><span class="ordinal">27</span><span>Απόδοση και ανακάλυψη</span></a></section><section><h3>Έργα και αναφορά</h3><a class="lesson-link" href="/w3school/el/html/mini-projects/"><span class="ordinal">28</span><span>Οκτώ εικαστικά έργα</span></a><a class="lesson-link" href="/w3school/el/html/field-reference/"><span class="ordinal">29</span><span>Οπτική αναφορά HTML</span></a><a class="lesson-link" href="/w3school/el/html/reference-map/"><span class="ordinal">30</span><span>Από ερώτηση σε αναφορά</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>Προσβασιμότητα μέσω αλληλεπίδρασης</h1></header><section class="topic-card" id="names">
+  <h2>Προσβάσιμα ονόματα και ARIA</h2>
+  <p>Μόνο ένα εικονίδιο λέει λίγα σε ένα πρόγραμμα ανάγνωσης οθόνης. Το προσβάσιμο όνομα επισημαίνει τη δράση του. Προτιμήστε εγγενή στοιχεία ελέγχου.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Πηγή HTML</h3><pre dir="ltr"><code>&lt;button aria-label=&quot;Play audio&quot;&gt;▶&lt;/button&gt;</code></pre></div>
+    <div class="topic-result"><h3>Διάγραμμα</h3><iframe title="Προσβάσιμα ονόματα και ARIA · Διάγραμμα" src="/w3school/assets/demos/html/inclusive/names.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="state">
+  <h2>Κρατικό και διευρυμένο περιεχόμενο</h2>
+  <p>Πατήστε την αποκάλυψη. Η εγγενής σύνοψη υποστηρίζει την ενεργοποίηση πληκτρολογίου και αναφέρει εάν έχει επεκταθεί.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Πηγή HTML</h3><pre dir="ltr"><code>&lt;details&gt;&lt;summary&gt;☾ Moon&lt;/summary&gt;&lt;p&gt;21:00 UTC&lt;/p&gt;&lt;/details&gt;</code></pre><div class="topic-editor" hidden data-edit="Επεξεργασία HTML" data-run="Εμφάνιση αποτελέσματος" data-retry="Προσπαθήστε ξανά"><textarea aria-label="Επεξεργασία HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Επεξεργασία HTML</button><button type="button" data-reset-topic>Επαναφορά</button></div></div>
+    <div class="topic-result"><h3>Προεπισκόπηση προγράμματος περιήγησης</h3><iframe title="Κρατικό και διευρυμένο περιεχόμενο · Προεπισκόπηση προγράμματος περιήγησης" src="/w3school/assets/demos/html/inclusive/state.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="focus">
+  <h2>Εστίαση πληκτρολογίου και ευρετήριο καρτελών</h2>
+  <p>Η καρτέλα μετακινείται μέσω αυτών των στοιχείων ελέγχου με σειρά εγγράφων. Ένας μηδενικός δείκτης καρτελών προσθέτει ένα προσαρμοσμένο στοιχείο στην ακολουθία.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Πηγή HTML</h3><pre dir="ltr"><code>&lt;button&gt;A&lt;/button&gt; &lt;span tabindex=&quot;0&quot;&gt;B&lt;/span&gt; &lt;button&gt;C&lt;/button&gt;</code></pre><div class="topic-editor" hidden data-edit="Επεξεργασία HTML" data-run="Εμφάνιση αποτελέσματος" data-retry="Προσπαθήστε ξανά"><textarea aria-label="Επεξεργασία HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Επεξεργασία HTML</button><button type="button" data-reset-topic>Επαναφορά</button></div></div>
+    <div class="topic-result"><h3>Προεπισκόπηση προγράμματος περιήγησης</h3><iframe title="Εστίαση πληκτρολογίου και ευρετήριο καρτελών · Προεπισκόπηση προγράμματος περιήγησης" src="/w3school/assets/demos/html/inclusive/focus.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="skip">
+  <h2>Παράλειψη πλοήγησης</h2>
+  <p>Ο σύνδεσμος παράλειψης δείχνει στο κύριο. Ενεργοποιήστε το για να μετακινήσετε την εστίαση πέρα ​​από την πλοήγηση.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Πηγή HTML</h3><pre dir="ltr"><code>&lt;a href=&quot;#story&quot;&gt;↓ Main&lt;/a&gt;&lt;nav&gt;A · B · C&lt;/nav&gt;
+&lt;main id=&quot;story&quot; tabindex=&quot;-1&quot;&gt;☾ Moon&lt;/main&gt;</code></pre><div class="topic-editor" hidden data-edit="Επεξεργασία HTML" data-run="Εμφάνιση αποτελέσματος" data-retry="Προσπαθήστε ξανά"><textarea aria-label="Επεξεργασία HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Επεξεργασία HTML</button><button type="button" data-reset-topic>Επαναφορά</button></div></div>
+    <div class="topic-result"><h3>Προεπισκόπηση προγράμματος περιήγησης</h3><iframe title="Παράλειψη πλοήγησης · Προεπισκόπηση προγράμματος περιήγησης" src="/w3school/assets/demos/html/inclusive/skip.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="contrast">
+  <h2>Αντίθεση μπορείτε να δείτε</h2>
+  <p>Συγκρίνετε το ίδιο κείμενο σε λευκό. Το πιο σκούρο μελάνι διακρίνεται ευκολότερα.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Πηγή HTML</h3><pre dir="ltr"><code>&lt;p style=&quot;color:#aaa;background:white&quot;&gt;Aa · 21:00&lt;/p&gt;
+&lt;p style=&quot;color:#243934;background:white&quot;&gt;Aa · 21:00&lt;/p&gt;</code></pre><div class="topic-editor" hidden data-edit="Επεξεργασία HTML" data-run="Εμφάνιση αποτελέσματος" data-retry="Προσπαθήστε ξανά"><textarea aria-label="Επεξεργασία HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Επεξεργασία HTML</button><button type="button" data-reset-topic>Επαναφορά</button></div></div>
+    <div class="topic-result"><h3>Προεπισκόπηση προγράμματος περιήγησης</h3><iframe title="Αντίθεση μπορείτε να δείτε · Προεπισκόπηση προγράμματος περιήγησης" src="/w3school/assets/demos/html/inclusive/contrast.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="landmarks">
+  <h2>Ορόσημα για πλοήγηση</h2>
+  <p>Δύο ορόσημα πλοήγησης χρειάζονται ξεχωριστά ονόματα. Το κύριο ορόσημο παρέχει έναν στόχο άλματος για υποστηρικτική τεχνολογία.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Πηγή HTML</h3><pre dir="ltr"><code>&lt;nav aria-label=&quot;Courses&quot;&gt;HTML · CSS&lt;/nav&gt;
+&lt;main&gt;☾ Moon&lt;/main&gt;
+&lt;nav aria-label=&quot;Chapters&quot;&gt;01 · 02&lt;/nav&gt;</code></pre><div class="topic-editor" hidden data-edit="Επεξεργασία HTML" data-run="Εμφάνιση αποτελέσματος" data-retry="Προσπαθήστε ξανά"><textarea aria-label="Επεξεργασία HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Επεξεργασία HTML</button><button type="button" data-reset-topic>Επαναφορά</button></div></div>
+    <div class="topic-result"><h3>Προεπισκόπηση προγράμματος περιήγησης</h3><iframe title="Ορόσημα για πλοήγηση · Προεπισκόπηση προγράμματος περιήγησης" src="/w3school/assets/demos/html/inclusive/landmarks.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<nav class="paging"><a href="/w3school/el/html/vector-media/"><small>Προηγούμενο μάθημα</small>Γραφικά, βίντεο και ήχος</a><a href="/w3school/el/html/browser-apis/"><small>Επόμενο μάθημα</small>API προγράμματος περιήγησης σε εικόνες</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

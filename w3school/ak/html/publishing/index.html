@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="ak" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>Adwumayɛ ne nea wohu · HTML wɔ mfonini ahorow mu · WikiFig</title>
+<meta name="description" content="Lazy loading ma browser no de offscreen mfonini bi si hɔ. Fa ne nsusuwii sie sɛnea ɛbɛyɛ a nkyerɛwee no bɛkɔ so atra hɔ.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/ak/html/publishing/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/atlas.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/ak/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/ak/html/">HTML</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/ak/html/publishing/">Adwumayɛ ne nea wohu</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="Adesua no ho nhyehyɛe"><i class="sidebar-icon" aria-hidden="true"></i><span>Adesua no ho nhyehyɛe</span></summary><nav aria-label="Adesua no ho nhyehyɛe"><a class="lesson-link" href="/w3school/ak/html/"><span>Adesua no mu nsɛm a wɔaka abom</span></a><section><h3>Nhyehyɛe ne nkyerɛwee</h3><a class="lesson-link" href="/w3school/ak/html/first-page/"><span class="ordinal">01</span><span>Ɛhe na kratafa bi fi ase?</span></a><a class="lesson-link" href="/w3school/ak/html/dom-tree/"><span class="ordinal">02</span><span>Ɔkwan bɛn so na tag ahorow bɛyɛ dua?</span></a><a class="lesson-link" href="/w3school/ak/html/text/"><span class="ordinal">03</span><span>Ma nsɛmfua nnidiso nnidiso</span></a><a class="lesson-link" href="/w3school/ak/html/lists/"><span class="ordinal">04</span><span>Bere bɛn na nhyehyɛe ho hia?</span></a></section><section><h3>Nkitahodi ne data</h3><a class="lesson-link" href="/w3school/ak/html/links/"><span class="ordinal">05</span><span>Ɔkwan bɛn so na link bi nya ne botae?</span></a><a class="lesson-link" href="/w3school/ak/html/images/"><span class="ordinal">06</span><span>Sɛ ohoni bi nni hɔ a, dɛn na ɛba?</span></a><a class="lesson-link" href="/w3school/ak/html/tables/"><span class="ordinal">07</span><span>Kenkan pon bi a ɛtoatoa so ne nkyerɛwde biara</span></a><a class="lesson-link" href="/w3school/ak/html/styles/"><span class="ordinal">08</span><span>Nneɛma bɛn na ɛkyɛ ɔkwan bi so?</span></a></section><section><h3>Nhyehyɛe ne nkitahodi</h3><a class="lesson-link" href="/w3school/ak/html/landmarks/"><span class="ordinal">09</span><span>Ma kratafa no asase mfonini</span></a><a class="lesson-link" href="/w3school/ak/html/forms/"><span class="ordinal">10</span><span>Fa label bi bata afuw bi ho</span></a><a class="lesson-link" href="/w3school/ak/html/details/"><span class="ordinal">11</span><span>Da biribi a ahintaw a woahu adi</span></a><a class="lesson-link" href="/w3school/ak/html/field-guide/"><span class="ordinal">12</span><span>Si w’ankasa afuw mu akwankyerɛfo</span></a></section><section><h3>Ti ahorow a wɔayɛ ho mfonini</h3><a class="lesson-link" href="/w3school/ak/html/markup/"><span class="ordinal">13</span><span>Fael ahorow, nneɛma ne su ahorow</span></a><a class="lesson-link" href="/w3school/ak/html/reading/"><span class="ordinal">14</span><span>Nsɛm, nsɛm a wɔafa aka ne nkyerɛwde</span></a><a class="lesson-link" href="/w3school/ak/html/type-and-color/"><span class="ordinal">15</span><span>Akenkan type ne kɔla ahorow a wɔde frafra</span></a><a class="lesson-link" href="/w3school/ak/html/paint/"><span class="ordinal">16</span><span>Kɔla ne CSS</span></a><a class="lesson-link" href="/w3school/ak/html/paths/"><span class="ordinal">17</span><span>Links, akwan ne nkratafa a wɔde ahyɛ mu</span></a><a class="lesson-link" href="/w3school/ak/html/image-tools/"><span class="ordinal">18</span><span>Mfonini ne nneɛma a wonya fi mu a ɛma mmuae</span></a><a class="lesson-link" href="/w3school/ak/html/table-lab/"><span class="ordinal">19</span><span>Anatomy a ɛwɔ pon bi mu</span></a><a class="lesson-link" href="/w3school/ak/html/page-layout/"><span class="ordinal">20</span><span>Layout ne mmuae nhyehyɛe</span></a><a class="lesson-link" href="/w3school/ak/html/form-controls/"><span class="ordinal">21</span><span>Fom control a wobɛpaw</span></a><a class="lesson-link" href="/w3school/ak/html/input-reference/"><span class="ordinal">22</span><span>Input ahorow ne submission ho nsɛm</span></a><a class="lesson-link" href="/w3school/ak/html/dialogs/"><span class="ordinal">23</span><span>Buttons, nkɔmmɔbɔ ne adwene a wɔde si biribi so</span></a><a class="lesson-link" href="/w3school/ak/html/vector-media/"><span class="ordinal">24</span><span>Mfonini, video ne nnyigyei</span></a><a class="lesson-link" href="/w3school/ak/html/inclusive/"><span class="ordinal">25</span><span>Nneɛma a wobetumi anya denam nkitahodi so</span></a><a class="lesson-link" href="/w3school/ak/html/browser-apis/"><span class="ordinal">26</span><span>Browser API ahorow a ɛwɔ mfonini ahorow mu</span></a><a class="lesson-link" href="/w3school/ak/html/publishing/" aria-current="page"><span class="ordinal">27</span><span>Adwumayɛ ne nea wohu</span></a><div class="topic-links" role="group" aria-label="Nsɛmti a ɛwɔ ti yi mu"><a class="" href="#loading">Load mprempren anaa akyiri yi</a><a class="" href="#search">Kratafa bi a ɛwɔ nea wɔhwehwɛ mu</a><a class="" href="#language">Kasa, nkyerɛwee ne ɔmantam</a><a class="" href="#http">Abisadeɛ, akwan ne tebea</a><a class="" href="#units">Pixels ne ems a wɔdannan no</a></div></section><section><h3>Nnwuma ne nsɛm a wɔde gyina so</h3><a class="lesson-link" href="/w3school/ak/html/mini-projects/"><span class="ordinal">28</span><span>Nnwuma awotwe a wɔde aniwa hu</span></a><a class="lesson-link" href="/w3school/ak/html/field-reference/"><span class="ordinal">29</span><span>HTML nkyerɛkyerɛmu a wɔde aniwa hu</span></a><a class="lesson-link" href="/w3school/ak/html/reference-map/"><span class="ordinal">30</span><span>Efi asɛmmisa so kosi nsɛm a wɔde gyina so</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>Adwumayɛ ne nea wohu</h1></header><section class="topic-card" id="loading">
+  <h2>Load mprempren anaa akyiri yi</h2>
+  <p>Lazy loading ma browser no de offscreen mfonini bi si hɔ. Fa ne nsusuwii sie sɛnea ɛbɛyɛ a nkyerɛwee no bɛkɔ so atra hɔ.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML fibea</h3><pre dir="ltr"><code>&lt;img src=&quot;moon.webp&quot; alt=&quot;Moon&quot;
+ width=&quot;320&quot; height=&quot;160&quot; loading=&quot;lazy&quot;&gt;</code></pre></div>
+    <div class="topic-result"><h3>Mfonini a Wɔde Yɛ Mfonini</h3><iframe title="Load mprempren anaa akyiri yi · Mfonini a Wɔde Yɛ Mfonini" src="/w3school/assets/demos/html/publishing/loading.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="search">
+  <h2>Kratafa bi a ɛwɔ nea wɔhwehwɛ mu</h2>
+  <p>Asɛmti a ɛkyerɛkyerɛ mu ne nsɛm a wɔaboaboa ano boa ɔkenkanfo ma ohu asɛm no. Nhwɛso no kyerɛ nhwehwɛmu afã biako a ebetumi aba.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML fibea</h3><pre dir="ltr"><code>&lt;title&gt;Moonrise map · Atlas&lt;/title&gt;
+&lt;meta name=&quot;description&quot; content=&quot;Find the Moon at 21:00 UTC.&quot;&gt;</code></pre></div>
+    <div class="topic-result"><h3>Mfonini a Wɔde Yɛ Mfonini</h3><iframe title="Kratafa bi a ɛwɔ nea wɔhwehwɛ mu · Mfonini a Wɔde Yɛ Mfonini" src="/w3school/assets/demos/html/publishing/search.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="language">
+  <h2>Kasa, nkyerɛwee ne ɔmantam</h2>
+  <p>Subtag a edi kan no kyerɛ kasa no. Script anaa ɔmantam a wopɛ ma tag no yɛ pɔtee kɛse. Hyɛ text akwankyerɛ agyirae wɔ ɔkwan soronko so.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML fibea</h3><pre dir="ltr"><code>&lt;p lang=&quot;zh-Hant&quot;&gt;月亮&lt;/p&gt;
+&lt;p lang=&quot;en-GB&quot;&gt;Moon&lt;/p&gt;
+&lt;p lang=&quot;ar&quot; dir=&quot;rtl&quot;&gt;القمر&lt;/p&gt;</code></pre><div class="topic-editor" hidden data-edit="Sesa HTML no" data-run="Kyerɛ nea efii mu bae" data-retry="Bɔ mmɔden bio"><textarea aria-label="Sesa HTML no" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Sesa HTML no</button><button type="button" data-reset-topic>Reset no bio</button></div></div>
+    <div class="topic-result"><h3>Browser no ho nhwɛso</h3><iframe title="Kasa, nkyerɛwee ne ɔmantam · Browser no ho nhwɛso" src="/w3school/assets/demos/html/publishing/language.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+<a class="topic-reference" href="https://www.w3schools.com/tags/ref_language_codes.asp">W3Schools · Kasa, nkyerɛwee ne ɔmantam</a></section>
+<section class="topic-card" id="http">
+  <h2>Abisadeɛ, akwan ne tebea</h2>
+  <p>GET gye ade bi a wɔde yɛ adwuma. POST de data mena ma wɔyɛ ho adwuma. Mmuae no wɔ gyinabea bi; fa toto nkonimdi, redirect ne resource a ɛyera ho.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTTP</h3><pre dir="ltr"><code>GET /moon.html HTTP/1.1
+Host: atlas.example</code></pre></div>
+    <div class="topic-result"><h3>Mfonini a Wɔde Yɛ Mfonini</h3><iframe title="Abisadeɛ, akwan ne tebea · Mfonini a Wɔde Yɛ Mfonini" src="/w3school/assets/demos/html/publishing/http.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+<a class="topic-reference" href="https://www.w3schools.com/tags/ref_httpmessages.asp">W3Schools · Abisadeɛ, akwan ne tebea</a></section>
+<section class="topic-card" id="units">
+  <h2>Pixels ne ems a wɔdannan no</h2>
+  <p>Sɛ wopɛ font kɛseɛ a, em de ɔwofoɔ font kɛseɛ di dwuma. Sesa ɔwofo kɛse na hwɛ ade koro no ara ma pixel aba soronko.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML fibea</h3><pre dir="ltr"><code>&lt;div style=&quot;font-size:16px&quot;&gt;&lt;b style=&quot;font-size:1.5em&quot;&gt;Aa&lt;/b&gt;&lt;/div&gt;</code></pre></div>
+    <div class="topic-result"><h3>Mfonini a Wɔde Yɛ Mfonini</h3><iframe title="Pixels ne ems a wɔdannan no · Mfonini a Wɔde Yɛ Mfonini" src="/w3school/assets/demos/html/publishing/units.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+<a class="topic-reference" href="https://www.w3schools.com/tags/ref_pxtoemconversion.asp">W3Schools · Pixels ne ems a wɔdannan no</a></section>
+<nav class="paging"><a href="/w3school/ak/html/browser-apis/"><small>Adesua a atwam</small>Browser API ahorow a ɛwɔ mfonini ahorow mu</a><a href="/w3school/ak/html/mini-projects/"><small>Adesua a edi hɔ</small>Nnwuma awotwe a wɔde aniwa hu</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

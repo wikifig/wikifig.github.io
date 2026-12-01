@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="km" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>ពណ៌ និង CSS · HTML នៅក្នុងរូបភាព · WikiFig</title>
+<meta name="description" content="មានតែធាតុដែលមានគុណលក្ខណៈរចនាប័ទ្មប៉ុណ្ណោះដែលផ្លាស់ប្តូរពណ៌។">
+<link rel="canonical" href="https://wikifig.github.io/w3school/km/html/paint/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/atlas.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/km/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/km/html/">HTML</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/km/html/paint/">ពណ៌ និង CSS</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="គ្រោងនៃវគ្គសិក្សា"><i class="sidebar-icon" aria-hidden="true"></i><span>គ្រោងនៃវគ្គសិក្សា</span></summary><nav aria-label="គ្រោងនៃវគ្គសិក្សា"><a class="lesson-link" href="/w3school/km/html/"><span>ទិដ្ឋភាពទូទៅនៃវគ្គសិក្សា</span></a><section><h3>រចនាសម្ព័ន្ធនិងអត្ថបទ</h3><a class="lesson-link" href="/w3school/km/html/first-page/"><span class="ordinal">01</span><span>តើទំព័រចាប់ផ្តើមនៅឯណា?</span></a><a class="lesson-link" href="/w3school/km/html/dom-tree/"><span class="ordinal">02</span><span>តើស្លាកក្លាយជាដើមឈើដោយរបៀបណា?</span></a><a class="lesson-link" href="/w3school/km/html/text/"><span class="ordinal">03</span><span>ផ្តល់ពាក្យតាមឋានានុក្រម</span></a><a class="lesson-link" href="/w3school/km/html/lists/"><span class="ordinal">04</span><span>តើការបញ្ជាទិញមានសារៈសំខាន់នៅពេលណា?</span></a></section><section><h3>តំណភ្ជាប់និងទិន្នន័យ</h3><a class="lesson-link" href="/w3school/km/html/links/"><span class="ordinal">05</span><span>តើតំណភ្ជាប់ស្វែងរកគោលដៅរបស់វាដោយរបៀបណា?</span></a><a class="lesson-link" href="/w3school/km/html/images/"><span class="ordinal">06</span><span>តើមានអ្វីកើតឡើងប្រសិនបើរូបភាពបាត់?</span></a><a class="lesson-link" href="/w3school/km/html/tables/"><span class="ordinal">07</span><span>អានតារាងតាមជួរ និងជួរឈរ</span></a><a class="lesson-link" href="/w3school/km/html/styles/"><span class="ordinal">08</span><span>តើធាតុអ្វីខ្លះដែលចែករំលែករចនាប័ទ្ម?</span></a></section><section><h3>ប្លង់និងអន្តរកម្ម</h3><a class="lesson-link" href="/w3school/km/html/landmarks/"><span class="ordinal">09</span><span>ផ្តល់ឱ្យទំព័រនូវផែនទី</span></a><a class="lesson-link" href="/w3school/km/html/forms/"><span class="ordinal">10</span><span>ភ្ជាប់ស្លាកមួយទៅវាលមួយ។</span></a><a class="lesson-link" href="/w3school/km/html/details/"><span class="ordinal">11</span><span>បង្ហាញការសង្កេតដែលលាក់</span></a><a class="lesson-link" href="/w3school/km/html/field-guide/"><span class="ordinal">12</span><span>បង្កើតមគ្គុទ្ទេសក៍វាលផ្ទាល់ខ្លួនរបស់អ្នក។</span></a></section><section><h3>ជំពូកដែលបានបង្ហាញ</h3><a class="lesson-link" href="/w3school/km/html/markup/"><span class="ordinal">13</span><span>ឯកសារ ធាតុ និងគុណលក្ខណៈ</span></a><a class="lesson-link" href="/w3school/km/html/reading/"><span class="ordinal">14</span><span>អត្ថបទ សម្រង់ និងតួអក្សរ</span></a><a class="lesson-link" href="/w3school/km/html/type-and-color/"><span class="ordinal">15</span><span>ប្រភេទអាននិងលាយពណ៌</span></a><a class="lesson-link" href="/w3school/km/html/paint/" aria-current="page"><span class="ordinal">16</span><span>ពណ៌ និង CSS</span></a><div class="topic-links" role="group" aria-label="ប្រធានបទនៅក្នុងជំពូកនេះ។"><a class="" href="#inline">រចនាប័ទ្មក្នុងជួរ</a><a class="" href="#color">RGB, HEX និង HSL</a><a class="" href="#alpha">ភាពស្រអាប់ និងឆានែលពណ៌</a><a class="" href="#sheets">CSS ខាងក្នុង និងខាងក្រៅ</a><a class="" href="#classes">ថ្នាក់ និងលេខសម្គាល់</a><a class="" href="#link-state">ភ្ជាប់ពណ៌ និងរដ្ឋ</a></div><a class="lesson-link" href="/w3school/km/html/paths/"><span class="ordinal">17</span><span>តំណភ្ជាប់ ផ្លូវ និងទំព័រដែលបានបង្កប់</span></a><a class="lesson-link" href="/w3school/km/html/image-tools/"><span class="ordinal">18</span><span>រូបភាព និងប្រភពឆ្លើយតប</span></a><a class="lesson-link" href="/w3school/km/html/table-lab/"><span class="ordinal">19</span><span>កាយវិភាគសាស្ត្រនៃតារាង</span></a><a class="lesson-link" href="/w3school/km/html/page-layout/"><span class="ordinal">20</span><span>ប្លង់និងការរចនាឆ្លើយតប</span></a><a class="lesson-link" href="/w3school/km/html/form-controls/"><span class="ordinal">21</span><span>ការជ្រើសរើសការគ្រប់គ្រងទម្រង់</span></a><a class="lesson-link" href="/w3school/km/html/input-reference/"><span class="ordinal">22</span><span>ប្រភេទបញ្ចូល និងព័ត៌មានលម្អិតនៃការដាក់ស្នើ</span></a><a class="lesson-link" href="/w3school/km/html/dialogs/"><span class="ordinal">23</span><span>ប៊ូតុង ប្រអប់ និងការផ្តោតអារម្មណ៍</span></a><a class="lesson-link" href="/w3school/km/html/vector-media/"><span class="ordinal">24</span><span>ក្រាហ្វិក វីដេអូ និងសំឡេង</span></a><a class="lesson-link" href="/w3school/km/html/inclusive/"><span class="ordinal">25</span><span>ភាពងាយស្រួលដោយអន្តរកម្ម</span></a><a class="lesson-link" href="/w3school/km/html/browser-apis/"><span class="ordinal">26</span><span>Browser APIs នៅក្នុងរូបភាព</span></a><a class="lesson-link" href="/w3school/km/html/publishing/"><span class="ordinal">27</span><span>ការសម្តែង និងការរកឃើញ</span></a></section><section><h3>គម្រោងនិងឯកសារយោង</h3><a class="lesson-link" href="/w3school/km/html/mini-projects/"><span class="ordinal">28</span><span>គម្រោងមើលឃើញចំនួនប្រាំបី</span></a><a class="lesson-link" href="/w3school/km/html/field-reference/"><span class="ordinal">29</span><span>ឯកសារយោង HTML ដែលមើលឃើញ</span></a><a class="lesson-link" href="/w3school/km/html/reference-map/"><span class="ordinal">30</span><span>ពីសំណួរទៅឯកសារយោង</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>ពណ៌ និង CSS</h1></header><section class="topic-card" id="inline">
+  <h2>រចនាប័ទ្មក្នុងជួរ</h2>
+  <p>មានតែធាតុដែលមានគុណលក្ខណៈរចនាប័ទ្មប៉ុណ្ណោះដែលផ្លាស់ប្តូរពណ៌។</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>ប្រភព HTML</h3><pre dir="ltr"><code>&lt;b&gt;Moon&lt;/b&gt; · &lt;b style=&quot;color:teal&quot;&gt;Moon&lt;/b&gt;</code></pre><div class="topic-editor" hidden data-edit="កែសម្រួល HTML" data-run="បង្ហាញលទ្ធផល" data-retry="ព្យាយាមម្តងទៀត"><textarea aria-label="កែសម្រួល HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>កែសម្រួល HTML</button><button type="button" data-reset-topic>កំណត់ឡើងវិញ</button></div></div>
+    <div class="topic-result"><h3>ការមើលកម្មវិធីរុករកជាមុន</h3><iframe title="រចនាប័ទ្មក្នុងជួរ · ការមើលកម្មវិធីរុករកជាមុន" src="/w3school/assets/demos/html/paint/inline.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="color">
+  <h2>RGB, HEX និង HSL</h2>
+  <p>សញ្ញាណចំនួនបីពណ៌នាយ៉ាងពិតប្រាកដអំពីពណ៌តែមួយ។ នៅក្នុង RGB ឆានែលពីរចុងក្រោយរួមចំណែកស្មើគ្នា។</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>ប្រភព HTML</h3><pre dir="ltr"><code>&lt;b style=&quot;background:rgb(0,128,128)&quot;&gt;RGB&lt;/b&gt;
+&lt;b style=&quot;background:#008080&quot;&gt;HEX&lt;/b&gt;
+&lt;b style=&quot;background:hsl(180 100% 25%)&quot;&gt;HSL&lt;/b&gt;</code></pre></div>
+    <div class="topic-result"><h3>ដ្យាក្រាម</h3><iframe title="RGB, HEX និង HSL · ដ្យាក្រាម" src="/w3school/assets/demos/html/paint/color.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="alpha">
+  <h2>ភាពស្រអាប់ និងឆានែលពណ៌</h2>
+  <p>សង្កត់ពណ៌ឱ្យជាប់។ ការបង្កើនអាល់ហ្វាអនុញ្ញាតឱ្យផ្ទៃខាងក្រោយបង្ហាញតិចជាងមុន។</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>ប្រភព HTML</h3><pre dir="ltr"><code>&lt;div style=&quot;background:rgb(0 128 128 / .2)&quot;&gt;20%&lt;/div&gt;
+&lt;div style=&quot;background:rgb(0 128 128 / .5)&quot;&gt;50%&lt;/div&gt;
+&lt;div style=&quot;background:rgb(0 128 128 / 1)&quot;&gt;100%&lt;/div&gt;</code></pre><div class="topic-editor" hidden data-edit="កែសម្រួល HTML" data-run="បង្ហាញលទ្ធផល" data-retry="ព្យាយាមម្តងទៀត"><textarea aria-label="កែសម្រួល HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>កែសម្រួល HTML</button><button type="button" data-reset-topic>កំណត់ឡើងវិញ</button></div></div>
+    <div class="topic-result"><h3>ការមើលកម្មវិធីរុករកជាមុន</h3><iframe title="ភាពស្រអាប់ និងឆានែលពណ៌ · ការមើលកម្មវិធីរុករកជាមុន" src="/w3school/assets/demos/html/paint/alpha.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="sheets">
+  <h2>CSS ខាងក្នុង និងខាងក្រៅ</h2>
+  <p>ធាតុរចនាប័ទ្មរស់នៅក្នុងឯកសារមួយ។ សន្លឹករចនាប័ទ្មដែលបានភ្ជាប់អាចផ្តល់ឱ្យទំព័រជាច្រើនមានរូបរាងដូចគ្នា។</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>ប្រភព HTML</h3><pre dir="ltr"><code>&lt;link rel=&quot;stylesheet&quot; href=&quot;atlas.css&quot;&gt;
+&lt;style&gt;p { color: teal }&lt;/style&gt;</code></pre></div>
+    <div class="topic-result"><h3>ដ្យាក្រាម</h3><iframe title="CSS ខាងក្នុង និងខាងក្រៅ · ដ្យាក្រាម" src="/w3school/assets/demos/html/paint/sheets.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="classes">
+  <h2>ថ្នាក់ និងលេខសម្គាល់</h2>
+  <p>ថ្នាក់មួយអាចដាក់ជាក្រុមធាតុជាច្រើន។ ID កំណត់ធាតុមួយនៅក្នុងទំព័រ។</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>ប្រភព HTML</h3><pre dir="ltr"><code>&lt;style&gt;.star{color:teal} #pole{border:2px solid}&lt;/style&gt;
+&lt;b class=&quot;star&quot;&gt;A&lt;/b&gt; &lt;b class=&quot;star&quot; id=&quot;pole&quot;&gt;B&lt;/b&gt;</code></pre><div class="topic-editor" hidden data-edit="កែសម្រួល HTML" data-run="បង្ហាញលទ្ធផល" data-retry="ព្យាយាមម្តងទៀត"><textarea aria-label="កែសម្រួល HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>កែសម្រួល HTML</button><button type="button" data-reset-topic>កំណត់ឡើងវិញ</button></div></div>
+    <div class="topic-result"><h3>ការមើលកម្មវិធីរុករកជាមុន</h3><iframe title="ថ្នាក់ និងលេខសម្គាល់ · ការមើលកម្មវិធីរុករកជាមុន" src="/w3school/assets/demos/html/paint/classes.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="link-state">
+  <h2>ភ្ជាប់ពណ៌ និងរដ្ឋ</h2>
+  <p>ដាក់លើតំណ ឬផ្តោតលើវាដោយប្រើថេប ដើម្បីមើលការផ្លាស់ប្តូរស្ថានភាព។</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>ប្រភព HTML</h3><pre dir="ltr"><code>&lt;style&gt;a{color:teal} a:hover,a:focus{color:tomato}&lt;/style&gt;
+&lt;a href=&quot;#moon&quot;&gt;Moon ↓&lt;/a&gt;&lt;p id=&quot;moon&quot;&gt;☾&lt;/p&gt;</code></pre><div class="topic-editor" hidden data-edit="កែសម្រួល HTML" data-run="បង្ហាញលទ្ធផល" data-retry="ព្យាយាមម្តងទៀត"><textarea aria-label="កែសម្រួល HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>កែសម្រួល HTML</button><button type="button" data-reset-topic>កំណត់ឡើងវិញ</button></div></div>
+    <div class="topic-result"><h3>ការមើលកម្មវិធីរុករកជាមុន</h3><iframe title="ភ្ជាប់ពណ៌ និងរដ្ឋ · ការមើលកម្មវិធីរុករកជាមុន" src="/w3school/assets/demos/html/paint/link-state.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<nav class="paging"><a href="/w3school/km/html/type-and-color/"><small>មេរៀនមុន។</small>ប្រភេទអាននិងលាយពណ៌</a><a href="/w3school/km/html/paths/"><small>មេរៀនបន្ទាប់</small>តំណភ្ជាប់ ផ្លូវ និងទំព័រដែលបានបង្កប់</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

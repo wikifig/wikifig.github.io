@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="as" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>পৰিৱেশন আৰু আৱিষ্কাৰ · ছবিত HTML · WikiFig</title>
+<meta name="description" content="এলেহুৱা লোডিঙে ব্ৰাউজাৰক এটা অফস্ক্ৰীণ ছবি পিছুৱাই দিব দিয়ে। ইয়াৰ মাত্ৰা সংৰক্ষণ কৰক যাতে লিখনীটো ঠাইতে থাকে।">
+<link rel="canonical" href="https://wikifig.github.io/w3school/as/html/publishing/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/atlas.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/as/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/as/html/">HTML</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/as/html/publishing/">পৰিৱেশন আৰু আৱিষ্কাৰ</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="পাঠ্যক্ৰমৰ ৰূপৰেখা"><i class="sidebar-icon" aria-hidden="true"></i><span>পাঠ্যক্ৰমৰ ৰূপৰেখা</span></summary><nav aria-label="পাঠ্যক্ৰমৰ ৰূপৰেখা"><a class="lesson-link" href="/w3school/as/html/"><span>পাঠ্যক্ৰমৰ আভাস</span></a><section><h3>গঠন আৰু পাঠ্য</h3><a class="lesson-link" href="/w3school/as/html/first-page/"><span class="ordinal">01</span><span>এটা পৃষ্ঠা ক&#x27;ৰ পৰা আৰম্ভ হয়?</span></a><a class="lesson-link" href="/w3school/as/html/dom-tree/"><span class="ordinal">02</span><span>টেগবোৰ কেনেকৈ গছ হৈ পৰে?</span></a><a class="lesson-link" href="/w3school/as/html/text/"><span class="ordinal">03</span><span>শব্দক এটা স্তৰ দিয়ক</span></a><a class="lesson-link" href="/w3school/as/html/lists/"><span class="ordinal">04</span><span>অৰ্ডাৰ কেতিয়া গুৰুত্বপূৰ্ণ?</span></a></section><section><h3>লিংক আৰু ডাটা</h3><a class="lesson-link" href="/w3school/as/html/links/"><span class="ordinal">05</span><span>এটা লিংকে নিজৰ লক্ষ্য কেনেকৈ বিচাৰি পায়?</span></a><a class="lesson-link" href="/w3school/as/html/images/"><span class="ordinal">06</span><span>যদি কোনো ছবি নোহোৱা হয় তেন্তে কি হ’ব?</span></a><a class="lesson-link" href="/w3school/as/html/tables/"><span class="ordinal">07</span><span>এখন টেবুল শাৰী আৰু স্তম্ভ অনুসৰি পঢ়ক</span></a><a class="lesson-link" href="/w3school/as/html/styles/"><span class="ordinal">08</span><span>কোনবোৰ উপাদানে এটা শৈলী ভাগ কৰে?</span></a></section><section><h3>বিন্যাস আৰু পাৰস্পৰিক ক্ৰিয়া</h3><a class="lesson-link" href="/w3school/as/html/landmarks/"><span class="ordinal">09</span><span>পৃষ্ঠাটোক এখন মানচিত্ৰ দিয়ক</span></a><a class="lesson-link" href="/w3school/as/html/forms/"><span class="ordinal">10</span><span>এটা লেবেল এটা ক্ষেত্ৰৰ সৈতে সংযোগ কৰক</span></a><a class="lesson-link" href="/w3school/as/html/details/"><span class="ordinal">11</span><span>এটা লুকাই থকা পৰ্যবেক্ষণ প্ৰকাশ কৰক</span></a><a class="lesson-link" href="/w3school/as/html/field-guide/"><span class="ordinal">12</span><span>নিজৰ ফিল্ড গাইড নিৰ্মাণ কৰক</span></a></section><section><h3>সচিত্ৰ অধ্যায়</h3><a class="lesson-link" href="/w3school/as/html/markup/"><span class="ordinal">13</span><span>ফাইল, উপাদান আৰু বৈশিষ্ট্যসমূহ</span></a><a class="lesson-link" href="/w3school/as/html/reading/"><span class="ordinal">14</span><span>পাঠ, উদ্ধৃতি আৰু আখৰ</span></a><a class="lesson-link" href="/w3school/as/html/type-and-color/"><span class="ordinal">15</span><span>পঢ়াৰ ধৰণ আৰু ৰং মিহলি কৰা</span></a><a class="lesson-link" href="/w3school/as/html/paint/"><span class="ordinal">16</span><span>ৰং আৰু চি এছ এছ</span></a><a class="lesson-link" href="/w3school/as/html/paths/"><span class="ordinal">17</span><span>লিংক, পথ আৰু এম্বেডেড পৃষ্ঠা</span></a><a class="lesson-link" href="/w3school/as/html/image-tools/"><span class="ordinal">18</span><span>ছবি আৰু প্ৰতিক্ৰিয়াশীল উৎস</span></a><a class="lesson-link" href="/w3school/as/html/table-lab/"><span class="ordinal">19</span><span>এখন টেবুলৰ শৰীৰবিজ্ঞান</span></a><a class="lesson-link" href="/w3school/as/html/page-layout/"><span class="ordinal">20</span><span>বিন্যাস আৰু প্ৰতিক্ৰিয়াশীল ডিজাইন</span></a><a class="lesson-link" href="/w3school/as/html/form-controls/"><span class="ordinal">21</span><span>এটা ফৰ্ম নিয়ন্ত্ৰণ বাছনি কৰা</span></a><a class="lesson-link" href="/w3school/as/html/input-reference/"><span class="ordinal">22</span><span>ইনপুটৰ ধৰণ আৰু জমা দিয়াৰ বিৱৰণ</span></a><a class="lesson-link" href="/w3school/as/html/dialogs/"><span class="ordinal">23</span><span>বুটাম, সংলাপ আৰু ফ&#x27;কাচ</span></a><a class="lesson-link" href="/w3school/as/html/vector-media/"><span class="ordinal">24</span><span>গ্রাফিক্স, ভিডিঅ’ আৰু শব্দ</span></a><a class="lesson-link" href="/w3school/as/html/inclusive/"><span class="ordinal">25</span><span>পাৰস্পৰিক ক্ৰিয়াৰ দ্বাৰা অভিগম্যতা</span></a><a class="lesson-link" href="/w3school/as/html/browser-apis/"><span class="ordinal">26</span><span>ছবিত ব্ৰাউজাৰ এপিআইসমূহ</span></a><a class="lesson-link" href="/w3school/as/html/publishing/" aria-current="page"><span class="ordinal">27</span><span>পৰিৱেশন আৰু আৱিষ্কাৰ</span></a><div class="topic-links" role="group" aria-label="এই অধ্যায়ৰ বিষয়সমূহ"><a class="" href="#loading">এতিয়া বা পিছত লোড কৰক</a><a class="" href="#search">সন্ধানৰ ফলাফলত এটা পৃষ্ঠা</a><a class="" href="#language">ভাষা, লিপি আৰু অঞ্চল</a><a class="" href="#http">অনুৰোধ, পদ্ধতি আৰু অৱস্থা</a><a class="" href="#units">পিক্সেল আৰু ems ৰূপান্তৰ কৰা</a></div></section><section><h3>প্ৰকল্প আৰু উল্লেখ</h3><a class="lesson-link" href="/w3school/as/html/mini-projects/"><span class="ordinal">28</span><span>আঠটা দৃশ্যগত প্ৰকল্প</span></a><a class="lesson-link" href="/w3school/as/html/field-reference/"><span class="ordinal">29</span><span>দৃশ্যমান HTML উল্লেখ</span></a><a class="lesson-link" href="/w3school/as/html/reference-map/"><span class="ordinal">30</span><span>প্ৰশ্নৰ পৰা উল্লেখলৈ</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>পৰিৱেশন আৰু আৱিষ্কাৰ</h1></header><section class="topic-card" id="loading">
+  <h2>এতিয়া বা পিছত লোড কৰক</h2>
+  <p>এলেহুৱা লোডিঙে ব্ৰাউজাৰক এটা অফস্ক্ৰীণ ছবি পিছুৱাই দিব দিয়ে। ইয়াৰ মাত্ৰা সংৰক্ষণ কৰক যাতে লিখনীটো ঠাইতে থাকে।</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML উৎস</h3><pre dir="ltr"><code>&lt;img src=&quot;moon.webp&quot; alt=&quot;Moon&quot;
+ width=&quot;320&quot; height=&quot;160&quot; loading=&quot;lazy&quot;&gt;</code></pre></div>
+    <div class="topic-result"><h3>ডায়াগ্ৰাম</h3><iframe title="এতিয়া বা পিছত লোড কৰক · ডায়াগ্ৰাম" src="/w3school/assets/demos/html/publishing/loading.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="search">
+  <h2>সন্ধানৰ ফলাফলত এটা পৃষ্ঠা</h2>
+  <p>বৰ্ণনাত্মক শিৰোনাম আৰু সাৰাংশই পাঠকক বিষয়টো চিনি পোৱাত সহায় কৰে। উদাহৰণটোৱে এটা সম্ভাৱ্য সন্ধান স্নিপেট দেখুৱাইছে।</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML উৎস</h3><pre dir="ltr"><code>&lt;title&gt;Moonrise map · Atlas&lt;/title&gt;
+&lt;meta name=&quot;description&quot; content=&quot;Find the Moon at 21:00 UTC.&quot;&gt;</code></pre></div>
+    <div class="topic-result"><h3>ডায়াগ্ৰাম</h3><iframe title="সন্ধানৰ ফলাফলত এটা পৃষ্ঠা · ডায়াগ্ৰাম" src="/w3school/assets/demos/html/publishing/search.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="language">
+  <h2>ভাষা, লিপি আৰু অঞ্চল</h2>
+  <p>প্ৰথম উপটেগে ভাষাটো চিনাক্ত কৰে। এটা বৈকল্পিক লিপি বা অঞ্চলে টেগক অধিক নিৰ্দিষ্ট কৰে। লিখনীৰ দিশটো পৃথকে পৃথকে চিহ্নিত কৰক।</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML উৎস</h3><pre dir="ltr"><code>&lt;p lang=&quot;zh-Hant&quot;&gt;月亮&lt;/p&gt;
+&lt;p lang=&quot;en-GB&quot;&gt;Moon&lt;/p&gt;
+&lt;p lang=&quot;ar&quot; dir=&quot;rtl&quot;&gt;القمر&lt;/p&gt;</code></pre><div class="topic-editor" hidden data-edit="HTML সম্পাদনা কৰক" data-run="ফলাফল দেখুৱাওক" data-retry="আকৌ এবাৰ চেষ্টা কৰক"><textarea aria-label="HTML সম্পাদনা কৰক" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTML সম্পাদনা কৰক</button><button type="button" data-reset-topic>ৰিছেট কৰক</button></div></div>
+    <div class="topic-result"><h3>ব্ৰাউজাৰ পূৰ্বদৰ্শন</h3><iframe title="ভাষা, লিপি আৰু অঞ্চল · ব্ৰাউজাৰ পূৰ্বদৰ্শন" src="/w3school/assets/demos/html/publishing/language.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+<a class="topic-reference" href="https://www.w3schools.com/tags/ref_language_codes.asp">W3Schools · ভাষা, লিপি আৰু অঞ্চল</a></section>
+<section class="topic-card" id="http">
+  <h2>অনুৰোধ, পদ্ধতি আৰু অৱস্থা</h2>
+  <p>GET এ এটা সম্পদ উদ্ধাৰ কৰে। POST এ প্ৰক্ৰিয়াকৰণৰ বাবে তথ্য প্ৰেৰণ কৰে। সঁহাৰিৰ এটা মৰ্যাদা আছে; সফলতা, পুনঃনিৰ্দেশিত আৰু অনুপস্থিত সম্পদ তুলনা কৰক।</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTTP</h3><pre dir="ltr"><code>GET /moon.html HTTP/1.1
+Host: atlas.example</code></pre></div>
+    <div class="topic-result"><h3>ডায়াগ্ৰাম</h3><iframe title="অনুৰোধ, পদ্ধতি আৰু অৱস্থা · ডায়াগ্ৰাম" src="/w3school/assets/demos/html/publishing/http.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+<a class="topic-reference" href="https://www.w3schools.com/tags/ref_httpmessages.asp">W3Schools · অনুৰোধ, পদ্ধতি আৰু অৱস্থা</a></section>
+<section class="topic-card" id="units">
+  <h2>পিক্সেল আৰু ems ৰূপান্তৰ কৰা</h2>
+  <p>আখৰৰ আকাৰৰ বাবে, em এ মূল আখৰৰ আকাৰ ব্যৱহাৰ কৰে। অভিভাৱকৰ আকাৰ সলনি কৰক আৰু একেটা কাৰকে এটা বেলেগ পিক্সেল ফলাফল দিয়া চাওক।</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML উৎস</h3><pre dir="ltr"><code>&lt;div style=&quot;font-size:16px&quot;&gt;&lt;b style=&quot;font-size:1.5em&quot;&gt;Aa&lt;/b&gt;&lt;/div&gt;</code></pre></div>
+    <div class="topic-result"><h3>ডায়াগ্ৰাম</h3><iframe title="পিক্সেল আৰু ems ৰূপান্তৰ কৰা · ডায়াগ্ৰাম" src="/w3school/assets/demos/html/publishing/units.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+<a class="topic-reference" href="https://www.w3schools.com/tags/ref_pxtoemconversion.asp">W3Schools · পিক্সেল আৰু ems ৰূপান্তৰ কৰা</a></section>
+<nav class="paging"><a href="/w3school/as/html/browser-apis/"><small>পূৰ্বৰ পাঠ</small>ছবিত ব্ৰাউজাৰ এপিআইসমূহ</a><a href="/w3school/as/html/mini-projects/"><small>পৰৱৰ্তী পাঠ</small>আঠটা দৃশ্যগত প্ৰকল্প</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="sv" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>Layout och responsiv design · HTML i bilder · WikiFig</title>
+<meta name="description" content="Divisioner startar på nya linjer som standard. Spans delar en linje med sina grannar.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/sv/html/page-layout/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/atlas.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/sv/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/sv/html/">HTML</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/sv/html/page-layout/">Layout och responsiv design</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="Kursöversikt"><i class="sidebar-icon" aria-hidden="true"></i><span>Kursöversikt</span></summary><nav aria-label="Kursöversikt"><a class="lesson-link" href="/w3school/sv/html/"><span>Kursöversikt</span></a><section><h3>Struktur och text</h3><a class="lesson-link" href="/w3school/sv/html/first-page/"><span class="ordinal">01</span><span>Var börjar en sida?</span></a><a class="lesson-link" href="/w3school/sv/html/dom-tree/"><span class="ordinal">02</span><span>Hur blir taggar ett träd?</span></a><a class="lesson-link" href="/w3school/sv/html/text/"><span class="ordinal">03</span><span>Ge orden en hierarki</span></a><a class="lesson-link" href="/w3school/sv/html/lists/"><span class="ordinal">04</span><span>När spelar ordning roll?</span></a></section><section><h3>Länkar och data</h3><a class="lesson-link" href="/w3school/sv/html/links/"><span class="ordinal">05</span><span>Hur hittar en länk sitt mål?</span></a><a class="lesson-link" href="/w3school/sv/html/images/"><span class="ordinal">06</span><span>Vad händer om en bild saknas?</span></a><a class="lesson-link" href="/w3school/sv/html/tables/"><span class="ordinal">07</span><span>Läs en tabell efter rad och kolumn</span></a><a class="lesson-link" href="/w3school/sv/html/styles/"><span class="ordinal">08</span><span>Vilka element delar en stil?</span></a></section><section><h3>Layout och interaktion</h3><a class="lesson-link" href="/w3school/sv/html/landmarks/"><span class="ordinal">09</span><span>Ge sidan en karta</span></a><a class="lesson-link" href="/w3school/sv/html/forms/"><span class="ordinal">10</span><span>Anslut en etikett till ett fält</span></a><a class="lesson-link" href="/w3school/sv/html/details/"><span class="ordinal">11</span><span>Avslöja en dold observation</span></a><a class="lesson-link" href="/w3school/sv/html/field-guide/"><span class="ordinal">12</span><span>Bygg din egen fältguide</span></a></section><section><h3>Illustrerade kapitel</h3><a class="lesson-link" href="/w3school/sv/html/markup/"><span class="ordinal">13</span><span>Filer, element och attribut</span></a><a class="lesson-link" href="/w3school/sv/html/reading/"><span class="ordinal">14</span><span>Text, citat och karaktärer</span></a><a class="lesson-link" href="/w3school/sv/html/type-and-color/"><span class="ordinal">15</span><span>Lästyp och blandning av färger</span></a><a class="lesson-link" href="/w3school/sv/html/paint/"><span class="ordinal">16</span><span>Färg och CSS</span></a><a class="lesson-link" href="/w3school/sv/html/paths/"><span class="ordinal">17</span><span>Länkar, sökvägar och inbäddade sidor</span></a><a class="lesson-link" href="/w3school/sv/html/image-tools/"><span class="ordinal">18</span><span>Bilder och responsiva källor</span></a><a class="lesson-link" href="/w3school/sv/html/table-lab/"><span class="ordinal">19</span><span>Anatomi av ett bord</span></a><a class="lesson-link" href="/w3school/sv/html/page-layout/" aria-current="page"><span class="ordinal">20</span><span>Layout och responsiv design</span></a><div class="topic-links" role="group" aria-label="Ämnen i detta kapitel"><a class="" href="#block">Block och inline</a><a class="" href="#float">Flyter runt en bild</a><a class="" href="#flex">En axel med flexbox</a><a class="" href="#grid">Två axlar med rutnät</a><a class="" href="#responsive">En layout, två skärmstorlekar</a><a class="" href="#regions">Semantiska sidregioner</a></div><a class="lesson-link" href="/w3school/sv/html/form-controls/"><span class="ordinal">21</span><span>Att välja en formulärkontroll</span></a><a class="lesson-link" href="/w3school/sv/html/input-reference/"><span class="ordinal">22</span><span>Inmatningstyper och inlämningsdetaljer</span></a><a class="lesson-link" href="/w3school/sv/html/dialogs/"><span class="ordinal">23</span><span>Knappar, dialoger och fokus</span></a><a class="lesson-link" href="/w3school/sv/html/vector-media/"><span class="ordinal">24</span><span>Grafik, video och ljud</span></a><a class="lesson-link" href="/w3school/sv/html/inclusive/"><span class="ordinal">25</span><span>Tillgänglighet genom interaktion</span></a><a class="lesson-link" href="/w3school/sv/html/browser-apis/"><span class="ordinal">26</span><span>Webbläsares API:er i bilder</span></a><a class="lesson-link" href="/w3school/sv/html/publishing/"><span class="ordinal">27</span><span>Prestanda och upptäckt</span></a></section><section><h3>Projekt och referens</h3><a class="lesson-link" href="/w3school/sv/html/mini-projects/"><span class="ordinal">28</span><span>Åtta visuella projekt</span></a><a class="lesson-link" href="/w3school/sv/html/field-reference/"><span class="ordinal">29</span><span>Visuell HTML-referens</span></a><a class="lesson-link" href="/w3school/sv/html/reference-map/"><span class="ordinal">30</span><span>Från fråga till referens</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>Layout och responsiv design</h1></header><section class="topic-card" id="block">
+  <h2>Block och inline</h2>
+  <p>Divisioner startar på nya linjer som standard. Spans delar en linje med sina grannar.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML-källa</h3><pre dir="ltr"><code>&lt;div style=&quot;background:#c5e4d3&quot;&gt;A&lt;/div&gt;
+&lt;div style=&quot;background:#f4deb3&quot;&gt;B&lt;/div&gt;
+&lt;span style=&quot;background:#c5e4d3&quot;&gt;A&lt;/span&gt; &lt;span style=&quot;background:#f4deb3&quot;&gt;B&lt;/span&gt;</code></pre><div class="topic-editor" hidden data-edit="Redigera HTML" data-run="Visa resultat" data-retry="Försök igen"><textarea aria-label="Redigera HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Redigera HTML</button><button type="button" data-reset-topic>Återställ</button></div></div>
+    <div class="topic-result"><h3>Förhandsvisning av webbläsare</h3><iframe title="Block och inline · Förhandsvisning av webbläsare" src="/w3school/assets/demos/html/page-layout/block.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="float">
+  <h2>Flyter runt en bild</h2>
+  <p>Float flyttar lådan till en kant; följande textrader omsluter den.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML-källa</h3><pre dir="ltr"><code>&lt;b style=&quot;float:left;font-size:2rem;margin-right:.5rem&quot;&gt;☾&lt;/b&gt;
+&lt;p&gt;Moonrise · 20:12 · East · 4° · Horizon · 21:04 · 12°&lt;/p&gt;</code></pre><div class="topic-editor" hidden data-edit="Redigera HTML" data-run="Visa resultat" data-retry="Försök igen"><textarea aria-label="Redigera HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Redigera HTML</button><button type="button" data-reset-topic>Återställ</button></div></div>
+    <div class="topic-result"><h3>Förhandsvisning av webbläsare</h3><iframe title="Flyter runt en bild · Förhandsvisning av webbläsare" src="/w3school/assets/demos/html/page-layout/float.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="flex">
+  <h2>En axel med flexbox</h2>
+  <p>Flex fördelar ledigt utrymme längs raden. Mittpunkten växer för att fylla tomrummet.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML-källa</h3><pre dir="ltr"><code>&lt;div style=&quot;display:flex;gap:4px&quot;&gt;
+&lt;b&gt;A&lt;/b&gt;&lt;b style=&quot;flex:1;background:#b9dfcd&quot;&gt;B&lt;/b&gt;&lt;b&gt;C&lt;/b&gt;
+&lt;/div&gt;</code></pre><div class="topic-editor" hidden data-edit="Redigera HTML" data-run="Visa resultat" data-retry="Försök igen"><textarea aria-label="Redigera HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Redigera HTML</button><button type="button" data-reset-topic>Återställ</button></div></div>
+    <div class="topic-result"><h3>Förhandsvisning av webbläsare</h3><iframe title="En axel med flexbox · Förhandsvisning av webbläsare" src="/w3school/assets/demos/html/page-layout/flex.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="grid">
+  <h2>Två axlar med rutnät</h2>
+  <p>Grid upprepar samma kolumnspår på varje rad. Den andra kolumnen får dubbelt så stor andel tillgängligt utrymme.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML-källa</h3><pre dir="ltr"><code>&lt;div style=&quot;display:grid;grid-template-columns:1fr 2fr;gap:3px;background:#cadbd2&quot;&gt;
+&lt;b&gt;A&lt;/b&gt;&lt;b&gt;B&lt;/b&gt;&lt;b&gt;C&lt;/b&gt;&lt;b&gt;D&lt;/b&gt;&lt;/div&gt;</code></pre><div class="topic-editor" hidden data-edit="Redigera HTML" data-run="Visa resultat" data-retry="Försök igen"><textarea aria-label="Redigera HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Redigera HTML</button><button type="button" data-reset-topic>Återställ</button></div></div>
+    <div class="topic-result"><h3>Förhandsvisning av webbläsare</h3><iframe title="Två axlar med rutnät · Förhandsvisning av webbläsare" src="/w3school/assets/demos/html/page-layout/grid.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="responsive">
+  <h2>En layout, två skärmstorlekar</h2>
+  <p>En mediefråga ändrar kolumnantalet när det finns tillräckligt med utrymme. Jämför de smala och breda konturerna.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML-källa</h3><pre dir="ltr"><code>&lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot;&gt;
+&lt;style&gt;.sky{display:grid}@media(min-width:600px){.sky{grid-template-columns:1fr 1fr}}&lt;/style&gt;</code></pre></div>
+    <div class="topic-result"><h3>Diagram</h3><iframe title="En layout, två skärmstorlekar · Diagram" src="/w3school/assets/demos/html/page-layout/responsive.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="regions">
+  <h2>Semantiska sidregioner</h2>
+  <p>Sidhuvud introducerar sidan, navigering innehåller navigering, huvud innehåller det primära innehållet och sidfot stänger sidan.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML-källa</h3><pre dir="ltr"><code>&lt;header&gt;Atlas&lt;/header&gt;&lt;nav&gt;Moon · Mars&lt;/nav&gt;
+&lt;main&gt;&lt;article&gt;☾ Moon&lt;/article&gt;&lt;/main&gt;&lt;footer&gt;© Atlas&lt;/footer&gt;</code></pre><div class="topic-editor" hidden data-edit="Redigera HTML" data-run="Visa resultat" data-retry="Försök igen"><textarea aria-label="Redigera HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Redigera HTML</button><button type="button" data-reset-topic>Återställ</button></div></div>
+    <div class="topic-result"><h3>Förhandsvisning av webbläsare</h3><iframe title="Semantiska sidregioner · Förhandsvisning av webbläsare" src="/w3school/assets/demos/html/page-layout/regions.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<nav class="paging"><a href="/w3school/sv/html/table-lab/"><small>Föregående lektion</small>Anatomi av ett bord</a><a href="/w3school/sv/html/form-controls/"><small>Nästa lektion</small>Att välja en formulärkontroll</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

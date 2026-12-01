@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="lmo" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>API del browser in di imagen · HTML in di imagen · WikiFig</title>
+<meta name="description" content="Clicca sul pulsante. El gestur cambia un nodo de output; el rest de la pagina resta al sò post.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/lmo/html/browser-apis/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/atlas.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/lmo/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/lmo/html/">HTML</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/lmo/html/browser-apis/">API del browser in di imagen</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="Schema del curs"><i class="sidebar-icon" aria-hidden="true"></i><span>Schema del curs</span></summary><nav aria-label="Schema del curs"><a class="lesson-link" href="/w3school/lmo/html/"><span>Panoramica del curs</span></a><section><h3>Struttura e test</h3><a class="lesson-link" href="/w3school/lmo/html/first-page/"><span class="ordinal">01</span><span>Indùe cumincia una pagina?</span></a><a class="lesson-link" href="/w3school/lmo/html/dom-tree/"><span class="ordinal">02</span><span>Cuma diventan i tag un alber?</span></a><a class="lesson-link" href="/w3school/lmo/html/text/"><span class="ordinal">03</span><span>Dà ai paroll una gerarchia</span></a><a class="lesson-link" href="/w3school/lmo/html/lists/"><span class="ordinal">04</span><span>Quand importa l’orden?</span></a></section><section><h3>Collegament e dati</h3><a class="lesson-link" href="/w3school/lmo/html/links/"><span class="ordinal">05</span><span>Cuma un link truva el sò ubietif?</span></a><a class="lesson-link" href="/w3school/lmo/html/images/"><span class="ordinal">06</span><span>Cossa suced se manca un’imagin?</span></a><a class="lesson-link" href="/w3school/lmo/html/tables/"><span class="ordinal">07</span><span>Legg una tabela per riga e culona</span></a><a class="lesson-link" href="/w3school/lmo/html/styles/"><span class="ordinal">08</span><span>Che element cundividen un stil?</span></a></section><section><h3>Layout e interaziun</h3><a class="lesson-link" href="/w3school/lmo/html/landmarks/"><span class="ordinal">09</span><span>Dè a la pagina una mapa</span></a><a class="lesson-link" href="/w3school/lmo/html/forms/"><span class="ordinal">10</span><span>Culegà un&#x27;etichetta a un camp</span></a><a class="lesson-link" href="/w3school/lmo/html/details/"><span class="ordinal">11</span><span>Rivela un osservaziun ascusa</span></a><a class="lesson-link" href="/w3school/lmo/html/field-guide/"><span class="ordinal">12</span><span>Costruiss la tò guida sul camp</span></a></section><section><h3>Capitul illustrà</h3><a class="lesson-link" href="/w3school/lmo/html/markup/"><span class="ordinal">13</span><span>File, element e atribut</span></a><a class="lesson-link" href="/w3school/lmo/html/reading/"><span class="ordinal">14</span><span>Test, citaziun e caratter</span></a><a class="lesson-link" href="/w3school/lmo/html/type-and-color/"><span class="ordinal">15</span><span>Tip de letura e mescolanza de culur</span></a><a class="lesson-link" href="/w3school/lmo/html/paint/"><span class="ordinal">16</span><span>Color and CSS</span></a><a class="lesson-link" href="/w3school/lmo/html/paths/"><span class="ordinal">17</span><span>Collegament, percors e pagine incorporà</span></a><a class="lesson-link" href="/w3school/lmo/html/image-tools/"><span class="ordinal">18</span><span>Imagen e font rispunsibil</span></a><a class="lesson-link" href="/w3school/lmo/html/table-lab/"><span class="ordinal">19</span><span>Anatomia de una tavola</span></a><a class="lesson-link" href="/w3school/lmo/html/page-layout/"><span class="ordinal">20</span><span>Layout e prugetaziun rispunsibil</span></a><a class="lesson-link" href="/w3school/lmo/html/form-controls/"><span class="ordinal">21</span><span>Sceglier un cuntrol del furmul</span></a><a class="lesson-link" href="/w3school/lmo/html/input-reference/"><span class="ordinal">22</span><span>Tip de input e detai de invio</span></a><a class="lesson-link" href="/w3school/lmo/html/dialogs/"><span class="ordinal">23</span><span>Pulsant, dialogh e mesüra</span></a><a class="lesson-link" href="/w3school/lmo/html/vector-media/"><span class="ordinal">24</span><span>Grafica, video e son</span></a><a class="lesson-link" href="/w3school/lmo/html/inclusive/"><span class="ordinal">25</span><span>Acesibilità per interaziun</span></a><a class="lesson-link" href="/w3school/lmo/html/browser-apis/" aria-current="page"><span class="ordinal">26</span><span>API del browser in di imagen</span></a><div class="topic-links" role="group" aria-label="Argument en chestu capitul"><a class="" href="#javascript">Marcatura, event, aggiornament</a><a class="" href="#geolocation">Geolocalizaziun e permess</a><a class="" href="#drag">Trascina e lascia ndà</a><a class="" href="#popover">Dervir e scartà un popover</a><a class="" href="#storage">Archiviaziun local e de sesiun</a><a class="" href="#worker">Spustà el lavurà fœura del fil principal</a><a class="" href="#events">Event invià del server</a></div><a class="lesson-link" href="/w3school/lmo/html/publishing/"><span class="ordinal">27</span><span>Prestaziun e descuverta</span></a></section><section><h3>Pruget e riferiment</h3><a class="lesson-link" href="/w3school/lmo/html/mini-projects/"><span class="ordinal">28</span><span>Vòtt pruget visif</span></a><a class="lesson-link" href="/w3school/lmo/html/field-reference/"><span class="ordinal">29</span><span>Riferiment HTML visif</span></a><a class="lesson-link" href="/w3school/lmo/html/reference-map/"><span class="ordinal">30</span><span>De dumanda a riferiment</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>API del browser in di imagen</h1></header><section class="topic-card" id="javascript">
+  <h2>Marcatura, event, aggiornament</h2>
+  <p>Clicca sul pulsante. El gestur cambia un nodo de output; el rest de la pagina resta al sò post.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Funt HTML</h3><pre dir="ltr"><code>&lt;button id=&quot;add&quot;&gt;+1&lt;/button&gt; &lt;output id=&quot;n&quot;&gt;0&lt;/output&gt;
+&lt;script&gt;add.onclick = () =&gt; { n.value = Number(n.value) + 1 };&lt;/script&gt;</code></pre><div class="topic-editor" hidden data-edit="Modifica HTML" data-run="Mostra el resultà" data-retry="Pruva ancamò"><textarea aria-label="Modifica HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Modifica HTML</button><button type="button" data-reset-topic>Ripristina</button></div></div>
+    <div class="topic-result"><h3>Anteprima del browser</h3><iframe title="Marcatura, event, aggiornament · Anteprima del browser" src="/w3school/assets/demos/html/browser-apis/javascript.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="geolocation">
+  <h2>Geolocalizaziun e permess</h2>
+  <p>El browser dumanda el permess prima de returnà i coordinà. Chesti coordinà campiun mustran una rispòsta de sucess.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>JavaScript</h3><pre dir="ltr"><code>navigator.geolocation.getCurrentPosition(
+  p =&gt; draw(p.coords.latitude, p.coords.longitude),
+  e =&gt; showError(e.code)
+);</code></pre></div>
+    <div class="topic-result"><h3>Diagramma</h3><iframe title="Geolocalizaziun e permess · Diagramma" src="/w3school/assets/demos/html/browser-apis/geolocation.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="drag">
+  <h2>Trascina e lascia ndà</h2>
+  <p>Trascina la stela al obietif o seleziunala fasend clic. L’ubietif de la gota annulla el dragover inscì de pœdè acetar la gota.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Funt HTML</h3><pre dir="ltr"><code>&lt;button draggable=&quot;true&quot; id=&quot;star&quot;&gt;★&lt;/button&gt;
+&lt;button id=&quot;zone&quot;&gt;▢&lt;/button&gt;
+&lt;script&gt;
+star.ondragstart = e =&gt; e.dataTransfer.setData(&quot;text/plain&quot;,&quot;★&quot;);
+zone.ondragover = e =&gt; e.preventDefault();
+zone.ondrop = e =&gt; { e.preventDefault(); zone.textContent=e.dataTransfer.getData(&quot;text/plain&quot;); };
+star.onclick = () =&gt; zone.focus(); zone.onclick = () =&gt; zone.textContent=&quot;★&quot;;
+&lt;/script&gt;</code></pre><div class="topic-editor" hidden data-edit="Modifica HTML" data-run="Mostra el resultà" data-retry="Pruva ancamò"><textarea aria-label="Modifica HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Modifica HTML</button><button type="button" data-reset-topic>Ripristina</button></div></div>
+    <div class="topic-result"><h3>Anteprima del browser</h3><iframe title="Trascina e lascia ndà · Anteprima del browser" src="/w3school/assets/demos/html/browser-apis/drag.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="popover">
+  <h2>Dervir e scartà un popover</h2>
+  <p>Apri la nota, e dopu premet Escape o clicca fœura. Un popover pœu vèss scartà senza un gestur de event personalizà.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Funt HTML</h3><pre dir="ltr"><code>&lt;button popovertarget=&quot;note&quot;&gt;☾ ?&lt;/button&gt;
+&lt;div popover id=&quot;note&quot;&gt;☾　21:00 UTC&lt;/div&gt;</code></pre><div class="topic-editor" hidden data-edit="Modifica HTML" data-run="Mostra el resultà" data-retry="Pruva ancamò"><textarea aria-label="Modifica HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Modifica HTML</button><button type="button" data-reset-topic>Ripristina</button></div></div>
+    <div class="topic-result"><h3>Anteprima del browser</h3><iframe title="Dervir e scartà un popover · Anteprima del browser" src="/w3school/assets/demos/html/browser-apis/popover.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="storage">
+  <h2>Archiviaziun local e de sesiun</h2>
+  <p>Tüt i dü cunservan i stringh cun la chiave. L’immagazzinament local pœu soravif a la linguetta; l’archiviaziun de la sesiun fa part de chela sesiun de la linguetta. I casell mustran una ciaf salvà e el sò valur returnà.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>JavaScript</h3><pre dir="ltr"><code>localStorage.setItem(&quot;sky&quot;,&quot;Moon&quot;);
+localStorage.getItem(&quot;sky&quot;); // &quot;Moon&quot;
+sessionStorage.setItem(&quot;step&quot;,&quot;2&quot;);</code></pre></div>
+    <div class="topic-result"><h3>Diagramma</h3><iframe title="Archiviaziun local e de sesiun · Diagramma" src="/w3school/assets/demos/html/browser-apis/storage.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="worker">
+  <h2>Spustà el lavurà fœura del fil principal</h2>
+  <p>Manda un numer a un uperari e ricef el resultà cuma messagg. L’uperari pœu minga agiornà diretament el document.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>JavaScript</h3><pre dir="ltr"><code>// main.js
+const w = new Worker(&quot;double.js&quot;);
+w.onmessage = e =&gt; display(e.data);
+w.postMessage(21);
+// double.js
+onmessage = e =&gt; postMessage(e.data * 2);</code></pre></div>
+    <div class="topic-result"><h3>Diagramma</h3><iframe title="Spustà el lavurà fœura del fil principal · Diagramma" src="/w3school/assets/demos/html/browser-apis/worker.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="events">
+  <h2>Event invià del server</h2>
+  <p>Una cunnesiun persistent purta plü event del server al browser. Clicca sü la freccia per passà travers un’illustraziun local del fluss.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>JavaScript</h3><pre dir="ltr"><code>const stream = new EventSource(&quot;/sky-stream&quot;);
+stream.onmessage = e =&gt; display(e.data);
+// server: text/event-stream
+// data: 21:01 followed by a blank line</code></pre></div>
+    <div class="topic-result"><h3>Diagramma</h3><iframe title="Event invià del server · Diagramma" src="/w3school/assets/demos/html/browser-apis/events.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<nav class="paging"><a href="/w3school/lmo/html/inclusive/"><small>Leziun precedent</small>Acesibilità per interaziun</a><a href="/w3school/lmo/html/publishing/"><small>Leziun sucesiva</small>Prestaziun e descuverta</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="ro" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>Tipuri de intrare și detalii de trimitere · HTML în imagini · WikiFig</title>
+<meta name="description" content="Introduceți câmpul pentru parolă pentru a vedea mascarea. Câmpurile de e-mail și URL își verifică formatele atunci când este trimis formularul.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/ro/html/input-reference/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/atlas.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/ro/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/ro/html/">HTML</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/ro/html/input-reference/">Tipuri de intrare și detalii de trimitere</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="Schema cursului"><i class="sidebar-icon" aria-hidden="true"></i><span>Schema cursului</span></summary><nav aria-label="Schema cursului"><a class="lesson-link" href="/w3school/ro/html/"><span>Prezentare generală a cursului</span></a><section><h3>Structură și text</h3><a class="lesson-link" href="/w3school/ro/html/first-page/"><span class="ordinal">01</span><span>Unde începe o pagină?</span></a><a class="lesson-link" href="/w3school/ro/html/dom-tree/"><span class="ordinal">02</span><span>Cum devin etichetele un copac?</span></a><a class="lesson-link" href="/w3school/ro/html/text/"><span class="ordinal">03</span><span>Oferă cuvintelor o ierarhie</span></a><a class="lesson-link" href="/w3school/ro/html/lists/"><span class="ordinal">04</span><span>Când contează comanda?</span></a></section><section><h3>Link-uri și date</h3><a class="lesson-link" href="/w3school/ro/html/links/"><span class="ordinal">05</span><span>Cum își găsește un link ținta?</span></a><a class="lesson-link" href="/w3school/ro/html/images/"><span class="ordinal">06</span><span>Ce se întâmplă dacă lipsește o imagine?</span></a><a class="lesson-link" href="/w3school/ro/html/tables/"><span class="ordinal">07</span><span>Citiți un tabel după rând și coloană</span></a><a class="lesson-link" href="/w3school/ro/html/styles/"><span class="ordinal">08</span><span>Ce elemente împărtășesc un stil?</span></a></section><section><h3>Aspect și interacțiune</h3><a class="lesson-link" href="/w3school/ro/html/landmarks/"><span class="ordinal">09</span><span>Dați paginii o hartă</span></a><a class="lesson-link" href="/w3school/ro/html/forms/"><span class="ordinal">10</span><span>Conectați o etichetă la un câmp</span></a><a class="lesson-link" href="/w3school/ro/html/details/"><span class="ordinal">11</span><span>Dezvăluie o observație ascunsă</span></a><a class="lesson-link" href="/w3school/ro/html/field-guide/"><span class="ordinal">12</span><span>Construiește-ți propriul ghid de teren</span></a></section><section><h3>Capitole ilustrate</h3><a class="lesson-link" href="/w3school/ro/html/markup/"><span class="ordinal">13</span><span>Fișiere, elemente și atribute</span></a><a class="lesson-link" href="/w3school/ro/html/reading/"><span class="ordinal">14</span><span>Text, citate și personaje</span></a><a class="lesson-link" href="/w3school/ro/html/type-and-color/"><span class="ordinal">15</span><span>Tipul de citire și amestecarea culorilor</span></a><a class="lesson-link" href="/w3school/ro/html/paint/"><span class="ordinal">16</span><span>Culoare și CSS</span></a><a class="lesson-link" href="/w3school/ro/html/paths/"><span class="ordinal">17</span><span>Legături, căi și pagini încorporate</span></a><a class="lesson-link" href="/w3school/ro/html/image-tools/"><span class="ordinal">18</span><span>Imagini și surse receptive</span></a><a class="lesson-link" href="/w3school/ro/html/table-lab/"><span class="ordinal">19</span><span>Anatomia unei mese</span></a><a class="lesson-link" href="/w3school/ro/html/page-layout/"><span class="ordinal">20</span><span>Aspect și design receptiv</span></a><a class="lesson-link" href="/w3school/ro/html/form-controls/"><span class="ordinal">21</span><span>Alegerea unui control de formular</span></a><a class="lesson-link" href="/w3school/ro/html/input-reference/" aria-current="page"><span class="ordinal">22</span><span>Tipuri de intrare și detalii de trimitere</span></a><div class="topic-links" role="group" aria-label="Subiecte din acest capitol"><a class="" href="#text-types">Text, e-mail, URL și parolă</a><a class="" href="#input-limits">Lungime, model și pas</a><a class="" href="#extras">Fișier, ascunse și valori multiple</a><a class="" href="#form-owner">Asocierea unui control extern</a><a class="" href="#native-inputs">Ora, luna, căutarea și telefonul</a></div><a class="lesson-link" href="/w3school/ro/html/dialogs/"><span class="ordinal">23</span><span>Butoane, dialoguri și focalizare</span></a><a class="lesson-link" href="/w3school/ro/html/vector-media/"><span class="ordinal">24</span><span>Grafică, video și sunet</span></a><a class="lesson-link" href="/w3school/ro/html/inclusive/"><span class="ordinal">25</span><span>Accesibilitate prin interacțiune</span></a><a class="lesson-link" href="/w3school/ro/html/browser-apis/"><span class="ordinal">26</span><span>API-urile browserului în imagini</span></a><a class="lesson-link" href="/w3school/ro/html/publishing/"><span class="ordinal">27</span><span>Performanță și descoperire</span></a></section><section><h3>Proiecte și referință</h3><a class="lesson-link" href="/w3school/ro/html/mini-projects/"><span class="ordinal">28</span><span>Opt proiecte vizuale</span></a><a class="lesson-link" href="/w3school/ro/html/field-reference/"><span class="ordinal">29</span><span>Referință HTML vizuală</span></a><a class="lesson-link" href="/w3school/ro/html/reference-map/"><span class="ordinal">30</span><span>De la întrebare la referință</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>Tipuri de intrare și detalii de trimitere</h1></header><section class="topic-card" id="text-types">
+  <h2>Text, e-mail, URL și parolă</h2>
+  <p>Introduceți câmpul pentru parolă pentru a vedea mascarea. Câmpurile de e-mail și URL își verifică formatele atunci când este trimis formularul.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>sursa HTML</h3><pre dir="ltr"><code>&lt;form&gt;&lt;input aria-label=&quot;Email&quot; type=&quot;email&quot; placeholder=&quot;a@example.org&quot;&gt;&lt;input aria-label=&quot;URL&quot; type=&quot;url&quot; placeholder=&quot;https://&quot;&gt;&lt;input aria-label=&quot;Password&quot; type=&quot;password&quot; autocomplete=&quot;new-password&quot; placeholder=&quot;••••&quot;&gt; &lt;button&gt;✓&lt;/button&gt;&lt;/form&gt;</code></pre><div class="topic-editor" hidden data-edit="Editați HTML" data-run="Arată rezultatul" data-retry="Încercați din nou"><textarea aria-label="Editați HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Editați HTML</button><button type="button" data-reset-topic>Resetați</button></div></div>
+    <div class="topic-result"><h3>Previzualizare browser</h3><iframe title="Text, e-mail, URL și parolă · Previzualizare browser" src="/w3school/assets/demos/html/input-reference/text-types.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="input-limits">
+  <h2>Lungime, model și pas</h2>
+  <p>Introduceți un cod din două litere. Câmpul de text limitează lungimea și verifică literele mari; câmpul numărului avansează în pași de doi.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>sursa HTML</h3><pre dir="ltr"><code>&lt;form&gt;&lt;input aria-label=&quot;Code&quot; placeholder=&quot;AB&quot; required maxlength=&quot;2&quot; pattern=&quot;[A-Z]{2}&quot;&gt;
+&lt;input aria-label=&quot;Count&quot; type=&quot;number&quot; step=&quot;2&quot; value=&quot;0&quot;&gt; &lt;button&gt;✓&lt;/button&gt;&lt;/form&gt;</code></pre><div class="topic-editor" hidden data-edit="Editați HTML" data-run="Arată rezultatul" data-retry="Încercați din nou"><textarea aria-label="Editați HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Editați HTML</button><button type="button" data-reset-topic>Resetați</button></div></div>
+    <div class="topic-result"><h3>Previzualizare browser</h3><iframe title="Lungime, model și pas · Previzualizare browser" src="/w3school/assets/demos/html/input-reference/input-limits.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="extras">
+  <h2>Fișier, ascunse și valori multiple</h2>
+  <p>Un selector de fișiere poate accepta mai multe fișiere. Un câmp ascuns se deplasează cu formularul, chiar dacă nu are control vizibil.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>sursa HTML</h3><pre dir="ltr"><code>&lt;input aria-label=&quot;Images&quot; type=&quot;file&quot; accept=&quot;image/*&quot; multiple&gt;
+&lt;input type=&quot;hidden&quot; name=&quot;album&quot; value=&quot;sky&quot;&gt;</code></pre></div>
+    <div class="topic-result"><h3>Diagrama</h3><iframe title="Fișier, ascunse și valori multiple · Diagrama" src="/w3school/assets/demos/html/input-reference/extras.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="form-owner">
+  <h2>Asocierea unui control extern</h2>
+  <p>Un control poate sta în afara unui formular și încă îi aparține. Atributul său de formă indică ID-ul formularului.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>sursa HTML</h3><pre dir="ltr"><code>&lt;form id=&quot;log&quot;&gt;&lt;/form&gt;
+&lt;input form=&quot;log&quot; name=&quot;sky&quot; value=&quot;Moon&quot; aria-label=&quot;Sky&quot;&gt;
+&lt;button form=&quot;log&quot;&gt;✓&lt;/button&gt;</code></pre><div class="topic-editor" hidden data-edit="Editați HTML" data-run="Arată rezultatul" data-retry="Încercați din nou"><textarea aria-label="Editați HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Editați HTML</button><button type="button" data-reset-topic>Resetați</button></div></div>
+    <div class="topic-result"><h3>Previzualizare browser</h3><iframe title="Asocierea unui control extern · Previzualizare browser" src="/w3school/assets/demos/html/input-reference/form-owner.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="native-inputs">
+  <h2>Ora, luna, căutarea și telefonul</h2>
+  <p>Încercați controalele. Tipul de intrare oferă browserului un indiciu pentru un selector sau tastatură; widgetul exact variază în funcție de dispozitiv.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>sursa HTML</h3><pre dir="ltr"><code>&lt;input aria-label=&quot;Time&quot; type=&quot;time&quot;&gt;&lt;input aria-label=&quot;Month&quot; type=&quot;month&quot;&gt;
+&lt;input aria-label=&quot;Search&quot; type=&quot;search&quot; placeholder=&quot;⌕&quot;&gt;&lt;input aria-label=&quot;Telephone&quot; type=&quot;tel&quot; placeholder=&quot;+65&quot;&gt;</code></pre><div class="topic-editor" hidden data-edit="Editați HTML" data-run="Arată rezultatul" data-retry="Încercați din nou"><textarea aria-label="Editați HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Editați HTML</button><button type="button" data-reset-topic>Resetați</button></div></div>
+    <div class="topic-result"><h3>Previzualizare browser</h3><iframe title="Ora, luna, căutarea și telefonul · Previzualizare browser" src="/w3school/assets/demos/html/input-reference/native-inputs.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<nav class="paging"><a href="/w3school/ro/html/form-controls/"><small>Lecția anterioară</small>Alegerea unui control de formular</a><a href="/w3school/ro/html/dialogs/"><small>Următoarea lecție</small>Butoane, dialoguri și focalizare</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="zh-Hant" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>佈局與響應式設計 · HTML 圖解教程 · WikiFig</title>
+<meta name="description" content="div 默認另起一行。span 留在文字行內，滑過背景色就能看到它所佔的範圍。">
+<link rel="canonical" href="https://wikifig.github.io/w3school/zh-Hant/html/page-layout/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/atlas.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/zh-Hant/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/zh-Hant/html/">HTML</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/zh-Hant/html/page-layout/">佈局與響應式設計</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="課程目錄"><i class="sidebar-icon" aria-hidden="true"></i><span>課程目錄</span></summary><nav aria-label="課程目錄"><a class="lesson-link" href="/w3school/zh-Hant/html/"><span>課程概覽</span></a><section><h3>結構與文字</h3><a class="lesson-link" href="/w3school/zh-Hant/html/first-page/"><span class="ordinal">01</span><span>第一個 HTML 頁面怎麼寫？</span></a><a class="lesson-link" href="/w3school/zh-Hant/html/dom-tree/"><span class="ordinal">02</span><span>什麼是 DOM 樹？看懂標籤巢狀結構</span></a><a class="lesson-link" href="/w3school/zh-Hant/html/text/"><span class="ordinal">03</span><span>標題和段落怎樣區分？</span></a><a class="lesson-link" href="/w3school/zh-Hant/html/lists/"><span class="ordinal">04</span><span>有序清單和無序清單怎麼選？</span></a></section><section><h3>鏈接與數據</h3><a class="lesson-link" href="/w3school/zh-Hant/html/links/"><span class="ordinal">05</span><span>連結怎樣跳到指定位置？</span></a><a class="lesson-link" href="/w3school/zh-Hant/html/images/"><span class="ordinal">06</span><span>圖片載入失敗時，alt 有什麼用？</span></a><a class="lesson-link" href="/w3school/zh-Hant/html/tables/"><span class="ordinal">07</span><span>怎樣用列與欄呈現表格資料？</span></a><a class="lesson-link" href="/w3school/zh-Hant/html/styles/"><span class="ordinal">08</span><span>CSS 怎樣選取一組元素？</span></a></section><section><h3>佈局與交互</h3><a class="lesson-link" href="/w3school/zh-Hant/html/landmarks/"><span class="ordinal">09</span><span>怎樣用語意標籤劃分頁面？</span></a><a class="lesson-link" href="/w3school/zh-Hant/html/forms/"><span class="ordinal">10</span><span>怎樣把 label 和輸入欄位關聯起來？</span></a><a class="lesson-link" href="/w3school/zh-Hant/html/details/"><span class="ordinal">11</span><span>怎樣用 details 展開和收合內容？</span></a><a class="lesson-link" href="/w3school/zh-Hant/html/field-guide/"><span class="ordinal">12</span><span>用 HTML 做一本星空觀測手冊</span></a></section><section><h3>知識點圖解</h3><a class="lesson-link" href="/w3school/zh-Hant/html/markup/"><span class="ordinal">13</span><span>文件、元素與屬性</span></a><a class="lesson-link" href="/w3school/zh-Hant/html/reading/"><span class="ordinal">14</span><span>文字、引用與字符</span></a><a class="lesson-link" href="/w3school/zh-Hant/html/type-and-color/"><span class="ordinal">15</span><span>文字層級與顏色調配</span></a><a class="lesson-link" href="/w3school/zh-Hant/html/paint/"><span class="ordinal">16</span><span>顏色與樣式</span></a><a class="lesson-link" href="/w3school/zh-Hant/html/paths/"><span class="ordinal">17</span><span>鏈接、路徑與嵌入頁面</span></a><a class="lesson-link" href="/w3school/zh-Hant/html/image-tools/"><span class="ordinal">18</span><span>圖片選取與熱點</span></a><a class="lesson-link" href="/w3school/zh-Hant/html/table-lab/"><span class="ordinal">19</span><span>表格的結構與外觀</span></a><a class="lesson-link" href="/w3school/zh-Hant/html/page-layout/" aria-current="page"><span class="ordinal">20</span><span>佈局與響應式設計</span></a><div class="topic-links" role="group" aria-label="本章知識點"><a class="" href="#block">塊級與行內</a><a class="" href="#float">文字環繞浮動元素</a><a class="" href="#flex">Flex 沿一條軸排列</a><a class="" href="#grid">Grid 同時安排橫縱兩軸</a><a class="" href="#responsive">同一佈局，兩種屏寬</a><a class="" href="#regions">頁面區域的語義</a></div><a class="lesson-link" href="/w3school/zh-Hant/html/form-controls/"><span class="ordinal">21</span><span>選擇表單控件</span></a><a class="lesson-link" href="/w3school/zh-Hant/html/input-reference/"><span class="ordinal">22</span><span>輸入類型與提交細節</span></a><a class="lesson-link" href="/w3school/zh-Hant/html/dialogs/"><span class="ordinal">23</span><span>按鈕、對話框與焦點</span></a><a class="lesson-link" href="/w3school/zh-Hant/html/vector-media/"><span class="ordinal">24</span><span>圖形、視頻與音頻</span></a><a class="lesson-link" href="/w3school/zh-Hant/html/inclusive/"><span class="ordinal">25</span><span>無障礙交互</span></a><a class="lesson-link" href="/w3school/zh-Hant/html/browser-apis/"><span class="ordinal">26</span><span>瀏覽器 API 圖解</span></a><a class="lesson-link" href="/w3school/zh-Hant/html/publishing/"><span class="ordinal">27</span><span>加載速度與搜索發現</span></a></section><section><h3>實作與速查</h3><a class="lesson-link" href="/w3school/zh-Hant/html/mini-projects/"><span class="ordinal">28</span><span>八個圖解小項目</span></a><a class="lesson-link" href="/w3school/zh-Hant/html/field-reference/"><span class="ordinal">29</span><span>HTML 圖解速查</span></a><a class="lesson-link" href="/w3school/zh-Hant/html/reference-map/"><span class="ordinal">30</span><span>從問題找到參考資料</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>佈局與響應式設計</h1></header><section class="topic-card" id="block">
+  <h2>塊級與行內</h2>
+  <p>div 默認另起一行。span 留在文字行內，滑過背景色就能看到它所佔的範圍。</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML 源碼</h3><pre dir="ltr"><code>&lt;div style=&quot;background:#c5e4d3&quot;&gt;A&lt;/div&gt;
+&lt;div style=&quot;background:#f4deb3&quot;&gt;B&lt;/div&gt;
+&lt;span style=&quot;background:#c5e4d3&quot;&gt;A&lt;/span&gt; &lt;span style=&quot;background:#f4deb3&quot;&gt;B&lt;/span&gt;</code></pre><div class="topic-editor" hidden data-edit="編輯 HTML" data-run="查看效果" data-retry="再試一次"><textarea aria-label="編輯 HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>編輯 HTML</button><button type="button" data-reset-topic>重置</button></div></div>
+    <div class="topic-result"><h3>瀏覽器預覽</h3><iframe title="塊級與行內 · 瀏覽器預覽" src="/w3school/assets/demos/html/page-layout/block.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="float">
+  <h2>文字環繞浮動元素</h2>
+  <p>float 把方塊貼向一側，後面的文字繞過方塊後再恢復整行。</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML 源碼</h3><pre dir="ltr"><code>&lt;b style=&quot;float:left;font-size:2rem;margin-right:.5rem&quot;&gt;☾&lt;/b&gt;
+&lt;p&gt;Moonrise · 20:12 · East · 4° · Horizon · 21:04 · 12°&lt;/p&gt;</code></pre><div class="topic-editor" hidden data-edit="編輯 HTML" data-run="查看效果" data-retry="再試一次"><textarea aria-label="編輯 HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>編輯 HTML</button><button type="button" data-reset-topic>重置</button></div></div>
+    <div class="topic-result"><h3>瀏覽器預覽</h3><iframe title="文字環繞浮動元素 · 瀏覽器預覽" src="/w3school/assets/demos/html/page-layout/float.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="flex">
+  <h2>Flex 沿一條軸排列</h2>
+  <p>兩端保留內容寬度，中間設置 flex:1，吃掉剩餘空間。</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML 源碼</h3><pre dir="ltr"><code>&lt;div style=&quot;display:flex;gap:4px&quot;&gt;
+&lt;b&gt;A&lt;/b&gt;&lt;b style=&quot;flex:1;background:#b9dfcd&quot;&gt;B&lt;/b&gt;&lt;b&gt;C&lt;/b&gt;
+&lt;/div&gt;</code></pre><div class="topic-editor" hidden data-edit="編輯 HTML" data-run="查看效果" data-retry="再試一次"><textarea aria-label="編輯 HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>編輯 HTML</button><button type="button" data-reset-topic>重置</button></div></div>
+    <div class="topic-result"><h3>瀏覽器預覽</h3><iframe title="Flex 沿一條軸排列 · 瀏覽器預覽" src="/w3school/assets/demos/html/page-layout/flex.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="grid">
+  <h2>Grid 同時安排橫縱兩軸</h2>
+  <p>兩行共用相同的列軌道。第二列分到的可用空間是第一列的兩倍。</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML 源碼</h3><pre dir="ltr"><code>&lt;div style=&quot;display:grid;grid-template-columns:1fr 2fr;gap:3px;background:#cadbd2&quot;&gt;
+&lt;b&gt;A&lt;/b&gt;&lt;b&gt;B&lt;/b&gt;&lt;b&gt;C&lt;/b&gt;&lt;b&gt;D&lt;/b&gt;&lt;/div&gt;</code></pre><div class="topic-editor" hidden data-edit="編輯 HTML" data-run="查看效果" data-retry="再試一次"><textarea aria-label="編輯 HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>編輯 HTML</button><button type="button" data-reset-topic>重置</button></div></div>
+    <div class="topic-result"><h3>瀏覽器預覽</h3><iframe title="Grid 同時安排橫縱兩軸 · 瀏覽器預覽" src="/w3school/assets/demos/html/page-layout/grid.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="responsive">
+  <h2>同一佈局，兩種屏寬</h2>
+  <p>媒體查詢根據可用寬度改變列數。對照兩個屏幕里的 A、B 兩欄。</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML 源碼</h3><pre dir="ltr"><code>&lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot;&gt;
+&lt;style&gt;.sky{display:grid}@media(min-width:600px){.sky{grid-template-columns:1fr 1fr}}&lt;/style&gt;</code></pre></div>
+    <div class="topic-result"><h3>原理示意</h3><iframe title="同一佈局，兩種屏寬 · 原理示意" src="/w3school/assets/demos/html/page-layout/responsive.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="regions">
+  <h2>頁面區域的語義</h2>
+  <p>header 引出頁面，nav 放導航，main 放主體，footer 收尾。每個色塊標出一個區域。</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML 源碼</h3><pre dir="ltr"><code>&lt;header&gt;Atlas&lt;/header&gt;&lt;nav&gt;Moon · Mars&lt;/nav&gt;
+&lt;main&gt;&lt;article&gt;☾ Moon&lt;/article&gt;&lt;/main&gt;&lt;footer&gt;© Atlas&lt;/footer&gt;</code></pre><div class="topic-editor" hidden data-edit="編輯 HTML" data-run="查看效果" data-retry="再試一次"><textarea aria-label="編輯 HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>編輯 HTML</button><button type="button" data-reset-topic>重置</button></div></div>
+    <div class="topic-result"><h3>瀏覽器預覽</h3><iframe title="頁面區域的語義 · 瀏覽器預覽" src="/w3school/assets/demos/html/page-layout/regions.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<nav class="paging"><a href="/w3school/zh-Hant/html/table-lab/"><small>上一課</small>表格的結構與外觀</a><a href="/w3school/zh-Hant/html/form-controls/"><small>下一課</small>選擇表單控件</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

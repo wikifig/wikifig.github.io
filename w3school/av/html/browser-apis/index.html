@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="av" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>Браузералъул API-ял суратазда · HTML суратазда жаниб · WikiFig</title>
+<meta name="description" content="Кнопкаялда тӀад кӀутӀи. Обработчикалъ хисизабула цо къватӀибе бачӀунеб узел; хутӀараб гьумер бакӀалда хутӀула.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/av/html/browser-apis/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/atlas.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/av/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/av/html/">HTML</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/av/html/browser-apis/">Браузералъул API-ял суратазда</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="Курсалъул план ."><i class="sidebar-icon" aria-hidden="true"></i><span>Курсалъул план .</span></summary><nav aria-label="Курсалъул план ."><a class="lesson-link" href="/w3school/av/html/"><span>Курсалъул обзор</span></a><section><h3>ГӀуцӀи ва текст .</h3><a class="lesson-link" href="/w3school/av/html/first-page/"><span class="ordinal">01</span><span>Киса байбихьулеб гьумер?</span></a><a class="lesson-link" href="/w3school/av/html/dom-tree/"><span class="ordinal">02</span><span>Кин гъветӀлъун лъугьунел тегал?</span></a><a class="lesson-link" href="/w3school/av/html/text/"><span class="ordinal">03</span><span>РагӀабазе иерархия кьезе .</span></a><a class="lesson-link" href="/w3school/av/html/lists/"><span class="ordinal">04</span><span>Кида низамалъул кӀвар букӀунеб?</span></a></section><section><h3>Ссылки и данные</h3><a class="lesson-link" href="/w3school/av/html/links/"><span class="ordinal">05</span><span>Кин ссылкаялъ жиндирго мурад батулеб?</span></a><a class="lesson-link" href="/w3school/av/html/images/"><span class="ordinal">06</span><span>Щиб ккезе бугеб сурат камун батани?</span></a><a class="lesson-link" href="/w3school/av/html/tables/"><span class="ordinal">07</span><span>Таблица мухъаздасан ва столбиказдасан цӀализе .</span></a><a class="lesson-link" href="/w3school/av/html/styles/"><span class="ordinal">08</span><span>Кинал элементаз цо стиль гӀахьал гьабулеб?</span></a></section><section><h3>Макет ва цоцада хурхен</h3><a class="lesson-link" href="/w3school/av/html/landmarks/"><span class="ordinal">09</span><span>Страницаялъе карта кьезе .</span></a><a class="lesson-link" href="/w3school/av/html/forms/"><span class="ordinal">10</span><span>Ярлык майданалда бухьинабе .</span></a><a class="lesson-link" href="/w3school/av/html/details/"><span class="ordinal">11</span><span>Бахчараб халгьаби рагьизе .</span></a><a class="lesson-link" href="/w3school/av/html/field-guide/"><span class="ordinal">12</span><span>Дурго нухмалъи гьабе .</span></a></section><section><h3>Суратаздалъун кьурал бетӀерал .</h3><a class="lesson-link" href="/w3school/av/html/markup/"><span class="ordinal">13</span><span>Файлал, элементал ва атрибутал</span></a><a class="lesson-link" href="/w3school/av/html/reading/"><span class="ordinal">14</span><span>Текст, цитатал ва сипатал</span></a><a class="lesson-link" href="/w3school/av/html/type-and-color/"><span class="ordinal">15</span><span>ЦӀалиялъул тайпа ва кьерал журазари .</span></a><a class="lesson-link" href="/w3school/av/html/paint/"><span class="ordinal">16</span><span>Кьер ва CSS .</span></a><a class="lesson-link" href="/w3school/av/html/paths/"><span class="ordinal">17</span><span>Ссылки, пути и встроенные страницы</span></a><a class="lesson-link" href="/w3school/av/html/image-tools/"><span class="ordinal">18</span><span>Суратазда ва жаваб кьолел иццазда</span></a><a class="lesson-link" href="/w3school/av/html/table-lab/"><span class="ordinal">19</span><span>Таблицаялъул анатомия .</span></a><a class="lesson-link" href="/w3school/av/html/page-layout/"><span class="ordinal">20</span><span>Макет ва жаваб кьолеб дизайн .</span></a><a class="lesson-link" href="/w3school/av/html/form-controls/"><span class="ordinal">21</span><span>Формаялъул контроль тӀаса бищи .</span></a><a class="lesson-link" href="/w3school/av/html/input-reference/"><span class="ordinal">22</span><span>Вводалъул тайпаби ва кьолеб баян</span></a><a class="lesson-link" href="/w3school/av/html/dialogs/"><span class="ordinal">23</span><span>Кнопкаби, диалогал ва фокус</span></a><a class="lesson-link" href="/w3school/av/html/vector-media/"><span class="ordinal">24</span><span>Графика, видео ва гьаракь</span></a><a class="lesson-link" href="/w3school/av/html/inclusive/"><span class="ordinal">25</span><span>Цоцада хурхен гьабиялдалъун рес щвей</span></a><a class="lesson-link" href="/w3school/av/html/browser-apis/" aria-current="page"><span class="ordinal">26</span><span>Браузералъул API-ял суратазда</span></a><div class="topic-links" role="group" aria-label="Гьаб бетӀералда ругел темаби ."><a class="" href="#javascript">Разметка, лъугьа-бахъин, цӀигьаби</a><a class="" href="#geolocation">Геолокация ва изну .</a><a class="" href="#drag">Перетащите и оставьте</a><a class="" href="#popover">Поповер рагьи ва нахъе бахъи .</a><a class="" href="#storage">БакӀалъулаб ва сеансалъулаб хӀалтӀи</a><a class="" href="#worker">Аслияб нухдаса хӀалтӀи бахъи .</a><a class="" href="#events">Сервералъ ритӀарал лъугьа-бахъинал</a></div><a class="lesson-link" href="/w3school/av/html/publishing/"><span class="ordinal">27</span><span>Исполнение ва рагьи .</span></a></section><section><h3>Проектал ва справочник .</h3><a class="lesson-link" href="/w3school/av/html/mini-projects/"><span class="ordinal">28</span><span>Микьго визуалияб проект .</span></a><a class="lesson-link" href="/w3school/av/html/field-reference/"><span class="ordinal">29</span><span>Визуалияб HTML ссылка</span></a><a class="lesson-link" href="/w3school/av/html/reference-map/"><span class="ordinal">30</span><span>Суалалдаса лъазабиялде щвезегӀан .</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>Браузералъул API-ял суратазда</h1></header><section class="topic-card" id="javascript">
+  <h2>Разметка, лъугьа-бахъин, цӀигьаби</h2>
+  <p>Кнопкаялда тӀад кӀутӀи. Обработчикалъ хисизабула цо къватӀибе бачӀунеб узел; хутӀараб гьумер бакӀалда хутӀула.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML источник</h3><pre dir="ltr"><code>&lt;button id=&quot;add&quot;&gt;+1&lt;/button&gt; &lt;output id=&quot;n&quot;&gt;0&lt;/output&gt;
+&lt;script&gt;add.onclick = () =&gt; { n.value = Number(n.value) + 1 };&lt;/script&gt;</code></pre><div class="topic-editor" hidden data-edit="HTML хисизабизе" data-run="ХӀасил бихьизе ." data-retry="Цоги нухалъ хӀалбихье"><textarea aria-label="HTML хисизабизе" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTML хисизабизе</button><button type="button" data-reset-topic>Сброс</button></div></div>
+    <div class="topic-result"><h3>Браузералъул цебесеб рахъ</h3><iframe title="Разметка, лъугьа-бахъин, цӀигьаби · Браузералъул цебесеб рахъ" src="/w3school/assets/demos/html/browser-apis/javascript.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="geolocation">
+  <h2>Геолокация ва изну .</h2>
+  <p>Браузералъ изну гьарула координатаби нахъе кьезегӀан. Гьал мисалиял координатаз бихьулеб букӀуна икъбалалъул жаваб.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>JavaScript</h3><pre dir="ltr"><code>navigator.geolocation.getCurrentPosition(
+  p =&gt; draw(p.coords.latitude, p.coords.longitude),
+  e =&gt; showError(e.code)
+);</code></pre></div>
+    <div class="topic-result"><h3>Схема</h3><iframe title="Геолокация ва изну . · Схема" src="/w3school/assets/demos/html/browser-apis/geolocation.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="drag">
+  <h2>Перетащите и оставьте</h2>
+  <p>ЦӀва таргеталде цӀазе яги гьеб тӀаса бищизе, кӀутӀун. Капельная цель отменяет драговер, так что она может принять капельку.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML источник</h3><pre dir="ltr"><code>&lt;button draggable=&quot;true&quot; id=&quot;star&quot;&gt;★&lt;/button&gt;
+&lt;button id=&quot;zone&quot;&gt;▢&lt;/button&gt;
+&lt;script&gt;
+star.ondragstart = e =&gt; e.dataTransfer.setData(&quot;text/plain&quot;,&quot;★&quot;);
+zone.ondragover = e =&gt; e.preventDefault();
+zone.ondrop = e =&gt; { e.preventDefault(); zone.textContent=e.dataTransfer.getData(&quot;text/plain&quot;); };
+star.onclick = () =&gt; zone.focus(); zone.onclick = () =&gt; zone.textContent=&quot;★&quot;;
+&lt;/script&gt;</code></pre><div class="topic-editor" hidden data-edit="HTML хисизабизе" data-run="ХӀасил бихьизе ." data-retry="Цоги нухалъ хӀалбихье"><textarea aria-label="HTML хисизабизе" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTML хисизабизе</button><button type="button" data-reset-topic>Сброс</button></div></div>
+    <div class="topic-result"><h3>Браузералъул цебесеб рахъ</h3><iframe title="Перетащите и оставьте · Браузералъул цебесеб рахъ" src="/w3school/assets/demos/html/browser-apis/drag.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="popover">
+  <h2>Поповер рагьи ва нахъе бахъи .</h2>
+  <p>Рагьизе ккола заметка, хадуб хъвазе ккола Escape яги къватӀибехун хъвазе ккола. Поповер рахъизе бегьула махщелчагӀазул лъугьа-бахъиназул обработчик гьечӀого.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML источник</h3><pre dir="ltr"><code>&lt;button popovertarget=&quot;note&quot;&gt;☾ ?&lt;/button&gt;
+&lt;div popover id=&quot;note&quot;&gt;☾　21:00 UTC&lt;/div&gt;</code></pre><div class="topic-editor" hidden data-edit="HTML хисизабизе" data-run="ХӀасил бихьизе ." data-retry="Цоги нухалъ хӀалбихье"><textarea aria-label="HTML хисизабизе" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTML хисизабизе</button><button type="button" data-reset-topic>Сброс</button></div></div>
+    <div class="topic-result"><h3>Браузералъул цебесеб рахъ</h3><iframe title="Поповер рагьи ва нахъе бахъи . · Браузералъул цебесеб рахъ" src="/w3school/assets/demos/html/browser-apis/popover.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="storage">
+  <h2>БакӀалъулаб ва сеансалъулаб хӀалтӀи</h2>
+  <p>КӀиязго кӀулалдалъун цӀунула кьерал. БакӀалъулаб хӀалтӀизабиялъ гӀумру гьабизе бегьула вкладкаялдаса; сеансалъул хӀалтӀизаби доб вкладкаялъул сеансалде гъорлъе уна. Ящиказда бихьула хвасар гьабураб кӀул ва гьелъул нахъе кьураб къимат.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>JavaScript</h3><pre dir="ltr"><code>localStorage.setItem(&quot;sky&quot;,&quot;Moon&quot;);
+localStorage.getItem(&quot;sky&quot;); // &quot;Moon&quot;
+sessionStorage.setItem(&quot;step&quot;,&quot;2&quot;);</code></pre></div>
+    <div class="topic-result"><h3>Схема</h3><iframe title="БакӀалъулаб ва сеансалъулаб хӀалтӀи · Схема" src="/w3school/assets/demos/html/browser-apis/storage.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="worker">
+  <h2>Аслияб нухдаса хӀалтӀи бахъи .</h2>
+  <p>ХӀалтӀухъанасухъе номер битӀе ва хӀасил хабар хӀисабалда къабул гьабе. ХӀалтӀухъанасда кӀоларо битӀахъего документ цӀигьабизе.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>JavaScript</h3><pre dir="ltr"><code>// main.js
+const w = new Worker(&quot;double.js&quot;);
+w.onmessage = e =&gt; display(e.data);
+w.postMessage(21);
+// double.js
+onmessage = e =&gt; postMessage(e.data * 2);</code></pre></div>
+    <div class="topic-result"><h3>Схема</h3><iframe title="Аслияб нухдаса хӀалтӀи бахъи . · Схема" src="/w3school/assets/demos/html/browser-apis/worker.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="events">
+  <h2>Сервералъ ритӀарал лъугьа-бахъинал</h2>
+  <p>Цо чӀагояб бухьеналъ рачуна гӀемерал лъугьа-бахъинал сервералдаса браузералде. Нажмите на стрелку, чтобы пройти через местную иллюстрацию потока.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>JavaScript</h3><pre dir="ltr"><code>const stream = new EventSource(&quot;/sky-stream&quot;);
+stream.onmessage = e =&gt; display(e.data);
+// server: text/event-stream
+// data: 21:01 followed by a blank line</code></pre></div>
+    <div class="topic-result"><h3>Схема</h3><iframe title="Сервералъ ритӀарал лъугьа-бахъинал · Схема" src="/w3school/assets/demos/html/browser-apis/events.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<nav class="paging"><a href="/w3school/av/html/inclusive/"><small>Цебесеб дарс .</small>Цоцада хурхен гьабиялдалъун рес щвей</a><a href="/w3school/av/html/publishing/"><small>Хадусеб дарс .</small>Исполнение ва рагьи .</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

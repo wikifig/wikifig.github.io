@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="kv" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>Форма контроль бӧрйӧм . · Серпасъясын HTML . · WikiFig</title>
+<meta name="description" content="Ӧти нима радиокнопкаяс юксьӧны ӧти бӧрйӧмӧн. Глажкаяс позьӧ кыкнансӧ бӧрйыны.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/kv/html/form-controls/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/atlas.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/kv/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/kv/html/">HTML</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/kv/html/form-controls/">Форма контроль бӧрйӧм .</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="Курслӧн план ."><i class="sidebar-icon" aria-hidden="true"></i><span>Курслӧн план .</span></summary><nav aria-label="Курслӧн план ."><a class="lesson-link" href="/w3school/kv/html/"><span>Курс йылысь обзор .</span></a><section><h3>Структура да текст .</h3><a class="lesson-link" href="/w3school/kv/html/first-page/"><span class="ordinal">01</span><span>Кытысь заводитчӧ лист бок?</span></a><a class="lesson-link" href="/w3school/kv/html/dom-tree/"><span class="ordinal">02</span><span>Кыдзи тэгъяс лоӧны пуӧн?</span></a><a class="lesson-link" href="/w3school/kv/html/text/"><span class="ordinal">03</span><span>Сетны кывъяслы иерархия .</span></a><a class="lesson-link" href="/w3school/kv/html/lists/"><span class="ordinal">04</span><span>Кор лоӧ пӧрадок?</span></a></section><section><h3>Ссылкаяс да даннӧйяс .</h3><a class="lesson-link" href="/w3school/kv/html/links/"><span class="ordinal">05</span><span>Кыдзи ссылка аддзӧ ассьыс цельсӧ?</span></a><a class="lesson-link" href="/w3school/kv/html/images/"><span class="ordinal">06</span><span>Мый лоӧ, образыс кӧ абу?</span></a><a class="lesson-link" href="/w3school/kv/html/tables/"><span class="ordinal">07</span><span>Лыддьы таблица строка да столбик серти .</span></a><a class="lesson-link" href="/w3school/kv/html/styles/"><span class="ordinal">08</span><span>Кутшӧм элементъяс юксьӧны стильӧн?</span></a></section><section><h3>Макет да ӧтувъя удж .</h3><a class="lesson-link" href="/w3school/kv/html/landmarks/"><span class="ordinal">09</span><span>Сетны лист бок вылӧ карта .</span></a><a class="lesson-link" href="/w3school/kv/html/forms/"><span class="ordinal">10</span><span>Метка йитӧма ӧти юкӧнкӧд .</span></a><a class="lesson-link" href="/w3school/kv/html/details/"><span class="ordinal">11</span><span>Восьтыны дзебӧм наблюдение .</span></a><a class="lesson-link" href="/w3school/kv/html/field-guide/"><span class="ordinal">12</span><span>Лӧсьӧд ассьыд полевой гид .</span></a></section><section><h3>Серпаса юкӧнъяс .</h3><a class="lesson-link" href="/w3school/kv/html/markup/"><span class="ordinal">13</span><span>Файлъяс, элементъяс да атрибутъяс .</span></a><a class="lesson-link" href="/w3school/kv/html/reading/"><span class="ordinal">14</span><span>Текст, цитатаясӧ да персонажъяс .</span></a><a class="lesson-link" href="/w3school/kv/html/type-and-color/"><span class="ordinal">15</span><span>Лыддьысян сикас да рӧмъяс ӧтувтӧмын .</span></a><a class="lesson-link" href="/w3school/kv/html/paint/"><span class="ordinal">16</span><span>Колор да CSS .</span></a><a class="lesson-link" href="/w3school/kv/html/paths/"><span class="ordinal">17</span><span>Ссылкаяс, туйяс да пытшкӧсса лист бокъяс .</span></a><a class="lesson-link" href="/w3school/kv/html/image-tools/"><span class="ordinal">18</span><span>Серпасъяс да вочавидзӧм источникъяс .</span></a><a class="lesson-link" href="/w3school/kv/html/table-lab/"><span class="ordinal">19</span><span>Таблицалӧн анатомия .</span></a><a class="lesson-link" href="/w3school/kv/html/page-layout/"><span class="ordinal">20</span><span>Макет да лӧсялана дизайн .</span></a><a class="lesson-link" href="/w3school/kv/html/form-controls/" aria-current="page"><span class="ordinal">21</span><span>Форма контроль бӧрйӧм .</span></a><div class="topic-links" role="group" aria-label="Тайӧ юкӧнас темаяс ."><a class="" href="#choices">Радио кнопкаяс да ӧшиньяс .</a><a class="" href="#types">Вуджӧдӧм сикасъяс .</a><a class="" href="#fields">Бӧрйы, даннӧйяслысь список да текстплощадь .</a><a class="" href="#fieldset">Группировка йитчӧм юкӧнъяс .</a><a class="" href="#validation">Колӧ, диапазон да кузьта .</a><a class="" href="#attributes">Редактируйтана, сӧмын лыддьысян да ӧтувъя .</a><a class="" href="#submission">Действие, метод да форма перйӧм .</a><a class="" href="#button">Кнопка сикасъяс .</a></div><a class="lesson-link" href="/w3school/kv/html/input-reference/"><span class="ordinal">22</span><span>Вуджӧдӧм сикасъяс да ыстысьӧм йылысь юӧр .</span></a><a class="lesson-link" href="/w3school/kv/html/dialogs/"><span class="ordinal">23</span><span>Кнопкаяс, диалогъяс да фокус .</span></a><a class="lesson-link" href="/w3school/kv/html/vector-media/"><span class="ordinal">24</span><span>Графика, видео да шыяс .</span></a><a class="lesson-link" href="/w3school/kv/html/inclusive/"><span class="ordinal">25</span><span>Доступность ӧтувъя уджӧн .</span></a><a class="lesson-link" href="/w3school/kv/html/browser-apis/"><span class="ordinal">26</span><span>Браузерлӧн API-яс серпасъяс вылын .</span></a><a class="lesson-link" href="/w3school/kv/html/publishing/"><span class="ordinal">27</span><span>Выступление да воськов .</span></a></section><section><h3>Проектъяс да справочник .</h3><a class="lesson-link" href="/w3school/kv/html/mini-projects/"><span class="ordinal">28</span><span>Кӧкъямыс визуальнӧй проект .</span></a><a class="lesson-link" href="/w3school/kv/html/field-reference/"><span class="ordinal">29</span><span>Визуальнӧй HTML справочник .</span></a><a class="lesson-link" href="/w3school/kv/html/reference-map/"><span class="ordinal">30</span><span>Юалӧмсянь справочникӧдз .</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>Форма контроль бӧрйӧм .</h1></header><section class="topic-card" id="choices">
+  <h2>Радио кнопкаяс да ӧшиньяс .</h2>
+  <p>Ӧти нима радиокнопкаяс юксьӧны ӧти бӧрйӧмӧн. Глажкаяс позьӧ кыкнансӧ бӧрйыны.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML источник</h3><pre dir="ltr"><code>&lt;label&gt;&lt;input type=&quot;radio&quot; name=&quot;sky&quot; checked&gt; N&lt;/label&gt;
+&lt;label&gt;&lt;input type=&quot;radio&quot; name=&quot;sky&quot;&gt; S&lt;/label&gt;&lt;hr&gt;
+&lt;label&gt;&lt;input type=&quot;checkbox&quot;&gt; A&lt;/label&gt;
+&lt;label&gt;&lt;input type=&quot;checkbox&quot;&gt; B&lt;/label&gt;</code></pre><div class="topic-editor" hidden data-edit="Редактируйтны HTML ." data-run="Петкӧдлы результат ." data-retry="Пыртӧй выльысь ."><textarea aria-label="Редактируйтны HTML ." dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Редактируйтны HTML .</button><button type="button" data-reset-topic>Сброс</button></div></div>
+    <div class="topic-result"><h3>Браузер водзын видзӧдӧм .</h3><iframe title="Радио кнопкаяс да ӧшиньяс . · Браузер водзын видзӧдӧм ." src="/w3school/assets/demos/html/form-controls/choices.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="types">
+  <h2>Вуджӧдӧм сикасъяс .</h2>
+  <p>Дата, лыд, диапазон да рӧм быдӧн сетӧны браузерлы торъя управление. Зільӧй быд значение вежны.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML источник</h3><pre dir="ltr"><code>&lt;input type=&quot;date&quot; aria-label=&quot;Date&quot;&gt;
+&lt;input type=&quot;number&quot; min=&quot;0&quot; value=&quot;3&quot; aria-label=&quot;Count&quot;&gt;
+&lt;input type=&quot;range&quot; aria-label=&quot;Angle&quot;&gt;
+&lt;input type=&quot;color&quot; value=&quot;#19786b&quot; aria-label=&quot;Color&quot;&gt;</code></pre><div class="topic-editor" hidden data-edit="Редактируйтны HTML ." data-run="Петкӧдлы результат ." data-retry="Пыртӧй выльысь ."><textarea aria-label="Редактируйтны HTML ." dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Редактируйтны HTML .</button><button type="button" data-reset-topic>Сброс</button></div></div>
+    <div class="topic-result"><h3>Браузер водзын видзӧдӧм .</h3><iframe title="Вуджӧдӧм сикасъяс . · Браузер водзын видзӧдӧм ." src="/w3school/assets/demos/html/form-controls/types.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="fields">
+  <h2>Бӧрйы, даннӧйяслысь список да текстплощадь .</h2>
+  <p>Бӧрйӧм ограничитчӧ бӧрйӧмӧн. Даннӧйяслист сетіс донъяс но примитіс мукӧд текст. Текст юкӧн видзӧ строка торкалӧмъяс.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML источник</h3><pre dir="ltr"><code>&lt;select aria-label=&quot;Sky&quot;&gt;&lt;option&gt;Moon&lt;/option&gt;&lt;option&gt;Mars&lt;/option&gt;&lt;/select&gt;
+&lt;input aria-label=&quot;Sky search&quot; list=&quot;sky&quot;&gt;&lt;datalist id=&quot;sky&quot;&gt;&lt;option value=&quot;Moon&quot;&gt;&lt;/datalist&gt;
+&lt;textarea aria-label=&quot;Notes&quot;&gt;21:00
+Moonrise&lt;/textarea&gt;</code></pre><div class="topic-editor" hidden data-edit="Редактируйтны HTML ." data-run="Петкӧдлы результат ." data-retry="Пыртӧй выльысь ."><textarea aria-label="Редактируйтны HTML ." dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Редактируйтны HTML .</button><button type="button" data-reset-topic>Сброс</button></div></div>
+    <div class="topic-result"><h3>Браузер водзын видзӧдӧм .</h3><iframe title="Бӧрйы, даннӧйяслысь список да текстплощадь . · Браузер водзын видзӧдӧм ." src="/w3school/assets/demos/html/form-controls/fields.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="fieldset">
+  <h2>Группировка йитчӧм юкӧнъяс .</h2>
+  <p>Полевой набор ӧтувтӧ йитчӧм управлениеяс. Сылӧн легендаын нимтӧма группасӧ дзоньнас.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML источник</h3><pre dir="ltr"><code>&lt;fieldset&gt;&lt;legend&gt;UTC&lt;/legend&gt;
+&lt;label&gt;Start &lt;input type=&quot;time&quot;&gt;&lt;/label&gt;
+&lt;label&gt;End &lt;input type=&quot;time&quot;&gt;&lt;/label&gt;&lt;/fieldset&gt;</code></pre><div class="topic-editor" hidden data-edit="Редактируйтны HTML ." data-run="Петкӧдлы результат ." data-retry="Пыртӧй выльысь ."><textarea aria-label="Редактируйтны HTML ." dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Редактируйтны HTML .</button><button type="button" data-reset-topic>Сброс</button></div></div>
+    <div class="topic-result"><h3>Браузер водзын видзӧдӧм .</h3><iframe title="Группировка йитчӧм юкӧнъяс . · Браузер водзын видзӧдӧм ." src="/w3school/assets/demos/html/form-controls/fieldset.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="validation">
+  <h2>Колӧ, диапазон да кузьта .</h2>
+  <p>Пыртöй тыртöм значение да сэсся значение лимитъясысь öтдор. Браузер валидируйтӧм дугдӧ кыкнансӧ.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML источник</h3><pre dir="ltr"><code>&lt;form&gt;&lt;label&gt;1–9 &lt;input type=&quot;number&quot; required min=&quot;1&quot; max=&quot;9&quot;&gt;&lt;/label&gt;
+&lt;button&gt;✓&lt;/button&gt;&lt;/form&gt;</code></pre><div class="topic-editor" hidden data-edit="Редактируйтны HTML ." data-run="Петкӧдлы результат ." data-retry="Пыртӧй выльысь ."><textarea aria-label="Редактируйтны HTML ." dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Редактируйтны HTML .</button><button type="button" data-reset-topic>Сброс</button></div></div>
+    <div class="topic-result"><h3>Браузер водзын видзӧдӧм .</h3><iframe title="Колӧ, диапазон да кузьта . · Браузер водзын видзӧдӧм ." src="/w3school/assets/demos/html/form-controls/validation.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="attributes">
+  <h2>Редактируйтана, сӧмын лыддьысян да ӧтувъя .</h2>
+  <p>Сӧмын медводдза юкӧнсӧ позьӧ редактируйтны. Сӧмын лыддьысян юкӧн сетсьӧ; инвалид юкӧн кольӧма.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML источник</h3><pre dir="ltr"><code>&lt;input aria-label=&quot;A&quot; name=&quot;a&quot; value=&quot;A&quot;&gt;
+&lt;input aria-label=&quot;B&quot; name=&quot;b&quot; value=&quot;B&quot; readonly&gt;
+&lt;input aria-label=&quot;C&quot; name=&quot;c&quot; value=&quot;C&quot; disabled&gt;</code></pre><div class="topic-editor" hidden data-edit="Редактируйтны HTML ." data-run="Петкӧдлы результат ." data-retry="Пыртӧй выльысь ."><textarea aria-label="Редактируйтны HTML ." dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Редактируйтны HTML .</button><button type="button" data-reset-topic>Сброс</button></div></div>
+    <div class="topic-result"><h3>Браузер водзын видзӧдӧм .</h3><iframe title="Редактируйтана, сӧмын лыддьысян да ӧтувъя . · Браузер водзын видзӧдӧм ." src="/w3school/assets/demos/html/form-controls/attributes.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="submission">
+  <h2>Действие, метод да форма перйӧм .</h2>
+  <p>Действие бӧрйӧ локтанін. Кнопка ыстыны вермас бырӧдны форма метод да назначение сӧмын ӧти ыстыны.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML источник</h3><pre dir="ltr"><code>&lt;form action=&quot;/search&quot; method=&quot;get&quot;&gt;
+ &lt;input name=&quot;q&quot; value=&quot;moon&quot;&gt;
+ &lt;button&gt;GET&lt;/button&gt;
+ &lt;button formaction=&quot;/save&quot; formmethod=&quot;post&quot;&gt;POST&lt;/button&gt;
+&lt;/form&gt;</code></pre></div>
+    <div class="topic-result"><h3>Схема</h3><iframe title="Действие, метод да форма перйӧм . · Схема" src="/w3school/assets/demos/html/form-controls/submission.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="button">
+  <h2>Кнопка сикасъяс .</h2>
+  <p>Тип тэчас, сэсся сброс. Кнопка тип кнопка абу встроеннӧй подать действие.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML источник</h3><pre dir="ltr"><code>&lt;form&gt;&lt;input aria-label=&quot;Name&quot; value=&quot;Io&quot;&gt;
+&lt;button type=&quot;reset&quot;&gt;Reset&lt;/button&gt;
+&lt;button type=&quot;button&quot;&gt;Button&lt;/button&gt;&lt;/form&gt;</code></pre><div class="topic-editor" hidden data-edit="Редактируйтны HTML ." data-run="Петкӧдлы результат ." data-retry="Пыртӧй выльысь ."><textarea aria-label="Редактируйтны HTML ." dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Редактируйтны HTML .</button><button type="button" data-reset-topic>Сброс</button></div></div>
+    <div class="topic-result"><h3>Браузер водзын видзӧдӧм .</h3><iframe title="Кнопка сикасъяс . · Браузер водзын видзӧдӧм ." src="/w3school/assets/demos/html/form-controls/button.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<nav class="paging"><a href="/w3school/kv/html/page-layout/"><small>Воддза урок .</small>Макет да лӧсялана дизайн .</a><a href="/w3school/kv/html/input-reference/"><small>Мӧд урок .</small>Вуджӧдӧм сикасъяс да ыстысьӧм йылысь юӧр .</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

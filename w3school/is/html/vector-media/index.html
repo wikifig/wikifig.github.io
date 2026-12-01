@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="is" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>Grafík, myndband og hljóð · HTML í myndum · WikiFig</title>
+<meta name="description" content="Lína, hringur og texti halda hver sínum hnút og kvarða með viewBox.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/is/html/vector-media/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/atlas.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/is/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/is/html/">HTML</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/is/html/vector-media/">Grafík, myndband og hljóð</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="Námskeiðsuppdráttur"><i class="sidebar-icon" aria-hidden="true"></i><span>Námskeiðsuppdráttur</span></summary><nav aria-label="Námskeiðsuppdráttur"><a class="lesson-link" href="/w3school/is/html/"><span>Yfirlit yfir námskeið</span></a><section><h3>Uppbygging og texti</h3><a class="lesson-link" href="/w3school/is/html/first-page/"><span class="ordinal">01</span><span>Hvar byrjar síða?</span></a><a class="lesson-link" href="/w3school/is/html/dom-tree/"><span class="ordinal">02</span><span>Hvernig verða merki að tré?</span></a><a class="lesson-link" href="/w3school/is/html/text/"><span class="ordinal">03</span><span>Gefðu orðum stigveldi</span></a><a class="lesson-link" href="/w3school/is/html/lists/"><span class="ordinal">04</span><span>Hvenær skiptir röðin máli?</span></a></section><section><h3>Tenglar og gögn</h3><a class="lesson-link" href="/w3school/is/html/links/"><span class="ordinal">05</span><span>Hvernig finnur hlekkur markmið sitt?</span></a><a class="lesson-link" href="/w3school/is/html/images/"><span class="ordinal">06</span><span>Hvað gerist ef mynd vantar?</span></a><a class="lesson-link" href="/w3school/is/html/tables/"><span class="ordinal">07</span><span>Lestu töflu eftir röð og dálki</span></a><a class="lesson-link" href="/w3school/is/html/styles/"><span class="ordinal">08</span><span>Hvaða þættir deila stíl?</span></a></section><section><h3>Skipulag og samspil</h3><a class="lesson-link" href="/w3school/is/html/landmarks/"><span class="ordinal">09</span><span>Gefðu síðunni kort</span></a><a class="lesson-link" href="/w3school/is/html/forms/"><span class="ordinal">10</span><span>Tengdu merki við reit</span></a><a class="lesson-link" href="/w3school/is/html/details/"><span class="ordinal">11</span><span>Sýndu dulda athugun</span></a><a class="lesson-link" href="/w3school/is/html/field-guide/"><span class="ordinal">12</span><span>Búðu til þinn eigin vettvangshandbók</span></a></section><section><h3>Myndskreyttir kaflar</h3><a class="lesson-link" href="/w3school/is/html/markup/"><span class="ordinal">13</span><span>Skrár, þættir og eiginleikar</span></a><a class="lesson-link" href="/w3school/is/html/reading/"><span class="ordinal">14</span><span>Texti, tilvitnanir og persónur</span></a><a class="lesson-link" href="/w3school/is/html/type-and-color/"><span class="ordinal">15</span><span>Lestrargerð og blöndun lita</span></a><a class="lesson-link" href="/w3school/is/html/paint/"><span class="ordinal">16</span><span>Litur og CSS</span></a><a class="lesson-link" href="/w3school/is/html/paths/"><span class="ordinal">17</span><span>Tenglar, slóðir og innbyggðar síður</span></a><a class="lesson-link" href="/w3school/is/html/image-tools/"><span class="ordinal">18</span><span>Myndir og móttækilegar heimildir</span></a><a class="lesson-link" href="/w3school/is/html/table-lab/"><span class="ordinal">19</span><span>Líffærafræði borðs</span></a><a class="lesson-link" href="/w3school/is/html/page-layout/"><span class="ordinal">20</span><span>Skipulag og móttækileg hönnun</span></a><a class="lesson-link" href="/w3school/is/html/form-controls/"><span class="ordinal">21</span><span>Að velja formstýringu</span></a><a class="lesson-link" href="/w3school/is/html/input-reference/"><span class="ordinal">22</span><span>Inntakstegundir og upplýsingar um skil</span></a><a class="lesson-link" href="/w3school/is/html/dialogs/"><span class="ordinal">23</span><span>Hnappar, gluggar og fókus</span></a><a class="lesson-link" href="/w3school/is/html/vector-media/" aria-current="page"><span class="ordinal">24</span><span>Grafík, myndband og hljóð</span></a><div class="topic-links" role="group" aria-label="Efni í þessum kafla"><a class="" href="#svg">SVG er form tré</a><a class="" href="#canvas">Striga málar pixla</a><a class="" href="#video">Myndband, plakat og stýringar</a><a class="" href="#audio">Hljóð- og fjölmiðlasnið</a><a class="" href="#tracks">Skýringartextar og aðrar heimildir</a></div><a class="lesson-link" href="/w3school/is/html/inclusive/"><span class="ordinal">25</span><span>Aðgengi með samskiptum</span></a><a class="lesson-link" href="/w3school/is/html/browser-apis/"><span class="ordinal">26</span><span>API vafra í myndum</span></a><a class="lesson-link" href="/w3school/is/html/publishing/"><span class="ordinal">27</span><span>Frammistaða og uppgötvun</span></a></section><section><h3>Verkefni og tilvísun</h3><a class="lesson-link" href="/w3school/is/html/mini-projects/"><span class="ordinal">28</span><span>Átta sjónræn verkefni</span></a><a class="lesson-link" href="/w3school/is/html/field-reference/"><span class="ordinal">29</span><span>Sjónræn HTML tilvísun</span></a><a class="lesson-link" href="/w3school/is/html/reference-map/"><span class="ordinal">30</span><span>Frá spurningu til tilvísunar</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>Grafík, myndband og hljóð</h1></header><section class="topic-card" id="svg">
+  <h2>SVG er form tré</h2>
+  <p>Lína, hringur og texti halda hver sínum hnút og kvarða með viewBox.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML heimild</h3><pre dir="ltr"><code>&lt;svg viewBox=&quot;0 0 160 50&quot; width=&quot;160&quot; role=&quot;img&quot; aria-label=&quot;Orbit&quot;&gt;&lt;path d=&quot;M0 25H160&quot; stroke=&quot;teal&quot;/&gt;&lt;circle cx=&quot;70&quot; cy=&quot;25&quot; r=&quot;16&quot; fill=&quot;#e9a657&quot;/&gt;&lt;text x=&quot;95&quot; y=&quot;30&quot;&gt;Io&lt;/text&gt;&lt;/svg&gt;</code></pre><div class="topic-editor" hidden data-edit="Breyta HTML" data-run="Sýna niðurstöðu" data-retry="Reyndu aftur"><textarea aria-label="Breyta HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Breyta HTML</button><button type="button" data-reset-topic>Endurstilla</button></div></div>
+    <div class="topic-result"><h3>Forskoðun vafra</h3><iframe title="SVG er form tré · Forskoðun vafra" src="/w3school/assets/demos/html/vector-media/svg.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="canvas">
+  <h2>Striga málar pixla</h2>
+  <p>Handritið málar einn rétthyrning í bitmap. Rétthyrningurinn er ekki sérstakur HTML þáttur.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML heimild</h3><pre dir="ltr"><code>&lt;canvas id=&quot;sky&quot; width=&quot;140&quot; height=&quot;65&quot;&gt;&lt;/canvas&gt;
+&lt;script&gt;const ctx = sky.getContext(&quot;2d&quot;);
+ctx.fillStyle = &quot;teal&quot;;
+ctx.fillRect(15, 10, 90, 40);&lt;/script&gt;</code></pre><div class="topic-editor" hidden data-edit="Breyta HTML" data-run="Sýna niðurstöðu" data-retry="Reyndu aftur"><textarea aria-label="Breyta HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Breyta HTML</button><button type="button" data-reset-topic>Endurstilla</button></div></div>
+    <div class="topic-result"><h3>Forskoðun vafra</h3><iframe title="Striga málar pixla · Forskoðun vafra" src="/w3school/assets/demos/html/vector-media/canvas.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="video">
+  <h2>Myndband, plakat og stýringar</h2>
+  <p>Ýttu á play til að sjá plánetuna hreyfast. Veggspjaldið birtist áður en spilun hefst.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML heimild</h3><pre dir="ltr"><code>&lt;video controls playsinline width=&quot;180&quot; poster=&quot;/pages/home/blue-marble.webp&quot; src=&quot;/w3school/assets/media/orbit.webm&quot;&gt;&lt;/video&gt;</code></pre><div class="topic-editor" hidden data-edit="Breyta HTML" data-run="Sýna niðurstöðu" data-retry="Reyndu aftur"><textarea aria-label="Breyta HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Breyta HTML</button><button type="button" data-reset-topic>Endurstilla</button></div></div>
+    <div class="topic-result"><h3>Forskoðun vafra</h3><iframe title="Myndband, plakat og stýringar · Forskoðun vafra" src="/w3school/assets/demos/html/vector-media/video.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="audio">
+  <h2>Hljóð- og fjölmiðlasnið</h2>
+  <p>Ýttu á play til að heyra tvær mismunandi nótur. Heimild segir vafranum skráargerðina áður en hann hleður hljóðinu.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML heimild</h3><pre dir="ltr"><code>&lt;audio controls&gt;&lt;source src=&quot;/w3school/assets/media/orbit.wav&quot; type=&quot;audio/wav&quot;&gt;&lt;/audio&gt;</code></pre><div class="topic-editor" hidden data-edit="Breyta HTML" data-run="Sýna niðurstöðu" data-retry="Reyndu aftur"><textarea aria-label="Breyta HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Breyta HTML</button><button type="button" data-reset-topic>Endurstilla</button></div></div>
+    <div class="topic-result"><h3>Forskoðun vafra</h3><iframe title="Hljóð- og fjölmiðlasnið · Forskoðun vafra" src="/w3school/assets/demos/html/vector-media/audio.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="tracks">
+  <h2>Skýringartextar og aðrar heimildir</h2>
+  <p>Núverandi spilunartími velur táknmynd. Margir frumþættir gera spilara kleift að velja studd snið.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML heimild</h3><pre dir="ltr"><code>&lt;video controls&gt;&lt;source src=&quot;orbit.webm&quot; type=&quot;video/webm&quot;&gt;
+&lt;source src=&quot;orbit.mp4&quot; type=&quot;video/mp4&quot;&gt;
+&lt;track kind=&quot;captions&quot; src=&quot;sky.vtt&quot; srclang=&quot;en&quot; label=&quot;English&quot;&gt;&lt;/video&gt;</code></pre></div>
+    <div class="topic-result"><h3>Skýringarmynd</h3><iframe title="Skýringartextar og aðrar heimildir · Skýringarmynd" src="/w3school/assets/demos/html/vector-media/tracks.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<nav class="paging"><a href="/w3school/is/html/dialogs/"><small>Fyrri kennslustund</small>Hnappar, gluggar og fókus</a><a href="/w3school/is/html/inclusive/"><small>Næsta kennslustund</small>Aðgengi með samskiptum</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

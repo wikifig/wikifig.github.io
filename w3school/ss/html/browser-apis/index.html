@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="ss" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>Ema-API esiphequluli asetitfombeni · HTML etitfombeni · WikiFig</title>
+<meta name="description" content="Chafata lenkinobho. Umphatsi ushintsha node yinye lokuphumako; lelikhasi lelisele lihlala endzaweni yalo.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/ss/html/browser-apis/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/atlas.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/ss/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/ss/html/">HTML</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/ss/html/browser-apis/">Ema-API esiphequluli asetitfombeni</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="Luhlaka lwesifundvo"><i class="sidebar-icon" aria-hidden="true"></i><span>Luhlaka lwesifundvo</span></summary><nav aria-label="Luhlaka lwesifundvo"><a class="lesson-link" href="/w3school/ss/html/"><span>Umbiko jikelele wesifundvo</span></a><section><h3>Sakhiwo kanye nembhalo</h3><a class="lesson-link" href="/w3school/ss/html/first-page/"><span class="ordinal">01</span><span>Likhasi licala kuphi?</span></a><a class="lesson-link" href="/w3school/ss/html/dom-tree/"><span class="ordinal">02</span><span>Emathegi aba njani sihlahla?</span></a><a class="lesson-link" href="/w3school/ss/html/text/"><span class="ordinal">03</span><span>Niketa emagama luhlelo lwetigaba</span></a><a class="lesson-link" href="/w3school/ss/html/lists/"><span class="ordinal">04</span><span>Kubaluleke nini ku-oda?</span></a></section><section><h3>Tikhonjiso kanye nemininingwane</h3><a class="lesson-link" href="/w3school/ss/html/links/"><span class="ordinal">05</span><span>Sixhumanisi sitfola njani lisu laso?</span></a><a class="lesson-link" href="/w3school/ss/html/images/"><span class="ordinal">06</span><span>Kwentekani nangabe sitfombe singekho?</span></a><a class="lesson-link" href="/w3school/ss/html/tables/"><span class="ordinal">07</span><span>Fundza lithebula ngemugca nangekholomu</span></a><a class="lesson-link" href="/w3school/ss/html/styles/"><span class="ordinal">08</span><span>Ngutiphi tintfo letihlanganyela sitayela?</span></a></section><section><h3>Layout kanye nekusebentisana</h3><a class="lesson-link" href="/w3school/ss/html/landmarks/"><span class="ordinal">09</span><span>Niketa lelikhasi libalave</span></a><a class="lesson-link" href="/w3school/ss/html/forms/"><span class="ordinal">10</span><span>Xhuma ilebuli enkhundleni</span></a><a class="lesson-link" href="/w3school/ss/html/details/"><span class="ordinal">11</span><span>Veta lokubonwako lokufihlekile</span></a><a class="lesson-link" href="/w3school/ss/html/field-guide/"><span class="ordinal">12</span><span>Yakha umhlahlandlela wakho wensimu .</span></a></section><section><h3>Tehluko letinemifanekiso</h3><a class="lesson-link" href="/w3school/ss/html/markup/"><span class="ordinal">13</span><span>Emafayela, tintfo kanye netimfanelo</span></a><a class="lesson-link" href="/w3school/ss/html/reading/"><span class="ordinal">14</span><span>Umbhalo, ticaphuni kanye netinhlamvu</span></a><a class="lesson-link" href="/w3school/ss/html/type-and-color/"><span class="ordinal">15</span><span>Luhlobo lwekufundza kanye nekuhlanganisa imibala</span></a><a class="lesson-link" href="/w3school/ss/html/paint/"><span class="ordinal">16</span><span>Umbala kanye ne-CSS</span></a><a class="lesson-link" href="/w3school/ss/html/paths/"><span class="ordinal">17</span><span>Tikhonjiso, tindlela kanye nemakhasi lafakwe ngaphakathi</span></a><a class="lesson-link" href="/w3school/ss/html/image-tools/"><span class="ordinal">18</span><span>Titfombe kanye nemitfombo lephendvulako</span></a><a class="lesson-link" href="/w3school/ss/html/table-lab/"><span class="ordinal">19</span><span>I-Anatomy yetafula</span></a><a class="lesson-link" href="/w3school/ss/html/page-layout/"><span class="ordinal">20</span><span>Layout kanye nekuklama lokuphendvulako</span></a><a class="lesson-link" href="/w3school/ss/html/form-controls/"><span class="ordinal">21</span><span>Kukhetsa kulawula lifomu</span></a><a class="lesson-link" href="/w3school/ss/html/input-reference/"><span class="ordinal">22</span><span>Tinhlobo tekufaka kanye nemininingwane yekuletsa</span></a><a class="lesson-link" href="/w3school/ss/html/dialogs/"><span class="ordinal">23</span><span>Tinkinobho, tinkhulumomphendvulwano kanye nekugcila</span></a><a class="lesson-link" href="/w3school/ss/html/vector-media/"><span class="ordinal">24</span><span>Imifanekiso, ividiyo kanye nemsindvo</span></a><a class="lesson-link" href="/w3school/ss/html/inclusive/"><span class="ordinal">25</span><span>Kufinyeleleka ngekusebentisana</span></a><a class="lesson-link" href="/w3school/ss/html/browser-apis/" aria-current="page"><span class="ordinal">26</span><span>Ema-API esiphequluli asetitfombeni</span></a><div class="topic-links" role="group" aria-label="Tihloko letikulesisahluko ."><a class="" href="#javascript">Maka, umcimbi, kuvuselela</a><a class="" href="#geolocation">Indzawo yemhlaba kanye nemvume</a><a class="" href="#drag">Dvonsa bese ulahla</a><a class="" href="#popover">Kuvula nekucosha i-popover</a><a class="" href="#storage">Sitoreji sendzawo neseshini</a><a class="" href="#worker">Kususa umsebenti kusuka ku-thread lenkhulu</a><a class="" href="#events">Imicimbi letfunyelwe yiseva</a></div><a class="lesson-link" href="/w3school/ss/html/publishing/"><span class="ordinal">27</span><span>Kusebenta kanye nekutfolakala</span></a></section><section><h3>Emaphrojekthi kanye netikhombo</h3><a class="lesson-link" href="/w3school/ss/html/mini-projects/"><span class="ordinal">28</span><span>Emaphrojekthi lasiphohlongo labonakalako</span></a><a class="lesson-link" href="/w3school/ss/html/field-reference/"><span class="ordinal">29</span><span>Sikhombo se-HTML lesibonakalako</span></a><a class="lesson-link" href="/w3school/ss/html/reference-map/"><span class="ordinal">30</span><span>Kusuka embutweni kuya enkhomba</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>Ema-API esiphequluli asetitfombeni</h1></header><section class="topic-card" id="javascript">
+  <h2>Maka, umcimbi, kuvuselela</h2>
+  <p>Chafata lenkinobho. Umphatsi ushintsha node yinye lokuphumako; lelikhasi lelisele lihlala endzaweni yalo.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Umtfombo we-HTML</h3><pre dir="ltr"><code>&lt;button id=&quot;add&quot;&gt;+1&lt;/button&gt; &lt;output id=&quot;n&quot;&gt;0&lt;/output&gt;
+&lt;script&gt;add.onclick = () =&gt; { n.value = Number(n.value) + 1 };&lt;/script&gt;</code></pre><div class="topic-editor" hidden data-edit="Hlela i-HTML" data-run="Khombisa umphumela" data-retry="Zama futsi"><textarea aria-label="Hlela i-HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Hlela i-HTML</button><button type="button" data-reset-topic>Setha kabusha</button></div></div>
+    <div class="topic-result"><h3>Kubuka ngaphambilini kwesiphequluli</h3><iframe title="Maka, umcimbi, kuvuselela · Kubuka ngaphambilini kwesiphequluli" src="/w3school/assets/demos/html/browser-apis/javascript.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="geolocation">
+  <h2>Indzawo yemhlaba kanye nemvume</h2>
+  <p>Siphequluli sicela imvume ngaphambi kwekutsi sibuyisele emakhodi. Leti tikhonjiso tesampula tikhombisa imphendvulo yemphumelelo.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>JavaScript</h3><pre dir="ltr"><code>navigator.geolocation.getCurrentPosition(
+  p =&gt; draw(p.coords.latitude, p.coords.longitude),
+  e =&gt; showError(e.code)
+);</code></pre></div>
+    <div class="topic-result"><h3>Umdvwebo</h3><iframe title="Indzawo yemhlaba kanye nemvume · Umdvwebo" src="/w3school/assets/demos/html/browser-apis/geolocation.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="drag">
+  <h2>Dvonsa bese ulahla</h2>
+  <p>Dvonsa inkhanyeti uye kulelihlosi nobe uyikhetse ngekutsi uchafate. Lijoka lekwehla likhansela i-dragover kute lingakwamukela lekwehla.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Umtfombo we-HTML</h3><pre dir="ltr"><code>&lt;button draggable=&quot;true&quot; id=&quot;star&quot;&gt;★&lt;/button&gt;
+&lt;button id=&quot;zone&quot;&gt;▢&lt;/button&gt;
+&lt;script&gt;
+star.ondragstart = e =&gt; e.dataTransfer.setData(&quot;text/plain&quot;,&quot;★&quot;);
+zone.ondragover = e =&gt; e.preventDefault();
+zone.ondrop = e =&gt; { e.preventDefault(); zone.textContent=e.dataTransfer.getData(&quot;text/plain&quot;); };
+star.onclick = () =&gt; zone.focus(); zone.onclick = () =&gt; zone.textContent=&quot;★&quot;;
+&lt;/script&gt;</code></pre><div class="topic-editor" hidden data-edit="Hlela i-HTML" data-run="Khombisa umphumela" data-retry="Zama futsi"><textarea aria-label="Hlela i-HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Hlela i-HTML</button><button type="button" data-reset-topic>Setha kabusha</button></div></div>
+    <div class="topic-result"><h3>Kubuka ngaphambilini kwesiphequluli</h3><iframe title="Dvonsa bese ulahla · Kubuka ngaphambilini kwesiphequluli" src="/w3school/assets/demos/html/browser-apis/drag.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="popover">
+  <h2>Kuvula nekucosha i-popover</h2>
+  <p>Vula inothi, bese ucindezela Escape nobe uchafate ngaphandle. I-popover ingalahlwa ngaphandle kwesiphatsi semcimbi wesiko.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Umtfombo we-HTML</h3><pre dir="ltr"><code>&lt;button popovertarget=&quot;note&quot;&gt;☾ ?&lt;/button&gt;
+&lt;div popover id=&quot;note&quot;&gt;☾　21:00 UTC&lt;/div&gt;</code></pre><div class="topic-editor" hidden data-edit="Hlela i-HTML" data-run="Khombisa umphumela" data-retry="Zama futsi"><textarea aria-label="Hlela i-HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Hlela i-HTML</button><button type="button" data-reset-topic>Setha kabusha</button></div></div>
+    <div class="topic-result"><h3>Kubuka ngaphambilini kwesiphequluli</h3><iframe title="Kuvula nekucosha i-popover · Kubuka ngaphambilini kwesiphequluli" src="/w3school/assets/demos/html/browser-apis/popover.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="storage">
+  <h2>Sitoreji sendzawo neseshini</h2>
+  <p>Bobabili bagcina tintambo ngekhiye. Sitoreji sendzawo singaphila ngetulu kwethebhu; sitoreji seseshini kungokwaleyo seshini yethebhu. Emabhokisi akhombisa ukhiye logciniwe kanye nenani lalo lelibuyiselwe.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>JavaScript</h3><pre dir="ltr"><code>localStorage.setItem(&quot;sky&quot;,&quot;Moon&quot;);
+localStorage.getItem(&quot;sky&quot;); // &quot;Moon&quot;
+sessionStorage.setItem(&quot;step&quot;,&quot;2&quot;);</code></pre></div>
+    <div class="topic-result"><h3>Umdvwebo</h3><iframe title="Sitoreji sendzawo neseshini · Umdvwebo" src="/w3school/assets/demos/html/browser-apis/storage.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="worker">
+  <h2>Kususa umsebenti kusuka ku-thread lenkhulu</h2>
+  <p>Tfumela inombolo kusisebenti bese utfola umphumela njengemlayeto. Umsebenti asikhoni kuvuselela lombhalo ngco.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>JavaScript</h3><pre dir="ltr"><code>// main.js
+const w = new Worker(&quot;double.js&quot;);
+w.onmessage = e =&gt; display(e.data);
+w.postMessage(21);
+// double.js
+onmessage = e =&gt; postMessage(e.data * 2);</code></pre></div>
+    <div class="topic-result"><h3>Umdvwebo</h3><iframe title="Kususa umsebenti kusuka ku-thread lenkhulu · Umdvwebo" src="/w3school/assets/demos/html/browser-apis/worker.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="events">
+  <h2>Imicimbi letfunyelwe yiseva</h2>
+  <p>Kuxhumana lokukodwa lokuphikelelako kuthwala imicimbi leminyenti kusuka kuseva kuya kusiphequluli. Chafata umcibisholo kute ubone umfanekiso wendzawo wemfudlana.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>JavaScript</h3><pre dir="ltr"><code>const stream = new EventSource(&quot;/sky-stream&quot;);
+stream.onmessage = e =&gt; display(e.data);
+// server: text/event-stream
+// data: 21:01 followed by a blank line</code></pre></div>
+    <div class="topic-result"><h3>Umdvwebo</h3><iframe title="Imicimbi letfunyelwe yiseva · Umdvwebo" src="/w3school/assets/demos/html/browser-apis/events.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<nav class="paging"><a href="/w3school/ss/html/inclusive/"><small>Sifundvo lesengcile</small>Kufinyeleleka ngekusebentisana</a><a href="/w3school/ss/html/publishing/"><small>Sifundvo lesilandzelako</small>Kusebenta kanye nekutfolakala</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

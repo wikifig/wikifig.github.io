@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="min" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>Color and CSS · HTML dalam gambar · WikiFig</title>
+<meta name="description" content="Hanyo unsur nan mambaok atribut gaya nan barubah warna.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/min/html/paint/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/atlas.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/min/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/min/html/">HTML</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/min/html/paint/">Color and CSS</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="Garih gadang kursus"><i class="sidebar-icon" aria-hidden="true"></i><span>Garih gadang kursus</span></summary><nav aria-label="Garih gadang kursus"><a class="lesson-link" href="/w3school/min/html/"><span>Gambaran kursus</span></a><section><h3>Struktur jo teks</h3><a class="lesson-link" href="/w3school/min/html/first-page/"><span class="ordinal">01</span><span>Dima suatu halaman dimulai?</span></a><a class="lesson-link" href="/w3school/min/html/dom-tree/"><span class="ordinal">02</span><span>Baa caronyo tag manjadi pohon?</span></a><a class="lesson-link" href="/w3school/min/html/text/"><span class="ordinal">03</span><span>Agiah kato-kato hierarki</span></a><a class="lesson-link" href="/w3school/min/html/lists/"><span class="ordinal">04</span><span>Bilo urutan tu paralu?</span></a></section><section><h3>Tautan jo data</h3><a class="lesson-link" href="/w3school/min/html/links/"><span class="ordinal">05</span><span>Baa caronyo link mancari sasarannyo?</span></a><a class="lesson-link" href="/w3school/min/html/images/"><span class="ordinal">06</span><span>Apo nan tajadi kalau ado gambar nan hilang?</span></a><a class="lesson-link" href="/w3school/min/html/tables/"><span class="ordinal">07</span><span>Baco tabel manuruik barih jo kolom</span></a><a class="lesson-link" href="/w3school/min/html/styles/"><span class="ordinal">08</span><span>Unsur-unsur mano nan babagi gaya?</span></a></section><section><h3>Tata letak jo interaksi</h3><a class="lesson-link" href="/w3school/min/html/landmarks/"><span class="ordinal">09</span><span>Agiah halaman tu peta</span></a><a class="lesson-link" href="/w3school/min/html/forms/"><span class="ordinal">10</span><span>Hubuangkan label ka bidang</span></a><a class="lesson-link" href="/w3school/min/html/details/"><span class="ordinal">11</span><span>Ungkapkan pangamatan nan tasuruak</span></a><a class="lesson-link" href="/w3school/min/html/field-guide/"><span class="ordinal">12</span><span>Buek panduan lapangan surang .</span></a></section><section><h3>Bab-bab nan digambarkan</h3><a class="lesson-link" href="/w3school/min/html/markup/"><span class="ordinal">13</span><span>Berkas, unsur jo atribut</span></a><a class="lesson-link" href="/w3school/min/html/reading/"><span class="ordinal">14</span><span>Teks, kutipan jo karakter</span></a><a class="lesson-link" href="/w3school/min/html/type-and-color/"><span class="ordinal">15</span><span>Jenis mambaco jo mancampua warna .</span></a><a class="lesson-link" href="/w3school/min/html/paint/" aria-current="page"><span class="ordinal">16</span><span>Color and CSS</span></a><div class="topic-links" role="group" aria-label="Topik dalam bab ko ."><a class="" href="#inline">Inline styles</a><a class="" href="#color">RGB, HEX and HSL</a><a class="" href="#alpha">Saluran opasitas jo warna</a><a class="" href="#sheets">CSS dalam jo lua</a><a class="" href="#classes">Classes and IDs</a><a class="" href="#link-state">Link colors and states</a></div><a class="lesson-link" href="/w3school/min/html/paths/"><span class="ordinal">17</span><span>Tautan, jalur jo laman nan tatanam</span></a><a class="lesson-link" href="/w3school/min/html/image-tools/"><span class="ordinal">18</span><span>Gambar jo sumber nan tanggap</span></a><a class="lesson-link" href="/w3school/min/html/table-lab/"><span class="ordinal">19</span><span>Anatomi meja</span></a><a class="lesson-link" href="/w3school/min/html/page-layout/"><span class="ordinal">20</span><span>Tata letak jo desain nan tanggap</span></a><a class="lesson-link" href="/w3school/min/html/form-controls/"><span class="ordinal">21</span><span>Mamiliah kontrol bantuak</span></a><a class="lesson-link" href="/w3school/min/html/input-reference/"><span class="ordinal">22</span><span>Jinih masuak jo rincian kiriman</span></a><a class="lesson-link" href="/w3school/min/html/dialogs/"><span class="ordinal">23</span><span>Tombol, dialog jo fokus</span></a><a class="lesson-link" href="/w3school/min/html/vector-media/"><span class="ordinal">24</span><span>Grafis, video jo suaro</span></a><a class="lesson-link" href="/w3school/min/html/inclusive/"><span class="ordinal">25</span><span>Aksesibilitas jo interaksi</span></a><a class="lesson-link" href="/w3school/min/html/browser-apis/"><span class="ordinal">26</span><span>API panjalajah dalam gambar</span></a><a class="lesson-link" href="/w3school/min/html/publishing/"><span class="ordinal">27</span><span>Kinerja jo panamuan</span></a></section><section><h3>Proyek jo rujukan</h3><a class="lesson-link" href="/w3school/min/html/mini-projects/"><span class="ordinal">28</span><span>Lapan proyek visual</span></a><a class="lesson-link" href="/w3school/min/html/field-reference/"><span class="ordinal">29</span><span>Rujukan HTML visual</span></a><a class="lesson-link" href="/w3school/min/html/reference-map/"><span class="ordinal">30</span><span>Dari tanyo ka rujukan .</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>Color and CSS</h1></header><section class="topic-card" id="inline">
+  <h2>Inline styles</h2>
+  <p>Hanyo unsur nan mambaok atribut gaya nan barubah warna.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Sumber HTML</h3><pre dir="ltr"><code>&lt;b&gt;Moon&lt;/b&gt; · &lt;b style=&quot;color:teal&quot;&gt;Moon&lt;/b&gt;</code></pre><div class="topic-editor" hidden data-edit="Suntiang HTML" data-run="Tunjuakkan hasil" data-retry="Cubo baliak"><textarea aria-label="Suntiang HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Suntiang HTML</button><button type="button" data-reset-topic>Atur ulang</button></div></div>
+    <div class="topic-result"><h3>Pratinjau panjalajah</h3><iframe title="Inline styles · Pratinjau panjalajah" src="/w3school/assets/demos/html/paint/inline.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="color">
+  <h2>RGB, HEX and HSL</h2>
+  <p>Tigo notasi manggambarkan teal nan samo persis. Dalam RGB, duo saluran tarakhia mambarikan kontribusi nan samo.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Sumber HTML</h3><pre dir="ltr"><code>&lt;b style=&quot;background:rgb(0,128,128)&quot;&gt;RGB&lt;/b&gt;
+&lt;b style=&quot;background:#008080&quot;&gt;HEX&lt;/b&gt;
+&lt;b style=&quot;background:hsl(180 100% 25%)&quot;&gt;HSL&lt;/b&gt;</code></pre></div>
+    <div class="topic-result"><h3>Gambar</h3><iframe title="RGB, HEX and HSL · Gambar" src="/w3school/assets/demos/html/paint/color.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="alpha">
+  <h2>Saluran opasitas jo warna</h2>
+  <p>Hold the color constant. Maningkek alfa mambuliahkan kurang dari latar balakang manunjuakan malalui.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Sumber HTML</h3><pre dir="ltr"><code>&lt;div style=&quot;background:rgb(0 128 128 / .2)&quot;&gt;20%&lt;/div&gt;
+&lt;div style=&quot;background:rgb(0 128 128 / .5)&quot;&gt;50%&lt;/div&gt;
+&lt;div style=&quot;background:rgb(0 128 128 / 1)&quot;&gt;100%&lt;/div&gt;</code></pre><div class="topic-editor" hidden data-edit="Suntiang HTML" data-run="Tunjuakkan hasil" data-retry="Cubo baliak"><textarea aria-label="Suntiang HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Suntiang HTML</button><button type="button" data-reset-topic>Atur ulang</button></div></div>
+    <div class="topic-result"><h3>Pratinjau panjalajah</h3><iframe title="Saluran opasitas jo warna · Pratinjau panjalajah" src="/w3school/assets/demos/html/paint/alpha.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="sheets">
+  <h2>CSS dalam jo lua</h2>
+  <p>Sabuah unsur gaya hiduik dalam ciek dokumen. Sabuah lembar gaya nan dihubuangkan dapek maagiah banyak laman nan samo.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Sumber HTML</h3><pre dir="ltr"><code>&lt;link rel=&quot;stylesheet&quot; href=&quot;atlas.css&quot;&gt;
+&lt;style&gt;p { color: teal }&lt;/style&gt;</code></pre></div>
+    <div class="topic-result"><h3>Gambar</h3><iframe title="CSS dalam jo lua · Gambar" src="/w3school/assets/demos/html/paint/sheets.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="classes">
+  <h2>Classes and IDs</h2>
+  <p>Sabuah kelas dapek mangalompokkan babarapo unsur. ID mangidentifikasi ciek elemen dalam laman.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Sumber HTML</h3><pre dir="ltr"><code>&lt;style&gt;.star{color:teal} #pole{border:2px solid}&lt;/style&gt;
+&lt;b class=&quot;star&quot;&gt;A&lt;/b&gt; &lt;b class=&quot;star&quot; id=&quot;pole&quot;&gt;B&lt;/b&gt;</code></pre><div class="topic-editor" hidden data-edit="Suntiang HTML" data-run="Tunjuakkan hasil" data-retry="Cubo baliak"><textarea aria-label="Suntiang HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Suntiang HTML</button><button type="button" data-reset-topic>Atur ulang</button></div></div>
+    <div class="topic-result"><h3>Pratinjau panjalajah</h3><iframe title="Classes and IDs · Pratinjau panjalajah" src="/w3school/assets/demos/html/paint/classes.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="link-state">
+  <h2>Link colors and states</h2>
+  <p>Arahkan kursor ka ateh tautan atau fokuskannyo manggunoan Tab untuak mancaliak parubahan kaadaan.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Sumber HTML</h3><pre dir="ltr"><code>&lt;style&gt;a{color:teal} a:hover,a:focus{color:tomato}&lt;/style&gt;
+&lt;a href=&quot;#moon&quot;&gt;Moon ↓&lt;/a&gt;&lt;p id=&quot;moon&quot;&gt;☾&lt;/p&gt;</code></pre><div class="topic-editor" hidden data-edit="Suntiang HTML" data-run="Tunjuakkan hasil" data-retry="Cubo baliak"><textarea aria-label="Suntiang HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Suntiang HTML</button><button type="button" data-reset-topic>Atur ulang</button></div></div>
+    <div class="topic-result"><h3>Pratinjau panjalajah</h3><iframe title="Link colors and states · Pratinjau panjalajah" src="/w3school/assets/demos/html/paint/link-state.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<nav class="paging"><a href="/w3school/min/html/type-and-color/"><small>Pelajaran sabalunnyo</small>Jenis mambaco jo mancampua warna .</a><a href="/w3school/min/html/paths/"><small>Palajaran barikuiknyo</small>Tautan, jalur jo laman nan tatanam</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

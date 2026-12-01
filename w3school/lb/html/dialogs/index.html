@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="lb" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>Knäppercher, Dialogen a Fokus · HTML a Biller · WikiFig</title>
+<meta name="description" content="Öffnen den Dialog. Wärend et modal ass, bleift de Fokus dobannen; den zoumaachen Knäppchen oder Escape bréngt Iech op d&#x27;Säit zréck.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/lb/html/dialogs/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/atlas.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/lb/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/lb/html/">HTML</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/lb/html/dialogs/">Knäppercher, Dialogen a Fokus</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="Course Iwwerleeung"><i class="sidebar-icon" aria-hidden="true"></i><span>Course Iwwerleeung</span></summary><nav aria-label="Course Iwwerleeung"><a class="lesson-link" href="/w3school/lb/html/"><span>Course Iwwersiicht</span></a><section><h3>Struktur an Text</h3><a class="lesson-link" href="/w3school/lb/html/first-page/"><span class="ordinal">01</span><span>Wou fänkt eng Säit un?</span></a><a class="lesson-link" href="/w3school/lb/html/dom-tree/"><span class="ordinal">02</span><span>Wéi ginn Tags e Bam?</span></a><a class="lesson-link" href="/w3school/lb/html/text/"><span class="ordinal">03</span><span>Gitt Wierder eng Hierarchie</span></a><a class="lesson-link" href="/w3school/lb/html/lists/"><span class="ordinal">04</span><span>Wéini ass d&#x27;Uerdnung wichteg?</span></a></section><section><h3>Linken an Daten</h3><a class="lesson-link" href="/w3school/lb/html/links/"><span class="ordinal">05</span><span>Wéi fënnt e Link säin Zil?</span></a><a class="lesson-link" href="/w3school/lb/html/images/"><span class="ordinal">06</span><span>Wat geschitt wann e Bild fehlt?</span></a><a class="lesson-link" href="/w3school/lb/html/tables/"><span class="ordinal">07</span><span>Liest eng Tabell no Zeil a Kolonn</span></a><a class="lesson-link" href="/w3school/lb/html/styles/"><span class="ordinal">08</span><span>Wéi eng Elementer deelen e Stil?</span></a></section><section><h3>Layout an Interaktioun</h3><a class="lesson-link" href="/w3school/lb/html/landmarks/"><span class="ordinal">09</span><span>Gitt der Säit eng Kaart</span></a><a class="lesson-link" href="/w3school/lb/html/forms/"><span class="ordinal">10</span><span>Connect engem Label zu engem Terrain</span></a><a class="lesson-link" href="/w3school/lb/html/details/"><span class="ordinal">11</span><span>Opzeweisen eng verstoppt Observatioun</span></a><a class="lesson-link" href="/w3school/lb/html/field-guide/"><span class="ordinal">12</span><span>Baut Ären eegene Feldguide</span></a></section><section><h3>Illustréiert Kapitelen</h3><a class="lesson-link" href="/w3school/lb/html/markup/"><span class="ordinal">13</span><span>Dateien, Elementer an Attributer</span></a><a class="lesson-link" href="/w3school/lb/html/reading/"><span class="ordinal">14</span><span>Text, Zitater a Charaktere</span></a><a class="lesson-link" href="/w3school/lb/html/type-and-color/"><span class="ordinal">15</span><span>Liesen Typ a Vermëschung Faarwen</span></a><a class="lesson-link" href="/w3school/lb/html/paint/"><span class="ordinal">16</span><span>Faarf an CSS</span></a><a class="lesson-link" href="/w3school/lb/html/paths/"><span class="ordinal">17</span><span>Linken, Weeër an embedded Säiten</span></a><a class="lesson-link" href="/w3school/lb/html/image-tools/"><span class="ordinal">18</span><span>Biller a reaktiounsfäeger Quellen</span></a><a class="lesson-link" href="/w3school/lb/html/table-lab/"><span class="ordinal">19</span><span>Anatomie vun engem Dësch</span></a><a class="lesson-link" href="/w3school/lb/html/page-layout/"><span class="ordinal">20</span><span>Layout a reaktiounsfäeger Design</span></a><a class="lesson-link" href="/w3school/lb/html/form-controls/"><span class="ordinal">21</span><span>Wiel vun enger Form Kontroll</span></a><a class="lesson-link" href="/w3school/lb/html/input-reference/"><span class="ordinal">22</span><span>Input Zorten an Soumissioun Detailer</span></a><a class="lesson-link" href="/w3school/lb/html/dialogs/" aria-current="page"><span class="ordinal">23</span><span>Knäppercher, Dialogen a Fokus</span></a><div class="topic-links" role="group" aria-label="Themen an dësem Kapitel"><a class="" href="#dialog">Modal Dialogen</a><a class="" href="#progress">Fortschrëtt a Miessung</a><a class="" href="#output">Vun Input bis Ausgang</a></div><a class="lesson-link" href="/w3school/lb/html/vector-media/"><span class="ordinal">24</span><span>Grafiken, Video an Toun</span></a><a class="lesson-link" href="/w3school/lb/html/inclusive/"><span class="ordinal">25</span><span>Accessibilitéit duerch Interaktioun</span></a><a class="lesson-link" href="/w3school/lb/html/browser-apis/"><span class="ordinal">26</span><span>Browser APIs a Biller</span></a><a class="lesson-link" href="/w3school/lb/html/publishing/"><span class="ordinal">27</span><span>Leeschtung an Entdeckung</span></a></section><section><h3>Projeten a Referenz</h3><a class="lesson-link" href="/w3school/lb/html/mini-projects/"><span class="ordinal">28</span><span>Aacht visuell Projeten</span></a><a class="lesson-link" href="/w3school/lb/html/field-reference/"><span class="ordinal">29</span><span>Visuell HTML Referenz</span></a><a class="lesson-link" href="/w3school/lb/html/reference-map/"><span class="ordinal">30</span><span>Vun der Fro op d&#x27;Referenz</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>Knäppercher, Dialogen a Fokus</h1></header><section class="topic-card" id="dialog">
+  <h2>Modal Dialogen</h2>
+  <p>Öffnen den Dialog. Wärend et modal ass, bleift de Fokus dobannen; den zoumaachen Knäppchen oder Escape bréngt Iech op d&#x27;Säit zréck.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML Quell</h3><pre dir="ltr"><code>&lt;button id=&quot;show&quot;&gt;☾ …&lt;/button&gt;
+&lt;dialog id=&quot;info&quot;&gt;&lt;p&gt;Moon · 21:00&lt;/p&gt;&lt;form method=&quot;dialog&quot;&gt;&lt;button&gt;×&lt;/button&gt;&lt;/form&gt;&lt;/dialog&gt;
+&lt;script&gt;show.onclick = () =&gt; info.showModal();&lt;/script&gt;</code></pre><div class="topic-editor" hidden data-edit="HTML änneren" data-run="Resultat weisen" data-retry="Probéiert nach eng Kéier"><textarea aria-label="HTML änneren" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTML änneren</button><button type="button" data-reset-topic>Zerécksetzen</button></div></div>
+    <div class="topic-result"><h3>Browser Virschau</h3><iframe title="Modal Dialogen · Browser Virschau" src="/w3school/assets/demos/html/dialogs/dialog.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="progress">
+  <h2>Fortschrëtt a Miessung</h2>
+  <p>Fortschrëtt Bunnen Ofschloss. Meter moosst e Wäert bannent engem bekannte Beräich, wéi Visibilitéit.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML Quell</h3><pre dir="ltr"><code>&lt;label&gt;3/5 &lt;progress max=&quot;5&quot; value=&quot;3&quot;&gt;&lt;/progress&gt;&lt;/label&gt;&lt;br&gt;
+&lt;label&gt;7/10 &lt;meter min=&quot;0&quot; max=&quot;10&quot; value=&quot;7&quot;&gt;&lt;/meter&gt;&lt;/label&gt;</code></pre><div class="topic-editor" hidden data-edit="HTML änneren" data-run="Resultat weisen" data-retry="Probéiert nach eng Kéier"><textarea aria-label="HTML änneren" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTML änneren</button><button type="button" data-reset-topic>Zerécksetzen</button></div></div>
+    <div class="topic-result"><h3>Browser Virschau</h3><iframe title="Fortschrëtt a Miessung · Browser Virschau" src="/w3school/assets/demos/html/dialogs/progress.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="output">
+  <h2>Vun Input bis Ausgang</h2>
+  <p>Beweegt de Schieber. All Input Event kopéiert den neie Wäert an d&#x27;Ausgab.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML Quell</h3><pre dir="ltr"><code>&lt;input id=&quot;angle&quot; aria-label=&quot;Angle&quot; type=&quot;range&quot; min=&quot;0&quot; max=&quot;90&quot; value=&quot;30&quot;&gt;
+&lt;output id=&quot;deg&quot; for=&quot;angle&quot;&gt;30°&lt;/output&gt;
+&lt;script&gt;angle.oninput = () =&gt; deg.value = angle.value + &quot;°&quot;;&lt;/script&gt;</code></pre><div class="topic-editor" hidden data-edit="HTML änneren" data-run="Resultat weisen" data-retry="Probéiert nach eng Kéier"><textarea aria-label="HTML änneren" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTML änneren</button><button type="button" data-reset-topic>Zerécksetzen</button></div></div>
+    <div class="topic-result"><h3>Browser Virschau</h3><iframe title="Vun Input bis Ausgang · Browser Virschau" src="/w3school/assets/demos/html/dialogs/output.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<nav class="paging"><a href="/w3school/lb/html/input-reference/"><small>Virdrun Lektioun</small>Input Zorten an Soumissioun Detailer</a><a href="/w3school/lb/html/vector-media/"><small>Nächst Lektioun</small>Grafiken, Video an Toun</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

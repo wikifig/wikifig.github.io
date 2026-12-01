@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="min" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>Mamiliah kontrol bantuak · HTML dalam gambar · WikiFig</title>
+<meta name="description" content="Tombol radio jo namo nan samo mambagi ciek pilihan. Kotak centang kaduonyo dapek dipiliah.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/min/html/form-controls/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/atlas.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/min/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/min/html/">HTML</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/min/html/form-controls/">Mamiliah kontrol bantuak</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="Garih gadang kursus"><i class="sidebar-icon" aria-hidden="true"></i><span>Garih gadang kursus</span></summary><nav aria-label="Garih gadang kursus"><a class="lesson-link" href="/w3school/min/html/"><span>Gambaran kursus</span></a><section><h3>Struktur jo teks</h3><a class="lesson-link" href="/w3school/min/html/first-page/"><span class="ordinal">01</span><span>Dima suatu halaman dimulai?</span></a><a class="lesson-link" href="/w3school/min/html/dom-tree/"><span class="ordinal">02</span><span>Baa caronyo tag manjadi pohon?</span></a><a class="lesson-link" href="/w3school/min/html/text/"><span class="ordinal">03</span><span>Agiah kato-kato hierarki</span></a><a class="lesson-link" href="/w3school/min/html/lists/"><span class="ordinal">04</span><span>Bilo urutan tu paralu?</span></a></section><section><h3>Tautan jo data</h3><a class="lesson-link" href="/w3school/min/html/links/"><span class="ordinal">05</span><span>Baa caronyo link mancari sasarannyo?</span></a><a class="lesson-link" href="/w3school/min/html/images/"><span class="ordinal">06</span><span>Apo nan tajadi kalau ado gambar nan hilang?</span></a><a class="lesson-link" href="/w3school/min/html/tables/"><span class="ordinal">07</span><span>Baco tabel manuruik barih jo kolom</span></a><a class="lesson-link" href="/w3school/min/html/styles/"><span class="ordinal">08</span><span>Unsur-unsur mano nan babagi gaya?</span></a></section><section><h3>Tata letak jo interaksi</h3><a class="lesson-link" href="/w3school/min/html/landmarks/"><span class="ordinal">09</span><span>Agiah halaman tu peta</span></a><a class="lesson-link" href="/w3school/min/html/forms/"><span class="ordinal">10</span><span>Hubuangkan label ka bidang</span></a><a class="lesson-link" href="/w3school/min/html/details/"><span class="ordinal">11</span><span>Ungkapkan pangamatan nan tasuruak</span></a><a class="lesson-link" href="/w3school/min/html/field-guide/"><span class="ordinal">12</span><span>Buek panduan lapangan surang .</span></a></section><section><h3>Bab-bab nan digambarkan</h3><a class="lesson-link" href="/w3school/min/html/markup/"><span class="ordinal">13</span><span>Berkas, unsur jo atribut</span></a><a class="lesson-link" href="/w3school/min/html/reading/"><span class="ordinal">14</span><span>Teks, kutipan jo karakter</span></a><a class="lesson-link" href="/w3school/min/html/type-and-color/"><span class="ordinal">15</span><span>Jenis mambaco jo mancampua warna .</span></a><a class="lesson-link" href="/w3school/min/html/paint/"><span class="ordinal">16</span><span>Color and CSS</span></a><a class="lesson-link" href="/w3school/min/html/paths/"><span class="ordinal">17</span><span>Tautan, jalur jo laman nan tatanam</span></a><a class="lesson-link" href="/w3school/min/html/image-tools/"><span class="ordinal">18</span><span>Gambar jo sumber nan tanggap</span></a><a class="lesson-link" href="/w3school/min/html/table-lab/"><span class="ordinal">19</span><span>Anatomi meja</span></a><a class="lesson-link" href="/w3school/min/html/page-layout/"><span class="ordinal">20</span><span>Tata letak jo desain nan tanggap</span></a><a class="lesson-link" href="/w3school/min/html/form-controls/" aria-current="page"><span class="ordinal">21</span><span>Mamiliah kontrol bantuak</span></a><div class="topic-links" role="group" aria-label="Topik dalam bab ko ."><a class="" href="#choices">Tombol radio jo kotak centang .</a><a class="" href="#types">Jinih masuak</a><a class="" href="#fields">Piliah, daftar data jo wilayah teks</a><a class="" href="#fieldset">Mangalompokkan bidang nan takaik</a><a class="" href="#validation">Diparalukan, jangkauan jo panjang</a><a class="" href="#attributes">Dapek diedit, hanyo dibaco jo dinonaktifkan</a><a class="" href="#submission">Tindakan, metode jo bantuak manggantian</a><a class="" href="#button">Jinih tombol</a></div><a class="lesson-link" href="/w3school/min/html/input-reference/"><span class="ordinal">22</span><span>Jinih masuak jo rincian kiriman</span></a><a class="lesson-link" href="/w3school/min/html/dialogs/"><span class="ordinal">23</span><span>Tombol, dialog jo fokus</span></a><a class="lesson-link" href="/w3school/min/html/vector-media/"><span class="ordinal">24</span><span>Grafis, video jo suaro</span></a><a class="lesson-link" href="/w3school/min/html/inclusive/"><span class="ordinal">25</span><span>Aksesibilitas jo interaksi</span></a><a class="lesson-link" href="/w3school/min/html/browser-apis/"><span class="ordinal">26</span><span>API panjalajah dalam gambar</span></a><a class="lesson-link" href="/w3school/min/html/publishing/"><span class="ordinal">27</span><span>Kinerja jo panamuan</span></a></section><section><h3>Proyek jo rujukan</h3><a class="lesson-link" href="/w3school/min/html/mini-projects/"><span class="ordinal">28</span><span>Lapan proyek visual</span></a><a class="lesson-link" href="/w3school/min/html/field-reference/"><span class="ordinal">29</span><span>Rujukan HTML visual</span></a><a class="lesson-link" href="/w3school/min/html/reference-map/"><span class="ordinal">30</span><span>Dari tanyo ka rujukan .</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>Mamiliah kontrol bantuak</h1></header><section class="topic-card" id="choices">
+  <h2>Tombol radio jo kotak centang .</h2>
+  <p>Tombol radio jo namo nan samo mambagi ciek pilihan. Kotak centang kaduonyo dapek dipiliah.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Sumber HTML</h3><pre dir="ltr"><code>&lt;label&gt;&lt;input type=&quot;radio&quot; name=&quot;sky&quot; checked&gt; N&lt;/label&gt;
+&lt;label&gt;&lt;input type=&quot;radio&quot; name=&quot;sky&quot;&gt; S&lt;/label&gt;&lt;hr&gt;
+&lt;label&gt;&lt;input type=&quot;checkbox&quot;&gt; A&lt;/label&gt;
+&lt;label&gt;&lt;input type=&quot;checkbox&quot;&gt; B&lt;/label&gt;</code></pre><div class="topic-editor" hidden data-edit="Suntiang HTML" data-run="Tunjuakkan hasil" data-retry="Cubo baliak"><textarea aria-label="Suntiang HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Suntiang HTML</button><button type="button" data-reset-topic>Atur ulang</button></div></div>
+    <div class="topic-result"><h3>Pratinjau panjalajah</h3><iframe title="Tombol radio jo kotak centang . · Pratinjau panjalajah" src="/w3school/assets/demos/html/form-controls/choices.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="types">
+  <h2>Jinih masuak</h2>
+  <p>Tanggal, nomor, jangkauan jo warna masiang-masiang maagiah panjalajah kontrol nan babeda. Cubolah ubah satiok nilai.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Sumber HTML</h3><pre dir="ltr"><code>&lt;input type=&quot;date&quot; aria-label=&quot;Date&quot;&gt;
+&lt;input type=&quot;number&quot; min=&quot;0&quot; value=&quot;3&quot; aria-label=&quot;Count&quot;&gt;
+&lt;input type=&quot;range&quot; aria-label=&quot;Angle&quot;&gt;
+&lt;input type=&quot;color&quot; value=&quot;#19786b&quot; aria-label=&quot;Color&quot;&gt;</code></pre><div class="topic-editor" hidden data-edit="Suntiang HTML" data-run="Tunjuakkan hasil" data-retry="Cubo baliak"><textarea aria-label="Suntiang HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Suntiang HTML</button><button type="button" data-reset-topic>Atur ulang</button></div></div>
+    <div class="topic-result"><h3>Pratinjau panjalajah</h3><iframe title="Jinih masuak · Pratinjau panjalajah" src="/w3school/assets/demos/html/form-controls/types.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="fields">
+  <h2>Piliah, daftar data jo wilayah teks</h2>
+  <p>Sabuah piliah mambatasi pilihan. Daftar data manyarankan nilai tapi manarimo teks lain. Sabuah daerah teks mampatahankan patahan barih.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Sumber HTML</h3><pre dir="ltr"><code>&lt;select aria-label=&quot;Sky&quot;&gt;&lt;option&gt;Moon&lt;/option&gt;&lt;option&gt;Mars&lt;/option&gt;&lt;/select&gt;
+&lt;input aria-label=&quot;Sky search&quot; list=&quot;sky&quot;&gt;&lt;datalist id=&quot;sky&quot;&gt;&lt;option value=&quot;Moon&quot;&gt;&lt;/datalist&gt;
+&lt;textarea aria-label=&quot;Notes&quot;&gt;21:00
+Moonrise&lt;/textarea&gt;</code></pre><div class="topic-editor" hidden data-edit="Suntiang HTML" data-run="Tunjuakkan hasil" data-retry="Cubo baliak"><textarea aria-label="Suntiang HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Suntiang HTML</button><button type="button" data-reset-topic>Atur ulang</button></div></div>
+    <div class="topic-result"><h3>Pratinjau panjalajah</h3><iframe title="Piliah, daftar data jo wilayah teks · Pratinjau panjalajah" src="/w3school/assets/demos/html/form-controls/fields.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="fieldset">
+  <h2>Mangalompokkan bidang nan takaik</h2>
+  <p>Sabuah fieldset mangaliliangi kontrol nan takaik. Tambonyo maagiah namo kalompok ko sacaro kasaluruahan.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Sumber HTML</h3><pre dir="ltr"><code>&lt;fieldset&gt;&lt;legend&gt;UTC&lt;/legend&gt;
+&lt;label&gt;Start &lt;input type=&quot;time&quot;&gt;&lt;/label&gt;
+&lt;label&gt;End &lt;input type=&quot;time&quot;&gt;&lt;/label&gt;&lt;/fieldset&gt;</code></pre><div class="topic-editor" hidden data-edit="Suntiang HTML" data-run="Tunjuakkan hasil" data-retry="Cubo baliak"><textarea aria-label="Suntiang HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Suntiang HTML</button><button type="button" data-reset-topic>Atur ulang</button></div></div>
+    <div class="topic-result"><h3>Pratinjau panjalajah</h3><iframe title="Mangalompokkan bidang nan takaik · Pratinjau panjalajah" src="/w3school/assets/demos/html/form-controls/fieldset.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="validation">
+  <h2>Diparalukan, jangkauan jo panjang</h2>
+  <p>Kirimkan nilai kosong dan kamudian nilai di lua bateh. Validasi palayar baranti kaduonyo.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Sumber HTML</h3><pre dir="ltr"><code>&lt;form&gt;&lt;label&gt;1–9 &lt;input type=&quot;number&quot; required min=&quot;1&quot; max=&quot;9&quot;&gt;&lt;/label&gt;
+&lt;button&gt;✓&lt;/button&gt;&lt;/form&gt;</code></pre><div class="topic-editor" hidden data-edit="Suntiang HTML" data-run="Tunjuakkan hasil" data-retry="Cubo baliak"><textarea aria-label="Suntiang HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Suntiang HTML</button><button type="button" data-reset-topic>Atur ulang</button></div></div>
+    <div class="topic-result"><h3>Pratinjau panjalajah</h3><iframe title="Diparalukan, jangkauan jo panjang · Pratinjau panjalajah" src="/w3school/assets/demos/html/form-controls/validation.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="attributes">
+  <h2>Dapek diedit, hanyo dibaco jo dinonaktifkan</h2>
+  <p>Hanyo bidang partamo nan dapek diedit. Bidang nan hanyo dibaco diajukan; bidang nan cacat dihilangkan.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Sumber HTML</h3><pre dir="ltr"><code>&lt;input aria-label=&quot;A&quot; name=&quot;a&quot; value=&quot;A&quot;&gt;
+&lt;input aria-label=&quot;B&quot; name=&quot;b&quot; value=&quot;B&quot; readonly&gt;
+&lt;input aria-label=&quot;C&quot; name=&quot;c&quot; value=&quot;C&quot; disabled&gt;</code></pre><div class="topic-editor" hidden data-edit="Suntiang HTML" data-run="Tunjuakkan hasil" data-retry="Cubo baliak"><textarea aria-label="Suntiang HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Suntiang HTML</button><button type="button" data-reset-topic>Atur ulang</button></div></div>
+    <div class="topic-result"><h3>Pratinjau panjalajah</h3><iframe title="Dapek diedit, hanyo dibaco jo dinonaktifkan · Pratinjau panjalajah" src="/w3school/assets/demos/html/form-controls/attributes.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="submission">
+  <h2>Tindakan, metode jo bantuak manggantian</h2>
+  <p>Tindakan mamiliah tujuan. Tombol kirim dapek mangganti metode formulir jo tujuan untuak hanyo ciek kiriman.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Sumber HTML</h3><pre dir="ltr"><code>&lt;form action=&quot;/search&quot; method=&quot;get&quot;&gt;
+ &lt;input name=&quot;q&quot; value=&quot;moon&quot;&gt;
+ &lt;button&gt;GET&lt;/button&gt;
+ &lt;button formaction=&quot;/save&quot; formmethod=&quot;post&quot;&gt;POST&lt;/button&gt;
+&lt;/form&gt;</code></pre></div>
+    <div class="topic-result"><h3>Gambar</h3><iframe title="Tindakan, metode jo bantuak manggantian · Gambar" src="/w3school/assets/demos/html/form-controls/submission.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="button">
+  <h2>Jinih tombol</h2>
+  <p>Ketik di lapangan, sudah tu reset. Sabuah tombol dari tombol tipe indak punyo tindakan kirim nan dibuek.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Sumber HTML</h3><pre dir="ltr"><code>&lt;form&gt;&lt;input aria-label=&quot;Name&quot; value=&quot;Io&quot;&gt;
+&lt;button type=&quot;reset&quot;&gt;Reset&lt;/button&gt;
+&lt;button type=&quot;button&quot;&gt;Button&lt;/button&gt;&lt;/form&gt;</code></pre><div class="topic-editor" hidden data-edit="Suntiang HTML" data-run="Tunjuakkan hasil" data-retry="Cubo baliak"><textarea aria-label="Suntiang HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Suntiang HTML</button><button type="button" data-reset-topic>Atur ulang</button></div></div>
+    <div class="topic-result"><h3>Pratinjau panjalajah</h3><iframe title="Jinih tombol · Pratinjau panjalajah" src="/w3school/assets/demos/html/form-controls/button.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<nav class="paging"><a href="/w3school/min/html/page-layout/"><small>Pelajaran sabalunnyo</small>Tata letak jo desain nan tanggap</a><a href="/w3school/min/html/input-reference/"><small>Palajaran barikuiknyo</small>Jinih masuak jo rincian kiriman</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

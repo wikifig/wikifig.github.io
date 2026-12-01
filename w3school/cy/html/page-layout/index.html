@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="cy" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>Cynllun a dyluniad ymatebol · HTML mewn lluniau · WikiFig</title>
+<meta name="description" content="Mae adrannau&#x27;n cychwyn ar linellau newydd yn ddiofyn. Mae rhychwantwyr yn rhannu llinell gyda&#x27;u cymdogion.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/cy/html/page-layout/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/atlas.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/cy/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/cy/html/">HTML</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/cy/html/page-layout/">Cynllun a dyluniad ymatebol</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="Amlinelliad o&#x27;r cwrs"><i class="sidebar-icon" aria-hidden="true"></i><span>Amlinelliad o&#x27;r cwrs</span></summary><nav aria-label="Amlinelliad o&#x27;r cwrs"><a class="lesson-link" href="/w3school/cy/html/"><span>Trosolwg o&#x27;r cwrs</span></a><section><h3>Strwythur a thestun</h3><a class="lesson-link" href="/w3school/cy/html/first-page/"><span class="ordinal">01</span><span>Ble mae tudalen yn dechrau?</span></a><a class="lesson-link" href="/w3school/cy/html/dom-tree/"><span class="ordinal">02</span><span>Sut mae tagiau&#x27;n dod yn goeden?</span></a><a class="lesson-link" href="/w3school/cy/html/text/"><span class="ordinal">03</span><span>Rhowch hierarchaeth i eiriau</span></a><a class="lesson-link" href="/w3school/cy/html/lists/"><span class="ordinal">04</span><span>Pryd mae trefn yn bwysig?</span></a></section><section><h3>Cysylltiadau a data</h3><a class="lesson-link" href="/w3school/cy/html/links/"><span class="ordinal">05</span><span>Sut mae dolen yn dod o hyd i&#x27;w tharged?</span></a><a class="lesson-link" href="/w3school/cy/html/images/"><span class="ordinal">06</span><span>Beth sy&#x27;n digwydd os bydd delwedd ar goll?</span></a><a class="lesson-link" href="/w3school/cy/html/tables/"><span class="ordinal">07</span><span>Darllenwch dabl fesul rhes a cholofn</span></a><a class="lesson-link" href="/w3school/cy/html/styles/"><span class="ordinal">08</span><span>Pa elfennau sy&#x27;n rhannu arddull?</span></a></section><section><h3>Cynllun a rhyngweithio</h3><a class="lesson-link" href="/w3school/cy/html/landmarks/"><span class="ordinal">09</span><span>Rhowch fap i&#x27;r dudalen</span></a><a class="lesson-link" href="/w3school/cy/html/forms/"><span class="ordinal">10</span><span>Cysylltwch label i faes</span></a><a class="lesson-link" href="/w3school/cy/html/details/"><span class="ordinal">11</span><span>Datgelu arsylwad cudd</span></a><a class="lesson-link" href="/w3school/cy/html/field-guide/"><span class="ordinal">12</span><span>Adeiladwch eich canllaw maes eich hun</span></a></section><section><h3>Penodau darluniadol</h3><a class="lesson-link" href="/w3school/cy/html/markup/"><span class="ordinal">13</span><span>Ffeiliau, elfennau a phriodoleddau</span></a><a class="lesson-link" href="/w3school/cy/html/reading/"><span class="ordinal">14</span><span>Testun, dyfyniadau a chymeriadau</span></a><a class="lesson-link" href="/w3school/cy/html/type-and-color/"><span class="ordinal">15</span><span>Darllen math a chymysgu lliwiau</span></a><a class="lesson-link" href="/w3school/cy/html/paint/"><span class="ordinal">16</span><span>Lliw a CSS</span></a><a class="lesson-link" href="/w3school/cy/html/paths/"><span class="ordinal">17</span><span>Dolenni, llwybrau a thudalennau wedi&#x27;u mewnosod</span></a><a class="lesson-link" href="/w3school/cy/html/image-tools/"><span class="ordinal">18</span><span>Delweddau a ffynonellau ymatebol</span></a><a class="lesson-link" href="/w3school/cy/html/table-lab/"><span class="ordinal">19</span><span>Anatomeg bwrdd</span></a><a class="lesson-link" href="/w3school/cy/html/page-layout/" aria-current="page"><span class="ordinal">20</span><span>Cynllun a dyluniad ymatebol</span></a><div class="topic-links" role="group" aria-label="Pynciau yn y bennod hon"><a class="" href="#block">Bloc ac ar-lein</a><a class="" href="#float">Yn arnofio o amgylch delwedd</a><a class="" href="#flex">Un echel gyda flexbox</a><a class="" href="#grid">Dwy echelin gyda grid</a><a class="" href="#responsive">Un cynllun, dau faint sgrin</a><a class="" href="#regions">Rhanbarthau tudalennau semantig</a></div><a class="lesson-link" href="/w3school/cy/html/form-controls/"><span class="ordinal">21</span><span>Dewis rheolydd ffurflen</span></a><a class="lesson-link" href="/w3school/cy/html/input-reference/"><span class="ordinal">22</span><span>Mathau o fewnbwn a manylion cyflwyno</span></a><a class="lesson-link" href="/w3school/cy/html/dialogs/"><span class="ordinal">23</span><span>Botymau, deialogau a ffocws</span></a><a class="lesson-link" href="/w3school/cy/html/vector-media/"><span class="ordinal">24</span><span>Graffeg, fideo a sain</span></a><a class="lesson-link" href="/w3school/cy/html/inclusive/"><span class="ordinal">25</span><span>Hygyrchedd trwy ryngweithio</span></a><a class="lesson-link" href="/w3school/cy/html/browser-apis/"><span class="ordinal">26</span><span>APIs porwr mewn lluniau</span></a><a class="lesson-link" href="/w3school/cy/html/publishing/"><span class="ordinal">27</span><span>Perfformiad a darganfyddiad</span></a></section><section><h3>Prosiectau a chyfeirio</h3><a class="lesson-link" href="/w3school/cy/html/mini-projects/"><span class="ordinal">28</span><span>Wyth prosiect gweledol</span></a><a class="lesson-link" href="/w3school/cy/html/field-reference/"><span class="ordinal">29</span><span>Cyfeirnod HTML gweledol</span></a><a class="lesson-link" href="/w3school/cy/html/reference-map/"><span class="ordinal">30</span><span>O gwestiwn i gyfeiriad</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>Cynllun a dyluniad ymatebol</h1></header><section class="topic-card" id="block">
+  <h2>Bloc ac ar-lein</h2>
+  <p>Mae adrannau&#x27;n cychwyn ar linellau newydd yn ddiofyn. Mae rhychwantwyr yn rhannu llinell gyda&#x27;u cymdogion.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Ffynhonnell HTML</h3><pre dir="ltr"><code>&lt;div style=&quot;background:#c5e4d3&quot;&gt;A&lt;/div&gt;
+&lt;div style=&quot;background:#f4deb3&quot;&gt;B&lt;/div&gt;
+&lt;span style=&quot;background:#c5e4d3&quot;&gt;A&lt;/span&gt; &lt;span style=&quot;background:#f4deb3&quot;&gt;B&lt;/span&gt;</code></pre><div class="topic-editor" hidden data-edit="Golygu HTML" data-run="Dangos canlyniad" data-retry="Ceisiwch eto"><textarea aria-label="Golygu HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Golygu HTML</button><button type="button" data-reset-topic>Ailosod</button></div></div>
+    <div class="topic-result"><h3>Rhagolwg porwr</h3><iframe title="Bloc ac ar-lein · Rhagolwg porwr" src="/w3school/assets/demos/html/page-layout/block.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="float">
+  <h2>Yn arnofio o amgylch delwedd</h2>
+  <p>Mae fflôt yn symud y blwch i ymyl; mae&#x27;r llinellau testun canlynol yn ei amgylchynu.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Ffynhonnell HTML</h3><pre dir="ltr"><code>&lt;b style=&quot;float:left;font-size:2rem;margin-right:.5rem&quot;&gt;☾&lt;/b&gt;
+&lt;p&gt;Moonrise · 20:12 · East · 4° · Horizon · 21:04 · 12°&lt;/p&gt;</code></pre><div class="topic-editor" hidden data-edit="Golygu HTML" data-run="Dangos canlyniad" data-retry="Ceisiwch eto"><textarea aria-label="Golygu HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Golygu HTML</button><button type="button" data-reset-topic>Ailosod</button></div></div>
+    <div class="topic-result"><h3>Rhagolwg porwr</h3><iframe title="Yn arnofio o amgylch delwedd · Rhagolwg porwr" src="/w3school/assets/demos/html/page-layout/float.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="flex">
+  <h2>Un echel gyda flexbox</h2>
+  <p>Mae Flex yn dosbarthu gofod am ddim ar hyd y rhes. Mae eitem y ganolfan yn tyfu i lenwi&#x27;r bwlch.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Ffynhonnell HTML</h3><pre dir="ltr"><code>&lt;div style=&quot;display:flex;gap:4px&quot;&gt;
+&lt;b&gt;A&lt;/b&gt;&lt;b style=&quot;flex:1;background:#b9dfcd&quot;&gt;B&lt;/b&gt;&lt;b&gt;C&lt;/b&gt;
+&lt;/div&gt;</code></pre><div class="topic-editor" hidden data-edit="Golygu HTML" data-run="Dangos canlyniad" data-retry="Ceisiwch eto"><textarea aria-label="Golygu HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Golygu HTML</button><button type="button" data-reset-topic>Ailosod</button></div></div>
+    <div class="topic-result"><h3>Rhagolwg porwr</h3><iframe title="Un echel gyda flexbox · Rhagolwg porwr" src="/w3school/assets/demos/html/page-layout/flex.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="grid">
+  <h2>Dwy echelin gyda grid</h2>
+  <p>Mae&#x27;r grid yn ailadrodd yr un traciau colofn ar bob rhes. Mae&#x27;r ail golofn yn cael dwywaith y gyfran o&#x27;r gofod sydd ar gael.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Ffynhonnell HTML</h3><pre dir="ltr"><code>&lt;div style=&quot;display:grid;grid-template-columns:1fr 2fr;gap:3px;background:#cadbd2&quot;&gt;
+&lt;b&gt;A&lt;/b&gt;&lt;b&gt;B&lt;/b&gt;&lt;b&gt;C&lt;/b&gt;&lt;b&gt;D&lt;/b&gt;&lt;/div&gt;</code></pre><div class="topic-editor" hidden data-edit="Golygu HTML" data-run="Dangos canlyniad" data-retry="Ceisiwch eto"><textarea aria-label="Golygu HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Golygu HTML</button><button type="button" data-reset-topic>Ailosod</button></div></div>
+    <div class="topic-result"><h3>Rhagolwg porwr</h3><iframe title="Dwy echelin gyda grid · Rhagolwg porwr" src="/w3school/assets/demos/html/page-layout/grid.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="responsive">
+  <h2>Un cynllun, dau faint sgrin</h2>
+  <p>Mae ymholiad cyfryngau yn newid cyfrif y golofn pan fydd digon o le. Cymharwch yr amlinelliadau cul ac eang.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Ffynhonnell HTML</h3><pre dir="ltr"><code>&lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot;&gt;
+&lt;style&gt;.sky{display:grid}@media(min-width:600px){.sky{grid-template-columns:1fr 1fr}}&lt;/style&gt;</code></pre></div>
+    <div class="topic-result"><h3>Diagram</h3><iframe title="Un cynllun, dau faint sgrin · Diagram" src="/w3school/assets/demos/html/page-layout/responsive.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="regions">
+  <h2>Rhanbarthau tudalennau semantig</h2>
+  <p>Mae&#x27;r pennawd yn cyflwyno&#x27;r dudalen, mae nav yn dal llywio, mae&#x27;r prif gynnwys yn cynnwys y prif gynnwys, ac mae&#x27;r troedyn yn cau&#x27;r dudalen.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Ffynhonnell HTML</h3><pre dir="ltr"><code>&lt;header&gt;Atlas&lt;/header&gt;&lt;nav&gt;Moon · Mars&lt;/nav&gt;
+&lt;main&gt;&lt;article&gt;☾ Moon&lt;/article&gt;&lt;/main&gt;&lt;footer&gt;© Atlas&lt;/footer&gt;</code></pre><div class="topic-editor" hidden data-edit="Golygu HTML" data-run="Dangos canlyniad" data-retry="Ceisiwch eto"><textarea aria-label="Golygu HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Golygu HTML</button><button type="button" data-reset-topic>Ailosod</button></div></div>
+    <div class="topic-result"><h3>Rhagolwg porwr</h3><iframe title="Rhanbarthau tudalennau semantig · Rhagolwg porwr" src="/w3school/assets/demos/html/page-layout/regions.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<nav class="paging"><a href="/w3school/cy/html/table-lab/"><small>Gwers flaenorol</small>Anatomeg bwrdd</a><a href="/w3school/cy/html/form-controls/"><small>Gwers nesaf</small>Dewis rheolydd ffurflen</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

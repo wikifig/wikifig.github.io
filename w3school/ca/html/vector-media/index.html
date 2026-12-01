@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="ca" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>Gràfics, vídeo i so · HTML en imatges · WikiFig</title>
+<meta name="description" content="Una línia, un cercle i un text conserven cadascun el seu propi node i escala amb el viewBox.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/ca/html/vector-media/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/atlas.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/ca/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/ca/html/">HTML</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/ca/html/vector-media/">Gràfics, vídeo i so</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="Esquema del curs"><i class="sidebar-icon" aria-hidden="true"></i><span>Esquema del curs</span></summary><nav aria-label="Esquema del curs"><a class="lesson-link" href="/w3school/ca/html/"><span>Visió general del curs</span></a><section><h3>Estructura i text</h3><a class="lesson-link" href="/w3school/ca/html/first-page/"><span class="ordinal">01</span><span>On comença una pàgina?</span></a><a class="lesson-link" href="/w3school/ca/html/dom-tree/"><span class="ordinal">02</span><span>Com es converteixen les etiquetes en un arbre?</span></a><a class="lesson-link" href="/w3school/ca/html/text/"><span class="ordinal">03</span><span>Doneu una jerarquia a les paraules</span></a><a class="lesson-link" href="/w3school/ca/html/lists/"><span class="ordinal">04</span><span>Quan importa l&#x27;ordre?</span></a></section><section><h3>Enllaços i dades</h3><a class="lesson-link" href="/w3school/ca/html/links/"><span class="ordinal">05</span><span>Com troba un enllaç el seu objectiu?</span></a><a class="lesson-link" href="/w3school/ca/html/images/"><span class="ordinal">06</span><span>Què passa si falta una imatge?</span></a><a class="lesson-link" href="/w3school/ca/html/tables/"><span class="ordinal">07</span><span>Llegeix una taula per fila i columna</span></a><a class="lesson-link" href="/w3school/ca/html/styles/"><span class="ordinal">08</span><span>Quins elements comparteixen un estil?</span></a></section><section><h3>Maquetació i interacció</h3><a class="lesson-link" href="/w3school/ca/html/landmarks/"><span class="ordinal">09</span><span>Doneu un mapa a la pàgina</span></a><a class="lesson-link" href="/w3school/ca/html/forms/"><span class="ordinal">10</span><span>Connecteu una etiqueta a un camp</span></a><a class="lesson-link" href="/w3school/ca/html/details/"><span class="ordinal">11</span><span>Revelar una observació oculta</span></a><a class="lesson-link" href="/w3school/ca/html/field-guide/"><span class="ordinal">12</span><span>Crea la teva pròpia guia de camp</span></a></section><section><h3>Capítols il·lustrats</h3><a class="lesson-link" href="/w3school/ca/html/markup/"><span class="ordinal">13</span><span>Fitxers, elements i atributs</span></a><a class="lesson-link" href="/w3school/ca/html/reading/"><span class="ordinal">14</span><span>Text, cites i personatges</span></a><a class="lesson-link" href="/w3school/ca/html/type-and-color/"><span class="ordinal">15</span><span>Tipus de lectura i barreja de colors</span></a><a class="lesson-link" href="/w3school/ca/html/paint/"><span class="ordinal">16</span><span>Color i CSS</span></a><a class="lesson-link" href="/w3school/ca/html/paths/"><span class="ordinal">17</span><span>Enllaços, camins i pàgines incrustades</span></a><a class="lesson-link" href="/w3school/ca/html/image-tools/"><span class="ordinal">18</span><span>Imatges i fonts responsives</span></a><a class="lesson-link" href="/w3school/ca/html/table-lab/"><span class="ordinal">19</span><span>Anatomia d&#x27;una taula</span></a><a class="lesson-link" href="/w3school/ca/html/page-layout/"><span class="ordinal">20</span><span>Maquetació i disseny responsive</span></a><a class="lesson-link" href="/w3school/ca/html/form-controls/"><span class="ordinal">21</span><span>Selecció d&#x27;un control de formulari</span></a><a class="lesson-link" href="/w3school/ca/html/input-reference/"><span class="ordinal">22</span><span>Tipus d&#x27;entrada i detalls d&#x27;enviament</span></a><a class="lesson-link" href="/w3school/ca/html/dialogs/"><span class="ordinal">23</span><span>Botons, diàlegs i focus</span></a><a class="lesson-link" href="/w3school/ca/html/vector-media/" aria-current="page"><span class="ordinal">24</span><span>Gràfics, vídeo i so</span></a><div class="topic-links" role="group" aria-label="Temes d&#x27;aquest capítol"><a class="" href="#svg">SVG és un arbre de formes</a><a class="" href="#canvas">El llenç pinta píxels</a><a class="" href="#video">Vídeo, pòster i controls</a><a class="" href="#audio">Formats de so i mitjans</a><a class="" href="#tracks">Subtítols i fonts alternatives</a></div><a class="lesson-link" href="/w3school/ca/html/inclusive/"><span class="ordinal">25</span><span>Accessibilitat per interacció</span></a><a class="lesson-link" href="/w3school/ca/html/browser-apis/"><span class="ordinal">26</span><span>API del navegador en imatges</span></a><a class="lesson-link" href="/w3school/ca/html/publishing/"><span class="ordinal">27</span><span>Rendiment i descoberta</span></a></section><section><h3>Projectes i referència</h3><a class="lesson-link" href="/w3school/ca/html/mini-projects/"><span class="ordinal">28</span><span>Vuit projectes visuals</span></a><a class="lesson-link" href="/w3school/ca/html/field-reference/"><span class="ordinal">29</span><span>Referència visual HTML</span></a><a class="lesson-link" href="/w3school/ca/html/reference-map/"><span class="ordinal">30</span><span>De la pregunta a la referència</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>Gràfics, vídeo i so</h1></header><section class="topic-card" id="svg">
+  <h2>SVG és un arbre de formes</h2>
+  <p>Una línia, un cercle i un text conserven cadascun el seu propi node i escala amb el viewBox.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Font HTML</h3><pre dir="ltr"><code>&lt;svg viewBox=&quot;0 0 160 50&quot; width=&quot;160&quot; role=&quot;img&quot; aria-label=&quot;Orbit&quot;&gt;&lt;path d=&quot;M0 25H160&quot; stroke=&quot;teal&quot;/&gt;&lt;circle cx=&quot;70&quot; cy=&quot;25&quot; r=&quot;16&quot; fill=&quot;#e9a657&quot;/&gt;&lt;text x=&quot;95&quot; y=&quot;30&quot;&gt;Io&lt;/text&gt;&lt;/svg&gt;</code></pre><div class="topic-editor" hidden data-edit="Edita HTML" data-run="Mostra el resultat" data-retry="Torna-ho a provar"><textarea aria-label="Edita HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Edita HTML</button><button type="button" data-reset-topic>Restableix</button></div></div>
+    <div class="topic-result"><h3>Vista prèvia del navegador</h3><iframe title="SVG és un arbre de formes · Vista prèvia del navegador" src="/w3school/assets/demos/html/vector-media/svg.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="canvas">
+  <h2>El llenç pinta píxels</h2>
+  <p>L&#x27;script pinta un rectangle en un mapa de bits. El rectangle no és un element HTML independent.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Font HTML</h3><pre dir="ltr"><code>&lt;canvas id=&quot;sky&quot; width=&quot;140&quot; height=&quot;65&quot;&gt;&lt;/canvas&gt;
+&lt;script&gt;const ctx = sky.getContext(&quot;2d&quot;);
+ctx.fillStyle = &quot;teal&quot;;
+ctx.fillRect(15, 10, 90, 40);&lt;/script&gt;</code></pre><div class="topic-editor" hidden data-edit="Edita HTML" data-run="Mostra el resultat" data-retry="Torna-ho a provar"><textarea aria-label="Edita HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Edita HTML</button><button type="button" data-reset-topic>Restableix</button></div></div>
+    <div class="topic-result"><h3>Vista prèvia del navegador</h3><iframe title="El llenç pinta píxels · Vista prèvia del navegador" src="/w3school/assets/demos/html/vector-media/canvas.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="video">
+  <h2>Vídeo, pòster i controls</h2>
+  <p>Premeu play per veure com es mou el planeta. El pòster apareix abans que comenci la reproducció.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Font HTML</h3><pre dir="ltr"><code>&lt;video controls playsinline width=&quot;180&quot; poster=&quot;/pages/home/blue-marble.webp&quot; src=&quot;/w3school/assets/media/orbit.webm&quot;&gt;&lt;/video&gt;</code></pre><div class="topic-editor" hidden data-edit="Edita HTML" data-run="Mostra el resultat" data-retry="Torna-ho a provar"><textarea aria-label="Edita HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Edita HTML</button><button type="button" data-reset-topic>Restableix</button></div></div>
+    <div class="topic-result"><h3>Vista prèvia del navegador</h3><iframe title="Vídeo, pòster i controls · Vista prèvia del navegador" src="/w3school/assets/demos/html/vector-media/video.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="audio">
+  <h2>Formats de so i mitjans</h2>
+  <p>Premeu play per escoltar dues notes diferents. La font indica al navegador el tipus de fitxer abans que carregui l&#x27;àudio.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Font HTML</h3><pre dir="ltr"><code>&lt;audio controls&gt;&lt;source src=&quot;/w3school/assets/media/orbit.wav&quot; type=&quot;audio/wav&quot;&gt;&lt;/audio&gt;</code></pre><div class="topic-editor" hidden data-edit="Edita HTML" data-run="Mostra el resultat" data-retry="Torna-ho a provar"><textarea aria-label="Edita HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Edita HTML</button><button type="button" data-reset-topic>Restableix</button></div></div>
+    <div class="topic-result"><h3>Vista prèvia del navegador</h3><iframe title="Formats de so i mitjans · Vista prèvia del navegador" src="/w3school/assets/demos/html/vector-media/audio.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="tracks">
+  <h2>Subtítols i fonts alternatives</h2>
+  <p>El temps de reproducció actual selecciona una indicació de subtítols. Diversos elements d&#x27;origen permeten a un jugador triar un format compatible.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Font HTML</h3><pre dir="ltr"><code>&lt;video controls&gt;&lt;source src=&quot;orbit.webm&quot; type=&quot;video/webm&quot;&gt;
+&lt;source src=&quot;orbit.mp4&quot; type=&quot;video/mp4&quot;&gt;
+&lt;track kind=&quot;captions&quot; src=&quot;sky.vtt&quot; srclang=&quot;en&quot; label=&quot;English&quot;&gt;&lt;/video&gt;</code></pre></div>
+    <div class="topic-result"><h3>Diagrama</h3><iframe title="Subtítols i fonts alternatives · Diagrama" src="/w3school/assets/demos/html/vector-media/tracks.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<nav class="paging"><a href="/w3school/ca/html/dialogs/"><small>Lliçó anterior</small>Botons, diàlegs i focus</a><a href="/w3school/ca/html/inclusive/"><small>Propera lliçó</small>Accessibilitat per interacció</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

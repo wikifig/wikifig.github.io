@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="hrx" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>Browser APIs in pilter · HTML in fotos · WikiFig</title>
+<meta name="description" content="Klik uf te knoop. Te hantler ënert een auslëyungs nootwënichkheet; te rest fon te sayt playpt uf sayn plats.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/hrx/html/browser-apis/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/atlas.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/hrx/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/hrx/html/">HTML</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/hrx/html/browser-apis/">Browser APIs in pilter</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="Kurs umsetsung"><i class="sidebar-icon" aria-hidden="true"></i><span>Kurs umsetsung</span></summary><nav aria-label="Kurs umsetsung"><a class="lesson-link" href="/w3school/hrx/html/"><span>Kurs iwersicht</span></a><section><h3>Struktur un tëkst .</h3><a class="lesson-link" href="/w3school/hrx/html/first-page/"><span class="ordinal">01</span><span>Woo fangt een sayt aan?</span></a><a class="lesson-link" href="/w3school/hrx/html/dom-tree/"><span class="ordinal">02</span><span>Wii wëre ti etikeete een paam?</span></a><a class="lesson-link" href="/w3school/hrx/html/text/"><span class="ordinal">03</span><span>Tuu wërter een hierarkii këpe .</span></a><a class="lesson-link" href="/w3school/hrx/html/lists/"><span class="ordinal">04</span><span>Wan is ti orkanisatsioon wichtich?</span></a></section><section><h3>Links un data</h3><a class="lesson-link" href="/w3school/hrx/html/links/"><span class="ordinal">05</span><span>Wii tuut een link sayn tsiil fine?</span></a><a class="lesson-link" href="/w3school/hrx/html/images/"><span class="ordinal">06</span><span>Was pasiirt wën een pilt ferliirt?</span></a><a class="lesson-link" href="/w3school/hrx/html/tables/"><span class="ordinal">07</span><span>Lees een taafel noo reechle un kholumne .</span></a><a class="lesson-link" href="/w3school/hrx/html/styles/"><span class="ordinal">08</span><span>Was fer elemënte tuun een stil teele?</span></a></section><section><h3>Layout un interaktsioon</h3><a class="lesson-link" href="/w3school/hrx/html/landmarks/"><span class="ordinal">09</span><span>Tuu ti sayt een karte këpe .</span></a><a class="lesson-link" href="/w3school/hrx/html/forms/"><span class="ordinal">10</span><span>Konekteer een etiket aan een feld .</span></a><a class="lesson-link" href="/w3school/hrx/html/details/"><span class="ordinal">11</span><span>Een ferxtekelt opserwatsioon .</span></a><a class="lesson-link" href="/w3school/hrx/html/field-guide/"><span class="ordinal">12</span><span>Tuu tayn aychne feld fiire .</span></a></section><section><h3>Ilustrierte kapitele</h3><a class="lesson-link" href="/w3school/hrx/html/markup/"><span class="ordinal">13</span><span>Datei, elemënte un atrës</span></a><a class="lesson-link" href="/w3school/hrx/html/reading/"><span class="ordinal">14</span><span>Tekst, tsitaate un xrifte</span></a><a class="lesson-link" href="/w3school/hrx/html/type-and-color/"><span class="ordinal">15</span><span>Leesungs tiip un farwe mixe</span></a><a class="lesson-link" href="/w3school/hrx/html/paint/"><span class="ordinal">16</span><span>Farwe un CSS</span></a><a class="lesson-link" href="/w3school/hrx/html/paths/"><span class="ordinal">17</span><span>Links, weech un intekrierte sayte</span></a><a class="lesson-link" href="/w3school/hrx/html/image-tools/"><span class="ordinal">18</span><span>Bilder un responsapiliteete</span></a><a class="lesson-link" href="/w3school/hrx/html/table-lab/"><span class="ordinal">19</span><span>Anatomie fon een tafel</span></a><a class="lesson-link" href="/w3school/hrx/html/page-layout/"><span class="ordinal">20</span><span>Layout un antwortlich ontwerp</span></a><a class="lesson-link" href="/w3school/hrx/html/form-controls/"><span class="ordinal">21</span><span>Ti auswahl fon een formulaar kontrol .</span></a><a class="lesson-link" href="/w3school/hrx/html/input-reference/"><span class="ordinal">22</span><span>Input sorte un inlaatungs detaile</span></a><a class="lesson-link" href="/w3school/hrx/html/dialogs/"><span class="ordinal">23</span><span>Knoop, dialoog un fokus</span></a><a class="lesson-link" href="/w3school/hrx/html/vector-media/"><span class="ordinal">24</span><span>Grafike, wiiteos un klang</span></a><a class="lesson-link" href="/w3school/hrx/html/inclusive/"><span class="ordinal">25</span><span>Aksesibiliteet torich interaktsioon</span></a><a class="lesson-link" href="/w3school/hrx/html/browser-apis/" aria-current="page"><span class="ordinal">26</span><span>Browser APIs in pilter</span></a><div class="topic-links" role="group" aria-label="Theema in tiise kapitel ."><a class="" href="#javascript">Markup, ewënt, aktualisierung</a><a class="" href="#geolocation">Geolokaliseerung un erlaupnis</a><a class="" href="#drag">Xlep un lose</a><a class="" href="#popover">Een popover uf mache un wech xafe .</a><a class="" href="#storage">Lokaal un sesioons xpiichle .</a><a class="" href="#worker">Ferxwine aarwat fon te haupt thread .</a><a class="" href="#events">Serwer-kexikt ewënte</a></div><a class="lesson-link" href="/w3school/hrx/html/publishing/"><span class="ordinal">27</span><span>Prestutsioon un entfërnung .</span></a></section><section><h3>Proyekte un referëns .</h3><a class="lesson-link" href="/w3school/hrx/html/mini-projects/"><span class="ordinal">28</span><span>Acht wisioone projëkte</span></a><a class="lesson-link" href="/w3school/hrx/html/field-reference/"><span class="ordinal">29</span><span>Visueel HTML-referens</span></a><a class="lesson-link" href="/w3school/hrx/html/reference-map/"><span class="ordinal">30</span><span>Fon frooch pis referëns .</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>Browser APIs in pilter</h1></header><section class="topic-card" id="javascript">
+  <h2>Markup, ewënt, aktualisierung</h2>
+  <p>Klik uf te knoop. Te hantler ënert een auslëyungs nootwënichkheet; te rest fon te sayt playpt uf sayn plats.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML-Quelle</h3><pre dir="ltr"><code>&lt;button id=&quot;add&quot;&gt;+1&lt;/button&gt; &lt;output id=&quot;n&quot;&gt;0&lt;/output&gt;
+&lt;script&gt;add.onclick = () =&gt; { n.value = Number(n.value) + 1 };&lt;/script&gt;</code></pre><div class="topic-editor" hidden data-edit="HTML ënere" data-run="Tsaych tas resultaat" data-retry="Probeer noch mool"><textarea aria-label="HTML ënere" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTML ënere</button><button type="button" data-reset-topic>Reset</button></div></div>
+    <div class="topic-result"><h3>Browser foerxtëlung</h3><iframe title="Markup, ewënt, aktualisierung · Browser foerxtëlung" src="/w3school/assets/demos/html/browser-apis/javascript.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="geolocation">
+  <h2>Geolokaliseerung un erlaupnis</h2>
+  <p>Te browser ferlangt ti erlaupnis eep eyer ti koortinaate tsurik këpt. Tiise proope koortinaate iluustreere een erfolchs antwort.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>JavaScript</h3><pre dir="ltr"><code>navigator.geolocation.getCurrentPosition(
+  p =&gt; draw(p.coords.latitude, p.coords.longitude),
+  e =&gt; showError(e.code)
+);</code></pre></div>
+    <div class="topic-result"><h3>Diagram</h3><iframe title="Geolokaliseerung un erlaupnis · Diagram" src="/w3school/assets/demos/html/browser-apis/geolocation.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="drag">
+  <h2>Xlep un lose</h2>
+  <p>Tuu te xtërn pis aan tas tsiil xtele orer tuu tee raus suuche torich klik. Tas trop zil kanseleert dragover soo tas es te trop aksepteere khan.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML-Quelle</h3><pre dir="ltr"><code>&lt;button draggable=&quot;true&quot; id=&quot;star&quot;&gt;★&lt;/button&gt;
+&lt;button id=&quot;zone&quot;&gt;▢&lt;/button&gt;
+&lt;script&gt;
+star.ondragstart = e =&gt; e.dataTransfer.setData(&quot;text/plain&quot;,&quot;★&quot;);
+zone.ondragover = e =&gt; e.preventDefault();
+zone.ondrop = e =&gt; { e.preventDefault(); zone.textContent=e.dataTransfer.getData(&quot;text/plain&quot;); };
+star.onclick = () =&gt; zone.focus(); zone.onclick = () =&gt; zone.textContent=&quot;★&quot;;
+&lt;/script&gt;</code></pre><div class="topic-editor" hidden data-edit="HTML ënere" data-run="Tsaych tas resultaat" data-retry="Probeer noch mool"><textarea aria-label="HTML ënere" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTML ënere</button><button type="button" data-reset-topic>Reset</button></div></div>
+    <div class="topic-result"><h3>Browser foerxtëlung</h3><iframe title="Xlep un lose · Browser foerxtëlung" src="/w3school/assets/demos/html/browser-apis/drag.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="popover">
+  <h2>Een popover uf mache un wech xafe .</h2>
+  <p>Tuu ti notisye uf mache, tan tuu Escape orer klik aus. Een popover khan oone een personalisiirt ewënt hantler aus kexproch wëre.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML-Quelle</h3><pre dir="ltr"><code>&lt;button popovertarget=&quot;note&quot;&gt;☾ ?&lt;/button&gt;
+&lt;div popover id=&quot;note&quot;&gt;☾　21:00 UTC&lt;/div&gt;</code></pre><div class="topic-editor" hidden data-edit="HTML ënere" data-run="Tsaych tas resultaat" data-retry="Probeer noch mool"><textarea aria-label="HTML ënere" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTML ënere</button><button type="button" data-reset-topic>Reset</button></div></div>
+    <div class="topic-result"><h3>Browser foerxtëlung</h3><iframe title="Een popover uf mache un wech xafe . · Browser foerxtëlung" src="/w3school/assets/demos/html/browser-apis/popover.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="storage">
+  <h2>Lokaal un sesioons xpiichle .</h2>
+  <p>Sowohl store strings door sleutel. Lokale xpaarsamkheet khan ti fliis iwerleepe; sesioons xpiichle keheert tsu tëm tab sesioon. Ti khaste tsayche een kexpaart xlëcht un sayn tsurik ketuun wëyert.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>JavaScript</h3><pre dir="ltr"><code>localStorage.setItem(&quot;sky&quot;,&quot;Moon&quot;);
+localStorage.getItem(&quot;sky&quot;); // &quot;Moon&quot;
+sessionStorage.setItem(&quot;step&quot;,&quot;2&quot;);</code></pre></div>
+    <div class="topic-result"><h3>Diagram</h3><iframe title="Lokaal un sesioons xpiichle . · Diagram" src="/w3school/assets/demos/html/browser-apis/storage.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="worker">
+  <h2>Ferxwine aarwat fon te haupt thread .</h2>
+  <p>Tuu een numer fer een aarwayter xike un tas resultaat wii een pexeet kriin. Te aarwayter khan net tas tokumënt direktsioon aktualisiire.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>JavaScript</h3><pre dir="ltr"><code>// main.js
+const w = new Worker(&quot;double.js&quot;);
+w.onmessage = e =&gt; display(e.data);
+w.postMessage(21);
+// double.js
+onmessage = e =&gt; postMessage(e.data * 2);</code></pre></div>
+    <div class="topic-result"><h3>Diagram</h3><iframe title="Ferxwine aarwat fon te haupt thread . · Diagram" src="/w3school/assets/demos/html/browser-apis/worker.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="events">
+  <h2>Serwer-kexikt ewënte</h2>
+  <p>Een perseenlich ferklaychung pringt mee wii een ewënt fon te serwer tsu te browser. Klik uf te phëyerche fer torich een lokale ilustratsioon fon te xtroos keen.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>JavaScript</h3><pre dir="ltr"><code>const stream = new EventSource(&quot;/sky-stream&quot;);
+stream.onmessage = e =&gt; display(e.data);
+// server: text/event-stream
+// data: 21:01 followed by a blank line</code></pre></div>
+    <div class="topic-result"><h3>Diagram</h3><iframe title="Serwer-kexikt ewënte · Diagram" src="/w3school/assets/demos/html/browser-apis/events.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<nav class="paging"><a href="/w3school/hrx/html/inclusive/"><small>Vërtich lisioon</small>Aksesibiliteet torich interaktsioon</a><a href="/w3school/hrx/html/publishing/"><small>Neekst lisioon</small>Prestutsioon un entfërnung .</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="fo" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>Inntøkusløg og innlatingarsmálutir · HTML í myndum · WikiFig</title>
+<meta name="description" content="Skriva loyniorðsteigin fyri at síggja masking. Teldupost- og URL-teigar kanna síni snið, tá oyðublaðið verður latið inn.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/fo/html/input-reference/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/atlas.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/fo/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/fo/html/">HTML</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/fo/html/input-reference/">Inntøkusløg og innlatingarsmálutir</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="Skeiðsætlan"><i class="sidebar-icon" aria-hidden="true"></i><span>Skeiðsætlan</span></summary><nav aria-label="Skeiðsætlan"><a class="lesson-link" href="/w3school/fo/html/"><span>Skeiðsyvirlit</span></a><section><h3>Bygnaður og tekstur .</h3><a class="lesson-link" href="/w3school/fo/html/first-page/"><span class="ordinal">01</span><span>Hvar byrjar ein síða?</span></a><a class="lesson-link" href="/w3school/fo/html/dom-tree/"><span class="ordinal">02</span><span>Hvussu gerast merki eitt træ?</span></a><a class="lesson-link" href="/w3school/fo/html/text/"><span class="ordinal">03</span><span>Gev orðum eitt hierarki</span></a><a class="lesson-link" href="/w3school/fo/html/lists/"><span class="ordinal">04</span><span>Nær hevur skipan týdning?</span></a></section><section><h3>Leinkjur og dátur</h3><a class="lesson-link" href="/w3school/fo/html/links/"><span class="ordinal">05</span><span>Hvussu finnur ein leinkja sítt mark?</span></a><a class="lesson-link" href="/w3school/fo/html/images/"><span class="ordinal">06</span><span>Hvat hendir, um ein mynd manglar?</span></a><a class="lesson-link" href="/w3school/fo/html/tables/"><span class="ordinal">07</span><span>Les talvu eftir røð og súlu</span></a><a class="lesson-link" href="/w3school/fo/html/styles/"><span class="ordinal">08</span><span>Hvørji element deila ein stíl?</span></a></section><section><h3>Uppseting og samspæl</h3><a class="lesson-link" href="/w3school/fo/html/landmarks/"><span class="ordinal">09</span><span>Gev síðuni eitt kort</span></a><a class="lesson-link" href="/w3school/fo/html/forms/"><span class="ordinal">10</span><span>Set eitt merki í samband við ein teig</span></a><a class="lesson-link" href="/w3school/fo/html/details/"><span class="ordinal">11</span><span>Avdúka eina dulda eygleiðing</span></a><a class="lesson-link" href="/w3school/fo/html/field-guide/"><span class="ordinal">12</span><span>Bygg tín egna økisvegleiðara</span></a></section><section><h3>Myndprýddir kapitlar</h3><a class="lesson-link" href="/w3school/fo/html/markup/"><span class="ordinal">13</span><span>Fílur, elementir og eginleikar</span></a><a class="lesson-link" href="/w3school/fo/html/reading/"><span class="ordinal">14</span><span>Tekstur, sitatir og stavir</span></a><a class="lesson-link" href="/w3school/fo/html/type-and-color/"><span class="ordinal">15</span><span>Lestrarslag og blanding av litum .</span></a><a class="lesson-link" href="/w3school/fo/html/paint/"><span class="ordinal">16</span><span>Litur og CSS</span></a><a class="lesson-link" href="/w3school/fo/html/paths/"><span class="ordinal">17</span><span>Leinkjur, slóðir og innbygdar síður</span></a><a class="lesson-link" href="/w3school/fo/html/image-tools/"><span class="ordinal">18</span><span>Myndir og svarandi keldur</span></a><a class="lesson-link" href="/w3school/fo/html/table-lab/"><span class="ordinal">19</span><span>Anatomi á einum talvi</span></a><a class="lesson-link" href="/w3school/fo/html/page-layout/"><span class="ordinal">20</span><span>Uppseting og svarandi sniðgeving</span></a><a class="lesson-link" href="/w3school/fo/html/form-controls/"><span class="ordinal">21</span><span>Velja formstýring</span></a><a class="lesson-link" href="/w3school/fo/html/input-reference/" aria-current="page"><span class="ordinal">22</span><span>Inntøkusløg og innlatingarsmálutir</span></a><div class="topic-links" role="group" aria-label="Evni í hesum kapitli ."><a class="" href="#text-types">Tekstur, teldupostur, URL og loyniorð</a><a class="" href="#input-limits">Longd, mynstur og stig</a><a class="" href="#extras">Fíla, fjald og fleiri virði</a><a class="" href="#form-owner">At knýta stýring uttanífrá</a><a class="" href="#native-inputs">Tíð, mánaður, leiting og telefon</a></div><a class="lesson-link" href="/w3school/fo/html/dialogs/"><span class="ordinal">23</span><span>Knappar, dialogar og fokus</span></a><a class="lesson-link" href="/w3school/fo/html/vector-media/"><span class="ordinal">24</span><span>Grafikkur, video og ljóð</span></a><a class="lesson-link" href="/w3school/fo/html/inclusive/"><span class="ordinal">25</span><span>Atkomuligheit við samspæli</span></a><a class="lesson-link" href="/w3school/fo/html/browser-apis/"><span class="ordinal">26</span><span>Kaga API í myndum</span></a><a class="lesson-link" href="/w3school/fo/html/publishing/"><span class="ordinal">27</span><span>Framførsla og uppdagan</span></a></section><section><h3>Verkætlanir og tilvísing .</h3><a class="lesson-link" href="/w3school/fo/html/mini-projects/"><span class="ordinal">28</span><span>Átta sjónligar verkætlanir</span></a><a class="lesson-link" href="/w3school/fo/html/field-reference/"><span class="ordinal">29</span><span>Sjónlig HTML tilvísing</span></a><a class="lesson-link" href="/w3school/fo/html/reference-map/"><span class="ordinal">30</span><span>Frá spurningi til tilvísing</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>Inntøkusløg og innlatingarsmálutir</h1></header><section class="topic-card" id="text-types">
+  <h2>Tekstur, teldupostur, URL og loyniorð</h2>
+  <p>Skriva loyniorðsteigin fyri at síggja masking. Teldupost- og URL-teigar kanna síni snið, tá oyðublaðið verður latið inn.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML kelda</h3><pre dir="ltr"><code>&lt;form&gt;&lt;input aria-label=&quot;Email&quot; type=&quot;email&quot; placeholder=&quot;a@example.org&quot;&gt;&lt;input aria-label=&quot;URL&quot; type=&quot;url&quot; placeholder=&quot;https://&quot;&gt;&lt;input aria-label=&quot;Password&quot; type=&quot;password&quot; autocomplete=&quot;new-password&quot; placeholder=&quot;••••&quot;&gt; &lt;button&gt;✓&lt;/button&gt;&lt;/form&gt;</code></pre><div class="topic-editor" hidden data-edit="Rætta HTML" data-run="Vís úrslit" data-retry="Royn aftur"><textarea aria-label="Rætta HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Rætta HTML</button><button type="button" data-reset-topic>Nullstilla</button></div></div>
+    <div class="topic-result"><h3>Kagaforskoðan</h3><iframe title="Tekstur, teldupostur, URL og loyniorð · Kagaforskoðan" src="/w3school/assets/demos/html/input-reference/text-types.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="input-limits">
+  <h2>Longd, mynstur og stig</h2>
+  <p>Skriva eina kodu við tveimum bókstavum. Tekstteigurin avmarkar longdina og kannar stórar bókstavir; talfeltið gongur fram í stigum uppá tvey.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML kelda</h3><pre dir="ltr"><code>&lt;form&gt;&lt;input aria-label=&quot;Code&quot; placeholder=&quot;AB&quot; required maxlength=&quot;2&quot; pattern=&quot;[A-Z]{2}&quot;&gt;
+&lt;input aria-label=&quot;Count&quot; type=&quot;number&quot; step=&quot;2&quot; value=&quot;0&quot;&gt; &lt;button&gt;✓&lt;/button&gt;&lt;/form&gt;</code></pre><div class="topic-editor" hidden data-edit="Rætta HTML" data-run="Vís úrslit" data-retry="Royn aftur"><textarea aria-label="Rætta HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Rætta HTML</button><button type="button" data-reset-topic>Nullstilla</button></div></div>
+    <div class="topic-result"><h3>Kagaforskoðan</h3><iframe title="Longd, mynstur og stig · Kagaforskoðan" src="/w3school/assets/demos/html/input-reference/input-limits.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="extras">
+  <h2>Fíla, fjald og fleiri virði</h2>
+  <p>Ein fíluveljari kann taka ímóti fleiri fílum. Ein duldur øki ferðast við formi hóast hann ikki hevur nakra sjónliga stýring.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML kelda</h3><pre dir="ltr"><code>&lt;input aria-label=&quot;Images&quot; type=&quot;file&quot; accept=&quot;image/*&quot; multiple&gt;
+&lt;input type=&quot;hidden&quot; name=&quot;album&quot; value=&quot;sky&quot;&gt;</code></pre></div>
+    <div class="topic-result"><h3>Mynd</h3><iframe title="Fíla, fjald og fleiri virði · Mynd" src="/w3school/assets/demos/html/input-reference/extras.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="form-owner">
+  <h2>At knýta stýring uttanífrá</h2>
+  <p>Ein stýring kann sita uttanfyri ein form og framvegis hoyra til hann. Hansara oyðublaðseginleiki vísir á oyðublaðs-ID.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML kelda</h3><pre dir="ltr"><code>&lt;form id=&quot;log&quot;&gt;&lt;/form&gt;
+&lt;input form=&quot;log&quot; name=&quot;sky&quot; value=&quot;Moon&quot; aria-label=&quot;Sky&quot;&gt;
+&lt;button form=&quot;log&quot;&gt;✓&lt;/button&gt;</code></pre><div class="topic-editor" hidden data-edit="Rætta HTML" data-run="Vís úrslit" data-retry="Royn aftur"><textarea aria-label="Rætta HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Rætta HTML</button><button type="button" data-reset-topic>Nullstilla</button></div></div>
+    <div class="topic-result"><h3>Kagaforskoðan</h3><iframe title="At knýta stýring uttanífrá · Kagaforskoðan" src="/w3school/assets/demos/html/input-reference/form-owner.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="native-inputs">
+  <h2>Tíð, mánaður, leiting og telefon</h2>
+  <p>Royn stýringina. Inntøkuslag gevur kaganum eina ábending um val ella knappaborð; júst tann widget er ymiskur eftir tóli.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML kelda</h3><pre dir="ltr"><code>&lt;input aria-label=&quot;Time&quot; type=&quot;time&quot;&gt;&lt;input aria-label=&quot;Month&quot; type=&quot;month&quot;&gt;
+&lt;input aria-label=&quot;Search&quot; type=&quot;search&quot; placeholder=&quot;⌕&quot;&gt;&lt;input aria-label=&quot;Telephone&quot; type=&quot;tel&quot; placeholder=&quot;+65&quot;&gt;</code></pre><div class="topic-editor" hidden data-edit="Rætta HTML" data-run="Vís úrslit" data-retry="Royn aftur"><textarea aria-label="Rætta HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Rætta HTML</button><button type="button" data-reset-topic>Nullstilla</button></div></div>
+    <div class="topic-result"><h3>Kagaforskoðan</h3><iframe title="Tíð, mánaður, leiting og telefon · Kagaforskoðan" src="/w3school/assets/demos/html/input-reference/native-inputs.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<nav class="paging"><a href="/w3school/fo/html/form-controls/"><small>Fyrri lærugrein</small>Velja formstýring</a><a href="/w3school/fo/html/dialogs/"><small>Næsti lærugrein</small>Knappar, dialogar og fokus</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

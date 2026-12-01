@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="bg" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>Файлове, елементи и атрибути · HTML в снимки · WikiFig</title>
+<meta name="description" content="Запазете обикновен текст като index.html. Отварянето на файла рендира неговото маркиране.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/bg/html/markup/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/atlas.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/bg/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/bg/html/">HTML</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/bg/html/markup/">Файлове, елементи и атрибути</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="Схема на курса"><i class="sidebar-icon" aria-hidden="true"></i><span>Схема на курса</span></summary><nav aria-label="Схема на курса"><a class="lesson-link" href="/w3school/bg/html/"><span>Преглед на курса</span></a><section><h3>Структура и текст</h3><a class="lesson-link" href="/w3school/bg/html/first-page/"><span class="ordinal">01</span><span>Къде започва една страница?</span></a><a class="lesson-link" href="/w3school/bg/html/dom-tree/"><span class="ordinal">02</span><span>Как таговете се превръщат в дърво?</span></a><a class="lesson-link" href="/w3school/bg/html/text/"><span class="ordinal">03</span><span>Дайте на думите йерархия</span></a><a class="lesson-link" href="/w3school/bg/html/lists/"><span class="ordinal">04</span><span>Кога редът има значение?</span></a></section><section><h3>Връзки и данни</h3><a class="lesson-link" href="/w3school/bg/html/links/"><span class="ordinal">05</span><span>Как една връзка намира целта си?</span></a><a class="lesson-link" href="/w3school/bg/html/images/"><span class="ordinal">06</span><span>Какво се случва, ако изображение липсва?</span></a><a class="lesson-link" href="/w3school/bg/html/tables/"><span class="ordinal">07</span><span>Прочетете таблица по ред и колона</span></a><a class="lesson-link" href="/w3school/bg/html/styles/"><span class="ordinal">08</span><span>Кои елементи споделят стил?</span></a></section><section><h3>Оформление и взаимодействие</h3><a class="lesson-link" href="/w3school/bg/html/landmarks/"><span class="ordinal">09</span><span>Дайте на страницата карта</span></a><a class="lesson-link" href="/w3school/bg/html/forms/"><span class="ordinal">10</span><span>Свържете етикет с поле</span></a><a class="lesson-link" href="/w3school/bg/html/details/"><span class="ordinal">11</span><span>Разкрийте скрито наблюдение</span></a><a class="lesson-link" href="/w3school/bg/html/field-guide/"><span class="ordinal">12</span><span>Създайте свой собствен полеви водач</span></a></section><section><h3>Илюстрирани глави</h3><a class="lesson-link" href="/w3school/bg/html/markup/" aria-current="page"><span class="ordinal">13</span><span>Файлове, елементи и атрибути</span></a><div class="topic-links" role="group" aria-label="Теми в тази глава"><a class="" href="#editor">От редактор до браузър</a><a class="" href="#document">Скелетът на документа</a><a class="" href="#element">Отварящ таг, съдържание, затварящ таг</a><a class="" href="#attributes">Имена и стойности</a><a class="" href="#comments">Коментари и видим текст</a><a class="" href="#style-guide">Четимо маркиране</a></div><a class="lesson-link" href="/w3school/bg/html/reading/"><span class="ordinal">14</span><span>Текст, цитати и знаци</span></a><a class="lesson-link" href="/w3school/bg/html/type-and-color/"><span class="ordinal">15</span><span>Тип четене и смесване на цветове</span></a><a class="lesson-link" href="/w3school/bg/html/paint/"><span class="ordinal">16</span><span>Цвят и CSS</span></a><a class="lesson-link" href="/w3school/bg/html/paths/"><span class="ordinal">17</span><span>Връзки, пътища и вградени страници</span></a><a class="lesson-link" href="/w3school/bg/html/image-tools/"><span class="ordinal">18</span><span>Изображения и отзивчиви източници</span></a><a class="lesson-link" href="/w3school/bg/html/table-lab/"><span class="ordinal">19</span><span>Анатомия на маса</span></a><a class="lesson-link" href="/w3school/bg/html/page-layout/"><span class="ordinal">20</span><span>Оформление и адаптивен дизайн</span></a><a class="lesson-link" href="/w3school/bg/html/form-controls/"><span class="ordinal">21</span><span>Избор на контролна форма</span></a><a class="lesson-link" href="/w3school/bg/html/input-reference/"><span class="ordinal">22</span><span>Типове въвеждане и подробности за изпращане</span></a><a class="lesson-link" href="/w3school/bg/html/dialogs/"><span class="ordinal">23</span><span>Бутони, диалогови прозорци и фокус</span></a><a class="lesson-link" href="/w3school/bg/html/vector-media/"><span class="ordinal">24</span><span>Графика, видео и звук</span></a><a class="lesson-link" href="/w3school/bg/html/inclusive/"><span class="ordinal">25</span><span>Достъпност чрез взаимодействие</span></a><a class="lesson-link" href="/w3school/bg/html/browser-apis/"><span class="ordinal">26</span><span>API на браузъра в снимки</span></a><a class="lesson-link" href="/w3school/bg/html/publishing/"><span class="ordinal">27</span><span>Изпълнение и откритие</span></a></section><section><h3>Проекти и справки</h3><a class="lesson-link" href="/w3school/bg/html/mini-projects/"><span class="ordinal">28</span><span>Осем визуални проекта</span></a><a class="lesson-link" href="/w3school/bg/html/field-reference/"><span class="ordinal">29</span><span>Визуална HTML справка</span></a><a class="lesson-link" href="/w3school/bg/html/reference-map/"><span class="ordinal">30</span><span>От въпрос към справка</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>Файлове, елементи и атрибути</h1></header><section class="topic-card" id="editor">
+  <h2>От редактор до браузър</h2>
+  <p>Запазете обикновен текст като index.html. Отварянето на файла рендира неговото маркиране.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML източник</h3><pre dir="ltr"><code>&lt;h1&gt;Atlas&lt;/h1&gt;</code></pre></div>
+    <div class="topic-result"><h3>Диаграма</h3><iframe title="От редактор до браузър · Диаграма" src="/w3school/assets/demos/html/markup/editor.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="document">
+  <h2>Скелетът на документа</h2>
+  <p>doctype избира стандартен режим. Главата описва документа, а тялото съдържа видимо съдържание.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML източник</h3><pre dir="ltr"><code>&lt;!doctype html&gt;
+&lt;html lang=&quot;en&quot;&gt;
+&lt;head&gt;&lt;title&gt;Atlas&lt;/title&gt;&lt;/head&gt;
+&lt;body&gt;&lt;h1&gt;Orbit&lt;/h1&gt;&lt;/body&gt;
+&lt;/html&gt;</code></pre></div>
+    <div class="topic-result"><h3>Диаграма</h3><iframe title="Скелетът на документа · Диаграма" src="/w3school/assets/demos/html/markup/document.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="element">
+  <h2>Отварящ таг, съдържание, затварящ таг</h2>
+  <p>Отварящият и затварящият етикет обхващат един елемент. Прекъсването на ред е празен елемент и няма затварящ етикет.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML източник</h3><pre dir="ltr"><code>&lt;p&gt;East&lt;br&gt;West&lt;/p&gt;</code></pre><div class="topic-editor" hidden data-edit="Редактиране на HTML" data-run="Покажи резултата" data-retry="Опитайте отново"><textarea aria-label="Редактиране на HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Редактиране на HTML</button><button type="button" data-reset-topic>Нулиране</button></div></div>
+    <div class="topic-result"><h3>Предварителен преглед на браузъра</h3><iframe title="Отварящ таг, съдържание, затварящ таг · Предварителен преглед на браузъра" src="/w3school/assets/demos/html/markup/element.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="attributes">
+  <h2>Имена и стойности</h2>
+  <p>Промяната на стойността на max променя скалата. И двете ленти имат еднаква стойност.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML източник</h3><pre dir="ltr"><code>3 / 4 &lt;progress value=&quot;3&quot; max=&quot;4&quot;&gt;&lt;/progress&gt;&lt;br&gt;
+3 / 8 &lt;progress value=&quot;3&quot; max=&quot;8&quot;&gt;&lt;/progress&gt;</code></pre><div class="topic-editor" hidden data-edit="Редактиране на HTML" data-run="Покажи резултата" data-retry="Опитайте отново"><textarea aria-label="Редактиране на HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Редактиране на HTML</button><button type="button" data-reset-topic>Нулиране</button></div></div>
+    <div class="topic-result"><h3>Предварителен преглед на браузъра</h3><iframe title="Имена и стойности · Предварителен преглед на браузъра" src="/w3school/assets/demos/html/markup/attributes.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="comments">
+  <h2>Коментари и видим текст</h2>
+  <p>Браузърът запазва коментар в документа, но рисува само двете видими думи.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML източник</h3><pre dir="ltr"><code>&lt;p&gt;North &lt;!-- working note --&gt; Star&lt;/p&gt;</code></pre><div class="topic-editor" hidden data-edit="Редактиране на HTML" data-run="Покажи резултата" data-retry="Опитайте отново"><textarea aria-label="Редактиране на HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Редактиране на HTML</button><button type="button" data-reset-topic>Нулиране</button></div></div>
+    <div class="topic-result"><h3>Предварителен преглед на браузъра</h3><iframe title="Коментари и видим текст · Предварителен преглед на браузъра" src="/w3school/assets/demos/html/markup/comments.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="style-guide">
+  <h2>Четимо маркиране</h2>
+  <p>Направете отстъп на всяко дете вътре в неговия родител и оставете стойностите на атрибутите в кавички. Вдлъбнатината прави двете нива лесни за намиране.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML източник</h3><pre dir="ltr"><code>&lt;article lang=&quot;en&quot;&gt;
+  &lt;h2&gt;Moon&lt;/h2&gt;
+  &lt;p&gt;Orbit 01&lt;/p&gt;
+&lt;/article&gt;</code></pre><div class="topic-editor" hidden data-edit="Редактиране на HTML" data-run="Покажи резултата" data-retry="Опитайте отново"><textarea aria-label="Редактиране на HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Редактиране на HTML</button><button type="button" data-reset-topic>Нулиране</button></div></div>
+    <div class="topic-result"><h3>Предварителен преглед на браузъра</h3><iframe title="Четимо маркиране · Предварителен преглед на браузъра" src="/w3school/assets/demos/html/markup/style-guide.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<nav class="paging"><a href="/w3school/bg/html/field-guide/"><small>Предишен урок</small>Създайте свой собствен полеви водач</a><a href="/w3school/bg/html/reading/"><small>Следващ урок</small>Текст, цитати и знаци</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="ml" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>ലേഔട്ടും പ്രതികരിക്കുന്ന രൂപകൽപ്പനയും · ചിത്രങ്ങളിൽ HTML · WikiFig</title>
+<meta name="description" content="ഡിവിഷനുകൾ ഡിഫോൾട്ടായി പുതിയ ലൈനുകളിൽ ആരംഭിക്കുന്നു. സ്പാനുകൾ അവരുടെ അയൽക്കാരുമായി ഒരു ലൈൻ പങ്കിടുന്നു.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/ml/html/page-layout/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/atlas.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/ml/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/ml/html/">HTML</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/ml/html/page-layout/">ലേഔട്ടും പ്രതികരിക്കുന്ന രൂപകൽപ്പനയും</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="കോഴ്സ് ഔട്ട്ലൈൻ"><i class="sidebar-icon" aria-hidden="true"></i><span>കോഴ്സ് ഔട്ട്ലൈൻ</span></summary><nav aria-label="കോഴ്സ് ഔട്ട്ലൈൻ"><a class="lesson-link" href="/w3school/ml/html/"><span>കോഴ്സ് അവലോകനം</span></a><section><h3>ഘടനയും വാചകവും</h3><a class="lesson-link" href="/w3school/ml/html/first-page/"><span class="ordinal">01</span><span>ഒരു പേജ് എവിടെ തുടങ്ങും?</span></a><a class="lesson-link" href="/w3school/ml/html/dom-tree/"><span class="ordinal">02</span><span>ടാഗുകൾ എങ്ങനെയാണ് ഒരു മരമാകുന്നത്?</span></a><a class="lesson-link" href="/w3school/ml/html/text/"><span class="ordinal">03</span><span>വാക്കുകൾക്ക് ഒരു ശ്രേണി നൽകുക</span></a><a class="lesson-link" href="/w3school/ml/html/lists/"><span class="ordinal">04</span><span>എപ്പോഴാണ് ഓർഡർ പ്രധാനം?</span></a></section><section><h3>ലിങ്കുകളും ഡാറ്റയും</h3><a class="lesson-link" href="/w3school/ml/html/links/"><span class="ordinal">05</span><span>ഒരു ലിങ്ക് എങ്ങനെയാണ് അതിൻ്റെ ലക്ഷ്യം കണ്ടെത്തുന്നത്?</span></a><a class="lesson-link" href="/w3school/ml/html/images/"><span class="ordinal">06</span><span>ഒരു ചിത്രം നഷ്ടപ്പെട്ടാൽ എന്ത് സംഭവിക്കും?</span></a><a class="lesson-link" href="/w3school/ml/html/tables/"><span class="ordinal">07</span><span>വരിയും നിരയും അനുസരിച്ച് ഒരു പട്ടിക വായിക്കുക</span></a><a class="lesson-link" href="/w3school/ml/html/styles/"><span class="ordinal">08</span><span>ഏത് ഘടകങ്ങൾ ഒരു ശൈലി പങ്കിടുന്നു?</span></a></section><section><h3>ലേഔട്ടും ഇടപെടലും</h3><a class="lesson-link" href="/w3school/ml/html/landmarks/"><span class="ordinal">09</span><span>പേജിന് ഒരു മാപ്പ് നൽകുക</span></a><a class="lesson-link" href="/w3school/ml/html/forms/"><span class="ordinal">10</span><span>ഒരു ഫീൽഡിലേക്ക് ഒരു ലേബൽ ബന്ധിപ്പിക്കുക</span></a><a class="lesson-link" href="/w3school/ml/html/details/"><span class="ordinal">11</span><span>ഒരു മറഞ്ഞിരിക്കുന്ന നിരീക്ഷണം വെളിപ്പെടുത്തുക</span></a><a class="lesson-link" href="/w3school/ml/html/field-guide/"><span class="ordinal">12</span><span>നിങ്ങളുടെ സ്വന്തം ഫീൽഡ് ഗൈഡ് നിർമ്മിക്കുക</span></a></section><section><h3>ചിത്രീകരിച്ച അധ്യായങ്ങൾ</h3><a class="lesson-link" href="/w3school/ml/html/markup/"><span class="ordinal">13</span><span>ഫയലുകൾ, ഘടകങ്ങൾ, ആട്രിബ്യൂട്ടുകൾ</span></a><a class="lesson-link" href="/w3school/ml/html/reading/"><span class="ordinal">14</span><span>വാചകം, ഉദ്ധരണികൾ, പ്രതീകങ്ങൾ</span></a><a class="lesson-link" href="/w3school/ml/html/type-and-color/"><span class="ordinal">15</span><span>വായന തരവും നിറങ്ങൾ മിശ്രണം ചെയ്യുന്നു</span></a><a class="lesson-link" href="/w3school/ml/html/paint/"><span class="ordinal">16</span><span>നിറവും CSS</span></a><a class="lesson-link" href="/w3school/ml/html/paths/"><span class="ordinal">17</span><span>ലിങ്കുകൾ, പാതകൾ, ഉൾച്ചേർത്ത പേജുകൾ</span></a><a class="lesson-link" href="/w3school/ml/html/image-tools/"><span class="ordinal">18</span><span>ചിത്രങ്ങളും പ്രതികരിക്കുന്ന ഉറവിടങ്ങളും</span></a><a class="lesson-link" href="/w3school/ml/html/table-lab/"><span class="ordinal">19</span><span>ഒരു മേശയുടെ ശരീരഘടന</span></a><a class="lesson-link" href="/w3school/ml/html/page-layout/" aria-current="page"><span class="ordinal">20</span><span>ലേഔട്ടും പ്രതികരിക്കുന്ന രൂപകൽപ്പനയും</span></a><div class="topic-links" role="group" aria-label="ഈ അധ്യായത്തിലെ വിഷയങ്ങൾ"><a class="" href="#block">തടയുകയും ഇൻലൈൻ ചെയ്യുകയും ചെയ്യുക</a><a class="" href="#float">ഒരു ചിത്രത്തിന് ചുറ്റും ഒഴുകുന്നു</a><a class="" href="#flex">ഫ്ലെക്സ്ബോക്സുള്ള ഒരു അക്ഷം</a><a class="" href="#grid">ഗ്രിഡുള്ള രണ്ട് അക്ഷങ്ങൾ</a><a class="" href="#responsive">ഒരു ലേഔട്ട്, രണ്ട് സ്ക്രീൻ വലിപ്പം</a><a class="" href="#regions">സെമാൻ്റിക് പേജ് മേഖലകൾ</a></div><a class="lesson-link" href="/w3school/ml/html/form-controls/"><span class="ordinal">21</span><span>ഒരു ഫോം നിയന്ത്രണം തിരഞ്ഞെടുക്കുന്നു</span></a><a class="lesson-link" href="/w3school/ml/html/input-reference/"><span class="ordinal">22</span><span>ഇൻപുട്ട് തരങ്ങളും സമർപ്പിക്കൽ വിശദാംശങ്ങളും</span></a><a class="lesson-link" href="/w3school/ml/html/dialogs/"><span class="ordinal">23</span><span>ബട്ടണുകളും ഡയലോഗുകളും ഫോക്കസും</span></a><a class="lesson-link" href="/w3school/ml/html/vector-media/"><span class="ordinal">24</span><span>ഗ്രാഫിക്സ്, വീഡിയോ, ശബ്ദം</span></a><a class="lesson-link" href="/w3school/ml/html/inclusive/"><span class="ordinal">25</span><span>ഇടപെടൽ വഴിയുള്ള പ്രവേശനക്ഷമത</span></a><a class="lesson-link" href="/w3school/ml/html/browser-apis/"><span class="ordinal">26</span><span>ചിത്രങ്ങളിലെ ബ്രൗസർ API-കൾ</span></a><a class="lesson-link" href="/w3school/ml/html/publishing/"><span class="ordinal">27</span><span>പ്രകടനവും കണ്ടെത്തലും</span></a></section><section><h3>പദ്ധതികളും റഫറൻസും</h3><a class="lesson-link" href="/w3school/ml/html/mini-projects/"><span class="ordinal">28</span><span>എട്ട് വിഷ്വൽ പ്രോജക്ടുകൾ</span></a><a class="lesson-link" href="/w3school/ml/html/field-reference/"><span class="ordinal">29</span><span>വിഷ്വൽ HTML റഫറൻസ്</span></a><a class="lesson-link" href="/w3school/ml/html/reference-map/"><span class="ordinal">30</span><span>ചോദ്യം മുതൽ റഫറൻസ് വരെ</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>ലേഔട്ടും പ്രതികരിക്കുന്ന രൂപകൽപ്പനയും</h1></header><section class="topic-card" id="block">
+  <h2>തടയുകയും ഇൻലൈൻ ചെയ്യുകയും ചെയ്യുക</h2>
+  <p>ഡിവിഷനുകൾ ഡിഫോൾട്ടായി പുതിയ ലൈനുകളിൽ ആരംഭിക്കുന്നു. സ്പാനുകൾ അവരുടെ അയൽക്കാരുമായി ഒരു ലൈൻ പങ്കിടുന്നു.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML ഉറവിടം</h3><pre dir="ltr"><code>&lt;div style=&quot;background:#c5e4d3&quot;&gt;A&lt;/div&gt;
+&lt;div style=&quot;background:#f4deb3&quot;&gt;B&lt;/div&gt;
+&lt;span style=&quot;background:#c5e4d3&quot;&gt;A&lt;/span&gt; &lt;span style=&quot;background:#f4deb3&quot;&gt;B&lt;/span&gt;</code></pre><div class="topic-editor" hidden data-edit="HTML എഡിറ്റ് ചെയ്യുക" data-run="ഫലം കാണിക്കുക" data-retry="വീണ്ടും ശ്രമിക്കുക"><textarea aria-label="HTML എഡിറ്റ് ചെയ്യുക" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTML എഡിറ്റ് ചെയ്യുക</button><button type="button" data-reset-topic>പുനഃസജ്ജമാക്കുക</button></div></div>
+    <div class="topic-result"><h3>ബ്രൗസർ പ്രിവ്യൂ</h3><iframe title="തടയുകയും ഇൻലൈൻ ചെയ്യുകയും ചെയ്യുക · ബ്രൗസർ പ്രിവ്യൂ" src="/w3school/assets/demos/html/page-layout/block.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="float">
+  <h2>ഒരു ചിത്രത്തിന് ചുറ്റും ഒഴുകുന്നു</h2>
+  <p>ഫ്ലോട്ട് ബോക്സിനെ ഒരു അരികിലേക്ക് നീക്കുന്നു; അതിനെ ചുറ്റിപ്പറ്റിയുള്ള വാചകത്തിൻ്റെ ഇനിപ്പറയുന്ന വരികൾ.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML ഉറവിടം</h3><pre dir="ltr"><code>&lt;b style=&quot;float:left;font-size:2rem;margin-right:.5rem&quot;&gt;☾&lt;/b&gt;
+&lt;p&gt;Moonrise · 20:12 · East · 4° · Horizon · 21:04 · 12°&lt;/p&gt;</code></pre><div class="topic-editor" hidden data-edit="HTML എഡിറ്റ് ചെയ്യുക" data-run="ഫലം കാണിക്കുക" data-retry="വീണ്ടും ശ്രമിക്കുക"><textarea aria-label="HTML എഡിറ്റ് ചെയ്യുക" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTML എഡിറ്റ് ചെയ്യുക</button><button type="button" data-reset-topic>പുനഃസജ്ജമാക്കുക</button></div></div>
+    <div class="topic-result"><h3>ബ്രൗസർ പ്രിവ്യൂ</h3><iframe title="ഒരു ചിത്രത്തിന് ചുറ്റും ഒഴുകുന്നു · ബ്രൗസർ പ്രിവ്യൂ" src="/w3school/assets/demos/html/page-layout/float.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="flex">
+  <h2>ഫ്ലെക്സ്ബോക്സുള്ള ഒരു അക്ഷം</h2>
+  <p>ഫ്ലെക്സ് വരിയിൽ സ്വതന്ത്ര ഇടം വിതരണം ചെയ്യുന്നു. വിടവ് നികത്താൻ കേന്ദ്ര ഇനം വളരുന്നു.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML ഉറവിടം</h3><pre dir="ltr"><code>&lt;div style=&quot;display:flex;gap:4px&quot;&gt;
+&lt;b&gt;A&lt;/b&gt;&lt;b style=&quot;flex:1;background:#b9dfcd&quot;&gt;B&lt;/b&gt;&lt;b&gt;C&lt;/b&gt;
+&lt;/div&gt;</code></pre><div class="topic-editor" hidden data-edit="HTML എഡിറ്റ് ചെയ്യുക" data-run="ഫലം കാണിക്കുക" data-retry="വീണ്ടും ശ്രമിക്കുക"><textarea aria-label="HTML എഡിറ്റ് ചെയ്യുക" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTML എഡിറ്റ് ചെയ്യുക</button><button type="button" data-reset-topic>പുനഃസജ്ജമാക്കുക</button></div></div>
+    <div class="topic-result"><h3>ബ്രൗസർ പ്രിവ്യൂ</h3><iframe title="ഫ്ലെക്സ്ബോക്സുള്ള ഒരു അക്ഷം · ബ്രൗസർ പ്രിവ്യൂ" src="/w3school/assets/demos/html/page-layout/flex.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="grid">
+  <h2>ഗ്രിഡുള്ള രണ്ട് അക്ഷങ്ങൾ</h2>
+  <p>ഗ്രിഡ് എല്ലാ വരിയിലും ഒരേ നിര ട്രാക്കുകൾ ആവർത്തിക്കുന്നു. രണ്ടാമത്തെ കോളത്തിന് ലഭ്യമായ സ്ഥലത്തിൻ്റെ ഇരട്ടി വിഹിതം ലഭിക്കും.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML ഉറവിടം</h3><pre dir="ltr"><code>&lt;div style=&quot;display:grid;grid-template-columns:1fr 2fr;gap:3px;background:#cadbd2&quot;&gt;
+&lt;b&gt;A&lt;/b&gt;&lt;b&gt;B&lt;/b&gt;&lt;b&gt;C&lt;/b&gt;&lt;b&gt;D&lt;/b&gt;&lt;/div&gt;</code></pre><div class="topic-editor" hidden data-edit="HTML എഡിറ്റ് ചെയ്യുക" data-run="ഫലം കാണിക്കുക" data-retry="വീണ്ടും ശ്രമിക്കുക"><textarea aria-label="HTML എഡിറ്റ് ചെയ്യുക" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTML എഡിറ്റ് ചെയ്യുക</button><button type="button" data-reset-topic>പുനഃസജ്ജമാക്കുക</button></div></div>
+    <div class="topic-result"><h3>ബ്രൗസർ പ്രിവ്യൂ</h3><iframe title="ഗ്രിഡുള്ള രണ്ട് അക്ഷങ്ങൾ · ബ്രൗസർ പ്രിവ്യൂ" src="/w3school/assets/demos/html/page-layout/grid.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="responsive">
+  <h2>ഒരു ലേഔട്ട്, രണ്ട് സ്ക്രീൻ വലിപ്പം</h2>
+  <p>ആവശ്യത്തിന് ഇടമുള്ളപ്പോൾ ഒരു മീഡിയ ചോദ്യം കോളങ്ങളുടെ എണ്ണം മാറ്റുന്നു. ഇടുങ്ങിയതും വിശാലവുമായ രൂപരേഖകൾ താരതമ്യം ചെയ്യുക.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML ഉറവിടം</h3><pre dir="ltr"><code>&lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot;&gt;
+&lt;style&gt;.sky{display:grid}@media(min-width:600px){.sky{grid-template-columns:1fr 1fr}}&lt;/style&gt;</code></pre></div>
+    <div class="topic-result"><h3>ഡയഗ്രം</h3><iframe title="ഒരു ലേഔട്ട്, രണ്ട് സ്ക്രീൻ വലിപ്പം · ഡയഗ്രം" src="/w3school/assets/demos/html/page-layout/responsive.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="regions">
+  <h2>സെമാൻ്റിക് പേജ് മേഖലകൾ</h2>
+  <p>തലക്കെട്ട് പേജ് അവതരിപ്പിക്കുന്നു, nav നാവിഗേഷൻ ഹോൾഡ് ചെയ്യുന്നു, പ്രധാനത്തിൽ പ്രാഥമിക ഉള്ളടക്കം അടങ്ങിയിരിക്കുന്നു, അടിക്കുറിപ്പ് പേജ് അടയ്ക്കുന്നു.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML ഉറവിടം</h3><pre dir="ltr"><code>&lt;header&gt;Atlas&lt;/header&gt;&lt;nav&gt;Moon · Mars&lt;/nav&gt;
+&lt;main&gt;&lt;article&gt;☾ Moon&lt;/article&gt;&lt;/main&gt;&lt;footer&gt;© Atlas&lt;/footer&gt;</code></pre><div class="topic-editor" hidden data-edit="HTML എഡിറ്റ് ചെയ്യുക" data-run="ഫലം കാണിക്കുക" data-retry="വീണ്ടും ശ്രമിക്കുക"><textarea aria-label="HTML എഡിറ്റ് ചെയ്യുക" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTML എഡിറ്റ് ചെയ്യുക</button><button type="button" data-reset-topic>പുനഃസജ്ജമാക്കുക</button></div></div>
+    <div class="topic-result"><h3>ബ്രൗസർ പ്രിവ്യൂ</h3><iframe title="സെമാൻ്റിക് പേജ് മേഖലകൾ · ബ്രൗസർ പ്രിവ്യൂ" src="/w3school/assets/demos/html/page-layout/regions.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<nav class="paging"><a href="/w3school/ml/html/table-lab/"><small>മുമ്പത്തെ പാഠം</small>ഒരു മേശയുടെ ശരീരഘടന</a><a href="/w3school/ml/html/form-controls/"><small>അടുത്ത പാഠം</small>ഒരു ഫോം നിയന്ത്രണം തിരഞ്ഞെടുക്കുന്നു</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

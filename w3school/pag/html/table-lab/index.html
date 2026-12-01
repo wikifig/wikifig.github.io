@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="pag" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>Anatomy na sakey a lamisaan · HTML ed saray litrato · WikiFig</title>
+<meta name="description" content="Basaen so biek manlapud uloan na hilera tan onleksab manlapud uloan na kolum. Say pansasangsangan da et sakey ya obserbasyon.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/pag/html/table-lab/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/atlas.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/pag/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/pag/html/">HTML</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/pag/html/table-lab/">Anatomy na sakey a lamisaan</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="Outline na kurso"><i class="sidebar-icon" aria-hidden="true"></i><span>Outline na kurso</span></summary><nav aria-label="Outline na kurso"><a class="lesson-link" href="/w3school/pag/html/"><span>Panangipasen ed kurso</span></a><section><h3>Istruktura tan teksto</h3><a class="lesson-link" href="/w3school/pag/html/first-page/"><span class="ordinal">01</span><span>Iner so gapoan na sakey a pahina?</span></a><a class="lesson-link" href="/w3school/pag/html/dom-tree/"><span class="ordinal">02</span><span>Panon ya magmaliw ya kiew iray tag?</span></a><a class="lesson-link" href="/w3school/pag/html/text/"><span class="ordinal">03</span><span>Ikdan na hierarchy iray salita</span></a><a class="lesson-link" href="/w3school/pag/html/lists/"><span class="ordinal">04</span><span>Kapigan importante so inkauksoy?</span></a></section><section><h3>Saray link tan data</h3><a class="lesson-link" href="/w3school/pag/html/links/"><span class="ordinal">05</span><span>Panon ya naromog na sakey a link so puntirya to?</span></a><a class="lesson-link" href="/w3school/pag/html/images/"><span class="ordinal">06</span><span>Antoy nagawa no walay imahen ya anggapo?</span></a><a class="lesson-link" href="/w3school/pag/html/tables/"><span class="ordinal">07</span><span>Basaen so sakey a table base ed hilera tan kolum</span></a><a class="lesson-link" href="/w3school/pag/html/styles/"><span class="ordinal">08</span><span>Anto ran elemento so walaan na parehon estilo?</span></a></section><section><h3>Layout tan pidedeneng</h3><a class="lesson-link" href="/w3school/pag/html/landmarks/"><span class="ordinal">09</span><span>Ikdan na mapa so pahina</span></a><a class="lesson-link" href="/w3school/pag/html/forms/"><span class="ordinal">10</span><span>Ikonekta so sakey a tatak ed sakey a lawak</span></a><a class="lesson-link" href="/w3school/pag/html/details/"><span class="ordinal">11</span><span>Iparungtal so akaamot ya obserbasyon</span></a><a class="lesson-link" href="/w3school/pag/html/field-guide/"><span class="ordinal">12</span><span>Manggawa kay sarilim ya giya ed lawak</span></a></section><section><h3>Saray kapitulo ya walay litrato</h3><a class="lesson-link" href="/w3school/pag/html/markup/"><span class="ordinal">13</span><span>Saray file, elemento tan attributes</span></a><a class="lesson-link" href="/w3school/pag/html/reading/"><span class="ordinal">14</span><span>Teksto, inaon tan karakter</span></a><a class="lesson-link" href="/w3school/pag/html/type-and-color/"><span class="ordinal">15</span><span>Say klase na panagbasa tan panaglaok na kolor</span></a><a class="lesson-link" href="/w3school/pag/html/paint/"><span class="ordinal">16</span><span>Kolor tan CSS</span></a><a class="lesson-link" href="/w3school/pag/html/paths/"><span class="ordinal">17</span><span>Saray link, dalan tan aka-embed iran pahina</span></a><a class="lesson-link" href="/w3school/pag/html/image-tools/"><span class="ordinal">18</span><span>Saray imahen tan saray lapuan ya onebat</span></a><a class="lesson-link" href="/w3school/pag/html/table-lab/" aria-current="page"><span class="ordinal">19</span><span>Anatomy na sakey a lamisaan</span></a><div class="topic-links" role="group" aria-label="Saray tema ed sayan kapitulo"><a class="" href="#headers">Caption tan headers</a><a class="" href="#span">Pankasakey na saray selula</a><a class="" href="#space">Saray ketegan, padding tan espasyo</a><a class="" href="#columns">Saray grupo tan kabaleg na kolum</a><a class="" href="#stripes">Gulis-gulis iran hilera</a><a class="" href="#glossary">Saray listaan na deskripsion</a></div><a class="lesson-link" href="/w3school/pag/html/page-layout/"><span class="ordinal">20</span><span>Layout tan responsive ya desinyo</span></a><a class="lesson-link" href="/w3school/pag/html/form-controls/"><span class="ordinal">21</span><span>Say pampili na form control</span></a><a class="lesson-link" href="/w3school/pag/html/input-reference/"><span class="ordinal">22</span><span>Saray klase na input tan detalye na submission</span></a><a class="lesson-link" href="/w3school/pag/html/dialogs/"><span class="ordinal">23</span><span>Saray buton, dialog tan pokus</span></a><a class="lesson-link" href="/w3school/pag/html/vector-media/"><span class="ordinal">24</span><span>Graphics, video tan sound</span></a><a class="lesson-link" href="/w3school/pag/html/inclusive/"><span class="ordinal">25</span><span>Say pakagamor panamegley na pidedeneng</span></a><a class="lesson-link" href="/w3school/pag/html/browser-apis/"><span class="ordinal">26</span><span>Saray API na browser ed saray litrato</span></a><a class="lesson-link" href="/w3school/pag/html/publishing/"><span class="ordinal">27</span><span>Panggawa tan pakadiskobre</span></a></section><section><h3>Saray proyekto tan reperensya</h3><a class="lesson-link" href="/w3school/pag/html/mini-projects/"><span class="ordinal">28</span><span>Waloran proyekton nanengneng</span></a><a class="lesson-link" href="/w3school/pag/html/field-reference/"><span class="ordinal">29</span><span>Visual HTML reference</span></a><a class="lesson-link" href="/w3school/pag/html/reference-map/"><span class="ordinal">30</span><span>Manlapud tepet ya anggad reperensya</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>Anatomy na sakey a lamisaan</h1></header><section class="topic-card" id="headers">
+  <h2>Caption tan headers</h2>
+  <p>Basaen so biek manlapud uloan na hilera tan onleksab manlapud uloan na kolum. Say pansasangsangan da et sakey ya obserbasyon.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML source</h3><pre dir="ltr"><code>&lt;table&gt;&lt;caption&gt;Orbit log&lt;/caption&gt;
+&lt;tr&gt;&lt;th scope=&quot;col&quot;&gt;Sky&lt;/th&gt;&lt;th scope=&quot;col&quot;&gt;UTC&lt;/th&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;th scope=&quot;row&quot;&gt;Moon&lt;/th&gt;&lt;td&gt;21:00&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</code></pre><div class="topic-editor" hidden data-edit="I-edit so HTML" data-run="Ipatnag so resulta" data-retry="Salien lamet"><textarea aria-label="I-edit so HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>I-edit so HTML</button><button type="button" data-reset-topic>I-reset</button></div></div>
+    <div class="topic-result"><h3>Preview na browser</h3><iframe title="Caption tan headers · Preview na browser" src="/w3school/assets/demos/html/table-lab/headers.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="span">
+  <h2>Pankasakey na saray selula</h2>
+  <p>Say colspan et mansaklaw ed saray poste. Say rowspan et mangookupa na parehon kolum ed duaran hilera.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML source</h3><pre dir="ltr"><code>&lt;table&gt;&lt;tr&gt;&lt;th colspan=&quot;3&quot;&gt;A&lt;/th&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;th rowspan=&quot;2&quot;&gt;B&lt;/th&gt;&lt;td&gt;C&lt;/td&gt;&lt;td&gt;D&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;E&lt;/td&gt;&lt;td&gt;F&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</code></pre><div class="topic-editor" hidden data-edit="I-edit so HTML" data-run="Ipatnag so resulta" data-retry="Salien lamet"><textarea aria-label="I-edit so HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>I-edit so HTML</button><button type="button" data-reset-topic>I-reset</button></div></div>
+    <div class="topic-result"><h3>Preview na browser</h3><iframe title="Pankasakey na saray selula · Preview na browser" src="/w3school/assets/demos/html/table-lab/span.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="space">
+  <h2>Saray ketegan, padding tan espasyo</h2>
+  <p>Say padding et mangitilak na kuarto ed loob na selda. Say distansya na ketegan et mangitilak na pasen ed baetan na nanduruman ketegan.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML source</h3><pre dir="ltr"><code>&lt;style&gt;table{border-collapse:separate;border-spacing:8px;background:#cadbd2} td{border:1px solid teal;padding:12px;background:white}&lt;/style&gt;
+&lt;table&gt;&lt;tr&gt;&lt;td&gt;A&lt;/td&gt;&lt;td&gt;B&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</code></pre><div class="topic-editor" hidden data-edit="I-edit so HTML" data-run="Ipatnag so resulta" data-retry="Salien lamet"><textarea aria-label="I-edit so HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>I-edit so HTML</button><button type="button" data-reset-topic>I-reset</button></div></div>
+    <div class="topic-result"><h3>Preview na browser</h3><iframe title="Saray ketegan, padding tan espasyo · Preview na browser" src="/w3school/assets/demos/html/table-lab/space.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="columns">
+  <h2>Saray grupo tan kabaleg na kolum</h2>
+  <p>Say colgroup et mankolor na interon kolum. Say kalapar to et onaplika ed saray selula ed amin a hilera.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML source</h3><pre dir="ltr"><code>&lt;table style=&quot;width:100%&quot;&gt;&lt;colgroup&gt;
+&lt;col style=&quot;width:70%;background:#b9dfcd&quot;&gt;&lt;col&gt;
+&lt;/colgroup&gt;&lt;tr&gt;&lt;td&gt;A&lt;/td&gt;&lt;td&gt;B&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;C&lt;/td&gt;&lt;td&gt;D&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</code></pre><div class="topic-editor" hidden data-edit="I-edit so HTML" data-run="Ipatnag so resulta" data-retry="Salien lamet"><textarea aria-label="I-edit so HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>I-edit so HTML</button><button type="button" data-reset-topic>I-reset</button></div></div>
+    <div class="topic-result"><h3>Preview na browser</h3><iframe title="Saray grupo tan kabaleg na kolum · Preview na browser" src="/w3school/assets/demos/html/table-lab/columns.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="stripes">
+  <h2>Gulis-gulis iran hilera</h2>
+  <p>Anggan saray hilera et mipara ed selector tan makaawat na inabang ya background.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML source</h3><pre dir="ltr"><code>&lt;style&gt;tr:nth-child(even){background:#badfce}&lt;/style&gt;
+&lt;table&gt;&lt;tr&gt;&lt;td&gt;01&lt;/td&gt;&lt;td&gt;Io&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;02&lt;/td&gt;&lt;td&gt;Europa&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;03&lt;/td&gt;&lt;td&gt;Ganymede&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</code></pre><div class="topic-editor" hidden data-edit="I-edit so HTML" data-run="Ipatnag so resulta" data-retry="Salien lamet"><textarea aria-label="I-edit so HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>I-edit so HTML</button><button type="button" data-reset-topic>I-reset</button></div></div>
+    <div class="topic-result"><h3>Preview na browser</h3><iframe title="Gulis-gulis iran hilera · Preview na browser" src="/w3school/assets/demos/html/table-lab/stripes.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="glossary">
+  <h2>Saray listaan na deskripsion</h2>
+  <p>Kada termino et walay tumbokan na deskripsion. Say sakey a termino et nayarin walaan na masulok nen say sakey a deskripsion.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML source</h3><pre dir="ltr"><code>&lt;dl&gt;&lt;dt&gt;AU&lt;/dt&gt;&lt;dd&gt;149 597 870.7 km&lt;/dd&gt;
+&lt;dt&gt;UTC&lt;/dt&gt;&lt;dd&gt;+00:00&lt;/dd&gt;&lt;/dl&gt;</code></pre><div class="topic-editor" hidden data-edit="I-edit so HTML" data-run="Ipatnag so resulta" data-retry="Salien lamet"><textarea aria-label="I-edit so HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>I-edit so HTML</button><button type="button" data-reset-topic>I-reset</button></div></div>
+    <div class="topic-result"><h3>Preview na browser</h3><iframe title="Saray listaan na deskripsion · Preview na browser" src="/w3school/assets/demos/html/table-lab/glossary.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<nav class="paging"><a href="/w3school/pag/html/image-tools/"><small>Akaunan leksion</small>Saray imahen tan saray lapuan ya onebat</a><a href="/w3school/pag/html/page-layout/"><small>Ontumbok ya leksion</small>Layout tan responsive ya desinyo</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

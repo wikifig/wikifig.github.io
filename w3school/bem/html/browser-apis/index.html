@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="bem" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>Ama API ayakufwailako mufikope · HTML mufikope · WikiFig</title>
+<meta name="description" content="Tinikeni pe batani. Umubomfi alapilibula node imo iya kufumamo; ibuula lyashala lyashala mu cifulo.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/bem/html/browser-apis/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/atlas.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/bem/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/bem/html/">HTML</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/bem/html/browser-apis/">Ama API ayakufwailako mufikope</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="Ubulondoloshi bwa masambililo"><i class="sidebar-icon" aria-hidden="true"></i><span>Ubulondoloshi bwa masambililo</span></summary><nav aria-label="Ubulondoloshi bwa masambililo"><a class="lesson-link" href="/w3school/bem/html/"><span>Ukumona ifyakusambilila</span></a><section><h3>Imipangile ne filembo</h3><a class="lesson-link" href="/w3school/bem/html/first-page/"><span class="ordinal">01</span><span>Ni kwi ibuula lyatendeka?</span></a><a class="lesson-link" href="/w3school/bem/html/dom-tree/"><span class="ordinal">02</span><span>Bushe ama tag yaba shani umuti?</span></a><a class="lesson-link" href="/w3school/bem/html/text/"><span class="ordinal">03</span><span>Peela amashiwi ubutantiko</span></a><a class="lesson-link" href="/w3school/bem/html/lists/"><span class="ordinal">04</span><span>Ni lilali ukukonkana kwacindama?</span></a></section><section><h3>Amalinki na ifishinka</h3><a class="lesson-link" href="/w3school/bem/html/links/"><span class="ordinal">05</span><span>Bushe linki isanga shani ifyo ilefwaya?</span></a><a class="lesson-link" href="/w3school/bem/html/images/"><span class="ordinal">06</span><span>Bushe finshi ficitika nga ca kuti icikope cabula?</span></a><a class="lesson-link" href="/w3school/bem/html/tables/"><span class="ordinal">07</span><span>Belengeni tebulo ukupitila mu mulongo ne fipimo</span></a><a class="lesson-link" href="/w3school/bem/html/styles/"><span class="ordinal">08</span><span>Ni finshi ifikwata umusango?</span></a></section><section><h3>Imitantikile no kulanshanya</h3><a class="lesson-link" href="/w3school/bem/html/landmarks/"><span class="ordinal">09</span><span>Peela ibuula mapu</span></a><a class="lesson-link" href="/w3school/bem/html/forms/"><span class="ordinal">10</span><span>Lundanya icilembo ku mpanga</span></a><a class="lesson-link" href="/w3school/bem/html/details/"><span class="ordinal">11</span><span>Ukusokolola ukumona ukwafisama</span></a><a class="lesson-link" href="/w3school/bem/html/field-guide/"><span class="ordinal">12</span><span>Pangeni ubutungulushi bwenu ubwa mu mpanga</span></a></section><section><h3>Imitwe iyakwata ifikope</h3><a class="lesson-link" href="/w3school/bem/html/markup/"><span class="ordinal">13</span><span>Amafailo, ifintu ne mibele</span></a><a class="lesson-link" href="/w3school/bem/html/reading/"><span class="ordinal">14</span><span>Ifilembo, amashiwi ayasoselwe ne fishibilo</span></a><a class="lesson-link" href="/w3school/bem/html/type-and-color/"><span class="ordinal">15</span><span>Umusango wa kubelenga no kusakanisha amalangi</span></a><a class="lesson-link" href="/w3school/bem/html/paint/"><span class="ordinal">16</span><span>Ilangi na CSS</span></a><a class="lesson-link" href="/w3school/bem/html/paths/"><span class="ordinal">17</span><span>Amalinki, inshila na mabuula ayabikwamo</span></a><a class="lesson-link" href="/w3school/bem/html/image-tools/"><span class="ordinal">18</span><span>Ifikope ne ntulo shasuko</span></a><a class="lesson-link" href="/w3school/bem/html/table-lab/"><span class="ordinal">19</span><span>Imipangile ya tebulo</span></a><a class="lesson-link" href="/w3school/bem/html/page-layout/"><span class="ordinal">20</span><span>Imitantikile ne mipangilwe iyasuka</span></a><a class="lesson-link" href="/w3school/bem/html/form-controls/"><span class="ordinal">21</span><span>Ukusala ifyakukonkapo</span></a><a class="lesson-link" href="/w3school/bem/html/input-reference/"><span class="ordinal">22</span><span>Imisango ya fyakubikamo nefyakutuma</span></a><a class="lesson-link" href="/w3school/bem/html/dialogs/"><span class="ordinal">23</span><span>Amabatani, imilandile no kumona</span></a><a class="lesson-link" href="/w3school/bem/html/vector-media/"><span class="ordinal">24</span><span>Ifikope, ifikope ne fiunda</span></a><a class="lesson-link" href="/w3school/bem/html/inclusive/"><span class="ordinal">25</span><span>Ukufikako ukupitila mu kulanshanya</span></a><a class="lesson-link" href="/w3school/bem/html/browser-apis/" aria-current="page"><span class="ordinal">26</span><span>Ama API ayakufwailako mufikope</span></a><div class="topic-links" role="group" aria-label="Imitwe muli ici cipande"><a class="" href="#javascript">Ukulemba, icacitike, ukubwekeshapo</a><a class="" href="#geolocation">Icifulo ca ncende ne citupa</a><a class="" href="#drag">Koka no kuposa</a><a class="" href="#popover">Ukwisula no kufumyapo ififumamo</a><a class="" href="#storage">Ukusungila kwa muncende na ukwa nshita</a><a class="" href="#worker">Ukusenda umulimo ukufuma pa lushishi ulukalamba</a><a class="" href="#events">Ifyacitike ifyatumwa kuli seva</a></div><a class="lesson-link" href="/w3school/bem/html/publishing/"><span class="ordinal">27</span><span>Imibombele no kusanga</span></a></section><section><h3>Amaprojekiti ne fyakubomfya</h3><a class="lesson-link" href="/w3school/bem/html/mini-projects/"><span class="ordinal">28</span><span>Imilimo cinekonsekonse iya kumona</span></a><a class="lesson-link" href="/w3school/bem/html/field-reference/"><span class="ordinal">29</span><span>Icilangililo ca HTML icakumoneka</span></a><a class="lesson-link" href="/w3school/bem/html/reference-map/"><span class="ordinal">30</span><span>Ukufuma ku cipusho ukufika ku cilangililo</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>Ama API ayakufwailako mufikope</h1></header><section class="topic-card" id="javascript">
+  <h2>Ukulemba, icacitike, ukubwekeshapo</h2>
+  <p>Tinikeni pe batani. Umubomfi alapilibula node imo iya kufumamo; ibuula lyashala lyashala mu cifulo.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Intuntuko ya HTML</h3><pre dir="ltr"><code>&lt;button id=&quot;add&quot;&gt;+1&lt;/button&gt; &lt;output id=&quot;n&quot;&gt;0&lt;/output&gt;
+&lt;script&gt;add.onclick = () =&gt; { n.value = Number(n.value) + 1 };&lt;/script&gt;</code></pre><div class="topic-editor" hidden data-edit="Yalula HTML" data-run="Langisheni ifyasangwa" data-retry="Esheni nakabili"><textarea aria-label="Yalula HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Yalula HTML</button><button type="button" data-reset-topic>Ukubwekeshapo</button></div></div>
+    <div class="topic-result"><h3>Ukumona ifyakufwailako</h3><iframe title="Ukulemba, icacitike, ukubwekeshapo · Ukumona ifyakufwailako" src="/w3school/assets/demos/html/browser-apis/javascript.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="geolocation">
+  <h2>Icifulo ca ncende ne citupa</h2>
+  <p>Icibombelo cilomba insambu ilyo cishilabwesha amakodinaiti. Iyi imitantikile ya filangililo ilangisha ukwasuka ukwatunguluka.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>JavaScript</h3><pre dir="ltr"><code>navigator.geolocation.getCurrentPosition(
+  p =&gt; draw(p.coords.latitude, p.coords.longitude),
+  e =&gt; showError(e.code)
+);</code></pre></div>
+    <div class="topic-result"><h3>Icikope</h3><iframe title="Icifulo ca ncende ne citupa · Icikope" src="/w3school/assets/demos/html/browser-apis/geolocation.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="drag">
+  <h2>Koka no kuposa</h2>
+  <p>Kokeleni intanda ku cifulo ico mulefwaya nelyo ukuisalapo ukupitila mu kutinika. Icikomo ca kutonta cifumyapo ukukoka pakuti cisumine ukutonta.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Intuntuko ya HTML</h3><pre dir="ltr"><code>&lt;button draggable=&quot;true&quot; id=&quot;star&quot;&gt;★&lt;/button&gt;
+&lt;button id=&quot;zone&quot;&gt;▢&lt;/button&gt;
+&lt;script&gt;
+star.ondragstart = e =&gt; e.dataTransfer.setData(&quot;text/plain&quot;,&quot;★&quot;);
+zone.ondragover = e =&gt; e.preventDefault();
+zone.ondrop = e =&gt; { e.preventDefault(); zone.textContent=e.dataTransfer.getData(&quot;text/plain&quot;); };
+star.onclick = () =&gt; zone.focus(); zone.onclick = () =&gt; zone.textContent=&quot;★&quot;;
+&lt;/script&gt;</code></pre><div class="topic-editor" hidden data-edit="Yalula HTML" data-run="Langisheni ifyasangwa" data-retry="Esheni nakabili"><textarea aria-label="Yalula HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Yalula HTML</button><button type="button" data-reset-topic>Ukubwekeshapo</button></div></div>
+    <div class="topic-result"><h3>Ukumona ifyakufwailako</h3><iframe title="Koka no kuposa · Ukumona ifyakufwailako" src="/w3school/assets/demos/html/browser-apis/drag.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="popover">
+  <h2>Ukwisula no kufumyapo ififumamo</h2>
+  <p>Isuleni akapepala, lyena tinikeni Escape nelyo tinikeni pa nse. Iciputulwa kuti cafumiishiwapo ukwabula umubomfi wa fyakucitika uwalinga.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Intuntuko ya HTML</h3><pre dir="ltr"><code>&lt;button popovertarget=&quot;note&quot;&gt;☾ ?&lt;/button&gt;
+&lt;div popover id=&quot;note&quot;&gt;☾　21:00 UTC&lt;/div&gt;</code></pre><div class="topic-editor" hidden data-edit="Yalula HTML" data-run="Langisheni ifyasangwa" data-retry="Esheni nakabili"><textarea aria-label="Yalula HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Yalula HTML</button><button type="button" data-reset-topic>Ukubwekeshapo</button></div></div>
+    <div class="topic-result"><h3>Ukumona ifyakufwailako</h3><iframe title="Ukwisula no kufumyapo ififumamo · Ukumona ifyakufwailako" src="/w3school/assets/demos/html/browser-apis/popover.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="storage">
+  <h2>Ukusungila kwa muncende na ukwa nshita</h2>
+  <p>Bonse babili basunga imishipa ukupitila mu cifungulo. Ukusunga kwa mu ncende kuti kwacilapo pa tab; ukusunga kwa fiputulwa kwaba ukwa ciputulwa ca tab. Amabokoshi yalalanga icifungulo icasungwa no mutengo wa ciko uwabweshiwa.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>JavaScript</h3><pre dir="ltr"><code>localStorage.setItem(&quot;sky&quot;,&quot;Moon&quot;);
+localStorage.getItem(&quot;sky&quot;); // &quot;Moon&quot;
+sessionStorage.setItem(&quot;step&quot;,&quot;2&quot;);</code></pre></div>
+    <div class="topic-result"><h3>Icikope</h3><iframe title="Ukusungila kwa muncende na ukwa nshita · Icikope" src="/w3school/assets/demos/html/browser-apis/storage.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="worker">
+  <h2>Ukusenda umulimo ukufuma pa lushishi ulukalamba</h2>
+  <p>Tumani inambala ku mubomfi no kupokelela icafumamo nge mbila. Umubomfi te kuti alungike icitabo ukwabula ukupita mu mbali.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>JavaScript</h3><pre dir="ltr"><code>// main.js
+const w = new Worker(&quot;double.js&quot;);
+w.onmessage = e =&gt; display(e.data);
+w.postMessage(21);
+// double.js
+onmessage = e =&gt; postMessage(e.data * 2);</code></pre></div>
+    <div class="topic-result"><h3>Icikope</h3><iframe title="Ukusenda umulimo ukufuma pa lushishi ulukalamba · Icikope" src="/w3school/assets/demos/html/browser-apis/worker.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="events">
+  <h2>Ifyacitike ifyatumwa kuli seva</h2>
+  <p>Ukusuntinkanya kumo ukwatwalilila kutwala ifintu ifingi ukufuma kuli server ukufika ku cakufwailako. Tinikeni akabokoshi pakuti mumone icilangililo ca mumana.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>JavaScript</h3><pre dir="ltr"><code>const stream = new EventSource(&quot;/sky-stream&quot;);
+stream.onmessage = e =&gt; display(e.data);
+// server: text/event-stream
+// data: 21:01 followed by a blank line</code></pre></div>
+    <div class="topic-result"><h3>Icikope</h3><iframe title="Ifyacitike ifyatumwa kuli seva · Icikope" src="/w3school/assets/demos/html/browser-apis/events.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<nav class="paging"><a href="/w3school/bem/html/inclusive/"><small>Isambililo lyapita</small>Ukufikako ukupitila mu kulanshanya</a><a href="/w3school/bem/html/publishing/"><small>Isambililo lyakonkapo</small>Imibombele no kusanga</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

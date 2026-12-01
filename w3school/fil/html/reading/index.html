@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="fil" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>Teksto, mga sipi at mga character · HTML sa mga larawan · WikiFig</title>
+<meta name="description" content="Ikumpara ang ordinaryong text na may parehong espasyo at line break sa loob pre.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/fil/html/reading/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/atlas.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/fil/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/fil/html/">HTML</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/fil/html/reading/">Teksto, mga sipi at mga character</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="Balangkas ng kurso"><i class="sidebar-icon" aria-hidden="true"></i><span>Balangkas ng kurso</span></summary><nav aria-label="Balangkas ng kurso"><a class="lesson-link" href="/w3school/fil/html/"><span>Pangkalahatang-ideya ng kurso</span></a><section><h3>Istraktura at teksto</h3><a class="lesson-link" href="/w3school/fil/html/first-page/"><span class="ordinal">01</span><span>Saan magsisimula ang isang pahina?</span></a><a class="lesson-link" href="/w3school/fil/html/dom-tree/"><span class="ordinal">02</span><span>Paano nagiging puno ang mga tag?</span></a><a class="lesson-link" href="/w3school/fil/html/text/"><span class="ordinal">03</span><span>Bigyan ng hierarchy ang mga salita</span></a><a class="lesson-link" href="/w3school/fil/html/lists/"><span class="ordinal">04</span><span>Kailan mahalaga ang order?</span></a></section><section><h3>Mga link at data</h3><a class="lesson-link" href="/w3school/fil/html/links/"><span class="ordinal">05</span><span>Paano nahahanap ng isang link ang target nito?</span></a><a class="lesson-link" href="/w3school/fil/html/images/"><span class="ordinal">06</span><span>Ano ang mangyayari kung may nawawalang larawan?</span></a><a class="lesson-link" href="/w3school/fil/html/tables/"><span class="ordinal">07</span><span>Magbasa ng talahanayan ayon sa hanay at hanay</span></a><a class="lesson-link" href="/w3school/fil/html/styles/"><span class="ordinal">08</span><span>Aling mga elemento ang nagbabahagi ng istilo?</span></a></section><section><h3>Layout at pakikipag-ugnayan</h3><a class="lesson-link" href="/w3school/fil/html/landmarks/"><span class="ordinal">09</span><span>Bigyan ng mapa ang pahina</span></a><a class="lesson-link" href="/w3school/fil/html/forms/"><span class="ordinal">10</span><span>Ikonekta ang isang label sa isang field</span></a><a class="lesson-link" href="/w3school/fil/html/details/"><span class="ordinal">11</span><span>Magbunyag ng isang nakatagong obserbasyon</span></a><a class="lesson-link" href="/w3school/fil/html/field-guide/"><span class="ordinal">12</span><span>Bumuo ng iyong sariling gabay sa larangan</span></a></section><section><h3>Mga may larawang kabanata</h3><a class="lesson-link" href="/w3school/fil/html/markup/"><span class="ordinal">13</span><span>Mga file, elemento at katangian</span></a><a class="lesson-link" href="/w3school/fil/html/reading/" aria-current="page"><span class="ordinal">14</span><span>Teksto, mga sipi at mga character</span></a><div class="topic-links" role="group" aria-label="Mga paksa sa kabanatang ito"><a class="" href="#paragraphs">Mga talata, break at preformatted na teksto</a><a class="" href="#format">Kahulugan at pag-format</a><a class="" href="#quotes">Maikli at mahabang sipi</a><a class="" href="#computer-code">Input, code at output</a><a class="" href="#entities">Mga nilalang at simbolo</a><a class="" href="#utf8">Encoding at emoji</a></div><a class="lesson-link" href="/w3school/fil/html/type-and-color/"><span class="ordinal">15</span><span>Uri ng pagbabasa at paghahalo ng mga kulay</span></a><a class="lesson-link" href="/w3school/fil/html/paint/"><span class="ordinal">16</span><span>Kulay at CSS</span></a><a class="lesson-link" href="/w3school/fil/html/paths/"><span class="ordinal">17</span><span>Mga link, landas at naka-embed na pahina</span></a><a class="lesson-link" href="/w3school/fil/html/image-tools/"><span class="ordinal">18</span><span>Mga larawan at tumutugon na mapagkukunan</span></a><a class="lesson-link" href="/w3school/fil/html/table-lab/"><span class="ordinal">19</span><span>Anatomy ng mesa</span></a><a class="lesson-link" href="/w3school/fil/html/page-layout/"><span class="ordinal">20</span><span>Layout at tumutugon na disenyo</span></a><a class="lesson-link" href="/w3school/fil/html/form-controls/"><span class="ordinal">21</span><span>Pagpili ng isang form control</span></a><a class="lesson-link" href="/w3school/fil/html/input-reference/"><span class="ordinal">22</span><span>Mga uri ng input at mga detalye ng pagsusumite</span></a><a class="lesson-link" href="/w3school/fil/html/dialogs/"><span class="ordinal">23</span><span>Mga pindutan, diyalogo at pokus</span></a><a class="lesson-link" href="/w3school/fil/html/vector-media/"><span class="ordinal">24</span><span>Graphics, video at tunog</span></a><a class="lesson-link" href="/w3school/fil/html/inclusive/"><span class="ordinal">25</span><span>Accessibility sa pamamagitan ng pakikipag-ugnayan</span></a><a class="lesson-link" href="/w3school/fil/html/browser-apis/"><span class="ordinal">26</span><span>Mga Browser API sa mga larawan</span></a><a class="lesson-link" href="/w3school/fil/html/publishing/"><span class="ordinal">27</span><span>Pagganap at pagtuklas</span></a></section><section><h3>Mga proyekto at sanggunian</h3><a class="lesson-link" href="/w3school/fil/html/mini-projects/"><span class="ordinal">28</span><span>Walong visual na proyekto</span></a><a class="lesson-link" href="/w3school/fil/html/field-reference/"><span class="ordinal">29</span><span>Visual HTML reference</span></a><a class="lesson-link" href="/w3school/fil/html/reference-map/"><span class="ordinal">30</span><span>Mula sa tanong hanggang sa sanggunian</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>Teksto, mga sipi at mga character</h1></header><section class="topic-card" id="paragraphs">
+  <h2>Mga talata, break at preformatted na teksto</h2>
+  <p>Ikumpara ang ordinaryong text na may parehong espasyo at line break sa loob pre.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML source</h3><pre dir="ltr"><code>&lt;p&gt;A    B
+C    D&lt;/p&gt;
+&lt;pre&gt;A    B
+C    D&lt;/pre&gt;</code></pre><div class="topic-editor" hidden data-edit="I-edit ang HTML" data-run="Ipakita ang resulta" data-retry="Subukan muli"><textarea aria-label="I-edit ang HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>I-edit ang HTML</button><button type="button" data-reset-topic>I-reset</button></div></div>
+    <div class="topic-result"><h3>Preview ng browser</h3><iframe title="Mga talata, break at preformatted na teksto · Preview ng browser" src="/w3school/assets/demos/html/reading/paragraphs.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="format">
+  <h2>Kahulugan at pag-format</h2>
+  <p>Ang subscript ay nasa ibaba ng baseline at ang exponent sa itaas nito. Ang malakas at em ay naghahatid ng kahalagahan at diin.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML source</h3><pre dir="ltr"><code>&lt;p&gt;H&lt;sub&gt;2&lt;/sub&gt;O · 2&lt;sup&gt;3&lt;/sup&gt;&lt;/p&gt;
+&lt;strong&gt;Alert&lt;/strong&gt; &lt;em&gt;now&lt;/em&gt; &lt;mark&gt;12:30&lt;/mark&gt;
+&lt;del&gt;3&lt;/del&gt; &lt;ins&gt;4&lt;/ins&gt; &lt;small&gt;km&lt;/small&gt;</code></pre><div class="topic-editor" hidden data-edit="I-edit ang HTML" data-run="Ipakita ang resulta" data-retry="Subukan muli"><textarea aria-label="I-edit ang HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>I-edit ang HTML</button><button type="button" data-reset-topic>I-reset</button></div></div>
+    <div class="topic-result"><h3>Preview ng browser</h3><iframe title="Kahulugan at pag-format · Preview ng browser" src="/w3school/assets/demos/html/reading/format.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="quotes">
+  <h2>Maikli at mahabang sipi</h2>
+  <p>Ang maikling quotation ay nananatili sa linya. Ang block quotation ay nagsisimula sa isang hiwalay na bloke; banggitin ang mga pangalan ng isang akda.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML source</h3><pre dir="ltr"><code>&lt;p&gt;&lt;q&gt;Look up.&lt;/q&gt; — &lt;cite&gt;Night Atlas&lt;/cite&gt;&lt;/p&gt;
+&lt;blockquote&gt;One lamp, two shadows.&lt;/blockquote&gt;</code></pre><div class="topic-editor" hidden data-edit="I-edit ang HTML" data-run="Ipakita ang resulta" data-retry="Subukan muli"><textarea aria-label="I-edit ang HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>I-edit ang HTML</button><button type="button" data-reset-topic>I-reset</button></div></div>
+    <div class="topic-result"><h3>Preview ng browser</h3><iframe title="Maikli at mahabang sipi · Preview ng browser" src="/w3school/assets/demos/html/reading/quotes.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="computer-code">
+  <h2>Input, code at output</h2>
+  <p>Ang isang susi, isang fragment ng programa at isang resulta ay may iba&#x27;t ibang tungkulin kahit na magkamukha ang kanilang mga typeface.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML source</h3><pre dir="ltr"><code>&lt;kbd&gt;Enter&lt;/kbd&gt; → &lt;code&gt;2 + 3&lt;/code&gt; → &lt;samp&gt;5&lt;/samp&gt;</code></pre><div class="topic-editor" hidden data-edit="I-edit ang HTML" data-run="Ipakita ang resulta" data-retry="Subukan muli"><textarea aria-label="I-edit ang HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>I-edit ang HTML</button><button type="button" data-reset-topic>I-reset</button></div></div>
+    <div class="topic-result"><h3>Preview ng browser</h3><iframe title="Input, code at output · Preview ng browser" src="/w3school/assets/demos/html/reading/computer-code.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="entities">
+  <h2>Mga nilalang at simbolo</h2>
+  <p>Ang isang nakatakas na mas mababa sa sign ay ipinapakita bilang teksto. Ang isang numeric na sanggunian at isang literal na bituin ay nagpapakita ng parehong karakter.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML source</h3><pre dir="ltr"><code>&lt;p&gt;&amp;lt;h1&amp;gt; · &amp;amp; · &amp;copy;&lt;/p&gt;
+&lt;p&gt;&amp;#9733; = ★&lt;/p&gt;</code></pre><div class="topic-editor" hidden data-edit="I-edit ang HTML" data-run="Ipakita ang resulta" data-retry="Subukan muli"><textarea aria-label="I-edit ang HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>I-edit ang HTML</button><button type="button" data-reset-topic>I-reset</button></div></div>
+    <div class="topic-result"><h3>Preview ng browser</h3><iframe title="Mga nilalang at simbolo · Preview ng browser" src="/w3school/assets/demos/html/reading/entities.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="utf8">
+  <h2>Encoding at emoji</h2>
+  <p>Ang UTF-8 ay kumakatawan sa isang character na may isa o higit pang byte. Gumagamit ang buwan ng apat na byte.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML source</h3><pre dir="ltr"><code>&lt;meta charset=&quot;utf-8&quot;&gt;
+&lt;p&gt;🌙&lt;/p&gt;</code></pre></div>
+    <div class="topic-result"><h3>Diagram</h3><iframe title="Encoding at emoji · Diagram" src="/w3school/assets/demos/html/reading/utf8.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+<a class="topic-reference" href="https://www.w3schools.com/tags/ref_charactersets.asp">W3Schools · Encoding at emoji</a></section>
+<nav class="paging"><a href="/w3school/fil/html/markup/"><small>Nakaraang aralin</small>Mga file, elemento at katangian</a><a href="/w3school/fil/html/type-and-color/"><small>Susunod na aralin</small>Uri ng pagbabasa at paghahalo ng mga kulay</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

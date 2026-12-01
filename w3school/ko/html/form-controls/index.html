@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="ko" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>양식 컨트롤 선택 · 사진 속의 HTML · WikiFig</title>
+<meta name="description" content="동일한 이름을 가진 라디오 버튼은 하나의 선택을 공유합니다. 확인란을 둘 다 선택할 수 있습니다.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/ko/html/form-controls/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/atlas.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/ko/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/ko/html/">HTML</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/ko/html/form-controls/">양식 컨트롤 선택</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="코스개요"><i class="sidebar-icon" aria-hidden="true"></i><span>코스개요</span></summary><nav aria-label="코스개요"><a class="lesson-link" href="/w3school/ko/html/"><span>코스 개요</span></a><section><h3>구조와 텍스트</h3><a class="lesson-link" href="/w3school/ko/html/first-page/"><span class="ordinal">01</span><span>페이지는 어디에서 시작되나요?</span></a><a class="lesson-link" href="/w3school/ko/html/dom-tree/"><span class="ordinal">02</span><span>태그는 어떻게 나무가 되나요?</span></a><a class="lesson-link" href="/w3school/ko/html/text/"><span class="ordinal">03</span><span>단어에 계층 구조 부여</span></a><a class="lesson-link" href="/w3school/ko/html/lists/"><span class="ordinal">04</span><span>순서는 언제 중요합니까?</span></a></section><section><h3>링크 및 데이터</h3><a class="lesson-link" href="/w3school/ko/html/links/"><span class="ordinal">05</span><span>링크는 어떻게 대상을 찾나요?</span></a><a class="lesson-link" href="/w3school/ko/html/images/"><span class="ordinal">06</span><span>이미지가 누락되면 어떻게 되나요?</span></a><a class="lesson-link" href="/w3school/ko/html/tables/"><span class="ordinal">07</span><span>행과 열별로 테이블 읽기</span></a><a class="lesson-link" href="/w3school/ko/html/styles/"><span class="ordinal">08</span><span>어떤 요소가 스타일을 공유합니까?</span></a></section><section><h3>레이아웃과 상호작용</h3><a class="lesson-link" href="/w3school/ko/html/landmarks/"><span class="ordinal">09</span><span>페이지에 지도 제공</span></a><a class="lesson-link" href="/w3school/ko/html/forms/"><span class="ordinal">10</span><span>필드에 레이블 연결</span></a><a class="lesson-link" href="/w3school/ko/html/details/"><span class="ordinal">11</span><span>숨겨진 관찰을 밝혀라</span></a><a class="lesson-link" href="/w3school/ko/html/field-guide/"><span class="ordinal">12</span><span>나만의 현장 가이드 만들기</span></a></section><section><h3>그림이 포함된 장</h3><a class="lesson-link" href="/w3school/ko/html/markup/"><span class="ordinal">13</span><span>파일, 요소 및 속성</span></a><a class="lesson-link" href="/w3school/ko/html/reading/"><span class="ordinal">14</span><span>텍스트, 인용문 및 문자</span></a><a class="lesson-link" href="/w3school/ko/html/type-and-color/"><span class="ordinal">15</span><span>읽기 유형 및 혼합 색상</span></a><a class="lesson-link" href="/w3school/ko/html/paint/"><span class="ordinal">16</span><span>색상과 CSS</span></a><a class="lesson-link" href="/w3school/ko/html/paths/"><span class="ordinal">17</span><span>링크, 경로 및 포함된 페이지</span></a><a class="lesson-link" href="/w3school/ko/html/image-tools/"><span class="ordinal">18</span><span>이미지 및 반응형 소스</span></a><a class="lesson-link" href="/w3school/ko/html/table-lab/"><span class="ordinal">19</span><span>테이블의 해부학</span></a><a class="lesson-link" href="/w3school/ko/html/page-layout/"><span class="ordinal">20</span><span>레이아웃과 반응형 디자인</span></a><a class="lesson-link" href="/w3school/ko/html/form-controls/" aria-current="page"><span class="ordinal">21</span><span>양식 컨트롤 선택</span></a><div class="topic-links" role="group" aria-label="이 장의 주제"><a class="" href="#choices">라디오 버튼과 체크박스</a><a class="" href="#types">입력 유형</a><a class="" href="#fields">선택, 데이터 목록 및 텍스트 영역</a><a class="" href="#fieldset">관련 분야 그룹화</a><a class="" href="#validation">필수, 범위 및 길이</a><a class="" href="#attributes">편집 가능, 읽기 전용 및 비활성화됨</a><a class="" href="#submission">작업, 메서드 및 양식 재정의</a><a class="" href="#button">버튼 유형</a></div><a class="lesson-link" href="/w3school/ko/html/input-reference/"><span class="ordinal">22</span><span>입력 유형 및 제출 세부정보</span></a><a class="lesson-link" href="/w3school/ko/html/dialogs/"><span class="ordinal">23</span><span>버튼, 대화 상자 및 포커스</span></a><a class="lesson-link" href="/w3school/ko/html/vector-media/"><span class="ordinal">24</span><span>그래픽, 비디오 및 사운드</span></a><a class="lesson-link" href="/w3school/ko/html/inclusive/"><span class="ordinal">25</span><span>상호작용을 통한 접근성</span></a><a class="lesson-link" href="/w3school/ko/html/browser-apis/"><span class="ordinal">26</span><span>그림의 브라우저 API</span></a><a class="lesson-link" href="/w3school/ko/html/publishing/"><span class="ordinal">27</span><span>성능 및 발견</span></a></section><section><h3>프로젝트 및 참고자료</h3><a class="lesson-link" href="/w3school/ko/html/mini-projects/"><span class="ordinal">28</span><span>8개의 시각적 프로젝트</span></a><a class="lesson-link" href="/w3school/ko/html/field-reference/"><span class="ordinal">29</span><span>시각적 HTML 참조</span></a><a class="lesson-link" href="/w3school/ko/html/reference-map/"><span class="ordinal">30</span><span>질문에서 참고자료로</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>양식 컨트롤 선택</h1></header><section class="topic-card" id="choices">
+  <h2>라디오 버튼과 체크박스</h2>
+  <p>동일한 이름을 가진 라디오 버튼은 하나의 선택을 공유합니다. 확인란을 둘 다 선택할 수 있습니다.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML 소스</h3><pre dir="ltr"><code>&lt;label&gt;&lt;input type=&quot;radio&quot; name=&quot;sky&quot; checked&gt; N&lt;/label&gt;
+&lt;label&gt;&lt;input type=&quot;radio&quot; name=&quot;sky&quot;&gt; S&lt;/label&gt;&lt;hr&gt;
+&lt;label&gt;&lt;input type=&quot;checkbox&quot;&gt; A&lt;/label&gt;
+&lt;label&gt;&lt;input type=&quot;checkbox&quot;&gt; B&lt;/label&gt;</code></pre><div class="topic-editor" hidden data-edit="HTML 편집" data-run="결과 표시" data-retry="다시 시도하세요"><textarea aria-label="HTML 편집" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTML 편집</button><button type="button" data-reset-topic>재설정</button></div></div>
+    <div class="topic-result"><h3>브라우저 미리보기</h3><iframe title="라디오 버튼과 체크박스 · 브라우저 미리보기" src="/w3school/assets/demos/html/form-controls/choices.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="types">
+  <h2>입력 유형</h2>
+  <p>날짜, 숫자, 범위 및 색상은 각각 브라우저에 다른 제어 기능을 제공합니다. 각 값을 변경해 보세요.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML 소스</h3><pre dir="ltr"><code>&lt;input type=&quot;date&quot; aria-label=&quot;Date&quot;&gt;
+&lt;input type=&quot;number&quot; min=&quot;0&quot; value=&quot;3&quot; aria-label=&quot;Count&quot;&gt;
+&lt;input type=&quot;range&quot; aria-label=&quot;Angle&quot;&gt;
+&lt;input type=&quot;color&quot; value=&quot;#19786b&quot; aria-label=&quot;Color&quot;&gt;</code></pre><div class="topic-editor" hidden data-edit="HTML 편집" data-run="결과 표시" data-retry="다시 시도하세요"><textarea aria-label="HTML 편집" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTML 편집</button><button type="button" data-reset-topic>재설정</button></div></div>
+    <div class="topic-result"><h3>브라우저 미리보기</h3><iframe title="입력 유형 · 브라우저 미리보기" src="/w3school/assets/demos/html/form-controls/types.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="fields">
+  <h2>선택, 데이터 목록 및 텍스트 영역</h2>
+  <p>선택은 선택을 제한합니다. 데이터 목록은 값을 제안하지만 다른 텍스트도 허용합니다. 텍스트 영역은 줄바꿈을 유지합니다.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML 소스</h3><pre dir="ltr"><code>&lt;select aria-label=&quot;Sky&quot;&gt;&lt;option&gt;Moon&lt;/option&gt;&lt;option&gt;Mars&lt;/option&gt;&lt;/select&gt;
+&lt;input aria-label=&quot;Sky search&quot; list=&quot;sky&quot;&gt;&lt;datalist id=&quot;sky&quot;&gt;&lt;option value=&quot;Moon&quot;&gt;&lt;/datalist&gt;
+&lt;textarea aria-label=&quot;Notes&quot;&gt;21:00
+Moonrise&lt;/textarea&gt;</code></pre><div class="topic-editor" hidden data-edit="HTML 편집" data-run="결과 표시" data-retry="다시 시도하세요"><textarea aria-label="HTML 편집" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTML 편집</button><button type="button" data-reset-topic>재설정</button></div></div>
+    <div class="topic-result"><h3>브라우저 미리보기</h3><iframe title="선택, 데이터 목록 및 텍스트 영역 · 브라우저 미리보기" src="/w3school/assets/demos/html/form-controls/fields.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="fieldset">
+  <h2>관련 분야 그룹화</h2>
+  <p>필드 세트에는 관련 컨트롤이 포함되어 있습니다. 그 전설은 그룹 전체를 명명합니다.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML 소스</h3><pre dir="ltr"><code>&lt;fieldset&gt;&lt;legend&gt;UTC&lt;/legend&gt;
+&lt;label&gt;Start &lt;input type=&quot;time&quot;&gt;&lt;/label&gt;
+&lt;label&gt;End &lt;input type=&quot;time&quot;&gt;&lt;/label&gt;&lt;/fieldset&gt;</code></pre><div class="topic-editor" hidden data-edit="HTML 편집" data-run="결과 표시" data-retry="다시 시도하세요"><textarea aria-label="HTML 편집" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTML 편집</button><button type="button" data-reset-topic>재설정</button></div></div>
+    <div class="topic-result"><h3>브라우저 미리보기</h3><iframe title="관련 분야 그룹화 · 브라우저 미리보기" src="/w3school/assets/demos/html/form-controls/fieldset.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="validation">
+  <h2>필수, 범위 및 길이</h2>
+  <p>빈 값을 제출한 후 한도를 벗어난 값을 제출하세요. 브라우저 유효성 검사가 둘 다 중지됩니다.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML 소스</h3><pre dir="ltr"><code>&lt;form&gt;&lt;label&gt;1–9 &lt;input type=&quot;number&quot; required min=&quot;1&quot; max=&quot;9&quot;&gt;&lt;/label&gt;
+&lt;button&gt;✓&lt;/button&gt;&lt;/form&gt;</code></pre><div class="topic-editor" hidden data-edit="HTML 편집" data-run="결과 표시" data-retry="다시 시도하세요"><textarea aria-label="HTML 편집" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTML 편집</button><button type="button" data-reset-topic>재설정</button></div></div>
+    <div class="topic-result"><h3>브라우저 미리보기</h3><iframe title="필수, 범위 및 길이 · 브라우저 미리보기" src="/w3school/assets/demos/html/form-controls/validation.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="attributes">
+  <h2>편집 가능, 읽기 전용 및 비활성화됨</h2>
+  <p>첫 번째 필드만 편집할 수 있습니다. 읽기 전용 필드가 제출됩니다. 비활성화된 필드는 생략됩니다.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML 소스</h3><pre dir="ltr"><code>&lt;input aria-label=&quot;A&quot; name=&quot;a&quot; value=&quot;A&quot;&gt;
+&lt;input aria-label=&quot;B&quot; name=&quot;b&quot; value=&quot;B&quot; readonly&gt;
+&lt;input aria-label=&quot;C&quot; name=&quot;c&quot; value=&quot;C&quot; disabled&gt;</code></pre><div class="topic-editor" hidden data-edit="HTML 편집" data-run="결과 표시" data-retry="다시 시도하세요"><textarea aria-label="HTML 편집" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTML 편집</button><button type="button" data-reset-topic>재설정</button></div></div>
+    <div class="topic-result"><h3>브라우저 미리보기</h3><iframe title="편집 가능, 읽기 전용 및 비활성화됨 · 브라우저 미리보기" src="/w3school/assets/demos/html/form-controls/attributes.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="submission">
+  <h2>작업, 메서드 및 양식 재정의</h2>
+  <p>행동은 목적지를 선택합니다. 제출 버튼은 단 한 번의 제출에 대한 양식 방법과 대상을 재정의할 수 있습니다.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML 소스</h3><pre dir="ltr"><code>&lt;form action=&quot;/search&quot; method=&quot;get&quot;&gt;
+ &lt;input name=&quot;q&quot; value=&quot;moon&quot;&gt;
+ &lt;button&gt;GET&lt;/button&gt;
+ &lt;button formaction=&quot;/save&quot; formmethod=&quot;post&quot;&gt;POST&lt;/button&gt;
+&lt;/form&gt;</code></pre></div>
+    <div class="topic-result"><h3>다이어그램</h3><iframe title="작업, 메서드 및 양식 재정의 · 다이어그램" src="/w3school/assets/demos/html/form-controls/submission.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="button">
+  <h2>버튼 유형</h2>
+  <p>해당 필드에 입력한 다음 재설정하세요. 버튼 유형의 버튼에는 내장된 제출 작업이 없습니다.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML 소스</h3><pre dir="ltr"><code>&lt;form&gt;&lt;input aria-label=&quot;Name&quot; value=&quot;Io&quot;&gt;
+&lt;button type=&quot;reset&quot;&gt;Reset&lt;/button&gt;
+&lt;button type=&quot;button&quot;&gt;Button&lt;/button&gt;&lt;/form&gt;</code></pre><div class="topic-editor" hidden data-edit="HTML 편집" data-run="결과 표시" data-retry="다시 시도하세요"><textarea aria-label="HTML 편집" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTML 편집</button><button type="button" data-reset-topic>재설정</button></div></div>
+    <div class="topic-result"><h3>브라우저 미리보기</h3><iframe title="버튼 유형 · 브라우저 미리보기" src="/w3school/assets/demos/html/form-controls/button.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<nav class="paging"><a href="/w3school/ko/html/page-layout/"><small>이전 수업</small>레이아웃과 반응형 디자인</a><a href="/w3school/ko/html/input-reference/"><small>다음 수업</small>입력 유형 및 제출 세부정보</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

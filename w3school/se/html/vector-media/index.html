@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="se" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>Grafihkka, video ja jietna · HTML govain · WikiFig</title>
+<meta name="description" content="Linjá, sirkel ja teaksta doalahit iežaset nodda ja sturrodaga viewBox:in.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/se/html/vector-media/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/atlas.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/se/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/se/html/">HTML</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/se/html/vector-media/">Grafihkka, video ja jietna</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="Oahppoplána"><i class="sidebar-icon" aria-hidden="true"></i><span>Oahppoplána</span></summary><nav aria-label="Oahppoplána"><a class="lesson-link" href="/w3school/se/html/"><span>Oahpu oppalašgovva</span></a><section><h3>Struktuvra ja teaksta</h3><a class="lesson-link" href="/w3school/se/html/first-page/"><span class="ordinal">01</span><span>Gos siidu álgá?</span></a><a class="lesson-link" href="/w3school/se/html/dom-tree/"><span class="ordinal">02</span><span>Mo šaddet merkejumit muorran?</span></a><a class="lesson-link" href="/w3school/se/html/text/"><span class="ordinal">03</span><span>Atte sániide hierarkiija</span></a><a class="lesson-link" href="/w3school/se/html/lists/"><span class="ordinal">04</span><span>Goas lea diŋgojupmi dehálaš?</span></a></section><section><h3>Liŋkkat ja dieđut</h3><a class="lesson-link" href="/w3school/se/html/links/"><span class="ordinal">05</span><span>Mo liŋka gávdná ulbmila?</span></a><a class="lesson-link" href="/w3school/se/html/images/"><span class="ordinal">06</span><span>Mii dáhpáhuvvá jus govva váilu?</span></a><a class="lesson-link" href="/w3school/se/html/tables/"><span class="ordinal">07</span><span>Loga tabealla rievtti ja kolonna mielde</span></a><a class="lesson-link" href="/w3school/se/html/styles/"><span class="ordinal">08</span><span>Makkár elemeanttat juogadit seamma stiilla?</span></a></section><section><h3>Layout ja vuorrováikkuhus</h3><a class="lesson-link" href="/w3school/se/html/landmarks/"><span class="ordinal">09</span><span>Atte siidui kártta</span></a><a class="lesson-link" href="/w3school/se/html/forms/"><span class="ordinal">10</span><span>Čatnat merkema suorgái</span></a><a class="lesson-link" href="/w3school/se/html/details/"><span class="ordinal">11</span><span>Almmuhit čihkkojuvvon fuomášumi</span></a><a class="lesson-link" href="/w3school/se/html/field-guide/"><span class="ordinal">12</span><span>Hukset iežat suorggi rávvagiid</span></a></section><section><h3>Govvejuvvon kapihttalat</h3><a class="lesson-link" href="/w3school/se/html/markup/"><span class="ordinal">13</span><span>Fiillat, elemeanttat ja attributtat</span></a><a class="lesson-link" href="/w3school/se/html/reading/"><span class="ordinal">14</span><span>Teaksta, sitáhtat ja bustávat</span></a><a class="lesson-link" href="/w3school/se/html/type-and-color/"><span class="ordinal">15</span><span>Lohkanláhki ja ivnniid seaguheapmi</span></a><a class="lesson-link" href="/w3school/se/html/paint/"><span class="ordinal">16</span><span>Ivdni ja CSS</span></a><a class="lesson-link" href="/w3school/se/html/paths/"><span class="ordinal">17</span><span>Liŋkkat, geainnut ja sisačálihuvvon siiddut</span></a><a class="lesson-link" href="/w3school/se/html/image-tools/"><span class="ordinal">18</span><span>Govva ja vástideaddji gáldut</span></a><a class="lesson-link" href="/w3school/se/html/table-lab/"><span class="ordinal">19</span><span>Tabealla anatomiija</span></a><a class="lesson-link" href="/w3school/se/html/page-layout/"><span class="ordinal">20</span><span>Layout ja vástideaddji hábmen</span></a><a class="lesson-link" href="/w3school/se/html/form-controls/"><span class="ordinal">21</span><span>Skovi stivrema válljen</span></a><a class="lesson-link" href="/w3school/se/html/input-reference/"><span class="ordinal">22</span><span>Sisačálihanšlájat ja sáddendieđut</span></a><a class="lesson-link" href="/w3school/se/html/dialogs/"><span class="ordinal">23</span><span>Nuppit, dialogat ja fokus</span></a><a class="lesson-link" href="/w3school/se/html/vector-media/" aria-current="page"><span class="ordinal">24</span><span>Grafihkka, video ja jietna</span></a><div class="topic-links" role="group" aria-label="Fáttát dán kapihttalis"><a class="" href="#svg">SVG lea hámiid muorra</a><a class="" href="#canvas">Duodji mále pikselaid</a><a class="" href="#video">Video, plakáhta ja stivremat</a><a class="" href="#audio">Jietna- ja mediahámit</a><a class="" href="#tracks">Teavsttat ja eará gáldut</a></div><a class="lesson-link" href="/w3school/se/html/inclusive/"><span class="ordinal">25</span><span>Olámuttosvuohta vuorrováikkuhusa bokte</span></a><a class="lesson-link" href="/w3school/se/html/browser-apis/"><span class="ordinal">26</span><span>Neahttasiiddus API:at govain</span></a><a class="lesson-link" href="/w3school/se/html/publishing/"><span class="ordinal">27</span><span>Doaibma ja gávdnan</span></a></section><section><h3>Prošeavttat ja referánsa</h3><a class="lesson-link" href="/w3school/se/html/mini-projects/"><span class="ordinal">28</span><span>Guhtta visuála prošeavtta</span></a><a class="lesson-link" href="/w3school/se/html/field-reference/"><span class="ordinal">29</span><span>Visuála HTML-čujuhus</span></a><a class="lesson-link" href="/w3school/se/html/reference-map/"><span class="ordinal">30</span><span>Gažaldagas referánsii</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>Grafihkka, video ja jietna</h1></header><section class="topic-card" id="svg">
+  <h2>SVG lea hámiid muorra</h2>
+  <p>Linjá, sirkel ja teaksta doalahit iežaset nodda ja sturrodaga viewBox:in.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML-gáldu</h3><pre dir="ltr"><code>&lt;svg viewBox=&quot;0 0 160 50&quot; width=&quot;160&quot; role=&quot;img&quot; aria-label=&quot;Orbit&quot;&gt;&lt;path d=&quot;M0 25H160&quot; stroke=&quot;teal&quot;/&gt;&lt;circle cx=&quot;70&quot; cy=&quot;25&quot; r=&quot;16&quot; fill=&quot;#e9a657&quot;/&gt;&lt;text x=&quot;95&quot; y=&quot;30&quot;&gt;Io&lt;/text&gt;&lt;/svg&gt;</code></pre><div class="topic-editor" hidden data-edit="Rievdat HTML" data-run="Čájet bohtosa" data-retry="Geahččal fas"><textarea aria-label="Rievdat HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Rievdat HTML</button><button type="button" data-reset-topic>Nuppástuhttit</button></div></div>
+    <div class="topic-result"><h3>Neahttasiidu ovdagovva</h3><iframe title="SVG lea hámiid muorra · Neahttasiidu ovdagovva" src="/w3school/assets/demos/html/vector-media/svg.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="canvas">
+  <h2>Duodji mále pikselaid</h2>
+  <p>Skripta mále ovtta njuolggočuoggá bitmapas. Rektáŋŋa ii ​​leat sierra HTML-elemeanta.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML-gáldu</h3><pre dir="ltr"><code>&lt;canvas id=&quot;sky&quot; width=&quot;140&quot; height=&quot;65&quot;&gt;&lt;/canvas&gt;
+&lt;script&gt;const ctx = sky.getContext(&quot;2d&quot;);
+ctx.fillStyle = &quot;teal&quot;;
+ctx.fillRect(15, 10, 90, 40);&lt;/script&gt;</code></pre><div class="topic-editor" hidden data-edit="Rievdat HTML" data-run="Čájet bohtosa" data-retry="Geahččal fas"><textarea aria-label="Rievdat HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Rievdat HTML</button><button type="button" data-reset-topic>Nuppástuhttit</button></div></div>
+    <div class="topic-result"><h3>Neahttasiidu ovdagovva</h3><iframe title="Duodji mále pikselaid · Neahttasiidu ovdagovva" src="/w3school/assets/demos/html/vector-media/canvas.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="video">
+  <h2>Video, plakáhta ja stivremat</h2>
+  <p>Deaddilat speallat vai oainnát mo planehta lihkada. Plakáhta boahtá ovdan ovdal go čuojaheapmi álgá.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML-gáldu</h3><pre dir="ltr"><code>&lt;video controls playsinline width=&quot;180&quot; poster=&quot;/pages/home/blue-marble.webp&quot; src=&quot;/w3school/assets/media/orbit.webm&quot;&gt;&lt;/video&gt;</code></pre><div class="topic-editor" hidden data-edit="Rievdat HTML" data-run="Čájet bohtosa" data-retry="Geahččal fas"><textarea aria-label="Rievdat HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Rievdat HTML</button><button type="button" data-reset-topic>Nuppástuhttit</button></div></div>
+    <div class="topic-result"><h3>Neahttasiidu ovdagovva</h3><iframe title="Video, plakáhta ja stivremat · Neahttasiidu ovdagovva" src="/w3school/assets/demos/html/vector-media/video.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="audio">
+  <h2>Jietna- ja mediahámit</h2>
+  <p>Deaddilat čuojahit vai gullat guokte iešguđetlágan nuohta. Gáldu muitala neahttačujuhussii fiillašlája ovdal go dat bidjá jietnadaga.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML-gáldu</h3><pre dir="ltr"><code>&lt;audio controls&gt;&lt;source src=&quot;/w3school/assets/media/orbit.wav&quot; type=&quot;audio/wav&quot;&gt;&lt;/audio&gt;</code></pre><div class="topic-editor" hidden data-edit="Rievdat HTML" data-run="Čájet bohtosa" data-retry="Geahččal fas"><textarea aria-label="Rievdat HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Rievdat HTML</button><button type="button" data-reset-topic>Nuppástuhttit</button></div></div>
+    <div class="topic-result"><h3>Neahttasiidu ovdagovva</h3><iframe title="Jietna- ja mediahámit · Neahttasiidu ovdagovva" src="/w3school/assets/demos/html/vector-media/audio.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="tracks">
+  <h2>Teavsttat ja eará gáldut</h2>
+  <p>Dálá čuojahanáigi vállje teakstačujuhusa. Máŋggat gáldoelemeanttat dahket ahte spealli sáhttá válljet doarjjaortnega.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML-gáldu</h3><pre dir="ltr"><code>&lt;video controls&gt;&lt;source src=&quot;orbit.webm&quot; type=&quot;video/webm&quot;&gt;
+&lt;source src=&quot;orbit.mp4&quot; type=&quot;video/mp4&quot;&gt;
+&lt;track kind=&quot;captions&quot; src=&quot;sky.vtt&quot; srclang=&quot;en&quot; label=&quot;English&quot;&gt;&lt;/video&gt;</code></pre></div>
+    <div class="topic-result"><h3>Diagrámma</h3><iframe title="Teavsttat ja eará gáldut · Diagrámma" src="/w3school/assets/demos/html/vector-media/tracks.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<nav class="paging"><a href="/w3school/se/html/dialogs/"><small>Ovddit oahppu</small>Nuppit, dialogat ja fokus</a><a href="/w3school/se/html/inclusive/"><small>Boahtte oahppu</small>Olámuttosvuohta vuorrováikkuhusa bokte</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

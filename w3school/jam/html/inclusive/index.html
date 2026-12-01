@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="jam" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>Accessibility by interaction · HTML inna pictures · WikiFig</title>
+<meta name="description" content="An icon alone seh likkle to a screen reader. Di accessible name labels its action. Prefer native controls.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/jam/html/inclusive/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/atlas.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/jam/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/jam/html/">HTML</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/jam/html/inclusive/">Accessibility by interaction</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="Course outline"><i class="sidebar-icon" aria-hidden="true"></i><span>Course outline</span></summary><nav aria-label="Course outline"><a class="lesson-link" href="/w3school/jam/html/"><span>Course overview</span></a><section><h3>Structure an text</h3><a class="lesson-link" href="/w3school/jam/html/first-page/"><span class="ordinal">01</span><span>Weh a page staat?</span></a><a class="lesson-link" href="/w3school/jam/html/dom-tree/"><span class="ordinal">02</span><span>How tags become a tree?</span></a><a class="lesson-link" href="/w3school/jam/html/text/"><span class="ordinal">03</span><span>Gi words a hierarchy</span></a><a class="lesson-link" href="/w3school/jam/html/lists/"><span class="ordinal">04</span><span>Wen order matta?</span></a></section><section><h3>Links an data</h3><a class="lesson-link" href="/w3school/jam/html/links/"><span class="ordinal">05</span><span>How a link find it target?</span></a><a class="lesson-link" href="/w3school/jam/html/images/"><span class="ordinal">06</span><span>Weh happen if a image miss?</span></a><a class="lesson-link" href="/w3school/jam/html/tables/"><span class="ordinal">07</span><span>Read a table by row an column</span></a><a class="lesson-link" href="/w3school/jam/html/styles/"><span class="ordinal">08</span><span>Which elements share a style?</span></a></section><section><h3>Layout an interaction</h3><a class="lesson-link" href="/w3school/jam/html/landmarks/"><span class="ordinal">09</span><span>Gi di page a map</span></a><a class="lesson-link" href="/w3school/jam/html/forms/"><span class="ordinal">10</span><span>Connect a label to a field</span></a><a class="lesson-link" href="/w3school/jam/html/details/"><span class="ordinal">11</span><span>Reveal a hidden observation</span></a><a class="lesson-link" href="/w3school/jam/html/field-guide/"><span class="ordinal">12</span><span>Build yuh own field guide</span></a></section><section><h3>Illustrated chapters</h3><a class="lesson-link" href="/w3school/jam/html/markup/"><span class="ordinal">13</span><span>Files, elements an attributes</span></a><a class="lesson-link" href="/w3school/jam/html/reading/"><span class="ordinal">14</span><span>Tex, quotations an characters</span></a><a class="lesson-link" href="/w3school/jam/html/type-and-color/"><span class="ordinal">15</span><span>Reading type an mixing colors</span></a><a class="lesson-link" href="/w3school/jam/html/paint/"><span class="ordinal">16</span><span>Color an CSS</span></a><a class="lesson-link" href="/w3school/jam/html/paths/"><span class="ordinal">17</span><span>Links, paths an embedded pages</span></a><a class="lesson-link" href="/w3school/jam/html/image-tools/"><span class="ordinal">18</span><span>Images an responsive sources</span></a><a class="lesson-link" href="/w3school/jam/html/table-lab/"><span class="ordinal">19</span><span>Anatomy of a table</span></a><a class="lesson-link" href="/w3school/jam/html/page-layout/"><span class="ordinal">20</span><span>Layout an responsive design</span></a><a class="lesson-link" href="/w3school/jam/html/form-controls/"><span class="ordinal">21</span><span>Choosing a form control</span></a><a class="lesson-link" href="/w3school/jam/html/input-reference/"><span class="ordinal">22</span><span>Input types an submission details</span></a><a class="lesson-link" href="/w3school/jam/html/dialogs/"><span class="ordinal">23</span><span>Buttons, dialogs an focus</span></a><a class="lesson-link" href="/w3school/jam/html/vector-media/"><span class="ordinal">24</span><span>Graphics, video an sound</span></a><a class="lesson-link" href="/w3school/jam/html/inclusive/" aria-current="page"><span class="ordinal">25</span><span>Accessibility by interaction</span></a><div class="topic-links" role="group" aria-label="Topics inna dis chapter"><a class="" href="#names">Accessible names an ARIA</a><a class="" href="#state">State an expanded content</a><a class="" href="#focus">Keyboard focus an tabindex</a><a class="" href="#skip">Skip navigation</a><a class="" href="#contrast">Contrast yuh can see</a><a class="" href="#landmarks">Landmarks fi navigation</a></div><a class="lesson-link" href="/w3school/jam/html/browser-apis/"><span class="ordinal">26</span><span>Browser APIs inna pictures</span></a><a class="lesson-link" href="/w3school/jam/html/publishing/"><span class="ordinal">27</span><span>Performance an discovery</span></a></section><section><h3>Projects an reference</h3><a class="lesson-link" href="/w3school/jam/html/mini-projects/"><span class="ordinal">28</span><span>Eight visual projects</span></a><a class="lesson-link" href="/w3school/jam/html/field-reference/"><span class="ordinal">29</span><span>Visual HTML reference</span></a><a class="lesson-link" href="/w3school/jam/html/reference-map/"><span class="ordinal">30</span><span>Fram kweschan tu rifrans</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>Accessibility by interaction</h1></header><section class="topic-card" id="names">
+  <h2>Accessible names an ARIA</h2>
+  <p>An icon alone seh likkle to a screen reader. Di accessible name labels its action. Prefer native controls.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML source</h3><pre dir="ltr"><code>&lt;button aria-label=&quot;Play audio&quot;&gt;▶&lt;/button&gt;</code></pre></div>
+    <div class="topic-result"><h3>Diagram</h3><iframe title="Accessible names an ARIA · Diagram" src="/w3school/assets/demos/html/inclusive/names.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="state">
+  <h2>State an expanded content</h2>
+  <p>Press di disclosure. Di native summary support keyboard activation an report weda it expand.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML source</h3><pre dir="ltr"><code>&lt;details&gt;&lt;summary&gt;☾ Moon&lt;/summary&gt;&lt;p&gt;21:00 UTC&lt;/p&gt;&lt;/details&gt;</code></pre><div class="topic-editor" hidden data-edit="Edit HTML" data-run="Show result" data-retry="Try again"><textarea aria-label="Edit HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Edit HTML</button><button type="button" data-reset-topic>Reset</button></div></div>
+    <div class="topic-result"><h3>Browser preview</h3><iframe title="State an expanded content · Browser preview" src="/w3school/assets/demos/html/inclusive/state.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="focus">
+  <h2>Keyboard focus an tabindex</h2>
+  <p>Tab move thru dem controls yah inna document order. A zero tabindex add a custom element to di sequence.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML source</h3><pre dir="ltr"><code>&lt;button&gt;A&lt;/button&gt; &lt;span tabindex=&quot;0&quot;&gt;B&lt;/span&gt; &lt;button&gt;C&lt;/button&gt;</code></pre><div class="topic-editor" hidden data-edit="Edit HTML" data-run="Show result" data-retry="Try again"><textarea aria-label="Edit HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Edit HTML</button><button type="button" data-reset-topic>Reset</button></div></div>
+    <div class="topic-result"><h3>Browser preview</h3><iframe title="Keyboard focus an tabindex · Browser preview" src="/w3school/assets/demos/html/inclusive/focus.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="skip">
+  <h2>Skip navigation</h2>
+  <p>Di skip link points at main. Activate it fi move focus past di navigation.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML source</h3><pre dir="ltr"><code>&lt;a href=&quot;#story&quot;&gt;↓ Main&lt;/a&gt;&lt;nav&gt;A · B · C&lt;/nav&gt;
+&lt;main id=&quot;story&quot; tabindex=&quot;-1&quot;&gt;☾ Moon&lt;/main&gt;</code></pre><div class="topic-editor" hidden data-edit="Edit HTML" data-run="Show result" data-retry="Try again"><textarea aria-label="Edit HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Edit HTML</button><button type="button" data-reset-topic>Reset</button></div></div>
+    <div class="topic-result"><h3>Browser preview</h3><iframe title="Skip navigation · Browser preview" src="/w3school/assets/demos/html/inclusive/skip.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="contrast">
+  <h2>Contrast yuh can see</h2>
+  <p>Compare di same text pan white. Di darker ink easier fi distinguish.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML source</h3><pre dir="ltr"><code>&lt;p style=&quot;color:#aaa;background:white&quot;&gt;Aa · 21:00&lt;/p&gt;
+&lt;p style=&quot;color:#243934;background:white&quot;&gt;Aa · 21:00&lt;/p&gt;</code></pre><div class="topic-editor" hidden data-edit="Edit HTML" data-run="Show result" data-retry="Try again"><textarea aria-label="Edit HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Edit HTML</button><button type="button" data-reset-topic>Reset</button></div></div>
+    <div class="topic-result"><h3>Browser preview</h3><iframe title="Contrast yuh can see · Browser preview" src="/w3school/assets/demos/html/inclusive/contrast.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="landmarks">
+  <h2>Landmarks fi navigation</h2>
+  <p>Two navigation landmarks need distinct names. Di main landmark provide a jump target fi assistive technology.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML source</h3><pre dir="ltr"><code>&lt;nav aria-label=&quot;Courses&quot;&gt;HTML · CSS&lt;/nav&gt;
+&lt;main&gt;☾ Moon&lt;/main&gt;
+&lt;nav aria-label=&quot;Chapters&quot;&gt;01 · 02&lt;/nav&gt;</code></pre><div class="topic-editor" hidden data-edit="Edit HTML" data-run="Show result" data-retry="Try again"><textarea aria-label="Edit HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Edit HTML</button><button type="button" data-reset-topic>Reset</button></div></div>
+    <div class="topic-result"><h3>Browser preview</h3><iframe title="Landmarks fi navigation · Browser preview" src="/w3school/assets/demos/html/inclusive/landmarks.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<nav class="paging"><a href="/w3school/jam/html/vector-media/"><small>Previous lesson</small>Graphics, video an sound</a><a href="/w3school/jam/html/browser-apis/"><small>Neks lesson</small>Browser APIs inna pictures</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

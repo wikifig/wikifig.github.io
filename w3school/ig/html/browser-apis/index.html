@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="ig" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>API ihe nchọgharị na foto · HTML na foto · WikiFig</title>
+<meta name="description" content="Pịa bọtịnụ. Onye njikwa na-agbanwe otu ọnụ ọnụ mmepụta; nke fọdụrụ nke ibe na-anọ ebe.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/ig/html/browser-apis/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/atlas.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/ig/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/ig/html/">HTML</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/ig/html/browser-apis/">API ihe nchọgharị na foto</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="Nkọwa ihe ọmụmụ"><i class="sidebar-icon" aria-hidden="true"></i><span>Nkọwa ihe ọmụmụ</span></summary><nav aria-label="Nkọwa ihe ọmụmụ"><a class="lesson-link" href="/w3school/ig/html/"><span>Nchịkọta nkuzi</span></a><section><h3>Nhazi na ederede</h3><a class="lesson-link" href="/w3school/ig/html/first-page/"><span class="ordinal">01</span><span>Ebee ka ibe na-amalite?</span></a><a class="lesson-link" href="/w3school/ig/html/dom-tree/"><span class="ordinal">02</span><span>Kedu ka mkpado si aghọ osisi?</span></a><a class="lesson-link" href="/w3school/ig/html/text/"><span class="ordinal">03</span><span>Nye okwu otu ọkwa</span></a><a class="lesson-link" href="/w3school/ig/html/lists/"><span class="ordinal">04</span><span>Kedu mgbe ịtụ ihe dị mkpa?</span></a></section><section><h3>Njikọ na data</h3><a class="lesson-link" href="/w3school/ig/html/links/"><span class="ordinal">05</span><span>Kedu otu njikọ si achọpụta ebumnuche ya?</span></a><a class="lesson-link" href="/w3school/ig/html/images/"><span class="ordinal">06</span><span>Kedu ihe ga - eme ma ọ bụrụ na onyonyo efu?</span></a><a class="lesson-link" href="/w3school/ig/html/tables/"><span class="ordinal">07</span><span>Gụọ tebụl n&#x27;usoro na kọlụm</span></a><a class="lesson-link" href="/w3school/ig/html/styles/"><span class="ordinal">08</span><span>Kedu ihe na-ekekọrịta ụdị?</span></a></section><section><h3>Nhazi na mmekọrịta</h3><a class="lesson-link" href="/w3school/ig/html/landmarks/"><span class="ordinal">09</span><span>Nye ibe ahụ maapụ</span></a><a class="lesson-link" href="/w3school/ig/html/forms/"><span class="ordinal">10</span><span>Jikọọ akara na ubi</span></a><a class="lesson-link" href="/w3school/ig/html/details/"><span class="ordinal">11</span><span>Gosipụta nlebanya zoro ezo</span></a><a class="lesson-link" href="/w3school/ig/html/field-guide/"><span class="ordinal">12</span><span>Wulite ntuziaka ubi nke gị</span></a></section><section><h3>Isiakwụkwọ atụpụtara</h3><a class="lesson-link" href="/w3school/ig/html/markup/"><span class="ordinal">13</span><span>Faịlụ, ihe na njirimara</span></a><a class="lesson-link" href="/w3school/ig/html/reading/"><span class="ordinal">14</span><span>Ederede, nhota na mkpụrụedemede</span></a><a class="lesson-link" href="/w3school/ig/html/type-and-color/"><span class="ordinal">15</span><span>Ụdị ọgụgụ na agwakọta agba</span></a><a class="lesson-link" href="/w3school/ig/html/paint/"><span class="ordinal">16</span><span>Agba na CSS</span></a><a class="lesson-link" href="/w3school/ig/html/paths/"><span class="ordinal">17</span><span>Njikọ, ụzọ na ibe agbakwunyere</span></a><a class="lesson-link" href="/w3school/ig/html/image-tools/"><span class="ordinal">18</span><span>Foto na isi mmalite na-anabata</span></a><a class="lesson-link" href="/w3school/ig/html/table-lab/"><span class="ordinal">19</span><span>Anatomi nke tebụl</span></a><a class="lesson-link" href="/w3school/ig/html/page-layout/"><span class="ordinal">20</span><span>Nhazi na anabata imewe</span></a><a class="lesson-link" href="/w3school/ig/html/form-controls/"><span class="ordinal">21</span><span>Ịhọrọ njikwa ụdị</span></a><a class="lesson-link" href="/w3school/ig/html/input-reference/"><span class="ordinal">22</span><span>Ụdị ntinye na nkọwa ntinye</span></a><a class="lesson-link" href="/w3school/ig/html/dialogs/"><span class="ordinal">23</span><span>Bọtịnụ, mkparịta ụka na elekwasị anya</span></a><a class="lesson-link" href="/w3school/ig/html/vector-media/"><span class="ordinal">24</span><span>Eserese, vidiyo na ụda</span></a><a class="lesson-link" href="/w3school/ig/html/inclusive/"><span class="ordinal">25</span><span>Ịnweta site na mmekọrịta</span></a><a class="lesson-link" href="/w3school/ig/html/browser-apis/" aria-current="page"><span class="ordinal">26</span><span>API ihe nchọgharị na foto</span></a><div class="topic-links" role="group" aria-label="Isiokwu ndị dị n&#x27;isiakwụkwọ a"><a class="" href="#javascript">Markup, emume, nwelite</a><a class="" href="#geolocation">Geocation na ikike</a><a class="" href="#drag">Dọrọ na dobe</a><a class="" href="#popover">Imepe na ịchụpụ popover</a><a class="" href="#storage">Nchekwa mpaghara na oge</a><a class="" href="#worker">Na-ewepụ ọrụ site na isi eri</a><a class="" href="#events">Ihe omume ezigara nke nkesa</a></div><a class="lesson-link" href="/w3school/ig/html/publishing/"><span class="ordinal">27</span><span>Arụmọrụ na nchọpụta</span></a></section><section><h3>Projects na ntụaka</h3><a class="lesson-link" href="/w3school/ig/html/mini-projects/"><span class="ordinal">28</span><span>Arụmọrụ visual asatọ</span></a><a class="lesson-link" href="/w3school/ig/html/field-reference/"><span class="ordinal">29</span><span>Ntuziaka HTML anya</span></a><a class="lesson-link" href="/w3school/ig/html/reference-map/"><span class="ordinal">30</span><span>Site na ajụjụ gaa na ntụaka</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>API ihe nchọgharị na foto</h1></header><section class="topic-card" id="javascript">
+  <h2>Markup, emume, nwelite</h2>
+  <p>Pịa bọtịnụ. Onye njikwa na-agbanwe otu ọnụ ọnụ mmepụta; nke fọdụrụ nke ibe na-anọ ebe.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML isi mmalite</h3><pre dir="ltr"><code>&lt;button id=&quot;add&quot;&gt;+1&lt;/button&gt; &lt;output id=&quot;n&quot;&gt;0&lt;/output&gt;
+&lt;script&gt;add.onclick = () =&gt; { n.value = Number(n.value) + 1 };&lt;/script&gt;</code></pre><div class="topic-editor" hidden data-edit="Dezie HTML" data-run="Gosi nsonaazụ" data-retry="Gbalịa ọzọ"><textarea aria-label="Dezie HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Dezie HTML</button><button type="button" data-reset-topic>Tọgharia</button></div></div>
+    <div class="topic-result"><h3>Nlele ihe nchọgharị</h3><iframe title="Markup, emume, nwelite · Nlele ihe nchọgharị" src="/w3school/assets/demos/html/browser-apis/javascript.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="geolocation">
+  <h2>Geocation na ikike</h2>
+  <p>Ihe nchọgharị ahụ na-arịọ ikike tupu ị weghachi nhazi. Nchịkọta ihe atụ ndị a na-egosi nzaghachi ịga nke ọma.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>JavaScript</h3><pre dir="ltr"><code>navigator.geolocation.getCurrentPosition(
+  p =&gt; draw(p.coords.latitude, p.coords.longitude),
+  e =&gt; showError(e.code)
+);</code></pre></div>
+    <div class="topic-result"><h3>Eserese</h3><iframe title="Geocation na ikike · Eserese" src="/w3school/assets/demos/html/browser-apis/geolocation.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="drag">
+  <h2>Dọrọ na dobe</h2>
+  <p>Dọrọ kpakpando ahụ na ebumnuche ma ọ bụ họrọ ya site na ịpị. Ebumnuche ndobe na-akagbu onye na-adọkpụ ka ọ nwee ike ịnakwere ọdịda ahụ.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML isi mmalite</h3><pre dir="ltr"><code>&lt;button draggable=&quot;true&quot; id=&quot;star&quot;&gt;★&lt;/button&gt;
+&lt;button id=&quot;zone&quot;&gt;▢&lt;/button&gt;
+&lt;script&gt;
+star.ondragstart = e =&gt; e.dataTransfer.setData(&quot;text/plain&quot;,&quot;★&quot;);
+zone.ondragover = e =&gt; e.preventDefault();
+zone.ondrop = e =&gt; { e.preventDefault(); zone.textContent=e.dataTransfer.getData(&quot;text/plain&quot;); };
+star.onclick = () =&gt; zone.focus(); zone.onclick = () =&gt; zone.textContent=&quot;★&quot;;
+&lt;/script&gt;</code></pre><div class="topic-editor" hidden data-edit="Dezie HTML" data-run="Gosi nsonaazụ" data-retry="Gbalịa ọzọ"><textarea aria-label="Dezie HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Dezie HTML</button><button type="button" data-reset-topic>Tọgharia</button></div></div>
+    <div class="topic-result"><h3>Nlele ihe nchọgharị</h3><iframe title="Dọrọ na dobe · Nlele ihe nchọgharị" src="/w3school/assets/demos/html/browser-apis/drag.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="popover">
+  <h2>Imepe na ịchụpụ popover</h2>
+  <p>Mepee ndetu ahụ, wee pịa Escape ma ọ bụ pịa n&#x27;èzí. Enwere ike ịchụpụ popover na-enweghị onye na-ahụ maka mmemme omenala.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML isi mmalite</h3><pre dir="ltr"><code>&lt;button popovertarget=&quot;note&quot;&gt;☾ ?&lt;/button&gt;
+&lt;div popover id=&quot;note&quot;&gt;☾　21:00 UTC&lt;/div&gt;</code></pre><div class="topic-editor" hidden data-edit="Dezie HTML" data-run="Gosi nsonaazụ" data-retry="Gbalịa ọzọ"><textarea aria-label="Dezie HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Dezie HTML</button><button type="button" data-reset-topic>Tọgharia</button></div></div>
+    <div class="topic-result"><h3>Nlele ihe nchọgharị</h3><iframe title="Imepe na ịchụpụ popover · Nlele ihe nchọgharị" src="/w3school/assets/demos/html/browser-apis/popover.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="storage">
+  <h2>Nchekwa mpaghara na oge</h2>
+  <p>Ụrụ ụlọ ahịa abụọ ahụ site na igodo. Nchekwa mpaghara nwere ike ịdị ndụ taabụ; nchekwa oge bụ nke nnọkọ taabụ ahụ. Igbe ndị ahụ na-egosi igodo echekwara yana uru eweghachiri ya.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>JavaScript</h3><pre dir="ltr"><code>localStorage.setItem(&quot;sky&quot;,&quot;Moon&quot;);
+localStorage.getItem(&quot;sky&quot;); // &quot;Moon&quot;
+sessionStorage.setItem(&quot;step&quot;,&quot;2&quot;);</code></pre></div>
+    <div class="topic-result"><h3>Eserese</h3><iframe title="Nchekwa mpaghara na oge · Eserese" src="/w3school/assets/demos/html/browser-apis/storage.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="worker">
+  <h2>Na-ewepụ ọrụ site na isi eri</h2>
+  <p>Ziga onye ọrụ nọmba wee nata nsonaazụ dịka ozi. Onye ọrụ enweghị ike imelite akwụkwọ ahụ ozugbo.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>JavaScript</h3><pre dir="ltr"><code>// main.js
+const w = new Worker(&quot;double.js&quot;);
+w.onmessage = e =&gt; display(e.data);
+w.postMessage(21);
+// double.js
+onmessage = e =&gt; postMessage(e.data * 2);</code></pre></div>
+    <div class="topic-result"><h3>Eserese</h3><iframe title="Na-ewepụ ọrụ site na isi eri · Eserese" src="/w3school/assets/demos/html/browser-apis/worker.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="events">
+  <h2>Ihe omume ezigara nke nkesa</h2>
+  <p>Otu njikọ na-adịgide adịgide na-ebu ọtụtụ mmemme site na sava gaa na ihe nchọgharị. Pịa akụ ka ịbanye na nkọwa mpaghara nke iyi ahụ.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>JavaScript</h3><pre dir="ltr"><code>const stream = new EventSource(&quot;/sky-stream&quot;);
+stream.onmessage = e =&gt; display(e.data);
+// server: text/event-stream
+// data: 21:01 followed by a blank line</code></pre></div>
+    <div class="topic-result"><h3>Eserese</h3><iframe title="Ihe omume ezigara nke nkesa · Eserese" src="/w3school/assets/demos/html/browser-apis/events.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<nav class="paging"><a href="/w3school/ig/html/inclusive/"><small>nkuzi gara aga</small>Ịnweta site na mmekọrịta</a><a href="/w3school/ig/html/publishing/"><small>Ihe omumu nke ozo</small>Arụmọrụ na nchọpụta</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

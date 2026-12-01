@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="pl" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>Rodzaje danych wejściowych i szczegóły przesyłania · HTML na zdjęciach · WikiFig</title>
+<meta name="description" content="Wpisz pole hasła, aby zobaczyć maskowanie. Pola e-mail i URL sprawdzają swój format po przesłaniu formularza.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/pl/html/input-reference/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/atlas.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/pl/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/pl/html/">HTML</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/pl/html/input-reference/">Rodzaje danych wejściowych i szczegóły przesyłania</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="Zarys kursu"><i class="sidebar-icon" aria-hidden="true"></i><span>Zarys kursu</span></summary><nav aria-label="Zarys kursu"><a class="lesson-link" href="/w3school/pl/html/"><span>Przegląd kursu</span></a><section><h3>Struktura i tekst</h3><a class="lesson-link" href="/w3school/pl/html/first-page/"><span class="ordinal">01</span><span>Gdzie zaczyna się strona?</span></a><a class="lesson-link" href="/w3school/pl/html/dom-tree/"><span class="ordinal">02</span><span>Jak tagi stają się drzewem?</span></a><a class="lesson-link" href="/w3school/pl/html/text/"><span class="ordinal">03</span><span>Nadaj słowom hierarchię</span></a><a class="lesson-link" href="/w3school/pl/html/lists/"><span class="ordinal">04</span><span>Kiedy kolejność ma znaczenie?</span></a></section><section><h3>Linki i dane</h3><a class="lesson-link" href="/w3school/pl/html/links/"><span class="ordinal">05</span><span>W jaki sposób link znajduje swój cel?</span></a><a class="lesson-link" href="/w3school/pl/html/images/"><span class="ordinal">06</span><span>Co się stanie, jeśli brakuje obrazu?</span></a><a class="lesson-link" href="/w3school/pl/html/tables/"><span class="ordinal">07</span><span>Przeczytaj tabelę według wierszy i kolumn</span></a><a class="lesson-link" href="/w3school/pl/html/styles/"><span class="ordinal">08</span><span>Które elementy mają wspólny styl?</span></a></section><section><h3>Układ i interakcja</h3><a class="lesson-link" href="/w3school/pl/html/landmarks/"><span class="ordinal">09</span><span>Daj stronie mapę</span></a><a class="lesson-link" href="/w3school/pl/html/forms/"><span class="ordinal">10</span><span>Połącz etykietę z polem</span></a><a class="lesson-link" href="/w3school/pl/html/details/"><span class="ordinal">11</span><span>Odkryj ukrytą obserwację</span></a><a class="lesson-link" href="/w3school/pl/html/field-guide/"><span class="ordinal">12</span><span>Zbuduj swój własny przewodnik terenowy</span></a></section><section><h3>Ilustrowane rozdziały</h3><a class="lesson-link" href="/w3school/pl/html/markup/"><span class="ordinal">13</span><span>Pliki, elementy i atrybuty</span></a><a class="lesson-link" href="/w3school/pl/html/reading/"><span class="ordinal">14</span><span>Tekst, cytaty i znaki</span></a><a class="lesson-link" href="/w3school/pl/html/type-and-color/"><span class="ordinal">15</span><span>Czytanie typu i mieszanie kolorów</span></a><a class="lesson-link" href="/w3school/pl/html/paint/"><span class="ordinal">16</span><span>Kolor i CSS</span></a><a class="lesson-link" href="/w3school/pl/html/paths/"><span class="ordinal">17</span><span>Linki, ścieżki i osadzone strony</span></a><a class="lesson-link" href="/w3school/pl/html/image-tools/"><span class="ordinal">18</span><span>Obrazy i responsywne źródła</span></a><a class="lesson-link" href="/w3school/pl/html/table-lab/"><span class="ordinal">19</span><span>Anatomia stołu</span></a><a class="lesson-link" href="/w3school/pl/html/page-layout/"><span class="ordinal">20</span><span>Układ i responsywny projekt</span></a><a class="lesson-link" href="/w3school/pl/html/form-controls/"><span class="ordinal">21</span><span>Wybór kontrolki formularza</span></a><a class="lesson-link" href="/w3school/pl/html/input-reference/" aria-current="page"><span class="ordinal">22</span><span>Rodzaje danych wejściowych i szczegóły przesyłania</span></a><div class="topic-links" role="group" aria-label="Tematy w tym rozdziale"><a class="" href="#text-types">Tekst, adres e-mail, adres URL i hasło</a><a class="" href="#input-limits">Długość, wzór i stopień</a><a class="" href="#extras">Plik, ukryte i wiele wartości</a><a class="" href="#form-owner">Powiązanie kontroli zewnętrznej</a><a class="" href="#native-inputs">Czas, miesiąc, wyszukiwanie i telefon</a></div><a class="lesson-link" href="/w3school/pl/html/dialogs/"><span class="ordinal">23</span><span>Przyciski, okna dialogowe i fokus</span></a><a class="lesson-link" href="/w3school/pl/html/vector-media/"><span class="ordinal">24</span><span>Grafika, wideo i dźwięk</span></a><a class="lesson-link" href="/w3school/pl/html/inclusive/"><span class="ordinal">25</span><span>Dostępność poprzez interakcję</span></a><a class="lesson-link" href="/w3school/pl/html/browser-apis/"><span class="ordinal">26</span><span>Interfejsy API przeglądarki na zdjęciach</span></a><a class="lesson-link" href="/w3school/pl/html/publishing/"><span class="ordinal">27</span><span>Wydajność i odkrycie</span></a></section><section><h3>Projekty i referencje</h3><a class="lesson-link" href="/w3school/pl/html/mini-projects/"><span class="ordinal">28</span><span>Osiem projektów wizualnych</span></a><a class="lesson-link" href="/w3school/pl/html/field-reference/"><span class="ordinal">29</span><span>Wizualne odniesienie HTML</span></a><a class="lesson-link" href="/w3school/pl/html/reference-map/"><span class="ordinal">30</span><span>Od pytania do odniesienia</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>Rodzaje danych wejściowych i szczegóły przesyłania</h1></header><section class="topic-card" id="text-types">
+  <h2>Tekst, adres e-mail, adres URL i hasło</h2>
+  <p>Wpisz pole hasła, aby zobaczyć maskowanie. Pola e-mail i URL sprawdzają swój format po przesłaniu formularza.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Źródło HTML</h3><pre dir="ltr"><code>&lt;form&gt;&lt;input aria-label=&quot;Email&quot; type=&quot;email&quot; placeholder=&quot;a@example.org&quot;&gt;&lt;input aria-label=&quot;URL&quot; type=&quot;url&quot; placeholder=&quot;https://&quot;&gt;&lt;input aria-label=&quot;Password&quot; type=&quot;password&quot; autocomplete=&quot;new-password&quot; placeholder=&quot;••••&quot;&gt; &lt;button&gt;✓&lt;/button&gt;&lt;/form&gt;</code></pre><div class="topic-editor" hidden data-edit="Edytuj HTML" data-run="Pokaż wynik" data-retry="Spróbuj ponownie"><textarea aria-label="Edytuj HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Edytuj HTML</button><button type="button" data-reset-topic>Zresetuj</button></div></div>
+    <div class="topic-result"><h3>Podgląd przeglądarki</h3><iframe title="Tekst, adres e-mail, adres URL i hasło · Podgląd przeglądarki" src="/w3school/assets/demos/html/input-reference/text-types.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="input-limits">
+  <h2>Długość, wzór i stopień</h2>
+  <p>Wprowadź dwuliterowy kod. Pole tekstowe ogranicza długość i sprawdza wielkie litery; pole liczbowe przesuwa się w krokach co dwa.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Źródło HTML</h3><pre dir="ltr"><code>&lt;form&gt;&lt;input aria-label=&quot;Code&quot; placeholder=&quot;AB&quot; required maxlength=&quot;2&quot; pattern=&quot;[A-Z]{2}&quot;&gt;
+&lt;input aria-label=&quot;Count&quot; type=&quot;number&quot; step=&quot;2&quot; value=&quot;0&quot;&gt; &lt;button&gt;✓&lt;/button&gt;&lt;/form&gt;</code></pre><div class="topic-editor" hidden data-edit="Edytuj HTML" data-run="Pokaż wynik" data-retry="Spróbuj ponownie"><textarea aria-label="Edytuj HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Edytuj HTML</button><button type="button" data-reset-topic>Zresetuj</button></div></div>
+    <div class="topic-result"><h3>Podgląd przeglądarki</h3><iframe title="Długość, wzór i stopień · Podgląd przeglądarki" src="/w3school/assets/demos/html/input-reference/input-limits.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="extras">
+  <h2>Plik, ukryte i wiele wartości</h2>
+  <p>Selektor plików może zaakceptować kilka plików. Ukryte pole przemieszcza się wraz z formularzem, mimo że nie ma widocznej kontroli.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Źródło HTML</h3><pre dir="ltr"><code>&lt;input aria-label=&quot;Images&quot; type=&quot;file&quot; accept=&quot;image/*&quot; multiple&gt;
+&lt;input type=&quot;hidden&quot; name=&quot;album&quot; value=&quot;sky&quot;&gt;</code></pre></div>
+    <div class="topic-result"><h3>Schemat</h3><iframe title="Plik, ukryte i wiele wartości · Schemat" src="/w3school/assets/demos/html/input-reference/extras.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="form-owner">
+  <h2>Powiązanie kontroli zewnętrznej</h2>
+  <p>Kontrolka może znajdować się poza formularzem i nadal do niego należeć. Jego atrybut formularza wskazuje na identyfikator formularza.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Źródło HTML</h3><pre dir="ltr"><code>&lt;form id=&quot;log&quot;&gt;&lt;/form&gt;
+&lt;input form=&quot;log&quot; name=&quot;sky&quot; value=&quot;Moon&quot; aria-label=&quot;Sky&quot;&gt;
+&lt;button form=&quot;log&quot;&gt;✓&lt;/button&gt;</code></pre><div class="topic-editor" hidden data-edit="Edytuj HTML" data-run="Pokaż wynik" data-retry="Spróbuj ponownie"><textarea aria-label="Edytuj HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Edytuj HTML</button><button type="button" data-reset-topic>Zresetuj</button></div></div>
+    <div class="topic-result"><h3>Podgląd przeglądarki</h3><iframe title="Powiązanie kontroli zewnętrznej · Podgląd przeglądarki" src="/w3school/assets/demos/html/input-reference/form-owner.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="native-inputs">
+  <h2>Czas, miesiąc, wyszukiwanie i telefon</h2>
+  <p>Wypróbuj sterowanie. Typ wejścia daje przeglądarce wskazówkę dotyczącą selektora lub klawiatury; dokładny widget różni się w zależności od urządzenia.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Źródło HTML</h3><pre dir="ltr"><code>&lt;input aria-label=&quot;Time&quot; type=&quot;time&quot;&gt;&lt;input aria-label=&quot;Month&quot; type=&quot;month&quot;&gt;
+&lt;input aria-label=&quot;Search&quot; type=&quot;search&quot; placeholder=&quot;⌕&quot;&gt;&lt;input aria-label=&quot;Telephone&quot; type=&quot;tel&quot; placeholder=&quot;+65&quot;&gt;</code></pre><div class="topic-editor" hidden data-edit="Edytuj HTML" data-run="Pokaż wynik" data-retry="Spróbuj ponownie"><textarea aria-label="Edytuj HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Edytuj HTML</button><button type="button" data-reset-topic>Zresetuj</button></div></div>
+    <div class="topic-result"><h3>Podgląd przeglądarki</h3><iframe title="Czas, miesiąc, wyszukiwanie i telefon · Podgląd przeglądarki" src="/w3school/assets/demos/html/input-reference/native-inputs.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<nav class="paging"><a href="/w3school/pl/html/form-controls/"><small>Poprzednia lekcja</small>Wybór kontrolki formularza</a><a href="/w3school/pl/html/dialogs/"><small>Następna lekcja</small>Przyciski, okna dialogowe i fokus</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="de" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>Lesetyp und Mischen von Farben · HTML in Bildern · WikiFig</title>
+<meta name="description" content="Verwenden Sie Ebenen, um die Verschachtelung auszudrücken. Ein Seitentitel kann Abschnitte enthalten und jeder Abschnitt kann Unterabschnitte haben.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/de/html/type-and-color/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/atlas.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/de/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/de/html/">HTML</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/de/html/type-and-color/">Lesetyp und Mischen von Farben</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="Kursübersicht"><i class="sidebar-icon" aria-hidden="true"></i><span>Kursübersicht</span></summary><nav aria-label="Kursübersicht"><a class="lesson-link" href="/w3school/de/html/"><span>Kursübersicht</span></a><section><h3>Struktur und Text</h3><a class="lesson-link" href="/w3school/de/html/first-page/"><span class="ordinal">01</span><span>Wo beginnt eine Seite?</span></a><a class="lesson-link" href="/w3school/de/html/dom-tree/"><span class="ordinal">02</span><span>Wie werden Tags zu einem Baum?</span></a><a class="lesson-link" href="/w3school/de/html/text/"><span class="ordinal">03</span><span>Geben Sie Wörtern eine Hierarchie</span></a><a class="lesson-link" href="/w3school/de/html/lists/"><span class="ordinal">04</span><span>Wann kommt es auf die Reihenfolge an?</span></a></section><section><h3>Links und Daten</h3><a class="lesson-link" href="/w3school/de/html/links/"><span class="ordinal">05</span><span>Wie findet ein Link sein Ziel?</span></a><a class="lesson-link" href="/w3school/de/html/images/"><span class="ordinal">06</span><span>Was passiert, wenn ein Bild fehlt?</span></a><a class="lesson-link" href="/w3school/de/html/tables/"><span class="ordinal">07</span><span>Lesen Sie eine Tabelle zeilen- und spaltenweise</span></a><a class="lesson-link" href="/w3school/de/html/styles/"><span class="ordinal">08</span><span>Welche Elemente haben einen Stil?</span></a></section><section><h3>Layout und Interaktion</h3><a class="lesson-link" href="/w3school/de/html/landmarks/"><span class="ordinal">09</span><span>Geben Sie der Seite eine Karte</span></a><a class="lesson-link" href="/w3school/de/html/forms/"><span class="ordinal">10</span><span>Verbinden Sie eine Beschriftung mit einem Feld</span></a><a class="lesson-link" href="/w3school/de/html/details/"><span class="ordinal">11</span><span>Enthülle eine verborgene Beobachtung</span></a><a class="lesson-link" href="/w3school/de/html/field-guide/"><span class="ordinal">12</span><span>Erstellen Sie Ihren eigenen Feldführer</span></a></section><section><h3>Illustrierte Kapitel</h3><a class="lesson-link" href="/w3school/de/html/markup/"><span class="ordinal">13</span><span>Dateien, Elemente und Attribute</span></a><a class="lesson-link" href="/w3school/de/html/reading/"><span class="ordinal">14</span><span>Texte, Zitate und Charaktere</span></a><a class="lesson-link" href="/w3school/de/html/type-and-color/" aria-current="page"><span class="ordinal">15</span><span>Lesetyp und Mischen von Farben</span></a><div class="topic-links" role="group" aria-label="Themen in diesem Kapitel"><a class="" href="#headings">Überschriftenebenen</a><a class="" href="#rgb">Mischen Sie drei Lichtkanäle</a><a class="" href="#hex">Hexadezimale Paare</a><a class="" href="#hsl">Drehen Sie den Farbtonregler</a><a class="" href="#text-elements">Abkürzungen und Textrichtung</a><a class="" href="#ordered">Starten und Verschachteln einer Liste</a></div><a class="lesson-link" href="/w3school/de/html/paint/"><span class="ordinal">16</span><span>Farbe und CSS</span></a><a class="lesson-link" href="/w3school/de/html/paths/"><span class="ordinal">17</span><span>Links, Pfade und eingebettete Seiten</span></a><a class="lesson-link" href="/w3school/de/html/image-tools/"><span class="ordinal">18</span><span>Bilder und responsive Quellen</span></a><a class="lesson-link" href="/w3school/de/html/table-lab/"><span class="ordinal">19</span><span>Anatomie eines Tisches</span></a><a class="lesson-link" href="/w3school/de/html/page-layout/"><span class="ordinal">20</span><span>Layout und responsives Design</span></a><a class="lesson-link" href="/w3school/de/html/form-controls/"><span class="ordinal">21</span><span>Auswählen eines Formularsteuerelements</span></a><a class="lesson-link" href="/w3school/de/html/input-reference/"><span class="ordinal">22</span><span>Eingabetypen und Übermittlungsdetails</span></a><a class="lesson-link" href="/w3school/de/html/dialogs/"><span class="ordinal">23</span><span>Schaltflächen, Dialoge und Fokus</span></a><a class="lesson-link" href="/w3school/de/html/vector-media/"><span class="ordinal">24</span><span>Grafik, Video und Ton</span></a><a class="lesson-link" href="/w3school/de/html/inclusive/"><span class="ordinal">25</span><span>Zugänglichkeit durch Interaktion</span></a><a class="lesson-link" href="/w3school/de/html/browser-apis/"><span class="ordinal">26</span><span>Browser-APIs in Bildern</span></a><a class="lesson-link" href="/w3school/de/html/publishing/"><span class="ordinal">27</span><span>Leistung und Entdeckung</span></a></section><section><h3>Projekte und Referenz</h3><a class="lesson-link" href="/w3school/de/html/mini-projects/"><span class="ordinal">28</span><span>Acht visuelle Projekte</span></a><a class="lesson-link" href="/w3school/de/html/field-reference/"><span class="ordinal">29</span><span>Visuelle HTML-Referenz</span></a><a class="lesson-link" href="/w3school/de/html/reference-map/"><span class="ordinal">30</span><span>Von der Frage zur Referenz</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>Lesetyp und Mischen von Farben</h1></header><section class="topic-card" id="headings">
+  <h2>Überschriftenebenen</h2>
+  <p>Verwenden Sie Ebenen, um die Verschachtelung auszudrücken. Ein Seitentitel kann Abschnitte enthalten und jeder Abschnitt kann Unterabschnitte haben.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML-Quelle</h3><pre dir="ltr"><code>&lt;h1&gt;Atlas&lt;/h1&gt;&lt;h2&gt;Moon&lt;/h2&gt;&lt;h3&gt;Orbit&lt;/h3&gt;</code></pre></div>
+    <div class="topic-result"><h3>Diagramm</h3><iframe title="Überschriftenebenen · Diagramm" src="/w3school/assets/demos/html/type-and-color/headings.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="rgb">
+  <h2>Mischen Sie drei Lichtkanäle</h2>
+  <p>Ändern Sie den roten Kanal, während Sie Grün und Blau konstant halten. Das Farbfeld und der RGB-Wert werden gemeinsam aktualisiert.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML-Quelle</h3><pre dir="ltr"><code>&lt;input id=&quot;red&quot; aria-label=&quot;Red&quot; type=&quot;range&quot; min=&quot;0&quot; max=&quot;255&quot; value=&quot;30&quot;&gt;
+&lt;output id=&quot;rgb&quot;&gt;&lt;/output&gt;
+&lt;script&gt;function paint(){const v=&quot;rgb(&quot;+red.value+&quot;, 128, 128)&quot;;rgb.style.borderBottom=&quot;16px solid &quot;+v;rgb.value=v} red.oninput=paint;paint()&lt;/script&gt;</code></pre><div class="topic-editor" hidden data-edit="Bearbeiten Sie HTML" data-run="Ergebnis anzeigen" data-retry="Versuchen Sie es erneut"><textarea aria-label="Bearbeiten Sie HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Bearbeiten Sie HTML</button><button type="button" data-reset-topic>Zurücksetzen</button></div></div>
+    <div class="topic-result"><h3>Browservorschau</h3><iframe title="Mischen Sie drei Lichtkanäle · Browservorschau" src="/w3school/assets/demos/html/type-and-color/rgb.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="hex">
+  <h2>Hexadezimale Paare</h2>
+  <p>Lesen Sie die sechs Ziffern paarweise. Das erste Paar steuert Rot, das zweite Grün und das dritte Blau.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML-Quelle</h3><pre dir="ltr"><code>&lt;b style=&quot;color:#ff0000&quot;&gt;FF&lt;/b&gt;
+&lt;b style=&quot;color:#008000&quot;&gt;80&lt;/b&gt;
+&lt;b style=&quot;color:#0000ff&quot;&gt;00&lt;/b&gt;</code></pre></div>
+    <div class="topic-result"><h3>Diagramm</h3><iframe title="Hexadezimale Paare · Diagramm" src="/w3school/assets/demos/html/type-and-color/hex.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="hsl">
+  <h2>Drehen Sie den Farbtonregler</h2>
+  <p>Hue bewegt sich im Kreis. Sättigung und Helligkeit bleiben unverändert, während dieser Regler den Farbton dreht.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML-Quelle</h3><pre dir="ltr"><code>&lt;input id=&quot;hue&quot; aria-label=&quot;Hue&quot; type=&quot;range&quot; min=&quot;0&quot; max=&quot;360&quot; value=&quot;165&quot;&gt;
+&lt;output id=&quot;sw&quot;&gt;&lt;/output&gt;&lt;script&gt;function paint(){sw.value=hue.value+&quot;°&quot;;sw.style.borderBottom=&quot;18px solid hsl(&quot;+hue.value+&quot; 70% 45%)&quot;}hue.oninput=paint;paint()&lt;/script&gt;</code></pre><div class="topic-editor" hidden data-edit="Bearbeiten Sie HTML" data-run="Ergebnis anzeigen" data-retry="Versuchen Sie es erneut"><textarea aria-label="Bearbeiten Sie HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Bearbeiten Sie HTML</button><button type="button" data-reset-topic>Zurücksetzen</button></div></div>
+    <div class="topic-result"><h3>Browservorschau</h3><iframe title="Drehen Sie den Farbtonregler · Browservorschau" src="/w3school/assets/demos/html/type-and-color/hsl.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="text-elements">
+  <h2>Abkürzungen und Textrichtung</h2>
+  <p>Bewegen Sie den Mauszeiger über die Abkürzung, um deren Erweiterung zu lesen. Vergleichen Sie die gleichen Buchstaben in entgegengesetzter Richtung darunter.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML-Quelle</h3><pre dir="ltr"><code>&lt;abbr title=&quot;Coordinated Universal Time&quot;&gt;UTC&lt;/abbr&gt;
+&lt;p&gt;ABC · &lt;bdo dir=&quot;rtl&quot;&gt;ABC&lt;/bdo&gt;&lt;/p&gt;</code></pre><div class="topic-editor" hidden data-edit="Bearbeiten Sie HTML" data-run="Ergebnis anzeigen" data-retry="Versuchen Sie es erneut"><textarea aria-label="Bearbeiten Sie HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Bearbeiten Sie HTML</button><button type="button" data-reset-topic>Zurücksetzen</button></div></div>
+    <div class="topic-result"><h3>Browservorschau</h3><iframe title="Abkürzungen und Textrichtung · Browservorschau" src="/w3school/assets/demos/html/type-and-color/text-elements.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="ordered">
+  <h2>Starten und Verschachteln einer Liste</h2>
+  <p>Stellen Sie den Nummerierungsanfang auf drei ein. Das verschachtelte Aufzählungszeichen gehört zum ersten nummerierten Element.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML-Quelle</h3><pre dir="ltr"><code>&lt;ol start=&quot;3&quot;&gt;&lt;li&gt;Moon&lt;ul&gt;&lt;li&gt;UTC&lt;/li&gt;&lt;/ul&gt;&lt;/li&gt;&lt;li&gt;Mars&lt;/li&gt;&lt;/ol&gt;</code></pre><div class="topic-editor" hidden data-edit="Bearbeiten Sie HTML" data-run="Ergebnis anzeigen" data-retry="Versuchen Sie es erneut"><textarea aria-label="Bearbeiten Sie HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Bearbeiten Sie HTML</button><button type="button" data-reset-topic>Zurücksetzen</button></div></div>
+    <div class="topic-result"><h3>Browservorschau</h3><iframe title="Starten und Verschachteln einer Liste · Browservorschau" src="/w3school/assets/demos/html/type-and-color/ordered.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<nav class="paging"><a href="/w3school/de/html/reading/"><small>Vorherige Lektion</small>Texte, Zitate und Charaktere</a><a href="/w3school/de/html/paint/"><small>Nächste Lektion</small>Farbe und CSS</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

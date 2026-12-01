@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="az" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>Şəkillərdəki brauzer API-ləri · Şəkillərdə HTML · WikiFig</title>
+<meta name="description" content="düyməni basın. İşləyici bir çıxış nodeunu dəyişir; səhifənin qalan hissəsi yerində qalır.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/az/html/browser-apis/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/atlas.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/az/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/az/html/">HTML</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/az/html/browser-apis/">Şəkillərdəki brauzer API-ləri</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="Kursun xülasəsi"><i class="sidebar-icon" aria-hidden="true"></i><span>Kursun xülasəsi</span></summary><nav aria-label="Kursun xülasəsi"><a class="lesson-link" href="/w3school/az/html/"><span>Kursun icmalı</span></a><section><h3>Struktur və mətn</h3><a class="lesson-link" href="/w3school/az/html/first-page/"><span class="ordinal">01</span><span>Səhifə haradan başlayır?</span></a><a class="lesson-link" href="/w3school/az/html/dom-tree/"><span class="ordinal">02</span><span>Etiketlər necə ağaca çevrilir?</span></a><a class="lesson-link" href="/w3school/az/html/text/"><span class="ordinal">03</span><span>Sözlərə bir iyerarxiya verin</span></a><a class="lesson-link" href="/w3school/az/html/lists/"><span class="ordinal">04</span><span>Sifariş nə vaxt vacibdir?</span></a></section><section><h3>Bağlantılar və məlumatlar</h3><a class="lesson-link" href="/w3school/az/html/links/"><span class="ordinal">05</span><span>Link öz hədəfini necə tapır?</span></a><a class="lesson-link" href="/w3school/az/html/images/"><span class="ordinal">06</span><span>Şəkil yoxdursa nə olar?</span></a><a class="lesson-link" href="/w3school/az/html/tables/"><span class="ordinal">07</span><span>Cədvəli satır və sütun oxuyun</span></a><a class="lesson-link" href="/w3school/az/html/styles/"><span class="ordinal">08</span><span>Hansı elementlər üslubu bölüşür?</span></a></section><section><h3>Layout və qarşılıqlı əlaqə</h3><a class="lesson-link" href="/w3school/az/html/landmarks/"><span class="ordinal">09</span><span>Səhifəyə xəritə verin</span></a><a class="lesson-link" href="/w3school/az/html/forms/"><span class="ordinal">10</span><span>Etiketi sahəyə qoşun</span></a><a class="lesson-link" href="/w3school/az/html/details/"><span class="ordinal">11</span><span>Gizli müşahidəni üzə çıxarın</span></a><a class="lesson-link" href="/w3school/az/html/field-guide/"><span class="ordinal">12</span><span>Öz sahə bələdçinizi yaradın</span></a></section><section><h3>Təsvirli fəsillər</h3><a class="lesson-link" href="/w3school/az/html/markup/"><span class="ordinal">13</span><span>Fayllar, elementlər və atributlar</span></a><a class="lesson-link" href="/w3school/az/html/reading/"><span class="ordinal">14</span><span>Mətn, sitatlar və simvollar</span></a><a class="lesson-link" href="/w3school/az/html/type-and-color/"><span class="ordinal">15</span><span>Oxuma növü və rənglərin qarışdırılması</span></a><a class="lesson-link" href="/w3school/az/html/paint/"><span class="ordinal">16</span><span>Rəng və CSS</span></a><a class="lesson-link" href="/w3school/az/html/paths/"><span class="ordinal">17</span><span>Linklər, yollar və daxil edilmiş səhifələr</span></a><a class="lesson-link" href="/w3school/az/html/image-tools/"><span class="ordinal">18</span><span>Şəkillər və cavab verən mənbələr</span></a><a class="lesson-link" href="/w3school/az/html/table-lab/"><span class="ordinal">19</span><span>Masanın anatomiyası</span></a><a class="lesson-link" href="/w3school/az/html/page-layout/"><span class="ordinal">20</span><span>Layout və cavab verən dizayn</span></a><a class="lesson-link" href="/w3school/az/html/form-controls/"><span class="ordinal">21</span><span>Forma nəzarətinin seçilməsi</span></a><a class="lesson-link" href="/w3school/az/html/input-reference/"><span class="ordinal">22</span><span>Daxiletmə növləri və təqdimetmə təfərrüatları</span></a><a class="lesson-link" href="/w3school/az/html/dialogs/"><span class="ordinal">23</span><span>Düymələr, dialoqlar və diqqət</span></a><a class="lesson-link" href="/w3school/az/html/vector-media/"><span class="ordinal">24</span><span>Qrafik, video və səs</span></a><a class="lesson-link" href="/w3school/az/html/inclusive/"><span class="ordinal">25</span><span>Qarşılıqlı əlaqə ilə əlçatanlıq</span></a><a class="lesson-link" href="/w3school/az/html/browser-apis/" aria-current="page"><span class="ordinal">26</span><span>Şəkillərdəki brauzer API-ləri</span></a><div class="topic-links" role="group" aria-label="Bu fəsildəki mövzular"><a class="" href="#javascript">İşarələmə, hadisə, yeniləmə</a><a class="" href="#geolocation">Coğrafi yerləşdirmə və icazə</a><a class="" href="#drag">Çək və burax</a><a class="" href="#popover">Popoverin açılması və buraxılması</a><a class="" href="#storage">Yerli və sessiya yaddaşı</a><a class="" href="#worker">İşin əsas ipdən kənara köçürülməsi</a><a class="" href="#events">Server tərəfindən göndərilən hadisələr</a></div><a class="lesson-link" href="/w3school/az/html/publishing/"><span class="ordinal">27</span><span>Performans və kəşf</span></a></section><section><h3>Layihələr və istinad</h3><a class="lesson-link" href="/w3school/az/html/mini-projects/"><span class="ordinal">28</span><span>Səkkiz vizual layihə</span></a><a class="lesson-link" href="/w3school/az/html/field-reference/"><span class="ordinal">29</span><span>Vizual HTML arayışı</span></a><a class="lesson-link" href="/w3school/az/html/reference-map/"><span class="ordinal">30</span><span>Sualdan istinada</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>Şəkillərdəki brauzer API-ləri</h1></header><section class="topic-card" id="javascript">
+  <h2>İşarələmə, hadisə, yeniləmə</h2>
+  <p>düyməni basın. İşləyici bir çıxış nodeunu dəyişir; səhifənin qalan hissəsi yerində qalır.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML mənbəyi</h3><pre dir="ltr"><code>&lt;button id=&quot;add&quot;&gt;+1&lt;/button&gt; &lt;output id=&quot;n&quot;&gt;0&lt;/output&gt;
+&lt;script&gt;add.onclick = () =&gt; { n.value = Number(n.value) + 1 };&lt;/script&gt;</code></pre><div class="topic-editor" hidden data-edit="HTML redaktə edin" data-run="Nəticəni göstər" data-retry="Yenidən cəhd edin"><textarea aria-label="HTML redaktə edin" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTML redaktə edin</button><button type="button" data-reset-topic>Sıfırlayın</button></div></div>
+    <div class="topic-result"><h3>Brauzerə baxış</h3><iframe title="İşarələmə, hadisə, yeniləmə · Brauzerə baxış" src="/w3school/assets/demos/html/browser-apis/javascript.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="geolocation">
+  <h2>Coğrafi yerləşdirmə və icazə</h2>
+  <p>Brauzer koordinatları qaytarmazdan əvvəl icazə istəyir. Bu nümunə koordinatları müvəffəqiyyətli cavabı göstərir.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>JavaScript</h3><pre dir="ltr"><code>navigator.geolocation.getCurrentPosition(
+  p =&gt; draw(p.coords.latitude, p.coords.longitude),
+  e =&gt; showError(e.code)
+);</code></pre></div>
+    <div class="topic-result"><h3>Diaqram</h3><iframe title="Coğrafi yerləşdirmə və icazə · Diaqram" src="/w3school/assets/demos/html/browser-apis/geolocation.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="drag">
+  <h2>Çək və burax</h2>
+  <p>Ulduzu hədəfə sürükləyin və ya klikləməklə seçin. Düşmə hədəfi dragover-i ləğv edir ki, o, düşməni qəbul edə bilsin.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML mənbəyi</h3><pre dir="ltr"><code>&lt;button draggable=&quot;true&quot; id=&quot;star&quot;&gt;★&lt;/button&gt;
+&lt;button id=&quot;zone&quot;&gt;▢&lt;/button&gt;
+&lt;script&gt;
+star.ondragstart = e =&gt; e.dataTransfer.setData(&quot;text/plain&quot;,&quot;★&quot;);
+zone.ondragover = e =&gt; e.preventDefault();
+zone.ondrop = e =&gt; { e.preventDefault(); zone.textContent=e.dataTransfer.getData(&quot;text/plain&quot;); };
+star.onclick = () =&gt; zone.focus(); zone.onclick = () =&gt; zone.textContent=&quot;★&quot;;
+&lt;/script&gt;</code></pre><div class="topic-editor" hidden data-edit="HTML redaktə edin" data-run="Nəticəni göstər" data-retry="Yenidən cəhd edin"><textarea aria-label="HTML redaktə edin" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTML redaktə edin</button><button type="button" data-reset-topic>Sıfırlayın</button></div></div>
+    <div class="topic-result"><h3>Brauzerə baxış</h3><iframe title="Çək və burax · Brauzerə baxış" src="/w3school/assets/demos/html/browser-apis/drag.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="popover">
+  <h2>Popoverin açılması və buraxılması</h2>
+  <p>Qeydi açın, sonra Escape düyməsini basın və ya kənara klikləyin. Popover xüsusi hadisə idarəedicisi olmadan ləğv edilə bilər.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML mənbəyi</h3><pre dir="ltr"><code>&lt;button popovertarget=&quot;note&quot;&gt;☾ ?&lt;/button&gt;
+&lt;div popover id=&quot;note&quot;&gt;☾　21:00 UTC&lt;/div&gt;</code></pre><div class="topic-editor" hidden data-edit="HTML redaktə edin" data-run="Nəticəni göstər" data-retry="Yenidən cəhd edin"><textarea aria-label="HTML redaktə edin" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTML redaktə edin</button><button type="button" data-reset-topic>Sıfırlayın</button></div></div>
+    <div class="topic-result"><h3>Brauzerə baxış</h3><iframe title="Popoverin açılması və buraxılması · Brauzerə baxış" src="/w3school/assets/demos/html/browser-apis/popover.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="storage">
+  <h2>Yerli və sessiya yaddaşı</h2>
+  <p>Hər iki sətirləri açarla saxlayır. Yerli yaddaş tabdan çox yaşaya bilər; sessiya yaddaşı həmin nişan seansına aiddir. Qutularda saxlanmış açar və onun qaytarılmış dəyəri göstərilir.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>JavaScript</h3><pre dir="ltr"><code>localStorage.setItem(&quot;sky&quot;,&quot;Moon&quot;);
+localStorage.getItem(&quot;sky&quot;); // &quot;Moon&quot;
+sessionStorage.setItem(&quot;step&quot;,&quot;2&quot;);</code></pre></div>
+    <div class="topic-result"><h3>Diaqram</h3><iframe title="Yerli və sessiya yaddaşı · Diaqram" src="/w3school/assets/demos/html/browser-apis/storage.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="worker">
+  <h2>İşin əsas ipdən kənara köçürülməsi</h2>
+  <p>Bir işçiyə nömrə göndərin və nəticəni mesaj olaraq alın. İşçi sənədi birbaşa yeniləyə bilməz.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>JavaScript</h3><pre dir="ltr"><code>// main.js
+const w = new Worker(&quot;double.js&quot;);
+w.onmessage = e =&gt; display(e.data);
+w.postMessage(21);
+// double.js
+onmessage = e =&gt; postMessage(e.data * 2);</code></pre></div>
+    <div class="topic-result"><h3>Diaqram</h3><iframe title="İşin əsas ipdən kənara köçürülməsi · Diaqram" src="/w3school/assets/demos/html/browser-apis/worker.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="events">
+  <h2>Server tərəfindən göndərilən hadisələr</h2>
+  <p>Bir davamlı əlaqə serverdən brauzerə çoxlu hadisələri daşıyır. Axının yerli illüstrasiyasını keçmək üçün oxu klikləyin.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>JavaScript</h3><pre dir="ltr"><code>const stream = new EventSource(&quot;/sky-stream&quot;);
+stream.onmessage = e =&gt; display(e.data);
+// server: text/event-stream
+// data: 21:01 followed by a blank line</code></pre></div>
+    <div class="topic-result"><h3>Diaqram</h3><iframe title="Server tərəfindən göndərilən hadisələr · Diaqram" src="/w3school/assets/demos/html/browser-apis/events.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<nav class="paging"><a href="/w3school/az/html/inclusive/"><small>Əvvəlki dərs</small>Qarşılıqlı əlaqə ilə əlçatanlıq</a><a href="/w3school/az/html/publishing/"><small>Növbəti dərs</small>Performans və kəşf</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

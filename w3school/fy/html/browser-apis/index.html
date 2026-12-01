@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="fy" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>Browser API&#x27;s yn ôfbyldings · HTML yn ôfbyldings · WikiFig</title>
+<meta name="description" content="Klikje op de knop. De handler feroaret ien útfier node; de rest fan de side bliuwt yn plak.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/fy/html/browser-apis/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/atlas.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/fy/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/fy/html/">HTML</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/fy/html/browser-apis/">Browser API&#x27;s yn ôfbyldings</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="Kursus oersjoch"><i class="sidebar-icon" aria-hidden="true"></i><span>Kursus oersjoch</span></summary><nav aria-label="Kursus oersjoch"><a class="lesson-link" href="/w3school/fy/html/"><span>Kursus oersjoch</span></a><section><h3>Struktuer en tekst</h3><a class="lesson-link" href="/w3school/fy/html/first-page/"><span class="ordinal">01</span><span>Wêr begjint in side?</span></a><a class="lesson-link" href="/w3school/fy/html/dom-tree/"><span class="ordinal">02</span><span>Hoe wurde tags in beam?</span></a><a class="lesson-link" href="/w3school/fy/html/text/"><span class="ordinal">03</span><span>Jou wurden in hiërargy</span></a><a class="lesson-link" href="/w3school/fy/html/lists/"><span class="ordinal">04</span><span>Wannear docht oarder?</span></a></section><section><h3>Links en gegevens</h3><a class="lesson-link" href="/w3school/fy/html/links/"><span class="ordinal">05</span><span>Hoe fynt in keppeling syn doel?</span></a><a class="lesson-link" href="/w3school/fy/html/images/"><span class="ordinal">06</span><span>Wat bart der as in ôfbylding ûntbrekt?</span></a><a class="lesson-link" href="/w3school/fy/html/tables/"><span class="ordinal">07</span><span>Lês in tabel foar rige en kolom</span></a><a class="lesson-link" href="/w3school/fy/html/styles/"><span class="ordinal">08</span><span>Hokker eleminten diele in styl?</span></a></section><section><h3>Yndieling en ynteraksje</h3><a class="lesson-link" href="/w3school/fy/html/landmarks/"><span class="ordinal">09</span><span>Jou de side in kaart</span></a><a class="lesson-link" href="/w3school/fy/html/forms/"><span class="ordinal">10</span><span>Ferbine in label oan in fjild</span></a><a class="lesson-link" href="/w3school/fy/html/details/"><span class="ordinal">11</span><span>Iepenje in ferburgen observaasje</span></a><a class="lesson-link" href="/w3school/fy/html/field-guide/"><span class="ordinal">12</span><span>Bou jo eigen fjildgids</span></a></section><section><h3>Yllustrearre haadstikken</h3><a class="lesson-link" href="/w3school/fy/html/markup/"><span class="ordinal">13</span><span>Triemmen, eleminten en attributen</span></a><a class="lesson-link" href="/w3school/fy/html/reading/"><span class="ordinal">14</span><span>Tekst, sitaten en karakters</span></a><a class="lesson-link" href="/w3school/fy/html/type-and-color/"><span class="ordinal">15</span><span>Lêzen type en mingde kleuren</span></a><a class="lesson-link" href="/w3school/fy/html/paint/"><span class="ordinal">16</span><span>Kleur en CSS</span></a><a class="lesson-link" href="/w3school/fy/html/paths/"><span class="ordinal">17</span><span>Keppelings, paden en ynbêde siden</span></a><a class="lesson-link" href="/w3school/fy/html/image-tools/"><span class="ordinal">18</span><span>Ofbyldings en responsive boarnen</span></a><a class="lesson-link" href="/w3school/fy/html/table-lab/"><span class="ordinal">19</span><span>Anatomy fan in tafel</span></a><a class="lesson-link" href="/w3school/fy/html/page-layout/"><span class="ordinal">20</span><span>Layout en responsyf ûntwerp</span></a><a class="lesson-link" href="/w3school/fy/html/form-controls/"><span class="ordinal">21</span><span>Kieze in formulier kontrôle</span></a><a class="lesson-link" href="/w3school/fy/html/input-reference/"><span class="ordinal">22</span><span>Ynput soarten en yntsjinjen details</span></a><a class="lesson-link" href="/w3school/fy/html/dialogs/"><span class="ordinal">23</span><span>Knoppen, dialogen en fokus</span></a><a class="lesson-link" href="/w3school/fy/html/vector-media/"><span class="ordinal">24</span><span>Grafiken, fideo en lûd</span></a><a class="lesson-link" href="/w3school/fy/html/inclusive/"><span class="ordinal">25</span><span>Tagonklikheid troch ynteraksje</span></a><a class="lesson-link" href="/w3school/fy/html/browser-apis/" aria-current="page"><span class="ordinal">26</span><span>Browser API&#x27;s yn ôfbyldings</span></a><div class="topic-links" role="group" aria-label="Underwerpen yn dit haadstik"><a class="" href="#javascript">Markup, evenemint, update</a><a class="" href="#geolocation">Geolokaasje en tastimming</a><a class="" href="#drag">Sleep en drop</a><a class="" href="#popover">In popover iepenje en ôfwize</a><a class="" href="#storage">Lokale en sesje opslach</a><a class="" href="#worker">Ferpleatse wurk fan &#x27;e haadtried</a><a class="" href="#events">Tsjinner-ferstjoerd eveneminten</a></div><a class="lesson-link" href="/w3school/fy/html/publishing/"><span class="ordinal">27</span><span>Prestaasje en ûntdekking</span></a></section><section><h3>Projekten en referinsje</h3><a class="lesson-link" href="/w3school/fy/html/mini-projects/"><span class="ordinal">28</span><span>Acht fisuele projekten</span></a><a class="lesson-link" href="/w3school/fy/html/field-reference/"><span class="ordinal">29</span><span>Visual HTML referinsje</span></a><a class="lesson-link" href="/w3school/fy/html/reference-map/"><span class="ordinal">30</span><span>Fan fraach nei referinsje</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>Browser API&#x27;s yn ôfbyldings</h1></header><section class="topic-card" id="javascript">
+  <h2>Markup, evenemint, update</h2>
+  <p>Klikje op de knop. De handler feroaret ien útfier node; de rest fan de side bliuwt yn plak.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML boarne</h3><pre dir="ltr"><code>&lt;button id=&quot;add&quot;&gt;+1&lt;/button&gt; &lt;output id=&quot;n&quot;&gt;0&lt;/output&gt;
+&lt;script&gt;add.onclick = () =&gt; { n.value = Number(n.value) + 1 };&lt;/script&gt;</code></pre><div class="topic-editor" hidden data-edit="HTML bewurkje" data-run="Resultaten sjen litte" data-retry="Besykje it nochris"><textarea aria-label="HTML bewurkje" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTML bewurkje</button><button type="button" data-reset-topic>Weromsette</button></div></div>
+    <div class="topic-result"><h3>Browserfoarbyld</h3><iframe title="Markup, evenemint, update · Browserfoarbyld" src="/w3school/assets/demos/html/browser-apis/javascript.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="geolocation">
+  <h2>Geolokaasje en tastimming</h2>
+  <p>De browser freget tastimming foar it werombringen fan koördinaten. Dizze sample koördinaten yllustrearje in súkses antwurd.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>JavaScript</h3><pre dir="ltr"><code>navigator.geolocation.getCurrentPosition(
+  p =&gt; draw(p.coords.latitude, p.coords.longitude),
+  e =&gt; showError(e.code)
+);</code></pre></div>
+    <div class="topic-result"><h3>Diagram</h3><iframe title="Geolokaasje en tastimming · Diagram" src="/w3school/assets/demos/html/browser-apis/geolocation.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="drag">
+  <h2>Sleep en drop</h2>
+  <p>Sleep de stjer nei it doel of selektearje it troch te klikken. It drop doel annuleart dragover sadat it de drop kin akseptearje.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML boarne</h3><pre dir="ltr"><code>&lt;button draggable=&quot;true&quot; id=&quot;star&quot;&gt;★&lt;/button&gt;
+&lt;button id=&quot;zone&quot;&gt;▢&lt;/button&gt;
+&lt;script&gt;
+star.ondragstart = e =&gt; e.dataTransfer.setData(&quot;text/plain&quot;,&quot;★&quot;);
+zone.ondragover = e =&gt; e.preventDefault();
+zone.ondrop = e =&gt; { e.preventDefault(); zone.textContent=e.dataTransfer.getData(&quot;text/plain&quot;); };
+star.onclick = () =&gt; zone.focus(); zone.onclick = () =&gt; zone.textContent=&quot;★&quot;;
+&lt;/script&gt;</code></pre><div class="topic-editor" hidden data-edit="HTML bewurkje" data-run="Resultaten sjen litte" data-retry="Besykje it nochris"><textarea aria-label="HTML bewurkje" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTML bewurkje</button><button type="button" data-reset-topic>Weromsette</button></div></div>
+    <div class="topic-result"><h3>Browserfoarbyld</h3><iframe title="Sleep en drop · Browserfoarbyld" src="/w3school/assets/demos/html/browser-apis/drag.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="popover">
+  <h2>In popover iepenje en ôfwize</h2>
+  <p>Iepenje de notysje, druk dan op Escape of klik bûten. In popover kin ôfwiisd wurde sûnder in oanpaste evenemint handler.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML boarne</h3><pre dir="ltr"><code>&lt;button popovertarget=&quot;note&quot;&gt;☾ ?&lt;/button&gt;
+&lt;div popover id=&quot;note&quot;&gt;☾　21:00 UTC&lt;/div&gt;</code></pre><div class="topic-editor" hidden data-edit="HTML bewurkje" data-run="Resultaten sjen litte" data-retry="Besykje it nochris"><textarea aria-label="HTML bewurkje" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTML bewurkje</button><button type="button" data-reset-topic>Weromsette</button></div></div>
+    <div class="topic-result"><h3>Browserfoarbyld</h3><iframe title="In popover iepenje en ôfwize · Browserfoarbyld" src="/w3school/assets/demos/html/browser-apis/popover.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="storage">
+  <h2>Lokale en sesje opslach</h2>
+  <p>Beide winkel snaren troch kaai. Lokale opslach kin de ljepper oerlibje; sesje opslach heart by dy ljepper sesje. De fakjes litte in bewarre kaai en de weromjûne wearde sjen.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>JavaScript</h3><pre dir="ltr"><code>localStorage.setItem(&quot;sky&quot;,&quot;Moon&quot;);
+localStorage.getItem(&quot;sky&quot;); // &quot;Moon&quot;
+sessionStorage.setItem(&quot;step&quot;,&quot;2&quot;);</code></pre></div>
+    <div class="topic-result"><h3>Diagram</h3><iframe title="Lokale en sesje opslach · Diagram" src="/w3school/assets/demos/html/browser-apis/storage.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="worker">
+  <h2>Ferpleatse wurk fan &#x27;e haadtried</h2>
+  <p>Stjoer in nûmer nei in arbeider en ûntfange it resultaat as berjocht. De arbeider kin it dokumint net direkt bywurkje.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>JavaScript</h3><pre dir="ltr"><code>// main.js
+const w = new Worker(&quot;double.js&quot;);
+w.onmessage = e =&gt; display(e.data);
+w.postMessage(21);
+// double.js
+onmessage = e =&gt; postMessage(e.data * 2);</code></pre></div>
+    <div class="topic-result"><h3>Diagram</h3><iframe title="Ferpleatse wurk fan &#x27;e haadtried · Diagram" src="/w3school/assets/demos/html/browser-apis/worker.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="events">
+  <h2>Tsjinner-ferstjoerd eveneminten</h2>
+  <p>Ien oanhâldende ferbining draacht meardere eveneminten fan server nei browser. Klikje op de pylk om troch in lokale yllustraasje fan de stream te stappen.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>JavaScript</h3><pre dir="ltr"><code>const stream = new EventSource(&quot;/sky-stream&quot;);
+stream.onmessage = e =&gt; display(e.data);
+// server: text/event-stream
+// data: 21:01 followed by a blank line</code></pre></div>
+    <div class="topic-result"><h3>Diagram</h3><iframe title="Tsjinner-ferstjoerd eveneminten · Diagram" src="/w3school/assets/demos/html/browser-apis/events.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<nav class="paging"><a href="/w3school/fy/html/inclusive/"><small>Foarige les</small>Tagonklikheid troch ynteraksje</a><a href="/w3school/fy/html/publishing/"><small>Folgjende les</small>Prestaasje en ûntdekking</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

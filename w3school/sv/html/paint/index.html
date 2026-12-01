@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="sv" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>Färg och CSS · HTML i bilder · WikiFig</title>
+<meta name="description" content="Endast det element som bär stilattributet ändrar färg.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/sv/html/paint/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/atlas.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/sv/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/sv/html/">HTML</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/sv/html/paint/">Färg och CSS</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="Kursöversikt"><i class="sidebar-icon" aria-hidden="true"></i><span>Kursöversikt</span></summary><nav aria-label="Kursöversikt"><a class="lesson-link" href="/w3school/sv/html/"><span>Kursöversikt</span></a><section><h3>Struktur och text</h3><a class="lesson-link" href="/w3school/sv/html/first-page/"><span class="ordinal">01</span><span>Var börjar en sida?</span></a><a class="lesson-link" href="/w3school/sv/html/dom-tree/"><span class="ordinal">02</span><span>Hur blir taggar ett träd?</span></a><a class="lesson-link" href="/w3school/sv/html/text/"><span class="ordinal">03</span><span>Ge orden en hierarki</span></a><a class="lesson-link" href="/w3school/sv/html/lists/"><span class="ordinal">04</span><span>När spelar ordning roll?</span></a></section><section><h3>Länkar och data</h3><a class="lesson-link" href="/w3school/sv/html/links/"><span class="ordinal">05</span><span>Hur hittar en länk sitt mål?</span></a><a class="lesson-link" href="/w3school/sv/html/images/"><span class="ordinal">06</span><span>Vad händer om en bild saknas?</span></a><a class="lesson-link" href="/w3school/sv/html/tables/"><span class="ordinal">07</span><span>Läs en tabell efter rad och kolumn</span></a><a class="lesson-link" href="/w3school/sv/html/styles/"><span class="ordinal">08</span><span>Vilka element delar en stil?</span></a></section><section><h3>Layout och interaktion</h3><a class="lesson-link" href="/w3school/sv/html/landmarks/"><span class="ordinal">09</span><span>Ge sidan en karta</span></a><a class="lesson-link" href="/w3school/sv/html/forms/"><span class="ordinal">10</span><span>Anslut en etikett till ett fält</span></a><a class="lesson-link" href="/w3school/sv/html/details/"><span class="ordinal">11</span><span>Avslöja en dold observation</span></a><a class="lesson-link" href="/w3school/sv/html/field-guide/"><span class="ordinal">12</span><span>Bygg din egen fältguide</span></a></section><section><h3>Illustrerade kapitel</h3><a class="lesson-link" href="/w3school/sv/html/markup/"><span class="ordinal">13</span><span>Filer, element och attribut</span></a><a class="lesson-link" href="/w3school/sv/html/reading/"><span class="ordinal">14</span><span>Text, citat och karaktärer</span></a><a class="lesson-link" href="/w3school/sv/html/type-and-color/"><span class="ordinal">15</span><span>Lästyp och blandning av färger</span></a><a class="lesson-link" href="/w3school/sv/html/paint/" aria-current="page"><span class="ordinal">16</span><span>Färg och CSS</span></a><div class="topic-links" role="group" aria-label="Ämnen i detta kapitel"><a class="" href="#inline">Inline stilar</a><a class="" href="#color">RGB, HEX och HSL</a><a class="" href="#alpha">Opacitet och färgkanaler</a><a class="" href="#sheets">Intern och extern CSS</a><a class="" href="#classes">Klasser och ID</a><a class="" href="#link-state">Länka färger och tillstånd</a></div><a class="lesson-link" href="/w3school/sv/html/paths/"><span class="ordinal">17</span><span>Länkar, sökvägar och inbäddade sidor</span></a><a class="lesson-link" href="/w3school/sv/html/image-tools/"><span class="ordinal">18</span><span>Bilder och responsiva källor</span></a><a class="lesson-link" href="/w3school/sv/html/table-lab/"><span class="ordinal">19</span><span>Anatomi av ett bord</span></a><a class="lesson-link" href="/w3school/sv/html/page-layout/"><span class="ordinal">20</span><span>Layout och responsiv design</span></a><a class="lesson-link" href="/w3school/sv/html/form-controls/"><span class="ordinal">21</span><span>Att välja en formulärkontroll</span></a><a class="lesson-link" href="/w3school/sv/html/input-reference/"><span class="ordinal">22</span><span>Inmatningstyper och inlämningsdetaljer</span></a><a class="lesson-link" href="/w3school/sv/html/dialogs/"><span class="ordinal">23</span><span>Knappar, dialoger och fokus</span></a><a class="lesson-link" href="/w3school/sv/html/vector-media/"><span class="ordinal">24</span><span>Grafik, video och ljud</span></a><a class="lesson-link" href="/w3school/sv/html/inclusive/"><span class="ordinal">25</span><span>Tillgänglighet genom interaktion</span></a><a class="lesson-link" href="/w3school/sv/html/browser-apis/"><span class="ordinal">26</span><span>Webbläsares API:er i bilder</span></a><a class="lesson-link" href="/w3school/sv/html/publishing/"><span class="ordinal">27</span><span>Prestanda och upptäckt</span></a></section><section><h3>Projekt och referens</h3><a class="lesson-link" href="/w3school/sv/html/mini-projects/"><span class="ordinal">28</span><span>Åtta visuella projekt</span></a><a class="lesson-link" href="/w3school/sv/html/field-reference/"><span class="ordinal">29</span><span>Visuell HTML-referens</span></a><a class="lesson-link" href="/w3school/sv/html/reference-map/"><span class="ordinal">30</span><span>Från fråga till referens</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>Färg och CSS</h1></header><section class="topic-card" id="inline">
+  <h2>Inline stilar</h2>
+  <p>Endast det element som bär stilattributet ändrar färg.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML-källa</h3><pre dir="ltr"><code>&lt;b&gt;Moon&lt;/b&gt; · &lt;b style=&quot;color:teal&quot;&gt;Moon&lt;/b&gt;</code></pre><div class="topic-editor" hidden data-edit="Redigera HTML" data-run="Visa resultat" data-retry="Försök igen"><textarea aria-label="Redigera HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Redigera HTML</button><button type="button" data-reset-topic>Återställ</button></div></div>
+    <div class="topic-result"><h3>Förhandsvisning av webbläsare</h3><iframe title="Inline stilar · Förhandsvisning av webbläsare" src="/w3school/assets/demos/html/paint/inline.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="color">
+  <h2>RGB, HEX och HSL</h2>
+  <p>Tre notationer beskriver exakt samma kricka. I RGB bidrar de två sista kanalerna lika mycket.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML-källa</h3><pre dir="ltr"><code>&lt;b style=&quot;background:rgb(0,128,128)&quot;&gt;RGB&lt;/b&gt;
+&lt;b style=&quot;background:#008080&quot;&gt;HEX&lt;/b&gt;
+&lt;b style=&quot;background:hsl(180 100% 25%)&quot;&gt;HSL&lt;/b&gt;</code></pre></div>
+    <div class="topic-result"><h3>Diagram</h3><iframe title="RGB, HEX och HSL · Diagram" src="/w3school/assets/demos/html/paint/color.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="alpha">
+  <h2>Opacitet och färgkanaler</h2>
+  <p>Håll färgen konstant. Genom att öka alfa kan mindre av bakgrunden synas igenom.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML-källa</h3><pre dir="ltr"><code>&lt;div style=&quot;background:rgb(0 128 128 / .2)&quot;&gt;20%&lt;/div&gt;
+&lt;div style=&quot;background:rgb(0 128 128 / .5)&quot;&gt;50%&lt;/div&gt;
+&lt;div style=&quot;background:rgb(0 128 128 / 1)&quot;&gt;100%&lt;/div&gt;</code></pre><div class="topic-editor" hidden data-edit="Redigera HTML" data-run="Visa resultat" data-retry="Försök igen"><textarea aria-label="Redigera HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Redigera HTML</button><button type="button" data-reset-topic>Återställ</button></div></div>
+    <div class="topic-result"><h3>Förhandsvisning av webbläsare</h3><iframe title="Opacitet och färgkanaler · Förhandsvisning av webbläsare" src="/w3school/assets/demos/html/paint/alpha.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="sheets">
+  <h2>Intern och extern CSS</h2>
+  <p>Ett stilelement finns i ett dokument. En länkad stilmall kan ge många sidor samma utseende.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML-källa</h3><pre dir="ltr"><code>&lt;link rel=&quot;stylesheet&quot; href=&quot;atlas.css&quot;&gt;
+&lt;style&gt;p { color: teal }&lt;/style&gt;</code></pre></div>
+    <div class="topic-result"><h3>Diagram</h3><iframe title="Intern och extern CSS · Diagram" src="/w3school/assets/demos/html/paint/sheets.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="classes">
+  <h2>Klasser och ID</h2>
+  <p>En klass kan gruppera flera element. Ett ID identifierar ett element på sidan.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML-källa</h3><pre dir="ltr"><code>&lt;style&gt;.star{color:teal} #pole{border:2px solid}&lt;/style&gt;
+&lt;b class=&quot;star&quot;&gt;A&lt;/b&gt; &lt;b class=&quot;star&quot; id=&quot;pole&quot;&gt;B&lt;/b&gt;</code></pre><div class="topic-editor" hidden data-edit="Redigera HTML" data-run="Visa resultat" data-retry="Försök igen"><textarea aria-label="Redigera HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Redigera HTML</button><button type="button" data-reset-topic>Återställ</button></div></div>
+    <div class="topic-result"><h3>Förhandsvisning av webbläsare</h3><iframe title="Klasser och ID · Förhandsvisning av webbläsare" src="/w3school/assets/demos/html/paint/classes.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="link-state">
+  <h2>Länka färger och tillstånd</h2>
+  <p>Håll muspekaren över länken eller fokusera den med Tabb för att se tillståndsändringen.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML-källa</h3><pre dir="ltr"><code>&lt;style&gt;a{color:teal} a:hover,a:focus{color:tomato}&lt;/style&gt;
+&lt;a href=&quot;#moon&quot;&gt;Moon ↓&lt;/a&gt;&lt;p id=&quot;moon&quot;&gt;☾&lt;/p&gt;</code></pre><div class="topic-editor" hidden data-edit="Redigera HTML" data-run="Visa resultat" data-retry="Försök igen"><textarea aria-label="Redigera HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Redigera HTML</button><button type="button" data-reset-topic>Återställ</button></div></div>
+    <div class="topic-result"><h3>Förhandsvisning av webbläsare</h3><iframe title="Länka färger och tillstånd · Förhandsvisning av webbläsare" src="/w3school/assets/demos/html/paint/link-state.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<nav class="paging"><a href="/w3school/sv/html/type-and-color/"><small>Föregående lektion</small>Lästyp och blandning av färger</a><a href="/w3school/sv/html/paths/"><small>Nästa lektion</small>Länkar, sökvägar och inbäddade sidor</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

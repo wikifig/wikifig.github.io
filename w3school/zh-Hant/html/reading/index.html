@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="zh-Hant" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>文字、引用與字符 · HTML 圖解教程 · WikiFig</title>
+<meta name="description" content="比較相同的空格和換行。普通段落會合併空白，pre 保留原樣。">
+<link rel="canonical" href="https://wikifig.github.io/w3school/zh-Hant/html/reading/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/atlas.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/zh-Hant/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/zh-Hant/html/">HTML</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/zh-Hant/html/reading/">文字、引用與字符</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="課程目錄"><i class="sidebar-icon" aria-hidden="true"></i><span>課程目錄</span></summary><nav aria-label="課程目錄"><a class="lesson-link" href="/w3school/zh-Hant/html/"><span>課程概覽</span></a><section><h3>結構與文字</h3><a class="lesson-link" href="/w3school/zh-Hant/html/first-page/"><span class="ordinal">01</span><span>第一個 HTML 頁面怎麼寫？</span></a><a class="lesson-link" href="/w3school/zh-Hant/html/dom-tree/"><span class="ordinal">02</span><span>什麼是 DOM 樹？看懂標籤巢狀結構</span></a><a class="lesson-link" href="/w3school/zh-Hant/html/text/"><span class="ordinal">03</span><span>標題和段落怎樣區分？</span></a><a class="lesson-link" href="/w3school/zh-Hant/html/lists/"><span class="ordinal">04</span><span>有序清單和無序清單怎麼選？</span></a></section><section><h3>鏈接與數據</h3><a class="lesson-link" href="/w3school/zh-Hant/html/links/"><span class="ordinal">05</span><span>連結怎樣跳到指定位置？</span></a><a class="lesson-link" href="/w3school/zh-Hant/html/images/"><span class="ordinal">06</span><span>圖片載入失敗時，alt 有什麼用？</span></a><a class="lesson-link" href="/w3school/zh-Hant/html/tables/"><span class="ordinal">07</span><span>怎樣用列與欄呈現表格資料？</span></a><a class="lesson-link" href="/w3school/zh-Hant/html/styles/"><span class="ordinal">08</span><span>CSS 怎樣選取一組元素？</span></a></section><section><h3>佈局與交互</h3><a class="lesson-link" href="/w3school/zh-Hant/html/landmarks/"><span class="ordinal">09</span><span>怎樣用語意標籤劃分頁面？</span></a><a class="lesson-link" href="/w3school/zh-Hant/html/forms/"><span class="ordinal">10</span><span>怎樣把 label 和輸入欄位關聯起來？</span></a><a class="lesson-link" href="/w3school/zh-Hant/html/details/"><span class="ordinal">11</span><span>怎樣用 details 展開和收合內容？</span></a><a class="lesson-link" href="/w3school/zh-Hant/html/field-guide/"><span class="ordinal">12</span><span>用 HTML 做一本星空觀測手冊</span></a></section><section><h3>知識點圖解</h3><a class="lesson-link" href="/w3school/zh-Hant/html/markup/"><span class="ordinal">13</span><span>文件、元素與屬性</span></a><a class="lesson-link" href="/w3school/zh-Hant/html/reading/" aria-current="page"><span class="ordinal">14</span><span>文字、引用與字符</span></a><div class="topic-links" role="group" aria-label="本章知識點"><a class="" href="#paragraphs">段落、換行與保留空格</a><a class="" href="#format">強調、標記與上下標</a><a class="" href="#quotes">行內引用與獨立引文</a><a class="" href="#computer-code">鍵盤輸入、代碼和輸出</a><a class="" href="#entities">實體與符號</a><a class="" href="#utf8">UTF-8 編碼與表情字符</a></div><a class="lesson-link" href="/w3school/zh-Hant/html/type-and-color/"><span class="ordinal">15</span><span>文字層級與顏色調配</span></a><a class="lesson-link" href="/w3school/zh-Hant/html/paint/"><span class="ordinal">16</span><span>顏色與樣式</span></a><a class="lesson-link" href="/w3school/zh-Hant/html/paths/"><span class="ordinal">17</span><span>鏈接、路徑與嵌入頁面</span></a><a class="lesson-link" href="/w3school/zh-Hant/html/image-tools/"><span class="ordinal">18</span><span>圖片選取與熱點</span></a><a class="lesson-link" href="/w3school/zh-Hant/html/table-lab/"><span class="ordinal">19</span><span>表格的結構與外觀</span></a><a class="lesson-link" href="/w3school/zh-Hant/html/page-layout/"><span class="ordinal">20</span><span>佈局與響應式設計</span></a><a class="lesson-link" href="/w3school/zh-Hant/html/form-controls/"><span class="ordinal">21</span><span>選擇表單控件</span></a><a class="lesson-link" href="/w3school/zh-Hant/html/input-reference/"><span class="ordinal">22</span><span>輸入類型與提交細節</span></a><a class="lesson-link" href="/w3school/zh-Hant/html/dialogs/"><span class="ordinal">23</span><span>按鈕、對話框與焦點</span></a><a class="lesson-link" href="/w3school/zh-Hant/html/vector-media/"><span class="ordinal">24</span><span>圖形、視頻與音頻</span></a><a class="lesson-link" href="/w3school/zh-Hant/html/inclusive/"><span class="ordinal">25</span><span>無障礙交互</span></a><a class="lesson-link" href="/w3school/zh-Hant/html/browser-apis/"><span class="ordinal">26</span><span>瀏覽器 API 圖解</span></a><a class="lesson-link" href="/w3school/zh-Hant/html/publishing/"><span class="ordinal">27</span><span>加載速度與搜索發現</span></a></section><section><h3>實作與速查</h3><a class="lesson-link" href="/w3school/zh-Hant/html/mini-projects/"><span class="ordinal">28</span><span>八個圖解小項目</span></a><a class="lesson-link" href="/w3school/zh-Hant/html/field-reference/"><span class="ordinal">29</span><span>HTML 圖解速查</span></a><a class="lesson-link" href="/w3school/zh-Hant/html/reference-map/"><span class="ordinal">30</span><span>從問題找到參考資料</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>文字、引用與字符</h1></header><section class="topic-card" id="paragraphs">
+  <h2>段落、換行與保留空格</h2>
+  <p>比較相同的空格和換行。普通段落會合併空白，pre 保留原樣。</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML 源碼</h3><pre dir="ltr"><code>&lt;p&gt;A    B
+C    D&lt;/p&gt;
+&lt;pre&gt;A    B
+C    D&lt;/pre&gt;</code></pre><div class="topic-editor" hidden data-edit="編輯 HTML" data-run="查看效果" data-retry="再試一次"><textarea aria-label="編輯 HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>編輯 HTML</button><button type="button" data-reset-topic>重置</button></div></div>
+    <div class="topic-result"><h3>瀏覽器預覽</h3><iframe title="段落、換行與保留空格 · 瀏覽器預覽" src="/w3school/assets/demos/html/reading/paragraphs.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="format">
+  <h2>強調、標記與上下標</h2>
+  <p>下標落在基線下方，上標抬高。strong 表示重要，em 表示重讀，mark 標出相關片段。</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML 源碼</h3><pre dir="ltr"><code>&lt;p&gt;H&lt;sub&gt;2&lt;/sub&gt;O · 2&lt;sup&gt;3&lt;/sup&gt;&lt;/p&gt;
+&lt;strong&gt;Alert&lt;/strong&gt; &lt;em&gt;now&lt;/em&gt; &lt;mark&gt;12:30&lt;/mark&gt;
+&lt;del&gt;3&lt;/del&gt; &lt;ins&gt;4&lt;/ins&gt; &lt;small&gt;km&lt;/small&gt;</code></pre><div class="topic-editor" hidden data-edit="編輯 HTML" data-run="查看效果" data-retry="再試一次"><textarea aria-label="編輯 HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>編輯 HTML</button><button type="button" data-reset-topic>重置</button></div></div>
+    <div class="topic-result"><h3>瀏覽器預覽</h3><iframe title="強調、標記與上下標 · 瀏覽器預覽" src="/w3school/assets/demos/html/reading/format.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="quotes">
+  <h2>行內引用與獨立引文</h2>
+  <p>q 在行內引用，blockquote 單獨成塊。cite 用來標出作品名稱。</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML 源碼</h3><pre dir="ltr"><code>&lt;p&gt;&lt;q&gt;Look up.&lt;/q&gt; — &lt;cite&gt;Night Atlas&lt;/cite&gt;&lt;/p&gt;
+&lt;blockquote&gt;One lamp, two shadows.&lt;/blockquote&gt;</code></pre><div class="topic-editor" hidden data-edit="編輯 HTML" data-run="查看效果" data-retry="再試一次"><textarea aria-label="編輯 HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>編輯 HTML</button><button type="button" data-reset-topic>重置</button></div></div>
+    <div class="topic-result"><h3>瀏覽器預覽</h3><iframe title="行內引用與獨立引文 · 瀏覽器預覽" src="/w3school/assets/demos/html/reading/quotes.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="computer-code">
+  <h2>鍵盤輸入、代碼和輸出</h2>
+  <p>kbd 表示按鍵，code 表示代碼，samp 表示程序輸出。字體相似，角色不同。</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML 源碼</h3><pre dir="ltr"><code>&lt;kbd&gt;Enter&lt;/kbd&gt; → &lt;code&gt;2 + 3&lt;/code&gt; → &lt;samp&gt;5&lt;/samp&gt;</code></pre><div class="topic-editor" hidden data-edit="編輯 HTML" data-run="查看效果" data-retry="再試一次"><textarea aria-label="編輯 HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>編輯 HTML</button><button type="button" data-reset-topic>重置</button></div></div>
+    <div class="topic-result"><h3>瀏覽器預覽</h3><iframe title="鍵盤輸入、代碼和輸出 · 瀏覽器預覽" src="/w3school/assets/demos/html/reading/computer-code.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="entities">
+  <h2>實體與符號</h2>
+  <p>轉義後的小於號顯示為文字。數字字符引用和直接輸入的星號會顯示成同一字符。</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML 源碼</h3><pre dir="ltr"><code>&lt;p&gt;&amp;lt;h1&amp;gt; · &amp;amp; · &amp;copy;&lt;/p&gt;
+&lt;p&gt;&amp;#9733; = ★&lt;/p&gt;</code></pre><div class="topic-editor" hidden data-edit="編輯 HTML" data-run="查看效果" data-retry="再試一次"><textarea aria-label="編輯 HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>編輯 HTML</button><button type="button" data-reset-topic>重置</button></div></div>
+    <div class="topic-result"><h3>瀏覽器預覽</h3><iframe title="實體與符號 · 瀏覽器預覽" src="/w3school/assets/demos/html/reading/entities.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="utf8">
+  <h2>UTF-8 編碼與表情字符</h2>
+  <p>UTF-8 用一個或多個字節表示字符。這個月亮表情佔四個字節。</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML 源碼</h3><pre dir="ltr"><code>&lt;meta charset=&quot;utf-8&quot;&gt;
+&lt;p&gt;🌙&lt;/p&gt;</code></pre></div>
+    <div class="topic-result"><h3>原理示意</h3><iframe title="UTF-8 編碼與表情字符 · 原理示意" src="/w3school/assets/demos/html/reading/utf8.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+<a class="topic-reference" href="https://www.w3schools.com/tags/ref_charactersets.asp">W3Schools · UTF-8 編碼與表情字符</a></section>
+<nav class="paging"><a href="/w3school/zh-Hant/html/markup/"><small>上一課</small>文件、元素與屬性</a><a href="/w3school/zh-Hant/html/type-and-color/"><small>下一課</small>文字層級與顏色調配</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

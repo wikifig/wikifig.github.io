@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="ky" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>Столдун анатомиясы · Сүрөттөрдөгү HTML · WikiFig</title>
+<meta name="description" content="Саптын башын туурасынан жана мамычанын башынан ылдый окуңуз. Алардын кесилиши бир байкоо болуп саналат.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/ky/html/table-lab/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/atlas.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/ky/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/ky/html/">HTML</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/ky/html/table-lab/">Столдун анатомиясы</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="Курстун схемасы"><i class="sidebar-icon" aria-hidden="true"></i><span>Курстун схемасы</span></summary><nav aria-label="Курстун схемасы"><a class="lesson-link" href="/w3school/ky/html/"><span>Курска сереп салуу</span></a><section><h3>Структура жана текст</h3><a class="lesson-link" href="/w3school/ky/html/first-page/"><span class="ordinal">01</span><span>Барак кайдан башталат?</span></a><a class="lesson-link" href="/w3school/ky/html/dom-tree/"><span class="ordinal">02</span><span>Тегдер кантип даракка айланат?</span></a><a class="lesson-link" href="/w3school/ky/html/text/"><span class="ordinal">03</span><span>Сөздөрдүн иерархиясын бериңиз</span></a><a class="lesson-link" href="/w3school/ky/html/lists/"><span class="ordinal">04</span><span>Тартип качан маанилүү?</span></a></section><section><h3>Шилтемелер жана маалыматтар</h3><a class="lesson-link" href="/w3school/ky/html/links/"><span class="ordinal">05</span><span>Шилтеме өз максатын кантип табат?</span></a><a class="lesson-link" href="/w3school/ky/html/images/"><span class="ordinal">06</span><span>Сүрөт жок болсо эмне болот?</span></a><a class="lesson-link" href="/w3school/ky/html/tables/"><span class="ordinal">07</span><span>Таблицаны сап жана тилке боюнча окуу</span></a><a class="lesson-link" href="/w3school/ky/html/styles/"><span class="ordinal">08</span><span>Кайсы элементтер стилди бөлүшөт?</span></a></section><section><h3>Макет жана өз ара аракеттенүү</h3><a class="lesson-link" href="/w3school/ky/html/landmarks/"><span class="ordinal">09</span><span>Баракка карта бериңиз</span></a><a class="lesson-link" href="/w3school/ky/html/forms/"><span class="ordinal">10</span><span>Энбелги талаага туташтырыңыз</span></a><a class="lesson-link" href="/w3school/ky/html/details/"><span class="ordinal">11</span><span>Жашыруун байкоону ачыкка чыгаруу</span></a><a class="lesson-link" href="/w3school/ky/html/field-guide/"><span class="ordinal">12</span><span>Өзүңүздүн талаа колдонмоңузду түзүңүз</span></a></section><section><h3>Иллюстрацияланган бөлүмдөр</h3><a class="lesson-link" href="/w3school/ky/html/markup/"><span class="ordinal">13</span><span>Файлдар, элементтер жана атрибуттар</span></a><a class="lesson-link" href="/w3school/ky/html/reading/"><span class="ordinal">14</span><span>Текст, цитаталар жана каармандар</span></a><a class="lesson-link" href="/w3school/ky/html/type-and-color/"><span class="ordinal">15</span><span>Окуу түрү жана түстөрдү аралаштыруу</span></a><a class="lesson-link" href="/w3school/ky/html/paint/"><span class="ordinal">16</span><span>Түс жана CSS</span></a><a class="lesson-link" href="/w3school/ky/html/paths/"><span class="ordinal">17</span><span>Шилтемелер, жолдор жана кыналган барактар</span></a><a class="lesson-link" href="/w3school/ky/html/image-tools/"><span class="ordinal">18</span><span>Сүрөттөр жана жооп булактары</span></a><a class="lesson-link" href="/w3school/ky/html/table-lab/" aria-current="page"><span class="ordinal">19</span><span>Столдун анатомиясы</span></a><div class="topic-links" role="group" aria-label="Бул бөлүмдөгү темалар"><a class="" href="#headers">Коштомо жазуу жана баш тамгалар</a><a class="" href="#span">Клеткаларды бириктирүү</a><a class="" href="#space">Чек аралар, толтуруу жана аралыктар</a><a class="" href="#columns">Мамычалардын топтору жана өлчөмдөрү</a><a class="" href="#stripes">Чаардуу катарлар</a><a class="" href="#glossary">Сүрөттөмө тизмелери</a></div><a class="lesson-link" href="/w3school/ky/html/page-layout/"><span class="ordinal">20</span><span>Макет жана жооп берүүчү дизайн</span></a><a class="lesson-link" href="/w3school/ky/html/form-controls/"><span class="ordinal">21</span><span>Форма башкаруусун тандоо</span></a><a class="lesson-link" href="/w3school/ky/html/input-reference/"><span class="ordinal">22</span><span>Киргизүү түрлөрү жана тапшыруу чоо-жайы</span></a><a class="lesson-link" href="/w3school/ky/html/dialogs/"><span class="ordinal">23</span><span>Баскычтар, диалогдор жана фокустар</span></a><a class="lesson-link" href="/w3school/ky/html/vector-media/"><span class="ordinal">24</span><span>Графика, видео жана үн</span></a><a class="lesson-link" href="/w3school/ky/html/inclusive/"><span class="ordinal">25</span><span>Өз ара аракеттенүү аркылуу жеткиликтүүлүк</span></a><a class="lesson-link" href="/w3school/ky/html/browser-apis/"><span class="ordinal">26</span><span>Сүрөттөрдөгү браузердин API&#x27;лери</span></a><a class="lesson-link" href="/w3school/ky/html/publishing/"><span class="ordinal">27</span><span>Аткаруу жана ачылыш</span></a></section><section><h3>Долбоорлор жана маалымдамалар</h3><a class="lesson-link" href="/w3school/ky/html/mini-projects/"><span class="ordinal">28</span><span>Сегиз визуалдык долбоор</span></a><a class="lesson-link" href="/w3school/ky/html/field-reference/"><span class="ordinal">29</span><span>Визуалдык HTML шилтемеси</span></a><a class="lesson-link" href="/w3school/ky/html/reference-map/"><span class="ordinal">30</span><span>Суроодон шилтемеге</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>Столдун анатомиясы</h1></header><section class="topic-card" id="headers">
+  <h2>Коштомо жазуу жана баш тамгалар</h2>
+  <p>Саптын башын туурасынан жана мамычанын башынан ылдый окуңуз. Алардын кесилиши бир байкоо болуп саналат.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML булагы</h3><pre dir="ltr"><code>&lt;table&gt;&lt;caption&gt;Orbit log&lt;/caption&gt;
+&lt;tr&gt;&lt;th scope=&quot;col&quot;&gt;Sky&lt;/th&gt;&lt;th scope=&quot;col&quot;&gt;UTC&lt;/th&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;th scope=&quot;row&quot;&gt;Moon&lt;/th&gt;&lt;td&gt;21:00&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</code></pre><div class="topic-editor" hidden data-edit="HTMLди түзөтүү" data-run="Натыйжаны көрсөтүү" data-retry="Кайра аракет кылыңыз"><textarea aria-label="HTMLди түзөтүү" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTMLди түзөтүү</button><button type="button" data-reset-topic>Калыбына келтирүү</button></div></div>
+    <div class="topic-result"><h3>Браузерди алдын ала көрүү</h3><iframe title="Коштомо жазуу жана баш тамгалар · Браузерди алдын ала көрүү" src="/w3school/assets/demos/html/table-lab/headers.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="span">
+  <h2>Клеткаларды бириктирүү</h2>
+  <p>Колспан мамычаларды камтыйт. Катар аралыгы эки сапта бир эле тилкени ээлейт.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML булагы</h3><pre dir="ltr"><code>&lt;table&gt;&lt;tr&gt;&lt;th colspan=&quot;3&quot;&gt;A&lt;/th&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;th rowspan=&quot;2&quot;&gt;B&lt;/th&gt;&lt;td&gt;C&lt;/td&gt;&lt;td&gt;D&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;E&lt;/td&gt;&lt;td&gt;F&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</code></pre><div class="topic-editor" hidden data-edit="HTMLди түзөтүү" data-run="Натыйжаны көрсөтүү" data-retry="Кайра аракет кылыңыз"><textarea aria-label="HTMLди түзөтүү" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTMLди түзөтүү</button><button type="button" data-reset-topic>Калыбына келтирүү</button></div></div>
+    <div class="topic-result"><h3>Браузерди алдын ала көрүү</h3><iframe title="Клеткаларды бириктирүү · Браузерди алдын ала көрүү" src="/w3school/assets/demos/html/table-lab/span.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="space">
+  <h2>Чек аралар, толтуруу жана аралыктар</h2>
+  <p>Толтургуч клетканын ичиндеги бөлмөнү калтырат. Чек аралыгы өзүнчө чек аранын ортосундагы орун калтырат.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML булагы</h3><pre dir="ltr"><code>&lt;style&gt;table{border-collapse:separate;border-spacing:8px;background:#cadbd2} td{border:1px solid teal;padding:12px;background:white}&lt;/style&gt;
+&lt;table&gt;&lt;tr&gt;&lt;td&gt;A&lt;/td&gt;&lt;td&gt;B&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</code></pre><div class="topic-editor" hidden data-edit="HTMLди түзөтүү" data-run="Натыйжаны көрсөтүү" data-retry="Кайра аракет кылыңыз"><textarea aria-label="HTMLди түзөтүү" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTMLди түзөтүү</button><button type="button" data-reset-topic>Калыбына келтирүү</button></div></div>
+    <div class="topic-result"><h3>Браузерди алдын ала көрүү</h3><iframe title="Чек аралар, толтуруу жана аралыктар · Браузерди алдын ала көрүү" src="/w3school/assets/demos/html/table-lab/space.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="columns">
+  <h2>Мамычалардын топтору жана өлчөмдөрү</h2>
+  <p>colgroup бүт колонканы боёйт. Анын туурасы бардык саптардагы уячаларга тиешелүү.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML булагы</h3><pre dir="ltr"><code>&lt;table style=&quot;width:100%&quot;&gt;&lt;colgroup&gt;
+&lt;col style=&quot;width:70%;background:#b9dfcd&quot;&gt;&lt;col&gt;
+&lt;/colgroup&gt;&lt;tr&gt;&lt;td&gt;A&lt;/td&gt;&lt;td&gt;B&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;C&lt;/td&gt;&lt;td&gt;D&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</code></pre><div class="topic-editor" hidden data-edit="HTMLди түзөтүү" data-run="Натыйжаны көрсөтүү" data-retry="Кайра аракет кылыңыз"><textarea aria-label="HTMLди түзөтүү" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTMLди түзөтүү</button><button type="button" data-reset-topic>Калыбына келтирүү</button></div></div>
+    <div class="topic-result"><h3>Браузерди алдын ала көрүү</h3><iframe title="Мамычалардын топтору жана өлчөмдөрү · Браузерди алдын ала көрүү" src="/w3school/assets/demos/html/table-lab/columns.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="stripes">
+  <h2>Чаардуу катарлар</h2>
+  <p>Жуп саптар селекторго дал келип, жалпы фон алат.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML булагы</h3><pre dir="ltr"><code>&lt;style&gt;tr:nth-child(even){background:#badfce}&lt;/style&gt;
+&lt;table&gt;&lt;tr&gt;&lt;td&gt;01&lt;/td&gt;&lt;td&gt;Io&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;02&lt;/td&gt;&lt;td&gt;Europa&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;03&lt;/td&gt;&lt;td&gt;Ganymede&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</code></pre><div class="topic-editor" hidden data-edit="HTMLди түзөтүү" data-run="Натыйжаны көрсөтүү" data-retry="Кайра аракет кылыңыз"><textarea aria-label="HTMLди түзөтүү" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTMLди түзөтүү</button><button type="button" data-reset-topic>Калыбына келтирүү</button></div></div>
+    <div class="topic-result"><h3>Браузерди алдын ала көрүү</h3><iframe title="Чаардуу катарлар · Браузерди алдын ала көрүү" src="/w3school/assets/demos/html/table-lab/stripes.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="glossary">
+  <h2>Сүрөттөмө тизмелери</h2>
+  <p>Ар бир термин сыпаттама менен коштолот. Термин бирден ашык сыпаттамага ээ болушу мүмкүн.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML булагы</h3><pre dir="ltr"><code>&lt;dl&gt;&lt;dt&gt;AU&lt;/dt&gt;&lt;dd&gt;149 597 870.7 km&lt;/dd&gt;
+&lt;dt&gt;UTC&lt;/dt&gt;&lt;dd&gt;+00:00&lt;/dd&gt;&lt;/dl&gt;</code></pre><div class="topic-editor" hidden data-edit="HTMLди түзөтүү" data-run="Натыйжаны көрсөтүү" data-retry="Кайра аракет кылыңыз"><textarea aria-label="HTMLди түзөтүү" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTMLди түзөтүү</button><button type="button" data-reset-topic>Калыбына келтирүү</button></div></div>
+    <div class="topic-result"><h3>Браузерди алдын ала көрүү</h3><iframe title="Сүрөттөмө тизмелери · Браузерди алдын ала көрүү" src="/w3school/assets/demos/html/table-lab/glossary.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<nav class="paging"><a href="/w3school/ky/html/image-tools/"><small>Мурунку сабак</small>Сүрөттөр жана жооп булактары</a><a href="/w3school/ky/html/page-layout/"><small>Кийинки сабак</small>Макет жана жооп берүүчү дизайн</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

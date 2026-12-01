@@ -2,7 +2,9 @@
   "groups": [
     "tools",
     "data",
-    "compose"
+    "compose",
+    "atlasGroup",
+    "atlasPractice"
   ],
   "lessons": [
     {
@@ -254,6 +256,96 @@
         "ul",
         "details"
       ]
+    },
+    {
+      "id": "markup",
+      "group": "atlasGroup",
+      "atlas": true
+    },
+    {
+      "id": "reading",
+      "group": "atlasGroup",
+      "atlas": true
+    },
+    {
+      "id": "type-and-color",
+      "group": "atlasGroup",
+      "atlas": true
+    },
+    {
+      "id": "paint",
+      "group": "atlasGroup",
+      "atlas": true
+    },
+    {
+      "id": "paths",
+      "group": "atlasGroup",
+      "atlas": true
+    },
+    {
+      "id": "image-tools",
+      "group": "atlasGroup",
+      "atlas": true
+    },
+    {
+      "id": "table-lab",
+      "group": "atlasGroup",
+      "atlas": true
+    },
+    {
+      "id": "page-layout",
+      "group": "atlasGroup",
+      "atlas": true
+    },
+    {
+      "id": "form-controls",
+      "group": "atlasGroup",
+      "atlas": true
+    },
+    {
+      "id": "input-reference",
+      "group": "atlasGroup",
+      "atlas": true
+    },
+    {
+      "id": "dialogs",
+      "group": "atlasGroup",
+      "atlas": true
+    },
+    {
+      "id": "vector-media",
+      "group": "atlasGroup",
+      "atlas": true
+    },
+    {
+      "id": "inclusive",
+      "group": "atlasGroup",
+      "atlas": true
+    },
+    {
+      "id": "browser-apis",
+      "group": "atlasGroup",
+      "atlas": true
+    },
+    {
+      "id": "publishing",
+      "group": "atlasGroup",
+      "atlas": true
+    },
+    {
+      "id": "mini-projects",
+      "group": "atlasPractice",
+      "atlas": true
+    },
+    {
+      "id": "field-reference",
+      "group": "atlasPractice",
+      "atlas": true
+    },
+    {
+      "id": "reference-map",
+      "group": "atlasPractice",
+      "atlas": true
     }
   ],
   "id": "html",

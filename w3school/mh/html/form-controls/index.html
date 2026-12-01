@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="mh" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>Kālet juon form control · HTML ilo pija ko · WikiFig</title>
+<meta name="description" content="Radio button ko ippāñ ejja etair wōt rej bōk juon wōt kālet. Checkbox ko remaroñ jimor kãlet.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/mh/html/form-controls/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/atlas.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/mh/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/mh/html/">HTML</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/mh/html/form-controls/">Kālet juon form control</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="Kōllaajrak in katak eo"><i class="sidebar-icon" aria-hidden="true"></i><span>Kōllaajrak in katak eo</span></summary><nav aria-label="Kōllaajrak in katak eo"><a class="lesson-link" href="/w3school/mh/html/"><span>Kōmeļeļeik kūr eo</span></a><section><h3>Ejaak im jeje</h3><a class="lesson-link" href="/w3school/mh/html/first-page/"><span class="ordinal">01</span><span>Ia eo juon peij ej jinoe?</span></a><a class="lesson-link" href="/w3school/mh/html/dom-tree/"><span class="ordinal">02</span><span>Ewi wāween an tag ko erom juon wōjke?</span></a><a class="lesson-link" href="/w3school/mh/html/text/"><span class="ordinal">03</span><span>Lelok nan ko juon lajrak</span></a><a class="lesson-link" href="/w3school/mh/html/lists/"><span class="ordinal">04</span><span>Ñāāt eo ej aorōk?</span></a></section><section><h3>Link ko im data ko</h3><a class="lesson-link" href="/w3school/mh/html/links/"><span class="ordinal">05</span><span>Ewi wāween an juon link loe target eo an?</span></a><a class="lesson-link" href="/w3school/mh/html/images/"><span class="ordinal">06</span><span>Ta eo ej walok elañe juon pija ej jako?</span></a><a class="lesson-link" href="/w3school/mh/html/tables/"><span class="ordinal">07</span><span>Riiti juon tebōl ilo rōw im column</span></a><a class="lesson-link" href="/w3school/mh/html/styles/"><span class="ordinal">08</span><span>Ta men ko rej kwalok juon style?</span></a></section><section><h3>Laajrak im jerbal ibben don</h3><a class="lesson-link" href="/w3school/mh/html/landmarks/"><span class="ordinal">09</span><span>Lewoj juon māp ñan peij eo</span></a><a class="lesson-link" href="/w3school/mh/html/forms/"><span class="ordinal">10</span><span>Kobaik juon label ñan juon jikin</span></a><a class="lesson-link" href="/w3school/mh/html/details/"><span class="ordinal">11</span><span>Kwalok juon men eo ettino</span></a><a class="lesson-link" href="/w3school/mh/html/field-guide/"><span class="ordinal">12</span><span>Kōmmane am make field guide</span></a></section><section><h3>Jebta ko ewōr pija ie</h3><a class="lesson-link" href="/w3school/mh/html/markup/"><span class="ordinal">13</span><span>Fail ko, men ko im kadkad ko</span></a><a class="lesson-link" href="/w3school/mh/html/reading/"><span class="ordinal">14</span><span>Text, quote ko im armij ro</span></a><a class="lesson-link" href="/w3school/mh/html/type-and-color/"><span class="ordinal">15</span><span>Kain riit im kobaik color ko</span></a><a class="lesson-link" href="/w3school/mh/html/paint/"><span class="ordinal">16</span><span>Kōļar im CSS</span></a><a class="lesson-link" href="/w3school/mh/html/paths/"><span class="ordinal">17</span><span>Link ko, ial ko im peij ko</span></a><a class="lesson-link" href="/w3school/mh/html/image-tools/"><span class="ordinal">18</span><span>pija ko im jikin ko rej uwaak</span></a><a class="lesson-link" href="/w3school/mh/html/table-lab/"><span class="ordinal">19</span><span>Enbwinnin juon tebōl</span></a><a class="lesson-link" href="/w3school/mh/html/page-layout/"><span class="ordinal">20</span><span>Laajrak im kōmman eo emman</span></a><a class="lesson-link" href="/w3school/mh/html/form-controls/" aria-current="page"><span class="ordinal">21</span><span>Kālet juon form control</span></a><div class="topic-links" role="group" aria-label="Topic ko ilo jebta in"><a class="" href="#choices">Radio button ko im checkbox ko</a><a class="" href="#types">Kain input ko</a><a class="" href="#fields">Kālet, datalist im textarea</a><a class="" href="#fieldset">Kōllaajrak jikin ko rej ekkejellok</a><a class="" href="#validation">Aikuj, joñan im joñan</a><a class="" href="#attributes">Emaroñ ukōt, read-only im disabled</a><a class="" href="#submission">Jerbal, wāween im wāween ko rej ukōt</a><a class="" href="#button">Kain button ko</a></div><a class="lesson-link" href="/w3school/mh/html/input-reference/"><span class="ordinal">22</span><span>Kain input ko im melele ko ikijen submission ko</span></a><a class="lesson-link" href="/w3school/mh/html/dialogs/"><span class="ordinal">23</span><span>Button ko, dialog ko im focus</span></a><a class="lesson-link" href="/w3school/mh/html/vector-media/"><span class="ordinal">24</span><span>pija, pija im ainikien</span></a><a class="lesson-link" href="/w3school/mh/html/inclusive/"><span class="ordinal">25</span><span>Emaroñ deloñ ikijen jerbal ibben don</span></a><a class="lesson-link" href="/w3school/mh/html/browser-apis/"><span class="ordinal">26</span><span>Browser API ko ilo pija ko</span></a><a class="lesson-link" href="/w3school/mh/html/publishing/"><span class="ordinal">27</span><span>Jerbal im loe</span></a></section><section><h3>Project ko im reference</h3><a class="lesson-link" href="/w3school/mh/html/mini-projects/"><span class="ordinal">28</span><span>Emān jerbal in alwōj</span></a><a class="lesson-link" href="/w3school/mh/html/field-reference/"><span class="ordinal">29</span><span>Visual HTML reference</span></a><a class="lesson-link" href="/w3school/mh/html/reference-map/"><span class="ordinal">30</span><span>Jen kajitok ñan melele</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>Kālet juon form control</h1></header><section class="topic-card" id="choices">
+  <h2>Radio button ko im checkbox ko</h2>
+  <p>Radio button ko ippāñ ejja etair wōt rej bōk juon wōt kālet. Checkbox ko remaroñ jimor kãlet.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML source</h3><pre dir="ltr"><code>&lt;label&gt;&lt;input type=&quot;radio&quot; name=&quot;sky&quot; checked&gt; N&lt;/label&gt;
+&lt;label&gt;&lt;input type=&quot;radio&quot; name=&quot;sky&quot;&gt; S&lt;/label&gt;&lt;hr&gt;
+&lt;label&gt;&lt;input type=&quot;checkbox&quot;&gt; A&lt;/label&gt;
+&lt;label&gt;&lt;input type=&quot;checkbox&quot;&gt; B&lt;/label&gt;</code></pre><div class="topic-editor" hidden data-edit="Ukōt HTML" data-run="Kwalok tokjen" data-retry="Bar kajjioñ"><textarea aria-label="Ukōt HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Ukōt HTML</button><button type="button" data-reset-topic>Bar kōmmane</button></div></div>
+    <div class="topic-result"><h3>Browser preview</h3><iframe title="Radio button ko im checkbox ko · Browser preview" src="/w3school/assets/demos/html/form-controls/choices.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="types">
+  <h2>Kain input ko</h2>
+  <p>Ran, oran, joñan im kilaaj rej lelok ñan browser eo juon maroñ eo eoktak. Kajeoñ ukōt kajjojo joñan.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML source</h3><pre dir="ltr"><code>&lt;input type=&quot;date&quot; aria-label=&quot;Date&quot;&gt;
+&lt;input type=&quot;number&quot; min=&quot;0&quot; value=&quot;3&quot; aria-label=&quot;Count&quot;&gt;
+&lt;input type=&quot;range&quot; aria-label=&quot;Angle&quot;&gt;
+&lt;input type=&quot;color&quot; value=&quot;#19786b&quot; aria-label=&quot;Color&quot;&gt;</code></pre><div class="topic-editor" hidden data-edit="Ukōt HTML" data-run="Kwalok tokjen" data-retry="Bar kajjioñ"><textarea aria-label="Ukōt HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Ukōt HTML</button><button type="button" data-reset-topic>Bar kōmmane</button></div></div>
+    <div class="topic-result"><h3>Browser preview</h3><iframe title="Kain input ko · Browser preview" src="/w3school/assets/demos/html/form-controls/types.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="fields">
+  <h2>Kālet, datalist im textarea</h2>
+  <p>Juon kālet ej bōbrae kālet eo. Juon laajrak in melele ej kwalok joñan ko ak ej bōk text ko jet. Juon textarea ej kōjparok line break ko.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML source</h3><pre dir="ltr"><code>&lt;select aria-label=&quot;Sky&quot;&gt;&lt;option&gt;Moon&lt;/option&gt;&lt;option&gt;Mars&lt;/option&gt;&lt;/select&gt;
+&lt;input aria-label=&quot;Sky search&quot; list=&quot;sky&quot;&gt;&lt;datalist id=&quot;sky&quot;&gt;&lt;option value=&quot;Moon&quot;&gt;&lt;/datalist&gt;
+&lt;textarea aria-label=&quot;Notes&quot;&gt;21:00
+Moonrise&lt;/textarea&gt;</code></pre><div class="topic-editor" hidden data-edit="Ukōt HTML" data-run="Kwalok tokjen" data-retry="Bar kajjioñ"><textarea aria-label="Ukōt HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Ukōt HTML</button><button type="button" data-reset-topic>Bar kōmmane</button></div></div>
+    <div class="topic-result"><h3>Browser preview</h3><iframe title="Kālet, datalist im textarea · Browser preview" src="/w3school/assets/demos/html/form-controls/fields.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="fieldset">
+  <h2>Kōllaajrak jikin ko rej ekkejellok</h2>
+  <p>Juon fieldset ej kobaik control ko rej ekkejellok. Bwebwenato eo an ej kwalok kin kumi in einwot juon.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML source</h3><pre dir="ltr"><code>&lt;fieldset&gt;&lt;legend&gt;UTC&lt;/legend&gt;
+&lt;label&gt;Start &lt;input type=&quot;time&quot;&gt;&lt;/label&gt;
+&lt;label&gt;End &lt;input type=&quot;time&quot;&gt;&lt;/label&gt;&lt;/fieldset&gt;</code></pre><div class="topic-editor" hidden data-edit="Ukōt HTML" data-run="Kwalok tokjen" data-retry="Bar kajjioñ"><textarea aria-label="Ukōt HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Ukōt HTML</button><button type="button" data-reset-topic>Bar kōmmane</button></div></div>
+    <div class="topic-result"><h3>Browser preview</h3><iframe title="Kōllaajrak jikin ko rej ekkejellok · Browser preview" src="/w3school/assets/demos/html/form-controls/fieldset.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="validation">
+  <h2>Aikuj, joñan im joñan</h2>
+  <p>Lelok juon joñan eo ejelok tokjen innem juon joñan eo ej bed ilikin joñan eo. Browser validation ej bōjrak men kein ruo.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML source</h3><pre dir="ltr"><code>&lt;form&gt;&lt;label&gt;1–9 &lt;input type=&quot;number&quot; required min=&quot;1&quot; max=&quot;9&quot;&gt;&lt;/label&gt;
+&lt;button&gt;✓&lt;/button&gt;&lt;/form&gt;</code></pre><div class="topic-editor" hidden data-edit="Ukōt HTML" data-run="Kwalok tokjen" data-retry="Bar kajjioñ"><textarea aria-label="Ukōt HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Ukōt HTML</button><button type="button" data-reset-topic>Bar kōmmane</button></div></div>
+    <div class="topic-result"><h3>Browser preview</h3><iframe title="Aikuj, joñan im joñan · Browser preview" src="/w3school/assets/demos/html/form-controls/validation.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="attributes">
+  <h2>Emaroñ ukōt, read-only im disabled</h2>
+  <p>Field eo wōt moktata emaron in kōmmane. Juon readonly field ej jilkintok; juon jikin eo ejjab jerbal ej jako.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML source</h3><pre dir="ltr"><code>&lt;input aria-label=&quot;A&quot; name=&quot;a&quot; value=&quot;A&quot;&gt;
+&lt;input aria-label=&quot;B&quot; name=&quot;b&quot; value=&quot;B&quot; readonly&gt;
+&lt;input aria-label=&quot;C&quot; name=&quot;c&quot; value=&quot;C&quot; disabled&gt;</code></pre><div class="topic-editor" hidden data-edit="Ukōt HTML" data-run="Kwalok tokjen" data-retry="Bar kajjioñ"><textarea aria-label="Ukōt HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Ukōt HTML</button><button type="button" data-reset-topic>Bar kōmmane</button></div></div>
+    <div class="topic-result"><h3>Browser preview</h3><iframe title="Emaroñ ukōt, read-only im disabled · Browser preview" src="/w3school/assets/demos/html/form-controls/attributes.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="submission">
+  <h2>Jerbal, wāween im wāween ko rej ukōt</h2>
+  <p>Jerbal ej kālet jikin eo. Submit button eo emaron ukōt form form eo im jikin eo ñan juon wōt submission.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML source</h3><pre dir="ltr"><code>&lt;form action=&quot;/search&quot; method=&quot;get&quot;&gt;
+ &lt;input name=&quot;q&quot; value=&quot;moon&quot;&gt;
+ &lt;button&gt;GET&lt;/button&gt;
+ &lt;button formaction=&quot;/save&quot; formmethod=&quot;post&quot;&gt;POST&lt;/button&gt;
+&lt;/form&gt;</code></pre></div>
+    <div class="topic-result"><h3>Diagram</h3><iframe title="Jerbal, wāween im wāween ko rej ukōt · Diagram" src="/w3school/assets/demos/html/form-controls/submission.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="button">
+  <h2>Kain button ko</h2>
+  <p>Taip ilo jikin eo, innem bar kōmmane. Juon button in type button ejelok an submit action.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML source</h3><pre dir="ltr"><code>&lt;form&gt;&lt;input aria-label=&quot;Name&quot; value=&quot;Io&quot;&gt;
+&lt;button type=&quot;reset&quot;&gt;Reset&lt;/button&gt;
+&lt;button type=&quot;button&quot;&gt;Button&lt;/button&gt;&lt;/form&gt;</code></pre><div class="topic-editor" hidden data-edit="Ukōt HTML" data-run="Kwalok tokjen" data-retry="Bar kajjioñ"><textarea aria-label="Ukōt HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Ukōt HTML</button><button type="button" data-reset-topic>Bar kōmmane</button></div></div>
+    <div class="topic-result"><h3>Browser preview</h3><iframe title="Kain button ko · Browser preview" src="/w3school/assets/demos/html/form-controls/button.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<nav class="paging"><a href="/w3school/mh/html/page-layout/"><small>Katak eo lok</small>Laajrak im kōmman eo emman</a><a href="/w3school/mh/html/input-reference/"><small>Katak eo tok juon</small>Kain input ko im melele ko ikijen submission ko</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

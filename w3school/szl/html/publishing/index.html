@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="szl" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>Wykōnanie i ôdkrycie · HTML na ôbrazach · WikiFig</title>
+<meta name="description" content="Leniwe załadowanie przizwolo przeglōndarzowi na ôdłożynie ôbrazu poza ekranym. Zarezerwuj jego wymiary, coby tekst ôstoł na placu.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/szl/html/publishing/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/atlas.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/szl/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/szl/html/">HTML</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/szl/html/publishing/">Wykōnanie i ôdkrycie</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="Zarys kursu"><i class="sidebar-icon" aria-hidden="true"></i><span>Zarys kursu</span></summary><nav aria-label="Zarys kursu"><a class="lesson-link" href="/w3school/szl/html/"><span>Przeglōnd kursu</span></a><section><h3>Struktura i tekst</h3><a class="lesson-link" href="/w3school/szl/html/first-page/"><span class="ordinal">01</span><span>Skōnd zaczyno sie strōna?</span></a><a class="lesson-link" href="/w3school/szl/html/dom-tree/"><span class="ordinal">02</span><span>Jak tagi stowajōm sie drzewym?</span></a><a class="lesson-link" href="/w3school/szl/html/text/"><span class="ordinal">03</span><span>Nadaj słowōm hierarchijo</span></a><a class="lesson-link" href="/w3school/szl/html/lists/"><span class="ordinal">04</span><span>Kedy je porzōndek ważny?</span></a></section><section><h3>Ôdnośniki i dane</h3><a class="lesson-link" href="/w3school/szl/html/links/"><span class="ordinal">05</span><span>Jak połōnczynie znojduje swōj cyl?</span></a><a class="lesson-link" href="/w3school/szl/html/images/"><span class="ordinal">06</span><span>Co sie stanie, jeźli brakuje ôbrazu?</span></a><a class="lesson-link" href="/w3school/szl/html/tables/"><span class="ordinal">07</span><span>Przeczytaj tabula po wierszu i kolōnie</span></a><a class="lesson-link" href="/w3school/szl/html/styles/"><span class="ordinal">08</span><span>Ktōre elymynta majōm taki sōm styl?</span></a></section><section><h3>Ukłod i interakcyjo</h3><a class="lesson-link" href="/w3school/szl/html/landmarks/"><span class="ordinal">09</span><span>Nadaj strōnie karta</span></a><a class="lesson-link" href="/w3school/szl/html/forms/"><span class="ordinal">10</span><span>Prziłōncz etyketa z polym</span></a><a class="lesson-link" href="/w3school/szl/html/details/"><span class="ordinal">11</span><span>Ujawnij skryto ôbserwacyjo</span></a><a class="lesson-link" href="/w3school/szl/html/field-guide/"><span class="ordinal">12</span><span>Stworz swōj włosny przewodnik terynowy</span></a></section><section><h3>Zilustrowane rozdziały</h3><a class="lesson-link" href="/w3school/szl/html/markup/"><span class="ordinal">13</span><span>Pliki, elymynta i atrybuty</span></a><a class="lesson-link" href="/w3school/szl/html/reading/"><span class="ordinal">14</span><span>Tekst, cytaty i znaki</span></a><a class="lesson-link" href="/w3school/szl/html/type-and-color/"><span class="ordinal">15</span><span>Zorta ôdczytu i miynszanie farbōw</span></a><a class="lesson-link" href="/w3school/szl/html/paint/"><span class="ordinal">16</span><span>Farba i CSS</span></a><a class="lesson-link" href="/w3school/szl/html/paths/"><span class="ordinal">17</span><span>Ôdnośniki, ściyżki i wbudowane strōny</span></a><a class="lesson-link" href="/w3school/szl/html/image-tools/"><span class="ordinal">18</span><span>Ôbrazy i zdrzōdła ôdpowiedzialne</span></a><a class="lesson-link" href="/w3school/szl/html/table-lab/"><span class="ordinal">19</span><span>Anatōmijo tabule</span></a><a class="lesson-link" href="/w3school/szl/html/page-layout/"><span class="ordinal">20</span><span>Ukłod i rzechōwny projekt</span></a><a class="lesson-link" href="/w3school/szl/html/form-controls/"><span class="ordinal">21</span><span>Ôbiōr kōntrole formy</span></a><a class="lesson-link" href="/w3school/szl/html/input-reference/"><span class="ordinal">22</span><span>Zorty wejścio i szczegōły przedłożynio</span></a><a class="lesson-link" href="/w3school/szl/html/dialogs/"><span class="ordinal">23</span><span>Knopki, dialogi i skupiynie</span></a><a class="lesson-link" href="/w3school/szl/html/vector-media/"><span class="ordinal">24</span><span>Grafika, wideo i klang</span></a><a class="lesson-link" href="/w3school/szl/html/inclusive/"><span class="ordinal">25</span><span>Dostympność bez interakcyjo</span></a><a class="lesson-link" href="/w3school/szl/html/browser-apis/"><span class="ordinal">26</span><span>API przeglōncznika na ôbrazach</span></a><a class="lesson-link" href="/w3school/szl/html/publishing/" aria-current="page"><span class="ordinal">27</span><span>Wykōnanie i ôdkrycie</span></a><div class="topic-links" role="group" aria-label="Tymaty w tym rozdziale"><a class="" href="#loading">Załaduj teroz abo niyskorzij</a><a class="" href="#search">Strōna w wynikach wyszukowanio</a><a class="" href="#language">Jynzyk, pismo i regiōn</a><a class="" href="#http">Zapytania, metody i status</a><a class="" href="#units">Kōnwertowanie pikselōw i ems</a></div></section><section><h3>Projekty i ôdniesiynie</h3><a class="lesson-link" href="/w3school/szl/html/mini-projects/"><span class="ordinal">28</span><span>Ôziym projektōw wizualnych</span></a><a class="lesson-link" href="/w3school/szl/html/field-reference/"><span class="ordinal">29</span><span>Wizualne ôdniesiynie HTML</span></a><a class="lesson-link" href="/w3school/szl/html/reference-map/"><span class="ordinal">30</span><span>Ôd pytanio do ôdniesiynio</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>Wykōnanie i ôdkrycie</h1></header><section class="topic-card" id="loading">
+  <h2>Załaduj teroz abo niyskorzij</h2>
+  <p>Leniwe załadowanie przizwolo przeglōndarzowi na ôdłożynie ôbrazu poza ekranym. Zarezerwuj jego wymiary, coby tekst ôstoł na placu.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Zdrzōdło HTML</h3><pre dir="ltr"><code>&lt;img src=&quot;moon.webp&quot; alt=&quot;Moon&quot;
+ width=&quot;320&quot; height=&quot;160&quot; loading=&quot;lazy&quot;&gt;</code></pre></div>
+    <div class="topic-result"><h3>Schema</h3><iframe title="Załaduj teroz abo niyskorzij · Schema" src="/w3school/assets/demos/html/publishing/loading.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="search">
+  <h2>Strōna w wynikach wyszukowanio</h2>
+  <p>Ôpisowy tytuł i podsumowanie pōmogajōm czytoczowi rozpoznać tymat. Przikłod pokozuje jedyn możliwy fragmynt wyszukowanio.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Zdrzōdło HTML</h3><pre dir="ltr"><code>&lt;title&gt;Moonrise map · Atlas&lt;/title&gt;
+&lt;meta name=&quot;description&quot; content=&quot;Find the Moon at 21:00 UTC.&quot;&gt;</code></pre></div>
+    <div class="topic-result"><h3>Schema</h3><iframe title="Strōna w wynikach wyszukowanio · Schema" src="/w3school/assets/demos/html/publishing/search.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<section class="topic-card" id="language">
+  <h2>Jynzyk, pismo i regiōn</h2>
+  <p>Piyrszy podtag idyntyfikuje jynzyk. Opcjōnalny skrypt abo regiōn czyni tag barzij specyficznym. Ôznaczaj kerōnek tekstu ôsobno.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Zdrzōdło HTML</h3><pre dir="ltr"><code>&lt;p lang=&quot;zh-Hant&quot;&gt;月亮&lt;/p&gt;
+&lt;p lang=&quot;en-GB&quot;&gt;Moon&lt;/p&gt;
+&lt;p lang=&quot;ar&quot; dir=&quot;rtl&quot;&gt;القمر&lt;/p&gt;</code></pre><div class="topic-editor" hidden data-edit="Edytuj HTML" data-run="Pokaż wynik" data-retry="Sprōbuj jeszcze raz"><textarea aria-label="Edytuj HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Edytuj HTML</button><button type="button" data-reset-topic>Reset</button></div></div>
+    <div class="topic-result"><h3>Przeglōnd przeglōncznika</h3><iframe title="Jynzyk, pismo i regiōn · Przeglōnd przeglōncznika" src="/w3school/assets/demos/html/publishing/language.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+<a class="topic-reference" href="https://www.w3schools.com/tags/ref_language_codes.asp">W3Schools · Jynzyk, pismo i regiōn</a></section>
+<section class="topic-card" id="http">
+  <h2>Zapytania, metody i status</h2>
+  <p>GET pozyskuje zasōb. POST wysyło dane do przetworzanio. Ôdpowiydź mo status; porōwnać sukces, przekerowanie i brakujōncy zasōb.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTTP</h3><pre dir="ltr"><code>GET /moon.html HTTP/1.1
+Host: atlas.example</code></pre></div>
+    <div class="topic-result"><h3>Schema</h3><iframe title="Zapytania, metody i status · Schema" src="/w3school/assets/demos/html/publishing/http.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+<a class="topic-reference" href="https://www.w3schools.com/tags/ref_httpmessages.asp">W3Schools · Zapytania, metody i status</a></section>
+<section class="topic-card" id="units">
+  <h2>Kōnwertowanie pikselōw i ems</h2>
+  <p>Dlo srogości czcionki em używo srogości czcionki ôjcowskij. Zmiyń srogość ôjcowsko i ôbejrzyj, jak tyn sōm faktōr dowo inkszy wynik pikselōw.</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>Zdrzōdło HTML</h3><pre dir="ltr"><code>&lt;div style=&quot;font-size:16px&quot;&gt;&lt;b style=&quot;font-size:1.5em&quot;&gt;Aa&lt;/b&gt;&lt;/div&gt;</code></pre></div>
+    <div class="topic-result"><h3>Schema</h3><iframe title="Kōnwertowanie pikselōw i ems · Schema" src="/w3school/assets/demos/html/publishing/units.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+<a class="topic-reference" href="https://www.w3schools.com/tags/ref_pxtoemconversion.asp">W3Schools · Kōnwertowanie pikselōw i ems</a></section>
+<nav class="paging"><a href="/w3school/szl/html/browser-apis/"><small>Piyrwyjszo lekcyjo</small>API przeglōncznika na ôbrazach</a><a href="/w3school/szl/html/mini-projects/"><small>Dalszo lekcyjo</small>Ôziym projektōw wizualnych</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>
