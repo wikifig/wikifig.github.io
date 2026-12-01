@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#f5f4ed">
-<title>Przeczytaj tabula po wierszu i kolōnie · WikiFig</title>
+<title>Przeczytaj tabula po wierszu i kolōnie · HTML na ôbrazach · WikiFig</title>
 <meta name="description" content="Wiersz tabule wykłodo swoje kōmōrki ôd lewyj do prawyj w tym przikładzie.">
 <link rel="canonical" href="https://wikifig.github.io/w3school/szl/html/tables/">
 <link rel="stylesheet" href="/w3school/assets/course.css">
@@ -32,7 +32,7 @@
 
 </header>
 <nav class="crumbs"><a class="" href="/w3school/szl/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/szl/html/">HTML</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/szl/html/tables/">Przeczytaj tabula po wierszu i kolōnie</a></nav>
-<main><div class="lesson-head"><h1>Przeczytaj tabula po wierszu i kolōnie</h1></div>
+<div class="course-layout"><details class="course-sidebar" open><summary title="Zarys kursu"><i class="sidebar-icon" aria-hidden="true"></i><span>Zarys kursu</span></summary><nav aria-label="Zarys kursu"><a class="lesson-link" href="/w3school/szl/html/"><span>Przeglōnd kursu</span></a><section><h3>Struktura i tekst</h3><a class="lesson-link" href="/w3school/szl/html/first-page/"><span class="ordinal">01</span><span>Skōnd zaczyno sie strōna?</span></a><a class="lesson-link" href="/w3school/szl/html/dom-tree/"><span class="ordinal">02</span><span>Jak tagi stowajōm sie drzewym?</span></a><a class="lesson-link" href="/w3school/szl/html/text/"><span class="ordinal">03</span><span>Nadaj słowōm hierarchijo</span></a><a class="lesson-link" href="/w3school/szl/html/lists/"><span class="ordinal">04</span><span>Kedy je porzōndek ważny?</span></a></section><section><h3>Ôdnośniki i dane</h3><a class="lesson-link" href="/w3school/szl/html/links/"><span class="ordinal">05</span><span>Jak połōnczynie znojduje swōj cyl?</span></a><a class="lesson-link" href="/w3school/szl/html/images/"><span class="ordinal">06</span><span>Co sie stanie, jeźli brakuje ôbrazu?</span></a><a class="lesson-link" href="/w3school/szl/html/tables/" aria-current="page"><span class="ordinal">07</span><span>Przeczytaj tabula po wierszu i kolōnie</span></a><a class="lesson-link" href="/w3school/szl/html/styles/"><span class="ordinal">08</span><span>Ktōre elymynta majōm taki sōm styl?</span></a></section><section><h3>Ukłod i interakcyjo</h3><a class="lesson-link" href="/w3school/szl/html/landmarks/"><span class="ordinal">09</span><span>Nadaj strōnie karta</span></a><a class="lesson-link" href="/w3school/szl/html/forms/"><span class="ordinal">10</span><span>Prziłōncz etyketa z polym</span></a><a class="lesson-link" href="/w3school/szl/html/details/"><span class="ordinal">11</span><span>Ujawnij skryto ôbserwacyjo</span></a><a class="lesson-link" href="/w3school/szl/html/field-guide/"><span class="ordinal">12</span><span>Stworz swōj włosny przewodnik terynowy</span></a></section></nav></details><main class="course-content"><div class="lesson-head"><h1>Przeczytaj tabula po wierszu i kolōnie</h1></div>
 <div class="steps" role="group" aria-label="Krok"><button class="step-button" type="button" data-step="0" aria-pressed="true"><span>01</span>Raj</button><button class="step-button" type="button" data-step="1" aria-pressed="false"><span>02</span>Zagłowki</button><button class="step-button" type="button" data-step="2" aria-pressed="false"><span>03</span>Drugi rzōnd</button></div>
 <p class="step-note" aria-live="polite">Wiersz tabule wykłodo swoje kōmōrki ôd lewyj do prawyj w tym przikładzie.</p>
 <div class="lab">
@@ -52,6 +52,6 @@
 </section>
 <nav class="paging"><a href="/w3school/szl/html/images/"><small>Piyrwyjszo lekcyjo</small>Co sie stanie, jeźli brakuje ôbrazu?</a><a href="/w3school/szl/html/styles/"><small>Dalszo lekcyjo</small>Ktōre elymynta majōm taki sōm styl?</a></nav>
 <script type="application/json" id="lesson-model">{"edit": "Edytuj HTML", "run": "Pokaż wynik", "correct": "Noleżne", "retry": "Sprōbuj jeszcze raz", "examples": ["\u003ctable>\u003ctbody>\n  \u003ctr>\u003ctd>Moon\u003c/td>\u003ctd>21:00\u003c/td>\u003c/tr>\n\u003c/tbody>\u003c/table>", "\u003ctable>\n  \u003cthead>\u003ctr>\u003cth scope=\"col\">Object\u003c/th>\u003cth scope=\"col\">Time\u003c/th>\u003c/tr>\u003c/thead>\n  \u003ctbody>\u003ctr>\u003ctd>Moon\u003c/td>\u003ctd>21:00\u003c/td>\u003c/tr>\u003c/tbody>\n\u003c/table>", "\u003ctable>\n  \u003ctr>\u003cth scope=\"col\">Object\u003c/th>\u003cth scope=\"col\">Time\u003c/th>\u003c/tr>\n  \u003ctr>\u003ctd>Moon\u003c/td>\u003ctd>21:00\u003c/td>\u003c/tr>\n  \u003ctr>\u003ctd>Mars\u003c/td>\u003ctd>22:00\u003c/td>\u003c/tr>\n\u003c/table>"], "notes": ["Wiersz tabule wykłodo swoje kōmōrki ôd lewyj do prawyj w tym przikładzie.", "Gołki kolōm ôpisujōm kōmōrki pod niymi. Scope idyntyfikuje kożdy zagłowka za zagłowka kolōny.", "Drugi wiersz używo tych samych kolōmn. Przeczytaj kolōmna czasowo, coby porōwnać ôbserwacyje."], "focus": ["td", "th", "tr:last-child td:last-child"], "answer": 0}</script>
-</main>
+</main></div>
 </div>
 </body></html>

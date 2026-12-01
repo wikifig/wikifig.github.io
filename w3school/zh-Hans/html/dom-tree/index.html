@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#f5f4ed">
-<title>标签怎样变成一棵树？ · WikiFig</title>
+<title>什么是 DOM 树？看懂标签嵌套 · HTML 图解教程 · WikiFig</title>
 <meta name="description" content="section 表示一个章节，开始和结束标签之间是它的子节点。">
 <link rel="canonical" href="https://wikifig.github.io/w3school/zh-Hans/html/dom-tree/">
 <link rel="stylesheet" href="/w3school/assets/course.css">
@@ -31,8 +31,8 @@
         </div>
 
 </header>
-<nav class="crumbs"><a class="" href="/w3school/zh-Hans/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/zh-Hans/html/">HTML</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/zh-Hans/html/dom-tree/">标签怎样变成一棵树？</a></nav>
-<main><div class="lesson-head"><h1>标签怎样变成一棵树？</h1></div>
+<nav class="crumbs"><a class="" href="/w3school/zh-Hans/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/zh-Hans/html/">HTML</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/zh-Hans/html/dom-tree/">什么是 DOM 树？看懂标签嵌套</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="课程目录"><i class="sidebar-icon" aria-hidden="true"></i><span>课程目录</span></summary><nav aria-label="课程目录"><a class="lesson-link" href="/w3school/zh-Hans/html/"><span>课程概览</span></a><section><h3>结构与文字</h3><a class="lesson-link" href="/w3school/zh-Hans/html/first-page/"><span class="ordinal">01</span><span>第一个 HTML 页面怎么写？</span></a><a class="lesson-link" href="/w3school/zh-Hans/html/dom-tree/" aria-current="page"><span class="ordinal">02</span><span>什么是 DOM 树？看懂标签嵌套</span></a><a class="lesson-link" href="/w3school/zh-Hans/html/text/"><span class="ordinal">03</span><span>标题和段落怎样区分？</span></a><a class="lesson-link" href="/w3school/zh-Hans/html/lists/"><span class="ordinal">04</span><span>有序列表和无序列表怎么选？</span></a></section><section><h3>链接与数据</h3><a class="lesson-link" href="/w3school/zh-Hans/html/links/"><span class="ordinal">05</span><span>链接怎样跳到指定位置？</span></a><a class="lesson-link" href="/w3school/zh-Hans/html/images/"><span class="ordinal">06</span><span>图片加载失败时，alt 有什么用？</span></a><a class="lesson-link" href="/w3school/zh-Hans/html/tables/"><span class="ordinal">07</span><span>怎样用行和列表达表格数据？</span></a><a class="lesson-link" href="/w3school/zh-Hans/html/styles/"><span class="ordinal">08</span><span>CSS 怎样选中一组元素？</span></a></section><section><h3>布局与交互</h3><a class="lesson-link" href="/w3school/zh-Hans/html/landmarks/"><span class="ordinal">09</span><span>怎样用语义标签划分页面？</span></a><a class="lesson-link" href="/w3school/zh-Hans/html/forms/"><span class="ordinal">10</span><span>怎样把 label 和输入框关联起来？</span></a><a class="lesson-link" href="/w3school/zh-Hans/html/details/"><span class="ordinal">11</span><span>怎样用 details 展开和收起内容？</span></a><a class="lesson-link" href="/w3school/zh-Hans/html/field-guide/"><span class="ordinal">12</span><span>用 HTML 做一份星空观测手册</span></a></section></nav></details><main class="course-content"><div class="lesson-head"><h1>什么是 DOM 树？看懂标签嵌套</h1></div>
 <div class="steps" role="group" aria-label="步骤"><button class="step-button" type="button" data-step="0" aria-pressed="true"><span>01</span>父节点</button><button class="step-button" type="button" data-step="1" aria-pressed="false"><span>02</span>兄弟节点</button><button class="step-button" type="button" data-step="2" aria-pressed="false"><span>03</span>再深入一层</button></div>
 <p class="step-note" aria-live="polite">section 表示一个章节，开始和结束标签之间是它的子节点。</p>
 <div class="lab">
@@ -48,8 +48,8 @@
 <section class="quiz"><h2>检验一下</h2><p>最后一步里，em 的直接父元素是哪一个？</p>
 <button data-answer type="button" aria-pressed="false"><code dir="ltr">&lt;section&gt;</code></button> <button data-answer type="button" aria-pressed="false"><code dir="ltr">&lt;p&gt;</code></button> <output class="quiz-result" aria-live="polite"></output>
 </section>
-<nav class="paging"><a href="/w3school/zh-Hans/html/first-page/"><small>上一课</small>第一张网页从哪里开始？</a><a href="/w3school/zh-Hans/html/text/"><small>下一课</small>让文字有层次</a></nav>
+<nav class="paging"><a href="/w3school/zh-Hans/html/first-page/"><small>上一课</small>第一个 HTML 页面怎么写？</a><a href="/w3school/zh-Hans/html/text/"><small>下一课</small>标题和段落怎样区分？</a></nav>
 <script type="application/json" id="lesson-model">{"edit": "编辑 HTML", "run": "查看效果", "correct": "答对了", "retry": "再试一次", "examples": ["\u003csection>\u003ch2>Moon\u003c/h2>\u003c/section>", "\u003csection>\n  \u003ch2>Moon\u003c/h2>\n  \u003cp>Look east.\u003c/p>\n\u003c/section>", "\u003csection>\n  \u003ch2>Moon\u003c/h2>\n  \u003cp>Look \u003cem>east\u003c/em>.\u003c/p>\n\u003c/section>"], "notes": ["section 表示一个章节，开始和结束标签之间是它的子节点。", "标题和段落都在 section 里面。沿着树上的两条分支，就能找到这两个兄弟节点。", "强调的单词在段落里面，比段落再深一层。点选它的分支，看页面中对应的位置。"], "focus": ["section", "p", "em"], "answer": 1}</script>
-</main>
+</main></div>
 </div>
 </body></html>

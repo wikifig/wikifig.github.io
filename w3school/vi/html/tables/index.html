@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#f5f4ed">
-<title>Đọc bảng theo hàng và cột · WikiFig</title>
+<title>Đọc bảng theo hàng và cột · HTML trong hình ảnh · WikiFig</title>
 <meta name="description" content="Trong ví dụ này, một hàng trong bảng sắp xếp các ô của nó từ trái sang phải.">
 <link rel="canonical" href="https://wikifig.github.io/w3school/vi/html/tables/">
 <link rel="stylesheet" href="/w3school/assets/course.css">
@@ -32,7 +32,7 @@
 
 </header>
 <nav class="crumbs"><a class="" href="/w3school/vi/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/vi/html/">HTML</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/vi/html/tables/">Đọc bảng theo hàng và cột</a></nav>
-<main><div class="lesson-head"><h1>Đọc bảng theo hàng và cột</h1></div>
+<div class="course-layout"><details class="course-sidebar" open><summary title="Đề cương khóa học"><i class="sidebar-icon" aria-hidden="true"></i><span>Đề cương khóa học</span></summary><nav aria-label="Đề cương khóa học"><a class="lesson-link" href="/w3school/vi/html/"><span>Tổng quan về khóa học</span></a><section><h3>Cấu trúc và văn bản</h3><a class="lesson-link" href="/w3school/vi/html/first-page/"><span class="ordinal">01</span><span>Một trang bắt đầu từ đâu?</span></a><a class="lesson-link" href="/w3school/vi/html/dom-tree/"><span class="ordinal">02</span><span>Làm thế nào để thẻ trở thành một cái cây?</span></a><a class="lesson-link" href="/w3school/vi/html/text/"><span class="ordinal">03</span><span>Cung cấp cho các từ một hệ thống phân cấp</span></a><a class="lesson-link" href="/w3school/vi/html/lists/"><span class="ordinal">04</span><span>Khi nào thì trật tự quan trọng?</span></a></section><section><h3>Liên kết và dữ liệu</h3><a class="lesson-link" href="/w3school/vi/html/links/"><span class="ordinal">05</span><span>Làm thế nào để một liên kết tìm thấy mục tiêu của nó?</span></a><a class="lesson-link" href="/w3school/vi/html/images/"><span class="ordinal">06</span><span>Điều gì xảy ra nếu một hình ảnh bị thiếu?</span></a><a class="lesson-link" href="/w3school/vi/html/tables/" aria-current="page"><span class="ordinal">07</span><span>Đọc bảng theo hàng và cột</span></a><a class="lesson-link" href="/w3school/vi/html/styles/"><span class="ordinal">08</span><span>Những yếu tố nào chia sẻ một phong cách?</span></a></section><section><h3>Bố cục và tương tác</h3><a class="lesson-link" href="/w3school/vi/html/landmarks/"><span class="ordinal">09</span><span>Cung cấp cho trang một bản đồ</span></a><a class="lesson-link" href="/w3school/vi/html/forms/"><span class="ordinal">10</span><span>Kết nối nhãn với một trường</span></a><a class="lesson-link" href="/w3school/vi/html/details/"><span class="ordinal">11</span><span>Tiết lộ một quan sát ẩn</span></a><a class="lesson-link" href="/w3school/vi/html/field-guide/"><span class="ordinal">12</span><span>Xây dựng hướng dẫn lĩnh vực của riêng bạn</span></a></section></nav></details><main class="course-content"><div class="lesson-head"><h1>Đọc bảng theo hàng và cột</h1></div>
 <div class="steps" role="group" aria-label="Bước"><button class="step-button" type="button" data-step="0" aria-pressed="true"><span>01</span>Hàng</button><button class="step-button" type="button" data-step="1" aria-pressed="false"><span>02</span>Tiêu đề</button><button class="step-button" type="button" data-step="2" aria-pressed="false"><span>03</span>Hàng thứ hai</button></div>
 <p class="step-note" aria-live="polite">Trong ví dụ này, một hàng trong bảng sắp xếp các ô của nó từ trái sang phải.</p>
 <div class="lab">
@@ -52,6 +52,6 @@
 </section>
 <nav class="paging"><a href="/w3school/vi/html/images/"><small>Bài học trước</small>Điều gì xảy ra nếu một hình ảnh bị thiếu?</a><a href="/w3school/vi/html/styles/"><small>Bài học tiếp theo</small>Những yếu tố nào chia sẻ một phong cách?</a></nav>
 <script type="application/json" id="lesson-model">{"edit": "Chỉnh sửa HTML", "run": "Hiển thị kết quả", "correct": "đúng", "retry": "Thử lại", "examples": ["\u003ctable>\u003ctbody>\n  \u003ctr>\u003ctd>Moon\u003c/td>\u003ctd>21:00\u003c/td>\u003c/tr>\n\u003c/tbody>\u003c/table>", "\u003ctable>\n  \u003cthead>\u003ctr>\u003cth scope=\"col\">Object\u003c/th>\u003cth scope=\"col\">Time\u003c/th>\u003c/tr>\u003c/thead>\n  \u003ctbody>\u003ctr>\u003ctd>Moon\u003c/td>\u003ctd>21:00\u003c/td>\u003c/tr>\u003c/tbody>\n\u003c/table>", "\u003ctable>\n  \u003ctr>\u003cth scope=\"col\">Object\u003c/th>\u003cth scope=\"col\">Time\u003c/th>\u003c/tr>\n  \u003ctr>\u003ctd>Moon\u003c/td>\u003ctd>21:00\u003c/td>\u003c/tr>\n  \u003ctr>\u003ctd>Mars\u003c/td>\u003ctd>22:00\u003c/td>\u003c/tr>\n\u003c/table>"], "notes": ["Trong ví dụ này, một hàng trong bảng sắp xếp các ô của nó từ trái sang phải.", "Tiêu đề cột mô tả các ô bên dưới chúng. Phạm vi xác định mỗi tiêu đề là tiêu đề cột.", "Hàng thứ hai sử dụng các cột tương tự. Đọc xuống cột thời gian để so sánh các quan sát."], "focus": ["td", "th", "tr:last-child td:last-child"], "answer": 0}</script>
-</main>
+</main></div>
 </div>
 </body></html>

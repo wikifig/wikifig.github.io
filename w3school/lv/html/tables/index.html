@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#f5f4ed">
-<title>Lasiet tabulu pēc rindas un kolonnas · WikiFig</title>
+<title>Lasiet tabulu pēc rindas un kolonnas · HTML attēlos · WikiFig</title>
 <meta name="description" content="Šajā piemērā tabulas rinda rindo savas šūnas no kreisās uz labo pusi.">
 <link rel="canonical" href="https://wikifig.github.io/w3school/lv/html/tables/">
 <link rel="stylesheet" href="/w3school/assets/course.css">
@@ -32,7 +32,7 @@
 
 </header>
 <nav class="crumbs"><a class="" href="/w3school/lv/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/lv/html/">HTML</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/lv/html/tables/">Lasiet tabulu pēc rindas un kolonnas</a></nav>
-<main><div class="lesson-head"><h1>Lasiet tabulu pēc rindas un kolonnas</h1></div>
+<div class="course-layout"><details class="course-sidebar" open><summary title="Kursa izklāsts"><i class="sidebar-icon" aria-hidden="true"></i><span>Kursa izklāsts</span></summary><nav aria-label="Kursa izklāsts"><a class="lesson-link" href="/w3school/lv/html/"><span>Kursu apskats</span></a><section><h3>Struktūra un teksts</h3><a class="lesson-link" href="/w3school/lv/html/first-page/"><span class="ordinal">01</span><span>Kur sākas lapa?</span></a><a class="lesson-link" href="/w3school/lv/html/dom-tree/"><span class="ordinal">02</span><span>Kā birkas kļūst par koku?</span></a><a class="lesson-link" href="/w3school/lv/html/text/"><span class="ordinal">03</span><span>Piešķiriet vārdiem hierarhiju</span></a><a class="lesson-link" href="/w3school/lv/html/lists/"><span class="ordinal">04</span><span>Kad kārtībai ir nozīme?</span></a></section><section><h3>Saites un dati</h3><a class="lesson-link" href="/w3school/lv/html/links/"><span class="ordinal">05</span><span>Kā saite atrod savu mērķi?</span></a><a class="lesson-link" href="/w3school/lv/html/images/"><span class="ordinal">06</span><span>Kas notiek, ja trūkst attēla?</span></a><a class="lesson-link" href="/w3school/lv/html/tables/" aria-current="page"><span class="ordinal">07</span><span>Lasiet tabulu pēc rindas un kolonnas</span></a><a class="lesson-link" href="/w3school/lv/html/styles/"><span class="ordinal">08</span><span>Kuriem elementiem ir kopīgs stils?</span></a></section><section><h3>Izkārtojums un mijiedarbība</h3><a class="lesson-link" href="/w3school/lv/html/landmarks/"><span class="ordinal">09</span><span>Dodiet lapai karti</span></a><a class="lesson-link" href="/w3school/lv/html/forms/"><span class="ordinal">10</span><span>Pievienojiet etiķeti laukam</span></a><a class="lesson-link" href="/w3school/lv/html/details/"><span class="ordinal">11</span><span>Atklāj kādu slēptu novērojumu</span></a><a class="lesson-link" href="/w3school/lv/html/field-guide/"><span class="ordinal">12</span><span>Izveidojiet savu lauka ceļvedi</span></a></section></nav></details><main class="course-content"><div class="lesson-head"><h1>Lasiet tabulu pēc rindas un kolonnas</h1></div>
 <div class="steps" role="group" aria-label="Solis"><button class="step-button" type="button" data-step="0" aria-pressed="true"><span>01</span>Rinda</button><button class="step-button" type="button" data-step="1" aria-pressed="false"><span>02</span>Virsraksti</button><button class="step-button" type="button" data-step="2" aria-pressed="false"><span>03</span>Otrā rinda</button></div>
 <p class="step-note" aria-live="polite">Šajā piemērā tabulas rinda rindo savas šūnas no kreisās uz labo pusi.</p>
 <div class="lab">
@@ -52,6 +52,6 @@
 </section>
 <nav class="paging"><a href="/w3school/lv/html/images/"><small>Iepriekšējā nodarbība</small>Kas notiek, ja trūkst attēla?</a><a href="/w3school/lv/html/styles/"><small>Nākamā nodarbība</small>Kuriem elementiem ir kopīgs stils?</a></nav>
 <script type="application/json" id="lesson-model">{"edit": "Rediģēt HTML", "run": "Rādīt rezultātu", "correct": "Pareizi", "retry": "Mēģiniet vēlreiz", "examples": ["\u003ctable>\u003ctbody>\n  \u003ctr>\u003ctd>Moon\u003c/td>\u003ctd>21:00\u003c/td>\u003c/tr>\n\u003c/tbody>\u003c/table>", "\u003ctable>\n  \u003cthead>\u003ctr>\u003cth scope=\"col\">Object\u003c/th>\u003cth scope=\"col\">Time\u003c/th>\u003c/tr>\u003c/thead>\n  \u003ctbody>\u003ctr>\u003ctd>Moon\u003c/td>\u003ctd>21:00\u003c/td>\u003c/tr>\u003c/tbody>\n\u003c/table>", "\u003ctable>\n  \u003ctr>\u003cth scope=\"col\">Object\u003c/th>\u003cth scope=\"col\">Time\u003c/th>\u003c/tr>\n  \u003ctr>\u003ctd>Moon\u003c/td>\u003ctd>21:00\u003c/td>\u003c/tr>\n  \u003ctr>\u003ctd>Mars\u003c/td>\u003ctd>22:00\u003c/td>\u003c/tr>\n\u003c/table>"], "notes": ["Šajā piemērā tabulas rinda rindo savas šūnas no kreisās uz labo pusi.", "Kolonnu galvenes apraksta šūnas zem tām. Darbības joma identificē katru galveni kā kolonnas galveni.", "Otrajā rindā tiek izmantotas tās pašas kolonnas. Izlasiet laika kolonnu, lai salīdzinātu novērojumus."], "focus": ["td", "th", "tr:last-child td:last-child"], "answer": 0}</script>
-</main>
+</main></div>
 </div>
 </body></html>

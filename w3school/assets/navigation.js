@@ -1,5 +1,26 @@
 import {initializeLanguages, preferredLanguage} from '../../shared/i18n/picker.js';
 
+const sidebar = document.querySelector('.course-sidebar');
+if (sidebar) {
+  const desktop = matchMedia('(min-width: 901px)');
+  const preferenceKey = 'wikifig.courseSidebar';
+  function restoreSidebar() {
+    let expanded = true;
+    try { expanded = localStorage.getItem(preferenceKey) !== 'closed'; } catch {}
+    sidebar.open = desktop.matches && expanded;
+  }
+  restoreSidebar();
+  desktop.addEventListener('change', restoreSidebar);
+  window.addEventListener('pageshow', event => {
+    if (event.persisted) restoreSidebar();
+  });
+  sidebar.querySelector('summary').addEventListener('click', () => {
+    if (desktop.matches) {
+      try { localStorage.setItem(preferenceKey, sidebar.open ? 'closed' : 'open'); } catch {}
+    }
+  });
+}
+
 const language = document.documentElement.lang;
 if (document.body.dataset.entry !== undefined) {
   const response = await fetch(new URL('../../shared/i18n/languages.json', import.meta.url));

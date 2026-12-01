@@ -1,4 +1,5 @@
 """Build the localized course pages with Python 3, using only the standard library."""
+import gzip
 from html import escape
 import json
 from pathlib import Path
@@ -39,16 +40,27 @@ def overview(course, t, base):
     lessons = course['lessons']
     hero = (f'<div class="spread"><div><h1>{escape(t["title"])}</h1><p class="lead">{escape(t["intro"])}</p>'
             + link(base + lessons[0]['id'] + '/', t['start'], 'cta') + '</div>' + PLATE + '</div>')
-    groups = []
+    return hero + f'<p class="reference">{escape(t["source"])} · {link(SOURCE, "W3School HTML")}</p>'
+
+def course_layout(course, t, base, body, active=None):
+    def item(url, label, current, number=''):
+        state = ' aria-current="page"' if current else ''
+        ordinal = f'<span class="ordinal">{number}</span>' if number else ''
+        return f'<a class="lesson-link" href="{url}"{state}>{ordinal}<span>{escape(label)}</span></a>'
+
+    sections = [item(base, t['courseHome'], active is None)]
     for group in course['groups']:
         rows = []
-        for num, lesson in enumerate(lessons, 1):
+        for num, lesson in enumerate(course['lessons'], 1):
             if lesson['group'] == group:
                 key = lesson['id']
-                rows.append(f'<a class="lesson-link" href="{base}{key}/"><span class="ordinal">{num:02}</span>{escape(t[key])}</a>')
-        groups.append(f'<section class="group"><h3>{escape(t[group])}</h3>{"".join(rows)}</section>')
-    return (hero + f'<section class="outline"><h2>{escape(t["contents"])}</h2><div class="groups">{"".join(groups)}</div></section>'
-            + f'<p class="reference">{escape(t["source"])} · {link(SOURCE, "W3School HTML")}</p>')
+                rows.append(item(base + key + '/', t[key], key == active, f'{num:02}'))
+        sections.append(f'<section><h3>{escape(t[group])}</h3>{"".join(rows)}</section>')
+    title = escape(t['contents'])
+    return (f'<div class="course-layout"><details class="course-sidebar" open>'
+            f'<summary title="{title}"><i class="sidebar-icon" aria-hidden="true"></i><span>{title}</span></summary>'
+            f'<nav aria-label="{title}">{"".join(sections)}</nav></details>'
+            f'<main class="course-content">{body}</main></div>')
 
 def lesson_page(course, num, t, base):
     lessons = course['lessons']
@@ -99,6 +111,43 @@ def course_entry(course):
     target = '/w3school/en/' + suffix
     write('/w3school/' + suffix, f'''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{escape(course['label'])} · WikiFig</title><link rel="stylesheet" href="/w3school/assets/course.css"><script type="module" src="/w3school/assets/navigation.js"></script></head><body data-entry="{suffix}"><main class="shell"><h1>W3School</h1><p>{link(target, course["label"], "cta")}</p></main></body></html>''')
 
+XML = '<?xml version="1.0" encoding="UTF-8"?>\n'
+SITEMAP_NS = 'http://www.sitemaps.org/schemas/sitemap/0.9'
+
+def url_entry(path, alternates=''):
+    return f'<url><loc>{SITE}{escape(path)}</loc>{alternates}</url>\n'
+
+def urlset(entries):
+    return (XML + f'<urlset xmlns="{SITEMAP_NS}" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n'
+            + ''.join(entries) + '</urlset>\n')
+
+def write_sitemaps(tags, urls):
+    # Retain the previously published course sitemap URL for existing subscribers.
+    (ROOT/'sitemap.xml').write_text(urlset(url_entry(path) for path in urls))
+    (ROOT.parent/'sitemap-home.xml').write_text(urlset([url_entry('/'), url_entry('/w3school/')]))
+    maps = ['/sitemap-home.xml']
+    localized = {tag: [] for tag in tags}
+    for path in urls:
+        if path != '/w3school/':
+            _, _, tag, topic = path.split('/', 3)
+            localized[tag].append(topic)
+
+    # Google accepts two-letter primary language codes, including script variants.
+    supported = [tag for tag in tags if len(tag.split('-')[0]) == 2]
+    annotations = {}
+    for topic in localized['en']:
+        variants = [(tag, f'/w3school/{tag}/{topic}') for tag in supported]
+        variants.append(('x-default', f'/w3school/en/{topic}'))
+        annotations[topic] = ''.join(f'<xhtml:link rel="alternate" hreflang="{tag}" href="{SITE}{escape(path)}"/>'
+                                     for tag, path in variants)
+    for tag, topics in localized.items():
+        base = f'/w3school/{tag}/'
+        entries = [url_entry(base + topic, annotations[topic] if tag in supported else '') for topic in topics]
+        (ROOT/tag/'sitemap.xml.gz').write_bytes(gzip.compress(urlset(entries).encode(), mtime=0))
+        maps.append(base + 'sitemap.xml.gz')
+    index = ''.join(f'<sitemap><loc>{SITE}{path}</loc></sitemap>\n' for path in maps)
+    (ROOT.parent/'sitemap.xml').write_text(XML + f'<sitemapindex xmlns="{SITEMAP_NS}">\n{index}</sitemapindex>\n')
+
 def build():
     tags = load(ROOT.parent/'shared/i18n/languages.json')
     courses = [load(p) for p in sorted((ROOT/'courses').glob('*/course.json'))]
@@ -119,22 +168,24 @@ def build():
             t = load(ROOT/'courses'/slug/'locales'/f'{tag}.json')
             cards.append(course_card(course, t, base))
             course_crumbs = crumbs + [(base, course['label'])]
-            page(tag, base, t['title'], t['intro'], course_crumbs, overview(course,t,base))
+            page(tag, base, t['title'], t['intro'], course_crumbs, course_layout(course, t, base, overview(course,t,base)))
             urls.append(base)
             for num, lesson in enumerate(course['lessons']):
                 key = lesson['id']
                 route = base + key + '/'
-                page(tag,route,t[key],t[key+'.1.note'],course_crumbs+[(route,t[key])],lesson_page(course,num,t,base),True)
+                body = course_layout(course, t, base, lesson_page(course,num,t,base), active=key)
+                page(tag, route, t[key] + ' · ' + t['title'], t[key+'.1.note'],
+                     course_crumbs + [(route,t[key])], body, True)
                 urls.append(route)
         copy = catalog_text[tag]
-        body = catalog_body(copy, cards, upcoming)
+        body = '<main>' + catalog_body(copy, cards, upcoming) + '</main>'
         hub_crumbs = [('/', 'WikiFig'), (project, 'W3School')]
-        page(tag, project, 'W3School', copy['intro'], hub_crumbs, body)
+        page(tag, project, 'W3School · ' + copy['available'], copy['intro'], hub_crumbs, body)
         if tag == 'en':
-            page(tag, '/w3school/', 'W3School', copy['intro'], hub_crumbs, body, entry_suffix='')
+            page(tag, '/w3school/', 'W3School · ' + copy['available'], copy['intro'], hub_crumbs, body, entry_suffix='')
             urls.append('/w3school/')
         urls.append(project)
-    (ROOT/'sitemap.xml').write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+''.join(f'<url><loc>{SITE}{u}</loc></url>\n' for u in urls)+'</urlset>\n')
-    print(f'Generated {len(urls)} localized pages for {len(tags)} locales.')
+    write_sitemaps(tags, urls)
+    print(f'Generated course pages and sitemaps for {len(tags)} locales.')
 if __name__ == '__main__':
     build()

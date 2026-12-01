@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#f5f4ed">
-<title>อ่านตารางทีละแถวและคอลัมน์ · WikiFig</title>
+<title>อ่านตารางทีละแถวและคอลัมน์ · HTML ในภาพ · WikiFig</title>
 <meta name="description" content="แถวของตารางจะเรียงเซลล์จากซ้ายไปขวาในตัวอย่างนี้">
 <link rel="canonical" href="https://wikifig.github.io/w3school/th/html/tables/">
 <link rel="stylesheet" href="/w3school/assets/course.css">
@@ -32,7 +32,7 @@
 
 </header>
 <nav class="crumbs"><a class="" href="/w3school/th/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/th/html/">HTML</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/th/html/tables/">อ่านตารางทีละแถวและคอลัมน์</a></nav>
-<main><div class="lesson-head"><h1>อ่านตารางทีละแถวและคอลัมน์</h1></div>
+<div class="course-layout"><details class="course-sidebar" open><summary title="โครงร่างหลักสูตร"><i class="sidebar-icon" aria-hidden="true"></i><span>โครงร่างหลักสูตร</span></summary><nav aria-label="โครงร่างหลักสูตร"><a class="lesson-link" href="/w3school/th/html/"><span>ภาพรวมหลักสูตร</span></a><section><h3>โครงสร้างและข้อความ</h3><a class="lesson-link" href="/w3school/th/html/first-page/"><span class="ordinal">01</span><span>เพจเริ่มต้นที่ไหน?</span></a><a class="lesson-link" href="/w3school/th/html/dom-tree/"><span class="ordinal">02</span><span>แท็กจะกลายเป็นต้นไม้ได้อย่างไร</span></a><a class="lesson-link" href="/w3school/th/html/text/"><span class="ordinal">03</span><span>ให้คำมีลำดับชั้น</span></a><a class="lesson-link" href="/w3school/th/html/lists/"><span class="ordinal">04</span><span>คำสั่งซื้อมีความสำคัญเมื่อใด?</span></a></section><section><h3>ลิงค์และข้อมูล</h3><a class="lesson-link" href="/w3school/th/html/links/"><span class="ordinal">05</span><span>ลิงค์ค้นหาเป้าหมายได้อย่างไร?</span></a><a class="lesson-link" href="/w3school/th/html/images/"><span class="ordinal">06</span><span>จะเกิดอะไรขึ้นหากภาพหายไป?</span></a><a class="lesson-link" href="/w3school/th/html/tables/" aria-current="page"><span class="ordinal">07</span><span>อ่านตารางทีละแถวและคอลัมน์</span></a><a class="lesson-link" href="/w3school/th/html/styles/"><span class="ordinal">08</span><span>องค์ประกอบใดมีสไตล์เหมือนกัน?</span></a></section><section><h3>เค้าโครงและการโต้ตอบ</h3><a class="lesson-link" href="/w3school/th/html/landmarks/"><span class="ordinal">09</span><span>มอบแผนที่ให้กับเพจ</span></a><a class="lesson-link" href="/w3school/th/html/forms/"><span class="ordinal">10</span><span>เชื่อมต่อป้ายกำกับกับฟิลด์</span></a><a class="lesson-link" href="/w3school/th/html/details/"><span class="ordinal">11</span><span>เผยข้อสังเกตที่ซ่อนอยู่</span></a><a class="lesson-link" href="/w3school/th/html/field-guide/"><span class="ordinal">12</span><span>สร้างคู่มือภาคสนามของคุณเอง</span></a></section></nav></details><main class="course-content"><div class="lesson-head"><h1>อ่านตารางทีละแถวและคอลัมน์</h1></div>
 <div class="steps" role="group" aria-label="ขั้นตอน"><button class="step-button" type="button" data-step="0" aria-pressed="true"><span>01</span>แถว</button><button class="step-button" type="button" data-step="1" aria-pressed="false"><span>02</span>ส่วนหัว</button><button class="step-button" type="button" data-step="2" aria-pressed="false"><span>03</span>แถวที่สอง</button></div>
 <p class="step-note" aria-live="polite">แถวของตารางจะเรียงเซลล์จากซ้ายไปขวาในตัวอย่างนี้</p>
 <div class="lab">
@@ -52,6 +52,6 @@
 </section>
 <nav class="paging"><a href="/w3school/th/html/images/"><small>บทเรียนก่อนหน้า</small>จะเกิดอะไรขึ้นหากภาพหายไป?</a><a href="/w3school/th/html/styles/"><small>บทเรียนถัดไป</small>องค์ประกอบใดมีสไตล์เหมือนกัน?</a></nav>
 <script type="application/json" id="lesson-model">{"edit": "แก้ไข HTML", "run": "แสดงผล", "correct": "ถูกต้อง", "retry": "ลองอีกครั้ง", "examples": ["\u003ctable>\u003ctbody>\n  \u003ctr>\u003ctd>Moon\u003c/td>\u003ctd>21:00\u003c/td>\u003c/tr>\n\u003c/tbody>\u003c/table>", "\u003ctable>\n  \u003cthead>\u003ctr>\u003cth scope=\"col\">Object\u003c/th>\u003cth scope=\"col\">Time\u003c/th>\u003c/tr>\u003c/thead>\n  \u003ctbody>\u003ctr>\u003ctd>Moon\u003c/td>\u003ctd>21:00\u003c/td>\u003c/tr>\u003c/tbody>\n\u003c/table>", "\u003ctable>\n  \u003ctr>\u003cth scope=\"col\">Object\u003c/th>\u003cth scope=\"col\">Time\u003c/th>\u003c/tr>\n  \u003ctr>\u003ctd>Moon\u003c/td>\u003ctd>21:00\u003c/td>\u003c/tr>\n  \u003ctr>\u003ctd>Mars\u003c/td>\u003ctd>22:00\u003c/td>\u003c/tr>\n\u003c/table>"], "notes": ["แถวของตารางจะเรียงเซลล์จากซ้ายไปขวาในตัวอย่างนี้", "ส่วนหัวของคอลัมน์จะอธิบายเซลล์ที่อยู่ด้านล่าง ขอบเขตระบุแต่ละส่วนหัวเป็นส่วนหัวของคอลัมน์", "แถวที่สองใช้คอลัมน์เดียวกัน อ่านคอลัมน์เวลาเพื่อเปรียบเทียบการสังเกต"], "focus": ["td", "th", "tr:last-child td:last-child"], "answer": 0}</script>
-</main>
+</main></div>
 </div>
 </body></html>

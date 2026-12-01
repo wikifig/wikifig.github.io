@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#f5f4ed">
-<title>Прачытайце табліцу па радках і слупках · WikiFig</title>
+<title>Прачытайце табліцу па радках і слупках · HTML у малюнках · WikiFig</title>
 <meta name="description" content="У гэтым прыкладзе радок табліцы выстройвае ячэйкі злева направа.">
 <link rel="canonical" href="https://wikifig.github.io/w3school/be/html/tables/">
 <link rel="stylesheet" href="/w3school/assets/course.css">
@@ -32,7 +32,7 @@
 
 </header>
 <nav class="crumbs"><a class="" href="/w3school/be/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/be/html/">HTML</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/be/html/tables/">Прачытайце табліцу па радках і слупках</a></nav>
-<main><div class="lesson-head"><h1>Прачытайце табліцу па радках і слупках</h1></div>
+<div class="course-layout"><details class="course-sidebar" open><summary title="Канспект курса"><i class="sidebar-icon" aria-hidden="true"></i><span>Канспект курса</span></summary><nav aria-label="Канспект курса"><a class="lesson-link" href="/w3school/be/html/"><span>Агляд курса</span></a><section><h3>Структура і тэкст</h3><a class="lesson-link" href="/w3school/be/html/first-page/"><span class="ordinal">01</span><span>Дзе пачынаецца старонка?</span></a><a class="lesson-link" href="/w3school/be/html/dom-tree/"><span class="ordinal">02</span><span>Як тэгі становяцца дрэвам?</span></a><a class="lesson-link" href="/w3school/be/html/text/"><span class="ordinal">03</span><span>Надайце словам іерархію</span></a><a class="lesson-link" href="/w3school/be/html/lists/"><span class="ordinal">04</span><span>Калі парадак мае значэнне?</span></a></section><section><h3>Спасылкі і дадзеныя</h3><a class="lesson-link" href="/w3school/be/html/links/"><span class="ordinal">05</span><span>Як спасылка знаходзіць мэта?</span></a><a class="lesson-link" href="/w3school/be/html/images/"><span class="ordinal">06</span><span>Што адбудзецца, калі выява адсутнічае?</span></a><a class="lesson-link" href="/w3school/be/html/tables/" aria-current="page"><span class="ordinal">07</span><span>Прачытайце табліцу па радках і слупках</span></a><a class="lesson-link" href="/w3school/be/html/styles/"><span class="ordinal">08</span><span>Якія элементы маюць агульны стыль?</span></a></section><section><h3>Макет і ўзаемадзеянне</h3><a class="lesson-link" href="/w3school/be/html/landmarks/"><span class="ordinal">09</span><span>Дайце старонцы карту</span></a><a class="lesson-link" href="/w3school/be/html/forms/"><span class="ordinal">10</span><span>Злучыце ярлык з полем</span></a><a class="lesson-link" href="/w3school/be/html/details/"><span class="ordinal">11</span><span>Выявіць схаванае назіранне</span></a><a class="lesson-link" href="/w3school/be/html/field-guide/"><span class="ordinal">12</span><span>Стварыце свой уласны палявы гід</span></a></section></nav></details><main class="course-content"><div class="lesson-head"><h1>Прачытайце табліцу па радках і слупках</h1></div>
 <div class="steps" role="group" aria-label="Крок"><button class="step-button" type="button" data-step="0" aria-pressed="true"><span>01</span>Веславаць</button><button class="step-button" type="button" data-step="1" aria-pressed="false"><span>02</span>Загалоўкі</button><button class="step-button" type="button" data-step="2" aria-pressed="false"><span>03</span>Другі шэраг</button></div>
 <p class="step-note" aria-live="polite">У гэтым прыкладзе радок табліцы выстройвае ячэйкі злева направа.</p>
 <div class="lab">
@@ -52,6 +52,6 @@
 </section>
 <nav class="paging"><a href="/w3school/be/html/images/"><small>Папярэдні ўрок</small>Што адбудзецца, калі выява адсутнічае?</a><a href="/w3school/be/html/styles/"><small>Наступны ўрок</small>Якія элементы маюць агульны стыль?</a></nav>
 <script type="application/json" id="lesson-model">{"edit": "Рэдагаваць HTML", "run": "Паказаць вынік", "correct": "Правільна", "retry": "Паспрабуйце яшчэ раз", "examples": ["\u003ctable>\u003ctbody>\n  \u003ctr>\u003ctd>Moon\u003c/td>\u003ctd>21:00\u003c/td>\u003c/tr>\n\u003c/tbody>\u003c/table>", "\u003ctable>\n  \u003cthead>\u003ctr>\u003cth scope=\"col\">Object\u003c/th>\u003cth scope=\"col\">Time\u003c/th>\u003c/tr>\u003c/thead>\n  \u003ctbody>\u003ctr>\u003ctd>Moon\u003c/td>\u003ctd>21:00\u003c/td>\u003c/tr>\u003c/tbody>\n\u003c/table>", "\u003ctable>\n  \u003ctr>\u003cth scope=\"col\">Object\u003c/th>\u003cth scope=\"col\">Time\u003c/th>\u003c/tr>\n  \u003ctr>\u003ctd>Moon\u003c/td>\u003ctd>21:00\u003c/td>\u003c/tr>\n  \u003ctr>\u003ctd>Mars\u003c/td>\u003ctd>22:00\u003c/td>\u003c/tr>\n\u003c/table>"], "notes": ["У гэтым прыкладзе радок табліцы выстройвае ячэйкі злева направа.", "Загалоўкі слупкоў апісваюць ячэйкі пад імі. Вобласць вызначае кожны загаловак як загаловак слупка.", "У другім радку выкарыстоўваюцца тыя ж слупкі. Прачытайце слупок часу, каб параўнаць назіранні."], "focus": ["td", "th", "tr:last-child td:last-child"], "answer": 0}</script>
-</main>
+</main></div>
 </div>
 </body></html>

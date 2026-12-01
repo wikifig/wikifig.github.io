@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#f5f4ed">
-<title>เชื่อมต่อป้ายกำกับกับฟิลด์ · WikiFig</title>
+<title>เชื่อมต่อป้ายกำกับกับฟิลด์ · HTML ในภาพ · WikiFig</title>
 <meta name="description" content="อินพุตยอมรับข้อความ โดยตัวมันเองไม่ได้บอกผู้อ่านว่าจะป้อนอะไร">
 <link rel="canonical" href="https://wikifig.github.io/w3school/th/html/forms/">
 <link rel="stylesheet" href="/w3school/assets/course.css">
@@ -32,7 +32,7 @@
 
 </header>
 <nav class="crumbs"><a class="" href="/w3school/th/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/th/html/">HTML</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/th/html/forms/">เชื่อมต่อป้ายกำกับกับฟิลด์</a></nav>
-<main><div class="lesson-head"><h1>เชื่อมต่อป้ายกำกับกับฟิลด์</h1></div>
+<div class="course-layout"><details class="course-sidebar" open><summary title="โครงร่างหลักสูตร"><i class="sidebar-icon" aria-hidden="true"></i><span>โครงร่างหลักสูตร</span></summary><nav aria-label="โครงร่างหลักสูตร"><a class="lesson-link" href="/w3school/th/html/"><span>ภาพรวมหลักสูตร</span></a><section><h3>โครงสร้างและข้อความ</h3><a class="lesson-link" href="/w3school/th/html/first-page/"><span class="ordinal">01</span><span>เพจเริ่มต้นที่ไหน?</span></a><a class="lesson-link" href="/w3school/th/html/dom-tree/"><span class="ordinal">02</span><span>แท็กจะกลายเป็นต้นไม้ได้อย่างไร</span></a><a class="lesson-link" href="/w3school/th/html/text/"><span class="ordinal">03</span><span>ให้คำมีลำดับชั้น</span></a><a class="lesson-link" href="/w3school/th/html/lists/"><span class="ordinal">04</span><span>คำสั่งซื้อมีความสำคัญเมื่อใด?</span></a></section><section><h3>ลิงค์และข้อมูล</h3><a class="lesson-link" href="/w3school/th/html/links/"><span class="ordinal">05</span><span>ลิงค์ค้นหาเป้าหมายได้อย่างไร?</span></a><a class="lesson-link" href="/w3school/th/html/images/"><span class="ordinal">06</span><span>จะเกิดอะไรขึ้นหากภาพหายไป?</span></a><a class="lesson-link" href="/w3school/th/html/tables/"><span class="ordinal">07</span><span>อ่านตารางทีละแถวและคอลัมน์</span></a><a class="lesson-link" href="/w3school/th/html/styles/"><span class="ordinal">08</span><span>องค์ประกอบใดมีสไตล์เหมือนกัน?</span></a></section><section><h3>เค้าโครงและการโต้ตอบ</h3><a class="lesson-link" href="/w3school/th/html/landmarks/"><span class="ordinal">09</span><span>มอบแผนที่ให้กับเพจ</span></a><a class="lesson-link" href="/w3school/th/html/forms/" aria-current="page"><span class="ordinal">10</span><span>เชื่อมต่อป้ายกำกับกับฟิลด์</span></a><a class="lesson-link" href="/w3school/th/html/details/"><span class="ordinal">11</span><span>เผยข้อสังเกตที่ซ่อนอยู่</span></a><a class="lesson-link" href="/w3school/th/html/field-guide/"><span class="ordinal">12</span><span>สร้างคู่มือภาคสนามของคุณเอง</span></a></section></nav></details><main class="course-content"><div class="lesson-head"><h1>เชื่อมต่อป้ายกำกับกับฟิลด์</h1></div>
 <div class="steps" role="group" aria-label="ขั้นตอน"><button class="step-button" type="button" data-step="0" aria-pressed="true"><span>01</span>สนาม</button><button class="step-button" type="button" data-step="1" aria-pressed="false"><span>02</span>ป้ายกำกับ</button><button class="step-button" type="button" data-step="2" aria-pressed="false"><span>03</span>การตรวจสอบ</button></div>
 <p class="step-note" aria-live="polite">อินพุตยอมรับข้อความ โดยตัวมันเองไม่ได้บอกผู้อ่านว่าจะป้อนอะไร</p>
 <div class="lab">
@@ -50,6 +50,6 @@
 </section>
 <nav class="paging"><a href="/w3school/th/html/landmarks/"><small>บทเรียนก่อนหน้า</small>มอบแผนที่ให้กับเพจ</a><a href="/w3school/th/html/details/"><small>บทเรียนถัดไป</small>เผยข้อสังเกตที่ซ่อนอยู่</a></nav>
 <script type="application/json" id="lesson-model">{"edit": "แก้ไข HTML", "run": "แสดงผล", "correct": "ถูกต้อง", "retry": "ลองอีกครั้ง", "examples": ["\u003cinput id=\"observer\" name=\"observer\">", "\u003clabel for=\"observer\">Observer\u003c/label>\n\u003cinput id=\"observer\" name=\"observer\">", "\u003cform>\n  \u003clabel for=\"observer\">Observer\u003c/label>\n  \u003cinput id=\"observer\" name=\"observer\" required>\n  \u003cbutton>Save\u003c/button>\n\u003c/form>"], "notes": ["อินพุตยอมรับข้อความ โดยตัวมันเองไม่ได้บอกผู้อ่านว่าจะป้อนอะไร", "คลิกที่ป้ายกำกับ ตัวระบุที่ตรงกันจะย้ายโฟกัสไปที่อินพุต", "ลองบันทึกแบบฟอร์มเปล่า จากนั้นป้อนชื่อ จำเป็นทำให้เบราว์เซอร์ตรวจสอบฟิลด์ก่อนส่ง"], "focus": ["input", "label", "input"], "answer": 1}</script>
-</main>
+</main></div>
 </div>
 </body></html>

@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#f5f4ed">
-<title>행과 열별로 테이블 읽기 · WikiFig</title>
+<title>행과 열별로 테이블 읽기 · 사진 속의 HTML · WikiFig</title>
 <meta name="description" content="이 예에서 테이블 행은 셀을 왼쪽에서 오른쪽으로 정렬합니다.">
 <link rel="canonical" href="https://wikifig.github.io/w3school/ko/html/tables/">
 <link rel="stylesheet" href="/w3school/assets/course.css">
@@ -32,7 +32,7 @@
 
 </header>
 <nav class="crumbs"><a class="" href="/w3school/ko/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/ko/html/">HTML</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/ko/html/tables/">행과 열별로 테이블 읽기</a></nav>
-<main><div class="lesson-head"><h1>행과 열별로 테이블 읽기</h1></div>
+<div class="course-layout"><details class="course-sidebar" open><summary title="코스개요"><i class="sidebar-icon" aria-hidden="true"></i><span>코스개요</span></summary><nav aria-label="코스개요"><a class="lesson-link" href="/w3school/ko/html/"><span>코스 개요</span></a><section><h3>구조와 텍스트</h3><a class="lesson-link" href="/w3school/ko/html/first-page/"><span class="ordinal">01</span><span>페이지는 어디에서 시작되나요?</span></a><a class="lesson-link" href="/w3school/ko/html/dom-tree/"><span class="ordinal">02</span><span>태그는 어떻게 나무가 되나요?</span></a><a class="lesson-link" href="/w3school/ko/html/text/"><span class="ordinal">03</span><span>단어에 계층 구조 부여</span></a><a class="lesson-link" href="/w3school/ko/html/lists/"><span class="ordinal">04</span><span>순서는 언제 중요합니까?</span></a></section><section><h3>링크 및 데이터</h3><a class="lesson-link" href="/w3school/ko/html/links/"><span class="ordinal">05</span><span>링크는 어떻게 대상을 찾나요?</span></a><a class="lesson-link" href="/w3school/ko/html/images/"><span class="ordinal">06</span><span>이미지가 누락되면 어떻게 되나요?</span></a><a class="lesson-link" href="/w3school/ko/html/tables/" aria-current="page"><span class="ordinal">07</span><span>행과 열별로 테이블 읽기</span></a><a class="lesson-link" href="/w3school/ko/html/styles/"><span class="ordinal">08</span><span>어떤 요소가 스타일을 공유합니까?</span></a></section><section><h3>레이아웃과 상호작용</h3><a class="lesson-link" href="/w3school/ko/html/landmarks/"><span class="ordinal">09</span><span>페이지에 지도 제공</span></a><a class="lesson-link" href="/w3school/ko/html/forms/"><span class="ordinal">10</span><span>필드에 레이블 연결</span></a><a class="lesson-link" href="/w3school/ko/html/details/"><span class="ordinal">11</span><span>숨겨진 관찰을 밝혀라</span></a><a class="lesson-link" href="/w3school/ko/html/field-guide/"><span class="ordinal">12</span><span>나만의 현장 가이드 만들기</span></a></section></nav></details><main class="course-content"><div class="lesson-head"><h1>행과 열별로 테이블 읽기</h1></div>
 <div class="steps" role="group" aria-label="단계"><button class="step-button" type="button" data-step="0" aria-pressed="true"><span>01</span>행</button><button class="step-button" type="button" data-step="1" aria-pressed="false"><span>02</span>헤더</button><button class="step-button" type="button" data-step="2" aria-pressed="false"><span>03</span>두 번째 행</button></div>
 <p class="step-note" aria-live="polite">이 예에서 테이블 행은 셀을 왼쪽에서 오른쪽으로 정렬합니다.</p>
 <div class="lab">
@@ -52,6 +52,6 @@
 </section>
 <nav class="paging"><a href="/w3school/ko/html/images/"><small>이전 수업</small>이미지가 누락되면 어떻게 되나요?</a><a href="/w3school/ko/html/styles/"><small>다음 수업</small>어떤 요소가 스타일을 공유합니까?</a></nav>
 <script type="application/json" id="lesson-model">{"edit": "HTML 편집", "run": "결과 표시", "correct": "맞다", "retry": "다시 시도하세요", "examples": ["\u003ctable>\u003ctbody>\n  \u003ctr>\u003ctd>Moon\u003c/td>\u003ctd>21:00\u003c/td>\u003c/tr>\n\u003c/tbody>\u003c/table>", "\u003ctable>\n  \u003cthead>\u003ctr>\u003cth scope=\"col\">Object\u003c/th>\u003cth scope=\"col\">Time\u003c/th>\u003c/tr>\u003c/thead>\n  \u003ctbody>\u003ctr>\u003ctd>Moon\u003c/td>\u003ctd>21:00\u003c/td>\u003c/tr>\u003c/tbody>\n\u003c/table>", "\u003ctable>\n  \u003ctr>\u003cth scope=\"col\">Object\u003c/th>\u003cth scope=\"col\">Time\u003c/th>\u003c/tr>\n  \u003ctr>\u003ctd>Moon\u003c/td>\u003ctd>21:00\u003c/td>\u003c/tr>\n  \u003ctr>\u003ctd>Mars\u003c/td>\u003ctd>22:00\u003c/td>\u003c/tr>\n\u003c/table>"], "notes": ["이 예에서 테이블 행은 셀을 왼쪽에서 오른쪽으로 정렬합니다.", "열 머리글은 그 아래의 셀을 설명합니다. 범위는 각 헤더를 열 헤더로 식별합니다.", "두 번째 행은 동일한 열을 사용합니다. 관찰 내용을 비교하려면 시간 열을 읽어보세요."], "focus": ["td", "th", "tr:last-child td:last-child"], "answer": 0}</script>
-</main>
+</main></div>
 </div>
 </body></html>

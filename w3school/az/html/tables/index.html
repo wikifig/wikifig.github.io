@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#f5f4ed">
-<title>Cədvəli satır və sütun oxuyun · WikiFig</title>
+<title>Cədvəli satır və sütun oxuyun · Şəkillərdə HTML · WikiFig</title>
 <meta name="description" content="Cədvəl sırası bu nümunədə xanalarını soldan sağa düzür.">
 <link rel="canonical" href="https://wikifig.github.io/w3school/az/html/tables/">
 <link rel="stylesheet" href="/w3school/assets/course.css">
@@ -32,7 +32,7 @@
 
 </header>
 <nav class="crumbs"><a class="" href="/w3school/az/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/az/html/">HTML</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/az/html/tables/">Cədvəli satır və sütun oxuyun</a></nav>
-<main><div class="lesson-head"><h1>Cədvəli satır və sütun oxuyun</h1></div>
+<div class="course-layout"><details class="course-sidebar" open><summary title="Kursun xülasəsi"><i class="sidebar-icon" aria-hidden="true"></i><span>Kursun xülasəsi</span></summary><nav aria-label="Kursun xülasəsi"><a class="lesson-link" href="/w3school/az/html/"><span>Kursun icmalı</span></a><section><h3>Struktur və mətn</h3><a class="lesson-link" href="/w3school/az/html/first-page/"><span class="ordinal">01</span><span>Səhifə haradan başlayır?</span></a><a class="lesson-link" href="/w3school/az/html/dom-tree/"><span class="ordinal">02</span><span>Etiketlər necə ağaca çevrilir?</span></a><a class="lesson-link" href="/w3school/az/html/text/"><span class="ordinal">03</span><span>Sözlərə bir iyerarxiya verin</span></a><a class="lesson-link" href="/w3school/az/html/lists/"><span class="ordinal">04</span><span>Sifariş nə vaxt vacibdir?</span></a></section><section><h3>Bağlantılar və məlumatlar</h3><a class="lesson-link" href="/w3school/az/html/links/"><span class="ordinal">05</span><span>Link öz hədəfini necə tapır?</span></a><a class="lesson-link" href="/w3school/az/html/images/"><span class="ordinal">06</span><span>Şəkil yoxdursa nə olar?</span></a><a class="lesson-link" href="/w3school/az/html/tables/" aria-current="page"><span class="ordinal">07</span><span>Cədvəli satır və sütun oxuyun</span></a><a class="lesson-link" href="/w3school/az/html/styles/"><span class="ordinal">08</span><span>Hansı elementlər üslubu bölüşür?</span></a></section><section><h3>Layout və qarşılıqlı əlaqə</h3><a class="lesson-link" href="/w3school/az/html/landmarks/"><span class="ordinal">09</span><span>Səhifəyə xəritə verin</span></a><a class="lesson-link" href="/w3school/az/html/forms/"><span class="ordinal">10</span><span>Etiketi sahəyə qoşun</span></a><a class="lesson-link" href="/w3school/az/html/details/"><span class="ordinal">11</span><span>Gizli müşahidəni üzə çıxarın</span></a><a class="lesson-link" href="/w3school/az/html/field-guide/"><span class="ordinal">12</span><span>Öz sahə bələdçinizi yaradın</span></a></section></nav></details><main class="course-content"><div class="lesson-head"><h1>Cədvəli satır və sütun oxuyun</h1></div>
 <div class="steps" role="group" aria-label="addım"><button class="step-button" type="button" data-step="0" aria-pressed="true"><span>01</span>Sıra</button><button class="step-button" type="button" data-step="1" aria-pressed="false"><span>02</span>Başlıqlar</button><button class="step-button" type="button" data-step="2" aria-pressed="false"><span>03</span>İkinci sıra</button></div>
 <p class="step-note" aria-live="polite">Cədvəl sırası bu nümunədə xanalarını soldan sağa düzür.</p>
 <div class="lab">
@@ -52,6 +52,6 @@
 </section>
 <nav class="paging"><a href="/w3school/az/html/images/"><small>Əvvəlki dərs</small>Şəkil yoxdursa nə olar?</a><a href="/w3school/az/html/styles/"><small>Növbəti dərs</small>Hansı elementlər üslubu bölüşür?</a></nav>
 <script type="application/json" id="lesson-model">{"edit": "HTML redaktə edin", "run": "Nəticəni göstər", "correct": "Düzgün", "retry": "Yenidən cəhd edin", "examples": ["\u003ctable>\u003ctbody>\n  \u003ctr>\u003ctd>Moon\u003c/td>\u003ctd>21:00\u003c/td>\u003c/tr>\n\u003c/tbody>\u003c/table>", "\u003ctable>\n  \u003cthead>\u003ctr>\u003cth scope=\"col\">Object\u003c/th>\u003cth scope=\"col\">Time\u003c/th>\u003c/tr>\u003c/thead>\n  \u003ctbody>\u003ctr>\u003ctd>Moon\u003c/td>\u003ctd>21:00\u003c/td>\u003c/tr>\u003c/tbody>\n\u003c/table>", "\u003ctable>\n  \u003ctr>\u003cth scope=\"col\">Object\u003c/th>\u003cth scope=\"col\">Time\u003c/th>\u003c/tr>\n  \u003ctr>\u003ctd>Moon\u003c/td>\u003ctd>21:00\u003c/td>\u003c/tr>\n  \u003ctr>\u003ctd>Mars\u003c/td>\u003ctd>22:00\u003c/td>\u003c/tr>\n\u003c/table>"], "notes": ["Cədvəl sırası bu nümunədə xanalarını soldan sağa düzür.", "Sütun başlıqları onların altındakı xanaları təsvir edir. Əhatə dairəsi hər bir başlığı sütun başlığı kimi müəyyən edir.", "İkinci sıra eyni sütunlardan istifadə edir. Müşahidələri müqayisə etmək üçün vaxt sütununu oxuyun."], "focus": ["td", "th", "tr:last-child td:last-child"], "answer": 0}</script>
-</main>
+</main></div>
 </div>
 </body></html>
