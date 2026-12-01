@@ -1,0 +1,11 @@
+#include <stdio.h>
+
+int main(void) {
+    int stack[3] = {0};
+    size_t count = 0;
+    stack[count++] = 4;
+    stack[count++] = 9;
+    int top = stack[--count];
+    printf("%d %zu\n", top, count);
+    return 0;
+}

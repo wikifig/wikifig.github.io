@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="de" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>Templates, Iteratoren und Lambdas · C++ in Bildern · WikiFig</title>
+<meta name="description" content="Der Compiler leitet den Typ aus dem jeweiligen Argumentpaar ab. Bei Zeichenketten gilt lexikografische Reihenfolge.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/de/cpp/generic/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/trace.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/de/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/de/cpp/">C++</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/de/cpp/generic/">Templates, Iteratoren und Lambdas</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="Kursübersicht"><i class="sidebar-icon" aria-hidden="true"></i><span>Kursübersicht</span></summary><nav aria-label="Kursübersicht"><a class="lesson-link" href="/w3school/de/cpp/"><span>Kursübersicht</span></a><section><h3>Einstieg</h3><a class="lesson-link" href="/w3school/de/cpp/first-program/"><span class="ordinal">01</span><span>Ein Programm bauen und Text austauschen</span></a><a class="lesson-link" href="/w3school/de/cpp/types/"><span class="ordinal">02</span><span>Typen, Rechenoperationen und Referenzen</span></a><a class="lesson-link" href="/w3school/de/cpp/control-flow/"><span class="ordinal">03</span><span>Verzweigungen und Schleifen</span></a><a class="lesson-link" href="/w3school/de/cpp/functions/"><span class="ordinal">04</span><span>Funktionen und Aufrufstapel</span></a><a class="lesson-link" href="/w3school/de/cpp/sequences/"><span class="ordinal">05</span><span>Zeichenketten, Arrays und Vektoren</span></a></section><section><h3>Sprachtechniken</h3><a class="lesson-link" href="/w3school/de/cpp/collections/"><span class="ordinal">06</span><span>Einen Container auswählen</span></a><a class="lesson-link" href="/w3school/de/cpp/classes/"><span class="ordinal">07</span><span>Objekte, Konstruktoren und Operatoren</span></a><a class="lesson-link" href="/w3school/de/cpp/polymorphism/"><span class="ordinal">08</span><span>Vererbung und dynamische Methodenwahl</span></a><a class="lesson-link" href="/w3school/de/cpp/ownership/"><span class="ordinal">09</span><span>Zeiger, Lebensdauer und Besitz</span></a><a class="lesson-link" href="/w3school/de/cpp/generic/" aria-current="page"><span class="ordinal">10</span><span>Templates, Iteratoren und Lambdas</span></a><div class="topic-links" role="group" aria-label="Themen in diesem Kapitel"><a class="" href="#template">Eine Funktion für zwei Typen verwenden</a><a class="" href="#iterators">Mit einem Iterator durch einen Bereich gehen</a><a class="" href="#lambda">Einen Grenzwert im Prädikat festhalten</a></div><a class="lesson-link" href="/w3school/de/cpp/algorithms/"><span class="ordinal">11</span><span>Sortieren, suchen und zusammenfassen</span></a></section><section><h3>Projekte und Übungen</h3><a class="lesson-link" href="/w3school/de/cpp/streams-errors/"><span class="ordinal">12</span><span>Dateien, Eingabe und Fehlerpfade</span></a><a class="lesson-link" href="/w3school/de/cpp/projects/"><span class="ordinal">13</span><span>Drei kleine Programme</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>Templates, Iteratoren und Lambdas</h1></header><section class="topic-card trace-card" id="template"><h2>Eine Funktion für zwei Typen verwenden</h2><p>Der Compiler leitet den Typ aus dem jeweiligen Argumentpaar ab. Bei Zeichenketten gilt lexikografische Reihenfolge.</p><div class="trace-board"><div class="trace-steps" hidden><button type="button" aria-pressed="false"><span>01</span><code dir="ltr" translate="no"><mark>return a &lt; b</mark> ? b : a;</code></button><button type="button" aria-pressed="false"><span>02</span><code dir="ltr" translate="no"><mark>return a &lt; b</mark> ? b : a;</code></button><button type="button" aria-pressed="false"><span>03</span><code dir="ltr" translate="no"><mark>std::cout &lt;&lt; points</mark> &lt;&lt; &#x27; &#x27; &lt;&lt; tag &lt;&lt; &#x27;\n&#x27;;</code></button></div><div class="trace-display"><div aria-live="polite"><div class="trace-frame"><small>Schritt 1 / 3</small><code class="trace-instruction" dir="ltr" translate="no"><mark>return a &lt; b</mark> ? b : a;</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>T</dt><dd>int</dd></div><div><dt>a</dt><dd>4</dd></div><div><dt>b</dt><dd>9</dd></div></dl></div><div class="trace-frame"><small>Schritt 2 / 3</small><code class="trace-instruction" dir="ltr" translate="no"><mark>return a &lt; b</mark> ? b : a;</code><dl class="trace-cells" dir="ltr" translate="no"><div class="trace-change"><dt>T</dt><dd><small>int → </small>std::string</dd></div><div class="trace-change"><dt>a</dt><dd><small>4 → </small>ant</dd></div><div class="trace-change"><dt>b</dt><dd><small>9 → </small>bee</dd></div></dl></div><div class="trace-frame"><small>Schritt 3 / 3</small><code class="trace-instruction" dir="ltr" translate="no"><mark>std::cout &lt;&lt; points</mark> &lt;&lt; &#x27; &#x27; &lt;&lt; tag &lt;&lt; &#x27;\n&#x27;;</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>points</dt><dd>9</dd></div><div><dt>tag</dt><dd>bee</dd></div></dl></div></div><div class="trace-controls" hidden><button type="button" data-back aria-label="Vorheriger Schritt">‹</button><button type="button" data-forward aria-label="Nächster Schritt">›</button></div></div></div><details class="trace-output"><summary>Ausgabe vorhersagen und prüfen</summary><pre dir="ltr" translate="no">9 bee</pre></details><details class="trace-source"><summary>Vollständiger Quellcode</summary><div><a href="/w3school/assets/examples/cpp/generic/template/main.cpp.txt" download="main.cpp">↓ main.cpp</a><pre dir="ltr" translate="no"><code>#include &lt;iostream&gt;
+#include &lt;string&gt;
+
+template&lt;class T&gt;
+T larger(T a, T b) {
+    return a &lt; b ? b : a;
+}
+
+int main() {
+    int points = larger(4, 9);
+    std::string tag = larger(std::string{&quot;ant&quot;}, std::string{&quot;bee&quot;});
+    std::cout &lt;&lt; points &lt;&lt; &#x27; &#x27; &lt;&lt; tag &lt;&lt; &#x27;\n&#x27;;
+}</code></pre><b>Auf dem eigenen Rechner ausführen</b><pre dir="ltr" translate="no"><code>c++ -std=c++17 main.cpp -o main &amp;&amp; ./main</code></pre></div></details></section><section class="topic-card trace-card" id="iterators"><h2>Mit einem Iterator durch einen Bereich gehen</h2><p>begin zeigt auf das erste Element, end auf die Position hinter dem letzten. Prüfe vor dem Dereferenzieren, ob der Iterator noch ungleich end ist.</p><div class="trace-board"><div class="trace-steps" hidden><button type="button" aria-pressed="false"><span>01</span><code dir="ltr" translate="no">auto <mark>it = nums.begin()</mark>;</code></button><button type="button" aria-pressed="false"><span>02</span><code dir="ltr" translate="no"><mark>++it;</mark></code></button><button type="button" aria-pressed="false"><span>03</span><code dir="ltr" translate="no"><mark>++it;</mark></code></button></div><div class="trace-display"><div aria-live="polite"><div class="trace-frame"><small>Schritt 1 / 3</small><code class="trace-instruction" dir="ltr" translate="no">auto <mark>it = nums.begin()</mark>;</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>it</dt><dd><span class="trace-pointer">→ <b>nums[0]</b></span></dd></div><div><dt>*it</dt><dd>3</dd></div></dl></div><div class="trace-frame"><small>Schritt 2 / 3</small><code class="trace-instruction" dir="ltr" translate="no"><mark>++it;</mark></code><dl class="trace-cells" dir="ltr" translate="no"><div class="trace-change"><dt>it</dt><dd><small>→ nums[0] → </small><span class="trace-pointer">→ <b>nums[1]</b></span></dd></div><div class="trace-change"><dt>*it</dt><dd><small>3 → </small>8</dd></div></dl></div><div class="trace-frame"><small>Schritt 3 / 3</small><code class="trace-instruction" dir="ltr" translate="no"><mark>++it;</mark></code><dl class="trace-cells" dir="ltr" translate="no"><div class="trace-change"><dt>it</dt><dd><small>→ nums[1] → </small>nums.end()</dd></div><div><dt>it != nums.end()</dt><dd>false</dd></div></dl></div></div><div class="trace-controls" hidden><button type="button" data-back aria-label="Vorheriger Schritt">‹</button><button type="button" data-forward aria-label="Nächster Schritt">›</button></div></div></div><details class="trace-output"><summary>Ausgabe vorhersagen und prüfen</summary><pre dir="ltr" translate="no">3
+8</pre></details><details class="trace-source"><summary>Vollständiger Quellcode</summary><div><a href="/w3school/assets/examples/cpp/generic/iterators/main.cpp.txt" download="main.cpp">↓ main.cpp</a><pre dir="ltr" translate="no"><code>#include &lt;iostream&gt;
+#include &lt;vector&gt;
+
+int main() {
+    std::vector&lt;int&gt; nums{3, 8};
+    auto it = nums.begin();
+    while (it != nums.end()) {
+        std::cout &lt;&lt; *it &lt;&lt; &#x27;\n&#x27;;
+        ++it;
+    }
+}</code></pre><b>Auf dem eigenen Rechner ausführen</b><pre dir="ltr" translate="no"><code>c++ -std=c++17 main.cpp -o main &amp;&amp; ./main</code></pre></div></details></section><section class="topic-card trace-card" id="lambda"><h2>Einen Grenzwert im Prädikat festhalten</h2><p>Das Lambda erfasst den Grenzwert als Kopie. Wenn sich die ursprüngliche Variable später ändert, bleibt der gespeicherte Grenzwert fünf.</p><div class="trace-board"><div class="trace-steps" hidden><button type="button" aria-pressed="false"><span>01</span><code dir="ltr" translate="no"><mark>auto passes</mark> = [limit](int x) { return x &gt;= limit; };</code></button><button type="button" aria-pressed="false"><span>02</span><code dir="ltr" translate="no"><mark>limit = 9</mark>;</code></button><button type="button" aria-pressed="false"><span>03</span><code dir="ltr" translate="no">auto passes = [limit](int x) { <mark>return x &gt;= limit</mark>; };</code></button></div><div class="trace-display"><div aria-live="polite"><div class="trace-frame"><small>Schritt 1 / 3</small><code class="trace-instruction" dir="ltr" translate="no"><mark>auto passes</mark> = [limit](int x) { return x &gt;= limit; };</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>limit</dt><dd>5</dd></div><div><dt>passes.limit</dt><dd>5</dd></div></dl></div><div class="trace-frame"><small>Schritt 2 / 3</small><code class="trace-instruction" dir="ltr" translate="no"><mark>limit = 9</mark>;</code><dl class="trace-cells" dir="ltr" translate="no"><div class="trace-change"><dt>limit</dt><dd><small>5 → </small>9</dd></div><div><dt>passes.limit</dt><dd>5</dd></div></dl></div><div class="trace-frame"><small>Schritt 3 / 3</small><code class="trace-instruction" dir="ltr" translate="no">auto passes = [limit](int x) { <mark>return x &gt;= limit</mark>; };</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>x</dt><dd>6</dd></div><div><dt>6 &gt;= 5</dt><dd>true</dd></div></dl></div></div><div class="trace-controls" hidden><button type="button" data-back aria-label="Vorheriger Schritt">‹</button><button type="button" data-forward aria-label="Nächster Schritt">›</button></div></div></div><details class="trace-output"><summary>Ausgabe vorhersagen und prüfen</summary><pre dir="ltr" translate="no">true</pre></details><details class="trace-source"><summary>Vollständiger Quellcode</summary><div><a href="/w3school/assets/examples/cpp/generic/lambda/main.cpp.txt" download="main.cpp">↓ main.cpp</a><pre dir="ltr" translate="no"><code>#include &lt;iostream&gt;
+
+int main() {
+    int limit = 5;
+    auto passes = [limit](int x) { return x &gt;= limit; };
+    limit = 9;
+    std::cout &lt;&lt; std::boolalpha &lt;&lt; passes(6) &lt;&lt; &#x27;\n&#x27;;
+}</code></pre><b>Auf dem eigenen Rechner ausführen</b><pre dir="ltr" translate="no"><code>c++ -std=c++17 main.cpp -o main &amp;&amp; ./main</code></pre></div></details></section><nav class="paging"><a href="/w3school/de/cpp/ownership/"><small>Vorherige Lektion</small>Zeiger, Lebensdauer und Besitz</a><a href="/w3school/de/cpp/algorithms/"><small>Nächste Lektion</small>Sortieren, suchen und zusammenfassen</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

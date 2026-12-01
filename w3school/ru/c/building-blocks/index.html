@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="ru" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>Заголовки, макросы и обратные вызовы · C в иллюстрациях · WikiFig</title>
+<meta name="description" content="Препроцессор подставляет тело макроса. Скобки сохраняют группировку аргумента и окружающего выражения.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/ru/c/building-blocks/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/trace.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/ru/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/ru/c/">C</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/ru/c/building-blocks/">Заголовки, макросы и обратные вызовы</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="План курса"><i class="sidebar-icon" aria-hidden="true"></i><span>План курса</span></summary><nav aria-label="План курса"><a class="lesson-link" href="/w3school/ru/c/"><span>Обзор курса</span></a><section><h3>Первые шаги</h3><a class="lesson-link" href="/w3school/ru/c/first-program/"><span class="ordinal">01</span><span>От исходного кода до вывода</span></a><a class="lesson-link" href="/w3school/ru/c/values/"><span class="ordinal">02</span><span>Числа, типы и операторы</span></a><a class="lesson-link" href="/w3school/ru/c/decisions/"><span class="ordinal">03</span><span>Ветвления и циклы</span></a><a class="lesson-link" href="/w3school/ru/c/sequences/"><span class="ordinal">04</span><span>Массивы, таблицы и строки</span></a><a class="lesson-link" href="/w3school/ru/c/functions/"><span class="ordinal">05</span><span>Функции и время жизни переменных</span></a></section><section><h3>Приёмы программирования</h3><a class="lesson-link" href="/w3school/ru/c/pointers/"><span class="ordinal">06</span><span>Адреса и указатели</span></a><a class="lesson-link" href="/w3school/ru/c/storage/"><span class="ordinal">07</span><span>Выделение, расширение и освобождение памяти</span></a><a class="lesson-link" href="/w3school/ru/c/records/"><span class="ordinal">08</span><span>Записи и именованные варианты</span></a><a class="lesson-link" href="/w3school/ru/c/files/"><span class="ordinal">09</span><span>Потоки, файлы и разбор данных</span></a><a class="lesson-link" href="/w3school/ru/c/building-blocks/" aria-current="page"><span class="ordinal">10</span><span>Заголовки, макросы и обратные вызовы</span></a><div class="topic-links" role="group" aria-label="Темы в этой главе"><a class="" href="#macro">Развернуть макрос до компиляции</a><a class="" href="#prototype">Объявить функцию до вызова</a><a class="" href="#callback">Передать операцию в функцию</a></div></section><section><h3>Проекты и практика</h3><a class="lesson-link" href="/w3school/ru/c/data-structures/"><span class="ordinal">11</span><span>Построить три структуры данных</span></a><a class="lesson-link" href="/w3school/ru/c/field-project/"><span class="ordinal">12</span><span>Проект: анализ температуры</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>Заголовки, макросы и обратные вызовы</h1></header><section class="topic-card trace-card" id="macro"><h2>Развернуть макрос до компиляции</h2><p>Препроцессор подставляет тело макроса. Скобки сохраняют группировку аргумента и окружающего выражения.</p><div class="trace-board"><div class="trace-steps" hidden><button type="button" aria-pressed="false"><span>01</span><code dir="ltr" translate="no">int <mark>units = 2</mark>;</code></button><button type="button" aria-pressed="false"><span>02</span><code dir="ltr" translate="no">int length = <mark>3 * DOUBLE</mark>(units + 1);</code></button><button type="button" aria-pressed="false"><span>03</span><code dir="ltr" translate="no"><mark>printf</mark>(&quot;%d\n&quot;, length);</code></button></div><div class="trace-display"><div aria-live="polite"><div class="trace-frame"><small>Шаг 1 / 3</small><code class="trace-instruction" dir="ltr" translate="no">int <mark>units = 2</mark>;</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>units</dt><dd>2</dd></div></dl></div><div class="trace-frame"><small>Шаг 2 / 3</small><code class="trace-instruction" dir="ltr" translate="no">int length = <mark>3 * DOUBLE</mark>(units + 1);</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>DOUBLE(units + 1)</dt><dd>((units + 1) * 2)</dd></div><div><dt>units + 1</dt><dd>3</dd></div></dl></div><div class="trace-frame"><small>Шаг 3 / 3</small><code class="trace-instruction" dir="ltr" translate="no"><mark>printf</mark>(&quot;%d\n&quot;, length);</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>length</dt><dd>3 × 6</dd></div><div><dt>stdout</dt><dd>18</dd></div></dl></div></div><div class="trace-controls" hidden><button type="button" data-back aria-label="Предыдущий шаг">‹</button><button type="button" data-forward aria-label="Следующий шаг">›</button></div></div></div><details class="trace-output"><summary>Предскажите вывод и проверьте</summary><pre dir="ltr" translate="no">18</pre></details><details class="trace-source"><summary>Полный исходный код</summary><div><a href="/w3school/assets/examples/c/building-blocks/macro/main.c.txt" download="main.c">↓ main.c</a><pre dir="ltr" translate="no"><code>#include &lt;stdio.h&gt;
+
+#define DOUBLE(x) ((x) * 2)
+
+int main(void) {
+    int units = 2;
+    int length = 3 * DOUBLE(units + 1);
+    printf(&quot;%d\n&quot;, length);
+    return 0;
+}</code></pre><b>Запуск на компьютере</b><pre dir="ltr" translate="no"><code>cc -std=c17 main.c -o main &amp;&amp; ./main</code></pre></div></details></section><section class="topic-card trace-card" id="prototype"><h2>Объявить функцию до вызова</h2><p>Прототип сообщает компилятору типы параметров и результата. Определение можно разместить после main или в другом исходном файле, вынеся объявление в общий заголовок.</p><div class="trace-board"><div class="trace-steps" hidden><button type="button" aria-pressed="false"><span>01</span><code dir="ltr" translate="no"><mark>int score</mark> = add(2, 5);</code></button><button type="button" aria-pressed="false"><span>02</span><code dir="ltr" translate="no"><mark>return a + b</mark>;</code></button><button type="button" aria-pressed="false"><span>03</span><code dir="ltr" translate="no"><mark>printf</mark>(&quot;%d\n&quot;, score);</code></button></div><div class="trace-display"><div aria-live="polite"><div class="trace-frame"><small>Шаг 1 / 3</small><code class="trace-instruction" dir="ltr" translate="no"><mark>int score</mark> = add(2, 5);</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>add(2, 5)</dt><dd>?</dd></div></dl></div><div class="trace-frame"><small>Шаг 2 / 3</small><code class="trace-instruction" dir="ltr" translate="no"><mark>return a + b</mark>;</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>a</dt><dd>2</dd></div><div><dt>b</dt><dd>5</dd></div><div><dt>a + b</dt><dd>7</dd></div></dl></div><div class="trace-frame"><small>Шаг 3 / 3</small><code class="trace-instruction" dir="ltr" translate="no"><mark>printf</mark>(&quot;%d\n&quot;, score);</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>score</dt><dd>7</dd></div></dl></div></div><div class="trace-controls" hidden><button type="button" data-back aria-label="Предыдущий шаг">‹</button><button type="button" data-forward aria-label="Следующий шаг">›</button></div></div></div><details class="trace-output"><summary>Предскажите вывод и проверьте</summary><pre dir="ltr" translate="no">7</pre></details><details class="trace-source"><summary>Полный исходный код</summary><div><a href="/w3school/assets/examples/c/building-blocks/prototype/main.c.txt" download="main.c">↓ main.c</a><pre dir="ltr" translate="no"><code>#include &lt;stdio.h&gt;
+
+int add(int a, int b);
+
+int main(void) {
+    int score = add(2, 5);
+    printf(&quot;%d\n&quot;, score);
+    return 0;
+}
+
+int add(int a, int b) {
+    return a + b;
+}</code></pre><b>Запуск на компьютере</b><pre dir="ltr" translate="no"><code>cc -std=c17 main.c -o main &amp;&amp; ./main</code></pre></div></details></section><section class="topic-card trace-card" id="callback"><h2>Передать операцию в функцию</h2><p>Указатель на функцию выбирает операцию. Одна и та же вызывающая функция может увеличить входное число на единицу или возвести его в квадрат.</p><div class="trace-board"><div class="trace-steps" hidden><button type="button" aria-pressed="false"><span>01</span><code dir="ltr" translate="no">int increment(int x) { <mark>return x + 1</mark>; }</code></button><button type="button" aria-pressed="false"><span>02</span><code dir="ltr" translate="no">int square(int x) { <mark>return x * x</mark>; }</code></button><button type="button" aria-pressed="false"><span>03</span><code dir="ltr" translate="no"><mark>printf</mark>(&quot;%d %d\n&quot;, a, b);</code></button></div><div class="trace-display"><div aria-live="polite"><div class="trace-frame"><small>Шаг 1 / 3</small><code class="trace-instruction" dir="ltr" translate="no">int increment(int x) { <mark>return x + 1</mark>; }</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>fn</dt><dd><span class="trace-pointer">→ <b>increment</b></span></dd></div><div><dt>x</dt><dd>3</dd></div><div><dt>x + 1</dt><dd>4</dd></div></dl></div><div class="trace-frame"><small>Шаг 2 / 3</small><code class="trace-instruction" dir="ltr" translate="no">int square(int x) { <mark>return x * x</mark>; }</code><dl class="trace-cells" dir="ltr" translate="no"><div class="trace-change"><dt>fn</dt><dd><small>→ increment → </small><span class="trace-pointer">→ <b>square</b></span></dd></div><div><dt>x</dt><dd>3</dd></div><div><dt>x × x</dt><dd>9</dd></div></dl></div><div class="trace-frame"><small>Шаг 3 / 3</small><code class="trace-instruction" dir="ltr" translate="no"><mark>printf</mark>(&quot;%d %d\n&quot;, a, b);</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>a</dt><dd>4</dd></div><div><dt>b</dt><dd>9</dd></div></dl></div></div><div class="trace-controls" hidden><button type="button" data-back aria-label="Предыдущий шаг">‹</button><button type="button" data-forward aria-label="Следующий шаг">›</button></div></div></div><details class="trace-output"><summary>Предскажите вывод и проверьте</summary><pre dir="ltr" translate="no">4 9</pre></details><details class="trace-source"><summary>Полный исходный код</summary><div><a href="/w3school/assets/examples/c/building-blocks/callback/main.c.txt" download="main.c">↓ main.c</a><pre dir="ltr" translate="no"><code>#include &lt;stdio.h&gt;
+
+int increment(int x) { return x + 1; }
+int square(int x) { return x * x; }
+
+int apply(int value, int (*fn)(int)) {
+    return fn(value);
+}
+
+int main(void) {
+    int a = apply(3, increment);
+    int b = apply(3, square);
+    printf(&quot;%d %d\n&quot;, a, b);
+    return 0;
+}</code></pre><b>Запуск на компьютере</b><pre dir="ltr" translate="no"><code>cc -std=c17 main.c -o main &amp;&amp; ./main</code></pre></div></details></section><nav class="paging"><a href="/w3school/ru/c/files/"><small>Предыдущий урок</small>Потоки, файлы и разбор данных</a><a href="/w3school/ru/c/data-structures/"><small>Следующий урок</small>Построить три структуры данных</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

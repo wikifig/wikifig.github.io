@@ -1,0 +1,8 @@
+#include <iostream>
+
+int main() {
+    int score = 4;
+    int* cursor = &score;
+    *cursor = 9;
+    std::cout << score << '\n';
+}

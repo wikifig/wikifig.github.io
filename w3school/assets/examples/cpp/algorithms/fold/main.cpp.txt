@@ -1,0 +1,10 @@
+#include <iostream>
+#include <numeric>
+#include <array>
+
+int main() {
+    std::array<int, 3> gains{2, 3, 4};
+    int total = std::accumulate(gains.begin(), gains.end(), 10,
+        [](int sum, int gain) { return sum + gain; });
+    std::cout << total << '\n';
+}

@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="it" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>Flussi, file e analisi dei dati · Il C illustrato · WikiFig</title>
+<meta name="description" content="Un flusso ha una posizione corrente. Scrivi due righe, torna all&#x27;inizio e leggile una alla volta. fclose chiude il file temporaneo.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/it/c/files/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/trace.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/it/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/it/c/">C</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/it/c/files/">Flussi, file e analisi dei dati</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="Schema del corso"><i class="sidebar-icon" aria-hidden="true"></i><span>Schema del corso</span></summary><nav aria-label="Schema del corso"><a class="lesson-link" href="/w3school/it/c/"><span>Panoramica del corso</span></a><section><h3>Primi passi</h3><a class="lesson-link" href="/w3school/it/c/first-program/"><span class="ordinal">01</span><span>Dal sorgente al risultato</span></a><a class="lesson-link" href="/w3school/it/c/values/"><span class="ordinal">02</span><span>Numeri, tipi e operatori</span></a><a class="lesson-link" href="/w3school/it/c/decisions/"><span class="ordinal">03</span><span>Rami e cicli</span></a><a class="lesson-link" href="/w3school/it/c/sequences/"><span class="ordinal">04</span><span>Array, griglie e stringhe</span></a><a class="lesson-link" href="/w3school/it/c/functions/"><span class="ordinal">05</span><span>Funzioni e durata delle variabili</span></a></section><section><h3>Tecniche del linguaggio</h3><a class="lesson-link" href="/w3school/it/c/pointers/"><span class="ordinal">06</span><span>Indirizzi e puntatori</span></a><a class="lesson-link" href="/w3school/it/c/storage/"><span class="ordinal">07</span><span>Allocare, ridimensionare e liberare memoria</span></a><a class="lesson-link" href="/w3school/it/c/records/"><span class="ordinal">08</span><span>Record e alternative con nome</span></a><a class="lesson-link" href="/w3school/it/c/files/" aria-current="page"><span class="ordinal">09</span><span>Flussi, file e analisi dei dati</span></a><div class="topic-links" role="group" aria-label="Argomenti in questo capitolo"><a class="" href="#file">Scrivere un file e rileggerlo</a><a class="" href="#lines">Leggere una breve riga completa</a><a class="" href="#parse">Separare un numero dal suffisso</a><a class="" href="#open-path">Aprire un file per nome in scrittura e lettura</a></div><a class="lesson-link" href="/w3school/it/c/building-blocks/"><span class="ordinal">10</span><span>Header, macro e callback</span></a></section><section><h3>Progetti ed esercizi</h3><a class="lesson-link" href="/w3school/it/c/data-structures/"><span class="ordinal">11</span><span>Costruire tre strutture dati</span></a><a class="lesson-link" href="/w3school/it/c/field-project/"><span class="ordinal">12</span><span>Progetto: analizzare le temperature</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>Flussi, file e analisi dei dati</h1></header><section class="topic-card trace-card" id="file"><h2>Scrivere un file e rileggerlo</h2><p>Un flusso ha una posizione corrente. Scrivi due righe, torna all&#x27;inizio e leggile una alla volta. fclose chiude il file temporaneo.</p><div class="trace-board"><div class="trace-steps" hidden><button type="button" aria-pressed="false"><span>01</span><code dir="ltr" translate="no">if (<mark>fputs(&quot;Io</mark>\nLuna\n&quot;, stream) == EOF) {</code></button><button type="button" aria-pressed="false"><span>02</span><code dir="ltr" translate="no"><mark>rewind</mark>(stream);</code></button><button type="button" aria-pressed="false"><span>03</span><code dir="ltr" translate="no"><mark>fputs(line, stdout)</mark>;</code></button><button type="button" aria-pressed="false"><span>04</span><code dir="ltr" translate="no"><mark>fputs(line, stdout)</mark>;</code></button></div><div class="trace-display"><div aria-live="polite"><div class="trace-frame"><small>Passo 1 / 4</small><code class="trace-instruction" dir="ltr" translate="no">if (<mark>fputs(&quot;Io</mark>\nLuna\n&quot;, stream) == EOF) {</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>stream</dt><dd>Io ↵ Luna ↵</dd></div><div><dt>position</dt><dd><span class="trace-pointer">→ <b>EOF</b></span></dd></div></dl></div><div class="trace-frame"><small>Passo 2 / 4</small><code class="trace-instruction" dir="ltr" translate="no"><mark>rewind</mark>(stream);</code><dl class="trace-cells" dir="ltr" translate="no"><div class="trace-change"><dt>position</dt><dd><small>→ EOF → </small><span class="trace-pointer">→ <b>I</b></span></dd></div></dl></div><div class="trace-frame"><small>Passo 3 / 4</small><code class="trace-instruction" dir="ltr" translate="no"><mark>fputs(line, stdout)</mark>;</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>line</dt><dd>Io ↵</dd></div><div class="trace-change"><dt>position</dt><dd><small>→ I → </small><span class="trace-pointer">→ <b>L</b></span></dd></div></dl></div><div class="trace-frame"><small>Passo 4 / 4</small><code class="trace-instruction" dir="ltr" translate="no"><mark>fputs(line, stdout)</mark>;</code><dl class="trace-cells" dir="ltr" translate="no"><div class="trace-change"><dt>line</dt><dd><small>Io ↵ → </small>Luna ↵</dd></div><div class="trace-change"><dt>position</dt><dd><small>→ L → </small><span class="trace-pointer">→ <b>EOF</b></span></dd></div></dl></div></div><div class="trace-controls" hidden><button type="button" data-back aria-label="Passaggio precedente">‹</button><button type="button" data-forward aria-label="Passaggio successivo">›</button></div></div></div><details class="trace-output"><summary>Prevedi il risultato e verificalo</summary><pre dir="ltr" translate="no">Io
+Luna</pre></details><details class="trace-source"><summary>Codice sorgente completo</summary><div><a href="/w3school/assets/examples/c/files/file/main.c.txt" download="main.c">↓ main.c</a><pre dir="ltr" translate="no"><code>#include &lt;stdio.h&gt;
+#include &lt;errno.h&gt;
+
+int main(void) {
+    FILE *stream = tmpfile();
+    if (stream == NULL) return 1;
+    if (fputs(&quot;Io\nLuna\n&quot;, stream) == EOF) {
+        fclose(stream);
+        return 1;
+    }
+    errno = 0;
+    rewind(stream);
+    if (errno != 0) {
+        fclose(stream);
+        return 1;
+    }
+    char line[16];
+    while (fgets(line, sizeof line, stream)) {
+        fputs(line, stdout);
+    }
+    int failed = ferror(stream);
+    return fclose(stream) == EOF || failed;
+}</code></pre><b>Esegui sul tuo computer</b><pre dir="ltr" translate="no"><code>cc -std=c17 main.c -o main &amp;&amp; ./main</code></pre></div></details></section><section class="topic-card trace-card" id="lines"><h2>Leggere una breve riga completa</h2><p>fgets legge al massimo un carattere in meno rispetto alla capacità del buffer e conserva il ritorno a capo se c&#x27;è spazio. Individualo prima di rimuoverlo.</p><div class="trace-input"><b>stdin</b><pre dir="ltr" translate="no">red sky</pre></div><div class="trace-board"><div class="trace-steps" hidden><button type="button" aria-pressed="false"><span>01</span><code dir="ltr" translate="no">if (<mark>fgets</mark>(line, sizeof line, stdin) == NULL) return 1;</code></button><button type="button" aria-pressed="false"><span>02</span><code dir="ltr" translate="no">size_t <mark>end = strcspn</mark>(line, &quot;\n&quot;);</code></button><button type="button" aria-pressed="false"><span>03</span><code dir="ltr" translate="no"><mark>line[end] =</mark> &#x27;\0&#x27;;</code></button></div><div class="trace-display"><div aria-live="polite"><div class="trace-frame"><small>Passo 1 / 3</small><code class="trace-instruction" dir="ltr" translate="no">if (<mark>fgets</mark>(line, sizeof line, stdin) == NULL) return 1;</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>line</dt><dd>red sky ↵</dd></div></dl></div><div class="trace-frame"><small>Passo 2 / 3</small><code class="trace-instruction" dir="ltr" translate="no">size_t <mark>end = strcspn</mark>(line, &quot;\n&quot;);</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>end</dt><dd>7</dd></div><div><dt>line[7]</dt><dd>↵</dd></div></dl></div><div class="trace-frame"><small>Passo 3 / 3</small><code class="trace-instruction" dir="ltr" translate="no"><mark>line[end] =</mark> &#x27;\0&#x27;;</code><dl class="trace-cells" dir="ltr" translate="no"><div class="trace-change"><dt>line[7]</dt><dd><small>↵ → </small>0</dd></div><div><dt>%s</dt><dd>red sky</dd></div></dl></div></div><div class="trace-controls" hidden><button type="button" data-back aria-label="Passaggio precedente">‹</button><button type="button" data-forward aria-label="Passaggio successivo">›</button></div></div></div><details class="trace-output"><summary>Prevedi il risultato e verificalo</summary><pre dir="ltr" translate="no">[red sky] 7</pre></details><details class="trace-source"><summary>Codice sorgente completo</summary><div><a href="/w3school/assets/examples/c/files/lines/main.c.txt" download="main.c">↓ main.c</a><pre dir="ltr" translate="no"><code>#include &lt;stdio.h&gt;
+#include &lt;string.h&gt;
+
+int main(void) {
+    char line[16];
+    if (fgets(line, sizeof line, stdin) == NULL) return 1;
+    size_t end = strcspn(line, &quot;\n&quot;);
+    line[end] = &#x27;\0&#x27;;
+    printf(&quot;[%s] %zu\n&quot;, line, end);
+    return 0;
+}</code></pre><b>Esegui sul tuo computer</b><pre dir="ltr" translate="no"><code>cc -std=c17 main.c -o main &amp;&amp; ./main</code></pre></div></details></section><section class="topic-card trace-card" id="parse"><h2>Separare un numero dal suffisso</h2><p>strtol segnala dove termina la parte numerica. Se il puntatore finale coincide con l&#x27;inizio, mancano le cifre. Controlla errno per rilevare valori fuori intervallo.</p><div class="trace-board"><div class="trace-steps" hidden><button type="button" aria-pressed="false"><span>01</span><code dir="ltr" translate="no">const char *<mark>text =</mark> &quot;120m&quot;;</code></button><button type="button" aria-pressed="false"><span>02</span><code dir="ltr" translate="no">long height = <mark>strtol</mark>(text, &amp;end, 10);</code></button><button type="button" aria-pressed="false"><span>03</span><code dir="ltr" translate="no"><mark>printf</mark>(&quot;%ld %s\n&quot;, height, end);</code></button></div><div class="trace-display"><div aria-live="polite"><div class="trace-frame"><small>Passo 1 / 3</small><code class="trace-instruction" dir="ltr" translate="no">const char *<mark>text =</mark> &quot;120m&quot;;</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>text</dt><dd>120m</dd></div></dl></div><div class="trace-frame"><small>Passo 2 / 3</small><code class="trace-instruction" dir="ltr" translate="no">long height = <mark>strtol</mark>(text, &amp;end, 10);</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>height</dt><dd>120</dd></div><div><dt>end</dt><dd><span class="trace-pointer">→ <b>m</b></span></dd></div></dl></div><div class="trace-frame"><small>Passo 3 / 3</small><code class="trace-instruction" dir="ltr" translate="no"><mark>printf</mark>(&quot;%ld %s\n&quot;, height, end);</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>errno</dt><dd>0</dd></div><div><dt>stdout</dt><dd>120 m</dd></div></dl></div></div><div class="trace-controls" hidden><button type="button" data-back aria-label="Passaggio precedente">‹</button><button type="button" data-forward aria-label="Passaggio successivo">›</button></div></div></div><details class="trace-output"><summary>Prevedi il risultato e verificalo</summary><pre dir="ltr" translate="no">120 m</pre></details><details class="trace-source"><summary>Codice sorgente completo</summary><div><a href="/w3school/assets/examples/c/files/parse/main.c.txt" download="main.c">↓ main.c</a><pre dir="ltr" translate="no"><code>#include &lt;stdio.h&gt;
+#include &lt;stdlib.h&gt;
+#include &lt;errno.h&gt;
+
+int main(void) {
+    const char *text = &quot;120m&quot;;
+    char *end;
+    errno = 0;
+    long height = strtol(text, &amp;end, 10);
+    if (end == text || errno == ERANGE) return 1;
+    printf(&quot;%ld %s\n&quot;, height, end);
+    return 0;
+}</code></pre><b>Esegui sul tuo computer</b><pre dir="ltr" translate="no"><code>cc -std=c17 main.c -o main &amp;&amp; ./main</code></pre></div></details></section><section class="topic-card trace-card" id="open-path"><h2>Aprire un file per nome in scrittura e lettura</h2><p>Apri in modalità di creazione esclusiva per evitare di sovrascrivere un file esistente. Dopo la scrittura chiudilo, riaprilo in lettura e alla fine elimina il file di esempio.</p><div class="trace-board"><div class="trace-steps" hidden><button type="button" aria-pressed="false"><span>01</span><code dir="ltr" translate="no">FILE *out = <mark>fopen(path, &quot;wx&quot;)</mark>;</code></button><button type="button" aria-pressed="false"><span>02</span><code dir="ltr" translate="no">int failed = <mark>fputs(&quot;Io</mark>\n&quot;, out) == EOF;</code></button><button type="button" aria-pressed="false"><span>03</span><code dir="ltr" translate="no">FILE *in = <mark>fopen(path, &quot;r&quot;)</mark>;</code></button><button type="button" aria-pressed="false"><span>04</span><code dir="ltr" translate="no">if (fgets(word, sizeof word, in)) <mark>fputs(word, stdout)</mark>;</code></button></div><div class="trace-display"><div aria-live="polite"><div class="trace-frame"><small>Passo 1 / 4</small><code class="trace-instruction" dir="ltr" translate="no">FILE *out = <mark>fopen(path, &quot;wx&quot;)</mark>;</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>sky-demo.txt</dt><dd>∅</dd></div><div><dt>out</dt><dd><span class="trace-pointer">→ <b>sky-demo.txt</b></span></dd></div></dl></div><div class="trace-frame"><small>Passo 2 / 4</small><code class="trace-instruction" dir="ltr" translate="no">int failed = <mark>fputs(&quot;Io</mark>\n&quot;, out) == EOF;</code><dl class="trace-cells" dir="ltr" translate="no"><div class="trace-change"><dt>out</dt><dd><small>→ sky-demo.txt → </small>Io ↵</dd></div></dl></div><div class="trace-frame"><small>Passo 3 / 4</small><code class="trace-instruction" dir="ltr" translate="no">FILE *in = <mark>fopen(path, &quot;r&quot;)</mark>;</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>in</dt><dd><span class="trace-pointer">→ <b>I</b></span></dd></div></dl></div><div class="trace-frame"><small>Passo 4 / 4</small><code class="trace-instruction" dir="ltr" translate="no">if (fgets(word, sizeof word, in)) <mark>fputs(word, stdout)</mark>;</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>word</dt><dd>Io ↵</dd></div><div><dt>stdout</dt><dd>Io ↵</dd></div></dl></div></div><div class="trace-controls" hidden><button type="button" data-back aria-label="Passaggio precedente">‹</button><button type="button" data-forward aria-label="Passaggio successivo">›</button></div></div></div><details class="trace-output"><summary>Prevedi il risultato e verificalo</summary><pre dir="ltr" translate="no">Io</pre></details><details class="trace-source"><summary>Codice sorgente completo</summary><div><a href="/w3school/assets/examples/c/files/open-path/main.c.txt" download="main.c">↓ main.c</a><pre dir="ltr" translate="no"><code>#include &lt;stdio.h&gt;
+
+int main(void) {
+    const char *path = &quot;sky-demo.txt&quot;;
+    FILE *out = fopen(path, &quot;wx&quot;);
+    if (!out) return 1;
+    int failed = fputs(&quot;Io\n&quot;, out) == EOF;
+    if (fclose(out) == EOF || failed) return 1;
+
+    FILE *in = fopen(path, &quot;r&quot;);
+    if (!in) return 1;
+    char word[8];
+    if (fgets(word, sizeof word, in)) fputs(word, stdout);
+    failed = ferror(in);
+    if (fclose(in) == EOF || failed) return 1;
+    if (remove(path) != 0) return 1;
+    return 0;
+}</code></pre><b>Esegui sul tuo computer</b><pre dir="ltr" translate="no"><code>cc -std=c17 main.c -o main &amp;&amp; ./main</code></pre></div></details></section><nav class="paging"><a href="/w3school/it/c/records/"><small>Lezione precedente</small>Record e alternative con nome</a><a href="/w3school/it/c/building-blocks/"><small>Prossima lezione</small>Header, macro e callback</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

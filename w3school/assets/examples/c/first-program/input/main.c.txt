@@ -1,0 +1,12 @@
+#include <stdio.h>
+
+int main(void) {
+    int seats = 0;
+    int matched = scanf("%d", &seats);
+    if (matched != 1) {
+        puts("?");
+        return 1;
+    }
+    printf("%d\n", seats + 1);
+    return 0;
+}

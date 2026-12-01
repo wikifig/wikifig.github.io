@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="pt-PT" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>Do código à saída · C em imagens · WikiFig</title>
+<meta name="description" content="Com o código em main.c, o comando desta página compila o programa. A execução começa em main. Cada chamada a puts escreve uma linha.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/pt-PT/c/first-program/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/trace.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/pt-PT/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/pt-PT/c/">C</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/pt-PT/c/first-program/">Do código à saída</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="Esboço do curso"><i class="sidebar-icon" aria-hidden="true"></i><span>Esboço do curso</span></summary><nav aria-label="Esboço do curso"><a class="lesson-link" href="/w3school/pt-PT/c/"><span>Visão geral do curso</span></a><section><h3>Primeiros passos</h3><a class="lesson-link" href="/w3school/pt-PT/c/first-program/" aria-current="page"><span class="ordinal">01</span><span>Do código à saída</span></a><div class="topic-links" role="group" aria-label="Tópicos neste capítulo"><a class="" href="#hello">Executar o primeiro programa</a><a class="" href="#format">Inserir valores numa mensagem</a><a class="" href="#input">Ler e verificar um inteiro</a></div><a class="lesson-link" href="/w3school/pt-PT/c/values/"><span class="ordinal">02</span><span>Números, tipos e operadores</span></a><a class="lesson-link" href="/w3school/pt-PT/c/decisions/"><span class="ordinal">03</span><span>Ramos e ciclos</span></a><a class="lesson-link" href="/w3school/pt-PT/c/sequences/"><span class="ordinal">04</span><span>Arrays, grelhas e cadeias de texto</span></a><a class="lesson-link" href="/w3school/pt-PT/c/functions/"><span class="ordinal">05</span><span>Funções e duração das variáveis</span></a></section><section><h3>Técnicas da linguagem</h3><a class="lesson-link" href="/w3school/pt-PT/c/pointers/"><span class="ordinal">06</span><span>Endereços e ponteiros</span></a><a class="lesson-link" href="/w3school/pt-PT/c/storage/"><span class="ordinal">07</span><span>Reservar, redimensionar e libertar memória</span></a><a class="lesson-link" href="/w3school/pt-PT/c/records/"><span class="ordinal">08</span><span>Registros e alternativas com nome</span></a><a class="lesson-link" href="/w3school/pt-PT/c/files/"><span class="ordinal">09</span><span>Fluxos, ficheiros e análise de texto</span></a><a class="lesson-link" href="/w3school/pt-PT/c/building-blocks/"><span class="ordinal">10</span><span>Cabeçalhos, macros e callbacks</span></a></section><section><h3>Projetos e prática</h3><a class="lesson-link" href="/w3school/pt-PT/c/data-structures/"><span class="ordinal">11</span><span>Estruturas de dados e algoritmos</span></a><a class="lesson-link" href="/w3school/pt-PT/c/field-project/"><span class="ordinal">12</span><span>Projeto de análise de temperaturas</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>Do código à saída</h1></header><section class="topic-card trace-card" id="hello"><h2>Executar o primeiro programa</h2><p>Com o código em main.c, o comando desta página compila o programa. A execução começa em main. Cada chamada a puts escreve uma linha.</p><div class="trace-board"><div class="trace-steps" hidden><button type="button" aria-pressed="false"><span>01</span><code dir="ltr" translate="no"><mark>int main(void)</mark> {</code></button><button type="button" aria-pressed="false"><span>02</span><code dir="ltr" translate="no"><mark>puts(&quot;Sky&quot;)</mark>;</code></button><button type="button" aria-pressed="false"><span>03</span><code dir="ltr" translate="no"><mark>puts(&quot;Map&quot;)</mark>;</code></button></div><div class="trace-display"><div aria-live="polite"><div class="trace-frame"><small>Passo 1 / 3</small><code class="trace-instruction" dir="ltr" translate="no"><mark>int main(void)</mark> {</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>stdout</dt><dd>∅</dd></div></dl></div><div class="trace-frame"><small>Passo 2 / 3</small><code class="trace-instruction" dir="ltr" translate="no"><mark>puts(&quot;Sky&quot;)</mark>;</code><dl class="trace-cells" dir="ltr" translate="no"><div class="trace-change"><dt>stdout</dt><dd><small>∅ → </small>Sky</dd></div></dl></div><div class="trace-frame"><small>Passo 3 / 3</small><code class="trace-instruction" dir="ltr" translate="no"><mark>puts(&quot;Map&quot;)</mark>;</code><dl class="trace-cells" dir="ltr" translate="no"><div class="trace-change"><dt>stdout</dt><dd><small>Sky → </small>Sky ↵ Map</dd></div></dl></div></div><div class="trace-controls" hidden><button type="button" data-back aria-label="Passo anterior">‹</button><button type="button" data-forward aria-label="Passo seguinte">›</button></div></div></div><details class="trace-output"><summary>Preveja o resultado e confirme</summary><pre dir="ltr" translate="no">Sky
+Map</pre></details><details class="trace-source"><summary>Código-fonte completo</summary><div><a href="/w3school/assets/examples/c/first-program/hello/main.c.txt" download="main.c">↓ main.c</a><pre dir="ltr" translate="no"><code>#include &lt;stdio.h&gt;
+
+int main(void) {
+    puts(&quot;Sky&quot;);
+    puts(&quot;Map&quot;);
+    return 0;
+}</code></pre><b>Executar no computador</b><pre dir="ltr" translate="no"><code>cc -std=c17 main.c -o main &amp;&amp; ./main</code></pre></div></details></section><section class="topic-card trace-card" id="format"><h2>Inserir valores numa mensagem</h2><p>A cadeia de formato reserva lugares para os valores. O inteiro ocupa %d e o carácter ocupa %c, por essa ordem.</p><div class="trace-board"><div class="trace-steps" hidden><button type="button" aria-pressed="false"><span>01</span><code dir="ltr" translate="no">int <mark>night = 3</mark>;</code></button><button type="button" aria-pressed="false"><span>02</span><code dir="ltr" translate="no">char <mark>sector = &#x27;B&#x27;</mark>;</code></button><button type="button" aria-pressed="false"><span>03</span><code dir="ltr" translate="no"><mark>printf</mark>(&quot;%c-%d\n&quot;, sector, night);</code></button></div><div class="trace-display"><div aria-live="polite"><div class="trace-frame"><small>Passo 1 / 3</small><code class="trace-instruction" dir="ltr" translate="no">int <mark>night = 3</mark>;</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>night</dt><dd>3</dd></div></dl></div><div class="trace-frame"><small>Passo 2 / 3</small><code class="trace-instruction" dir="ltr" translate="no">char <mark>sector = &#x27;B&#x27;</mark>;</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>night</dt><dd>3</dd></div><div><dt>sector</dt><dd>B</dd></div></dl></div><div class="trace-frame"><small>Passo 3 / 3</small><code class="trace-instruction" dir="ltr" translate="no"><mark>printf</mark>(&quot;%c-%d\n&quot;, sector, night);</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>%c</dt><dd>B</dd></div><div><dt>%d</dt><dd>3</dd></div><div><dt>stdout</dt><dd>B-3</dd></div></dl></div></div><div class="trace-controls" hidden><button type="button" data-back aria-label="Passo anterior">‹</button><button type="button" data-forward aria-label="Passo seguinte">›</button></div></div></div><details class="trace-output"><summary>Preveja o resultado e confirme</summary><pre dir="ltr" translate="no">B-3</pre></details><details class="trace-source"><summary>Código-fonte completo</summary><div><a href="/w3school/assets/examples/c/first-program/format/main.c.txt" download="main.c">↓ main.c</a><pre dir="ltr" translate="no"><code>#include &lt;stdio.h&gt;
+
+int main(void) {
+    int night = 3;
+    char sector = &#x27;B&#x27;;
+    printf(&quot;%c-%d\n&quot;, sector, night);
+    return 0;
+}</code></pre><b>Executar no computador</b><pre dir="ltr" translate="no"><code>cc -std=c17 main.c -o main &amp;&amp; ./main</code></pre></div></details></section><section class="topic-card trace-card" id="input"><h2>Ler e verificar um inteiro</h2><p>Ao introduzir 7 e carregar em Enter, scanf guarda o número no endereço de seats. O resultado indica quantos campos receberam um valor.</p><div class="trace-input"><b>stdin</b><pre dir="ltr" translate="no">7</pre></div><div class="trace-board"><div class="trace-steps" hidden><button type="button" aria-pressed="false"><span>01</span><code dir="ltr" translate="no">int <mark>seats = 0</mark>;</code></button><button type="button" aria-pressed="false"><span>02</span><code dir="ltr" translate="no">int matched = <mark>scanf</mark>(&quot;%d&quot;, &amp;seats);</code></button><button type="button" aria-pressed="false"><span>03</span><code dir="ltr" translate="no"><mark>printf</mark>(&quot;%d\n&quot;, seats + 1);</code></button></div><div class="trace-display"><div aria-live="polite"><div class="trace-frame"><small>Passo 1 / 3</small><code class="trace-instruction" dir="ltr" translate="no">int <mark>seats = 0</mark>;</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>stdin</dt><dd>7</dd></div><div><dt>seats</dt><dd>0</dd></div></dl></div><div class="trace-frame"><small>Passo 2 / 3</small><code class="trace-instruction" dir="ltr" translate="no">int matched = <mark>scanf</mark>(&quot;%d&quot;, &amp;seats);</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>matched</dt><dd>1</dd></div><div class="trace-change"><dt>seats</dt><dd><small>0 → </small>7</dd></div></dl></div><div class="trace-frame"><small>Passo 3 / 3</small><code class="trace-instruction" dir="ltr" translate="no"><mark>printf</mark>(&quot;%d\n&quot;, seats + 1);</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>seats + 1</dt><dd>8</dd></div><div><dt>stdout</dt><dd>8</dd></div></dl></div></div><div class="trace-controls" hidden><button type="button" data-back aria-label="Passo anterior">‹</button><button type="button" data-forward aria-label="Passo seguinte">›</button></div></div></div><details class="trace-output"><summary>Preveja o resultado e confirme</summary><pre dir="ltr" translate="no">8</pre></details><details class="trace-source"><summary>Código-fonte completo</summary><div><a href="/w3school/assets/examples/c/first-program/input/main.c.txt" download="main.c">↓ main.c</a><pre dir="ltr" translate="no"><code>#include &lt;stdio.h&gt;
+
+int main(void) {
+    int seats = 0;
+    int matched = scanf(&quot;%d&quot;, &amp;seats);
+    if (matched != 1) {
+        puts(&quot;?&quot;);
+        return 1;
+    }
+    printf(&quot;%d\n&quot;, seats + 1);
+    return 0;
+}</code></pre><b>Executar no computador</b><pre dir="ltr" translate="no"><code>cc -std=c17 main.c -o main &amp;&amp; ./main</code></pre></div></details></section><nav class="paging"><a class="" href="/w3school/pt-PT/c/">Visão geral do curso</a><a href="/w3school/pt-PT/c/values/"><small>Próxima lição</small>Números, tipos e operadores</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

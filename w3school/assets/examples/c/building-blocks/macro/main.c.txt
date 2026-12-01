@@ -1,0 +1,10 @@
+#include <stdio.h>
+
+#define DOUBLE(x) ((x) * 2)
+
+int main(void) {
+    int units = 2;
+    int length = 3 * DOUBLE(units + 1);
+    printf("%d\n", length);
+    return 0;
+}

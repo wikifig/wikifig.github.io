@@ -1,0 +1,12 @@
+package main
+
+import (
+	"fmt"
+)
+
+func main() {
+	total := 7
+	whole := total / 2
+	mean := float64(total) / 2
+	fmt.Println(whole, mean)
+}

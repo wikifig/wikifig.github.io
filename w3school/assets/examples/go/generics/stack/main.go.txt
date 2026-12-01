@@ -1,0 +1,29 @@
+package main
+
+import (
+	"fmt"
+)
+
+type Stack[T any] []T
+
+func (s *Stack[T]) Push(v T) {
+	*s = append(*s, v)
+}
+func (s *Stack[T]) Pop() (T, bool) {
+	var zero T
+	n := len(*s)
+	if n == 0 {
+		return zero, false
+	}
+	v := (*s)[n-1]
+	(*s)[n-1] = zero
+	*s = (*s)[:n-1]
+	return v, true
+}
+func main() {
+	var s Stack[int]
+	s.Push(2)
+	s.Push(5)
+	v, ok := s.Pop()
+	fmt.Println(v, ok, len(s))
+}

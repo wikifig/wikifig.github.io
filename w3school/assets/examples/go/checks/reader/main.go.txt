@@ -1,0 +1,16 @@
+package main
+
+import (
+	"fmt"
+	"os"
+)
+
+func main() {
+	var n int
+	_, err := fmt.Fscan(os.Stdin, &n)
+	if err != nil {
+		fmt.Println("invalid")
+		return
+	}
+	fmt.Println(n * n)
+}

@@ -1,0 +1,13 @@
+#include <stdio.h>
+
+int main(void) {
+    int sorted[] = {2, 4, 6, 8, 10};
+    size_t lo = 0, hi = 5;
+    while (lo < hi) {
+        size_t mid = lo + (hi - lo) / 2;
+        if (sorted[mid] < 8) lo = mid + 1;
+        else hi = mid;
+    }
+    if (lo < 5 && sorted[lo] == 8) printf("%zu\n", lo);
+    return 0;
+}

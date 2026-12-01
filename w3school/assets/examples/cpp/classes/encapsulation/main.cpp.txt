@@ -1,0 +1,20 @@
+#include <iostream>
+
+class Wallet {
+    int coins;
+public:
+    explicit Wallet(int start) : coins(start) {}
+    bool spend(int amount) {
+        if (amount < 0 || amount > coins) return false;
+        coins -= amount;
+        return true;
+    }
+    int balance() const { return coins; }
+};
+
+int main() {
+    Wallet wallet{6};
+    wallet.spend(4);
+    bool paid = wallet.spend(5);
+    std::cout << std::boolalpha << paid << ' ' << wallet.balance() << '\n';
+}

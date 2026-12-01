@@ -1,0 +1,13 @@
+package main
+
+import (
+	"fmt"
+)
+
+func main() {
+	var value any = "sky"
+	s, ok := value.(string)
+	fmt.Println(s, ok)
+	n, ok := value.(int)
+	fmt.Println(n, ok)
+}

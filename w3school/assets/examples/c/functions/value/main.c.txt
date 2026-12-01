@@ -1,0 +1,13 @@
+#include <stdio.h>
+
+int twice(int n) {
+    n *= 2;
+    return n;
+}
+
+int main(void) {
+    int seed = 4;
+    int result = twice(seed);
+    printf("%d %d\n", seed, result);
+    return 0;
+}

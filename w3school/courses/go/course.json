@@ -1,0 +1,2388 @@
+{
+  "id": "go",
+  "label": "Go",
+  "format": "trace",
+  "standard": "Go 1.21+",
+  "reference": "https://go.dev/tour/",
+  "referenceLabel": "A Tour of Go",
+  "run": "go run main.go",
+  "title": [
+    "Go in pictures",
+    "Go 图解教程"
+  ],
+  "intro": [
+    "Follow a reading from a sensor into a slice, across a channel and into a report. Each diagram tracks the values in a runnable Go program.",
+    "从传感器读出一个数，把它存进切片、送过通道，再汇总成报告。逐步看数值变化，每个例子都能单独运行。"
+  ],
+  "groups": [
+    "fundamentals",
+    "techniques",
+    "practice"
+  ],
+  "lessons": [
+    {
+      "id": "first-program",
+      "group": "fundamentals",
+      "title": [
+        "Run a Go program",
+        "从源码到终端"
+      ],
+      "topics": [
+        {
+          "id": "hello",
+          "title": [
+            "Where does execution begin?",
+            "程序从哪里开始？"
+          ],
+          "note": [
+            "Save the source as main.go and run go run main.go. The command compiles the program and starts main; Println writes one line.",
+            "把源码保存为 main.go，执行 go run main.go。命令编译程序并从 main 开始运行，Println 向终端写一行。"
+          ],
+          "code": "package main\n\nimport (\n\t\"fmt\"\n)\n\nfunc main() {\n\tname := \"Ada\"\n\tmessage := \"Hello, \" + name\n\tfmt.Println(message)\n}\n",
+          "output": "Hello, Ada",
+          "states": [
+            {
+              "at": "name :=",
+              "cells": [
+                [
+                  "name",
+                  "Ada"
+                ]
+              ]
+            },
+            {
+              "at": "message :=",
+              "cells": [
+                [
+                  "name",
+                  "Ada"
+                ],
+                [
+                  "message",
+                  "Hello, Ada"
+                ]
+              ]
+            },
+            {
+              "at": "fmt.Println",
+              "cells": [
+                [
+                  "stdout",
+                  "Hello, Ada"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "packages",
+          "title": [
+            "Where does a package name lead?",
+            "包名怎样找到函数？"
+          ],
+          "note": [
+            "A module groups packages. In a new directory, go mod init example.com/sky creates go.mod; go build . builds the command. The two imported packages here ship with Go.",
+            "模块把包组织在一起。在新目录中用 go mod init example.com/sky 创建 go.mod，把本例存为 main.go 后用 go build . 构建。这里导入的两个包都来自标准库。"
+          ],
+          "code": "package main\n\nimport (\n\t\"fmt\"\n\t\"strings\"\n)\n\nfunc main() {\n\traw := \" moon \"\n\ttrimmed := strings.TrimSpace(raw)\n\tfmt.Println(strings.ToUpper(trimmed))\n}\n",
+          "output": "MOON",
+          "states": [
+            {
+              "at": "raw :=",
+              "cells": [
+                [
+                  "raw",
+                  "\" moon \""
+                ]
+              ]
+            },
+            {
+              "at": "trimmed :=",
+              "cells": [
+                [
+                  "trimmed",
+                  "moon"
+                ]
+              ]
+            },
+            {
+              "at": "fmt.Println",
+              "cells": [
+                [
+                  "strings.ToUpper(trimmed)",
+                  "MOON"
+                ],
+                [
+                  "stdout",
+                  "MOON"
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "values",
+      "group": "fundamentals",
+      "title": [
+        "Variables, types and text",
+        "变量、类型与文字"
+      ],
+      "topics": [
+        {
+          "id": "zero",
+          "title": [
+            "From zero to a measured value",
+            "零值怎样变成测量值？"
+          ],
+          "note": [
+            "An int starts at zero. A constant fixes the gain; multiplication computes the new reading without changing the gain.",
+            "声明 int 变量后，其零值是 0。常量 gain 固定倍率，乘法把新读数换算成实际值。"
+          ],
+          "code": "package main\n\nimport (\n\t\"fmt\"\n)\n\nfunc main() {\n\tvar reading int\n\tconst gain = 2\n\treading = 7 * gain\n\tfmt.Println(reading)\n}\n",
+          "output": "14",
+          "states": [
+            {
+              "at": "var reading",
+              "cells": [
+                [
+                  "reading",
+                  "0"
+                ]
+              ]
+            },
+            {
+              "at": "const gain",
+              "cells": [
+                [
+                  "reading",
+                  "0"
+                ],
+                [
+                  "gain",
+                  "2"
+                ]
+              ]
+            },
+            {
+              "at": "reading = 7",
+              "cells": [
+                [
+                  "reading",
+                  "14"
+                ],
+                [
+                  "gain",
+                  "2"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "divide",
+          "title": [
+            "Keep the fraction",
+            "除法怎样保留小数？"
+          ],
+          "note": [
+            "Two ints give an integer quotient. Convert the numerator before dividing to keep the fractional part.",
+            "两个整数相除得到整数商。先把分子转成浮点数，再相除，就能保留小数。"
+          ],
+          "code": "package main\n\nimport (\n\t\"fmt\"\n)\n\nfunc main() {\n\ttotal := 7\n\twhole := total / 2\n\tmean := float64(total) / 2\n\tfmt.Println(whole, mean)\n}\n",
+          "output": "3 3.5",
+          "states": [
+            {
+              "at": "total :=",
+              "cells": [
+                [
+                  "total",
+                  "7"
+                ]
+              ]
+            },
+            {
+              "at": "whole :=",
+              "cells": [
+                [
+                  "whole",
+                  "3"
+                ]
+              ]
+            },
+            {
+              "at": "mean :=",
+              "cells": [
+                [
+                  "whole",
+                  "3"
+                ],
+                [
+                  "mean",
+                  "3.5"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "runes",
+          "title": [
+            "Bytes and Unicode code points",
+            "一个字符占几个字节？"
+          ],
+          "note": [
+            "len counts bytes in a string. Ranging over it decodes runes and gives the byte offset of each rune.",
+            "len 返回字符串的字节数。range 逐个解码 Unicode 码点，并给出每个码点的起始字节位置。"
+          ],
+          "code": "package main\n\nimport (\n\t\"fmt\"\n)\n\nfunc main() {\n\tword := \"A月\"\n\tfmt.Println(len(word))\n\tfor offset, letter := range word {\n\t\tfmt.Printf(\"%d %c\\n\", offset, letter)\n\t}\n}\n",
+          "output": "4\n0 A\n1 月",
+          "states": [
+            {
+              "at": "len(word)",
+              "cells": [
+                [
+                  "word",
+                  "A月"
+                ],
+                [
+                  "len(word)",
+                  "4"
+                ]
+              ]
+            },
+            {
+              "at": "fmt.Printf",
+              "cells": [
+                [
+                  "offset",
+                  "0"
+                ],
+                [
+                  "letter",
+                  "A"
+                ]
+              ]
+            },
+            {
+              "at": "fmt.Printf",
+              "cells": [
+                [
+                  "offset",
+                  "1"
+                ],
+                [
+                  "letter",
+                  "月"
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "decisions",
+      "group": "fundamentals",
+      "title": [
+        "Decisions and loops",
+        "条件分支与循环"
+      ],
+      "topics": [
+        {
+          "id": "if",
+          "title": [
+            "Choose a branch",
+            "布尔条件怎样选择分支？"
+          ],
+          "note": [
+            "The first true condition sets the label. A reading on the threshold follows the greater-than-or-equal branch.",
+            "第一个成立的条件决定标签。读数恰好等于阈值时，也会进入大于等于的分支。"
+          ],
+          "code": "package main\n\nimport (\n\t\"fmt\"\n)\n\nfunc main() {\n\tlevel := 5\n\tlabel := \"low\"\n\tif level >= 5 {\n\t\tlabel = \"high\"\n\t}\n\tfmt.Println(label)\n}\n",
+          "output": "high",
+          "states": [
+            {
+              "at": "level :=",
+              "cells": [
+                [
+                  "level",
+                  "5"
+                ]
+              ]
+            },
+            {
+              "at": "label :=",
+              "cells": [
+                [
+                  "label",
+                  "low"
+                ],
+                [
+                  "level ≥ 5",
+                  "true"
+                ]
+              ]
+            },
+            {
+              "at": "label = \"high\"",
+              "cells": [
+                [
+                  "label",
+                  "high"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "for",
+          "title": [
+            "Trace a running sum",
+            "循环怎样逐次累加？"
+          ],
+          "note": [
+            "Each pass adds the current number. After the third addition the loop increments the number to four and the condition fails.",
+            "每轮把当前数加进总和。第三次相加后，循环变量增为 4，条件不再成立。"
+          ],
+          "code": "package main\n\nimport (\n\t\"fmt\"\n)\n\nfunc main() {\n\tsum := 0\n\tfor n := 1; n <= 3; n++ {\n\t\tsum += n\n\t}\n\tfmt.Println(sum)\n}\n",
+          "output": "6",
+          "states": [
+            {
+              "at": "sum += n",
+              "cells": [
+                [
+                  "n",
+                  "1"
+                ],
+                [
+                  "sum",
+                  "1"
+                ]
+              ]
+            },
+            {
+              "at": "sum += n",
+              "cells": [
+                [
+                  "n",
+                  "2"
+                ],
+                [
+                  "sum",
+                  "3"
+                ]
+              ]
+            },
+            {
+              "at": "sum += n",
+              "cells": [
+                [
+                  "n",
+                  "3"
+                ],
+                [
+                  "sum",
+                  "6"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "switch",
+          "title": [
+            "Match a case and stop",
+            "switch 怎样选中一个分支？"
+          ],
+          "note": [
+            "A matching case runs and then exits the switch. The default branch handles unmatched values.",
+            "执行匹配的 case 后就离开 switch。没有匹配值时执行 default。"
+          ],
+          "code": "package main\n\nimport (\n\t\"fmt\"\n)\n\nfunc main() {\n\tphase := 2\n\tlabel := \"?\"\n\tswitch phase {\n\tcase 1:\n\t\tlabel = \"new\"\n\tcase 2:\n\t\tlabel = \"full\"\n\tdefault:\n\t\tlabel = \"other\"\n\t}\n\tfmt.Println(label)\n}\n",
+          "output": "full",
+          "states": [
+            {
+              "at": "phase :=",
+              "cells": [
+                [
+                  "phase",
+                  "2"
+                ]
+              ]
+            },
+            {
+              "at": "label :=",
+              "cells": [
+                [
+                  "phase",
+                  "2"
+                ],
+                [
+                  "label",
+                  "?"
+                ]
+              ]
+            },
+            {
+              "at": "label = \"full\"",
+              "cells": [
+                [
+                  "phase",
+                  "2"
+                ],
+                [
+                  "label",
+                  "full"
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "functions",
+      "group": "fundamentals",
+      "title": [
+        "Functions, results and closures",
+        "函数、返回值与闭包"
+      ],
+      "topics": [
+        {
+          "id": "pair",
+          "title": [
+            "Return two measurements",
+            "一次调用怎样取回两个值？"
+          ],
+          "note": [
+            "An argument is copied into the parameter. One return gives the caller both the number of complete minutes and the remaining seconds.",
+            "实参按值传给形参。一次 return 同时带回完整的分钟数和剩余秒数，按位置赋给两个变量。"
+          ],
+          "code": "package main\n\nimport (\n\t\"fmt\"\n)\n\nfunc split(n int) (int, int) {\n\treturn n / 60, n % 60\n}\nfunc main() {\n\tseconds := 125\n\tminutes, remainder := split(seconds)\n\tfmt.Println(minutes, remainder)\n}\n",
+          "output": "2 5",
+          "states": [
+            {
+              "at": "seconds :=",
+              "cells": [
+                [
+                  "seconds",
+                  "125"
+                ]
+              ]
+            },
+            {
+              "at": "return n / 60",
+              "cells": [
+                [
+                  "n",
+                  "125"
+                ],
+                [
+                  "n / 60",
+                  "2"
+                ],
+                [
+                  "n % 60",
+                  "5"
+                ]
+              ]
+            },
+            {
+              "at": "fmt.Println",
+              "cells": [
+                [
+                  "minutes",
+                  "2"
+                ],
+                [
+                  "remainder",
+                  "5"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "variadic",
+          "title": [
+            "Collect optional arguments",
+            "参数个数怎样变化？"
+          ],
+          "note": [
+            "A variadic parameter collects the supplied ints in a slice. Loop over that slice to reuse the same function with different argument counts.",
+            "可变参数把传入的整数收进切片。函数遍历切片，无论传入几个数，都能用同一段代码求和。"
+          ],
+          "code": "package main\n\nimport (\n\t\"fmt\"\n)\n\nfunc sum(values ...int) int {\n\ttotal := 0\n\tfor _, v := range values {\n\t\ttotal += v\n\t}\n\treturn total\n}\nfunc main() {\n\tfmt.Println(sum(3, 4, 5))\n}\n",
+          "output": "12",
+          "states": [
+            {
+              "at": "total += v",
+              "cells": [
+                [
+                  "v",
+                  "3"
+                ],
+                [
+                  "total",
+                  "3"
+                ]
+              ]
+            },
+            {
+              "at": "total += v",
+              "cells": [
+                [
+                  "v",
+                  "4"
+                ],
+                [
+                  "total",
+                  "7"
+                ]
+              ]
+            },
+            {
+              "at": "total += v",
+              "cells": [
+                [
+                  "v",
+                  "5"
+                ],
+                [
+                  "total",
+                  "12"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "closure",
+          "title": [
+            "What does a closure remember?",
+            "闭包怎样记住上次的数？"
+          ],
+          "note": [
+            "The returned function keeps access to the same counter after its enclosing function returns. Both calls below increment that one counter.",
+            "外层函数返回后，内层函数仍能访问同一个计数器。连续两次调用，会依次得到 1 和 2。"
+          ],
+          "code": "package main\n\nimport (\n\t\"fmt\"\n)\n\nfunc counter() func() int {\n\tn := 0\n\treturn func() int {\n\t\tn++\n\t\treturn n\n\t}\n}\nfunc main() {\n\tnext := counter()\n\tfirst := next()\n\tsecond := next()\n\tfmt.Println(first, second)\n}\n",
+          "output": "1 2",
+          "states": [
+            {
+              "at": "n := 0",
+              "cells": [
+                [
+                  "n",
+                  "0"
+                ]
+              ]
+            },
+            {
+              "at": "first := next()",
+              "cells": [
+                [
+                  "n",
+                  "1"
+                ],
+                [
+                  "first",
+                  "1"
+                ]
+              ]
+            },
+            {
+              "at": "second := next()",
+              "cells": [
+                [
+                  "n",
+                  "2"
+                ],
+                [
+                  "second",
+                  "2"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "recursion",
+          "title": [
+            "Unwind a recursive call",
+            "递归怎样一层一层返回？"
+          ],
+          "note": [
+            "Each call reduces the argument by one. The base case returns one, then each waiting call multiplies by its own argument as the stack unwinds.",
+            "每次调用把参数减一。到达终止条件后返回 1，等待中的调用再依次把自己的参数乘进去。"
+          ],
+          "code": "package main\n\nimport (\n\t\"fmt\"\n)\n\nfunc factorial(n uint) uint {\n\tif n <= 1 {\n\t\treturn 1\n\t}\n\treturn n * factorial(n-1)\n}\nfunc main() {\n\tanswer := factorial(3)\n\tfmt.Println(answer)\n}\n",
+          "output": "6",
+          "states": [
+            {
+              "at": "return 1",
+              "cells": [
+                [
+                  "n",
+                  "1"
+                ],
+                [
+                  "factorial(1)",
+                  "1"
+                ]
+              ]
+            },
+            {
+              "at": "return n *",
+              "cells": [
+                [
+                  "n",
+                  "2"
+                ],
+                [
+                  "factorial(1)",
+                  "1"
+                ],
+                [
+                  "factorial(2)",
+                  "2"
+                ]
+              ]
+            },
+            {
+              "at": "return n *",
+              "cells": [
+                [
+                  "n",
+                  "3"
+                ],
+                [
+                  "factorial(2)",
+                  "2"
+                ],
+                [
+                  "factorial(3)",
+                  "6"
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sequences",
+      "group": "fundamentals",
+      "title": [
+        "Arrays and slices",
+        "数组与切片"
+      ],
+      "topics": [
+        {
+          "id": "array",
+          "title": [
+            "An array assignment copies elements",
+            "给数组赋值会复制什么？"
+          ],
+          "note": [
+            "An array has a fixed length. Assigning an array of integers copies all its elements, so editing the second array leaves the first one intact.",
+            "数组长度固定。整数数组赋值时复制全部元素，修改副本的第一个元素后，原数组仍保留原来的值。"
+          ],
+          "code": "package main\n\nimport (\n\t\"fmt\"\n)\n\nfunc main() {\n\ta := [3]int{2, 4, 8}\n\tb := a\n\tb[0] = 9\n\tfmt.Println(a, b)\n}\n",
+          "output": "[2 4 8] [9 4 8]",
+          "states": [
+            {
+              "at": "a :=",
+              "cells": [
+                [
+                  "a",
+                  "[2 4 8]"
+                ]
+              ]
+            },
+            {
+              "at": "b :=",
+              "cells": [
+                [
+                  "a",
+                  "[2 4 8]"
+                ],
+                [
+                  "b",
+                  "[2 4 8]"
+                ]
+              ]
+            },
+            {
+              "at": "b[0] =",
+              "cells": [
+                [
+                  "a",
+                  "[2 4 8]"
+                ],
+                [
+                  "b",
+                  "[9 4 8]"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "view",
+          "title": [
+            "A slice shares its backing array",
+            "切片怎样改到原数组？"
+          ],
+          "note": [
+            "The lower index is included and the upper index excluded. The slice starts at index one, so writing its first cell updates the second cell of the array.",
+            "切片包含左端索引，不含右端索引。这个切片从索引 1 开始，修改切片第一个元素，会改到原数组第二格。"
+          ],
+          "code": "package main\n\nimport (\n\t\"fmt\"\n)\n\nfunc main() {\n\ta := [4]int{2, 4, 6, 8}\n\tmiddle := a[1:3]\n\tmiddle[0] = 9\n\tfmt.Println(middle, a)\n}\n",
+          "output": "[9 6] [2 9 6 8]",
+          "states": [
+            {
+              "at": "a :=",
+              "cells": [
+                [
+                  "a",
+                  "[2 4 6 8]"
+                ]
+              ]
+            },
+            {
+              "at": "middle :=",
+              "cells": [
+                [
+                  "middle",
+                  "[4 6]"
+                ],
+                [
+                  "len(middle)",
+                  "2"
+                ]
+              ]
+            },
+            {
+              "at": "middle[0] =",
+              "cells": [
+                [
+                  "middle",
+                  "[9 6]"
+                ],
+                [
+                  "a",
+                  "[2 9 6 8]"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "grow",
+          "title": [
+            "When does append allocate?",
+            "append 何时另分配数组？"
+          ],
+          "note": [
+            "This slice starts full. Appending one more element allocates a new backing array; changing the result can no longer change the old array.",
+            "原切片的长度已等于容量。再追加一项时会分配新的底层数组，此后修改新切片的元素不会改到旧数组。"
+          ],
+          "code": "package main\n\nimport (\n\t\"fmt\"\n)\n\nfunc main() {\n\told := []int{3, 5}\n\tgrown := append(old, 8)\n\tgrown[0] = 9\n\tfmt.Println(old, grown)\n}\n",
+          "output": "[3 5] [9 5 8]",
+          "states": [
+            {
+              "at": "old :=",
+              "cells": [
+                [
+                  "len(old)",
+                  "2"
+                ],
+                [
+                  "cap(old)",
+                  "2"
+                ]
+              ]
+            },
+            {
+              "at": "grown :=",
+              "cells": [
+                [
+                  "old",
+                  "[3 5]"
+                ],
+                [
+                  "grown",
+                  "[3 5 8]"
+                ]
+              ]
+            },
+            {
+              "at": "grown[0] =",
+              "cells": [
+                [
+                  "old",
+                  "[3 5]"
+                ],
+                [
+                  "grown",
+                  "[9 5 8]"
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "records",
+      "group": "techniques",
+      "title": [
+        "Maps, structs and pointers",
+        "映射、结构体与指针"
+      ],
+      "topics": [
+        {
+          "id": "map",
+          "title": [
+            "Does a key with value zero exist?",
+            "值为零的键存在吗？"
+          ],
+          "note": [
+            "A map lookup yields the zero value for a missing key. Ask for the second result to tell a stored zero from an absent entry.",
+            "缺少键时，读取 map 会得到值类型的零值。用第二个返回值 ok 区分存入的 0 和缺少的键。"
+          ],
+          "code": "package main\n\nimport (\n\t\"fmt\"\n)\n\nfunc main() {\n\tcounts := map[string]int{\"moon\": 0}\n\tvalue, present := counts[\"moon\"]\n\tfmt.Println(value, present)\n\tdelete(counts, \"moon\")\n\tvalue, present = counts[\"moon\"]\n\tfmt.Println(value, present)\n}\n",
+          "output": "0 true\n0 false",
+          "states": [
+            {
+              "at": "value, present :=",
+              "cells": [
+                [
+                  "value",
+                  "0"
+                ],
+                [
+                  "present",
+                  "true"
+                ]
+              ]
+            },
+            {
+              "at": "delete(counts",
+              "cells": [
+                [
+                  "len(counts)",
+                  "0"
+                ]
+              ]
+            },
+            {
+              "at": "value, present =",
+              "cells": [
+                [
+                  "value",
+                  "0"
+                ],
+                [
+                  "present",
+                  "false"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "struct",
+          "title": [
+            "Name the fields of a reading",
+            "用字段保存一次读数"
+          ],
+          "note": [
+            "A struct gives each part of a reading a name and type. Copying this struct gives the two readings distinct integer fields.",
+            "结构体为每个字段指定名字和类型。复制这个结构体后，两个副本各有一个整数字段，可以分别修改。"
+          ],
+          "code": "package main\n\nimport (\n\t\"fmt\"\n)\n\ntype Reading struct {\n\tSite  string\n\tLevel int\n}\n\nfunc main() {\n\tfirst := Reading{Site: \"A\", Level: 4}\n\tnext := first\n\tnext.Level++\n\tfmt.Println(first.Level, next.Level)\n}\n",
+          "output": "4 5",
+          "states": [
+            {
+              "at": "first :=",
+              "cells": [
+                [
+                  "first.Site",
+                  "A"
+                ],
+                [
+                  "first.Level",
+                  "4"
+                ]
+              ]
+            },
+            {
+              "at": "next :=",
+              "cells": [
+                [
+                  "first.Level",
+                  "4"
+                ],
+                [
+                  "next.Level",
+                  "4"
+                ]
+              ]
+            },
+            {
+              "at": "next.Level++",
+              "cells": [
+                [
+                  "first.Level",
+                  "4"
+                ],
+                [
+                  "next.Level",
+                  "5"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "pointer",
+          "title": [
+            "Write through an address",
+            "沿着指针改写同一个值"
+          ],
+          "note": [
+            "Taking an address points to an existing variable. Writing through that pointer changes the variable even though the pointer itself was passed by value.",
+            "取地址得到指向变量的指针。把指针传入函数后，通过它写入的仍是原变量。"
+          ],
+          "code": "package main\n\nimport (\n\t\"fmt\"\n)\n\nfunc raise(target *int) {\n\t*target += 1\n}\nfunc main() {\n\tlevel := 4\n\tp := &level\n\traise(p)\n\tfmt.Println(level)\n}\n",
+          "output": "5",
+          "states": [
+            {
+              "at": "level :=",
+              "cells": [
+                [
+                  "level",
+                  "4"
+                ]
+              ]
+            },
+            {
+              "at": "p :=",
+              "cells": [
+                [
+                  "p",
+                  "→ level"
+                ],
+                [
+                  "*p",
+                  "4"
+                ]
+              ]
+            },
+            {
+              "at": "*target += 1",
+              "cells": [
+                [
+                  "target",
+                  "→ level"
+                ],
+                [
+                  "level",
+                  "5"
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "interfaces",
+      "group": "techniques",
+      "title": [
+        "Methods and interfaces",
+        "方法与接口"
+      ],
+      "topics": [
+        {
+          "id": "receiver",
+          "title": [
+            "Which receiver can update the original?",
+            "哪种接收者可以修改原值？"
+          ],
+          "note": [
+            "A value receiver reads a copy. A pointer receiver can change the original struct, even when the call is written on the variable itself.",
+            "值接收者读取副本。指针接收者能修改原结构体；直接在可取地址的变量上调用时，Go 会自动取地址。"
+          ],
+          "code": "package main\n\nimport (\n\t\"fmt\"\n)\n\ntype Meter struct{ value int }\n\nfunc (m Meter) read() int      { return m.value }\nfunc (m *Meter) add(delta int) { m.value += delta }\nfunc main() {\n\tm := Meter{value: 4}\n\tbefore := m.read()\n\tm.add(3)\n\tfmt.Println(before, m.read())\n}\n",
+          "output": "4 7",
+          "states": [
+            {
+              "at": "m :=",
+              "cells": [
+                [
+                  "m.value",
+                  "4"
+                ]
+              ]
+            },
+            {
+              "at": "before :=",
+              "cells": [
+                [
+                  "before",
+                  "4"
+                ],
+                [
+                  "m.value",
+                  "4"
+                ]
+              ]
+            },
+            {
+              "at": "m.add(3)",
+              "cells": [
+                [
+                  "before",
+                  "4"
+                ],
+                [
+                  "m.value",
+                  "7"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "dispatch",
+          "title": [
+            "One interface, two implementations",
+            "同一个接口怎样调用不同方法？"
+          ],
+          "note": [
+            "A type implements an interface by supplying its methods. The same call reads a constant from one value and a computed result from another.",
+            "类型只要具有接口要求的方法，就实现该接口。相同的方法调用，在第一项读取常量，在第二项进行计算。"
+          ],
+          "code": "package main\n\nimport (\n\t\"fmt\"\n)\n\ntype Source interface{ Read() int }\ntype Fixed int\n\nfunc (f Fixed) Read() int { return int(f) }\n\ntype Pair struct{ a, b int }\n\nfunc (p Pair) Read() int { return p.a + p.b }\nfunc main() {\n\tsources := []Source{Fixed(3), Pair{2, 4}}\n\ttotal := 0\n\tfor _, s := range sources {\n\t\ttotal += s.Read()\n\t}\n\tfmt.Println(total)\n}\n",
+          "output": "9",
+          "states": [
+            {
+              "at": "total :=",
+              "cells": [
+                [
+                  "total",
+                  "0"
+                ]
+              ]
+            },
+            {
+              "at": "total +=",
+              "cells": [
+                [
+                  "s",
+                  "Fixed(3)"
+                ],
+                [
+                  "s.Read()",
+                  "3"
+                ],
+                [
+                  "total",
+                  "3"
+                ]
+              ]
+            },
+            {
+              "at": "total +=",
+              "cells": [
+                [
+                  "s",
+                  "Pair{2, 4}"
+                ],
+                [
+                  "s.Read()",
+                  "6"
+                ],
+                [
+                  "total",
+                  "9"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "assertion",
+          "title": [
+            "Inspect a value held by an interface",
+            "怎样检查接口里的实际类型？"
+          ],
+          "note": [
+            "An any value can hold different concrete types. A two-result type assertion reports a mismatch through its boolean result and returns the requested type’s zero value.",
+            "any 可以保存不同类型的值。双返回值类型断言遇到类型不匹配时，返回目标类型的零值和 false。"
+          ],
+          "code": "package main\n\nimport (\n\t\"fmt\"\n)\n\nfunc main() {\n\tvar value any = \"sky\"\n\ts, ok := value.(string)\n\tfmt.Println(s, ok)\n\tn, ok := value.(int)\n\tfmt.Println(n, ok)\n}\n",
+          "output": "sky true\n0 false",
+          "states": [
+            {
+              "at": "var value",
+              "cells": [
+                [
+                  "value",
+                  "string(\"sky\")"
+                ]
+              ]
+            },
+            {
+              "at": "s, ok :=",
+              "cells": [
+                [
+                  "s",
+                  "sky"
+                ],
+                [
+                  "ok",
+                  "true"
+                ]
+              ]
+            },
+            {
+              "at": "n, ok :=",
+              "cells": [
+                [
+                  "n",
+                  "0"
+                ],
+                [
+                  "ok",
+                  "false"
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "errors",
+      "group": "techniques",
+      "title": [
+        "Errors and deferred work",
+        "错误与延迟执行"
+      ],
+      "topics": [
+        {
+          "id": "parse",
+          "title": [
+            "Take the error path",
+            "遇到转换错误时往哪走？"
+          ],
+          "note": [
+            "A conversion returns a value and an error. Checking err before accumulating skips the bad reading while preserving the valid ones.",
+            "转换函数同时返回数值和错误。累加之前检查 err，就能跳过无效读数，保留前后两次有效输入。"
+          ],
+          "code": "package main\n\nimport (\n\t\"fmt\"\n\t\"strconv\"\n)\n\nfunc main() {\n\ttotal := 0\n\tfor _, text := range []string{\"4\", \"?\", \"6\"} {\n\t\tn, err := strconv.Atoi(text)\n\t\tif err != nil {\n\t\t\tcontinue\n\t\t}\n\t\ttotal += n\n\t}\n\tfmt.Println(total)\n}\n",
+          "output": "10",
+          "states": [
+            {
+              "at": "total +=",
+              "cells": [
+                [
+                  "text",
+                  "4"
+                ],
+                [
+                  "n",
+                  "4"
+                ],
+                [
+                  "total",
+                  "4"
+                ]
+              ]
+            },
+            {
+              "at": "continue",
+              "cells": [
+                [
+                  "text",
+                  "?"
+                ],
+                [
+                  "err ≠ nil",
+                  "true"
+                ],
+                [
+                  "total",
+                  "4"
+                ]
+              ]
+            },
+            {
+              "at": "total +=",
+              "cells": [
+                [
+                  "text",
+                  "6"
+                ],
+                [
+                  "n",
+                  "6"
+                ],
+                [
+                  "total",
+                  "10"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "wrap",
+          "title": [
+            "Keep the cause of an error",
+            "补充上下文后怎样识别原始错误？"
+          ],
+          "note": [
+            "Wrapping an error with %w preserves its cause. The caller can inspect that cause with errors.Is and still display the outer context.",
+            "用 %w 包装错误可以补充上下文。调用方通过 errors.Is 识别错误链里的原始错误，同时保留外层说明。"
+          ],
+          "code": "package main\n\nimport (\n\t\"errors\"\n\t\"fmt\"\n)\n\nfunc main() {\n\tcause := errors.New(\"empty\")\n\twrapped := fmt.Errorf(\"reading: %w\", cause)\n\tmatches := errors.Is(wrapped, cause)\n\tfmt.Println(wrapped, matches)\n}\n",
+          "output": "reading: empty true",
+          "states": [
+            {
+              "at": "cause :=",
+              "cells": [
+                [
+                  "cause",
+                  "empty"
+                ]
+              ]
+            },
+            {
+              "at": "wrapped :=",
+              "cells": [
+                [
+                  "wrapped",
+                  "reading: empty"
+                ],
+                [
+                  "%w",
+                  "→ cause"
+                ]
+              ]
+            },
+            {
+              "at": "matches :=",
+              "cells": [
+                [
+                  "matches",
+                  "true"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "defer",
+          "title": [
+            "Unwind deferred calls",
+            "defer 怎样倒序执行？"
+          ],
+          "note": [
+            "A deferred call runs as its function exits. Calls registered later run first; the final output reveals the order.",
+            "defer 登记的调用在当前函数退出时执行。后登记的先执行，观察终端里的数字顺序。"
+          ],
+          "code": "package main\n\nimport (\n\t\"fmt\"\n)\n\nfunc main() {\n\tdefer fmt.Print(1)\n\tdefer fmt.Print(2)\n\tfmt.Print(3)\n}\n",
+          "output": "321",
+          "states": [
+            {
+              "at": "defer fmt.Print(1)",
+              "cells": [
+                [
+                  "defer",
+                  "[1]"
+                ],
+                [
+                  "stdout",
+                  "∅"
+                ]
+              ]
+            },
+            {
+              "at": "defer fmt.Print(2)",
+              "cells": [
+                [
+                  "defer",
+                  "[1, 2]"
+                ],
+                [
+                  "stdout",
+                  "∅"
+                ]
+              ]
+            },
+            {
+              "at": "fmt.Print(3)",
+              "cells": [
+                [
+                  "defer",
+                  "[1, 2]"
+                ],
+                [
+                  "stdout",
+                  "3"
+                ]
+              ]
+            },
+            {
+              "at": "defer fmt.Print(2)",
+              "cells": [
+                [
+                  "defer",
+                  "[1]"
+                ],
+                [
+                  "stdout",
+                  "32"
+                ]
+              ]
+            },
+            {
+              "at": "defer fmt.Print(1)",
+              "cells": [
+                [
+                  "defer",
+                  "[]"
+                ],
+                [
+                  "stdout",
+                  "321"
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "generics",
+      "group": "techniques",
+      "title": [
+        "Generic functions and types",
+        "泛型函数与类型"
+      ],
+      "topics": [
+        {
+          "id": "last",
+          "title": [
+            "Reuse one function for two types",
+            "用一个函数处理两种切片"
+          ],
+          "note": [
+            "The type parameter takes its type from each argument. Returning a boolean alongside the element handles an empty slice without indexing it.",
+            "类型参数由传入的切片推断。取最后一项时同时返回布尔值，空切片可以直接返回，无须访问下标。"
+          ],
+          "code": "package main\n\nimport (\n\t\"fmt\"\n)\n\nfunc last[T any](xs []T) (T, bool) {\n\tif len(xs) == 0 {\n\t\tvar zero T\n\t\treturn zero, false\n\t}\n\treturn xs[len(xs)-1], true\n}\nfunc main() {\n\tn, _ := last([]int{2, 5})\n\tword, _ := last([]string{\"sun\", \"moon\"})\n\t_, ok := last([]int{})\n\tfmt.Println(n, word, ok)\n}\n",
+          "output": "5 moon false",
+          "states": [
+            {
+              "at": "n, _ :=",
+              "cells": [
+                [
+                  "T",
+                  "int"
+                ],
+                [
+                  "n",
+                  "5"
+                ]
+              ]
+            },
+            {
+              "at": "word, _ :=",
+              "cells": [
+                [
+                  "T",
+                  "string"
+                ],
+                [
+                  "word",
+                  "moon"
+                ]
+              ]
+            },
+            {
+              "at": "_, ok :=",
+              "cells": [
+                [
+                  "T",
+                  "int"
+                ],
+                [
+                  "len(xs)",
+                  "0"
+                ],
+                [
+                  "ok",
+                  "false"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "constraint",
+          "title": [
+            "Constrain keys that can be compared",
+            "哪些类型能作映射的键？"
+          ],
+          "note": [
+            "The comparable constraint permits a type to be used as a map key. An existing count grows when the same key appears again.",
+            "comparable 约束允许类型参数作为 map 的键。同一个键再次出现时，对应计数加一。"
+          ],
+          "code": "package main\n\nimport (\n\t\"fmt\"\n)\n\nfunc count[T comparable](items []T) map[T]int {\n\tcounts := make(map[T]int)\n\tfor _, key := range items {\n\t\tcounts[key]++\n\t}\n\treturn counts\n}\nfunc main() {\n\tcounts := count([]string{\"A\", \"B\", \"A\"})\n\tfmt.Println(counts[\"A\"], counts[\"B\"])\n}\n",
+          "output": "2 1",
+          "states": [
+            {
+              "at": "counts[key]++",
+              "cells": [
+                [
+                  "key",
+                  "A"
+                ],
+                [
+                  "counts[A]",
+                  "1"
+                ]
+              ]
+            },
+            {
+              "at": "counts[key]++",
+              "cells": [
+                [
+                  "key",
+                  "B"
+                ],
+                [
+                  "counts[A]",
+                  "1"
+                ],
+                [
+                  "counts[B]",
+                  "1"
+                ]
+              ]
+            },
+            {
+              "at": "counts[key]++",
+              "cells": [
+                [
+                  "key",
+                  "A"
+                ],
+                [
+                  "counts[A]",
+                  "2"
+                ],
+                [
+                  "counts[B]",
+                  "1"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "stack",
+          "title": [
+            "Make a typed stack",
+            "怎样用泛型封装栈？"
+          ],
+          "note": [
+            "A stack appends at one end and pops from the same end. The type argument fixes the element type for every operation.",
+            "栈从同一端压入和弹出。实例化时给出的类型参数，决定这只栈可以存放哪种元素。"
+          ],
+          "code": "package main\n\nimport (\n\t\"fmt\"\n)\n\ntype Stack[T any] []T\n\nfunc (s *Stack[T]) Push(v T) {\n\t*s = append(*s, v)\n}\nfunc (s *Stack[T]) Pop() (T, bool) {\n\tvar zero T\n\tn := len(*s)\n\tif n == 0 {\n\t\treturn zero, false\n\t}\n\tv := (*s)[n-1]\n\t(*s)[n-1] = zero\n\t*s = (*s)[:n-1]\n\treturn v, true\n}\nfunc main() {\n\tvar s Stack[int]\n\ts.Push(2)\n\ts.Push(5)\n\tv, ok := s.Pop()\n\tfmt.Println(v, ok, len(s))\n}\n",
+          "output": "5 true 1",
+          "states": [
+            {
+              "at": "s.Push(2)",
+              "cells": [
+                [
+                  "s",
+                  "[2]"
+                ]
+              ]
+            },
+            {
+              "at": "s.Push(5)",
+              "cells": [
+                [
+                  "s",
+                  "[2, 5]"
+                ]
+              ]
+            },
+            {
+              "at": "v, ok :=",
+              "cells": [
+                [
+                  "s",
+                  "[2]"
+                ],
+                [
+                  "v",
+                  "5"
+                ],
+                [
+                  "ok",
+                  "true"
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "channels",
+      "group": "techniques",
+      "title": [
+        "Goroutines and channels",
+        "协程与通道"
+      ],
+      "topics": [
+        {
+          "id": "handoff",
+          "title": [
+            "How does a value cross goroutines?",
+            "数值怎样跨过协程？"
+          ],
+          "note": [
+            "An unbuffered send pairs with a receive. The receive gives main the doubled value, regardless of which goroutine reaches the channel first.",
+            "无缓冲通道的一次发送要与一次接收配对。无论哪个协程先到，main 接收到的都是加倍后的值。"
+          ],
+          "code": "package main\n\nimport (\n\t\"fmt\"\n)\n\nfunc main() {\n\tresult := make(chan int)\n\tgo func(n int) {\n\t\tresult <- n * 2\n\t}(7)\n\tv := <-result\n\tfmt.Println(v)\n}\n",
+          "output": "14",
+          "states": [
+            {
+              "at": "result :=",
+              "cells": [
+                [
+                  "cap(result)",
+                  "0"
+                ]
+              ]
+            },
+            {
+              "at": "result <- n * 2",
+              "cells": [
+                [
+                  "n",
+                  "7"
+                ],
+                [
+                  "n × 2",
+                  "14"
+                ]
+              ]
+            },
+            {
+              "at": "v := <-result",
+              "cells": [
+                [
+                  "v",
+                  "14"
+                ]
+              ]
+            },
+            {
+              "at": "fmt.Println",
+              "cells": [
+                [
+                  "stdout",
+                  "14"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "buffer",
+          "title": [
+            "Drain a closed channel",
+            "已关闭的通道还能读出什么？"
+          ],
+          "note": [
+            "Closing a buffered channel preserves queued values. A range loop consumes them in send order and ends when the closed channel is empty.",
+            "关闭有缓冲通道后，已入队的值仍能读取。range 按发送顺序取出它们，等到通道关闭且清空才结束。"
+          ],
+          "code": "package main\n\nimport (\n\t\"fmt\"\n)\n\nfunc main() {\n\tqueue := make(chan int, 2)\n\tqueue <- 3\n\tqueue <- 5\n\tclose(queue)\n\tsum := 0\n\tfor v := range queue {\n\t\tsum += v\n\t}\n\tfmt.Println(sum)\n}\n",
+          "output": "8",
+          "states": [
+            {
+              "at": "queue <- 5",
+              "cells": [
+                [
+                  "queue",
+                  "[3, 5]"
+                ],
+                [
+                  "len(queue)",
+                  "2"
+                ]
+              ]
+            },
+            {
+              "at": "close(queue)",
+              "cells": [
+                [
+                  "queue",
+                  "[3, 5]"
+                ],
+                [
+                  "closed",
+                  "true"
+                ]
+              ]
+            },
+            {
+              "at": "sum += v",
+              "cells": [
+                [
+                  "v",
+                  "3"
+                ],
+                [
+                  "queue",
+                  "[5]"
+                ],
+                [
+                  "sum",
+                  "3"
+                ]
+              ]
+            },
+            {
+              "at": "sum += v",
+              "cells": [
+                [
+                  "v",
+                  "5"
+                ],
+                [
+                  "queue",
+                  "[]"
+                ],
+                [
+                  "sum",
+                  "8"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "select",
+          "title": [
+            "Choose a ready channel operation",
+            "select 怎样选择可执行的操作？"
+          ],
+          "note": [
+            "A default arm runs when no channel operation is ready. After sending one value into the buffer, the same select takes its receive arm.",
+            "没有通道操作就绪时执行 default。向缓冲区放入一个数，再运行同一个 select，就会走接收分支。"
+          ],
+          "code": "package main\n\nimport (\n\t\"fmt\"\n)\n\nfunc poll(ch <-chan int) int {\n\tselect {\n\tcase v := <-ch:\n\t\treturn v\n\tdefault:\n\t\treturn -1\n\t}\n}\nfunc main() {\n\tqueue := make(chan int, 1)\n\tfmt.Println(poll(queue))\n\tqueue <- 6\n\tfmt.Println(poll(queue))\n}\n",
+          "output": "-1\n6",
+          "states": [
+            {
+              "at": "return -1",
+              "cells": [
+                [
+                  "queue",
+                  "[]"
+                ],
+                [
+                  "poll",
+                  "-1"
+                ]
+              ]
+            },
+            {
+              "at": "queue <- 6",
+              "cells": [
+                [
+                  "queue",
+                  "[6]"
+                ]
+              ]
+            },
+            {
+              "at": "return v",
+              "cells": [
+                [
+                  "queue",
+                  "[]"
+                ],
+                [
+                  "v",
+                  "6"
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "coordination",
+      "group": "techniques",
+      "title": [
+        "Waiting, locking and cancellation",
+        "等待、互斥与取消"
+      ],
+      "topics": [
+        {
+          "id": "waitgroup",
+          "title": [
+            "Wait for every result",
+            "怎样等到所有结果都写好？"
+          ],
+          "note": [
+            "Register both tasks before launch. Each worker writes its own slot and calls Done; after Wait returns, main can read both slots in index order.",
+            "先登记两个任务，再启动协程。每个协程写各自的下标并调用 Done。Wait 返回后，main 就能按下标读出两个结果。"
+          ],
+          "code": "package main\n\nimport (\n\t\"fmt\"\n\t\"sync\"\n)\n\nfunc main() {\n\tvalues := []int{2, 3}\n\tsquares := make([]int, len(values))\n\tvar tasks sync.WaitGroup\n\ttasks.Add(len(values))\n\tfor i, value := range values {\n\t\tgo func(index, n int) {\n\t\t\tdefer tasks.Done()\n\t\t\tsquares[index] = n * n\n\t\t}(i, value)\n\t}\n\ttasks.Wait()\n\tfmt.Println(squares)\n}\n",
+          "output": "[4 9]",
+          "states": [
+            {
+              "at": "squares :=",
+              "cells": [
+                [
+                  "squares",
+                  "[0 0]"
+                ]
+              ]
+            },
+            {
+              "at": "tasks.Add",
+              "cells": [
+                [
+                  "tasks",
+                  "2"
+                ],
+                [
+                  "squares",
+                  "[0 0]"
+                ]
+              ]
+            },
+            {
+              "at": "tasks.Wait()",
+              "cells": [
+                [
+                  "tasks",
+                  "0"
+                ],
+                [
+                  "squares",
+                  "[4 9]"
+                ]
+              ]
+            },
+            {
+              "at": "fmt.Println",
+              "cells": [
+                [
+                  "stdout",
+                  "[4 9]"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "mutex",
+          "title": [
+            "Serialize a shared update",
+            "多个协程怎样共用一个计数器？"
+          ],
+          "note": [
+            "A mutex lets one goroutine at a time read and update the counter. Each of two workers adds once, so the final total is independent of lock order.",
+            "互斥锁让同一时刻只有一个协程读写计数器。两个协程各加一次，谁先获得锁都不会改变最终结果。"
+          ],
+          "code": "package main\n\nimport (\n\t\"fmt\"\n\t\"sync\"\n)\n\nfunc main() {\n\tvar mu sync.Mutex\n\tvar tasks sync.WaitGroup\n\tcount := 0\n\ttasks.Add(2)\n\tfor i := 0; i < 2; i++ {\n\t\tgo func() {\n\t\t\tdefer tasks.Done()\n\t\t\tmu.Lock()\n\t\t\tcount++\n\t\t\tmu.Unlock()\n\t\t}()\n\t}\n\ttasks.Wait()\n\tfmt.Println(count)\n}\n",
+          "output": "2",
+          "states": [
+            {
+              "at": "count :=",
+              "cells": [
+                [
+                  "count",
+                  "0"
+                ]
+              ]
+            },
+            {
+              "at": "count++",
+              "cells": [
+                [
+                  "count",
+                  "1"
+                ],
+                [
+                  "mutex",
+                  "locked"
+                ]
+              ]
+            },
+            {
+              "at": "count++",
+              "cells": [
+                [
+                  "count",
+                  "2"
+                ],
+                [
+                  "mutex",
+                  "locked"
+                ]
+              ]
+            },
+            {
+              "at": "tasks.Wait()",
+              "cells": [
+                [
+                  "tasks",
+                  "0"
+                ],
+                [
+                  "count",
+                  "2"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cancel",
+          "title": [
+            "How is cancellation observed?",
+            "怎样观察取消信号？"
+          ],
+          "note": [
+            "Calling cancel closes the context’s Done channel. A receive then proceeds immediately, and Err explains why the operation stopped.",
+            "调用 cancel 会关闭上下文的 Done 通道。此后接收立即返回，Err 给出操作停止的原因。"
+          ],
+          "code": "package main\n\nimport (\n\t\"context\"\n\t\"fmt\"\n)\n\nfunc main() {\n\tctx, cancel := context.WithCancel(context.Background())\n\tfmt.Println(ctx.Err())\n\tcancel()\n\t<-ctx.Done()\n\tfmt.Println(ctx.Err())\n}\n",
+          "output": "<nil>\ncontext canceled",
+          "states": [
+            {
+              "at": "fmt.Println(ctx.Err())",
+              "cells": [
+                [
+                  "ctx.Err()",
+                  "nil"
+                ]
+              ]
+            },
+            {
+              "at": "cancel()",
+              "cells": [
+                [
+                  "ctx.Done()",
+                  "closed"
+                ]
+              ]
+            },
+            {
+              "at": "<-ctx.Done()",
+              "cells": [
+                [
+                  "ctx.Err()",
+                  "context.Canceled"
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "checks",
+      "group": "practice",
+      "title": [
+        "Input, decoding and tests",
+        "输入、解码与测试"
+      ],
+      "topics": [
+        {
+          "id": "reader",
+          "title": [
+            "Read a value from standard input",
+            "怎样读取标准输入？"
+          ],
+          "note": [
+            "Fscan reads one whitespace-delimited integer into the address you pass. Check its error before using the value.",
+            "Fscan 把以空白分隔的整数读入变量地址。先检查错误，再使用读到的数。"
+          ],
+          "code": "package main\n\nimport (\n\t\"fmt\"\n\t\"os\"\n)\n\nfunc main() {\n\tvar n int\n\t_, err := fmt.Fscan(os.Stdin, &n)\n\tif err != nil {\n\t\tfmt.Println(\"invalid\")\n\t\treturn\n\t}\n\tfmt.Println(n * n)\n}\n",
+          "output": "49",
+          "states": [
+            {
+              "at": "var n int",
+              "cells": [
+                [
+                  "n",
+                  "0"
+                ],
+                [
+                  "stdin",
+                  "7"
+                ]
+              ]
+            },
+            {
+              "at": "_, err :=",
+              "cells": [
+                [
+                  "n",
+                  "7"
+                ],
+                [
+                  "err",
+                  "nil"
+                ]
+              ]
+            },
+            {
+              "at": "fmt.Println(n * n)",
+              "cells": [
+                [
+                  "n × n",
+                  "49"
+                ],
+                [
+                  "stdout",
+                  "49"
+                ]
+              ]
+            }
+          ],
+          "stdin": "7\n"
+        },
+        {
+          "id": "json",
+          "title": [
+            "Decode JSON into named fields",
+            "JSON 怎样变成有类型的字段？"
+          ],
+          "note": [
+            "JSON tags associate input keys with exported struct fields. Unmarshal fills the fields through the destination pointer and returns an error for invalid input.",
+            "JSON 标签把输入里的键对应到结构体的导出字段。Unmarshal 通过指针填入字段，遇到无效输入会返回错误。"
+          ],
+          "code": "package main\n\nimport (\n\t\"encoding/json\"\n\t\"fmt\"\n)\n\ntype Reading struct {\n\tSite  string `json:\"station\"`\n\tValue int    `json:\"value\"`\n}\n\nfunc main() {\n\tdata := []byte(`{\"station\":\"A\",\"value\":7}`)\n\tvar r Reading\n\tif err := json.Unmarshal(data, &r); err != nil {\n\t\tfmt.Println(err)\n\t\treturn\n\t}\n\tfmt.Println(r.Site, r.Value)\n}\n",
+          "output": "A 7",
+          "states": [
+            {
+              "at": "data :=",
+              "cells": [
+                [
+                  "station",
+                  "A"
+                ],
+                [
+                  "value",
+                  "7"
+                ]
+              ]
+            },
+            {
+              "at": "var r Reading",
+              "cells": [
+                [
+                  "r.Site",
+                  "\"\""
+                ],
+                [
+                  "r.Value",
+                  "0"
+                ]
+              ]
+            },
+            {
+              "at": "fmt.Println(r.Site",
+              "cells": [
+                [
+                  "r.Site",
+                  "A"
+                ],
+                [
+                  "r.Value",
+                  "7"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "table",
+          "title": [
+            "Run boundary cases with go test",
+            "用 go test 检查边界值"
+          ],
+          "note": [
+            "Each row pairs an input with an expected result. Run the example to see the rows. Save this same source as main_test.go and run go test -v main_test.go to execute TestClamp.",
+            "表格每行列出输入和预期结果。运行例子可查看三组对照。将同一份源码存为 main_test.go，再执行 go test -v main_test.go，即可运行 TestClamp。"
+          ],
+          "code": "package main\n\nimport (\n\t\"fmt\"\n\t\"testing\"\n)\n\nfunc clamp(n int) int { return min(10, max(0, n)) }\n\nvar cases = []struct{ input, want int }{{-1, 0}, {5, 5}, {11, 10}}\n\nfunc TestClamp(t *testing.T) {\n\tfor _, test := range cases {\n\t\tif got := clamp(test.input); got != test.want {\n\t\t\tt.Errorf(\"clamp(%d) = %d, want %d\", test.input, got, test.want)\n\t\t}\n\t}\n}\nfunc main() {\n\tfor _, test := range cases {\n\t\tfmt.Println(test.input, clamp(test.input), test.want)\n\t}\n}\n",
+          "output": "-1 0 0\n5 5 5\n11 10 10",
+          "states": [
+            {
+              "at": "fmt.Println",
+              "cells": [
+                [
+                  "input",
+                  "-1"
+                ],
+                [
+                  "clamp(input)",
+                  "0"
+                ],
+                [
+                  "want",
+                  "0"
+                ]
+              ]
+            },
+            {
+              "at": "fmt.Println",
+              "cells": [
+                [
+                  "input",
+                  "5"
+                ],
+                [
+                  "clamp(input)",
+                  "5"
+                ],
+                [
+                  "want",
+                  "5"
+                ]
+              ]
+            },
+            {
+              "at": "fmt.Println",
+              "cells": [
+                [
+                  "input",
+                  "11"
+                ],
+                [
+                  "clamp(input)",
+                  "10"
+                ],
+                [
+                  "want",
+                  "10"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "file",
+          "title": [
+            "Write, seek and read a file",
+            "文件写完后从哪里开始读？"
+          ],
+          "note": [
+            "Writing moves the file offset to the end. Seek back to the start before reading. Deferred calls close and remove this temporary file when main returns.",
+            "写入后，文件偏移量已到末尾。先用 Seek 回到开头，再读取内容。main 返回时，defer 会依次关闭并移除这份临时文件。"
+          ],
+          "code": "package main\n\nimport (\n\t\"fmt\"\n\t\"io\"\n\t\"os\"\n)\n\nfunc main() {\n\tfile, err := os.CreateTemp(\"\", \"sky-*.txt\")\n\tif err != nil {\n\t\tfmt.Println(err)\n\t\treturn\n\t}\n\tdefer os.Remove(file.Name())\n\tdefer file.Close()\n\tn, err := file.WriteString(\"moon\")\n\tif err != nil {\n\t\tfmt.Println(err)\n\t\treturn\n\t}\n\t_, err = file.Seek(0, io.SeekStart)\n\tif err != nil {\n\t\tfmt.Println(err)\n\t\treturn\n\t}\n\tdata, err := io.ReadAll(file)\n\tif err != nil {\n\t\tfmt.Println(err)\n\t\treturn\n\t}\n\tfmt.Println(n, string(data))\n}\n",
+          "output": "4 moon",
+          "states": [
+            {
+              "at": "file.WriteString",
+              "cells": [
+                [
+                  "file",
+                  "moon"
+                ],
+                [
+                  "n",
+                  "4"
+                ],
+                [
+                  "offset",
+                  "4"
+                ]
+              ]
+            },
+            {
+              "at": "file.Seek",
+              "cells": [
+                [
+                  "file",
+                  "moon"
+                ],
+                [
+                  "offset",
+                  "0"
+                ]
+              ]
+            },
+            {
+              "at": "io.ReadAll",
+              "cells": [
+                [
+                  "data",
+                  "moon"
+                ],
+                [
+                  "offset",
+                  "4"
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "projects",
+      "group": "practice",
+      "title": [
+        "Build a small data pipeline",
+        "实作：整理一批观测数据"
+      ],
+      "topics": [
+        {
+          "id": "report",
+          "title": [
+            "Build a station report",
+            "给观测站生成读数报告"
+          ],
+          "note": [
+            "Split each record, parse the reading and add it to its station total. Sorting station keys gives the report a repeatable order.",
+            "逐行拆分站名与读数，解析整数后按站名累加。输出前给站名排序，每次生成的报告顺序相同。"
+          ],
+          "code": "package main\n\nimport (\n\t\"fmt\"\n\t\"sort\"\n\t\"strconv\"\n\t\"strings\"\n)\n\nfunc main() {\n\trows := []string{\"B,3\", \"A,5\", \"B,4\"}\n\ttotals := make(map[string]int)\n\tfor _, row := range rows {\n\t\tsite, text, ok := strings.Cut(row, \",\")\n\t\tvalue, err := strconv.Atoi(text)\n\t\tif !ok || err != nil {\n\t\t\tcontinue\n\t\t}\n\t\ttotals[site] += value\n\t}\n\tkeys := make([]string, 0, len(totals))\n\tfor site := range totals {\n\t\tkeys = append(keys, site)\n\t}\n\tsort.Strings(keys)\n\tfor _, site := range keys {\n\t\tfmt.Println(site, totals[site])\n\t}\n}\n",
+          "output": "A 5\nB 7",
+          "states": [
+            {
+              "at": "totals[site] +=",
+              "cells": [
+                [
+                  "site",
+                  "B"
+                ],
+                [
+                  "totals[B]",
+                  "3"
+                ]
+              ]
+            },
+            {
+              "at": "totals[site] +=",
+              "cells": [
+                [
+                  "site",
+                  "A"
+                ],
+                [
+                  "totals[A]",
+                  "5"
+                ]
+              ]
+            },
+            {
+              "at": "totals[site] +=",
+              "cells": [
+                [
+                  "site",
+                  "B"
+                ],
+                [
+                  "totals[B]",
+                  "7"
+                ]
+              ]
+            },
+            {
+              "at": "sort.Strings",
+              "cells": [
+                [
+                  "keys",
+                  "[A B]"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "pipeline",
+          "title": [
+            "Signal that a stream has ended",
+            "用关闭通道表示数据结束"
+          ],
+          "note": [
+            "The sending goroutine closes the channel after its last value. The receiving loop keeps the maximum and exits when all readings have been consumed.",
+            "发送协程在最后一次发送后关闭通道。接收循环保存目前最大的读数，通道读空后结束。"
+          ],
+          "code": "package main\n\nimport (\n\t\"fmt\"\n)\n\nfunc main() {\n\treadings := make(chan int)\n\tgo func() {\n\t\tdefer close(readings)\n\t\tfor _, n := range []int{4, 7, 5} {\n\t\t\treadings <- n\n\t\t}\n\t}()\n\tpeak, seen := 0, false\n\tfor n := range readings {\n\t\tif !seen || n > peak {\n\t\t\tpeak = n\n\t\t}\n\t\tseen = true\n\t}\n\tif seen {\n\t\tfmt.Println(peak)\n\t}\n}\n",
+          "output": "7",
+          "states": [
+            {
+              "at": "seen = true",
+              "cells": [
+                [
+                  "n",
+                  "4"
+                ],
+                [
+                  "peak",
+                  "4"
+                ],
+                [
+                  "seen",
+                  "true"
+                ]
+              ]
+            },
+            {
+              "at": "seen = true",
+              "cells": [
+                [
+                  "n",
+                  "7"
+                ],
+                [
+                  "peak",
+                  "7"
+                ],
+                [
+                  "seen",
+                  "true"
+                ]
+              ]
+            },
+            {
+              "at": "seen = true",
+              "cells": [
+                [
+                  "n",
+                  "5"
+                ],
+                [
+                  "peak",
+                  "7"
+                ],
+                [
+                  "seen",
+                  "true"
+                ]
+              ]
+            },
+            {
+              "at": "fmt.Println(peak)",
+              "cells": [
+                [
+                  "stdout",
+                  "7"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "search",
+          "title": [
+            "Find the first reading above a limit",
+            "找出第一项达到阈值的读数"
+          ],
+          "note": [
+            "Keep a half-open search interval in sorted readings. Comparing the middle reading with the limit discards half the interval until the two bounds meet.",
+            "在已排序的读数中维护左闭右开的搜索范围。比较中间值和阈值，每轮排除一半。两端重合处就是首个达标位置；若等于长度，说明全部未达标。"
+          ],
+          "code": "package main\n\nimport (\n\t\"fmt\"\n)\n\nfunc main() {\n\treadings := []int{2, 4, 7, 7, 9}\n\tlimit := 7\n\tlo, hi := 0, len(readings)\n\tfor lo < hi {\n\t\tmid := lo + (hi-lo)/2\n\t\tif readings[mid] < limit {\n\t\t\tlo = mid + 1\n\t\t} else {\n\t\t\thi = mid\n\t\t}\n\t}\n\tfmt.Println(lo)\n}\n",
+          "output": "2",
+          "states": [
+            {
+              "at": "lo, hi :=",
+              "cells": [
+                [
+                  "lo",
+                  "0"
+                ],
+                [
+                  "hi",
+                  "5"
+                ]
+              ]
+            },
+            {
+              "at": "hi = mid",
+              "cells": [
+                [
+                  "mid",
+                  "2"
+                ],
+                [
+                  "readings[mid]",
+                  "7"
+                ],
+                [
+                  "hi",
+                  "2"
+                ]
+              ]
+            },
+            {
+              "at": "lo = mid + 1",
+              "cells": [
+                [
+                  "mid",
+                  "1"
+                ],
+                [
+                  "readings[mid]",
+                  "4"
+                ],
+                [
+                  "lo",
+                  "2"
+                ]
+              ]
+            },
+            {
+              "at": "fmt.Println(lo)",
+              "cells": [
+                [
+                  "lo",
+                  "2"
+                ],
+                [
+                  "hi",
+                  "2"
+                ],
+                [
+                  "readings[lo]",
+                  "7"
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

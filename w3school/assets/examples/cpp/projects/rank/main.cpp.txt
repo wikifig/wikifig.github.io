@@ -1,0 +1,19 @@
+#include <iostream>
+#include <algorithm>
+#include <string>
+#include <vector>
+
+struct Entry {
+    std::string name;
+    int score;
+};
+
+int main() {
+    std::vector<Entry> board{{"Io", 4}, {"Luna", 9}, {"Sol", 6}};
+    if (board.empty()) return 0;
+    auto lower = [](const Entry& a, const Entry& b) {
+        return a.score < b.score;
+    };
+    auto best = std::max_element(board.begin(), board.end(), lower);
+    std::cout << best->name << ' ' << best->score << '\n';
+}

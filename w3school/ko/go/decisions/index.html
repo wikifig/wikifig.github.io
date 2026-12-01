@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="ko" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>조건 분기와 반복문 · 그림으로 배우는 Go · WikiFig</title>
+<meta name="description" content="처음 참이 된 조건이 라벨을 정합니다. 값이 기준값과 같으면 크거나 같음을 검사하는 분기로 들어갑니다.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/ko/go/decisions/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/trace.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/ko/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/ko/go/">Go</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/ko/go/decisions/">조건 분기와 반복문</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="코스개요"><i class="sidebar-icon" aria-hidden="true"></i><span>코스개요</span></summary><nav aria-label="코스개요"><a class="lesson-link" href="/w3school/ko/go/"><span>코스 개요</span></a><section><h3>시작하기</h3><a class="lesson-link" href="/w3school/ko/go/first-program/"><span class="ordinal">01</span><span>Go 프로그램 실행하기</span></a><a class="lesson-link" href="/w3school/ko/go/values/"><span class="ordinal">02</span><span>변수, 자료형, 텍스트</span></a><a class="lesson-link" href="/w3school/ko/go/decisions/" aria-current="page"><span class="ordinal">03</span><span>조건 분기와 반복문</span></a><div class="topic-links" role="group" aria-label="이 장의 주제"><a class="" href="#if">조건에 맞는 분기 고르기</a><a class="" href="#for">누적 합계 따라가기</a><a class="" href="#switch">일치하는 case 실행 후 빠져나오기</a></div><a class="lesson-link" href="/w3school/ko/go/functions/"><span class="ordinal">04</span><span>함수, 반환값, 클로저</span></a><a class="lesson-link" href="/w3school/ko/go/sequences/"><span class="ordinal">05</span><span>배열과 슬라이스</span></a></section><section><h3>언어 활용</h3><a class="lesson-link" href="/w3school/ko/go/records/"><span class="ordinal">06</span><span>맵, 구조체, 포인터</span></a><a class="lesson-link" href="/w3school/ko/go/interfaces/"><span class="ordinal">07</span><span>메서드와 인터페이스</span></a><a class="lesson-link" href="/w3school/ko/go/errors/"><span class="ordinal">08</span><span>오류와 지연 실행</span></a><a class="lesson-link" href="/w3school/ko/go/generics/"><span class="ordinal">09</span><span>제네릭 함수와 타입</span></a><a class="lesson-link" href="/w3school/ko/go/channels/"><span class="ordinal">10</span><span>고루틴과 채널</span></a><a class="lesson-link" href="/w3school/ko/go/coordination/"><span class="ordinal">11</span><span>완료 대기, 잠금, 취소</span></a></section><section><h3>프로젝트와 연습</h3><a class="lesson-link" href="/w3school/ko/go/checks/"><span class="ordinal">12</span><span>입력, 디코딩, 테스트</span></a><a class="lesson-link" href="/w3school/ko/go/projects/"><span class="ordinal">13</span><span>작은 데이터 파이프라인 만들기</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>조건 분기와 반복문</h1></header><section class="topic-card trace-card" id="if"><h2>조건에 맞는 분기 고르기</h2><p>처음 참이 된 조건이 라벨을 정합니다. 값이 기준값과 같으면 크거나 같음을 검사하는 분기로 들어갑니다.</p><div class="trace-board"><div class="trace-steps" hidden><button type="button" aria-pressed="false"><span>01</span><code dir="ltr" translate="no"><mark>level :=</mark> 5</code></button><button type="button" aria-pressed="false"><span>02</span><code dir="ltr" translate="no"><mark>label :=</mark> &quot;low&quot;</code></button><button type="button" aria-pressed="false"><span>03</span><code dir="ltr" translate="no"><mark>label = &quot;high&quot;</mark></code></button></div><div class="trace-display"><div aria-live="polite"><div class="trace-frame"><small>단계 1 / 3</small><code class="trace-instruction" dir="ltr" translate="no"><mark>level :=</mark> 5</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>level</dt><dd>5</dd></div></dl></div><div class="trace-frame"><small>단계 2 / 3</small><code class="trace-instruction" dir="ltr" translate="no"><mark>label :=</mark> &quot;low&quot;</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>label</dt><dd>low</dd></div><div><dt>level ≥ 5</dt><dd>true</dd></div></dl></div><div class="trace-frame"><small>단계 3 / 3</small><code class="trace-instruction" dir="ltr" translate="no"><mark>label = &quot;high&quot;</mark></code><dl class="trace-cells" dir="ltr" translate="no"><div class="trace-change"><dt>label</dt><dd><small>low → </small>high</dd></div></dl></div></div><div class="trace-controls" hidden><button type="button" data-back aria-label="이전 단계">‹</button><button type="button" data-forward aria-label="다음 단계">›</button></div></div></div><details class="trace-output"><summary>출력을 예상하고 확인하기</summary><pre dir="ltr" translate="no">high</pre></details><details class="trace-source"><summary>전체 소스 코드</summary><div><a href="/w3school/assets/examples/go/decisions/if/main.go.txt" download="main.go">↓ main.go</a><pre dir="ltr" translate="no"><code>package main
+
+import (
+	&quot;fmt&quot;
+)
+
+func main() {
+	level := 5
+	label := &quot;low&quot;
+	if level &gt;= 5 {
+		label = &quot;high&quot;
+	}
+	fmt.Println(label)
+}</code></pre><b>내 컴퓨터에서 실행</b><pre dir="ltr" translate="no"><code>go run main.go</code></pre></div></details></section><section class="topic-card trace-card" id="for"><h2>누적 합계 따라가기</h2><p>반복할 때마다 현재 수를 합계에 더합니다. 세 번째 덧셈 뒤에 수가 4가 되면 조건이 거짓이 되어 종료합니다.</p><div class="trace-board"><div class="trace-steps" hidden><button type="button" aria-pressed="false"><span>01</span><code dir="ltr" translate="no"><mark>sum += n</mark></code></button><button type="button" aria-pressed="false"><span>02</span><code dir="ltr" translate="no"><mark>sum += n</mark></code></button><button type="button" aria-pressed="false"><span>03</span><code dir="ltr" translate="no"><mark>sum += n</mark></code></button></div><div class="trace-display"><div aria-live="polite"><div class="trace-frame"><small>단계 1 / 3</small><code class="trace-instruction" dir="ltr" translate="no"><mark>sum += n</mark></code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>n</dt><dd>1</dd></div><div><dt>sum</dt><dd>1</dd></div></dl></div><div class="trace-frame"><small>단계 2 / 3</small><code class="trace-instruction" dir="ltr" translate="no"><mark>sum += n</mark></code><dl class="trace-cells" dir="ltr" translate="no"><div class="trace-change"><dt>n</dt><dd><small>1 → </small>2</dd></div><div class="trace-change"><dt>sum</dt><dd><small>1 → </small>3</dd></div></dl></div><div class="trace-frame"><small>단계 3 / 3</small><code class="trace-instruction" dir="ltr" translate="no"><mark>sum += n</mark></code><dl class="trace-cells" dir="ltr" translate="no"><div class="trace-change"><dt>n</dt><dd><small>2 → </small>3</dd></div><div class="trace-change"><dt>sum</dt><dd><small>3 → </small>6</dd></div></dl></div></div><div class="trace-controls" hidden><button type="button" data-back aria-label="이전 단계">‹</button><button type="button" data-forward aria-label="다음 단계">›</button></div></div></div><details class="trace-output"><summary>출력을 예상하고 확인하기</summary><pre dir="ltr" translate="no">6</pre></details><details class="trace-source"><summary>전체 소스 코드</summary><div><a href="/w3school/assets/examples/go/decisions/for/main.go.txt" download="main.go">↓ main.go</a><pre dir="ltr" translate="no"><code>package main
+
+import (
+	&quot;fmt&quot;
+)
+
+func main() {
+	sum := 0
+	for n := 1; n &lt;= 3; n++ {
+		sum += n
+	}
+	fmt.Println(sum)
+}</code></pre><b>내 컴퓨터에서 실행</b><pre dir="ltr" translate="no"><code>go run main.go</code></pre></div></details></section><section class="topic-card trace-card" id="switch"><h2>일치하는 case 실행 후 빠져나오기</h2><p>값이 일치하는 case를 실행한 뒤 switch를 빠져나옵니다. 맞는 case가 없으면 default를 실행합니다.</p><div class="trace-board"><div class="trace-steps" hidden><button type="button" aria-pressed="false"><span>01</span><code dir="ltr" translate="no"><mark>phase :=</mark> 2</code></button><button type="button" aria-pressed="false"><span>02</span><code dir="ltr" translate="no"><mark>label :=</mark> &quot;?&quot;</code></button><button type="button" aria-pressed="false"><span>03</span><code dir="ltr" translate="no"><mark>label = &quot;full&quot;</mark></code></button></div><div class="trace-display"><div aria-live="polite"><div class="trace-frame"><small>단계 1 / 3</small><code class="trace-instruction" dir="ltr" translate="no"><mark>phase :=</mark> 2</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>phase</dt><dd>2</dd></div></dl></div><div class="trace-frame"><small>단계 2 / 3</small><code class="trace-instruction" dir="ltr" translate="no"><mark>label :=</mark> &quot;?&quot;</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>phase</dt><dd>2</dd></div><div><dt>label</dt><dd>?</dd></div></dl></div><div class="trace-frame"><small>단계 3 / 3</small><code class="trace-instruction" dir="ltr" translate="no"><mark>label = &quot;full&quot;</mark></code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>phase</dt><dd>2</dd></div><div class="trace-change"><dt>label</dt><dd><small>? → </small>full</dd></div></dl></div></div><div class="trace-controls" hidden><button type="button" data-back aria-label="이전 단계">‹</button><button type="button" data-forward aria-label="다음 단계">›</button></div></div></div><details class="trace-output"><summary>출력을 예상하고 확인하기</summary><pre dir="ltr" translate="no">full</pre></details><details class="trace-source"><summary>전체 소스 코드</summary><div><a href="/w3school/assets/examples/go/decisions/switch/main.go.txt" download="main.go">↓ main.go</a><pre dir="ltr" translate="no"><code>package main
+
+import (
+	&quot;fmt&quot;
+)
+
+func main() {
+	phase := 2
+	label := &quot;?&quot;
+	switch phase {
+	case 1:
+		label = &quot;new&quot;
+	case 2:
+		label = &quot;full&quot;
+	default:
+		label = &quot;other&quot;
+	}
+	fmt.Println(label)
+}</code></pre><b>내 컴퓨터에서 실행</b><pre dir="ltr" translate="no"><code>go run main.go</code></pre></div></details></section><nav class="paging"><a href="/w3school/ko/go/values/"><small>이전 수업</small>변수, 자료형, 텍스트</a><a href="/w3school/ko/go/functions/"><small>다음 수업</small>함수, 반환값, 클로저</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

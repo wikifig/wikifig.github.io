@@ -1,0 +1,13 @@
+package main
+
+import (
+	"fmt"
+)
+
+func main() {
+	word := "A月"
+	fmt.Println(len(word))
+	for offset, letter := range word {
+		fmt.Printf("%d %c\n", offset, letter)
+	}
+}

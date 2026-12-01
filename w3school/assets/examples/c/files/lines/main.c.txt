@@ -1,0 +1,11 @@
+#include <stdio.h>
+#include <string.h>
+
+int main(void) {
+    char line[16];
+    if (fgets(line, sizeof line, stdin) == NULL) return 1;
+    size_t end = strcspn(line, "\n");
+    line[end] = '\0';
+    printf("[%s] %zu\n", line, end);
+    return 0;
+}

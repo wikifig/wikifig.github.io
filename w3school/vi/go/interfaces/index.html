@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="vi" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>Phương thức và giao diện · Học Go qua sơ đồ · WikiFig</title>
+<meta name="description" content="Receiver dạng giá trị đọc một bản sao. Receiver dạng con trỏ có thể sửa struct gốc, ngay cả khi gọi phương thức trực tiếp trên biến.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/vi/go/interfaces/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/trace.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/vi/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/vi/go/">Go</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/vi/go/interfaces/">Phương thức và giao diện</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="Đề cương khóa học"><i class="sidebar-icon" aria-hidden="true"></i><span>Đề cương khóa học</span></summary><nav aria-label="Đề cương khóa học"><a class="lesson-link" href="/w3school/vi/go/"><span>Tổng quan về khóa học</span></a><section><h3>Bắt đầu</h3><a class="lesson-link" href="/w3school/vi/go/first-program/"><span class="ordinal">01</span><span>Chạy một chương trình Go</span></a><a class="lesson-link" href="/w3school/vi/go/values/"><span class="ordinal">02</span><span>Biến, kiểu dữ liệu và văn bản</span></a><a class="lesson-link" href="/w3school/vi/go/decisions/"><span class="ordinal">03</span><span>Rẽ nhánh và vòng lặp</span></a><a class="lesson-link" href="/w3school/vi/go/functions/"><span class="ordinal">04</span><span>Hàm, giá trị trả về và bao đóng</span></a><a class="lesson-link" href="/w3school/vi/go/sequences/"><span class="ordinal">05</span><span>Mảng và slice</span></a></section><section><h3>Kỹ thuật lập trình</h3><a class="lesson-link" href="/w3school/vi/go/records/"><span class="ordinal">06</span><span>Map, struct và con trỏ</span></a><a class="lesson-link" href="/w3school/vi/go/interfaces/" aria-current="page"><span class="ordinal">07</span><span>Phương thức và giao diện</span></a><div class="topic-links" role="group" aria-label="Các chủ đề trong chương này"><a class="" href="#receiver">Receiver nào sửa được giá trị gốc?</a><a class="" href="#dispatch">Một giao diện, hai cách cài đặt</a><a class="" href="#assertion">Kiểm tra giá trị bên trong giao diện</a></div><a class="lesson-link" href="/w3school/vi/go/errors/"><span class="ordinal">08</span><span>Lỗi và lời gọi trì hoãn</span></a><a class="lesson-link" href="/w3school/vi/go/generics/"><span class="ordinal">09</span><span>Hàm và kiểu tổng quát</span></a><a class="lesson-link" href="/w3school/vi/go/channels/"><span class="ordinal">10</span><span>Goroutine và kênh</span></a><a class="lesson-link" href="/w3school/vi/go/coordination/"><span class="ordinal">11</span><span>Chờ, khóa và hủy</span></a></section><section><h3>Dự án và bài tập</h3><a class="lesson-link" href="/w3school/vi/go/checks/"><span class="ordinal">12</span><span>Đầu vào, giải mã và kiểm thử</span></a><a class="lesson-link" href="/w3school/vi/go/projects/"><span class="ordinal">13</span><span>Xây dựng đường ống xử lý dữ liệu nhỏ</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>Phương thức và giao diện</h1></header><section class="topic-card trace-card" id="receiver"><h2>Receiver nào sửa được giá trị gốc?</h2><p>Receiver dạng giá trị đọc một bản sao. Receiver dạng con trỏ có thể sửa struct gốc, ngay cả khi gọi phương thức trực tiếp trên biến.</p><div class="trace-board"><div class="trace-steps" hidden><button type="button" aria-pressed="false"><span>01</span><code dir="ltr" translate="no"><mark>m :=</mark> Meter{value: 4}</code></button><button type="button" aria-pressed="false"><span>02</span><code dir="ltr" translate="no"><mark>before :=</mark> m.read()</code></button><button type="button" aria-pressed="false"><span>03</span><code dir="ltr" translate="no"><mark>m.add(3)</mark></code></button></div><div class="trace-display"><div aria-live="polite"><div class="trace-frame"><small>Bước 1 / 3</small><code class="trace-instruction" dir="ltr" translate="no"><mark>m :=</mark> Meter{value: 4}</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>m.value</dt><dd>4</dd></div></dl></div><div class="trace-frame"><small>Bước 2 / 3</small><code class="trace-instruction" dir="ltr" translate="no"><mark>before :=</mark> m.read()</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>before</dt><dd>4</dd></div><div><dt>m.value</dt><dd>4</dd></div></dl></div><div class="trace-frame"><small>Bước 3 / 3</small><code class="trace-instruction" dir="ltr" translate="no"><mark>m.add(3)</mark></code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>before</dt><dd>4</dd></div><div class="trace-change"><dt>m.value</dt><dd><small>4 → </small>7</dd></div></dl></div></div><div class="trace-controls" hidden><button type="button" data-back aria-label="Bước trước">‹</button><button type="button" data-forward aria-label="Bước tiếp theo">›</button></div></div></div><details class="trace-output"><summary>Dự đoán kết quả rồi kiểm tra</summary><pre dir="ltr" translate="no">4 7</pre></details><details class="trace-source"><summary>Mã nguồn đầy đủ</summary><div><a href="/w3school/assets/examples/go/interfaces/receiver/main.go.txt" download="main.go">↓ main.go</a><pre dir="ltr" translate="no"><code>package main
+
+import (
+	&quot;fmt&quot;
+)
+
+type Meter struct{ value int }
+
+func (m Meter) read() int      { return m.value }
+func (m *Meter) add(delta int) { m.value += delta }
+func main() {
+	m := Meter{value: 4}
+	before := m.read()
+	m.add(3)
+	fmt.Println(before, m.read())
+}</code></pre><b>Chạy trên máy tính</b><pre dir="ltr" translate="no"><code>go run main.go</code></pre></div></details></section><section class="topic-card trace-card" id="dispatch"><h2>Một giao diện, hai cách cài đặt</h2><p>Một kiểu thực hiện giao diện bằng cách cung cấp các phương thức cần thiết. Cùng lời gọi lấy hằng số từ một giá trị và kết quả tính toán từ giá trị khác.</p><div class="trace-board"><div class="trace-steps" hidden><button type="button" aria-pressed="false"><span>01</span><code dir="ltr" translate="no"><mark>total :=</mark> 0</code></button><button type="button" aria-pressed="false"><span>02</span><code dir="ltr" translate="no"><mark>total +=</mark> s.Read()</code></button><button type="button" aria-pressed="false"><span>03</span><code dir="ltr" translate="no"><mark>total +=</mark> s.Read()</code></button></div><div class="trace-display"><div aria-live="polite"><div class="trace-frame"><small>Bước 1 / 3</small><code class="trace-instruction" dir="ltr" translate="no"><mark>total :=</mark> 0</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>total</dt><dd>0</dd></div></dl></div><div class="trace-frame"><small>Bước 2 / 3</small><code class="trace-instruction" dir="ltr" translate="no"><mark>total +=</mark> s.Read()</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>s</dt><dd>Fixed(3)</dd></div><div><dt>s.Read()</dt><dd>3</dd></div><div class="trace-change"><dt>total</dt><dd><small>0 → </small>3</dd></div></dl></div><div class="trace-frame"><small>Bước 3 / 3</small><code class="trace-instruction" dir="ltr" translate="no"><mark>total +=</mark> s.Read()</code><dl class="trace-cells" dir="ltr" translate="no"><div class="trace-change"><dt>s</dt><dd><small>Fixed(3) → </small>Pair{2, 4}</dd></div><div class="trace-change"><dt>s.Read()</dt><dd><small>3 → </small>6</dd></div><div class="trace-change"><dt>total</dt><dd><small>3 → </small>9</dd></div></dl></div></div><div class="trace-controls" hidden><button type="button" data-back aria-label="Bước trước">‹</button><button type="button" data-forward aria-label="Bước tiếp theo">›</button></div></div></div><details class="trace-output"><summary>Dự đoán kết quả rồi kiểm tra</summary><pre dir="ltr" translate="no">9</pre></details><details class="trace-source"><summary>Mã nguồn đầy đủ</summary><div><a href="/w3school/assets/examples/go/interfaces/dispatch/main.go.txt" download="main.go">↓ main.go</a><pre dir="ltr" translate="no"><code>package main
+
+import (
+	&quot;fmt&quot;
+)
+
+type Source interface{ Read() int }
+type Fixed int
+
+func (f Fixed) Read() int { return int(f) }
+
+type Pair struct{ a, b int }
+
+func (p Pair) Read() int { return p.a + p.b }
+func main() {
+	sources := []Source{Fixed(3), Pair{2, 4}}
+	total := 0
+	for _, s := range sources {
+		total += s.Read()
+	}
+	fmt.Println(total)
+}</code></pre><b>Chạy trên máy tính</b><pre dir="ltr" translate="no"><code>go run main.go</code></pre></div></details></section><section class="topic-card trace-card" id="assertion"><h2>Kiểm tra giá trị bên trong giao diện</h2><p>Giá trị any chứa được nhiều kiểu cụ thể khác nhau. Phép khẳng định kiểu có hai kết quả báo không khớp bằng false và trả về giá trị không của kiểu được yêu cầu.</p><div class="trace-board"><div class="trace-steps" hidden><button type="button" aria-pressed="false"><span>01</span><code dir="ltr" translate="no"><mark>var value</mark> any = &quot;sky&quot;</code></button><button type="button" aria-pressed="false"><span>02</span><code dir="ltr" translate="no"><mark>s, ok :=</mark> value.(string)</code></button><button type="button" aria-pressed="false"><span>03</span><code dir="ltr" translate="no"><mark>n, ok :=</mark> value.(int)</code></button></div><div class="trace-display"><div aria-live="polite"><div class="trace-frame"><small>Bước 1 / 3</small><code class="trace-instruction" dir="ltr" translate="no"><mark>var value</mark> any = &quot;sky&quot;</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>value</dt><dd>string(&quot;sky&quot;)</dd></div></dl></div><div class="trace-frame"><small>Bước 2 / 3</small><code class="trace-instruction" dir="ltr" translate="no"><mark>s, ok :=</mark> value.(string)</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>s</dt><dd>sky</dd></div><div><dt>ok</dt><dd>true</dd></div></dl></div><div class="trace-frame"><small>Bước 3 / 3</small><code class="trace-instruction" dir="ltr" translate="no"><mark>n, ok :=</mark> value.(int)</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>n</dt><dd>0</dd></div><div class="trace-change"><dt>ok</dt><dd><small>true → </small>false</dd></div></dl></div></div><div class="trace-controls" hidden><button type="button" data-back aria-label="Bước trước">‹</button><button type="button" data-forward aria-label="Bước tiếp theo">›</button></div></div></div><details class="trace-output"><summary>Dự đoán kết quả rồi kiểm tra</summary><pre dir="ltr" translate="no">sky true
+0 false</pre></details><details class="trace-source"><summary>Mã nguồn đầy đủ</summary><div><a href="/w3school/assets/examples/go/interfaces/assertion/main.go.txt" download="main.go">↓ main.go</a><pre dir="ltr" translate="no"><code>package main
+
+import (
+	&quot;fmt&quot;
+)
+
+func main() {
+	var value any = &quot;sky&quot;
+	s, ok := value.(string)
+	fmt.Println(s, ok)
+	n, ok := value.(int)
+	fmt.Println(n, ok)
+}</code></pre><b>Chạy trên máy tính</b><pre dir="ltr" translate="no"><code>go run main.go</code></pre></div></details></section><nav class="paging"><a href="/w3school/vi/go/records/"><small>Bài học trước</small>Map, struct và con trỏ</a><a href="/w3school/vi/go/errors/"><small>Bài học tiếp theo</small>Lỗi và lời gọi trì hoãn</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

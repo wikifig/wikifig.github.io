@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>العناوين والمؤشرات · لغة C بالرسوم · WikiFig</title>
+<meta name="description" content="يعطي عامل العنوان عنوان المتغير. وفكّ إشارة المؤشر يتيح قراءة تلك الخانة نفسها والكتابة فيها.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/ar/c/pointers/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/trace.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/ar/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/ar/c/">C</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/ar/c/pointers/">العناوين والمؤشرات</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="الخطوط العريضة للدورة"><i class="sidebar-icon" aria-hidden="true"></i><span>الخطوط العريضة للدورة</span></summary><nav aria-label="الخطوط العريضة للدورة"><a class="lesson-link" href="/w3school/ar/c/"><span>نظرة عامة على الدورة</span></a><section><h3>الخطوات الأولى</h3><a class="lesson-link" href="/w3school/ar/c/first-program/"><span class="ordinal">01</span><span>من الملف المصدري إلى الشاشة</span></a><a class="lesson-link" href="/w3school/ar/c/values/"><span class="ordinal">02</span><span>الأعداد والأنواع والعوامل</span></a><a class="lesson-link" href="/w3school/ar/c/decisions/"><span class="ordinal">03</span><span>التفرعات والحلقات</span></a><a class="lesson-link" href="/w3school/ar/c/sequences/"><span class="ordinal">04</span><span>المصفوفات والشبكات والسلاسل</span></a><a class="lesson-link" href="/w3school/ar/c/functions/"><span class="ordinal">05</span><span>الدوال وأعمار المتغيرات</span></a></section><section><h3>تقنيات اللغة</h3><a class="lesson-link" href="/w3school/ar/c/pointers/" aria-current="page"><span class="ordinal">06</span><span>العناوين والمؤشرات</span></a><div class="topic-links" role="group" aria-label="المواضيع في هذا الفصل"><a class="" href="#alias">الوصول إلى الخانة نفسها بمؤشر</a><a class="" href="#walk">السير في مصفوفة بمؤشر</a><a class="" href="#swap">تبادل قيمتين لدى المستدعي</a></div><a class="lesson-link" href="/w3school/ar/c/storage/"><span class="ordinal">07</span><span>حجز الذاكرة وتوسيعها وتحريرها</span></a><a class="lesson-link" href="/w3school/ar/c/records/"><span class="ordinal">08</span><span>البنى والتعدادات والاتحادات</span></a><a class="lesson-link" href="/w3school/ar/c/files/"><span class="ordinal">09</span><span>التدفقات والملفات وتحليل النص</span></a><a class="lesson-link" href="/w3school/ar/c/building-blocks/"><span class="ordinal">10</span><span>الترويسات والماكرو ودوال الاستدعاء اللاحق</span></a></section><section><h3>مشاريع وتمارين</h3><a class="lesson-link" href="/w3school/ar/c/data-structures/"><span class="ordinal">11</span><span>بناء ثلاث بنى بيانات صغيرة</span></a><a class="lesson-link" href="/w3school/ar/c/field-project/"><span class="ordinal">12</span><span>مشروع تحليل درجات الحرارة</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>العناوين والمؤشرات</h1></header><section class="topic-card trace-card" id="alias"><h2>الوصول إلى الخانة نفسها بمؤشر</h2><p>يعطي عامل العنوان عنوان المتغير. وفكّ إشارة المؤشر يتيح قراءة تلك الخانة نفسها والكتابة فيها.</p><div class="trace-board"><div class="trace-steps" hidden><button type="button" aria-pressed="false"><span>01</span><code dir="ltr" translate="no">int <mark>level = 4</mark>;</code></button><button type="button" aria-pressed="false"><span>02</span><code dir="ltr" translate="no">int *<mark>p = &amp;level</mark>;</code></button><button type="button" aria-pressed="false"><span>03</span><code dir="ltr" translate="no"><mark>*p = 9</mark>;</code></button></div><div class="trace-display"><div aria-live="polite"><div class="trace-frame"><small>خطوة 1 / 3</small><code class="trace-instruction" dir="ltr" translate="no">int <mark>level = 4</mark>;</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>level</dt><dd>4</dd></div></dl></div><div class="trace-frame"><small>خطوة 2 / 3</small><code class="trace-instruction" dir="ltr" translate="no">int *<mark>p = &amp;level</mark>;</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>p</dt><dd><span class="trace-pointer">→ <b>level</b></span></dd></div><div><dt>*p</dt><dd>4</dd></div></dl></div><div class="trace-frame"><small>خطوة 3 / 3</small><code class="trace-instruction" dir="ltr" translate="no"><mark>*p = 9</mark>;</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>p</dt><dd><span class="trace-pointer">→ <b>level</b></span></dd></div><div><dt>level</dt><dd>9</dd></div><div class="trace-change"><dt>*p</dt><dd><small>4 → </small>9</dd></div></dl></div></div><div class="trace-controls" hidden><button type="button" data-back aria-label="الخطوة السابقة">‹</button><button type="button" data-forward aria-label="الخطوة التالية">›</button></div></div></div><details class="trace-output"><summary>توقّع المخرجات ثم تحقّق</summary><pre dir="ltr" translate="no">9 9</pre></details><details class="trace-source"><summary>الشيفرة المصدرية الكاملة</summary><div><a href="/w3school/assets/examples/c/pointers/alias/main.c.txt" download="main.c">↓ main.c</a><pre dir="ltr" translate="no"><code>#include &lt;stdio.h&gt;
+
+int main(void) {
+    int level = 4;
+    int *p = &amp;level;
+    *p = 9;
+    printf(&quot;%d %d\n&quot;, level, *p);
+    return 0;
+}</code></pre><b>التشغيل على جهازك</b><pre dir="ltr" translate="no"><code>cc -std=c17 main.c -o main &amp;&amp; ./main</code></pre></div></details></section><section class="topic-card trace-card" id="walk"><h2>السير في مصفوفة بمؤشر</h2><p>تؤدي إضافة واحد إلى مؤشر عنصر إلى نقله إلى العنصر التالي. تستخدم الرسوم أسماء الخانات عوضًا عن العناوين الرقمية لتصلح على أجهزة مختلفة.</p><div class="trace-board"><div class="trace-steps" hidden><button type="button" aria-pressed="false"><span>01</span><code dir="ltr" translate="no">const int *<mark>p = marks</mark>;</code></button><button type="button" aria-pressed="false"><span>02</span><code dir="ltr" translate="no"><mark>printf(&quot;%d &quot;,</mark> *p);</code></button><button type="button" aria-pressed="false"><span>03</span><code dir="ltr" translate="no"><mark>++p</mark>;</code></button></div><div class="trace-display"><div aria-live="polite"><div class="trace-frame"><small>خطوة 1 / 3</small><code class="trace-instruction" dir="ltr" translate="no">const int *<mark>p = marks</mark>;</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>p</dt><dd><span class="trace-pointer">→ <b>marks[0]</b></span></dd></div><div><dt>*p</dt><dd>4</dd></div></dl></div><div class="trace-frame"><small>خطوة 2 / 3</small><code class="trace-instruction" dir="ltr" translate="no"><mark>printf(&quot;%d &quot;,</mark> *p);</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>stdout</dt><dd>4</dd></div></dl></div><div class="trace-frame"><small>خطوة 3 / 3</small><code class="trace-instruction" dir="ltr" translate="no"><mark>++p</mark>;</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>p</dt><dd><span class="trace-pointer">→ <b>marks[1]</b></span></dd></div><div><dt>*p</dt><dd>7</dd></div></dl></div></div><div class="trace-controls" hidden><button type="button" data-back aria-label="الخطوة السابقة">‹</button><button type="button" data-forward aria-label="الخطوة التالية">›</button></div></div></div><details class="trace-output"><summary>توقّع المخرجات ثم تحقّق</summary><pre dir="ltr" translate="no">4 7</pre></details><details class="trace-source"><summary>الشيفرة المصدرية الكاملة</summary><div><a href="/w3school/assets/examples/c/pointers/walk/main.c.txt" download="main.c">↓ main.c</a><pre dir="ltr" translate="no"><code>#include &lt;stdio.h&gt;
+
+int main(void) {
+    int marks[] = {4, 7, 9};
+    const int *p = marks;
+    printf(&quot;%d &quot;, *p);
+    ++p;
+    printf(&quot;%d\n&quot;, *p);
+    return 0;
+}</code></pre><b>التشغيل على جهازك</b><pre dir="ltr" translate="no"><code>cc -std=c17 main.c -o main &amp;&amp; ./main</code></pre></div></details></section><section class="topic-card trace-card" id="swap"><h2>تبادل قيمتين لدى المستدعي</h2><p>تستقبل الدالة عنوانين. يخزّن متغير مؤقت القيمة اليسرى القديمة قبل إعادة الكتابة في الخانتين المشار إليهما.</p><div class="trace-board"><div class="trace-steps" hidden><button type="button" aria-pressed="false"><span>01</span><code dir="ltr" translate="no"><mark>int saved</mark> = *a;</code></button><button type="button" aria-pressed="false"><span>02</span><code dir="ltr" translate="no"><mark>*a = *b</mark>;</code></button><button type="button" aria-pressed="false"><span>03</span><code dir="ltr" translate="no"><mark>*b = saved</mark>;</code></button></div><div class="trace-display"><div aria-live="polite"><div class="trace-frame"><small>خطوة 1 / 3</small><code class="trace-instruction" dir="ltr" translate="no"><mark>int saved</mark> = *a;</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>saved</dt><dd>2</dd></div><div><dt>east</dt><dd>2</dd></div><div><dt>west</dt><dd>5</dd></div></dl></div><div class="trace-frame"><small>خطوة 2 / 3</small><code class="trace-instruction" dir="ltr" translate="no"><mark>*a = *b</mark>;</code><dl class="trace-cells" dir="ltr" translate="no"><div class="trace-change"><dt>east</dt><dd><small>2 → </small>5</dd></div><div><dt>west</dt><dd>5</dd></div><div><dt>saved</dt><dd>2</dd></div></dl></div><div class="trace-frame"><small>خطوة 3 / 3</small><code class="trace-instruction" dir="ltr" translate="no"><mark>*b = saved</mark>;</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>east</dt><dd>5</dd></div><div class="trace-change"><dt>west</dt><dd><small>5 → </small>2</dd></div></dl></div></div><div class="trace-controls" hidden><button type="button" data-back aria-label="الخطوة السابقة">‹</button><button type="button" data-forward aria-label="الخطوة التالية">›</button></div></div></div><details class="trace-output"><summary>توقّع المخرجات ثم تحقّق</summary><pre dir="ltr" translate="no">5 2</pre></details><details class="trace-source"><summary>الشيفرة المصدرية الكاملة</summary><div><a href="/w3school/assets/examples/c/pointers/swap/main.c.txt" download="main.c">↓ main.c</a><pre dir="ltr" translate="no"><code>#include &lt;stdio.h&gt;
+
+void swap(int *a, int *b) {
+    int saved = *a;
+    *a = *b;
+    *b = saved;
+}
+
+int main(void) {
+    int east = 2, west = 5;
+    swap(&amp;east, &amp;west);
+    printf(&quot;%d %d\n&quot;, east, west);
+    return 0;
+}</code></pre><b>التشغيل على جهازك</b><pre dir="ltr" translate="no"><code>cc -std=c17 main.c -o main &amp;&amp; ./main</code></pre></div></details></section><nav class="paging"><a href="/w3school/ar/c/functions/"><small>الدرس السابق</small>الدوال وأعمار المتغيرات</a><a href="/w3school/ar/c/storage/"><small>الدرس القادم</small>حجز الذاكرة وتوسيعها وتحريرها</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

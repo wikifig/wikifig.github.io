@@ -1,0 +1,11 @@
+#include <stdio.h>
+
+enum Light { RED, GREEN, AMBER };
+
+int main(void) {
+    enum Light lamp = RED;
+    lamp = GREEN;
+    if (lamp == GREEN) lamp = AMBER;
+    printf("%d\n", (int)lamp);
+    return 0;
+}

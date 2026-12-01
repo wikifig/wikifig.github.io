@@ -1,0 +1,2410 @@
+{
+  "id": "cpp",
+  "label": "C++",
+  "format": "trace",
+  "standard": "C++17",
+  "reference": "https://www.w3schools.com/cpp/",
+  "referenceLabel": "W3Schools C++",
+  "run": "c++ -std=c++17 main.cpp -o main && ./main",
+  "title": [
+    "C++ in pictures",
+    "C++ 图解教程"
+  ],
+  "intro": [
+    "Follow values from the first line of a program through containers, objects and ownership. Finish by building a small order summary.",
+    "从第一行程序开始，跟踪数值怎样经过容器和对象、资源怎样转手，最后做一份订单汇总。"
+  ],
+  "groups": [
+    "fundamentals",
+    "techniques",
+    "practice"
+  ],
+  "lessons": [
+    {
+      "id": "first-program",
+      "group": "fundamentals",
+      "title": [
+        "Build a program and exchange text",
+        "编译程序，读写文本"
+      ],
+      "topics": [
+        {
+          "id": "output",
+          "title": [
+            "From source to terminal",
+            "从源码走到终端"
+          ],
+          "note": [
+            "Save the code as main.cpp and compile it with the command on the course page. Execution starts in main and each insertion adds text to the output stream.",
+            "把源码存为 main.cpp，用课程页上的命令编译运行。程序从 main 开始，每次向输出流插入内容，终端就多一段文字。"
+          ],
+          "code": "#include <iostream>\n\nint main() {\n    std::cout << \"Atlas\";\n    std::cout << ' ';\n    std::cout << 17 << '\\n';\n}\n",
+          "output": "Atlas 17",
+          "states": [
+            {
+              "at": "<< \"Atlas\"",
+              "cells": [
+                [
+                  "stdout",
+                  "Atlas"
+                ]
+              ]
+            },
+            {
+              "at": "<< ' '",
+              "cells": [
+                [
+                  "stdout",
+                  "Atlas␠"
+                ]
+              ]
+            },
+            {
+              "at": "<< 17",
+              "cells": [
+                [
+                  "stdout",
+                  "Atlas 17"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "input",
+          "title": [
+            "Read two numbers in order",
+            "按顺序读入两个数"
+          ],
+          "note": [
+            "Each extraction consumes the next space-separated number. The guard stops the calculation if either number is missing.",
+            "每次提取读取下一个由空白分隔的数。任意一个数读取失败时，程序会在计算前退出。"
+          ],
+          "code": "#include <iostream>\n\nint main() {\n    int width = 0, height = 0;\n    if (!(std::cin >> width >> height)) return 1;\n    int area = width * height;\n    std::cout << area << '\\n';\n}\n",
+          "output": "12",
+          "states": [
+            {
+              "at": "height = 0",
+              "cells": [
+                [
+                  "width",
+                  "0"
+                ],
+                [
+                  "height",
+                  "0"
+                ]
+              ]
+            },
+            {
+              "at": "std::cin >> width >> height",
+              "cells": [
+                [
+                  "width",
+                  "3"
+                ],
+                [
+                  "height",
+                  "4"
+                ]
+              ]
+            },
+            {
+              "at": "width * height",
+              "cells": [
+                [
+                  "area",
+                  "12"
+                ]
+              ]
+            }
+          ],
+          "stdin": "3 4\n"
+        },
+        {
+          "id": "getline",
+          "title": [
+            "Keep the space inside a name",
+            "把名字中的空格也读进来"
+          ],
+          "note": [
+            "Formatted input leaves the line ending behind. Here std::ws consumes leading whitespace, then getline keeps the space between the two words.",
+            "按数字读取后，换行符还留在输入流里。std::ws 跳过开头的空白，getline 随后读入整行，保留两个词之间的空格。"
+          ],
+          "code": "#include <iostream>\n#include <string>\n\nint main() {\n    int id = 0;\n    std::string name;\n    if (!(std::cin >> id)) return 1;\n    if (!std::getline(std::cin >> std::ws, name)) return 1;\n    std::cout << id << \": \" << name << '\\n';\n}\n",
+          "output": "8: Blue Moon",
+          "states": [
+            {
+              "at": "std::string name",
+              "cells": [
+                [
+                  "id",
+                  "0"
+                ],
+                [
+                  "name",
+                  "\"\""
+                ]
+              ]
+            },
+            {
+              "at": "std::cin >> id",
+              "cells": [
+                [
+                  "id",
+                  "8"
+                ]
+              ]
+            },
+            {
+              "at": "std::getline",
+              "cells": [
+                [
+                  "id",
+                  "8"
+                ],
+                [
+                  "name",
+                  "Blue Moon"
+                ]
+              ]
+            }
+          ],
+          "stdin": "8\nBlue Moon\n"
+        }
+      ]
+    },
+    {
+      "id": "types",
+      "group": "fundamentals",
+      "title": [
+        "Types, arithmetic and references",
+        "类型、运算与引用"
+      ],
+      "topics": [
+        {
+          "id": "division",
+          "title": [
+            "Share seven units between two people",
+            "把七份平分给两个人"
+          ],
+          "note": [
+            "Integer division discards the fractional part. Convert one operand to double before dividing to keep it.",
+            "两个整数相除会舍去小数部分。先把一个操作数转换为 double，再相除就能保留小数。"
+          ],
+          "code": "#include <iostream>\n\nint main() {\n    const int units = 7, people = 2;\n    int whole = units / people;\n    double exact = static_cast<double>(units) / people;\n    std::cout << whole << ' ' << exact << '\\n';\n}\n",
+          "output": "3 3.5",
+          "states": [
+            {
+              "at": "people = 2",
+              "cells": [
+                [
+                  "units",
+                  "7"
+                ],
+                [
+                  "people",
+                  "2"
+                ]
+              ]
+            },
+            {
+              "at": "int whole",
+              "cells": [
+                [
+                  "whole",
+                  "3"
+                ],
+                [
+                  "units % people",
+                  "1"
+                ]
+              ]
+            },
+            {
+              "at": "double exact",
+              "cells": [
+                [
+                  "whole",
+                  "3"
+                ],
+                [
+                  "exact",
+                  "3.5"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "alias",
+          "title": [
+            "Give one object two names",
+            "给同一个对象起两个名字"
+          ],
+          "note": [
+            "A reference names an existing object. A plain int initialized from that object receives a separate copy.",
+            "引用给已有对象起了别名。用同一个对象初始化普通 int 时，会得到一份独立的值。"
+          ],
+          "code": "#include <iostream>\n\nint main() {\n    int stock = 5;\n    int copy = stock;\n    int& alias = stock;\n    alias += 2;\n    std::cout << stock << ' ' << copy << '\\n';\n}\n",
+          "output": "7 5",
+          "states": [
+            {
+              "at": "copy = stock",
+              "cells": [
+                [
+                  "stock",
+                  "5"
+                ],
+                [
+                  "copy",
+                  "5"
+                ]
+              ]
+            },
+            {
+              "at": "int& alias",
+              "cells": [
+                [
+                  "alias",
+                  "→ stock"
+                ],
+                [
+                  "copy",
+                  "5"
+                ]
+              ]
+            },
+            {
+              "at": "alias += 2",
+              "cells": [
+                [
+                  "stock",
+                  "7"
+                ],
+                [
+                  "alias",
+                  "7"
+                ],
+                [
+                  "copy",
+                  "5"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "conditions",
+          "title": [
+            "Test whether a value is in range",
+            "判断数值是否落在区间内"
+          ],
+          "note": [
+            "The lower bound includes 10. The upper bound excludes 20. Both comparisons must be true for the light to turn on.",
+            "区间包含下限 10，不包含上限 20。两次比较同时成立，灯才亮。"
+          ],
+          "code": "#include <iostream>\n\nint main() {\n    int level = 14;\n    bool above = level >= 10;\n    bool below = level < 20;\n    bool lit = above && below;\n    std::cout << std::boolalpha << lit << '\\n';\n}\n",
+          "output": "true",
+          "states": [
+            {
+              "at": "bool above",
+              "cells": [
+                [
+                  "level",
+                  "14"
+                ],
+                [
+                  "above",
+                  "true"
+                ]
+              ]
+            },
+            {
+              "at": "bool below",
+              "cells": [
+                [
+                  "below",
+                  "true"
+                ]
+              ]
+            },
+            {
+              "at": "bool lit",
+              "cells": [
+                [
+                  "true && true",
+                  "true"
+                ],
+                [
+                  "lit",
+                  "true"
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "control-flow",
+      "group": "fundamentals",
+      "title": [
+        "Branches and loops",
+        "分支与循环"
+      ],
+      "topics": [
+        {
+          "id": "branch",
+          "title": [
+            "Choose one fare",
+            "选中一个票价"
+          ],
+          "note": [
+            "The first true branch sets the fare. A rider aged 16 skips the child fare and enters the under-18 branch.",
+            "第一个成立的分支决定票价。16 岁跳过儿童票分支，进入未满 18 岁的分支。"
+          ],
+          "code": "#include <iostream>\n\nint main() {\n    int age = 16;\n    int fare = 5;\n    if (age < 12) {\n        fare = 0;\n    } else if (age < 18) {\n        fare = 3;\n    }\n    std::cout << fare << '\\n';\n}\n",
+          "output": "3",
+          "states": [
+            {
+              "at": "fare = 5",
+              "cells": [
+                [
+                  "age",
+                  "16"
+                ],
+                [
+                  "fare",
+                  "5"
+                ]
+              ]
+            },
+            {
+              "at": "age < 12",
+              "cells": [
+                [
+                  "16 < 12",
+                  "false"
+                ]
+              ]
+            },
+            {
+              "at": "fare = 3",
+              "cells": [
+                [
+                  "16 < 18",
+                  "true"
+                ],
+                [
+                  "fare",
+                  "3"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "switch",
+          "title": [
+            "Route a command with switch",
+            "用 switch 分派指令"
+          ],
+          "note": [
+            "Case labels match exact values. The matching branch changes the floor and break jumps to the statement after the switch.",
+            "case 匹配具体的值。匹配的分支改变楼层，break 让执行跳到 switch 后面。"
+          ],
+          "code": "#include <iostream>\n\nint main() {\n    char command = 'U';\n    int floor = 2;\n    switch (command) {\n        case 'U': ++floor; break;\n        case 'D': --floor; break;\n        default: break;\n    }\n    std::cout << floor << '\\n';\n}\n",
+          "output": "3",
+          "states": [
+            {
+              "at": "floor = 2",
+              "cells": [
+                [
+                  "command",
+                  "'U'"
+                ],
+                [
+                  "floor",
+                  "2"
+                ]
+              ]
+            },
+            {
+              "at": "case 'U':",
+              "cells": [
+                [
+                  "command",
+                  "'U'"
+                ],
+                [
+                  "floor",
+                  "2"
+                ]
+              ]
+            },
+            {
+              "at": "++floor",
+              "cells": [
+                [
+                  "floor",
+                  "3"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "loop",
+          "title": [
+            "Skip one reading and stop at a marker",
+            "跳过空读数，遇到标记就停止"
+          ],
+          "note": [
+            "The range loop visits readings in order. Continue skips a zero and break ends the loop at the negative marker.",
+            "范围循环依次访问读数。continue 跳过零，break 在负数标记处结束循环。"
+          ],
+          "code": "#include <iostream>\n\nint main() {\n    int total = 0;\n    int readings[] = {3, 0, 4, -1, 9};\n    for (int value : readings) {\n        if (value < 0) break;\n        if (value == 0) continue;\n        total += value;\n    }\n    std::cout << total << '\\n';\n}\n",
+          "output": "7",
+          "states": [
+            {
+              "at": "total += value",
+              "cells": [
+                [
+                  "value",
+                  "3"
+                ],
+                [
+                  "total",
+                  "3"
+                ]
+              ]
+            },
+            {
+              "at": "continue;",
+              "cells": [
+                [
+                  "value",
+                  "0"
+                ],
+                [
+                  "total",
+                  "3"
+                ]
+              ]
+            },
+            {
+              "at": "total += value",
+              "cells": [
+                [
+                  "value",
+                  "4"
+                ],
+                [
+                  "total",
+                  "7"
+                ]
+              ]
+            },
+            {
+              "at": "break;",
+              "cells": [
+                [
+                  "value",
+                  "−1"
+                ],
+                [
+                  "total",
+                  "7"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "while",
+          "title": [
+            "Count the digits of a number",
+            "逐位数出整数有几位"
+          ],
+          "note": [
+            "Each pass removes the last decimal digit by dividing by ten. A do-while loop runs once even when the input is zero.",
+            "每次除以十，去掉最后一位十进制数字。do-while 至少执行一次，因此输入为零时也会得到一位。"
+          ],
+          "code": "#include <iostream>\n\nint main() {\n    int number = 304, digits = 0;\n    do {\n        number /= 10;\n        ++digits;\n    } while (number > 0);\n    std::cout << digits << '\\n';\n}\n",
+          "output": "3",
+          "states": [
+            {
+              "at": "++digits",
+              "cells": [
+                [
+                  "number",
+                  "30"
+                ],
+                [
+                  "digits",
+                  "1"
+                ]
+              ]
+            },
+            {
+              "at": "++digits",
+              "cells": [
+                [
+                  "number",
+                  "3"
+                ],
+                [
+                  "digits",
+                  "2"
+                ]
+              ]
+            },
+            {
+              "at": "++digits",
+              "cells": [
+                [
+                  "number",
+                  "0"
+                ],
+                [
+                  "digits",
+                  "3"
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "functions",
+      "group": "fundamentals",
+      "title": [
+        "Functions and the call stack",
+        "函数与调用栈"
+      ],
+      "topics": [
+        {
+          "id": "parameters",
+          "title": [
+            "Change a caller through a reference",
+            "通过引用修改调用方的值"
+          ],
+          "note": [
+            "The amount parameter is copied. The balance parameter refers to the caller’s balance, so the deposit remains visible after the function returns.",
+            "amount 参数接收一个副本，balance 参数引用调用方的余额。函数返回后，存入的金额仍在余额中。"
+          ],
+          "code": "#include <iostream>\n\nvoid deposit(int& balance, int amount) {\n    balance += amount;\n}\n\nint main() {\n    int coins = 4;\n    deposit(coins, 3);\n    std::cout << coins << '\\n';\n}\n",
+          "output": "7",
+          "states": [
+            {
+              "at": "int coins",
+              "cells": [
+                [
+                  "coins",
+                  "4"
+                ]
+              ]
+            },
+            {
+              "at": "deposit(coins, 3)",
+              "cells": [
+                [
+                  "balance",
+                  "→ coins"
+                ],
+                [
+                  "amount",
+                  "3"
+                ]
+              ]
+            },
+            {
+              "at": "balance += amount",
+              "cells": [
+                [
+                  "balance",
+                  "7"
+                ],
+                [
+                  "coins",
+                  "7"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "overload",
+          "title": [
+            "Choose a function by argument type",
+            "按实参类型选择函数"
+          ],
+          "note": [
+            "Both functions share a name. The compiler selects the integer version for 3 and the double version for 3.5.",
+            "两个函数同名。编译器为 3 选择整数版本，为 3.5 选择 double 版本。"
+          ],
+          "code": "#include <iostream>\n\nint twice(int n) {\n    return n * 2;\n}\n\ndouble twice(double n) {\n    return n * 2;\n}\n\nint main() {\n    int a = twice(3);\n    double b = twice(3.5);\n    std::cout << a << ' ' << b << '\\n';\n}\n",
+          "output": "6 7",
+          "states": [
+            {
+              "at": "int twice(int n)",
+              "cells": [
+                [
+                  "n",
+                  "3"
+                ]
+              ]
+            },
+            {
+              "at": "double twice(double n)",
+              "cells": [
+                [
+                  "a",
+                  "6"
+                ],
+                [
+                  "n",
+                  "3.5"
+                ]
+              ]
+            },
+            {
+              "at": "std::cout << a",
+              "cells": [
+                [
+                  "a",
+                  "6"
+                ],
+                [
+                  "b",
+                  "7"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "recursion",
+          "title": [
+            "Unwind a recursive call",
+            "看递归调用逐层返回"
+          ],
+          "note": [
+            "Each call waits for a smaller triangle. The zero case returns immediately, then the waiting calls add their own row lengths.",
+            "每次调用等待一个更小的三角形。零行直接返回，随后等待中的调用逐层加上自己的行长。"
+          ],
+          "code": "#include <iostream>\n\nint triangle(int n) {\n    if (n == 0) return 0;\n    return n + triangle(n - 1);\n}\n\nint main() {\n    int dots = triangle(3);\n    std::cout << dots << '\\n';\n}\n",
+          "output": "6",
+          "states": [
+            {
+              "at": "return n + triangle",
+              "cells": [
+                [
+                  "n",
+                  "3"
+                ],
+                [
+                  "triangle(3)",
+                  "3 + triangle(2)"
+                ]
+              ]
+            },
+            {
+              "at": "if (n == 0)",
+              "cells": [
+                [
+                  "n",
+                  "0"
+                ],
+                [
+                  "triangle(0)",
+                  "0"
+                ]
+              ]
+            },
+            {
+              "at": "return n + triangle",
+              "cells": [
+                [
+                  "n",
+                  "2"
+                ],
+                [
+                  "triangle(1)",
+                  "1"
+                ],
+                [
+                  "triangle(2)",
+                  "3"
+                ]
+              ]
+            },
+            {
+              "at": "std::cout << dots",
+              "cells": [
+                [
+                  "dots",
+                  "3 + 3 = 6"
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sequences",
+      "group": "fundamentals",
+      "title": [
+        "Strings, arrays and vectors",
+        "字符串、数组与向量"
+      ],
+      "topics": [
+        {
+          "id": "strings",
+          "title": [
+            "Cut a label at its separator",
+            "沿分隔符拆出标签"
+          ],
+          "note": [
+            "Find locates the first dash. Substr starts one position later and copies the rest of the string.",
+            "find 找出第一个连字符的位置。substr 从它的下一位开始，复制剩余字符。"
+          ],
+          "code": "#include <iostream>\n#include <string>\n\nint main() {\n    std::string label = \"bin-blue\";\n    auto dash = label.find('-');\n    if (dash == std::string::npos) return 1;\n    auto color = label.substr(dash + 1);\n    std::cout << color << '\\n';\n}\n",
+          "output": "blue",
+          "states": [
+            {
+              "at": "label = \"bin-blue\"",
+              "cells": [
+                [
+                  "label",
+                  "bin-blue"
+                ]
+              ]
+            },
+            {
+              "at": "dash = label.find",
+              "cells": [
+                [
+                  "dash",
+                  "3"
+                ]
+              ]
+            },
+            {
+              "at": "auto color",
+              "cells": [
+                [
+                  "dash + 1",
+                  "4"
+                ],
+                [
+                  "color",
+                  "blue"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "array",
+          "title": [
+            "Locate one square in a grid",
+            "在二维数组中定位一格"
+          ],
+          "note": [
+            "The first index selects the row and the second index selects the column. Both start at zero.",
+            "第一个下标选行，第二个下标选列，两者都从零开始。"
+          ],
+          "code": "#include <iostream>\n#include <array>\n\nint main() {\n    std::array<std::array<int, 3>, 2> grid = {{{2, 4, 6}, {1, 3, 5}}};\n    int& square = grid.at(1).at(2);\n    square = 9;\n    std::cout << grid.at(1).at(2) << '\\n';\n}\n",
+          "output": "9",
+          "states": [
+            {
+              "at": "grid =",
+              "cells": [
+                [
+                  "grid[0]",
+                  "[2, 4, 6]"
+                ],
+                [
+                  "grid[1]",
+                  "[1, 3, 5]"
+                ]
+              ]
+            },
+            {
+              "at": "int& square",
+              "cells": [
+                [
+                  "square",
+                  "→ grid[1][2]"
+                ],
+                [
+                  "grid[1][2]",
+                  "5"
+                ]
+              ]
+            },
+            {
+              "at": "square = 9",
+              "cells": [
+                [
+                  "grid[1]",
+                  "[1, 3, 9]"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "vector",
+          "title": [
+            "Grow and trim a vector",
+            "在向量尾部增减元素"
+          ],
+          "note": [
+            "Pushing appends one element. Popping removes the last one. The size counts the elements currently present.",
+            "push_back 从尾部追加元素，pop_back 删除尾元素。size 只统计当前保留的元素。"
+          ],
+          "code": "#include <iostream>\n#include <vector>\n\nint main() {\n    std::vector<int> ids{2, 5};\n    ids.push_back(8);\n    ids.pop_back();\n    std::cout << ids.size() << ' ' << ids.back() << '\\n';\n}\n",
+          "output": "2 5",
+          "states": [
+            {
+              "at": "ids{2, 5}",
+              "cells": [
+                [
+                  "ids",
+                  "[2, 5]"
+                ],
+                [
+                  "size",
+                  "2"
+                ]
+              ]
+            },
+            {
+              "at": "ids.push_back",
+              "cells": [
+                [
+                  "ids",
+                  "[2, 5, 8]"
+                ],
+                [
+                  "size",
+                  "3"
+                ]
+              ]
+            },
+            {
+              "at": "ids.pop_back",
+              "cells": [
+                [
+                  "ids",
+                  "[2, 5]"
+                ],
+                [
+                  "size",
+                  "2"
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "collections",
+      "group": "techniques",
+      "title": [
+        "Choose a collection",
+        "选择合适的容器"
+      ],
+      "topics": [
+        {
+          "id": "map",
+          "title": [
+            "Count repeated keys",
+            "按键累计次数"
+          ],
+          "note": [
+            "The first lookup with brackets creates a zero count for a missing key. Repeating that key increments its existing count.",
+            "第一次用方括号访问缺失的键时，整数计数从零开始。再次访问同一个键，会增加已有计数。"
+          ],
+          "code": "#include <iostream>\n#include <map>\n#include <string>\n#include <initializer_list>\n\nint main() {\n    std::map<std::string, int> counts;\n    for (auto word : {\"red\", \"blue\", \"red\"}) {\n        ++counts[word];\n    }\n    std::cout << counts.at(\"red\") << ' ' << counts.size() << '\\n';\n}\n",
+          "output": "2 2",
+          "states": [
+            {
+              "at": "++counts[word]",
+              "cells": [
+                [
+                  "word",
+                  "red"
+                ],
+                [
+                  "red",
+                  "1"
+                ]
+              ]
+            },
+            {
+              "at": "++counts[word]",
+              "cells": [
+                [
+                  "word",
+                  "blue"
+                ],
+                [
+                  "red",
+                  "1"
+                ],
+                [
+                  "blue",
+                  "1"
+                ]
+              ]
+            },
+            {
+              "at": "++counts[word]",
+              "cells": [
+                [
+                  "word",
+                  "red"
+                ],
+                [
+                  "red",
+                  "2"
+                ],
+                [
+                  "blue",
+                  "1"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "set",
+          "title": [
+            "Insert a duplicate into a set",
+            "向集合插入重复值"
+          ],
+          "note": [
+            "A set keeps one copy of each key. The second field of the insertion result tells whether this call added a key.",
+            "set 为每个键只保留一份。insert 返回结果的 second 表示这次是否添加了新键。"
+          ],
+          "code": "#include <iostream>\n#include <set>\n\nint main() {\n    std::set<int> badges{2, 7};\n    auto duplicate = badges.insert(7);\n    auto fresh = badges.insert(9);\n    std::cout << std::boolalpha << duplicate.second << ' '\n              << fresh.second << ' ' << badges.size() << '\\n';\n}\n",
+          "output": "false true 3",
+          "states": [
+            {
+              "at": "badges{2, 7}",
+              "cells": [
+                [
+                  "badges",
+                  "{2, 7}"
+                ]
+              ]
+            },
+            {
+              "at": "badges.insert(7)",
+              "cells": [
+                [
+                  "badges",
+                  "{2, 7}"
+                ],
+                [
+                  "duplicate.second",
+                  "false"
+                ]
+              ]
+            },
+            {
+              "at": "badges.insert(9)",
+              "cells": [
+                [
+                  "badges",
+                  "{2, 7, 9}"
+                ],
+                [
+                  "fresh.second",
+                  "true"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "queue-stack",
+          "title": [
+            "Compare a queue and a stack",
+            "比较队列和栈的取出顺序"
+          ],
+          "note": [
+            "Feed both containers the same two values. The queue reveals the oldest value at its front and the stack reveals the newest at its top.",
+            "把相同的两个值依次放入队列和栈。队头先看到最早进入的值，栈顶先看到最后进入的值。"
+          ],
+          "code": "#include <iostream>\n#include <queue>\n#include <stack>\n#include <initializer_list>\n\nint main() {\n    std::queue<int> waiting;\n    std::stack<int> history;\n    for (int id : {2, 7}) {\n        waiting.push(id);\n        history.push(id);\n    }\n    std::cout << waiting.front() << ' ' << history.top() << '\\n';\n}\n",
+          "output": "2 7",
+          "states": [
+            {
+              "at": "history.push(id)",
+              "cells": [
+                [
+                  "id",
+                  "2"
+                ],
+                [
+                  "waiting.front()",
+                  "2"
+                ],
+                [
+                  "history.top()",
+                  "2"
+                ]
+              ]
+            },
+            {
+              "at": "history.push(id)",
+              "cells": [
+                [
+                  "id",
+                  "7"
+                ],
+                [
+                  "waiting.front()",
+                  "2"
+                ],
+                [
+                  "history.top()",
+                  "7"
+                ]
+              ]
+            },
+            {
+              "at": "std::cout << waiting.front()",
+              "cells": [
+                [
+                  "stdout",
+                  "2 7"
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "classes",
+      "group": "techniques",
+      "title": [
+        "Objects, constructors and operators",
+        "对象、构造函数与运算符"
+      ],
+      "topics": [
+        {
+          "id": "construct",
+          "title": [
+            "Keep each object’s state separate",
+            "让每个对象保存自己的状态"
+          ],
+          "note": [
+            "The constructor initializes each counter. Calling tick on the left counter changes only that instance.",
+            "构造函数分别初始化两个计数器。在 left 上调用 tick，只会改变 left 的计数。"
+          ],
+          "code": "#include <iostream>\n\nclass Counter {\n    int n;\npublic:\n    explicit Counter(int start) : n(start) {}\n    void tick() { ++n; }\n    int value() const { return n; }\n};\n\nint main() {\n    Counter left{3}, right{8};\n    left.tick();\n    std::cout << left.value() << ' ' << right.value() << '\\n';\n}\n",
+          "output": "4 8",
+          "states": [
+            {
+              "at": "Counter left",
+              "cells": [
+                [
+                  "left.n",
+                  "3"
+                ],
+                [
+                  "right.n",
+                  "8"
+                ]
+              ]
+            },
+            {
+              "at": "++n;",
+              "cells": [
+                [
+                  "this",
+                  "→ left"
+                ],
+                [
+                  "left.n",
+                  "4"
+                ]
+              ]
+            },
+            {
+              "at": "std::cout << left.value()",
+              "cells": [
+                [
+                  "left.value()",
+                  "4"
+                ],
+                [
+                  "right.value()",
+                  "8"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "encapsulation",
+          "title": [
+            "Guard a private balance",
+            "用成员函数守住余额"
+          ],
+          "note": [
+            "The only public way to spend checks the amount first. A rejected purchase leaves the stored balance intact.",
+            "扣款要经过公开成员函数的检查。金额超过余额时，函数直接返回，余额保持原值。"
+          ],
+          "code": "#include <iostream>\n\nclass Wallet {\n    int coins;\npublic:\n    explicit Wallet(int start) : coins(start) {}\n    bool spend(int amount) {\n        if (amount < 0 || amount > coins) return false;\n        coins -= amount;\n        return true;\n    }\n    int balance() const { return coins; }\n};\n\nint main() {\n    Wallet wallet{6};\n    wallet.spend(4);\n    bool paid = wallet.spend(5);\n    std::cout << std::boolalpha << paid << ' ' << wallet.balance() << '\\n';\n}\n",
+          "output": "false 2",
+          "states": [
+            {
+              "at": "Wallet wallet",
+              "cells": [
+                [
+                  "coins",
+                  "6"
+                ]
+              ]
+            },
+            {
+              "at": "coins -= amount",
+              "cells": [
+                [
+                  "amount",
+                  "4"
+                ],
+                [
+                  "coins",
+                  "2"
+                ]
+              ]
+            },
+            {
+              "at": "amount > coins",
+              "cells": [
+                [
+                  "amount",
+                  "5"
+                ],
+                [
+                  "coins",
+                  "2"
+                ],
+                [
+                  "5 > 2",
+                  "true"
+                ]
+              ]
+            },
+            {
+              "at": "std::cout << std::boolalpha",
+              "cells": [
+                [
+                  "paid",
+                  "false"
+                ],
+                [
+                  "coins",
+                  "2"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "operator",
+          "title": [
+            "Add two displacements",
+            "让两个位移相加"
+          ],
+          "note": [
+            "An operator is a function with operator syntax. Here addition sums corresponding coordinates and returns a new value.",
+            "重载运算符也是函数。这里的加法把两个位移对应的坐标分别相加，返回一个新位移。"
+          ],
+          "code": "#include <iostream>\n\nstruct Step { int x, y; };\n\nStep operator+(Step left, Step right) {\n    return {left.x + right.x, left.y + right.y};\n}\n\nint main() {\n    Step a{2, 1};\n    Step b{-1, 3};\n    Step end = a + b;\n    std::cout << end.x << ' ' << end.y << '\\n';\n}\n",
+          "output": "1 4",
+          "states": [
+            {
+              "at": "Step a",
+              "cells": [
+                [
+                  "a.x",
+                  "2"
+                ],
+                [
+                  "a.y",
+                  "1"
+                ]
+              ]
+            },
+            {
+              "at": "Step b{",
+              "cells": [
+                [
+                  "b.x",
+                  "−1"
+                ],
+                [
+                  "b.y",
+                  "3"
+                ]
+              ]
+            },
+            {
+              "at": "return {left.x",
+              "cells": [
+                [
+                  "x",
+                  "2 + (−1) = 1"
+                ],
+                [
+                  "y",
+                  "1 + 3 = 4"
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "polymorphism",
+      "group": "techniques",
+      "title": [
+        "Inheritance and dynamic dispatch",
+        "继承与动态分派"
+      ],
+      "topics": [
+        {
+          "id": "base",
+          "title": [
+            "Initialize the base before the derived part",
+            "先初始化基类，再初始化派生部分"
+          ],
+          "note": [
+            "The derived constructor forwards the identifier to the base constructor. The finished object combines its inherited accessor with its own width.",
+            "派生类构造函数把编号传给基类构造函数。构造结束后，对象既能调用继承的编号方法，也能访问自己的宽度。"
+          ],
+          "code": "#include <iostream>\n\nclass Part {\n    int id_;\npublic:\n    explicit Part(int id) : id_(id) {}\n    int id() const { return id_; }\n};\n\nstruct Panel : Part {\n    int width;\n    Panel(int id, int w) : Part(id), width(w) {}\n};\n\nint main() {\n    Panel p{7, 12};\n    std::cout << p.id() << ' ' << p.width << '\\n';\n}\n",
+          "output": "7 12",
+          "states": [
+            {
+              "at": "id_(id)",
+              "cells": [
+                [
+                  "id_",
+                  "7"
+                ]
+              ]
+            },
+            {
+              "at": "width(w)",
+              "cells": [
+                [
+                  "id_",
+                  "7"
+                ],
+                [
+                  "width",
+                  "12"
+                ]
+              ]
+            },
+            {
+              "at": "std::cout << p.id()",
+              "cells": [
+                [
+                  "p.id()",
+                  "7"
+                ],
+                [
+                  "p.width",
+                  "12"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "virtual",
+          "title": [
+            "Call the override through a base reference",
+            "通过基类引用调用派生实现"
+          ],
+          "note": [
+            "A base reference can bind to either shape. The virtual call uses the implementation belonging to the object it currently refers to.",
+            "同一个基类引用参数可以接收两种形状。调用虚函数时，执行的是实际对象对应的实现。"
+          ],
+          "code": "#include <iostream>\n\nstruct Shape {\n    virtual int sides() const = 0;\n    virtual ~Shape() = default;\n};\nstruct Triangle : Shape {\n    int sides() const override { return 3; }\n};\nstruct Hexagon : Shape {\n    int sides() const override { return 6; }\n};\n\nint edges(const Shape& shape) { return shape.sides(); }\n\nint main() {\n    Triangle triangle;\n    Hexagon hexagon;\n    int a = edges(triangle);\n    int b = edges(hexagon);\n    std::cout << a << ' ' << b << '\\n';\n}\n",
+          "output": "3 6",
+          "states": [
+            {
+              "at": "return 3;",
+              "cells": [
+                [
+                  "shape",
+                  "→ triangle"
+                ],
+                [
+                  "sides()",
+                  "3"
+                ]
+              ]
+            },
+            {
+              "at": "return 6;",
+              "cells": [
+                [
+                  "shape",
+                  "→ hexagon"
+                ],
+                [
+                  "sides()",
+                  "6"
+                ]
+              ]
+            },
+            {
+              "at": "std::cout << a",
+              "cells": [
+                [
+                  "a",
+                  "3"
+                ],
+                [
+                  "b",
+                  "6"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "composition",
+          "title": [
+            "Build an object out of parts",
+            "把零件组合成对象"
+          ],
+          "note": [
+            "A timer contains a display. Resetting the timer asks that member to draw zero and the timer retains the changed display.",
+            "计时器把显示器作为成员保存。重置计时器时，它让这个显示器显示零，改变会保留在成员里。"
+          ],
+          "code": "#include <iostream>\n\nstruct Display {\n    int digit;\n    void draw(int n) { digit = n; }\n};\nstruct Timer {\n    Display screen;\n    void reset() { screen.draw(0); }\n};\n\nint main() {\n    Timer timer{{8}};\n    timer.reset();\n    std::cout << timer.screen.digit << '\\n';\n}\n",
+          "output": "0",
+          "states": [
+            {
+              "at": "Timer timer",
+              "cells": [
+                [
+                  "timer.screen.digit",
+                  "8"
+                ]
+              ]
+            },
+            {
+              "at": "screen.draw(0)",
+              "cells": [
+                [
+                  "screen",
+                  "→ timer.screen"
+                ],
+                [
+                  "n",
+                  "0"
+                ]
+              ]
+            },
+            {
+              "at": "digit = n",
+              "cells": [
+                [
+                  "timer.screen.digit",
+                  "0"
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ownership",
+      "group": "techniques",
+      "title": [
+        "Pointers, lifetimes and ownership",
+        "指针、生命周期与所有权"
+      ],
+      "topics": [
+        {
+          "id": "pointer",
+          "title": [
+            "Follow a pointer to an object",
+            "沿指针找到对象"
+          ],
+          "note": [
+            "The address operator takes the address of a live object. Dereferencing the pointer lets the assignment reach that object.",
+            "取地址运算符取得一个有效对象的地址。通过指针解引用赋值，改变的就是它指向的对象。"
+          ],
+          "code": "#include <iostream>\n\nint main() {\n    int score = 4;\n    int* cursor = &score;\n    *cursor = 9;\n    std::cout << score << '\\n';\n}\n",
+          "output": "9",
+          "states": [
+            {
+              "at": "score = 4",
+              "cells": [
+                [
+                  "score",
+                  "4"
+                ]
+              ]
+            },
+            {
+              "at": "cursor = &score",
+              "cells": [
+                [
+                  "cursor",
+                  "→ score"
+                ],
+                [
+                  "*cursor",
+                  "4"
+                ]
+              ]
+            },
+            {
+              "at": "*cursor = 9",
+              "cells": [
+                [
+                  "score",
+                  "9"
+                ],
+                [
+                  "*cursor",
+                  "9"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "scope",
+          "title": [
+            "Watch a destructor release a resource",
+            "观察析构函数释放资源"
+          ],
+          "note": [
+            "An automatic object is destroyed when its scope ends. Here the destructor releases a reserved slot, even though the caller never calls a release function.",
+            "自动对象离开作用域时会析构。这里析构函数归还已占用的名额，调用方只需控制对象的作用域。"
+          ],
+          "code": "#include <iostream>\n\nclass Slot {\n    int& used;\npublic:\n    explicit Slot(int& count) : used(count) { ++used; }\n    Slot(const Slot&) = delete;\n    Slot& operator=(const Slot&) = delete;\n    ~Slot() { --used; }\n};\n\nint main() {\n    int used = 0;\n    {\n        Slot one{used};\n        std::cout << used << ' ';\n    }\n    std::cout << used << '\\n';\n}\n",
+          "output": "1 0",
+          "states": [
+            {
+              "at": "int used = 0",
+              "cells": [
+                [
+                  "used",
+                  "0"
+                ]
+              ]
+            },
+            {
+              "at": "++used;",
+              "cells": [
+                [
+                  "one.used",
+                  "→ used"
+                ],
+                [
+                  "used",
+                  "1"
+                ]
+              ]
+            },
+            {
+              "at": "--used;",
+              "cells": [
+                [
+                  "used",
+                  "0"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "unique",
+          "title": [
+            "Transfer the only owner",
+            "转移唯一的所有者"
+          ],
+          "note": [
+            "Moving a unique pointer transfers ownership and leaves the source empty. The integer itself stays in place.",
+            "移动 unique_ptr 会把所有权交给新指针，原指针变为空。它管理的整数仍留在原处。"
+          ],
+          "code": "#include <iostream>\n#include <memory>\n#include <utility>\n\nint main() {\n    auto first = std::make_unique<int>(8);\n    auto second = std::move(first);\n    *second += 1;\n    std::cout << std::boolalpha << (first == nullptr)\n              << ' ' << *second << '\\n';\n}\n",
+          "output": "true 9",
+          "states": [
+            {
+              "at": "auto first",
+              "cells": [
+                [
+                  "first",
+                  "→ 8"
+                ]
+              ]
+            },
+            {
+              "at": "auto second",
+              "cells": [
+                [
+                  "first",
+                  "nullptr"
+                ],
+                [
+                  "second",
+                  "→ 8"
+                ]
+              ]
+            },
+            {
+              "at": "*second += 1",
+              "cells": [
+                [
+                  "first",
+                  "nullptr"
+                ],
+                [
+                  "second",
+                  "→ 9"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "shared",
+          "title": [
+            "Observe the last shared owner",
+            "观察最后一个共享所有者"
+          ],
+          "note": [
+            "Copying a shared pointer adds an owner. A weak pointer only observes, so it expires when the last owner releases the object.",
+            "复制 shared_ptr 会增加一个所有者。weak_ptr 只观察对象，最后一个所有者释放对象后，观察指针就会过期。"
+          ],
+          "code": "#include <iostream>\n#include <memory>\n\nint main() {\n    auto first = std::make_shared<int>(6);\n    std::weak_ptr<int> watch = first;\n    auto second = first;\n    first.reset();\n    second.reset();\n    std::cout << std::boolalpha << watch.expired() << '\\n';\n}\n",
+          "output": "true",
+          "states": [
+            {
+              "at": "watch = first",
+              "cells": [
+                [
+                  "first.use_count()",
+                  "1"
+                ],
+                [
+                  "watch.expired()",
+                  "false"
+                ]
+              ]
+            },
+            {
+              "at": "auto second",
+              "cells": [
+                [
+                  "second.use_count()",
+                  "2"
+                ]
+              ]
+            },
+            {
+              "at": "first.reset()",
+              "cells": [
+                [
+                  "second.use_count()",
+                  "1"
+                ]
+              ]
+            },
+            {
+              "at": "second.reset()",
+              "cells": [
+                [
+                  "watch.expired()",
+                  "true"
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "generic",
+      "group": "techniques",
+      "title": [
+        "Templates, iterators and lambdas",
+        "模板、迭代器与匿名函数"
+      ],
+      "topics": [
+        {
+          "id": "template",
+          "title": [
+            "Use one function with two types",
+            "让一个函数处理两种类型"
+          ],
+          "note": [
+            "The compiler deduces a type from each pair of arguments. With string arguments, comparison uses lexicographical order.",
+            "编译器从每对实参推导类型。传入字符串时，比较采用字典序。"
+          ],
+          "code": "#include <iostream>\n#include <string>\n\ntemplate<class T>\nT larger(T a, T b) {\n    return a < b ? b : a;\n}\n\nint main() {\n    int points = larger(4, 9);\n    std::string tag = larger(std::string{\"ant\"}, std::string{\"bee\"});\n    std::cout << points << ' ' << tag << '\\n';\n}\n",
+          "output": "9 bee",
+          "states": [
+            {
+              "at": "return a < b",
+              "cells": [
+                [
+                  "T",
+                  "int"
+                ],
+                [
+                  "a",
+                  "4"
+                ],
+                [
+                  "b",
+                  "9"
+                ]
+              ]
+            },
+            {
+              "at": "return a < b",
+              "cells": [
+                [
+                  "T",
+                  "std::string"
+                ],
+                [
+                  "a",
+                  "ant"
+                ],
+                [
+                  "b",
+                  "bee"
+                ]
+              ]
+            },
+            {
+              "at": "std::cout << points",
+              "cells": [
+                [
+                  "points",
+                  "9"
+                ],
+                [
+                  "tag",
+                  "bee"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "iterators",
+          "title": [
+            "Advance a cursor through a range",
+            "沿范围移动迭代器"
+          ],
+          "note": [
+            "Begin points at the first element. End denotes the position past the last element. Check for end before dereferencing.",
+            "begin 指向首元素，end 表示尾元素之后的位置。先判断是否到达 end，再解引用。"
+          ],
+          "code": "#include <iostream>\n#include <vector>\n\nint main() {\n    std::vector<int> nums{3, 8};\n    auto it = nums.begin();\n    while (it != nums.end()) {\n        std::cout << *it << '\\n';\n        ++it;\n    }\n}\n",
+          "output": "3\n8",
+          "states": [
+            {
+              "at": "it = nums.begin()",
+              "cells": [
+                [
+                  "it",
+                  "→ nums[0]"
+                ],
+                [
+                  "*it",
+                  "3"
+                ]
+              ]
+            },
+            {
+              "at": "++it;",
+              "cells": [
+                [
+                  "it",
+                  "→ nums[1]"
+                ],
+                [
+                  "*it",
+                  "8"
+                ]
+              ]
+            },
+            {
+              "at": "++it;",
+              "cells": [
+                [
+                  "it",
+                  "nums.end()"
+                ],
+                [
+                  "it != nums.end()",
+                  "false"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lambda",
+          "title": [
+            "Capture a threshold in a predicate",
+            "把门槛值捕获进判断函数"
+          ],
+          "note": [
+            "The lambda captures the threshold by value. Changing the original variable later leaves the saved threshold at five.",
+            "匿名函数按值捕获门槛。之后修改原变量，函数内部保存的门槛仍是五。"
+          ],
+          "code": "#include <iostream>\n\nint main() {\n    int limit = 5;\n    auto passes = [limit](int x) { return x >= limit; };\n    limit = 9;\n    std::cout << std::boolalpha << passes(6) << '\\n';\n}\n",
+          "output": "true",
+          "states": [
+            {
+              "at": "auto passes",
+              "cells": [
+                [
+                  "limit",
+                  "5"
+                ],
+                [
+                  "passes.limit",
+                  "5"
+                ]
+              ]
+            },
+            {
+              "at": "limit = 9",
+              "cells": [
+                [
+                  "limit",
+                  "9"
+                ],
+                [
+                  "passes.limit",
+                  "5"
+                ]
+              ]
+            },
+            {
+              "at": "return x >= limit",
+              "cells": [
+                [
+                  "x",
+                  "6"
+                ],
+                [
+                  "6 >= 5",
+                  "true"
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "algorithms",
+      "group": "techniques",
+      "title": [
+        "Sort, search and aggregate",
+        "排序、查找与汇总"
+      ],
+      "topics": [
+        {
+          "id": "sort",
+          "title": [
+            "Sort then locate an insertion point",
+            "排序后找到插入位置"
+          ],
+          "note": [
+            "Lower bound requires a range ordered for the comparison. It finds the first element greater than or equal to the query.",
+            "lower_bound 使用按相同比较规则排好的范围，返回第一个大于等于查询值的元素位置。"
+          ],
+          "code": "#include <iostream>\n#include <algorithm>\n#include <vector>\n\nint main() {\n    std::vector<int> nums{9, 2, 5};\n    std::sort(nums.begin(), nums.end());\n    auto pos = std::lower_bound(nums.begin(), nums.end(), 4);\n    auto index = pos - nums.begin();\n    std::cout << index << ' ' << *pos << '\\n';\n}\n",
+          "output": "1 5",
+          "states": [
+            {
+              "at": "nums{9, 2, 5}",
+              "cells": [
+                [
+                  "nums",
+                  "[9, 2, 5]"
+                ]
+              ]
+            },
+            {
+              "at": "std::sort",
+              "cells": [
+                [
+                  "nums",
+                  "[2, 5, 9]"
+                ]
+              ]
+            },
+            {
+              "at": "auto pos",
+              "cells": [
+                [
+                  "query",
+                  "4"
+                ],
+                [
+                  "pos",
+                  "→ 5"
+                ]
+              ]
+            },
+            {
+              "at": "auto index",
+              "cells": [
+                [
+                  "index",
+                  "1"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "remove",
+          "title": [
+            "Separate retained values from discarded slots",
+            "区分保留的值和待删除的位置"
+          ],
+          "note": [
+            "Remove-if compacts retained elements and returns a new logical end. Erase then reduces the actual size of the vector.",
+            "remove_if 把要保留的元素挪到前面，返回新的逻辑终点。随后调用 erase，向量的实际长度才会缩短。"
+          ],
+          "code": "#include <iostream>\n#include <algorithm>\n#include <vector>\n\nint main() {\n    std::vector<int> values{1, 2, 3, 4};\n    auto even = [](int x) { return x % 2 == 0; };\n    auto end = std::remove_if(values.begin(), values.end(), even);\n    values.erase(end, values.end());\n    std::cout << values.size() << ' ' << values.back() << '\\n';\n}\n",
+          "output": "2 3",
+          "states": [
+            {
+              "at": "values{1, 2, 3, 4}",
+              "cells": [
+                [
+                  "values",
+                  "[1, 2, 3, 4]"
+                ]
+              ]
+            },
+            {
+              "at": "std::remove_if",
+              "cells": [
+                [
+                  "[begin, end)",
+                  "[1, 3]"
+                ],
+                [
+                  "values.size()",
+                  "4"
+                ]
+              ]
+            },
+            {
+              "at": "values.erase",
+              "cells": [
+                [
+                  "values",
+                  "[1, 3]"
+                ],
+                [
+                  "values.size()",
+                  "2"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "fold",
+          "title": [
+            "Accumulate from a starting value",
+            "从给定初值开始累加"
+          ],
+          "note": [
+            "Accumulate starts at the supplied seed, then adds each element in order. An empty range would return the seed.",
+            "accumulate 从指定初值出发，依次累加范围内的元素。范围为空时就返回初值。"
+          ],
+          "code": "#include <iostream>\n#include <numeric>\n#include <array>\n\nint main() {\n    std::array<int, 3> gains{2, 3, 4};\n    int total = std::accumulate(gains.begin(), gains.end(), 10,\n        [](int sum, int gain) { return sum + gain; });\n    std::cout << total << '\\n';\n}\n",
+          "output": "19",
+          "states": [
+            {
+              "at": "return sum + gain",
+              "cells": [
+                [
+                  "sum",
+                  "10"
+                ],
+                [
+                  "gain",
+                  "2"
+                ],
+                [
+                  "sum + gain",
+                  "12"
+                ]
+              ]
+            },
+            {
+              "at": "return sum + gain",
+              "cells": [
+                [
+                  "sum",
+                  "12"
+                ],
+                [
+                  "gain",
+                  "3"
+                ],
+                [
+                  "sum + gain",
+                  "15"
+                ]
+              ]
+            },
+            {
+              "at": "return sum + gain",
+              "cells": [
+                [
+                  "sum",
+                  "15"
+                ],
+                [
+                  "gain",
+                  "4"
+                ],
+                [
+                  "sum + gain",
+                  "19"
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "streams-errors",
+      "group": "practice",
+      "title": [
+        "Files, parsing and error paths",
+        "文件、解析与错误处理"
+      ],
+      "topics": [
+        {
+          "id": "parse",
+          "title": [
+            "Read until a token fails",
+            "读到无法解析的词时停止"
+          ],
+          "note": [
+            "Extraction succeeds for each integer token. Encountering a word sets the stream’s failure flag and stops the loop.",
+            "提取成功时得到一个整数。遇到无法解析为整数的词，流会设置失败标志，循环随之结束。"
+          ],
+          "code": "#include <iostream>\n#include <sstream>\n\nint main() {\n    std::istringstream row{\"4 7 end\"};\n    int total = 0, n = 0;\n    while (row >> n) {\n        total += n;\n    }\n    std::cout << total << ' ' << std::boolalpha << row.fail() << '\\n';\n}\n",
+          "output": "11 true",
+          "states": [
+            {
+              "at": "total += n",
+              "cells": [
+                [
+                  "n",
+                  "4"
+                ],
+                [
+                  "total",
+                  "4"
+                ]
+              ]
+            },
+            {
+              "at": "total += n",
+              "cells": [
+                [
+                  "n",
+                  "7"
+                ],
+                [
+                  "total",
+                  "11"
+                ]
+              ]
+            },
+            {
+              "at": "std::cout << total",
+              "cells": [
+                [
+                  "row.fail()",
+                  "true"
+                ],
+                [
+                  "total",
+                  "11"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "file",
+          "title": [
+            "Rewind a temporary file",
+            "把临时文件读写位置移回开头"
+          ],
+          "note": [
+            "The program writes a line to a temporary file. Rewinding sets its read position back to the beginning so the line can be read again.",
+            "先向临时文件写入一行，再用 rewind 把文件位置移回开头，就能重新读到这行文字。"
+          ],
+          "code": "#include <iostream>\n#include <cstdio>\n#include <memory>\n\nint main() {\n    using File = std::unique_ptr<std::FILE, int (*)(std::FILE*)>;\n    File file{std::tmpfile(), &std::fclose};\n    if (!file) return 1;\n    if (std::fputs(\"Orbit\\n\", file.get()) < 0) return 1;\n    std::rewind(file.get());\n    char line[16]{};\n    if (!std::fgets(line, sizeof line, file.get())) return 1;\n    std::cout << line;\n}\n",
+          "output": "Orbit",
+          "states": [
+            {
+              "at": "std::fputs",
+              "cells": [
+                [
+                  "FILE",
+                  "Orbit ↵"
+                ],
+                [
+                  "position",
+                  "→ EOF"
+                ]
+              ]
+            },
+            {
+              "at": "std::rewind",
+              "cells": [
+                [
+                  "position",
+                  "→ O"
+                ]
+              ]
+            },
+            {
+              "at": "std::fgets",
+              "cells": [
+                [
+                  "line",
+                  "Orbit ↵"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "fstream",
+          "title": [
+            "Round-trip text through file streams",
+            "用文件流写入并读回文本"
+          ],
+          "note": [
+            "Run this example in a fresh working folder. Closing the output stream flushes its data before a new input stream opens the named file.",
+            "在空工作目录中运行。写入流关闭后，缓冲的数据会写入文件，新的输入流就能按文件名打开并读取它。"
+          ],
+          "code": "#include <iostream>\n#include <fstream>\n#include <string>\n\nint main() {\n    const char* path = \"wikifig-sample.txt\";\n    std::ofstream out{path};\n    if (!out) return 1;\n    out << \"Blue Moon\\n\";\n    out.close();\n    if (!out) return 1;\n    std::ifstream in{path};\n    std::string line;\n    if (!std::getline(in, line)) return 1;\n    std::cout << line << '\\n';\n}\n",
+          "output": "Blue Moon",
+          "states": [
+            {
+              "at": "out << \"Blue Moon",
+              "cells": [
+                [
+                  "out",
+                  "Blue Moon ↵"
+                ]
+              ]
+            },
+            {
+              "at": "out.close()",
+              "cells": [
+                [
+                  "wikifig-sample.txt",
+                  "Blue Moon ↵"
+                ]
+              ]
+            },
+            {
+              "at": "std::getline",
+              "cells": [
+                [
+                  "line",
+                  "Blue Moon"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "exception",
+          "title": [
+            "Catch a failed bounds check",
+            "捕获越界检查抛出的异常"
+          ],
+          "note": [
+            "At checks the index before returning an element. The failing access transfers control to the matching handler and the previous result survives.",
+            "at 在返回元素前检查下标。越界时，执行跳到匹配的 catch，先前存下的结果仍然有效。"
+          ],
+          "code": "#include <iostream>\n#include <vector>\n#include <stdexcept>\n\nint main() {\n    std::vector<int> nums{4, 9};\n    int last = nums.at(0);\n    try {\n        last = nums.at(3);\n    } catch (const std::out_of_range&) {\n        std::cout << \"range \";\n    }\n    std::cout << last << '\\n';\n}\n",
+          "output": "range 4",
+          "states": [
+            {
+              "at": "last = nums.at(0)",
+              "cells": [
+                [
+                  "last",
+                  "4"
+                ],
+                [
+                  "nums.size()",
+                  "2"
+                ]
+              ]
+            },
+            {
+              "at": "nums.at(3)",
+              "cells": [
+                [
+                  "index",
+                  "3"
+                ],
+                [
+                  "exception",
+                  "std::out_of_range"
+                ]
+              ]
+            },
+            {
+              "at": "catch (",
+              "cells": [
+                [
+                  "last",
+                  "4"
+                ],
+                [
+                  "stdout",
+                  "range␠"
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "projects",
+      "group": "practice",
+      "title": [
+        "Three small programs",
+        "三个小项目"
+      ],
+      "topics": [
+        {
+          "id": "ledger",
+          "title": [
+            "Summarize an order by item",
+            "按商品汇总订单"
+          ],
+          "note": [
+            "Each line item contributes its quantity to one map entry. Iteration over this map prints keys in sorted order.",
+            "每条订单记录把数量加到相应的商品名下。遍历这个 map 时，键会按顺序输出。"
+          ],
+          "code": "#include <iostream>\n#include <map>\n#include <string>\n#include <vector>\n\nstruct Line {\n    std::string sku;\n    int qty;\n};\n\nint main() {\n    std::vector<Line> order{{\"tea\", 2}, {\"ink\", 1}, {\"tea\", 3}};\n    std::map<std::string, int> totals;\n    for (const auto& item : order) {\n        totals[item.sku] += item.qty;\n    }\n    for (const auto& [sku, count] : totals) {\n        std::cout << sku << ' ' << count << '\\n';\n    }\n}\n",
+          "output": "ink 1\ntea 5",
+          "states": [
+            {
+              "at": "totals[item.sku] += item.qty",
+              "cells": [
+                [
+                  "sku",
+                  "tea"
+                ],
+                [
+                  "tea",
+                  "2"
+                ]
+              ]
+            },
+            {
+              "at": "totals[item.sku] += item.qty",
+              "cells": [
+                [
+                  "sku",
+                  "ink"
+                ],
+                [
+                  "ink",
+                  "1"
+                ],
+                [
+                  "tea",
+                  "2"
+                ]
+              ]
+            },
+            {
+              "at": "totals[item.sku] += item.qty",
+              "cells": [
+                [
+                  "sku",
+                  "tea"
+                ],
+                [
+                  "ink",
+                  "1"
+                ],
+                [
+                  "tea",
+                  "5"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rank",
+          "title": [
+            "Find the highest-scoring record",
+            "找出得分最高的记录"
+          ],
+          "note": [
+            "A comparison lambda tells max_element to compare scores. A nonempty range gives a valid iterator to the winning record.",
+            "比较函数告诉 max_element 按分数挑选。先排除空范围，得到的迭代器就可以取出最高分记录。"
+          ],
+          "code": "#include <iostream>\n#include <algorithm>\n#include <string>\n#include <vector>\n\nstruct Entry {\n    std::string name;\n    int score;\n};\n\nint main() {\n    std::vector<Entry> board{{\"Io\", 4}, {\"Luna\", 9}, {\"Sol\", 6}};\n    if (board.empty()) return 0;\n    auto lower = [](const Entry& a, const Entry& b) {\n        return a.score < b.score;\n    };\n    auto best = std::max_element(board.begin(), board.end(), lower);\n    std::cout << best->name << ' ' << best->score << '\\n';\n}\n",
+          "output": "Luna 9",
+          "states": [
+            {
+              "at": "board{{",
+              "cells": [
+                [
+                  "Io",
+                  "4"
+                ],
+                [
+                  "Luna",
+                  "9"
+                ],
+                [
+                  "Sol",
+                  "6"
+                ]
+              ]
+            },
+            {
+              "at": "if (board.empty())",
+              "cells": [
+                [
+                  "board.size()",
+                  "3"
+                ],
+                [
+                  "board.empty()",
+                  "false"
+                ]
+              ]
+            },
+            {
+              "at": "std::max_element",
+              "cells": [
+                [
+                  "best",
+                  "→ Luna"
+                ],
+                [
+                  "best->score",
+                  "9"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "checkout",
+          "title": [
+            "Apply a discount and check the receipt",
+            "结账、应用折扣并核对收据"
+          ],
+          "note": [
+            "Store prices in whole cents. The subtotal selects one discount branch. An assertion checks the known example before printing the receipt.",
+            "用整数分存价格。小计决定是否享受折扣，断言在打印收据前核对这笔示例订单的结果。"
+          ],
+          "code": "#include <iostream>\n#include <array>\n#include <cassert>\n\nint main() {\n    std::array<int, 3> cents{120, 80, 50};\n    int subtotal = 0;\n    for (int price : cents) subtotal += price;\n    int discount = subtotal >= 200 ? 25 : 0;\n    int due = subtotal - discount;\n    assert(due == 225);\n    std::cout << subtotal << \" - \" << discount << \" = \" << due << '\\n';\n}\n",
+          "output": "250 - 25 = 225",
+          "states": [
+            {
+              "at": "subtotal += price",
+              "cells": [
+                [
+                  "price",
+                  "120"
+                ],
+                [
+                  "subtotal",
+                  "120"
+                ]
+              ]
+            },
+            {
+              "at": "int discount",
+              "cells": [
+                [
+                  "subtotal",
+                  "250"
+                ],
+                [
+                  "discount",
+                  "25"
+                ]
+              ]
+            },
+            {
+              "at": "int due",
+              "cells": [
+                [
+                  "due",
+                  "225"
+                ]
+              ]
+            },
+            {
+              "at": "assert(due == 225)",
+              "cells": [
+                [
+                  "225 == 225",
+                  "true"
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

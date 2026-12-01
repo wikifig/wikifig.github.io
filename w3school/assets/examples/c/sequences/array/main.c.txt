@@ -1,0 +1,9 @@
+#include <stdio.h>
+
+int main(void) {
+    int bins[] = {4, 7, 9};
+    size_t count = sizeof bins / sizeof bins[0];
+    bins[1] += 2;
+    printf("%zu %d\n", count, bins[1]);
+    return 0;
+}

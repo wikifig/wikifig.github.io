@@ -1,0 +1,19 @@
+#include <iostream>
+
+class Slot {
+    int& used;
+public:
+    explicit Slot(int& count) : used(count) { ++used; }
+    Slot(const Slot&) = delete;
+    Slot& operator=(const Slot&) = delete;
+    ~Slot() { --used; }
+};
+
+int main() {
+    int used = 0;
+    {
+        Slot one{used};
+        std::cout << used << ' ';
+    }
+    std::cout << used << '\n';
+}

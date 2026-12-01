@@ -1,0 +1,9 @@
+#include <iostream>
+
+int main() {
+    int stock = 5;
+    int copy = stock;
+    int& alias = stock;
+    alias += 2;
+    std::cout << stock << ' ' << copy << '\n';
+}

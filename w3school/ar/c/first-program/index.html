@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>من الملف المصدري إلى الشاشة · لغة C بالرسوم · WikiFig</title>
+<meta name="description" content="احفظ الشفرة في main.c ثم ترجمها بالأمر المبين في صفحة الدرس. يبدأ التنفيذ من main وتكتب كل استدعاءة إلى puts سطرًا.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/ar/c/first-program/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/trace.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/ar/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/ar/c/">C</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/ar/c/first-program/">من الملف المصدري إلى الشاشة</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="الخطوط العريضة للدورة"><i class="sidebar-icon" aria-hidden="true"></i><span>الخطوط العريضة للدورة</span></summary><nav aria-label="الخطوط العريضة للدورة"><a class="lesson-link" href="/w3school/ar/c/"><span>نظرة عامة على الدورة</span></a><section><h3>الخطوات الأولى</h3><a class="lesson-link" href="/w3school/ar/c/first-program/" aria-current="page"><span class="ordinal">01</span><span>من الملف المصدري إلى الشاشة</span></a><div class="topic-links" role="group" aria-label="المواضيع في هذا الفصل"><a class="" href="#hello">تشغيل برنامجك الأول</a><a class="" href="#format">إدراج قيمة في رسالة</a><a class="" href="#input">قراءة عدد صحيح والتحقق منه</a></div><a class="lesson-link" href="/w3school/ar/c/values/"><span class="ordinal">02</span><span>الأعداد والأنواع والعوامل</span></a><a class="lesson-link" href="/w3school/ar/c/decisions/"><span class="ordinal">03</span><span>التفرعات والحلقات</span></a><a class="lesson-link" href="/w3school/ar/c/sequences/"><span class="ordinal">04</span><span>المصفوفات والشبكات والسلاسل</span></a><a class="lesson-link" href="/w3school/ar/c/functions/"><span class="ordinal">05</span><span>الدوال وأعمار المتغيرات</span></a></section><section><h3>تقنيات اللغة</h3><a class="lesson-link" href="/w3school/ar/c/pointers/"><span class="ordinal">06</span><span>العناوين والمؤشرات</span></a><a class="lesson-link" href="/w3school/ar/c/storage/"><span class="ordinal">07</span><span>حجز الذاكرة وتوسيعها وتحريرها</span></a><a class="lesson-link" href="/w3school/ar/c/records/"><span class="ordinal">08</span><span>البنى والتعدادات والاتحادات</span></a><a class="lesson-link" href="/w3school/ar/c/files/"><span class="ordinal">09</span><span>التدفقات والملفات وتحليل النص</span></a><a class="lesson-link" href="/w3school/ar/c/building-blocks/"><span class="ordinal">10</span><span>الترويسات والماكرو ودوال الاستدعاء اللاحق</span></a></section><section><h3>مشاريع وتمارين</h3><a class="lesson-link" href="/w3school/ar/c/data-structures/"><span class="ordinal">11</span><span>بناء ثلاث بنى بيانات صغيرة</span></a><a class="lesson-link" href="/w3school/ar/c/field-project/"><span class="ordinal">12</span><span>مشروع تحليل درجات الحرارة</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>من الملف المصدري إلى الشاشة</h1></header><section class="topic-card trace-card" id="hello"><h2>تشغيل برنامجك الأول</h2><p>احفظ الشفرة في main.c ثم ترجمها بالأمر المبين في صفحة الدرس. يبدأ التنفيذ من main وتكتب كل استدعاءة إلى puts سطرًا.</p><div class="trace-board"><div class="trace-steps" hidden><button type="button" aria-pressed="false"><span>01</span><code dir="ltr" translate="no"><mark>int main(void)</mark> {</code></button><button type="button" aria-pressed="false"><span>02</span><code dir="ltr" translate="no"><mark>puts(&quot;Sky&quot;)</mark>;</code></button><button type="button" aria-pressed="false"><span>03</span><code dir="ltr" translate="no"><mark>puts(&quot;Map&quot;)</mark>;</code></button></div><div class="trace-display"><div aria-live="polite"><div class="trace-frame"><small>خطوة 1 / 3</small><code class="trace-instruction" dir="ltr" translate="no"><mark>int main(void)</mark> {</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>stdout</dt><dd>∅</dd></div></dl></div><div class="trace-frame"><small>خطوة 2 / 3</small><code class="trace-instruction" dir="ltr" translate="no"><mark>puts(&quot;Sky&quot;)</mark>;</code><dl class="trace-cells" dir="ltr" translate="no"><div class="trace-change"><dt>stdout</dt><dd><small>∅ → </small>Sky</dd></div></dl></div><div class="trace-frame"><small>خطوة 3 / 3</small><code class="trace-instruction" dir="ltr" translate="no"><mark>puts(&quot;Map&quot;)</mark>;</code><dl class="trace-cells" dir="ltr" translate="no"><div class="trace-change"><dt>stdout</dt><dd><small>Sky → </small>Sky ↵ Map</dd></div></dl></div></div><div class="trace-controls" hidden><button type="button" data-back aria-label="الخطوة السابقة">‹</button><button type="button" data-forward aria-label="الخطوة التالية">›</button></div></div></div><details class="trace-output"><summary>توقّع المخرجات ثم تحقّق</summary><pre dir="ltr" translate="no">Sky
+Map</pre></details><details class="trace-source"><summary>الشيفرة المصدرية الكاملة</summary><div><a href="/w3school/assets/examples/c/first-program/hello/main.c.txt" download="main.c">↓ main.c</a><pre dir="ltr" translate="no"><code>#include &lt;stdio.h&gt;
+
+int main(void) {
+    puts(&quot;Sky&quot;);
+    puts(&quot;Map&quot;);
+    return 0;
+}</code></pre><b>التشغيل على جهازك</b><pre dir="ltr" translate="no"><code>cc -std=c17 main.c -o main &amp;&amp; ./main</code></pre></div></details></section><section class="topic-card trace-card" id="format"><h2>إدراج قيمة في رسالة</h2><p>يحدّد نص التنسيق مواضع القيم. يوضع الحرف مكان %c والعدد الصحيح مكان %d بحسب ترتيبهما في التنسيق.</p><div class="trace-board"><div class="trace-steps" hidden><button type="button" aria-pressed="false"><span>01</span><code dir="ltr" translate="no">int <mark>night = 3</mark>;</code></button><button type="button" aria-pressed="false"><span>02</span><code dir="ltr" translate="no">char <mark>sector = &#x27;B&#x27;</mark>;</code></button><button type="button" aria-pressed="false"><span>03</span><code dir="ltr" translate="no"><mark>printf</mark>(&quot;%c-%d\n&quot;, sector, night);</code></button></div><div class="trace-display"><div aria-live="polite"><div class="trace-frame"><small>خطوة 1 / 3</small><code class="trace-instruction" dir="ltr" translate="no">int <mark>night = 3</mark>;</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>night</dt><dd>3</dd></div></dl></div><div class="trace-frame"><small>خطوة 2 / 3</small><code class="trace-instruction" dir="ltr" translate="no">char <mark>sector = &#x27;B&#x27;</mark>;</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>night</dt><dd>3</dd></div><div><dt>sector</dt><dd>B</dd></div></dl></div><div class="trace-frame"><small>خطوة 3 / 3</small><code class="trace-instruction" dir="ltr" translate="no"><mark>printf</mark>(&quot;%c-%d\n&quot;, sector, night);</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>%c</dt><dd>B</dd></div><div><dt>%d</dt><dd>3</dd></div><div><dt>stdout</dt><dd>B-3</dd></div></dl></div></div><div class="trace-controls" hidden><button type="button" data-back aria-label="الخطوة السابقة">‹</button><button type="button" data-forward aria-label="الخطوة التالية">›</button></div></div></div><details class="trace-output"><summary>توقّع المخرجات ثم تحقّق</summary><pre dir="ltr" translate="no">B-3</pre></details><details class="trace-source"><summary>الشيفرة المصدرية الكاملة</summary><div><a href="/w3school/assets/examples/c/first-program/format/main.c.txt" download="main.c">↓ main.c</a><pre dir="ltr" translate="no"><code>#include &lt;stdio.h&gt;
+
+int main(void) {
+    int night = 3;
+    char sector = &#x27;B&#x27;;
+    printf(&quot;%c-%d\n&quot;, sector, night);
+    return 0;
+}</code></pre><b>التشغيل على جهازك</b><pre dir="ltr" translate="no"><code>cc -std=c17 main.c -o main &amp;&amp; ./main</code></pre></div></details></section><section class="topic-card trace-card" id="input"><h2>قراءة عدد صحيح والتحقق منه</h2><p>أدخِل 7 واضغط مفتاح الإدخال. تكتب scanf العدد في عنوان seats وتعيد عدد الحقول التي نجح إسناد قيمة إليها.</p><div class="trace-input"><b>stdin</b><pre dir="ltr" translate="no">7</pre></div><div class="trace-board"><div class="trace-steps" hidden><button type="button" aria-pressed="false"><span>01</span><code dir="ltr" translate="no">int <mark>seats = 0</mark>;</code></button><button type="button" aria-pressed="false"><span>02</span><code dir="ltr" translate="no">int matched = <mark>scanf</mark>(&quot;%d&quot;, &amp;seats);</code></button><button type="button" aria-pressed="false"><span>03</span><code dir="ltr" translate="no"><mark>printf</mark>(&quot;%d\n&quot;, seats + 1);</code></button></div><div class="trace-display"><div aria-live="polite"><div class="trace-frame"><small>خطوة 1 / 3</small><code class="trace-instruction" dir="ltr" translate="no">int <mark>seats = 0</mark>;</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>stdin</dt><dd>7</dd></div><div><dt>seats</dt><dd>0</dd></div></dl></div><div class="trace-frame"><small>خطوة 2 / 3</small><code class="trace-instruction" dir="ltr" translate="no">int matched = <mark>scanf</mark>(&quot;%d&quot;, &amp;seats);</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>matched</dt><dd>1</dd></div><div class="trace-change"><dt>seats</dt><dd><small>0 → </small>7</dd></div></dl></div><div class="trace-frame"><small>خطوة 3 / 3</small><code class="trace-instruction" dir="ltr" translate="no"><mark>printf</mark>(&quot;%d\n&quot;, seats + 1);</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>seats + 1</dt><dd>8</dd></div><div><dt>stdout</dt><dd>8</dd></div></dl></div></div><div class="trace-controls" hidden><button type="button" data-back aria-label="الخطوة السابقة">‹</button><button type="button" data-forward aria-label="الخطوة التالية">›</button></div></div></div><details class="trace-output"><summary>توقّع المخرجات ثم تحقّق</summary><pre dir="ltr" translate="no">8</pre></details><details class="trace-source"><summary>الشيفرة المصدرية الكاملة</summary><div><a href="/w3school/assets/examples/c/first-program/input/main.c.txt" download="main.c">↓ main.c</a><pre dir="ltr" translate="no"><code>#include &lt;stdio.h&gt;
+
+int main(void) {
+    int seats = 0;
+    int matched = scanf(&quot;%d&quot;, &amp;seats);
+    if (matched != 1) {
+        puts(&quot;?&quot;);
+        return 1;
+    }
+    printf(&quot;%d\n&quot;, seats + 1);
+    return 0;
+}</code></pre><b>التشغيل على جهازك</b><pre dir="ltr" translate="no"><code>cc -std=c17 main.c -o main &amp;&amp; ./main</code></pre></div></details></section><nav class="paging"><a class="" href="/w3school/ar/c/">نظرة عامة على الدورة</a><a href="/w3school/ar/c/values/"><small>الدرس القادم</small>الأعداد والأنواع والعوامل</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

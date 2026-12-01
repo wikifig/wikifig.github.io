@@ -1,0 +1,19 @@
+package main
+
+import (
+	"fmt"
+)
+
+func main() {
+	phase := 2
+	label := "?"
+	switch phase {
+	case 1:
+		label = "new"
+	case 2:
+		label = "full"
+	default:
+		label = "other"
+	}
+	fmt.Println(label)
+}

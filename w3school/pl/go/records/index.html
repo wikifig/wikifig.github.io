@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="pl" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>Mapy, struktury i wskaźniki · Go na diagramach · WikiFig</title>
+<meta name="description" content="Odczyt brakującego klucza daje wartość zerową danego typu. Pobierz drugi wynik, aby odróżnić zapisane zero od braku wpisu.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/pl/go/records/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/trace.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/pl/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/pl/go/">Go</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/pl/go/records/">Mapy, struktury i wskaźniki</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="Zarys kursu"><i class="sidebar-icon" aria-hidden="true"></i><span>Zarys kursu</span></summary><nav aria-label="Zarys kursu"><a class="lesson-link" href="/w3school/pl/go/"><span>Przegląd kursu</span></a><section><h3>Pierwsze kroki</h3><a class="lesson-link" href="/w3school/pl/go/first-program/"><span class="ordinal">01</span><span>Uruchomienie programu Go</span></a><a class="lesson-link" href="/w3school/pl/go/values/"><span class="ordinal">02</span><span>Zmienne, typy i tekst</span></a><a class="lesson-link" href="/w3school/pl/go/decisions/"><span class="ordinal">03</span><span>Decyzje i pętle</span></a><a class="lesson-link" href="/w3school/pl/go/functions/"><span class="ordinal">04</span><span>Funkcje, wyniki i domknięcia</span></a><a class="lesson-link" href="/w3school/pl/go/sequences/"><span class="ordinal">05</span><span>Tablice i wycinki</span></a></section><section><h3>Techniki programowania</h3><a class="lesson-link" href="/w3school/pl/go/records/" aria-current="page"><span class="ordinal">06</span><span>Mapy, struktury i wskaźniki</span></a><div class="topic-links" role="group" aria-label="Tematy w tym rozdziale"><a class="" href="#map">Czy klucz o wartości zero istnieje?</a><a class="" href="#struct">Nazwanie pól pomiaru</a><a class="" href="#pointer">Zapis pod adresem</a></div><a class="lesson-link" href="/w3school/pl/go/interfaces/"><span class="ordinal">07</span><span>Metody i interfejsy</span></a><a class="lesson-link" href="/w3school/pl/go/errors/"><span class="ordinal">08</span><span>Błędy i odroczone wywołania</span></a><a class="lesson-link" href="/w3school/pl/go/generics/"><span class="ordinal">09</span><span>Funkcje i typy generyczne</span></a><a class="lesson-link" href="/w3school/pl/go/channels/"><span class="ordinal">10</span><span>Gorutyny i kanały</span></a><a class="lesson-link" href="/w3school/pl/go/coordination/"><span class="ordinal">11</span><span>Oczekiwanie, blokady i anulowanie</span></a></section><section><h3>Projekty i ćwiczenia</h3><a class="lesson-link" href="/w3school/pl/go/checks/"><span class="ordinal">12</span><span>Wejście, dekodowanie i testy</span></a><a class="lesson-link" href="/w3school/pl/go/projects/"><span class="ordinal">13</span><span>Budowa małego potoku danych</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>Mapy, struktury i wskaźniki</h1></header><section class="topic-card trace-card" id="map"><h2>Czy klucz o wartości zero istnieje?</h2><p>Odczyt brakującego klucza daje wartość zerową danego typu. Pobierz drugi wynik, aby odróżnić zapisane zero od braku wpisu.</p><div class="trace-board"><div class="trace-steps" hidden><button type="button" aria-pressed="false"><span>01</span><code dir="ltr" translate="no"><mark>value, present :=</mark> counts[&quot;moon&quot;]</code></button><button type="button" aria-pressed="false"><span>02</span><code dir="ltr" translate="no"><mark>delete(counts</mark>, &quot;moon&quot;)</code></button><button type="button" aria-pressed="false"><span>03</span><code dir="ltr" translate="no"><mark>value, present =</mark> counts[&quot;moon&quot;]</code></button></div><div class="trace-display"><div aria-live="polite"><div class="trace-frame"><small>Krok 1 / 3</small><code class="trace-instruction" dir="ltr" translate="no"><mark>value, present :=</mark> counts[&quot;moon&quot;]</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>value</dt><dd>0</dd></div><div><dt>present</dt><dd>true</dd></div></dl></div><div class="trace-frame"><small>Krok 2 / 3</small><code class="trace-instruction" dir="ltr" translate="no"><mark>delete(counts</mark>, &quot;moon&quot;)</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>len(counts)</dt><dd>0</dd></div></dl></div><div class="trace-frame"><small>Krok 3 / 3</small><code class="trace-instruction" dir="ltr" translate="no"><mark>value, present =</mark> counts[&quot;moon&quot;]</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>value</dt><dd>0</dd></div><div><dt>present</dt><dd>false</dd></div></dl></div></div><div class="trace-controls" hidden><button type="button" data-back aria-label="Poprzedni krok">‹</button><button type="button" data-forward aria-label="Następny krok">›</button></div></div></div><details class="trace-output"><summary>Przewidź wynik i sprawdź</summary><pre dir="ltr" translate="no">0 true
+0 false</pre></details><details class="trace-source"><summary>Pełny kod źródłowy</summary><div><a href="/w3school/assets/examples/go/records/map/main.go.txt" download="main.go">↓ main.go</a><pre dir="ltr" translate="no"><code>package main
+
+import (
+	&quot;fmt&quot;
+)
+
+func main() {
+	counts := map[string]int{&quot;moon&quot;: 0}
+	value, present := counts[&quot;moon&quot;]
+	fmt.Println(value, present)
+	delete(counts, &quot;moon&quot;)
+	value, present = counts[&quot;moon&quot;]
+	fmt.Println(value, present)
+}</code></pre><b>Uruchom na komputerze</b><pre dir="ltr" translate="no"><code>go run main.go</code></pre></div></details></section><section class="topic-card trace-card" id="struct"><h2>Nazwanie pól pomiaru</h2><p>Struktura nadaje częściom pomiaru nazwy i typy. Skopiowanie tej struktury daje każdemu pomiarowi osobne pola całkowite.</p><div class="trace-board"><div class="trace-steps" hidden><button type="button" aria-pressed="false"><span>01</span><code dir="ltr" translate="no"><mark>first :=</mark> Reading{Site: &quot;A&quot;, Level: 4}</code></button><button type="button" aria-pressed="false"><span>02</span><code dir="ltr" translate="no"><mark>next :=</mark> first</code></button><button type="button" aria-pressed="false"><span>03</span><code dir="ltr" translate="no"><mark>next.Level++</mark></code></button></div><div class="trace-display"><div aria-live="polite"><div class="trace-frame"><small>Krok 1 / 3</small><code class="trace-instruction" dir="ltr" translate="no"><mark>first :=</mark> Reading{Site: &quot;A&quot;, Level: 4}</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>first.Site</dt><dd>A</dd></div><div><dt>first.Level</dt><dd>4</dd></div></dl></div><div class="trace-frame"><small>Krok 2 / 3</small><code class="trace-instruction" dir="ltr" translate="no"><mark>next :=</mark> first</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>first.Level</dt><dd>4</dd></div><div><dt>next.Level</dt><dd>4</dd></div></dl></div><div class="trace-frame"><small>Krok 3 / 3</small><code class="trace-instruction" dir="ltr" translate="no"><mark>next.Level++</mark></code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>first.Level</dt><dd>4</dd></div><div class="trace-change"><dt>next.Level</dt><dd><small>4 → </small>5</dd></div></dl></div></div><div class="trace-controls" hidden><button type="button" data-back aria-label="Poprzedni krok">‹</button><button type="button" data-forward aria-label="Następny krok">›</button></div></div></div><details class="trace-output"><summary>Przewidź wynik i sprawdź</summary><pre dir="ltr" translate="no">4 5</pre></details><details class="trace-source"><summary>Pełny kod źródłowy</summary><div><a href="/w3school/assets/examples/go/records/struct/main.go.txt" download="main.go">↓ main.go</a><pre dir="ltr" translate="no"><code>package main
+
+import (
+	&quot;fmt&quot;
+)
+
+type Reading struct {
+	Site  string
+	Level int
+}
+
+func main() {
+	first := Reading{Site: &quot;A&quot;, Level: 4}
+	next := first
+	next.Level++
+	fmt.Println(first.Level, next.Level)
+}</code></pre><b>Uruchom na komputerze</b><pre dir="ltr" translate="no"><code>go run main.go</code></pre></div></details></section><section class="topic-card trace-card" id="pointer"><h2>Zapis pod adresem</h2><p>Pobranie adresu daje wskaźnik na istniejącą zmienną. Zapis przez wskaźnik zmienia tę zmienną, chociaż sam wskaźnik przekazano przez wartość.</p><div class="trace-board"><div class="trace-steps" hidden><button type="button" aria-pressed="false"><span>01</span><code dir="ltr" translate="no"><mark>level :=</mark> 4</code></button><button type="button" aria-pressed="false"><span>02</span><code dir="ltr" translate="no"><mark>p :=</mark> &amp;level</code></button><button type="button" aria-pressed="false"><span>03</span><code dir="ltr" translate="no"><mark>*target += 1</mark></code></button></div><div class="trace-display"><div aria-live="polite"><div class="trace-frame"><small>Krok 1 / 3</small><code class="trace-instruction" dir="ltr" translate="no"><mark>level :=</mark> 4</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>level</dt><dd>4</dd></div></dl></div><div class="trace-frame"><small>Krok 2 / 3</small><code class="trace-instruction" dir="ltr" translate="no"><mark>p :=</mark> &amp;level</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>p</dt><dd><span class="trace-pointer">→ <b>level</b></span></dd></div><div><dt>*p</dt><dd>4</dd></div></dl></div><div class="trace-frame"><small>Krok 3 / 3</small><code class="trace-instruction" dir="ltr" translate="no"><mark>*target += 1</mark></code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>target</dt><dd><span class="trace-pointer">→ <b>level</b></span></dd></div><div><dt>level</dt><dd>5</dd></div></dl></div></div><div class="trace-controls" hidden><button type="button" data-back aria-label="Poprzedni krok">‹</button><button type="button" data-forward aria-label="Następny krok">›</button></div></div></div><details class="trace-output"><summary>Przewidź wynik i sprawdź</summary><pre dir="ltr" translate="no">5</pre></details><details class="trace-source"><summary>Pełny kod źródłowy</summary><div><a href="/w3school/assets/examples/go/records/pointer/main.go.txt" download="main.go">↓ main.go</a><pre dir="ltr" translate="no"><code>package main
+
+import (
+	&quot;fmt&quot;
+)
+
+func raise(target *int) {
+	*target += 1
+}
+func main() {
+	level := 4
+	p := &amp;level
+	raise(p)
+	fmt.Println(level)
+}</code></pre><b>Uruchom na komputerze</b><pre dir="ltr" translate="no"><code>go run main.go</code></pre></div></details></section><nav class="paging"><a href="/w3school/pl/go/sequences/"><small>Poprzednia lekcja</small>Tablice i wycinki</a><a href="/w3school/pl/go/interfaces/"><small>Następna lekcja</small>Metody i interfejsy</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

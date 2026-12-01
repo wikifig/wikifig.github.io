@@ -1,0 +1,13 @@
+#include <stdio.h>
+#include <stdlib.h>
+#include <errno.h>
+
+int main(void) {
+    const char *text = "120m";
+    char *end;
+    errno = 0;
+    long height = strtol(text, &end, 10);
+    if (end == text || errno == ERANGE) return 1;
+    printf("%ld %s\n", height, end);
+    return 0;
+}

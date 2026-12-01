@@ -1,0 +1,11 @@
+#include <stdio.h>
+
+int main(void) {
+    unsigned flags = 0u;
+    flags |= 1u;
+    flags |= 2u;
+    printf("%u ", flags & 2u);
+    flags ^= 1u;
+    printf("%u\n", flags);
+    return 0;
+}

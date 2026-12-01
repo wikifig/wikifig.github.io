@@ -1,0 +1,12 @@
+#include <iostream>
+#include <map>
+#include <string>
+#include <initializer_list>
+
+int main() {
+    std::map<std::string, int> counts;
+    for (auto word : {"red", "blue", "red"}) {
+        ++counts[word];
+    }
+    std::cout << counts.at("red") << ' ' << counts.size() << '\n';
+}

@@ -1,0 +1,9 @@
+#include <stdio.h>
+
+int main(void) {
+    int samples = 7;
+    int pairs = samples / 2;
+    double half = (double)samples / 2;
+    printf("%d %.1f\n", pairs, half);
+    return 0;
+}

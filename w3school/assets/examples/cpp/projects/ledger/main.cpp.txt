@@ -1,0 +1,20 @@
+#include <iostream>
+#include <map>
+#include <string>
+#include <vector>
+
+struct Line {
+    std::string sku;
+    int qty;
+};
+
+int main() {
+    std::vector<Line> order{{"tea", 2}, {"ink", 1}, {"tea", 3}};
+    std::map<std::string, int> totals;
+    for (const auto& item : order) {
+        totals[item.sku] += item.qty;
+    }
+    for (const auto& [sku, count] : totals) {
+        std::cout << sku << ' ' << count << '\n';
+    }
+}

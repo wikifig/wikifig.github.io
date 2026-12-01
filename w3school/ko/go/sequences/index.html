@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="ko" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>배열과 슬라이스 · 그림으로 배우는 Go · WikiFig</title>
+<meta name="description" content="배열의 길이는 고정입니다. 정수 배열을 대입하면 모든 원소가 복사되어 두 번째 배열을 바꿔도 원래 배열은 그대로입니다.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/ko/go/sequences/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/trace.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/ko/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/ko/go/">Go</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/ko/go/sequences/">배열과 슬라이스</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="코스개요"><i class="sidebar-icon" aria-hidden="true"></i><span>코스개요</span></summary><nav aria-label="코스개요"><a class="lesson-link" href="/w3school/ko/go/"><span>코스 개요</span></a><section><h3>시작하기</h3><a class="lesson-link" href="/w3school/ko/go/first-program/"><span class="ordinal">01</span><span>Go 프로그램 실행하기</span></a><a class="lesson-link" href="/w3school/ko/go/values/"><span class="ordinal">02</span><span>변수, 자료형, 텍스트</span></a><a class="lesson-link" href="/w3school/ko/go/decisions/"><span class="ordinal">03</span><span>조건 분기와 반복문</span></a><a class="lesson-link" href="/w3school/ko/go/functions/"><span class="ordinal">04</span><span>함수, 반환값, 클로저</span></a><a class="lesson-link" href="/w3school/ko/go/sequences/" aria-current="page"><span class="ordinal">05</span><span>배열과 슬라이스</span></a><div class="topic-links" role="group" aria-label="이 장의 주제"><a class="" href="#array">배열을 대입하면 원소가 복사된다</a><a class="" href="#view">슬라이스가 원본 배열을 공유하는 방식</a><a class="" href="#grow">append가 새 배열을 할당하는 때</a></div></section><section><h3>언어 활용</h3><a class="lesson-link" href="/w3school/ko/go/records/"><span class="ordinal">06</span><span>맵, 구조체, 포인터</span></a><a class="lesson-link" href="/w3school/ko/go/interfaces/"><span class="ordinal">07</span><span>메서드와 인터페이스</span></a><a class="lesson-link" href="/w3school/ko/go/errors/"><span class="ordinal">08</span><span>오류와 지연 실행</span></a><a class="lesson-link" href="/w3school/ko/go/generics/"><span class="ordinal">09</span><span>제네릭 함수와 타입</span></a><a class="lesson-link" href="/w3school/ko/go/channels/"><span class="ordinal">10</span><span>고루틴과 채널</span></a><a class="lesson-link" href="/w3school/ko/go/coordination/"><span class="ordinal">11</span><span>완료 대기, 잠금, 취소</span></a></section><section><h3>프로젝트와 연습</h3><a class="lesson-link" href="/w3school/ko/go/checks/"><span class="ordinal">12</span><span>입력, 디코딩, 테스트</span></a><a class="lesson-link" href="/w3school/ko/go/projects/"><span class="ordinal">13</span><span>작은 데이터 파이프라인 만들기</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>배열과 슬라이스</h1></header><section class="topic-card trace-card" id="array"><h2>배열을 대입하면 원소가 복사된다</h2><p>배열의 길이는 고정입니다. 정수 배열을 대입하면 모든 원소가 복사되어 두 번째 배열을 바꿔도 원래 배열은 그대로입니다.</p><div class="trace-board"><div class="trace-steps" hidden><button type="button" aria-pressed="false"><span>01</span><code dir="ltr" translate="no"><mark>a :=</mark> [3]int{2, 4, 8}</code></button><button type="button" aria-pressed="false"><span>02</span><code dir="ltr" translate="no"><mark>b :=</mark> a</code></button><button type="button" aria-pressed="false"><span>03</span><code dir="ltr" translate="no"><mark>b[0] =</mark> 9</code></button></div><div class="trace-display"><div aria-live="polite"><div class="trace-frame"><small>단계 1 / 3</small><code class="trace-instruction" dir="ltr" translate="no"><mark>a :=</mark> [3]int{2, 4, 8}</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>a</dt><dd><span class="trace-array"><b>2</b><b>4</b><b>8</b></span></dd></div></dl></div><div class="trace-frame"><small>단계 2 / 3</small><code class="trace-instruction" dir="ltr" translate="no"><mark>b :=</mark> a</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>a</dt><dd><span class="trace-array"><b>2</b><b>4</b><b>8</b></span></dd></div><div><dt>b</dt><dd><span class="trace-array"><b>2</b><b>4</b><b>8</b></span></dd></div></dl></div><div class="trace-frame"><small>단계 3 / 3</small><code class="trace-instruction" dir="ltr" translate="no"><mark>b[0] =</mark> 9</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>a</dt><dd><span class="trace-array"><b>2</b><b>4</b><b>8</b></span></dd></div><div class="trace-change"><dt>b</dt><dd><small>[2 4 8] → </small><span class="trace-array"><b>9</b><b>4</b><b>8</b></span></dd></div></dl></div></div><div class="trace-controls" hidden><button type="button" data-back aria-label="이전 단계">‹</button><button type="button" data-forward aria-label="다음 단계">›</button></div></div></div><details class="trace-output"><summary>출력을 예상하고 확인하기</summary><pre dir="ltr" translate="no">[2 4 8] [9 4 8]</pre></details><details class="trace-source"><summary>전체 소스 코드</summary><div><a href="/w3school/assets/examples/go/sequences/array/main.go.txt" download="main.go">↓ main.go</a><pre dir="ltr" translate="no"><code>package main
+
+import (
+	&quot;fmt&quot;
+)
+
+func main() {
+	a := [3]int{2, 4, 8}
+	b := a
+	b[0] = 9
+	fmt.Println(a, b)
+}</code></pre><b>내 컴퓨터에서 실행</b><pre dir="ltr" translate="no"><code>go run main.go</code></pre></div></details></section><section class="topic-card trace-card" id="view"><h2>슬라이스가 원본 배열을 공유하는 방식</h2><p>범위는 하한을 포함하고 상한은 제외합니다. 이 슬라이스는 인덱스 1에서 시작하므로 첫 원소를 바꾸면 배열의 두 번째 칸이 바뀝니다.</p><div class="trace-board"><div class="trace-steps" hidden><button type="button" aria-pressed="false"><span>01</span><code dir="ltr" translate="no"><mark>a :=</mark> [4]int{2, 4, 6, 8}</code></button><button type="button" aria-pressed="false"><span>02</span><code dir="ltr" translate="no"><mark>middle :=</mark> a[1:3]</code></button><button type="button" aria-pressed="false"><span>03</span><code dir="ltr" translate="no"><mark>middle[0] =</mark> 9</code></button></div><div class="trace-display"><div aria-live="polite"><div class="trace-frame"><small>단계 1 / 3</small><code class="trace-instruction" dir="ltr" translate="no"><mark>a :=</mark> [4]int{2, 4, 6, 8}</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>a</dt><dd><span class="trace-array"><b>2</b><b>4</b><b>6</b><b>8</b></span></dd></div></dl></div><div class="trace-frame"><small>단계 2 / 3</small><code class="trace-instruction" dir="ltr" translate="no"><mark>middle :=</mark> a[1:3]</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>middle</dt><dd><span class="trace-array"><b>4</b><b>6</b></span></dd></div><div><dt>len(middle)</dt><dd>2</dd></div></dl></div><div class="trace-frame"><small>단계 3 / 3</small><code class="trace-instruction" dir="ltr" translate="no"><mark>middle[0] =</mark> 9</code><dl class="trace-cells" dir="ltr" translate="no"><div class="trace-change"><dt>middle</dt><dd><small>[4 6] → </small><span class="trace-array"><b>9</b><b>6</b></span></dd></div><div><dt>a</dt><dd><span class="trace-array"><b>2</b><b>9</b><b>6</b><b>8</b></span></dd></div></dl></div></div><div class="trace-controls" hidden><button type="button" data-back aria-label="이전 단계">‹</button><button type="button" data-forward aria-label="다음 단계">›</button></div></div></div><details class="trace-output"><summary>출력을 예상하고 확인하기</summary><pre dir="ltr" translate="no">[9 6] [2 9 6 8]</pre></details><details class="trace-source"><summary>전체 소스 코드</summary><div><a href="/w3school/assets/examples/go/sequences/view/main.go.txt" download="main.go">↓ main.go</a><pre dir="ltr" translate="no"><code>package main
+
+import (
+	&quot;fmt&quot;
+)
+
+func main() {
+	a := [4]int{2, 4, 6, 8}
+	middle := a[1:3]
+	middle[0] = 9
+	fmt.Println(middle, a)
+}</code></pre><b>내 컴퓨터에서 실행</b><pre dir="ltr" translate="no"><code>go run main.go</code></pre></div></details></section><section class="topic-card trace-card" id="grow"><h2>append가 새 배열을 할당하는 때</h2><p>이 슬라이스는 처음부터 용량이 꽉 차 있습니다. 한 원소를 더 붙이면 새 기반 배열이 할당되므로 결과를 바꿔도 예전 배열은 바뀌지 않습니다.</p><div class="trace-board"><div class="trace-steps" hidden><button type="button" aria-pressed="false"><span>01</span><code dir="ltr" translate="no"><mark>old :=</mark> []int{3, 5}</code></button><button type="button" aria-pressed="false"><span>02</span><code dir="ltr" translate="no"><mark>grown :=</mark> append(old, 8)</code></button><button type="button" aria-pressed="false"><span>03</span><code dir="ltr" translate="no"><mark>grown[0] =</mark> 9</code></button></div><div class="trace-display"><div aria-live="polite"><div class="trace-frame"><small>단계 1 / 3</small><code class="trace-instruction" dir="ltr" translate="no"><mark>old :=</mark> []int{3, 5}</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>len(old)</dt><dd>2</dd></div><div><dt>cap(old)</dt><dd>2</dd></div></dl></div><div class="trace-frame"><small>단계 2 / 3</small><code class="trace-instruction" dir="ltr" translate="no"><mark>grown :=</mark> append(old, 8)</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>old</dt><dd><span class="trace-array"><b>3</b><b>5</b></span></dd></div><div><dt>grown</dt><dd><span class="trace-array"><b>3</b><b>5</b><b>8</b></span></dd></div></dl></div><div class="trace-frame"><small>단계 3 / 3</small><code class="trace-instruction" dir="ltr" translate="no"><mark>grown[0] =</mark> 9</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>old</dt><dd><span class="trace-array"><b>3</b><b>5</b></span></dd></div><div class="trace-change"><dt>grown</dt><dd><small>[3 5 8] → </small><span class="trace-array"><b>9</b><b>5</b><b>8</b></span></dd></div></dl></div></div><div class="trace-controls" hidden><button type="button" data-back aria-label="이전 단계">‹</button><button type="button" data-forward aria-label="다음 단계">›</button></div></div></div><details class="trace-output"><summary>출력을 예상하고 확인하기</summary><pre dir="ltr" translate="no">[3 5] [9 5 8]</pre></details><details class="trace-source"><summary>전체 소스 코드</summary><div><a href="/w3school/assets/examples/go/sequences/grow/main.go.txt" download="main.go">↓ main.go</a><pre dir="ltr" translate="no"><code>package main
+
+import (
+	&quot;fmt&quot;
+)
+
+func main() {
+	old := []int{3, 5}
+	grown := append(old, 8)
+	grown[0] = 9
+	fmt.Println(old, grown)
+}</code></pre><b>내 컴퓨터에서 실행</b><pre dir="ltr" translate="no"><code>go run main.go</code></pre></div></details></section><nav class="paging"><a href="/w3school/ko/go/functions/"><small>이전 수업</small>함수, 반환값, 클로저</a><a href="/w3school/ko/go/records/"><small>다음 수업</small>맵, 구조체, 포인터</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

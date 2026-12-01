@@ -1,0 +1,16 @@
+#include <iostream>
+
+struct Display {
+    int digit;
+    void draw(int n) { digit = n; }
+};
+struct Timer {
+    Display screen;
+    void reset() { screen.draw(0); }
+};
+
+int main() {
+    Timer timer{{8}};
+    timer.reset();
+    std::cout << timer.screen.digit << '\n';
+}

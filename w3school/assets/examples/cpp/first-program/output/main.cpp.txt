@@ -1,0 +1,7 @@
+#include <iostream>
+
+int main() {
+    std::cout << "Atlas";
+    std::cout << ' ';
+    std::cout << 17 << '\n';
+}

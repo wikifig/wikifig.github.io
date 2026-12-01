@@ -70,3 +70,20 @@ if (document.body.dataset.entry !== undefined) {
     }
   }, language);
 }
+
+const translationPanel = document.querySelector('.course-translation');
+if (translationPanel) {
+  const external = translationPanel.querySelector('a');
+  function preserveTopic() {
+    const target = new URL(external.href);
+    const source = new URL(target.searchParams.get('u'));
+    source.hash = location.hash;
+    target.searchParams.set('u', source.href);
+    external.href = target.href;
+  }
+  preserveTopic();
+  window.addEventListener('hashchange', preserveTopic);
+  if ('Translator' in window) {
+    import('./translate-course.js').then(({offerTranslation}) => offerTranslation(translationPanel, language));
+  }
+}

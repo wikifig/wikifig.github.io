@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="nl" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>Pointers, levensduur en eigendom · C++ in beeld · WikiFig</title>
+<meta name="description" content="De adresoperator neemt het adres van een levend object. Via de gederefereerde pointer bereikt de toewijzing dat object.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/nl/cpp/ownership/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/trace.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/nl/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/nl/cpp/">C++</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/nl/cpp/ownership/">Pointers, levensduur en eigendom</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="Cursusoverzicht"><i class="sidebar-icon" aria-hidden="true"></i><span>Cursusoverzicht</span></summary><nav aria-label="Cursusoverzicht"><a class="lesson-link" href="/w3school/nl/cpp/"><span>Cursusoverzicht</span></a><section><h3>Aan de slag</h3><a class="lesson-link" href="/w3school/nl/cpp/first-program/"><span class="ordinal">01</span><span>Een programma bouwen en tekst uitwisselen</span></a><a class="lesson-link" href="/w3school/nl/cpp/types/"><span class="ordinal">02</span><span>Typen, berekeningen en referenties</span></a><a class="lesson-link" href="/w3school/nl/cpp/control-flow/"><span class="ordinal">03</span><span>Vertakkingen en lussen</span></a><a class="lesson-link" href="/w3school/nl/cpp/functions/"><span class="ordinal">04</span><span>Functies en de aanroepstapel</span></a><a class="lesson-link" href="/w3school/nl/cpp/sequences/"><span class="ordinal">05</span><span>Tekenreeksen, arrays en vectoren</span></a></section><section><h3>Taaltechnieken</h3><a class="lesson-link" href="/w3school/nl/cpp/collections/"><span class="ordinal">06</span><span>Een container kiezen</span></a><a class="lesson-link" href="/w3school/nl/cpp/classes/"><span class="ordinal">07</span><span>Objecten, constructors en operatoren</span></a><a class="lesson-link" href="/w3school/nl/cpp/polymorphism/"><span class="ordinal">08</span><span>Overerving en dynamische aanroepen</span></a><a class="lesson-link" href="/w3school/nl/cpp/ownership/" aria-current="page"><span class="ordinal">09</span><span>Pointers, levensduur en eigendom</span></a><div class="topic-links" role="group" aria-label="Onderwerpen in dit hoofdstuk"><a class="" href="#pointer">Een pointer naar een object volgen</a><a class="" href="#scope">De destructor een hulpbron laten vrijgeven</a><a class="" href="#unique">Alleenbezit overdragen</a><a class="" href="#shared">De laatste gedeelde eigenaar observeren</a></div><a class="lesson-link" href="/w3school/nl/cpp/generic/"><span class="ordinal">10</span><span>Templates, iterators en lambda’s</span></a><a class="lesson-link" href="/w3school/nl/cpp/algorithms/"><span class="ordinal">11</span><span>Sorteren, zoeken en samenvoegen</span></a></section><section><h3>Projecten en oefeningen</h3><a class="lesson-link" href="/w3school/nl/cpp/streams-errors/"><span class="ordinal">12</span><span>Bestanden, tekst ontleden en foutpaden</span></a><a class="lesson-link" href="/w3school/nl/cpp/projects/"><span class="ordinal">13</span><span>Drie kleine programma’s</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>Pointers, levensduur en eigendom</h1></header><section class="topic-card trace-card" id="pointer"><h2>Een pointer naar een object volgen</h2><p>De adresoperator neemt het adres van een levend object. Via de gederefereerde pointer bereikt de toewijzing dat object.</p><div class="trace-board"><div class="trace-steps" hidden><button type="button" aria-pressed="false"><span>01</span><code dir="ltr" translate="no">int <mark>score = 4</mark>;</code></button><button type="button" aria-pressed="false"><span>02</span><code dir="ltr" translate="no">int* <mark>cursor = &amp;score</mark>;</code></button><button type="button" aria-pressed="false"><span>03</span><code dir="ltr" translate="no"><mark>*cursor = 9</mark>;</code></button></div><div class="trace-display"><div aria-live="polite"><div class="trace-frame"><small>Stap 1 / 3</small><code class="trace-instruction" dir="ltr" translate="no">int <mark>score = 4</mark>;</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>score</dt><dd>4</dd></div></dl></div><div class="trace-frame"><small>Stap 2 / 3</small><code class="trace-instruction" dir="ltr" translate="no">int* <mark>cursor = &amp;score</mark>;</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>cursor</dt><dd><span class="trace-pointer">→ <b>score</b></span></dd></div><div><dt>*cursor</dt><dd>4</dd></div></dl></div><div class="trace-frame"><small>Stap 3 / 3</small><code class="trace-instruction" dir="ltr" translate="no"><mark>*cursor = 9</mark>;</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>score</dt><dd>9</dd></div><div class="trace-change"><dt>*cursor</dt><dd><small>4 → </small>9</dd></div></dl></div></div><div class="trace-controls" hidden><button type="button" data-back aria-label="Vorige stap">‹</button><button type="button" data-forward aria-label="Volgende stap">›</button></div></div></div><details class="trace-output"><summary>Voorspel de uitvoer en controleer deze</summary><pre dir="ltr" translate="no">9</pre></details><details class="trace-source"><summary>Volledige broncode</summary><div><a href="/w3school/assets/examples/cpp/ownership/pointer/main.cpp.txt" download="main.cpp">↓ main.cpp</a><pre dir="ltr" translate="no"><code>#include &lt;iostream&gt;
+
+int main() {
+    int score = 4;
+    int* cursor = &amp;score;
+    *cursor = 9;
+    std::cout &lt;&lt; score &lt;&lt; &#x27;\n&#x27;;
+}</code></pre><b>Uitvoeren op je computer</b><pre dir="ltr" translate="no"><code>c++ -std=c++17 main.cpp -o main &amp;&amp; ./main</code></pre></div></details></section><section class="topic-card trace-card" id="scope"><h2>De destructor een hulpbron laten vrijgeven</h2><p>Een automatisch object wordt vernietigd aan het einde van zijn bereik. Hier geeft de destructor de gereserveerde plek vrij zonder aparte vrijgaveaanroep.</p><div class="trace-board"><div class="trace-steps" hidden><button type="button" aria-pressed="false"><span>01</span><code dir="ltr" translate="no"><mark>int used = 0</mark>;</code></button><button type="button" aria-pressed="false"><span>02</span><code dir="ltr" translate="no">explicit Slot(int&amp; count) : used(count) { <mark>++used;</mark> }</code></button><button type="button" aria-pressed="false"><span>03</span><code dir="ltr" translate="no">~Slot() { <mark>--used;</mark> }</code></button></div><div class="trace-display"><div aria-live="polite"><div class="trace-frame"><small>Stap 1 / 3</small><code class="trace-instruction" dir="ltr" translate="no"><mark>int used = 0</mark>;</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>used</dt><dd>0</dd></div></dl></div><div class="trace-frame"><small>Stap 2 / 3</small><code class="trace-instruction" dir="ltr" translate="no">explicit Slot(int&amp; count) : used(count) { <mark>++used;</mark> }</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>one.used</dt><dd><span class="trace-pointer">→ <b>used</b></span></dd></div><div class="trace-change"><dt>used</dt><dd><small>0 → </small>1</dd></div></dl></div><div class="trace-frame"><small>Stap 3 / 3</small><code class="trace-instruction" dir="ltr" translate="no">~Slot() { <mark>--used;</mark> }</code><dl class="trace-cells" dir="ltr" translate="no"><div class="trace-change"><dt>used</dt><dd><small>1 → </small>0</dd></div></dl></div></div><div class="trace-controls" hidden><button type="button" data-back aria-label="Vorige stap">‹</button><button type="button" data-forward aria-label="Volgende stap">›</button></div></div></div><details class="trace-output"><summary>Voorspel de uitvoer en controleer deze</summary><pre dir="ltr" translate="no">1 0</pre></details><details class="trace-source"><summary>Volledige broncode</summary><div><a href="/w3school/assets/examples/cpp/ownership/scope/main.cpp.txt" download="main.cpp">↓ main.cpp</a><pre dir="ltr" translate="no"><code>#include &lt;iostream&gt;
+
+class Slot {
+    int&amp; used;
+public:
+    explicit Slot(int&amp; count) : used(count) { ++used; }
+    Slot(const Slot&amp;) = delete;
+    Slot&amp; operator=(const Slot&amp;) = delete;
+    ~Slot() { --used; }
+};
+
+int main() {
+    int used = 0;
+    {
+        Slot one{used};
+        std::cout &lt;&lt; used &lt;&lt; &#x27; &#x27;;
+    }
+    std::cout &lt;&lt; used &lt;&lt; &#x27;\n&#x27;;
+}</code></pre><b>Uitvoeren op je computer</b><pre dir="ltr" translate="no"><code>c++ -std=c++17 main.cpp -o main &amp;&amp; ./main</code></pre></div></details></section><section class="topic-card trace-card" id="unique"><h2>Alleenbezit overdragen</h2><p>Het verplaatsen van een unique_ptr draagt het eigendom over en laat de bron leeg. Het gehele getal blijft op hetzelfde adres.</p><div class="trace-board"><div class="trace-steps" hidden><button type="button" aria-pressed="false"><span>01</span><code dir="ltr" translate="no"><mark>auto first</mark> = std::make_unique&lt;int&gt;(8);</code></button><button type="button" aria-pressed="false"><span>02</span><code dir="ltr" translate="no"><mark>auto second</mark> = std::move(first);</code></button><button type="button" aria-pressed="false"><span>03</span><code dir="ltr" translate="no"><mark>*second += 1</mark>;</code></button></div><div class="trace-display"><div aria-live="polite"><div class="trace-frame"><small>Stap 1 / 3</small><code class="trace-instruction" dir="ltr" translate="no"><mark>auto first</mark> = std::make_unique&lt;int&gt;(8);</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>first</dt><dd><span class="trace-pointer">→ <b>8</b></span></dd></div></dl></div><div class="trace-frame"><small>Stap 2 / 3</small><code class="trace-instruction" dir="ltr" translate="no"><mark>auto second</mark> = std::move(first);</code><dl class="trace-cells" dir="ltr" translate="no"><div class="trace-change"><dt>first</dt><dd><small>→ 8 → </small>nullptr</dd></div><div><dt>second</dt><dd><span class="trace-pointer">→ <b>8</b></span></dd></div></dl></div><div class="trace-frame"><small>Stap 3 / 3</small><code class="trace-instruction" dir="ltr" translate="no"><mark>*second += 1</mark>;</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>first</dt><dd>nullptr</dd></div><div class="trace-change"><dt>second</dt><dd><small>→ 8 → </small><span class="trace-pointer">→ <b>9</b></span></dd></div></dl></div></div><div class="trace-controls" hidden><button type="button" data-back aria-label="Vorige stap">‹</button><button type="button" data-forward aria-label="Volgende stap">›</button></div></div></div><details class="trace-output"><summary>Voorspel de uitvoer en controleer deze</summary><pre dir="ltr" translate="no">true 9</pre></details><details class="trace-source"><summary>Volledige broncode</summary><div><a href="/w3school/assets/examples/cpp/ownership/unique/main.cpp.txt" download="main.cpp">↓ main.cpp</a><pre dir="ltr" translate="no"><code>#include &lt;iostream&gt;
+#include &lt;memory&gt;
+#include &lt;utility&gt;
+
+int main() {
+    auto first = std::make_unique&lt;int&gt;(8);
+    auto second = std::move(first);
+    *second += 1;
+    std::cout &lt;&lt; std::boolalpha &lt;&lt; (first == nullptr)
+              &lt;&lt; &#x27; &#x27; &lt;&lt; *second &lt;&lt; &#x27;\n&#x27;;
+}</code></pre><b>Uitvoeren op je computer</b><pre dir="ltr" translate="no"><code>c++ -std=c++17 main.cpp -o main &amp;&amp; ./main</code></pre></div></details></section><section class="topic-card trace-card" id="shared"><h2>De laatste gedeelde eigenaar observeren</h2><p>Een kopie van een shared_ptr voegt een eigenaar toe. Een weak_ptr observeert alleen en verloopt wanneer de laatste eigenaar het object vrijgeeft.</p><div class="trace-board"><div class="trace-steps" hidden><button type="button" aria-pressed="false"><span>01</span><code dir="ltr" translate="no">std::weak_ptr&lt;int&gt; <mark>watch = first</mark>;</code></button><button type="button" aria-pressed="false"><span>02</span><code dir="ltr" translate="no"><mark>auto second</mark> = first;</code></button><button type="button" aria-pressed="false"><span>03</span><code dir="ltr" translate="no"><mark>first.reset()</mark>;</code></button><button type="button" aria-pressed="false"><span>04</span><code dir="ltr" translate="no"><mark>second.reset()</mark>;</code></button></div><div class="trace-display"><div aria-live="polite"><div class="trace-frame"><small>Stap 1 / 4</small><code class="trace-instruction" dir="ltr" translate="no">std::weak_ptr&lt;int&gt; <mark>watch = first</mark>;</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>first.use_count()</dt><dd>1</dd></div><div><dt>watch.expired()</dt><dd>false</dd></div></dl></div><div class="trace-frame"><small>Stap 2 / 4</small><code class="trace-instruction" dir="ltr" translate="no"><mark>auto second</mark> = first;</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>second.use_count()</dt><dd>2</dd></div></dl></div><div class="trace-frame"><small>Stap 3 / 4</small><code class="trace-instruction" dir="ltr" translate="no"><mark>first.reset()</mark>;</code><dl class="trace-cells" dir="ltr" translate="no"><div class="trace-change"><dt>second.use_count()</dt><dd><small>2 → </small>1</dd></div></dl></div><div class="trace-frame"><small>Stap 4 / 4</small><code class="trace-instruction" dir="ltr" translate="no"><mark>second.reset()</mark>;</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>watch.expired()</dt><dd>true</dd></div></dl></div></div><div class="trace-controls" hidden><button type="button" data-back aria-label="Vorige stap">‹</button><button type="button" data-forward aria-label="Volgende stap">›</button></div></div></div><details class="trace-output"><summary>Voorspel de uitvoer en controleer deze</summary><pre dir="ltr" translate="no">true</pre></details><details class="trace-source"><summary>Volledige broncode</summary><div><a href="/w3school/assets/examples/cpp/ownership/shared/main.cpp.txt" download="main.cpp">↓ main.cpp</a><pre dir="ltr" translate="no"><code>#include &lt;iostream&gt;
+#include &lt;memory&gt;
+
+int main() {
+    auto first = std::make_shared&lt;int&gt;(6);
+    std::weak_ptr&lt;int&gt; watch = first;
+    auto second = first;
+    first.reset();
+    second.reset();
+    std::cout &lt;&lt; std::boolalpha &lt;&lt; watch.expired() &lt;&lt; &#x27;\n&#x27;;
+}</code></pre><b>Uitvoeren op je computer</b><pre dir="ltr" translate="no"><code>c++ -std=c++17 main.cpp -o main &amp;&amp; ./main</code></pre></div></details></section><nav class="paging"><a href="/w3school/nl/cpp/polymorphism/"><small>Vorige les</small>Overerving en dynamische aanroepen</a><a href="/w3school/nl/cpp/generic/"><small>Volgende les</small>Templates, iterators en lambda’s</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

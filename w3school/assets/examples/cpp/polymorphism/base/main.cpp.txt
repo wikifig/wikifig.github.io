@@ -1,0 +1,18 @@
+#include <iostream>
+
+class Part {
+    int id_;
+public:
+    explicit Part(int id) : id_(id) {}
+    int id() const { return id_; }
+};
+
+struct Panel : Part {
+    int width;
+    Panel(int id, int w) : Part(id), width(w) {}
+};
+
+int main() {
+    Panel p{7, 12};
+    std::cout << p.id() << ' ' << p.width << '\n';
+}

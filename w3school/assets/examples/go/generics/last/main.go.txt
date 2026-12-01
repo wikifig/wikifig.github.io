@@ -1,0 +1,19 @@
+package main
+
+import (
+	"fmt"
+)
+
+func last[T any](xs []T) (T, bool) {
+	if len(xs) == 0 {
+		var zero T
+		return zero, false
+	}
+	return xs[len(xs)-1], true
+}
+func main() {
+	n, _ := last([]int{2, 5})
+	word, _ := last([]string{"sun", "moon"})
+	_, ok := last([]int{})
+	fmt.Println(n, word, ok)
+}

@@ -1,0 +1,9 @@
+#include <stdio.h>
+
+int main(void) {
+    const int price = 4;
+    int coins = 15;
+    coins -= price * 2;
+    printf("%d\n", coins);
+    return 0;
+}

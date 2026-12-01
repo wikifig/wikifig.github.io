@@ -1,0 +1,13 @@
+#include <iostream>
+#include <array>
+#include <cassert>
+
+int main() {
+    std::array<int, 3> cents{120, 80, 50};
+    int subtotal = 0;
+    for (int price : cents) subtotal += price;
+    int discount = subtotal >= 200 ? 25 : 0;
+    int due = subtotal - discount;
+    assert(due == 225);
+    std::cout << subtotal << " - " << discount << " = " << due << '\n';
+}

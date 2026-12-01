@@ -1,0 +1,10 @@
+#include <stdio.h>
+#include <string.h>
+
+int main(void) {
+    char name[] = "Sky";
+    size_t before = strlen(name);
+    name[1] = '\0';
+    printf("%s %zu %zu\n", name, before, sizeof name);
+    return 0;
+}

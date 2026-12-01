@@ -1,0 +1,16 @@
+#include <iostream>
+#include <fstream>
+#include <string>
+
+int main() {
+    const char* path = "wikifig-sample.txt";
+    std::ofstream out{path};
+    if (!out) return 1;
+    out << "Blue Moon\n";
+    out.close();
+    if (!out) return 1;
+    std::ifstream in{path};
+    std::string line;
+    if (!std::getline(in, line)) return 1;
+    std::cout << line << '\n';
+}

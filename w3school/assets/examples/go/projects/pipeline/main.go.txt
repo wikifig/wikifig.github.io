@@ -1,0 +1,25 @@
+package main
+
+import (
+	"fmt"
+)
+
+func main() {
+	readings := make(chan int)
+	go func() {
+		defer close(readings)
+		for _, n := range []int{4, 7, 5} {
+			readings <- n
+		}
+	}()
+	peak, seen := 0, false
+	for n := range readings {
+		if !seen || n > peak {
+			peak = n
+		}
+		seen = true
+	}
+	if seen {
+		fmt.Println(peak)
+	}
+}

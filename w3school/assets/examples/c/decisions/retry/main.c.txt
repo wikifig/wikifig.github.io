@@ -1,0 +1,10 @@
+#include <stdio.h>
+
+int main(void) {
+    int level;
+    do {
+        if (scanf("%d", &level) != 1) return 1;
+    } while (level < 1 || level > 3);
+    printf("%d\n", level);
+    return 0;
+}

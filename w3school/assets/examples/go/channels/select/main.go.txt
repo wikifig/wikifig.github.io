@@ -1,0 +1,20 @@
+package main
+
+import (
+	"fmt"
+)
+
+func poll(ch <-chan int) int {
+	select {
+	case v := <-ch:
+		return v
+	default:
+		return -1
+	}
+}
+func main() {
+	queue := make(chan int, 1)
+	fmt.Println(poll(queue))
+	queue <- 6
+	fmt.Println(poll(queue))
+}

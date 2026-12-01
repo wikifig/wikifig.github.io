@@ -1,0 +1,13 @@
+#include <iostream>
+#include <string>
+
+template<class T>
+T larger(T a, T b) {
+    return a < b ? b : a;
+}
+
+int main() {
+    int points = larger(4, 9);
+    std::string tag = larger(std::string{"ant"}, std::string{"bee"});
+    std::cout << points << ' ' << tag << '\n';
+}

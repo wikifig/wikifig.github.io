@@ -1,0 +1,15 @@
+#include <iostream>
+
+int twice(int n) {
+    return n * 2;
+}
+
+double twice(double n) {
+    return n * 2;
+}
+
+int main() {
+    int a = twice(3);
+    double b = twice(3.5);
+    std::cout << a << ' ' << b << '\n';
+}

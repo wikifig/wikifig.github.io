@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="vi" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>Goroutine và kênh · Học Go qua sơ đồ · WikiFig</title>
+<meta name="description" content="Trên kênh không có bộ đệm, một lần gửi bắt cặp với một lần nhận. main nhận giá trị đã nhân đôi bất kể goroutine nào tới kênh trước.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/vi/go/channels/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/trace.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/vi/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/vi/go/">Go</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/vi/go/channels/">Goroutine và kênh</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="Đề cương khóa học"><i class="sidebar-icon" aria-hidden="true"></i><span>Đề cương khóa học</span></summary><nav aria-label="Đề cương khóa học"><a class="lesson-link" href="/w3school/vi/go/"><span>Tổng quan về khóa học</span></a><section><h3>Bắt đầu</h3><a class="lesson-link" href="/w3school/vi/go/first-program/"><span class="ordinal">01</span><span>Chạy một chương trình Go</span></a><a class="lesson-link" href="/w3school/vi/go/values/"><span class="ordinal">02</span><span>Biến, kiểu dữ liệu và văn bản</span></a><a class="lesson-link" href="/w3school/vi/go/decisions/"><span class="ordinal">03</span><span>Rẽ nhánh và vòng lặp</span></a><a class="lesson-link" href="/w3school/vi/go/functions/"><span class="ordinal">04</span><span>Hàm, giá trị trả về và bao đóng</span></a><a class="lesson-link" href="/w3school/vi/go/sequences/"><span class="ordinal">05</span><span>Mảng và slice</span></a></section><section><h3>Kỹ thuật lập trình</h3><a class="lesson-link" href="/w3school/vi/go/records/"><span class="ordinal">06</span><span>Map, struct và con trỏ</span></a><a class="lesson-link" href="/w3school/vi/go/interfaces/"><span class="ordinal">07</span><span>Phương thức và giao diện</span></a><a class="lesson-link" href="/w3school/vi/go/errors/"><span class="ordinal">08</span><span>Lỗi và lời gọi trì hoãn</span></a><a class="lesson-link" href="/w3school/vi/go/generics/"><span class="ordinal">09</span><span>Hàm và kiểu tổng quát</span></a><a class="lesson-link" href="/w3school/vi/go/channels/" aria-current="page"><span class="ordinal">10</span><span>Goroutine và kênh</span></a><div class="topic-links" role="group" aria-label="Các chủ đề trong chương này"><a class="" href="#handoff">Giá trị đi giữa các goroutine như thế nào?</a><a class="" href="#buffer">Đọc hết kênh đã đóng</a><a class="" href="#select">Chọn thao tác kênh đã sẵn sàng</a></div><a class="lesson-link" href="/w3school/vi/go/coordination/"><span class="ordinal">11</span><span>Chờ, khóa và hủy</span></a></section><section><h3>Dự án và bài tập</h3><a class="lesson-link" href="/w3school/vi/go/checks/"><span class="ordinal">12</span><span>Đầu vào, giải mã và kiểm thử</span></a><a class="lesson-link" href="/w3school/vi/go/projects/"><span class="ordinal">13</span><span>Xây dựng đường ống xử lý dữ liệu nhỏ</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>Goroutine và kênh</h1></header><section class="topic-card trace-card" id="handoff"><h2>Giá trị đi giữa các goroutine như thế nào?</h2><p>Trên kênh không có bộ đệm, một lần gửi bắt cặp với một lần nhận. main nhận giá trị đã nhân đôi bất kể goroutine nào tới kênh trước.</p><div class="trace-board"><div class="trace-steps" hidden><button type="button" aria-pressed="false"><span>01</span><code dir="ltr" translate="no"><mark>result :=</mark> make(chan int)</code></button><button type="button" aria-pressed="false"><span>02</span><code dir="ltr" translate="no"><mark>result &lt;- n * 2</mark></code></button><button type="button" aria-pressed="false"><span>03</span><code dir="ltr" translate="no"><mark>v := &lt;-result</mark></code></button><button type="button" aria-pressed="false"><span>04</span><code dir="ltr" translate="no"><mark>fmt.Println</mark>(v)</code></button></div><div class="trace-display"><div aria-live="polite"><div class="trace-frame"><small>Bước 1 / 4</small><code class="trace-instruction" dir="ltr" translate="no"><mark>result :=</mark> make(chan int)</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>cap(result)</dt><dd>0</dd></div></dl></div><div class="trace-frame"><small>Bước 2 / 4</small><code class="trace-instruction" dir="ltr" translate="no"><mark>result &lt;- n * 2</mark></code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>n</dt><dd>7</dd></div><div><dt>n × 2</dt><dd>14</dd></div></dl></div><div class="trace-frame"><small>Bước 3 / 4</small><code class="trace-instruction" dir="ltr" translate="no"><mark>v := &lt;-result</mark></code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>v</dt><dd>14</dd></div></dl></div><div class="trace-frame"><small>Bước 4 / 4</small><code class="trace-instruction" dir="ltr" translate="no"><mark>fmt.Println</mark>(v)</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>stdout</dt><dd>14</dd></div></dl></div></div><div class="trace-controls" hidden><button type="button" data-back aria-label="Bước trước">‹</button><button type="button" data-forward aria-label="Bước tiếp theo">›</button></div></div></div><details class="trace-output"><summary>Dự đoán kết quả rồi kiểm tra</summary><pre dir="ltr" translate="no">14</pre></details><details class="trace-source"><summary>Mã nguồn đầy đủ</summary><div><a href="/w3school/assets/examples/go/channels/handoff/main.go.txt" download="main.go">↓ main.go</a><pre dir="ltr" translate="no"><code>package main
+
+import (
+	&quot;fmt&quot;
+)
+
+func main() {
+	result := make(chan int)
+	go func(n int) {
+		result &lt;- n * 2
+	}(7)
+	v := &lt;-result
+	fmt.Println(v)
+}</code></pre><b>Chạy trên máy tính</b><pre dir="ltr" translate="no"><code>go run main.go</code></pre></div></details></section><section class="topic-card trace-card" id="buffer"><h2>Đọc hết kênh đã đóng</h2><p>Đóng kênh có bộ đệm vẫn giữ các giá trị đang chờ. Vòng range đọc theo thứ tự gửi và kết thúc khi kênh đã đóng trở nên rỗng.</p><div class="trace-board"><div class="trace-steps" hidden><button type="button" aria-pressed="false"><span>01</span><code dir="ltr" translate="no"><mark>queue &lt;- 5</mark></code></button><button type="button" aria-pressed="false"><span>02</span><code dir="ltr" translate="no"><mark>close(queue)</mark></code></button><button type="button" aria-pressed="false"><span>03</span><code dir="ltr" translate="no"><mark>sum += v</mark></code></button><button type="button" aria-pressed="false"><span>04</span><code dir="ltr" translate="no"><mark>sum += v</mark></code></button></div><div class="trace-display"><div aria-live="polite"><div class="trace-frame"><small>Bước 1 / 4</small><code class="trace-instruction" dir="ltr" translate="no"><mark>queue &lt;- 5</mark></code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>queue</dt><dd><span class="trace-array"><b>3</b><b>5</b></span></dd></div><div><dt>len(queue)</dt><dd>2</dd></div></dl></div><div class="trace-frame"><small>Bước 2 / 4</small><code class="trace-instruction" dir="ltr" translate="no"><mark>close(queue)</mark></code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>queue</dt><dd><span class="trace-array"><b>3</b><b>5</b></span></dd></div><div><dt>closed</dt><dd>true</dd></div></dl></div><div class="trace-frame"><small>Bước 3 / 4</small><code class="trace-instruction" dir="ltr" translate="no"><mark>sum += v</mark></code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>v</dt><dd>3</dd></div><div class="trace-change"><dt>queue</dt><dd><small>[3, 5] → </small><span class="trace-array"><b>5</b></span></dd></div><div><dt>sum</dt><dd>3</dd></div></dl></div><div class="trace-frame"><small>Bước 4 / 4</small><code class="trace-instruction" dir="ltr" translate="no"><mark>sum += v</mark></code><dl class="trace-cells" dir="ltr" translate="no"><div class="trace-change"><dt>v</dt><dd><small>3 → </small>5</dd></div><div class="trace-change"><dt>queue</dt><dd><small>[5] → </small>[]</dd></div><div class="trace-change"><dt>sum</dt><dd><small>3 → </small>8</dd></div></dl></div></div><div class="trace-controls" hidden><button type="button" data-back aria-label="Bước trước">‹</button><button type="button" data-forward aria-label="Bước tiếp theo">›</button></div></div></div><details class="trace-output"><summary>Dự đoán kết quả rồi kiểm tra</summary><pre dir="ltr" translate="no">8</pre></details><details class="trace-source"><summary>Mã nguồn đầy đủ</summary><div><a href="/w3school/assets/examples/go/channels/buffer/main.go.txt" download="main.go">↓ main.go</a><pre dir="ltr" translate="no"><code>package main
+
+import (
+	&quot;fmt&quot;
+)
+
+func main() {
+	queue := make(chan int, 2)
+	queue &lt;- 3
+	queue &lt;- 5
+	close(queue)
+	sum := 0
+	for v := range queue {
+		sum += v
+	}
+	fmt.Println(sum)
+}</code></pre><b>Chạy trên máy tính</b><pre dir="ltr" translate="no"><code>go run main.go</code></pre></div></details></section><section class="topic-card trace-card" id="select"><h2>Chọn thao tác kênh đã sẵn sàng</h2><p>Nhánh default chạy khi không có thao tác kênh nào sẵn sàng. Sau khi gửi một giá trị vào bộ đệm, cùng select đó sẽ chọn nhánh nhận.</p><div class="trace-board"><div class="trace-steps" hidden><button type="button" aria-pressed="false"><span>01</span><code dir="ltr" translate="no"><mark>return -1</mark></code></button><button type="button" aria-pressed="false"><span>02</span><code dir="ltr" translate="no"><mark>queue &lt;- 6</mark></code></button><button type="button" aria-pressed="false"><span>03</span><code dir="ltr" translate="no"><mark>return v</mark></code></button></div><div class="trace-display"><div aria-live="polite"><div class="trace-frame"><small>Bước 1 / 3</small><code class="trace-instruction" dir="ltr" translate="no"><mark>return -1</mark></code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>queue</dt><dd>[]</dd></div><div><dt>poll</dt><dd>-1</dd></div></dl></div><div class="trace-frame"><small>Bước 2 / 3</small><code class="trace-instruction" dir="ltr" translate="no"><mark>queue &lt;- 6</mark></code><dl class="trace-cells" dir="ltr" translate="no"><div class="trace-change"><dt>queue</dt><dd><small>[] → </small><span class="trace-array"><b>6</b></span></dd></div></dl></div><div class="trace-frame"><small>Bước 3 / 3</small><code class="trace-instruction" dir="ltr" translate="no"><mark>return v</mark></code><dl class="trace-cells" dir="ltr" translate="no"><div class="trace-change"><dt>queue</dt><dd><small>[6] → </small>[]</dd></div><div><dt>v</dt><dd>6</dd></div></dl></div></div><div class="trace-controls" hidden><button type="button" data-back aria-label="Bước trước">‹</button><button type="button" data-forward aria-label="Bước tiếp theo">›</button></div></div></div><details class="trace-output"><summary>Dự đoán kết quả rồi kiểm tra</summary><pre dir="ltr" translate="no">-1
+6</pre></details><details class="trace-source"><summary>Mã nguồn đầy đủ</summary><div><a href="/w3school/assets/examples/go/channels/select/main.go.txt" download="main.go">↓ main.go</a><pre dir="ltr" translate="no"><code>package main
+
+import (
+	&quot;fmt&quot;
+)
+
+func poll(ch &lt;-chan int) int {
+	select {
+	case v := &lt;-ch:
+		return v
+	default:
+		return -1
+	}
+}
+func main() {
+	queue := make(chan int, 1)
+	fmt.Println(poll(queue))
+	queue &lt;- 6
+	fmt.Println(poll(queue))
+}</code></pre><b>Chạy trên máy tính</b><pre dir="ltr" translate="no"><code>go run main.go</code></pre></div></details></section><nav class="paging"><a href="/w3school/vi/go/generics/"><small>Bài học trước</small>Hàm và kiểu tổng quát</a><a href="/w3school/vi/go/coordination/"><small>Bài học tiếp theo</small>Chờ, khóa và hủy</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

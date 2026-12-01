@@ -1,0 +1,23 @@
+#include <stdio.h>
+#include <errno.h>
+
+int main(void) {
+    FILE *stream = tmpfile();
+    if (stream == NULL) return 1;
+    if (fputs("Io\nLuna\n", stream) == EOF) {
+        fclose(stream);
+        return 1;
+    }
+    errno = 0;
+    rewind(stream);
+    if (errno != 0) {
+        fclose(stream);
+        return 1;
+    }
+    char line[16];
+    while (fgets(line, sizeof line, stream)) {
+        fputs(line, stdout);
+    }
+    int failed = ferror(stream);
+    return fclose(stream) == EOF || failed;
+}

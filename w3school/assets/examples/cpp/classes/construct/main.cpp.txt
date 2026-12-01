@@ -1,0 +1,15 @@
+#include <iostream>
+
+class Counter {
+    int n;
+public:
+    explicit Counter(int start) : n(start) {}
+    void tick() { ++n; }
+    int value() const { return n; }
+};
+
+int main() {
+    Counter left{3}, right{8};
+    left.tick();
+    std::cout << left.value() << ' ' << right.value() << '\n';
+}

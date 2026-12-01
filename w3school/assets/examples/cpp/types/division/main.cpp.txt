@@ -1,0 +1,8 @@
+#include <iostream>
+
+int main() {
+    const int units = 7, people = 2;
+    int whole = units / people;
+    double exact = static_cast<double>(units) / people;
+    std::cout << whole << ' ' << exact << '\n';
+}

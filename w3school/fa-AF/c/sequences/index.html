@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="fa-AF" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>آرایه، شبکه و رشته · آموزش تصویری C · WikiFig</title>
+<meta name="description" content="اندیس صفر خانهٔ اول را انتخاب می‌کند. bins در اینجا آرایه است؛ با تقسیم اندازهٔ کل آن بر اندازهٔ یک عضو تعداد خانه‌ها به دست می‌آید.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/fa-AF/c/sequences/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/trace.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/fa-AF/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/fa-AF/c/">C</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/fa-AF/c/sequences/">آرایه، شبکه و رشته</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="طرح کورس"><i class="sidebar-icon" aria-hidden="true"></i><span>طرح کورس</span></summary><nav aria-label="طرح کورس"><a class="lesson-link" href="/w3school/fa-AF/c/"><span>مرور کورس</span></a><section><h3>گام‌های نخست</h3><a class="lesson-link" href="/w3school/fa-AF/c/first-program/"><span class="ordinal">01</span><span>از فایل منبع تا صفحهٔ نمایش</span></a><a class="lesson-link" href="/w3school/fa-AF/c/values/"><span class="ordinal">02</span><span>عددها، نوع‌ها و عملگرها</span></a><a class="lesson-link" href="/w3school/fa-AF/c/decisions/"><span class="ordinal">03</span><span>انشعاب و حلقه</span></a><a class="lesson-link" href="/w3school/fa-AF/c/sequences/" aria-current="page"><span class="ordinal">04</span><span>آرایه، شبکه و رشته</span></a><div class="topic-links" role="group" aria-label="موضوعات در این فصل"><a class="" href="#array">دسترسی به خانه با اندیس</a><a class="" href="#grid">خواندن خانه با سطر و ستون</a><a class="" href="#strings">رشته کجا به پایان می‌رسد؟</a></div><a class="lesson-link" href="/w3school/fa-AF/c/functions/"><span class="ordinal">05</span><span>توابع و طول عمر متغیرها</span></a></section><section><h3>کاربرد زبان</h3><a class="lesson-link" href="/w3school/fa-AF/c/pointers/"><span class="ordinal">06</span><span>نشانی‌ها و اشاره‌گرها</span></a><a class="lesson-link" href="/w3school/fa-AF/c/storage/"><span class="ordinal">07</span><span>گرفتن، بزرگ کردن و آزاد کردن حافظه</span></a><a class="lesson-link" href="/w3school/fa-AF/c/records/"><span class="ordinal">08</span><span>ساختار، شمارش و اجتماع</span></a><a class="lesson-link" href="/w3school/fa-AF/c/files/"><span class="ordinal">09</span><span>جریان داده، فایل و تجزیهٔ متن</span></a><a class="lesson-link" href="/w3school/fa-AF/c/building-blocks/"><span class="ordinal">10</span><span>سرآیندها، ماکروها و توابع بازفراخوان</span></a></section><section><h3>پروژه‌ها و تمرین‌ها</h3><a class="lesson-link" href="/w3school/fa-AF/c/data-structures/"><span class="ordinal">11</span><span>سه ساختمان دادهٔ کوچک بسازید</span></a><a class="lesson-link" href="/w3school/fa-AF/c/field-project/"><span class="ordinal">12</span><span>تمرین عملی: تحلیل درجهٔ حرارت</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>آرایه، شبکه و رشته</h1></header><section class="topic-card trace-card" id="array"><h2>دسترسی به خانه با اندیس</h2><p>اندیس صفر خانهٔ اول را انتخاب می‌کند. bins در اینجا آرایه است؛ با تقسیم اندازهٔ کل آن بر اندازهٔ یک عضو تعداد خانه‌ها به دست می‌آید.</p><div class="trace-board"><div class="trace-steps" hidden><button type="button" aria-pressed="false"><span>01</span><code dir="ltr" translate="no">int <mark>bins[]</mark> = {4, 7, 9};</code></button><button type="button" aria-pressed="false"><span>02</span><code dir="ltr" translate="no"><mark>size_t count</mark> = sizeof bins / sizeof bins[0];</code></button><button type="button" aria-pressed="false"><span>03</span><code dir="ltr" translate="no"><mark>bins[1] +=</mark> 2;</code></button></div><div class="trace-display"><div aria-live="polite"><div class="trace-frame"><small>مرحله 1 / 3</small><code class="trace-instruction" dir="ltr" translate="no">int <mark>bins[]</mark> = {4, 7, 9};</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>bins</dt><dd><span class="trace-array"><b>4</b><b>7</b><b>9</b></span></dd></div></dl></div><div class="trace-frame"><small>مرحله 2 / 3</small><code class="trace-instruction" dir="ltr" translate="no"><mark>size_t count</mark> = sizeof bins / sizeof bins[0];</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>count</dt><dd>3</dd></div><div><dt>bins[1]</dt><dd>7</dd></div></dl></div><div class="trace-frame"><small>مرحله 3 / 3</small><code class="trace-instruction" dir="ltr" translate="no"><mark>bins[1] +=</mark> 2;</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>bins</dt><dd><span class="trace-array"><b>4</b><b>9</b><b>9</b></span></dd></div></dl></div></div><div class="trace-controls" hidden><button type="button" data-back aria-label="گام پیشین">‹</button><button type="button" data-forward aria-label="گام بعدی">›</button></div></div></div><details class="trace-output"><summary>خروجی را پیش‌بینی و بررسی کنید</summary><pre dir="ltr" translate="no">3 9</pre></details><details class="trace-source"><summary>کد منبع کامل</summary><div><a href="/w3school/assets/examples/c/sequences/array/main.c.txt" download="main.c">↓ main.c</a><pre dir="ltr" translate="no"><code>#include &lt;stdio.h&gt;
+
+int main(void) {
+    int bins[] = {4, 7, 9};
+    size_t count = sizeof bins / sizeof bins[0];
+    bins[1] += 2;
+    printf(&quot;%zu %d\n&quot;, count, bins[1]);
+    return 0;
+}</code></pre><b>اجرا روی رایانه</b><pre dir="ltr" translate="no"><code>cc -std=c17 main.c -o main &amp;&amp; ./main</code></pre></div></details></section><section class="topic-card trace-card" id="grid"><h2>خواندن خانه با سطر و ستون</h2><p>اندیس اول سطر را تعیین می‌کند و دومی خانهٔ همان سطر را. با تغییر یک خانه، سطر دیگر دست‌نخورده می‌ماند.</p><div class="trace-board"><div class="trace-steps" hidden><button type="button" aria-pressed="false"><span>01</span><code dir="ltr" translate="no">int <mark>grid[2][3]</mark> = {{1, 2, 3}, {4, 5, 6}};</code></button><button type="button" aria-pressed="false"><span>02</span><code dir="ltr" translate="no">int <mark>old =</mark> grid[1][0];</code></button><button type="button" aria-pressed="false"><span>03</span><code dir="ltr" translate="no"><mark>grid[1][0] = 8</mark>;</code></button></div><div class="trace-display"><div aria-live="polite"><div class="trace-frame"><small>مرحله 1 / 3</small><code class="trace-instruction" dir="ltr" translate="no">int <mark>grid[2][3]</mark> = {{1, 2, 3}, {4, 5, 6}};</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>grid[0]</dt><dd><span class="trace-array"><b>1</b><b>2</b><b>3</b></span></dd></div><div><dt>grid[1]</dt><dd><span class="trace-array"><b>4</b><b>5</b><b>6</b></span></dd></div></dl></div><div class="trace-frame"><small>مرحله 2 / 3</small><code class="trace-instruction" dir="ltr" translate="no">int <mark>old =</mark> grid[1][0];</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>old</dt><dd>4</dd></div></dl></div><div class="trace-frame"><small>مرحله 3 / 3</small><code class="trace-instruction" dir="ltr" translate="no"><mark>grid[1][0] = 8</mark>;</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>grid[0]</dt><dd><span class="trace-array"><b>1</b><b>2</b><b>3</b></span></dd></div><div><dt>grid[1]</dt><dd><span class="trace-array"><b>8</b><b>5</b><b>6</b></span></dd></div></dl></div></div><div class="trace-controls" hidden><button type="button" data-back aria-label="گام پیشین">‹</button><button type="button" data-forward aria-label="گام بعدی">›</button></div></div></div><details class="trace-output"><summary>خروجی را پیش‌بینی و بررسی کنید</summary><pre dir="ltr" translate="no">4 8</pre></details><details class="trace-source"><summary>کد منبع کامل</summary><div><a href="/w3school/assets/examples/c/sequences/grid/main.c.txt" download="main.c">↓ main.c</a><pre dir="ltr" translate="no"><code>#include &lt;stdio.h&gt;
+
+int main(void) {
+    int grid[2][3] = {{1, 2, 3}, {4, 5, 6}};
+    int old = grid[1][0];
+    grid[1][0] = 8;
+    printf(&quot;%d %d\n&quot;, old, grid[1][0]);
+    return 0;
+}</code></pre><b>اجرا روی رایانه</b><pre dir="ltr" translate="no"><code>cc -std=c17 main.c -o main &amp;&amp; ./main</code></pre></div></details></section><section class="topic-card trace-card" id="strings"><h2>رشته کجا به پایان می‌رسد؟</h2><p>آرایه سه حرف و یک بایت صفر پایانی دارد. جایگزینی حرف میانی با صفر، متن قابل مشاهده را کوتاه می‌کند ولی هر چهار خانه در آرایه باقی می‌ماند.</p><div class="trace-board"><div class="trace-steps" hidden><button type="button" aria-pressed="false"><span>01</span><code dir="ltr" translate="no">char <mark>name[]</mark> = &quot;Sky&quot;;</code></button><button type="button" aria-pressed="false"><span>02</span><code dir="ltr" translate="no">size_t <mark>before =</mark> strlen(name);</code></button><button type="button" aria-pressed="false"><span>03</span><code dir="ltr" translate="no"><mark>name[1] =</mark> &#x27;\0&#x27;;</code></button></div><div class="trace-display"><div aria-live="polite"><div class="trace-frame"><small>مرحله 1 / 3</small><code class="trace-instruction" dir="ltr" translate="no">char <mark>name[]</mark> = &quot;Sky&quot;;</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>name</dt><dd><span class="trace-array"><b>&#x27;S&#x27;</b><b>&#x27;k&#x27;</b><b>&#x27;y&#x27;</b><b>0</b></span></dd></div></dl></div><div class="trace-frame"><small>مرحله 2 / 3</small><code class="trace-instruction" dir="ltr" translate="no">size_t <mark>before =</mark> strlen(name);</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>strlen(name)</dt><dd>3</dd></div><div><dt>sizeof name</dt><dd>4</dd></div></dl></div><div class="trace-frame"><small>مرحله 3 / 3</small><code class="trace-instruction" dir="ltr" translate="no"><mark>name[1] =</mark> &#x27;\0&#x27;;</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>name</dt><dd><span class="trace-array"><b>&#x27;S&#x27;</b><b>0</b><b>&#x27;y&#x27;</b><b>0</b></span></dd></div><div><dt>%s</dt><dd>S</dd></div></dl></div></div><div class="trace-controls" hidden><button type="button" data-back aria-label="گام پیشین">‹</button><button type="button" data-forward aria-label="گام بعدی">›</button></div></div></div><details class="trace-output"><summary>خروجی را پیش‌بینی و بررسی کنید</summary><pre dir="ltr" translate="no">S 3 4</pre></details><details class="trace-source"><summary>کد منبع کامل</summary><div><a href="/w3school/assets/examples/c/sequences/strings/main.c.txt" download="main.c">↓ main.c</a><pre dir="ltr" translate="no"><code>#include &lt;stdio.h&gt;
+#include &lt;string.h&gt;
+
+int main(void) {
+    char name[] = &quot;Sky&quot;;
+    size_t before = strlen(name);
+    name[1] = &#x27;\0&#x27;;
+    printf(&quot;%s %zu %zu\n&quot;, name, before, sizeof name);
+    return 0;
+}</code></pre><b>اجرا روی رایانه</b><pre dir="ltr" translate="no"><code>cc -std=c17 main.c -o main &amp;&amp; ./main</code></pre></div></details></section><nav class="paging"><a href="/w3school/fa-AF/c/decisions/"><small>درس قبلی</small>انشعاب و حلقه</a><a href="/w3school/fa-AF/c/functions/"><small>درس بعدی</small>توابع و طول عمر متغیرها</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

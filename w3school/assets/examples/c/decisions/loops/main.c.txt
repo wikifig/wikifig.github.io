@@ -1,0 +1,13 @@
+#include <stdio.h>
+
+int main(void) {
+    int sky[] = {2, -1, 5, 0, 9};
+    int total = 0;
+    for (size_t i = 0; i < 5; ++i) {
+        if (sky[i] == 0) break;
+        if (sky[i] < 0) continue;
+        total += sky[i];
+    }
+    printf("%d\n", total);
+    return 0;
+}

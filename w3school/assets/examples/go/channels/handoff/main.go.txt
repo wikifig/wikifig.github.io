@@ -1,0 +1,14 @@
+package main
+
+import (
+	"fmt"
+)
+
+func main() {
+	result := make(chan int)
+	go func(n int) {
+		result <- n * 2
+	}(7)
+	v := <-result
+	fmt.Println(v)
+}

@@ -1,0 +1,14 @@
+#include <stdio.h>
+
+void swap(int *a, int *b) {
+    int saved = *a;
+    *a = *b;
+    *b = saved;
+}
+
+int main(void) {
+    int east = 2, west = 5;
+    swap(&east, &west);
+    printf("%d %d\n", east, west);
+    return 0;
+}

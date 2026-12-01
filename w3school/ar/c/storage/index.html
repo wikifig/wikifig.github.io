@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>حجز الذاكرة وتوسيعها وتحريرها · لغة C بالرسوم · WikiFig</title>
+<meta name="description" content="مرّر إلى calloc عدد العناصر وحجم العنصر. افحص المؤشر المُعاد ثم خزّن قراءة وحرّر الذاكرة عند الانتهاء.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/ar/c/storage/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/trace.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/ar/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/ar/c/">C</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/ar/c/storage/">حجز الذاكرة وتوسيعها وتحريرها</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="الخطوط العريضة للدورة"><i class="sidebar-icon" aria-hidden="true"></i><span>الخطوط العريضة للدورة</span></summary><nav aria-label="الخطوط العريضة للدورة"><a class="lesson-link" href="/w3school/ar/c/"><span>نظرة عامة على الدورة</span></a><section><h3>الخطوات الأولى</h3><a class="lesson-link" href="/w3school/ar/c/first-program/"><span class="ordinal">01</span><span>من الملف المصدري إلى الشاشة</span></a><a class="lesson-link" href="/w3school/ar/c/values/"><span class="ordinal">02</span><span>الأعداد والأنواع والعوامل</span></a><a class="lesson-link" href="/w3school/ar/c/decisions/"><span class="ordinal">03</span><span>التفرعات والحلقات</span></a><a class="lesson-link" href="/w3school/ar/c/sequences/"><span class="ordinal">04</span><span>المصفوفات والشبكات والسلاسل</span></a><a class="lesson-link" href="/w3school/ar/c/functions/"><span class="ordinal">05</span><span>الدوال وأعمار المتغيرات</span></a></section><section><h3>تقنيات اللغة</h3><a class="lesson-link" href="/w3school/ar/c/pointers/"><span class="ordinal">06</span><span>العناوين والمؤشرات</span></a><a class="lesson-link" href="/w3school/ar/c/storage/" aria-current="page"><span class="ordinal">07</span><span>حجز الذاكرة وتوسيعها وتحريرها</span></a><div class="topic-links" role="group" aria-label="المواضيع في هذا الفصل"><a class="" href="#allocate">حجز مكان لثلاثة أعداد صحيحة</a><a class="" href="#resize">توسيع مخزن مع حفظ قيمه</a><a class="" href="#buffer">وضع النص في مخزن محدود</a></div><a class="lesson-link" href="/w3school/ar/c/records/"><span class="ordinal">08</span><span>البنى والتعدادات والاتحادات</span></a><a class="lesson-link" href="/w3school/ar/c/files/"><span class="ordinal">09</span><span>التدفقات والملفات وتحليل النص</span></a><a class="lesson-link" href="/w3school/ar/c/building-blocks/"><span class="ordinal">10</span><span>الترويسات والماكرو ودوال الاستدعاء اللاحق</span></a></section><section><h3>مشاريع وتمارين</h3><a class="lesson-link" href="/w3school/ar/c/data-structures/"><span class="ordinal">11</span><span>بناء ثلاث بنى بيانات صغيرة</span></a><a class="lesson-link" href="/w3school/ar/c/field-project/"><span class="ordinal">12</span><span>مشروع تحليل درجات الحرارة</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>حجز الذاكرة وتوسيعها وتحريرها</h1></header><section class="topic-card trace-card" id="allocate"><h2>حجز مكان لثلاثة أعداد صحيحة</h2><p>مرّر إلى calloc عدد العناصر وحجم العنصر. افحص المؤشر المُعاد ثم خزّن قراءة وحرّر الذاكرة عند الانتهاء.</p><div class="trace-board"><div class="trace-steps" hidden><button type="button" aria-pressed="false"><span>01</span><code dir="ltr" translate="no"><mark>if (data == NULL)</mark> return 1;</code></button><button type="button" aria-pressed="false"><span>02</span><code dir="ltr" translate="no"><mark>data[1] = 7</mark>;</code></button><button type="button" aria-pressed="false"><span>03</span><code dir="ltr" translate="no"><mark>data = NULL</mark>;</code></button></div><div class="trace-display"><div aria-live="polite"><div class="trace-frame"><small>خطوة 1 / 3</small><code class="trace-instruction" dir="ltr" translate="no"><mark>if (data == NULL)</mark> return 1;</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>data</dt><dd><span class="trace-pointer">→ <b>[0, 0, 0]</b></span></dd></div></dl></div><div class="trace-frame"><small>خطوة 2 / 3</small><code class="trace-instruction" dir="ltr" translate="no"><mark>data[1] = 7</mark>;</code><dl class="trace-cells" dir="ltr" translate="no"><div class="trace-change"><dt>data</dt><dd><small>→ [0, 0, 0] → </small><span class="trace-pointer">→ <b>[0, 7, 0]</b></span></dd></div></dl></div><div class="trace-frame"><small>خطوة 3 / 3</small><code class="trace-instruction" dir="ltr" translate="no"><mark>data = NULL</mark>;</code><dl class="trace-cells" dir="ltr" translate="no"><div class="trace-change"><dt>data</dt><dd><small>→ [0, 7, 0] → </small>NULL</dd></div></dl></div></div><div class="trace-controls" hidden><button type="button" data-back aria-label="الخطوة السابقة">‹</button><button type="button" data-forward aria-label="الخطوة التالية">›</button></div></div></div><details class="trace-output"><summary>توقّع المخرجات ثم تحقّق</summary><pre dir="ltr" translate="no">0 7 0</pre></details><details class="trace-source"><summary>الشيفرة المصدرية الكاملة</summary><div><a href="/w3school/assets/examples/c/storage/allocate/main.c.txt" download="main.c">↓ main.c</a><pre dir="ltr" translate="no"><code>#include &lt;stdio.h&gt;
+#include &lt;stdlib.h&gt;
+
+int main(void) {
+    int *data = calloc(3, sizeof *data);
+    if (data == NULL) return 1;
+    data[1] = 7;
+    printf(&quot;%d %d %d\n&quot;, data[0], data[1], data[2]);
+    free(data);
+    data = NULL;
+    return 0;
+}</code></pre><b>التشغيل على جهازك</b><pre dir="ltr" translate="no"><code>cc -std=c17 main.c -o main &amp;&amp; ./main</code></pre></div></details></section><section class="topic-card trace-card" id="resize"><h2>توسيع مخزن مع حفظ قيمه</h2><p>احتفظ بالمؤشر القديم حتى تنجح realloc. تبقى العناصر السابقة محفوظة، ويجب تهيئة العنصر الجديد قبل قراءته.</p><div class="trace-board"><div class="trace-steps" hidden><button type="button" aria-pressed="false"><span>01</span><code dir="ltr" translate="no"><mark>data[0] = 4</mark>;</code></button><button type="button" aria-pressed="false"><span>02</span><code dir="ltr" translate="no"><mark>data = next</mark>;</code></button><button type="button" aria-pressed="false"><span>03</span><code dir="ltr" translate="no"><mark>data[1] = 8</mark>;</code></button></div><div class="trace-display"><div aria-live="polite"><div class="trace-frame"><small>خطوة 1 / 3</small><code class="trace-instruction" dir="ltr" translate="no"><mark>data[0] = 4</mark>;</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>data</dt><dd><span class="trace-pointer">→ <b>[4]</b></span></dd></div></dl></div><div class="trace-frame"><small>خطوة 2 / 3</small><code class="trace-instruction" dir="ltr" translate="no"><mark>data = next</mark>;</code><dl class="trace-cells" dir="ltr" translate="no"><div class="trace-change"><dt>data</dt><dd><small>→ [4] → </small><span class="trace-pointer">→ <b>[4, ?]</b></span></dd></div></dl></div><div class="trace-frame"><small>خطوة 3 / 3</small><code class="trace-instruction" dir="ltr" translate="no"><mark>data[1] = 8</mark>;</code><dl class="trace-cells" dir="ltr" translate="no"><div class="trace-change"><dt>data</dt><dd><small>→ [4, ?] → </small><span class="trace-pointer">→ <b>[4, 8]</b></span></dd></div></dl></div></div><div class="trace-controls" hidden><button type="button" data-back aria-label="الخطوة السابقة">‹</button><button type="button" data-forward aria-label="الخطوة التالية">›</button></div></div></div><details class="trace-output"><summary>توقّع المخرجات ثم تحقّق</summary><pre dir="ltr" translate="no">4 8</pre></details><details class="trace-source"><summary>الشيفرة المصدرية الكاملة</summary><div><a href="/w3school/assets/examples/c/storage/resize/main.c.txt" download="main.c">↓ main.c</a><pre dir="ltr" translate="no"><code>#include &lt;stdio.h&gt;
+#include &lt;stdlib.h&gt;
+
+int main(void) {
+    int *data = malloc(sizeof *data);
+    if (data == NULL) return 1;
+    data[0] = 4;
+    int *next = realloc(data, 2 * sizeof *data);
+    if (next == NULL) {
+        free(data);
+        return 1;
+    }
+    data = next;
+    data[1] = 8;
+    printf(&quot;%d %d\n&quot;, data[0], data[1]);
+    free(data);
+    return 0;
+}</code></pre><b>التشغيل على جهازك</b><pre dir="ltr" translate="no"><code>cc -std=c17 main.c -o main &amp;&amp; ./main</code></pre></div></details></section><section class="topic-card trace-card" id="buffer"><h2>وضع النص في مخزن محدود</h2><p>عندما تكون السعة موجبة، تترك snprintf مكانًا للصفر الختامي. تخبرك قيمتها المعادة بطول النص الكامل من دون ذلك الصفر.</p><div class="trace-board"><div class="trace-steps" hidden><button type="button" aria-pressed="false"><span>01</span><code dir="ltr" translate="no">char <mark>tag[4]</mark> = {0};</code></button><button type="button" aria-pressed="false"><span>02</span><code dir="ltr" translate="no">const char *<mark>word =</mark> argc &gt; 1 ? argv[1] : &quot;North&quot;;</code></button><button type="button" aria-pressed="false"><span>03</span><code dir="ltr" translate="no">int needed = <mark>snprintf</mark>(tag, sizeof tag, &quot;%s&quot;, word);</code></button></div><div class="trace-display"><div aria-live="polite"><div class="trace-frame"><small>خطوة 1 / 3</small><code class="trace-instruction" dir="ltr" translate="no">char <mark>tag[4]</mark> = {0};</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>tag</dt><dd><span class="trace-array"><b>0</b><b>0</b><b>0</b><b>0</b></span></dd></div></dl></div><div class="trace-frame"><small>خطوة 2 / 3</small><code class="trace-instruction" dir="ltr" translate="no">const char *<mark>word =</mark> argc &gt; 1 ? argv[1] : &quot;North&quot;;</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>word</dt><dd>North</dd></div><div><dt>sizeof tag</dt><dd>4</dd></div></dl></div><div class="trace-frame"><small>خطوة 3 / 3</small><code class="trace-instruction" dir="ltr" translate="no">int needed = <mark>snprintf</mark>(tag, sizeof tag, &quot;%s&quot;, word);</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>needed</dt><dd>5</dd></div><div><dt>tag</dt><dd><span class="trace-array"><b>&#x27;N&#x27;</b><b>&#x27;o&#x27;</b><b>&#x27;r&#x27;</b><b>0</b></span></dd></div></dl></div></div><div class="trace-controls" hidden><button type="button" data-back aria-label="الخطوة السابقة">‹</button><button type="button" data-forward aria-label="الخطوة التالية">›</button></div></div></div><details class="trace-output"><summary>توقّع المخرجات ثم تحقّق</summary><pre dir="ltr" translate="no">Nor 5</pre></details><details class="trace-source"><summary>الشيفرة المصدرية الكاملة</summary><div><a href="/w3school/assets/examples/c/storage/buffer/main.c.txt" download="main.c">↓ main.c</a><pre dir="ltr" translate="no"><code>#include &lt;stdio.h&gt;
+
+int main(int argc, char **argv) {
+    char tag[4] = {0};
+    const char *word = argc &gt; 1 ? argv[1] : &quot;North&quot;;
+    int needed = snprintf(tag, sizeof tag, &quot;%s&quot;, word);
+    if (needed &lt; 0) return 1;
+    printf(&quot;%s %d\n&quot;, tag, needed);
+    return 0;
+}</code></pre><b>التشغيل على جهازك</b><pre dir="ltr" translate="no"><code>cc -std=c17 main.c -o main &amp;&amp; ./main</code></pre></div></details></section><nav class="paging"><a href="/w3school/ar/c/pointers/"><small>الدرس السابق</small>العناوين والمؤشرات</a><a href="/w3school/ar/c/records/"><small>الدرس القادم</small>البنى والتعدادات والاتحادات</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

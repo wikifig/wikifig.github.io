@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="zh-Hans" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>数据流、文件与解析 · C 图解教程 · WikiFig</title>
+<meta name="description" content="文件流有当前位置。写完两行后，用 rewind 回到开头，再一次读一行。最后用 fclose 关闭临时文件。">
+<link rel="canonical" href="https://wikifig.github.io/w3school/zh-Hans/c/files/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/trace.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/zh-Hans/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/zh-Hans/c/">C</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/zh-Hans/c/files/">数据流、文件与解析</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="课程目录"><i class="sidebar-icon" aria-hidden="true"></i><span>课程目录</span></summary><nav aria-label="课程目录"><a class="lesson-link" href="/w3school/zh-Hans/c/"><span>课程概览</span></a><section><h3>基础入门</h3><a class="lesson-link" href="/w3school/zh-Hans/c/first-program/"><span class="ordinal">01</span><span>从源文件到屏幕</span></a><a class="lesson-link" href="/w3school/zh-Hans/c/values/"><span class="ordinal">02</span><span>数值、类型与运算符</span></a><a class="lesson-link" href="/w3school/zh-Hans/c/decisions/"><span class="ordinal">03</span><span>分支与循环</span></a><a class="lesson-link" href="/w3school/zh-Hans/c/sequences/"><span class="ordinal">04</span><span>数组、网格与字符串</span></a><a class="lesson-link" href="/w3school/zh-Hans/c/functions/"><span class="ordinal">05</span><span>函数调用与变量寿命</span></a></section><section><h3>进阶用法</h3><a class="lesson-link" href="/w3school/zh-Hans/c/pointers/"><span class="ordinal">06</span><span>地址与指针</span></a><a class="lesson-link" href="/w3school/zh-Hans/c/storage/"><span class="ordinal">07</span><span>申请、扩容与释放内存</span></a><a class="lesson-link" href="/w3school/zh-Hans/c/records/"><span class="ordinal">08</span><span>结构体、枚举与联合体</span></a><a class="lesson-link" href="/w3school/zh-Hans/c/files/" aria-current="page"><span class="ordinal">09</span><span>数据流、文件与解析</span></a><div class="topic-links" role="group" aria-label="本章知识点"><a class="" href="#file">把记录写入文件，再读回来</a><a class="" href="#lines">用缓冲区接收一行短文本</a><a class="" href="#parse">分开数字和单位</a><a class="" href="#open-path">按文件名写入和读取</a></div><a class="lesson-link" href="/w3school/zh-Hans/c/building-blocks/"><span class="ordinal">10</span><span>头文件、宏与回调</span></a></section><section><h3>项目与练习</h3><a class="lesson-link" href="/w3school/zh-Hans/c/data-structures/"><span class="ordinal">11</span><span>动手做三种数据结构</span></a><a class="lesson-link" href="/w3school/zh-Hans/c/field-project/"><span class="ordinal">12</span><span>实作：温度统计器</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>数据流、文件与解析</h1></header><section class="topic-card trace-card" id="file"><h2>把记录写入文件，再读回来</h2><p>文件流有当前位置。写完两行后，用 rewind 回到开头，再一次读一行。最后用 fclose 关闭临时文件。</p><div class="trace-board"><div class="trace-steps" hidden><button type="button" aria-pressed="false"><span>01</span><code dir="ltr" translate="no">if (<mark>fputs(&quot;Io</mark>\nLuna\n&quot;, stream) == EOF) {</code></button><button type="button" aria-pressed="false"><span>02</span><code dir="ltr" translate="no"><mark>rewind</mark>(stream);</code></button><button type="button" aria-pressed="false"><span>03</span><code dir="ltr" translate="no"><mark>fputs(line, stdout)</mark>;</code></button><button type="button" aria-pressed="false"><span>04</span><code dir="ltr" translate="no"><mark>fputs(line, stdout)</mark>;</code></button></div><div class="trace-display"><div aria-live="polite"><div class="trace-frame"><small>步骤 1 / 4</small><code class="trace-instruction" dir="ltr" translate="no">if (<mark>fputs(&quot;Io</mark>\nLuna\n&quot;, stream) == EOF) {</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>stream</dt><dd>Io ↵ Luna ↵</dd></div><div><dt>position</dt><dd><span class="trace-pointer">→ <b>EOF</b></span></dd></div></dl></div><div class="trace-frame"><small>步骤 2 / 4</small><code class="trace-instruction" dir="ltr" translate="no"><mark>rewind</mark>(stream);</code><dl class="trace-cells" dir="ltr" translate="no"><div class="trace-change"><dt>position</dt><dd><small>→ EOF → </small><span class="trace-pointer">→ <b>I</b></span></dd></div></dl></div><div class="trace-frame"><small>步骤 3 / 4</small><code class="trace-instruction" dir="ltr" translate="no"><mark>fputs(line, stdout)</mark>;</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>line</dt><dd>Io ↵</dd></div><div class="trace-change"><dt>position</dt><dd><small>→ I → </small><span class="trace-pointer">→ <b>L</b></span></dd></div></dl></div><div class="trace-frame"><small>步骤 4 / 4</small><code class="trace-instruction" dir="ltr" translate="no"><mark>fputs(line, stdout)</mark>;</code><dl class="trace-cells" dir="ltr" translate="no"><div class="trace-change"><dt>line</dt><dd><small>Io ↵ → </small>Luna ↵</dd></div><div class="trace-change"><dt>position</dt><dd><small>→ L → </small><span class="trace-pointer">→ <b>EOF</b></span></dd></div></dl></div></div><div class="trace-controls" hidden><button type="button" data-back aria-label="上一步">‹</button><button type="button" data-forward aria-label="下一步">›</button></div></div></div><details class="trace-output"><summary>预测输出，再查看结果</summary><pre dir="ltr" translate="no">Io
+Luna</pre></details><details class="trace-source"><summary>完整源码</summary><div><a href="/w3school/assets/examples/c/files/file/main.c.txt" download="main.c">↓ main.c</a><pre dir="ltr" translate="no"><code>#include &lt;stdio.h&gt;
+#include &lt;errno.h&gt;
+
+int main(void) {
+    FILE *stream = tmpfile();
+    if (stream == NULL) return 1;
+    if (fputs(&quot;Io\nLuna\n&quot;, stream) == EOF) {
+        fclose(stream);
+        return 1;
+    }
+    errno = 0;
+    rewind(stream);
+    if (errno != 0) {
+        fclose(stream);
+        return 1;
+    }
+    char line[16];
+    while (fgets(line, sizeof line, stream)) {
+        fputs(line, stdout);
+    }
+    int failed = ferror(stream);
+    return fclose(stream) == EOF || failed;
+}</code></pre><b>在本机运行</b><pre dir="ltr" translate="no"><code>cc -std=c17 main.c -o main &amp;&amp; ./main</code></pre></div></details></section><section class="topic-card trace-card" id="lines"><h2>用缓冲区接收一行短文本</h2><p>fgets 最多读入容量减一的字节，放得下时会保留换行符。找到换行符的位置后就能把它截掉。</p><div class="trace-input"><b>stdin</b><pre dir="ltr" translate="no">red sky</pre></div><div class="trace-board"><div class="trace-steps" hidden><button type="button" aria-pressed="false"><span>01</span><code dir="ltr" translate="no">if (<mark>fgets</mark>(line, sizeof line, stdin) == NULL) return 1;</code></button><button type="button" aria-pressed="false"><span>02</span><code dir="ltr" translate="no">size_t <mark>end = strcspn</mark>(line, &quot;\n&quot;);</code></button><button type="button" aria-pressed="false"><span>03</span><code dir="ltr" translate="no"><mark>line[end] =</mark> &#x27;\0&#x27;;</code></button></div><div class="trace-display"><div aria-live="polite"><div class="trace-frame"><small>步骤 1 / 3</small><code class="trace-instruction" dir="ltr" translate="no">if (<mark>fgets</mark>(line, sizeof line, stdin) == NULL) return 1;</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>line</dt><dd>red sky ↵</dd></div></dl></div><div class="trace-frame"><small>步骤 2 / 3</small><code class="trace-instruction" dir="ltr" translate="no">size_t <mark>end = strcspn</mark>(line, &quot;\n&quot;);</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>end</dt><dd>7</dd></div><div><dt>line[7]</dt><dd>↵</dd></div></dl></div><div class="trace-frame"><small>步骤 3 / 3</small><code class="trace-instruction" dir="ltr" translate="no"><mark>line[end] =</mark> &#x27;\0&#x27;;</code><dl class="trace-cells" dir="ltr" translate="no"><div class="trace-change"><dt>line[7]</dt><dd><small>↵ → </small>0</dd></div><div><dt>%s</dt><dd>red sky</dd></div></dl></div></div><div class="trace-controls" hidden><button type="button" data-back aria-label="上一步">‹</button><button type="button" data-forward aria-label="下一步">›</button></div></div></div><details class="trace-output"><summary>预测输出，再查看结果</summary><pre dir="ltr" translate="no">[red sky] 7</pre></details><details class="trace-source"><summary>完整源码</summary><div><a href="/w3school/assets/examples/c/files/lines/main.c.txt" download="main.c">↓ main.c</a><pre dir="ltr" translate="no"><code>#include &lt;stdio.h&gt;
+#include &lt;string.h&gt;
+
+int main(void) {
+    char line[16];
+    if (fgets(line, sizeof line, stdin) == NULL) return 1;
+    size_t end = strcspn(line, &quot;\n&quot;);
+    line[end] = &#x27;\0&#x27;;
+    printf(&quot;[%s] %zu\n&quot;, line, end);
+    return 0;
+}</code></pre><b>在本机运行</b><pre dir="ltr" translate="no"><code>cc -std=c17 main.c -o main &amp;&amp; ./main</code></pre></div></details></section><section class="topic-card trace-card" id="parse"><h2>分开数字和单位</h2><p>strtol 给出数字部分结束的位置。结束指针若等于起点，说明没有读到数字；数值超出范围时可检查 errno。</p><div class="trace-board"><div class="trace-steps" hidden><button type="button" aria-pressed="false"><span>01</span><code dir="ltr" translate="no">const char *<mark>text =</mark> &quot;120m&quot;;</code></button><button type="button" aria-pressed="false"><span>02</span><code dir="ltr" translate="no">long height = <mark>strtol</mark>(text, &amp;end, 10);</code></button><button type="button" aria-pressed="false"><span>03</span><code dir="ltr" translate="no"><mark>printf</mark>(&quot;%ld %s\n&quot;, height, end);</code></button></div><div class="trace-display"><div aria-live="polite"><div class="trace-frame"><small>步骤 1 / 3</small><code class="trace-instruction" dir="ltr" translate="no">const char *<mark>text =</mark> &quot;120m&quot;;</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>text</dt><dd>120m</dd></div></dl></div><div class="trace-frame"><small>步骤 2 / 3</small><code class="trace-instruction" dir="ltr" translate="no">long height = <mark>strtol</mark>(text, &amp;end, 10);</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>height</dt><dd>120</dd></div><div><dt>end</dt><dd><span class="trace-pointer">→ <b>m</b></span></dd></div></dl></div><div class="trace-frame"><small>步骤 3 / 3</small><code class="trace-instruction" dir="ltr" translate="no"><mark>printf</mark>(&quot;%ld %s\n&quot;, height, end);</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>errno</dt><dd>0</dd></div><div><dt>stdout</dt><dd>120 m</dd></div></dl></div></div><div class="trace-controls" hidden><button type="button" data-back aria-label="上一步">‹</button><button type="button" data-forward aria-label="下一步">›</button></div></div></div><details class="trace-output"><summary>预测输出，再查看结果</summary><pre dir="ltr" translate="no">120 m</pre></details><details class="trace-source"><summary>完整源码</summary><div><a href="/w3school/assets/examples/c/files/parse/main.c.txt" download="main.c">↓ main.c</a><pre dir="ltr" translate="no"><code>#include &lt;stdio.h&gt;
+#include &lt;stdlib.h&gt;
+#include &lt;errno.h&gt;
+
+int main(void) {
+    const char *text = &quot;120m&quot;;
+    char *end;
+    errno = 0;
+    long height = strtol(text, &amp;end, 10);
+    if (end == text || errno == ERANGE) return 1;
+    printf(&quot;%ld %s\n&quot;, height, end);
+    return 0;
+}</code></pre><b>在本机运行</b><pre dir="ltr" translate="no"><code>cc -std=c17 main.c -o main &amp;&amp; ./main</code></pre></div></details></section><section class="topic-card trace-card" id="open-path"><h2>按文件名写入和读取</h2><p>用独占创建模式新建文件，已有同名文件时会打开失败。写完关闭，再按读取模式打开，最后删除示例文件。</p><div class="trace-board"><div class="trace-steps" hidden><button type="button" aria-pressed="false"><span>01</span><code dir="ltr" translate="no">FILE *out = <mark>fopen(path, &quot;wx&quot;)</mark>;</code></button><button type="button" aria-pressed="false"><span>02</span><code dir="ltr" translate="no">int failed = <mark>fputs(&quot;Io</mark>\n&quot;, out) == EOF;</code></button><button type="button" aria-pressed="false"><span>03</span><code dir="ltr" translate="no">FILE *in = <mark>fopen(path, &quot;r&quot;)</mark>;</code></button><button type="button" aria-pressed="false"><span>04</span><code dir="ltr" translate="no">if (fgets(word, sizeof word, in)) <mark>fputs(word, stdout)</mark>;</code></button></div><div class="trace-display"><div aria-live="polite"><div class="trace-frame"><small>步骤 1 / 4</small><code class="trace-instruction" dir="ltr" translate="no">FILE *out = <mark>fopen(path, &quot;wx&quot;)</mark>;</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>sky-demo.txt</dt><dd>∅</dd></div><div><dt>out</dt><dd><span class="trace-pointer">→ <b>sky-demo.txt</b></span></dd></div></dl></div><div class="trace-frame"><small>步骤 2 / 4</small><code class="trace-instruction" dir="ltr" translate="no">int failed = <mark>fputs(&quot;Io</mark>\n&quot;, out) == EOF;</code><dl class="trace-cells" dir="ltr" translate="no"><div class="trace-change"><dt>out</dt><dd><small>→ sky-demo.txt → </small>Io ↵</dd></div></dl></div><div class="trace-frame"><small>步骤 3 / 4</small><code class="trace-instruction" dir="ltr" translate="no">FILE *in = <mark>fopen(path, &quot;r&quot;)</mark>;</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>in</dt><dd><span class="trace-pointer">→ <b>I</b></span></dd></div></dl></div><div class="trace-frame"><small>步骤 4 / 4</small><code class="trace-instruction" dir="ltr" translate="no">if (fgets(word, sizeof word, in)) <mark>fputs(word, stdout)</mark>;</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>word</dt><dd>Io ↵</dd></div><div><dt>stdout</dt><dd>Io ↵</dd></div></dl></div></div><div class="trace-controls" hidden><button type="button" data-back aria-label="上一步">‹</button><button type="button" data-forward aria-label="下一步">›</button></div></div></div><details class="trace-output"><summary>预测输出，再查看结果</summary><pre dir="ltr" translate="no">Io</pre></details><details class="trace-source"><summary>完整源码</summary><div><a href="/w3school/assets/examples/c/files/open-path/main.c.txt" download="main.c">↓ main.c</a><pre dir="ltr" translate="no"><code>#include &lt;stdio.h&gt;
+
+int main(void) {
+    const char *path = &quot;sky-demo.txt&quot;;
+    FILE *out = fopen(path, &quot;wx&quot;);
+    if (!out) return 1;
+    int failed = fputs(&quot;Io\n&quot;, out) == EOF;
+    if (fclose(out) == EOF || failed) return 1;
+
+    FILE *in = fopen(path, &quot;r&quot;);
+    if (!in) return 1;
+    char word[8];
+    if (fgets(word, sizeof word, in)) fputs(word, stdout);
+    failed = ferror(in);
+    if (fclose(in) == EOF || failed) return 1;
+    if (remove(path) != 0) return 1;
+    return 0;
+}</code></pre><b>在本机运行</b><pre dir="ltr" translate="no"><code>cc -std=c17 main.c -o main &amp;&amp; ./main</code></pre></div></details></section><nav class="paging"><a href="/w3school/zh-Hans/c/records/"><small>上一课</small>结构体、枚举与联合体</a><a href="/w3school/zh-Hans/c/building-blocks/"><small>下一课</small>头文件、宏与回调</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

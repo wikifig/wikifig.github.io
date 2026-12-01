@@ -1,0 +1,16 @@
+package main
+
+import (
+	"fmt"
+)
+
+type Meter struct{ value int }
+
+func (m Meter) read() int      { return m.value }
+func (m *Meter) add(delta int) { m.value += delta }
+func main() {
+	m := Meter{value: 4}
+	before := m.read()
+	m.add(3)
+	fmt.Println(before, m.read())
+}

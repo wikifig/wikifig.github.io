@@ -1,0 +1,15 @@
+#include <stdio.h>
+
+int main(void) {
+    int degrees = 20;
+    const char *band;
+    if (degrees < 10) {
+        band = "cold";
+    } else if (degrees < 25) {
+        band = "mild";
+    } else {
+        band = "hot";
+    }
+    puts(band);
+    return 0;
+}

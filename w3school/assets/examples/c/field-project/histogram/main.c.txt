@@ -1,0 +1,16 @@
+#include <stdio.h>
+
+int main(void) {
+    int readings[] = {3, 12, 18, 22};
+    int bins[3] = {0};
+    for (size_t i = 0; i < 4; ++i) {
+        int bucket = readings[i] / 10;
+        ++bins[bucket];
+    }
+    for (int b = 0; b < 3; ++b) {
+        printf("%02d ", 10 * b);
+        for (int j = 0; j < bins[b]; ++j) putchar('*');
+        putchar('\n');
+    }
+    return 0;
+}

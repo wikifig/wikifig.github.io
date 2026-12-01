@@ -1,0 +1,14 @@
+#include <stdio.h>
+
+typedef struct {
+    const char *name;
+    int count;
+} Star;
+
+int main(void) {
+    Star star = {.name = "Io", .count = 2};
+    Star *p = &star;
+    p->count += 3;
+    printf("%s %d\n", star.name, star.count);
+    return 0;
+}

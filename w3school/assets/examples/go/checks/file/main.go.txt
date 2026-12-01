@@ -1,0 +1,33 @@
+package main
+
+import (
+	"fmt"
+	"io"
+	"os"
+)
+
+func main() {
+	file, err := os.CreateTemp("", "sky-*.txt")
+	if err != nil {
+		fmt.Println(err)
+		return
+	}
+	defer os.Remove(file.Name())
+	defer file.Close()
+	n, err := file.WriteString("moon")
+	if err != nil {
+		fmt.Println(err)
+		return
+	}
+	_, err = file.Seek(0, io.SeekStart)
+	if err != nil {
+		fmt.Println(err)
+		return
+	}
+	data, err := io.ReadAll(file)
+	if err != nil {
+		fmt.Println(err)
+		return
+	}
+	fmt.Println(n, string(data))
+}

@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="zu" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="robots" content="noindex,follow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>Build a small data pipeline · Go in pictures · WikiFig</title>
+<meta name="description" content="Split each record, parse the reading and add it to its station total. Sorting station keys gives the report a repeatable order.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/en/go/projects/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/trace.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/zu/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/zu/go/">Go</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/zu/go/projects/">Build a small data pipeline</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="Uhlaka lwesifundo"><i class="sidebar-icon" aria-hidden="true"></i><span>Uhlaka lwesifundo</span></summary><nav aria-label="Uhlaka lwesifundo"><a class="lesson-link" href="/w3school/zu/go/"><span>Uhlolojikelele lwesifundo</span></a><section><h3>Izifundo I</h3><a class="lesson-link" href="/w3school/zu/go/first-program/"><span class="ordinal">01</span><span lang="en" dir="auto">Run a Go program</span></a><a class="lesson-link" href="/w3school/zu/go/values/"><span class="ordinal">02</span><span lang="en" dir="auto">Variables, types and text</span></a><a class="lesson-link" href="/w3school/zu/go/decisions/"><span class="ordinal">03</span><span lang="en" dir="auto">Decisions and loops</span></a><a class="lesson-link" href="/w3school/zu/go/functions/"><span class="ordinal">04</span><span lang="en" dir="auto">Functions, results and closures</span></a><a class="lesson-link" href="/w3school/zu/go/sequences/"><span class="ordinal">05</span><span lang="en" dir="auto">Arrays and slices</span></a></section><section><h3>Izifundo II</h3><a class="lesson-link" href="/w3school/zu/go/records/"><span class="ordinal">06</span><span lang="en" dir="auto">Maps, structs and pointers</span></a><a class="lesson-link" href="/w3school/zu/go/interfaces/"><span class="ordinal">07</span><span lang="en" dir="auto">Methods and interfaces</span></a><a class="lesson-link" href="/w3school/zu/go/errors/"><span class="ordinal">08</span><span lang="en" dir="auto">Errors and deferred work</span></a><a class="lesson-link" href="/w3school/zu/go/generics/"><span class="ordinal">09</span><span lang="en" dir="auto">Generic functions and types</span></a><a class="lesson-link" href="/w3school/zu/go/channels/"><span class="ordinal">10</span><span lang="en" dir="auto">Goroutines and channels</span></a><a class="lesson-link" href="/w3school/zu/go/coordination/"><span class="ordinal">11</span><span lang="en" dir="auto">Waiting, locking and cancellation</span></a></section><section><h3>Izifundo III</h3><a class="lesson-link" href="/w3school/zu/go/checks/"><span class="ordinal">12</span><span lang="en" dir="auto">Input, decoding and tests</span></a><a class="lesson-link" href="/w3school/zu/go/projects/" aria-current="page"><span class="ordinal">13</span><span lang="en" dir="auto">Build a small data pipeline</span></a><div class="topic-links" role="group" aria-label="Izihloko kulesi sahluko" lang="en" dir="auto"><a class="" href="#report">Build a station report</a><a class="" href="#pipeline">Signal that a stream has ended</a><a class="" href="#search">Find the first reading above a limit</a></div></section></nav></details><main class="course-content"><div class="course-translation"><span lang="en">English</span> → <button type="button" hidden>isiZulu</button> <a class="" href="https://translate.google.com/translate?sl=en&amp;tl=zu&amp;u=https%3A%2F%2Fwikifig.github.io%2Fw3school%2Fen%2Fgo%2Fprojects%2F">isiZulu · Google Translate</a></div><header class="lesson-head"><h1 lang="en" dir="auto">Build a small data pipeline</h1></header><section class="topic-card trace-card" id="report"><h2 lang="en" dir="auto">Build a station report</h2><p lang="en" dir="auto">Split each record, parse the reading and add it to its station total. Sorting station keys gives the report a repeatable order.</p><div class="trace-board"><div class="trace-steps" hidden><button type="button" aria-pressed="false"><span>01</span><code dir="ltr" translate="no"><mark>totals[site] +=</mark> value</code></button><button type="button" aria-pressed="false"><span>02</span><code dir="ltr" translate="no"><mark>totals[site] +=</mark> value</code></button><button type="button" aria-pressed="false"><span>03</span><code dir="ltr" translate="no"><mark>totals[site] +=</mark> value</code></button><button type="button" aria-pressed="false"><span>04</span><code dir="ltr" translate="no"><mark>sort.Strings</mark>(keys)</code></button></div><div class="trace-display"><div aria-live="polite"><div class="trace-frame"><small>Isinyathelo 1 / 4</small><code class="trace-instruction" dir="ltr" translate="no"><mark>totals[site] +=</mark> value</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>site</dt><dd>B</dd></div><div><dt>totals[B]</dt><dd>3</dd></div></dl></div><div class="trace-frame"><small>Isinyathelo 2 / 4</small><code class="trace-instruction" dir="ltr" translate="no"><mark>totals[site] +=</mark> value</code><dl class="trace-cells" dir="ltr" translate="no"><div class="trace-change"><dt>site</dt><dd><small>B → </small>A</dd></div><div><dt>totals[A]</dt><dd>5</dd></div></dl></div><div class="trace-frame"><small>Isinyathelo 3 / 4</small><code class="trace-instruction" dir="ltr" translate="no"><mark>totals[site] +=</mark> value</code><dl class="trace-cells" dir="ltr" translate="no"><div class="trace-change"><dt>site</dt><dd><small>A → </small>B</dd></div><div><dt>totals[B]</dt><dd>7</dd></div></dl></div><div class="trace-frame"><small>Isinyathelo 4 / 4</small><code class="trace-instruction" dir="ltr" translate="no"><mark>sort.Strings</mark>(keys)</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>keys</dt><dd><span class="trace-array"><b>A</b><b>B</b></span></dd></div></dl></div></div><div class="trace-controls" hidden><button type="button" data-back aria-label="Isinyathelo −1">‹</button><button type="button" data-forward aria-label="Isinyathelo +1">›</button></div></div></div><details class="trace-output"><summary>Bonisa umphumela</summary><pre dir="ltr" translate="no">A 5
+B 7</pre></details><details class="trace-source"><summary>Umthombo we-Go</summary><div><a href="/w3school/assets/examples/go/projects/report/main.go.txt" download="main.go">↓ main.go</a><pre dir="ltr" translate="no"><code>package main
+
+import (
+	&quot;fmt&quot;
+	&quot;sort&quot;
+	&quot;strconv&quot;
+	&quot;strings&quot;
+)
+
+func main() {
+	rows := []string{&quot;B,3&quot;, &quot;A,5&quot;, &quot;B,4&quot;}
+	totals := make(map[string]int)
+	for _, row := range rows {
+		site, text, ok := strings.Cut(row, &quot;,&quot;)
+		value, err := strconv.Atoi(text)
+		if !ok || err != nil {
+			continue
+		}
+		totals[site] += value
+	}
+	keys := make([]string, 0, len(totals))
+	for site := range totals {
+		keys = append(keys, site)
+	}
+	sort.Strings(keys)
+	for _, site := range keys {
+		fmt.Println(site, totals[site])
+	}
+}</code></pre><b>Bonisa umphumela</b><pre dir="ltr" translate="no"><code>go run main.go</code></pre></div></details></section><section class="topic-card trace-card" id="pipeline"><h2 lang="en" dir="auto">Signal that a stream has ended</h2><p lang="en" dir="auto">The sending goroutine closes the channel after its last value. The receiving loop keeps the maximum and exits when all readings have been consumed.</p><div class="trace-board"><div class="trace-steps" hidden><button type="button" aria-pressed="false"><span>01</span><code dir="ltr" translate="no"><mark>seen = true</mark></code></button><button type="button" aria-pressed="false"><span>02</span><code dir="ltr" translate="no"><mark>seen = true</mark></code></button><button type="button" aria-pressed="false"><span>03</span><code dir="ltr" translate="no"><mark>seen = true</mark></code></button><button type="button" aria-pressed="false"><span>04</span><code dir="ltr" translate="no"><mark>fmt.Println(peak)</mark></code></button></div><div class="trace-display"><div aria-live="polite"><div class="trace-frame"><small>Isinyathelo 1 / 4</small><code class="trace-instruction" dir="ltr" translate="no"><mark>seen = true</mark></code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>n</dt><dd>4</dd></div><div><dt>peak</dt><dd>4</dd></div><div><dt>seen</dt><dd>true</dd></div></dl></div><div class="trace-frame"><small>Isinyathelo 2 / 4</small><code class="trace-instruction" dir="ltr" translate="no"><mark>seen = true</mark></code><dl class="trace-cells" dir="ltr" translate="no"><div class="trace-change"><dt>n</dt><dd><small>4 → </small>7</dd></div><div class="trace-change"><dt>peak</dt><dd><small>4 → </small>7</dd></div><div><dt>seen</dt><dd>true</dd></div></dl></div><div class="trace-frame"><small>Isinyathelo 3 / 4</small><code class="trace-instruction" dir="ltr" translate="no"><mark>seen = true</mark></code><dl class="trace-cells" dir="ltr" translate="no"><div class="trace-change"><dt>n</dt><dd><small>7 → </small>5</dd></div><div><dt>peak</dt><dd>7</dd></div><div><dt>seen</dt><dd>true</dd></div></dl></div><div class="trace-frame"><small>Isinyathelo 4 / 4</small><code class="trace-instruction" dir="ltr" translate="no"><mark>fmt.Println(peak)</mark></code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>stdout</dt><dd>7</dd></div></dl></div></div><div class="trace-controls" hidden><button type="button" data-back aria-label="Isinyathelo −1">‹</button><button type="button" data-forward aria-label="Isinyathelo +1">›</button></div></div></div><details class="trace-output"><summary>Bonisa umphumela</summary><pre dir="ltr" translate="no">7</pre></details><details class="trace-source"><summary>Umthombo we-Go</summary><div><a href="/w3school/assets/examples/go/projects/pipeline/main.go.txt" download="main.go">↓ main.go</a><pre dir="ltr" translate="no"><code>package main
+
+import (
+	&quot;fmt&quot;
+)
+
+func main() {
+	readings := make(chan int)
+	go func() {
+		defer close(readings)
+		for _, n := range []int{4, 7, 5} {
+			readings &lt;- n
+		}
+	}()
+	peak, seen := 0, false
+	for n := range readings {
+		if !seen || n &gt; peak {
+			peak = n
+		}
+		seen = true
+	}
+	if seen {
+		fmt.Println(peak)
+	}
+}</code></pre><b>Bonisa umphumela</b><pre dir="ltr" translate="no"><code>go run main.go</code></pre></div></details></section><section class="topic-card trace-card" id="search"><h2 lang="en" dir="auto">Find the first reading above a limit</h2><p lang="en" dir="auto">Keep a half-open search interval in sorted readings. Comparing the middle reading with the limit discards half the interval until the two bounds meet.</p><div class="trace-board"><div class="trace-steps" hidden><button type="button" aria-pressed="false"><span>01</span><code dir="ltr" translate="no"><mark>lo, hi :=</mark> 0, len(readings)</code></button><button type="button" aria-pressed="false"><span>02</span><code dir="ltr" translate="no"><mark>hi = mid</mark></code></button><button type="button" aria-pressed="false"><span>03</span><code dir="ltr" translate="no"><mark>lo = mid + 1</mark></code></button><button type="button" aria-pressed="false"><span>04</span><code dir="ltr" translate="no"><mark>fmt.Println(lo)</mark></code></button></div><div class="trace-display"><div aria-live="polite"><div class="trace-frame"><small>Isinyathelo 1 / 4</small><code class="trace-instruction" dir="ltr" translate="no"><mark>lo, hi :=</mark> 0, len(readings)</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>lo</dt><dd>0</dd></div><div><dt>hi</dt><dd>5</dd></div></dl></div><div class="trace-frame"><small>Isinyathelo 2 / 4</small><code class="trace-instruction" dir="ltr" translate="no"><mark>hi = mid</mark></code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>mid</dt><dd>2</dd></div><div><dt>readings[mid]</dt><dd>7</dd></div><div class="trace-change"><dt>hi</dt><dd><small>5 → </small>2</dd></div></dl></div><div class="trace-frame"><small>Isinyathelo 3 / 4</small><code class="trace-instruction" dir="ltr" translate="no"><mark>lo = mid + 1</mark></code><dl class="trace-cells" dir="ltr" translate="no"><div class="trace-change"><dt>mid</dt><dd><small>2 → </small>1</dd></div><div class="trace-change"><dt>readings[mid]</dt><dd><small>7 → </small>4</dd></div><div><dt>lo</dt><dd>2</dd></div></dl></div><div class="trace-frame"><small>Isinyathelo 4 / 4</small><code class="trace-instruction" dir="ltr" translate="no"><mark>fmt.Println(lo)</mark></code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>lo</dt><dd>2</dd></div><div><dt>hi</dt><dd>2</dd></div><div><dt>readings[lo]</dt><dd>7</dd></div></dl></div></div><div class="trace-controls" hidden><button type="button" data-back aria-label="Isinyathelo −1">‹</button><button type="button" data-forward aria-label="Isinyathelo +1">›</button></div></div></div><details class="trace-output"><summary>Bonisa umphumela</summary><pre dir="ltr" translate="no">2</pre></details><details class="trace-source"><summary>Umthombo we-Go</summary><div><a href="/w3school/assets/examples/go/projects/search/main.go.txt" download="main.go">↓ main.go</a><pre dir="ltr" translate="no"><code>package main
+
+import (
+	&quot;fmt&quot;
+)
+
+func main() {
+	readings := []int{2, 4, 7, 7, 9}
+	limit := 7
+	lo, hi := 0, len(readings)
+	for lo &lt; hi {
+		mid := lo + (hi-lo)/2
+		if readings[mid] &lt; limit {
+			lo = mid + 1
+		} else {
+			hi = mid
+		}
+	}
+	fmt.Println(lo)
+}</code></pre><b>Bonisa umphumela</b><pre dir="ltr" translate="no"><code>go run main.go</code></pre></div></details></section><nav class="paging"><a href="/w3school/zu/go/checks/"><small>Isifundo esedlule</small><span lang="en" dir="auto">Input, decoding and tests</span></a><a class="" href="/w3school/zu/go/">Uhlolojikelele lwesifundo</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

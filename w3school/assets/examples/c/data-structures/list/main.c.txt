@@ -1,0 +1,19 @@
+#include <stdio.h>
+
+struct Node {
+    int value;
+    struct Node *next;
+};
+
+int main(void) {
+    struct Node tail = {5, NULL};
+    struct Node head = {2, &tail};
+    int sum = 0;
+    const struct Node *p = &head;
+    while (p != NULL) {
+        sum += p->value;
+        p = p->next;
+    }
+    printf("%d\n", sum);
+    return 0;
+}

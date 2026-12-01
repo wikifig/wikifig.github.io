@@ -1,0 +1,14 @@
+#include <iostream>
+#include <vector>
+#include <stdexcept>
+
+int main() {
+    std::vector<int> nums{4, 9};
+    int last = nums.at(0);
+    try {
+        last = nums.at(3);
+    } catch (const std::out_of_range&) {
+        std::cout << "range ";
+    }
+    std::cout << last << '\n';
+}

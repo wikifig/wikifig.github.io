@@ -1,0 +1,19 @@
+#include <stdio.h>
+
+enum Kind { COUNT, LEVEL };
+struct Reading {
+    enum Kind kind;
+    union {
+        int count;
+        double level;
+    } data;
+};
+
+int main(void) {
+    struct Reading r = {.kind = COUNT, .data.count = 3};
+    printf("%d ", r.data.count);
+    r.data.level = 2.5;
+    r.kind = LEVEL;
+    if (r.kind == LEVEL) printf("%.1f\n", r.data.level);
+    return 0;
+}

@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="ko" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>작은 데이터 파이프라인 만들기 · 그림으로 배우는 Go · WikiFig</title>
+<meta name="description" content="각 레코드를 분리하고 측정값을 숫자로 바꿔 관측소별로 더합니다. 관측소 키를 정렬하면 보고서의 출력 순서가 일정합니다.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/ko/go/projects/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/trace.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/ko/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/ko/go/">Go</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/ko/go/projects/">작은 데이터 파이프라인 만들기</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="코스개요"><i class="sidebar-icon" aria-hidden="true"></i><span>코스개요</span></summary><nav aria-label="코스개요"><a class="lesson-link" href="/w3school/ko/go/"><span>코스 개요</span></a><section><h3>시작하기</h3><a class="lesson-link" href="/w3school/ko/go/first-program/"><span class="ordinal">01</span><span>Go 프로그램 실행하기</span></a><a class="lesson-link" href="/w3school/ko/go/values/"><span class="ordinal">02</span><span>변수, 자료형, 텍스트</span></a><a class="lesson-link" href="/w3school/ko/go/decisions/"><span class="ordinal">03</span><span>조건 분기와 반복문</span></a><a class="lesson-link" href="/w3school/ko/go/functions/"><span class="ordinal">04</span><span>함수, 반환값, 클로저</span></a><a class="lesson-link" href="/w3school/ko/go/sequences/"><span class="ordinal">05</span><span>배열과 슬라이스</span></a></section><section><h3>언어 활용</h3><a class="lesson-link" href="/w3school/ko/go/records/"><span class="ordinal">06</span><span>맵, 구조체, 포인터</span></a><a class="lesson-link" href="/w3school/ko/go/interfaces/"><span class="ordinal">07</span><span>메서드와 인터페이스</span></a><a class="lesson-link" href="/w3school/ko/go/errors/"><span class="ordinal">08</span><span>오류와 지연 실행</span></a><a class="lesson-link" href="/w3school/ko/go/generics/"><span class="ordinal">09</span><span>제네릭 함수와 타입</span></a><a class="lesson-link" href="/w3school/ko/go/channels/"><span class="ordinal">10</span><span>고루틴과 채널</span></a><a class="lesson-link" href="/w3school/ko/go/coordination/"><span class="ordinal">11</span><span>완료 대기, 잠금, 취소</span></a></section><section><h3>프로젝트와 연습</h3><a class="lesson-link" href="/w3school/ko/go/checks/"><span class="ordinal">12</span><span>입력, 디코딩, 테스트</span></a><a class="lesson-link" href="/w3school/ko/go/projects/" aria-current="page"><span class="ordinal">13</span><span>작은 데이터 파이프라인 만들기</span></a><div class="topic-links" role="group" aria-label="이 장의 주제"><a class="" href="#report">관측소별 보고서 만들기</a><a class="" href="#pipeline">스트림 종료 알리기</a><a class="" href="#search">기준을 처음 넘는 측정값 찾기</a></div></section></nav></details><main class="course-content"><header class="lesson-head"><h1>작은 데이터 파이프라인 만들기</h1></header><section class="topic-card trace-card" id="report"><h2>관측소별 보고서 만들기</h2><p>각 레코드를 분리하고 측정값을 숫자로 바꿔 관측소별로 더합니다. 관측소 키를 정렬하면 보고서의 출력 순서가 일정합니다.</p><div class="trace-board"><div class="trace-steps" hidden><button type="button" aria-pressed="false"><span>01</span><code dir="ltr" translate="no"><mark>totals[site] +=</mark> value</code></button><button type="button" aria-pressed="false"><span>02</span><code dir="ltr" translate="no"><mark>totals[site] +=</mark> value</code></button><button type="button" aria-pressed="false"><span>03</span><code dir="ltr" translate="no"><mark>totals[site] +=</mark> value</code></button><button type="button" aria-pressed="false"><span>04</span><code dir="ltr" translate="no"><mark>sort.Strings</mark>(keys)</code></button></div><div class="trace-display"><div aria-live="polite"><div class="trace-frame"><small>단계 1 / 4</small><code class="trace-instruction" dir="ltr" translate="no"><mark>totals[site] +=</mark> value</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>site</dt><dd>B</dd></div><div><dt>totals[B]</dt><dd>3</dd></div></dl></div><div class="trace-frame"><small>단계 2 / 4</small><code class="trace-instruction" dir="ltr" translate="no"><mark>totals[site] +=</mark> value</code><dl class="trace-cells" dir="ltr" translate="no"><div class="trace-change"><dt>site</dt><dd><small>B → </small>A</dd></div><div><dt>totals[A]</dt><dd>5</dd></div></dl></div><div class="trace-frame"><small>단계 3 / 4</small><code class="trace-instruction" dir="ltr" translate="no"><mark>totals[site] +=</mark> value</code><dl class="trace-cells" dir="ltr" translate="no"><div class="trace-change"><dt>site</dt><dd><small>A → </small>B</dd></div><div><dt>totals[B]</dt><dd>7</dd></div></dl></div><div class="trace-frame"><small>단계 4 / 4</small><code class="trace-instruction" dir="ltr" translate="no"><mark>sort.Strings</mark>(keys)</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>keys</dt><dd><span class="trace-array"><b>A</b><b>B</b></span></dd></div></dl></div></div><div class="trace-controls" hidden><button type="button" data-back aria-label="이전 단계">‹</button><button type="button" data-forward aria-label="다음 단계">›</button></div></div></div><details class="trace-output"><summary>출력을 예상하고 확인하기</summary><pre dir="ltr" translate="no">A 5
+B 7</pre></details><details class="trace-source"><summary>전체 소스 코드</summary><div><a href="/w3school/assets/examples/go/projects/report/main.go.txt" download="main.go">↓ main.go</a><pre dir="ltr" translate="no"><code>package main
+
+import (
+	&quot;fmt&quot;
+	&quot;sort&quot;
+	&quot;strconv&quot;
+	&quot;strings&quot;
+)
+
+func main() {
+	rows := []string{&quot;B,3&quot;, &quot;A,5&quot;, &quot;B,4&quot;}
+	totals := make(map[string]int)
+	for _, row := range rows {
+		site, text, ok := strings.Cut(row, &quot;,&quot;)
+		value, err := strconv.Atoi(text)
+		if !ok || err != nil {
+			continue
+		}
+		totals[site] += value
+	}
+	keys := make([]string, 0, len(totals))
+	for site := range totals {
+		keys = append(keys, site)
+	}
+	sort.Strings(keys)
+	for _, site := range keys {
+		fmt.Println(site, totals[site])
+	}
+}</code></pre><b>내 컴퓨터에서 실행</b><pre dir="ltr" translate="no"><code>go run main.go</code></pre></div></details></section><section class="topic-card trace-card" id="pipeline"><h2>스트림 종료 알리기</h2><p>송신 고루틴은 마지막 값을 보낸 뒤 채널을 닫습니다. 수신 루프는 최댓값을 갱신하고 남은 측정값을 모두 읽은 뒤 종료합니다.</p><div class="trace-board"><div class="trace-steps" hidden><button type="button" aria-pressed="false"><span>01</span><code dir="ltr" translate="no"><mark>seen = true</mark></code></button><button type="button" aria-pressed="false"><span>02</span><code dir="ltr" translate="no"><mark>seen = true</mark></code></button><button type="button" aria-pressed="false"><span>03</span><code dir="ltr" translate="no"><mark>seen = true</mark></code></button><button type="button" aria-pressed="false"><span>04</span><code dir="ltr" translate="no"><mark>fmt.Println(peak)</mark></code></button></div><div class="trace-display"><div aria-live="polite"><div class="trace-frame"><small>단계 1 / 4</small><code class="trace-instruction" dir="ltr" translate="no"><mark>seen = true</mark></code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>n</dt><dd>4</dd></div><div><dt>peak</dt><dd>4</dd></div><div><dt>seen</dt><dd>true</dd></div></dl></div><div class="trace-frame"><small>단계 2 / 4</small><code class="trace-instruction" dir="ltr" translate="no"><mark>seen = true</mark></code><dl class="trace-cells" dir="ltr" translate="no"><div class="trace-change"><dt>n</dt><dd><small>4 → </small>7</dd></div><div class="trace-change"><dt>peak</dt><dd><small>4 → </small>7</dd></div><div><dt>seen</dt><dd>true</dd></div></dl></div><div class="trace-frame"><small>단계 3 / 4</small><code class="trace-instruction" dir="ltr" translate="no"><mark>seen = true</mark></code><dl class="trace-cells" dir="ltr" translate="no"><div class="trace-change"><dt>n</dt><dd><small>7 → </small>5</dd></div><div><dt>peak</dt><dd>7</dd></div><div><dt>seen</dt><dd>true</dd></div></dl></div><div class="trace-frame"><small>단계 4 / 4</small><code class="trace-instruction" dir="ltr" translate="no"><mark>fmt.Println(peak)</mark></code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>stdout</dt><dd>7</dd></div></dl></div></div><div class="trace-controls" hidden><button type="button" data-back aria-label="이전 단계">‹</button><button type="button" data-forward aria-label="다음 단계">›</button></div></div></div><details class="trace-output"><summary>출력을 예상하고 확인하기</summary><pre dir="ltr" translate="no">7</pre></details><details class="trace-source"><summary>전체 소스 코드</summary><div><a href="/w3school/assets/examples/go/projects/pipeline/main.go.txt" download="main.go">↓ main.go</a><pre dir="ltr" translate="no"><code>package main
+
+import (
+	&quot;fmt&quot;
+)
+
+func main() {
+	readings := make(chan int)
+	go func() {
+		defer close(readings)
+		for _, n := range []int{4, 7, 5} {
+			readings &lt;- n
+		}
+	}()
+	peak, seen := 0, false
+	for n := range readings {
+		if !seen || n &gt; peak {
+			peak = n
+		}
+		seen = true
+	}
+	if seen {
+		fmt.Println(peak)
+	}
+}</code></pre><b>내 컴퓨터에서 실행</b><pre dir="ltr" translate="no"><code>go run main.go</code></pre></div></details></section><section class="topic-card trace-card" id="search"><h2>기준을 처음 넘는 측정값 찾기</h2><p>정렬된 값에서 반열린 구간을 유지합니다. 가운데 값과 기준을 비교해 절반씩 제외하다가 양끝이 만나는 위치를 찾습니다.</p><div class="trace-board"><div class="trace-steps" hidden><button type="button" aria-pressed="false"><span>01</span><code dir="ltr" translate="no"><mark>lo, hi :=</mark> 0, len(readings)</code></button><button type="button" aria-pressed="false"><span>02</span><code dir="ltr" translate="no"><mark>hi = mid</mark></code></button><button type="button" aria-pressed="false"><span>03</span><code dir="ltr" translate="no"><mark>lo = mid + 1</mark></code></button><button type="button" aria-pressed="false"><span>04</span><code dir="ltr" translate="no"><mark>fmt.Println(lo)</mark></code></button></div><div class="trace-display"><div aria-live="polite"><div class="trace-frame"><small>단계 1 / 4</small><code class="trace-instruction" dir="ltr" translate="no"><mark>lo, hi :=</mark> 0, len(readings)</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>lo</dt><dd>0</dd></div><div><dt>hi</dt><dd>5</dd></div></dl></div><div class="trace-frame"><small>단계 2 / 4</small><code class="trace-instruction" dir="ltr" translate="no"><mark>hi = mid</mark></code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>mid</dt><dd>2</dd></div><div><dt>readings[mid]</dt><dd>7</dd></div><div class="trace-change"><dt>hi</dt><dd><small>5 → </small>2</dd></div></dl></div><div class="trace-frame"><small>단계 3 / 4</small><code class="trace-instruction" dir="ltr" translate="no"><mark>lo = mid + 1</mark></code><dl class="trace-cells" dir="ltr" translate="no"><div class="trace-change"><dt>mid</dt><dd><small>2 → </small>1</dd></div><div class="trace-change"><dt>readings[mid]</dt><dd><small>7 → </small>4</dd></div><div><dt>lo</dt><dd>2</dd></div></dl></div><div class="trace-frame"><small>단계 4 / 4</small><code class="trace-instruction" dir="ltr" translate="no"><mark>fmt.Println(lo)</mark></code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>lo</dt><dd>2</dd></div><div><dt>hi</dt><dd>2</dd></div><div><dt>readings[lo]</dt><dd>7</dd></div></dl></div></div><div class="trace-controls" hidden><button type="button" data-back aria-label="이전 단계">‹</button><button type="button" data-forward aria-label="다음 단계">›</button></div></div></div><details class="trace-output"><summary>출력을 예상하고 확인하기</summary><pre dir="ltr" translate="no">2</pre></details><details class="trace-source"><summary>전체 소스 코드</summary><div><a href="/w3school/assets/examples/go/projects/search/main.go.txt" download="main.go">↓ main.go</a><pre dir="ltr" translate="no"><code>package main
+
+import (
+	&quot;fmt&quot;
+)
+
+func main() {
+	readings := []int{2, 4, 7, 7, 9}
+	limit := 7
+	lo, hi := 0, len(readings)
+	for lo &lt; hi {
+		mid := lo + (hi-lo)/2
+		if readings[mid] &lt; limit {
+			lo = mid + 1
+		} else {
+			hi = mid
+		}
+	}
+	fmt.Println(lo)
+}</code></pre><b>내 컴퓨터에서 실행</b><pre dir="ltr" translate="no"><code>go run main.go</code></pre></div></details></section><nav class="paging"><a href="/w3school/ko/go/checks/"><small>이전 수업</small>입력, 디코딩, 테스트</a><a class="" href="/w3school/ko/go/">코스 개요</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

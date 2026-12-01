@@ -1,0 +1,11 @@
+#include <iostream>
+#include <sstream>
+
+int main() {
+    std::istringstream row{"4 7 end"};
+    int total = 0, n = 0;
+    while (row >> n) {
+        total += n;
+    }
+    std::cout << total << ' ' << std::boolalpha << row.fail() << '\n';
+}

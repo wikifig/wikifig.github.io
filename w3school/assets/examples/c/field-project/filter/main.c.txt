@@ -1,0 +1,14 @@
+#include <stdio.h>
+
+int main(void) {
+    const int missing = -999;
+    int readings[] = {12, missing, 18};
+    int count = 0, sum = 0;
+    for (size_t i = 0; i < 3; ++i) {
+        if (readings[i] == missing) continue;
+        ++count;
+        sum += readings[i];
+    }
+    printf("%d %d\n", count, sum);
+    return 0;
+}

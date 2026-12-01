@@ -1,0 +1,14 @@
+#include <iostream>
+#include <queue>
+#include <stack>
+#include <initializer_list>
+
+int main() {
+    std::queue<int> waiting;
+    std::stack<int> history;
+    for (int id : {2, 7}) {
+        waiting.push(id);
+        history.push(id);
+    }
+    std::cout << waiting.front() << ' ' << history.top() << '\n';
+}

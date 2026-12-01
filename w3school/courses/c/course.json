@@ -1,0 +1,2434 @@
+{
+  "id": "c",
+  "label": "C",
+  "format": "trace",
+  "standard": "C17",
+  "reference": "https://www.w3schools.com/c/",
+  "referenceLabel": "W3Schools C",
+  "run": "cc -std=c17 main.c -o main && ./main",
+  "title": [
+    "C in pictures",
+    "C 图解教程"
+  ],
+  "intro": [
+    "Follow a value from the keyboard into memory, through a function and onto the screen. Finish by building a small temperature analyzer.",
+    "跟踪一个值如何从键盘进入内存、经过函数、出现在屏幕上，最后做一个温度统计器。"
+  ],
+  "groups": [
+    "fundamentals",
+    "techniques",
+    "practice"
+  ],
+  "lessons": [
+    {
+      "id": "first-program",
+      "title": [
+        "From source to output",
+        "从源文件到屏幕"
+      ],
+      "group": "fundamentals",
+      "topics": [
+        {
+          "id": "hello",
+          "title": [
+            "Run your first program",
+            "运行第一个程序"
+          ],
+          "note": [
+            "Save the code as main.c and compile it with the command on this page. Execution enters main. Each call to puts writes one line.",
+            "把代码保存为 main.c，用页面上的命令编译并运行。程序从 main 开始，每次调用 puts 输出一行。"
+          ],
+          "code": "#include <stdio.h>\n\nint main(void) {\n    puts(\"Sky\");\n    puts(\"Map\");\n    return 0;\n}\n",
+          "output": "Sky\nMap",
+          "states": [
+            {
+              "at": "int main(void)",
+              "cells": [
+                [
+                  "stdout",
+                  "∅"
+                ]
+              ]
+            },
+            {
+              "at": "puts(\"Sky\")",
+              "cells": [
+                [
+                  "stdout",
+                  "Sky"
+                ]
+              ]
+            },
+            {
+              "at": "puts(\"Map\")",
+              "cells": [
+                [
+                  "stdout",
+                  "Sky ↵ Map"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "format",
+          "title": [
+            "Put a value into a message",
+            "把数值放进一句话"
+          ],
+          "note": [
+            "A format string has slots. The integer fills %d and the character fills %c in the order they appear.",
+            "格式字符串中有两个空位。整数填入 %d，字符填入 %c，按出现顺序一一对应。"
+          ],
+          "code": "#include <stdio.h>\n\nint main(void) {\n    int night = 3;\n    char sector = 'B';\n    printf(\"%c-%d\\n\", sector, night);\n    return 0;\n}\n",
+          "output": "B-3",
+          "states": [
+            {
+              "at": "night = 3",
+              "cells": [
+                [
+                  "night",
+                  "3"
+                ]
+              ]
+            },
+            {
+              "at": "sector = 'B'",
+              "cells": [
+                [
+                  "night",
+                  "3"
+                ],
+                [
+                  "sector",
+                  "B"
+                ]
+              ]
+            },
+            {
+              "at": "printf",
+              "cells": [
+                [
+                  "%c",
+                  "B"
+                ],
+                [
+                  "%d",
+                  "3"
+                ],
+                [
+                  "stdout",
+                  "B-3"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "input",
+          "title": [
+            "Read and check an integer",
+            "读入并检查一个整数"
+          ],
+          "note": [
+            "Type 7 and press Enter. scanf stores the number at the address of seats. Its return value tells how many fields were assigned.",
+            "输入 7 并回车。scanf 把数字写入 seats 的地址，返回值表示成功赋值的字段数。"
+          ],
+          "code": "#include <stdio.h>\n\nint main(void) {\n    int seats = 0;\n    int matched = scanf(\"%d\", &seats);\n    if (matched != 1) {\n        puts(\"?\");\n        return 1;\n    }\n    printf(\"%d\\n\", seats + 1);\n    return 0;\n}\n",
+          "output": "8",
+          "states": [
+            {
+              "at": "seats = 0",
+              "cells": [
+                [
+                  "stdin",
+                  "7"
+                ],
+                [
+                  "seats",
+                  "0"
+                ]
+              ]
+            },
+            {
+              "at": "scanf",
+              "cells": [
+                [
+                  "matched",
+                  "1"
+                ],
+                [
+                  "seats",
+                  "7"
+                ]
+              ]
+            },
+            {
+              "at": "printf",
+              "cells": [
+                [
+                  "seats + 1",
+                  "8"
+                ],
+                [
+                  "stdout",
+                  "8"
+                ]
+              ]
+            }
+          ],
+          "stdin": "7\n"
+        }
+      ]
+    },
+    {
+      "id": "values",
+      "title": [
+        "Numbers, types and operators",
+        "数值、类型与运算符"
+      ],
+      "group": "fundamentals",
+      "topics": [
+        {
+          "id": "division",
+          "title": [
+            "Share seven samples",
+            "七份样本怎样平分？"
+          ],
+          "note": [
+            "Two integers produce an integer quotient. Convert one operand to double before dividing to keep the fractional part.",
+            "两个整数相除会得到整数商。先把一个操作数转为 double，再除就能保留小数。"
+          ],
+          "code": "#include <stdio.h>\n\nint main(void) {\n    int samples = 7;\n    int pairs = samples / 2;\n    double half = (double)samples / 2;\n    printf(\"%d %.1f\\n\", pairs, half);\n    return 0;\n}\n",
+          "output": "3 3.5",
+          "states": [
+            {
+              "at": "samples = 7",
+              "cells": [
+                [
+                  "samples",
+                  "7"
+                ]
+              ]
+            },
+            {
+              "at": "pairs = samples",
+              "cells": [
+                [
+                  "7 / 2",
+                  "3"
+                ],
+                [
+                  "pairs",
+                  "3"
+                ]
+              ]
+            },
+            {
+              "at": "half = (double)",
+              "cells": [
+                [
+                  "7.0 / 2",
+                  "3.5"
+                ],
+                [
+                  "half",
+                  "3.5"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "balance",
+          "title": [
+            "Follow a changing balance",
+            "跟踪余额的变化"
+          ],
+          "note": [
+            "A const value names the fixed price. Multiplication happens before subtraction, so buying two tickets removes twice the price.",
+            "用 const 给固定票价命名。先算乘法，再扣款，两张票一共扣掉两倍票价。"
+          ],
+          "code": "#include <stdio.h>\n\nint main(void) {\n    const int price = 4;\n    int coins = 15;\n    coins -= price * 2;\n    printf(\"%d\\n\", coins);\n    return 0;\n}\n",
+          "output": "7",
+          "states": [
+            {
+              "at": "price = 4",
+              "cells": [
+                [
+                  "price",
+                  "4"
+                ]
+              ]
+            },
+            {
+              "at": "coins = 15",
+              "cells": [
+                [
+                  "coins",
+                  "15"
+                ],
+                [
+                  "price × 2",
+                  "8"
+                ]
+              ]
+            },
+            {
+              "at": "coins -=",
+              "cells": [
+                [
+                  "coins",
+                  "7"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "flags",
+          "title": [
+            "Pack switches into bits",
+            "把开关放进二进制位"
+          ],
+          "note": [
+            "Two switches fit in two bits. OR turns a bit on, AND tests a mask, and XOR flips the selected bit. Read the low bits from right to left.",
+            "用两个二进制位表示两个开关，从右向左读。按位或可打开某位，按位与可检测某位，异或可翻转某位。"
+          ],
+          "code": "#include <stdio.h>\n\nint main(void) {\n    unsigned flags = 0u;\n    flags |= 1u;\n    flags |= 2u;\n    printf(\"%u \", flags & 2u);\n    flags ^= 1u;\n    printf(\"%u\\n\", flags);\n    return 0;\n}\n",
+          "output": "2 2",
+          "states": [
+            {
+              "at": "flags = 0u",
+              "cells": [
+                [
+                  "flags",
+                  "00₂"
+                ]
+              ]
+            },
+            {
+              "at": "flags |= 1u",
+              "cells": [
+                [
+                  "flags",
+                  "01₂"
+                ]
+              ]
+            },
+            {
+              "at": "flags |= 2u",
+              "cells": [
+                [
+                  "flags",
+                  "11₂"
+                ],
+                [
+                  "flags & 2u",
+                  "10₂"
+                ]
+              ]
+            },
+            {
+              "at": "flags ^= 1u",
+              "cells": [
+                [
+                  "flags",
+                  "10₂"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "short-circuit",
+          "title": [
+            "Stop a test before division",
+            "遇到零先停止判断"
+          ],
+          "note": [
+            "The left side of logical AND is checked first. When the divisor is zero the right side is skipped. A bool holds the result.",
+            "逻辑与先检查左侧。除数为零时跳过右侧的除法，判断结果保存在 bool 变量里。"
+          ],
+          "code": "#include <stdio.h>\n#include <stdbool.h>\n\nint main(void) {\n    int divisors[] = {0, 3};\n    for (size_t i = 0; i < 2; ++i) {\n        int d = divisors[i];\n        bool fits = d != 0 && 12 / d >= 4;\n        printf(\"%d\\n\", fits);\n    }\n    return 0;\n}\n",
+          "output": "0\n1",
+          "states": [
+            {
+              "at": "int d =",
+              "cells": [
+                [
+                  "i",
+                  "0"
+                ],
+                [
+                  "d",
+                  "0"
+                ]
+              ]
+            },
+            {
+              "at": "bool fits",
+              "cells": [
+                [
+                  "d !",
+                  " 0=0"
+                ],
+                [
+                  "12 / d",
+                  "—"
+                ],
+                [
+                  "fits",
+                  "0"
+                ]
+              ]
+            },
+            {
+              "at": "int d =",
+              "cells": [
+                [
+                  "i",
+                  "1"
+                ],
+                [
+                  "d",
+                  "3"
+                ]
+              ]
+            },
+            {
+              "at": "bool fits",
+              "cells": [
+                [
+                  "d !",
+                  " 0=1"
+                ],
+                [
+                  "12 / d",
+                  "4"
+                ],
+                [
+                  "fits",
+                  "1"
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "decisions",
+      "title": [
+        "Branches and loops",
+        "分支与循环"
+      ],
+      "group": "fundamentals",
+      "topics": [
+        {
+          "id": "branch",
+          "title": [
+            "Pick a temperature band",
+            "选择温度区间"
+          ],
+          "note": [
+            "The first true condition wins. At exactly 20 degrees the first comparison fails and the second succeeds.",
+            "程序执行第一个条件成立的分支。温度正好为 20 时，第一个比较为假，第二个为真。"
+          ],
+          "code": "#include <stdio.h>\n\nint main(void) {\n    int degrees = 20;\n    const char *band;\n    if (degrees < 10) {\n        band = \"cold\";\n    } else if (degrees < 25) {\n        band = \"mild\";\n    } else {\n        band = \"hot\";\n    }\n    puts(band);\n    return 0;\n}\n",
+          "output": "mild",
+          "states": [
+            {
+              "at": "degrees = 20",
+              "cells": [
+                [
+                  "degrees",
+                  "20"
+                ]
+              ]
+            },
+            {
+              "at": "degrees < 10",
+              "cells": [
+                [
+                  "20 < 10",
+                  "0"
+                ]
+              ]
+            },
+            {
+              "at": "degrees < 25",
+              "cells": [
+                [
+                  "20 < 25",
+                  "1"
+                ]
+              ]
+            },
+            {
+              "at": "band = \"mild\"",
+              "cells": [
+                [
+                  "band",
+                  "mild"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "switch",
+          "title": [
+            "Dispatch a menu choice",
+            "按菜单选项分流"
+          ],
+          "note": [
+            "A switch jumps to the matching case. A break leaves the switch before the following case can run.",
+            "switch 根据选项跳到匹配的 case。break 离开 switch，后面的分支不会继续执行。"
+          ],
+          "code": "#include <stdio.h>\n\nint main(void) {\n    char choice = 'W';\n    int step = 0;\n    switch (choice) {\n    case 'E':\n        step = 1;\n        break;\n    case 'W':\n        step = -1;\n        break;\n    default:\n        break;\n    }\n    printf(\"%d\\n\", step);\n    return 0;\n}\n",
+          "output": "-1",
+          "states": [
+            {
+              "at": "choice = 'W'",
+              "cells": [
+                [
+                  "choice",
+                  "'W'"
+                ]
+              ]
+            },
+            {
+              "at": "switch (choice)",
+              "cells": [
+                [
+                  "step",
+                  "0"
+                ],
+                [
+                  "case",
+                  "'W'"
+                ]
+              ]
+            },
+            {
+              "at": "step = -1",
+              "cells": [
+                [
+                  "step",
+                  "-1"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "loops",
+          "title": [
+            "Skip one reading and stop at the marker",
+            "跳过缺测值，遇到标记就停止"
+          ],
+          "note": [
+            "The for loop visits one reading at a time. A negative value skips this turn with continue. Zero ends the scan with break.",
+            "for 循环逐个访问读数。负数表示缺测，用 continue 跳过本轮；零是结束标记，用 break 停止扫描。"
+          ],
+          "code": "#include <stdio.h>\n\nint main(void) {\n    int sky[] = {2, -1, 5, 0, 9};\n    int total = 0;\n    for (size_t i = 0; i < 5; ++i) {\n        if (sky[i] == 0) break;\n        if (sky[i] < 0) continue;\n        total += sky[i];\n    }\n    printf(\"%d\\n\", total);\n    return 0;\n}\n",
+          "output": "7",
+          "states": [
+            {
+              "at": "total += sky[i]",
+              "cells": [
+                [
+                  "i",
+                  "0"
+                ],
+                [
+                  "sky[i]",
+                  "2"
+                ],
+                [
+                  "total",
+                  "2"
+                ]
+              ]
+            },
+            {
+              "at": "continue",
+              "cells": [
+                [
+                  "i",
+                  "1"
+                ],
+                [
+                  "sky[i]",
+                  "-1"
+                ],
+                [
+                  "total",
+                  "2"
+                ]
+              ]
+            },
+            {
+              "at": "total += sky[i]",
+              "cells": [
+                [
+                  "i",
+                  "2"
+                ],
+                [
+                  "sky[i]",
+                  "5"
+                ],
+                [
+                  "total",
+                  "7"
+                ]
+              ]
+            },
+            {
+              "at": "break",
+              "cells": [
+                [
+                  "i",
+                  "3"
+                ],
+                [
+                  "sky[i]",
+                  "0"
+                ],
+                [
+                  "total",
+                  "7"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "retry",
+          "title": [
+            "Read once, then decide whether to repeat",
+            "先读一次，再决定要不要继续"
+          ],
+          "note": [
+            "A do-while loop tests its condition after the body. With the supplied input the first number is outside the allowed range and the second is accepted.",
+            "do-while 在循环体执行完后检查条件。示例输入的第一个数字越界，需要再读一次，第二个数字符合范围。"
+          ],
+          "code": "#include <stdio.h>\n\nint main(void) {\n    int level;\n    do {\n        if (scanf(\"%d\", &level) != 1) return 1;\n    } while (level < 1 || level > 3);\n    printf(\"%d\\n\", level);\n    return 0;\n}\n",
+          "output": "2",
+          "states": [
+            {
+              "at": "scanf",
+              "cells": [
+                [
+                  "level",
+                  "8"
+                ],
+                [
+                  "stdin",
+                  "2"
+                ]
+              ]
+            },
+            {
+              "at": "while (level",
+              "cells": [
+                [
+                  "level",
+                  "8"
+                ],
+                [
+                  "8 > 3",
+                  "1"
+                ]
+              ]
+            },
+            {
+              "at": "scanf",
+              "cells": [
+                [
+                  "level",
+                  "2"
+                ]
+              ]
+            },
+            {
+              "at": "printf",
+              "cells": [
+                [
+                  "stdout",
+                  "2"
+                ]
+              ]
+            }
+          ],
+          "stdin": "8 2\n"
+        }
+      ]
+    },
+    {
+      "id": "sequences",
+      "title": [
+        "Arrays, grids and strings",
+        "数组、网格与字符串"
+      ],
+      "group": "fundamentals",
+      "topics": [
+        {
+          "id": "array",
+          "title": [
+            "Index a fixed row",
+            "访问固定长度的一排数据"
+          ],
+          "note": [
+            "Index zero selects the first cell. Dividing the whole array size by one element size gives the count here, while the array is still in scope as an array.",
+            "下标从零开始。这里的变量本身是数组，用整个数组的字节数除以一个元素的字节数，就能得到元素个数。"
+          ],
+          "code": "#include <stdio.h>\n\nint main(void) {\n    int bins[] = {4, 7, 9};\n    size_t count = sizeof bins / sizeof bins[0];\n    bins[1] += 2;\n    printf(\"%zu %d\\n\", count, bins[1]);\n    return 0;\n}\n",
+          "output": "3 9",
+          "states": [
+            {
+              "at": "bins[]",
+              "cells": [
+                [
+                  "bins",
+                  "[4, 7, 9]"
+                ]
+              ]
+            },
+            {
+              "at": "size_t count",
+              "cells": [
+                [
+                  "count",
+                  "3"
+                ],
+                [
+                  "bins[1]",
+                  "7"
+                ]
+              ]
+            },
+            {
+              "at": "bins[1] +=",
+              "cells": [
+                [
+                  "bins",
+                  "[4, 9, 9]"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "grid",
+          "title": [
+            "Read a grid by row and column",
+            "用行列坐标读取网格"
+          ],
+          "note": [
+            "The first subscript picks a row. The second picks a cell within that row. Changing one cell leaves the other row intact.",
+            "第一个下标选行，第二个下标选该行中的格子。修改一个格子只影响它所在的位置。"
+          ],
+          "code": "#include <stdio.h>\n\nint main(void) {\n    int grid[2][3] = {{1, 2, 3}, {4, 5, 6}};\n    int old = grid[1][0];\n    grid[1][0] = 8;\n    printf(\"%d %d\\n\", old, grid[1][0]);\n    return 0;\n}\n",
+          "output": "4 8",
+          "states": [
+            {
+              "at": "grid[2][3]",
+              "cells": [
+                [
+                  "grid[0]",
+                  "[1, 2, 3]"
+                ],
+                [
+                  "grid[1]",
+                  "[4, 5, 6]"
+                ]
+              ]
+            },
+            {
+              "at": "old =",
+              "cells": [
+                [
+                  "old",
+                  "4"
+                ]
+              ]
+            },
+            {
+              "at": "grid[1][0] = 8",
+              "cells": [
+                [
+                  "grid[0]",
+                  "[1, 2, 3]"
+                ],
+                [
+                  "grid[1]",
+                  "[8, 5, 6]"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "strings",
+          "title": [
+            "Find the end of a string",
+            "字符串在哪里结束？"
+          ],
+          "note": [
+            "The array holds three letters and a terminating zero byte. Replacing the middle letter with a zero makes the visible text shorter while the array keeps all four cells.",
+            "数组放着三个字母和一个结尾零字节。把中间的字母改成零字节后，字符串变短，数组仍然有四格。"
+          ],
+          "code": "#include <stdio.h>\n#include <string.h>\n\nint main(void) {\n    char name[] = \"Sky\";\n    size_t before = strlen(name);\n    name[1] = '\\0';\n    printf(\"%s %zu %zu\\n\", name, before, sizeof name);\n    return 0;\n}\n",
+          "output": "S 3 4",
+          "states": [
+            {
+              "at": "name[]",
+              "cells": [
+                [
+                  "name",
+                  "['S', 'k', 'y', 0]"
+                ]
+              ]
+            },
+            {
+              "at": "before =",
+              "cells": [
+                [
+                  "strlen(name)",
+                  "3"
+                ],
+                [
+                  "sizeof name",
+                  "4"
+                ]
+              ]
+            },
+            {
+              "at": "name[1] =",
+              "cells": [
+                [
+                  "name",
+                  "['S', 0, 'y', 0]"
+                ],
+                [
+                  "%s",
+                  "S"
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "functions",
+      "title": [
+        "Functions and their lifetimes",
+        "函数调用与变量寿命"
+      ],
+      "group": "fundamentals",
+      "topics": [
+        {
+          "id": "value",
+          "title": [
+            "Pass a copy to a function",
+            "给函数传一份副本"
+          ],
+          "note": [
+            "A parameter gets a copy of the argument. Doubling the local value changes the result; the caller keeps its original number.",
+            "形参拿到实参的副本。函数把副本翻倍并返回结果，调用者的原值仍在。"
+          ],
+          "code": "#include <stdio.h>\n\nint twice(int n) {\n    n *= 2;\n    return n;\n}\n\nint main(void) {\n    int seed = 4;\n    int result = twice(seed);\n    printf(\"%d %d\\n\", seed, result);\n    return 0;\n}\n",
+          "output": "4 8",
+          "states": [
+            {
+              "at": "seed = 4",
+              "cells": [
+                [
+                  "seed",
+                  "4"
+                ]
+              ]
+            },
+            {
+              "at": "n *= 2",
+              "cells": [
+                [
+                  "seed",
+                  "4"
+                ],
+                [
+                  "n",
+                  "8"
+                ]
+              ]
+            },
+            {
+              "at": "printf",
+              "cells": [
+                [
+                  "seed",
+                  "4"
+                ],
+                [
+                  "result",
+                  "8"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "recursion",
+          "title": [
+            "Unwind three function calls",
+            "展开三层递归再返回"
+          ],
+          "note": [
+            "The base case returns zero. Each suspended call adds its own n as the results travel back toward the first call.",
+            "基本情况返回零。结果逐层返回时，每层都加上该层保存的 n。"
+          ],
+          "code": "#include <stdio.h>\n\nint sum(int n) {\n    if (n == 0) return 0;\n    return n + sum(n - 1);\n}\n\nint main(void) {\n    printf(\"%d\\n\", sum(3));\n    return 0;\n}\n",
+          "output": "6",
+          "states": [
+            {
+              "at": "return n + sum",
+              "cells": [
+                [
+                  "n",
+                  "3"
+                ],
+                [
+                  "sum(3)",
+                  "3 + sum(2)"
+                ]
+              ]
+            },
+            {
+              "at": "if (n == 0)",
+              "cells": [
+                [
+                  "n",
+                  "0"
+                ],
+                [
+                  "sum(0)",
+                  "0"
+                ]
+              ]
+            },
+            {
+              "at": "return n + sum",
+              "cells": [
+                [
+                  "n",
+                  "1"
+                ],
+                [
+                  "sum(1)",
+                  "1 + 0"
+                ]
+              ]
+            },
+            {
+              "at": "return n + sum",
+              "cells": [
+                [
+                  "n",
+                  "2"
+                ],
+                [
+                  "sum(2)",
+                  "2 + 1"
+                ]
+              ]
+            },
+            {
+              "at": "return n + sum",
+              "cells": [
+                [
+                  "n",
+                  "3"
+                ],
+                [
+                  "sum(3)",
+                  "3 + 3"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "static",
+          "title": [
+            "Keep a counter between calls",
+            "两次调用如何共享计数？"
+          ],
+          "note": [
+            "A static local variable is initialized once. Each call resumes with the value left by the preceding call.",
+            "静态局部变量只初始化一次，每次调用都会接着上一次留下的数值累加。"
+          ],
+          "code": "#include <stdio.h>\n\nint next(void) {\n    static int count = 0;\n    return ++count;\n}\n\nint main(void) {\n    int first = next();\n    int second = next();\n    printf(\"%d %d\\n\", first, second);\n    return 0;\n}\n",
+          "output": "1 2",
+          "states": [
+            {
+              "at": "++count",
+              "cells": [
+                [
+                  "count",
+                  "1"
+                ]
+              ]
+            },
+            {
+              "at": "int second",
+              "cells": [
+                [
+                  "first",
+                  "1"
+                ],
+                [
+                  "count",
+                  "1"
+                ]
+              ]
+            },
+            {
+              "at": "++count",
+              "cells": [
+                [
+                  "first",
+                  "1"
+                ],
+                [
+                  "count",
+                  "2"
+                ]
+              ]
+            },
+            {
+              "at": "printf",
+              "cells": [
+                [
+                  "first",
+                  "1"
+                ],
+                [
+                  "second",
+                  "2"
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pointers",
+      "title": [
+        "Addresses and pointers",
+        "地址与指针"
+      ],
+      "group": "techniques",
+      "topics": [
+        {
+          "id": "alias",
+          "title": [
+            "Give a second name to one cell",
+            "让指针指向同一格内存"
+          ],
+          "note": [
+            "The address operator finds a variable. Dereferencing its pointer lets you read or write that same storage.",
+            "取地址运算符获得变量的地址。解引用指针便能读写同一格内存。"
+          ],
+          "code": "#include <stdio.h>\n\nint main(void) {\n    int level = 4;\n    int *p = &level;\n    *p = 9;\n    printf(\"%d %d\\n\", level, *p);\n    return 0;\n}\n",
+          "output": "9 9",
+          "states": [
+            {
+              "at": "level = 4",
+              "cells": [
+                [
+                  "level",
+                  "4"
+                ]
+              ]
+            },
+            {
+              "at": "p = &level",
+              "cells": [
+                [
+                  "p",
+                  "→ level"
+                ],
+                [
+                  "*p",
+                  "4"
+                ]
+              ]
+            },
+            {
+              "at": "*p = 9",
+              "cells": [
+                [
+                  "p",
+                  "→ level"
+                ],
+                [
+                  "level",
+                  "9"
+                ],
+                [
+                  "*p",
+                  "9"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "walk",
+          "title": [
+            "Walk through an array with a pointer",
+            "用指针沿数组向前走"
+          ],
+          "note": [
+            "Adding one to an element pointer moves it to the next element. The diagram uses symbolic addresses so it works on different machines.",
+            "元素指针加一会移到下一个元素。图中用元素名表示地址，便于对照不同机器上的运行结果。"
+          ],
+          "code": "#include <stdio.h>\n\nint main(void) {\n    int marks[] = {4, 7, 9};\n    const int *p = marks;\n    printf(\"%d \", *p);\n    ++p;\n    printf(\"%d\\n\", *p);\n    return 0;\n}\n",
+          "output": "4 7",
+          "states": [
+            {
+              "at": "p = marks",
+              "cells": [
+                [
+                  "p",
+                  "→ marks[0]"
+                ],
+                [
+                  "*p",
+                  "4"
+                ]
+              ]
+            },
+            {
+              "at": "printf(\"%d \",",
+              "cells": [
+                [
+                  "stdout",
+                  "4"
+                ]
+              ]
+            },
+            {
+              "at": "++p",
+              "cells": [
+                [
+                  "p",
+                  "→ marks[1]"
+                ],
+                [
+                  "*p",
+                  "7"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "swap",
+          "title": [
+            "Swap two caller variables",
+            "交换调用者的两个变量"
+          ],
+          "note": [
+            "The function receives two addresses. A temporary saves the old left value before the two pointed-to cells are overwritten.",
+            "函数接收两个地址。先用临时变量保存左格旧值，再依次写入两个指针指向的格子。"
+          ],
+          "code": "#include <stdio.h>\n\nvoid swap(int *a, int *b) {\n    int saved = *a;\n    *a = *b;\n    *b = saved;\n}\n\nint main(void) {\n    int east = 2, west = 5;\n    swap(&east, &west);\n    printf(\"%d %d\\n\", east, west);\n    return 0;\n}\n",
+          "output": "5 2",
+          "states": [
+            {
+              "at": "int saved",
+              "cells": [
+                [
+                  "saved",
+                  "2"
+                ],
+                [
+                  "east",
+                  "2"
+                ],
+                [
+                  "west",
+                  "5"
+                ]
+              ]
+            },
+            {
+              "at": "*a = *b",
+              "cells": [
+                [
+                  "east",
+                  "5"
+                ],
+                [
+                  "west",
+                  "5"
+                ],
+                [
+                  "saved",
+                  "2"
+                ]
+              ]
+            },
+            {
+              "at": "*b = saved",
+              "cells": [
+                [
+                  "east",
+                  "5"
+                ],
+                [
+                  "west",
+                  "2"
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "storage",
+      "title": [
+        "Allocate, resize and release memory",
+        "申请、扩容与释放内存"
+      ],
+      "group": "techniques",
+      "topics": [
+        {
+          "id": "allocate",
+          "title": [
+            "Allocate room for three integers",
+            "申请三格整数空间"
+          ],
+          "note": [
+            "Use calloc with an element count and an element size. Check the returned pointer, store a reading, and release the allocation when finished.",
+            "给 calloc 传入元素个数和单个元素的大小。先检查返回的指针，再填入读数，用完后释放这段内存。"
+          ],
+          "code": "#include <stdio.h>\n#include <stdlib.h>\n\nint main(void) {\n    int *data = calloc(3, sizeof *data);\n    if (data == NULL) return 1;\n    data[1] = 7;\n    printf(\"%d %d %d\\n\", data[0], data[1], data[2]);\n    free(data);\n    data = NULL;\n    return 0;\n}\n",
+          "output": "0 7 0",
+          "states": [
+            {
+              "at": "if (data == NULL)",
+              "cells": [
+                [
+                  "data",
+                  "→ [0, 0, 0]"
+                ]
+              ]
+            },
+            {
+              "at": "data[1] = 7",
+              "cells": [
+                [
+                  "data",
+                  "→ [0, 7, 0]"
+                ]
+              ]
+            },
+            {
+              "at": "data = NULL",
+              "cells": [
+                [
+                  "data",
+                  "NULL"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "resize",
+          "title": [
+            "Grow a buffer and keep its values",
+            "扩容后保留原数据"
+          ],
+          "note": [
+            "Keep the old pointer until realloc succeeds. Existing elements survive; initialize the new element before reading it.",
+            "先用临时指针接收 realloc 的结果，成功后再替换旧指针。旧元素会保留，新格子要先写后读。"
+          ],
+          "code": "#include <stdio.h>\n#include <stdlib.h>\n\nint main(void) {\n    int *data = malloc(sizeof *data);\n    if (data == NULL) return 1;\n    data[0] = 4;\n    int *next = realloc(data, 2 * sizeof *data);\n    if (next == NULL) {\n        free(data);\n        return 1;\n    }\n    data = next;\n    data[1] = 8;\n    printf(\"%d %d\\n\", data[0], data[1]);\n    free(data);\n    return 0;\n}\n",
+          "output": "4 8",
+          "states": [
+            {
+              "at": "data[0] = 4",
+              "cells": [
+                [
+                  "data",
+                  "→ [4]"
+                ]
+              ]
+            },
+            {
+              "at": "data = next",
+              "cells": [
+                [
+                  "data",
+                  "→ [4, ?]"
+                ]
+              ]
+            },
+            {
+              "at": "data[1] = 8",
+              "cells": [
+                [
+                  "data",
+                  "→ [4, 8]"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "buffer",
+          "title": [
+            "Fit text into a fixed buffer",
+            "把文本放进固定缓冲区"
+          ],
+          "note": [
+            "snprintf reserves space for the terminating zero when the size is positive. Its return value reports the full length the text would need, excluding that zero.",
+            "当容量大于零时，snprintf 会给结尾零字节留位。返回值是完整文本需要的长度，不含末尾的零字节。"
+          ],
+          "code": "#include <stdio.h>\n\nint main(int argc, char **argv) {\n    char tag[4] = {0};\n    const char *word = argc > 1 ? argv[1] : \"North\";\n    int needed = snprintf(tag, sizeof tag, \"%s\", word);\n    if (needed < 0) return 1;\n    printf(\"%s %d\\n\", tag, needed);\n    return 0;\n}\n",
+          "output": "Nor 5",
+          "states": [
+            {
+              "at": "tag[4]",
+              "cells": [
+                [
+                  "tag",
+                  "[0, 0, 0, 0]"
+                ]
+              ]
+            },
+            {
+              "at": "word =",
+              "cells": [
+                [
+                  "word",
+                  "North"
+                ],
+                [
+                  "sizeof tag",
+                  "4"
+                ]
+              ]
+            },
+            {
+              "at": "snprintf",
+              "cells": [
+                [
+                  "needed",
+                  "5"
+                ],
+                [
+                  "tag",
+                  "['N', 'o', 'r', 0]"
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "records",
+      "title": [
+        "Records and named alternatives",
+        "结构体、枚举与联合体"
+      ],
+      "group": "techniques",
+      "topics": [
+        {
+          "id": "struct",
+          "title": [
+            "Update one field of a record",
+            "修改一条记录中的字段"
+          ],
+          "note": [
+            "A struct stores its fields together. A typedef gives the record a short name. Access a field through a value with a dot and through a pointer with an arrow.",
+            "结构体把多个字段放在一起，typedef 给这个类型起一个短名。用点访问值的字段，用箭头访问指针所指记录的字段。"
+          ],
+          "code": "#include <stdio.h>\n\ntypedef struct {\n    const char *name;\n    int count;\n} Star;\n\nint main(void) {\n    Star star = {.name = \"Io\", .count = 2};\n    Star *p = &star;\n    p->count += 3;\n    printf(\"%s %d\\n\", star.name, star.count);\n    return 0;\n}\n",
+          "output": "Io 5",
+          "states": [
+            {
+              "at": "Star star",
+              "cells": [
+                [
+                  "star.name",
+                  "Io"
+                ],
+                [
+                  "star.count",
+                  "2"
+                ]
+              ]
+            },
+            {
+              "at": "p = &star",
+              "cells": [
+                [
+                  "p",
+                  "→ star"
+                ],
+                [
+                  "p->count",
+                  "2"
+                ]
+              ]
+            },
+            {
+              "at": "p->count +=",
+              "cells": [
+                [
+                  "p->count",
+                  "5"
+                ],
+                [
+                  "star.count",
+                  "5"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "enum",
+          "title": [
+            "Name the states of a signal",
+            "给信号灯的状态命名"
+          ],
+          "note": [
+            "An enum gives each state a name. Assigning the next named state makes the transition readable without remembering numeric codes.",
+            "枚举给每个状态起名。直接用状态名写转换，就能读懂信号灯的变化。"
+          ],
+          "code": "#include <stdio.h>\n\nenum Light { RED, GREEN, AMBER };\n\nint main(void) {\n    enum Light lamp = RED;\n    lamp = GREEN;\n    if (lamp == GREEN) lamp = AMBER;\n    printf(\"%d\\n\", (int)lamp);\n    return 0;\n}\n",
+          "output": "2",
+          "states": [
+            {
+              "at": "lamp = RED",
+              "cells": [
+                [
+                  "lamp",
+                  "RED (0)"
+                ]
+              ]
+            },
+            {
+              "at": "lamp = GREEN",
+              "cells": [
+                [
+                  "lamp",
+                  "GREEN (1)"
+                ]
+              ]
+            },
+            {
+              "at": "lamp = AMBER",
+              "cells": [
+                [
+                  "lamp",
+                  "AMBER (2)"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "union",
+          "title": [
+            "Choose which value a union holds",
+            "指出联合体当前保存的值"
+          ],
+          "note": [
+            "The members of a union share storage. Keep a separate tag and read the member selected by that tag.",
+            "联合体成员共用存储空间。用单独的标签记录当前保存的是哪个成员，读取时先检查标签。"
+          ],
+          "code": "#include <stdio.h>\n\nenum Kind { COUNT, LEVEL };\nstruct Reading {\n    enum Kind kind;\n    union {\n        int count;\n        double level;\n    } data;\n};\n\nint main(void) {\n    struct Reading r = {.kind = COUNT, .data.count = 3};\n    printf(\"%d \", r.data.count);\n    r.data.level = 2.5;\n    r.kind = LEVEL;\n    if (r.kind == LEVEL) printf(\"%.1f\\n\", r.data.level);\n    return 0;\n}\n",
+          "output": "3 2.5",
+          "states": [
+            {
+              "at": "struct Reading r",
+              "cells": [
+                [
+                  "r.kind",
+                  "COUNT"
+                ],
+                [
+                  "r.data.count",
+                  "3"
+                ]
+              ]
+            },
+            {
+              "at": "r.data.level =",
+              "cells": [
+                [
+                  "r.data.level",
+                  "2.5"
+                ]
+              ]
+            },
+            {
+              "at": "r.kind = LEVEL",
+              "cells": [
+                [
+                  "r.kind",
+                  "LEVEL"
+                ],
+                [
+                  "r.data.level",
+                  "2.5"
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "files",
+      "title": [
+        "Streams, files and parsing",
+        "数据流、文件与解析"
+      ],
+      "group": "techniques",
+      "topics": [
+        {
+          "id": "file",
+          "title": [
+            "Write a file and read it back",
+            "把记录写入文件，再读回来"
+          ],
+          "note": [
+            "A stream has a current position. Write two lines, rewind to the beginning, and read one line at a time. The temporary file closes with fclose.",
+            "文件流有当前位置。写完两行后，用 rewind 回到开头，再一次读一行。最后用 fclose 关闭临时文件。"
+          ],
+          "code": "#include <stdio.h>\n#include <errno.h>\n\nint main(void) {\n    FILE *stream = tmpfile();\n    if (stream == NULL) return 1;\n    if (fputs(\"Io\\nLuna\\n\", stream) == EOF) {\n        fclose(stream);\n        return 1;\n    }\n    errno = 0;\n    rewind(stream);\n    if (errno != 0) {\n        fclose(stream);\n        return 1;\n    }\n    char line[16];\n    while (fgets(line, sizeof line, stream)) {\n        fputs(line, stdout);\n    }\n    int failed = ferror(stream);\n    return fclose(stream) == EOF || failed;\n}\n",
+          "output": "Io\nLuna",
+          "states": [
+            {
+              "at": "fputs(\"Io",
+              "cells": [
+                [
+                  "stream",
+                  "Io ↵ Luna ↵"
+                ],
+                [
+                  "position",
+                  "→ EOF"
+                ]
+              ]
+            },
+            {
+              "at": "rewind",
+              "cells": [
+                [
+                  "position",
+                  "→ I"
+                ]
+              ]
+            },
+            {
+              "at": "fputs(line, stdout)",
+              "cells": [
+                [
+                  "line",
+                  "Io ↵"
+                ],
+                [
+                  "position",
+                  "→ L"
+                ]
+              ]
+            },
+            {
+              "at": "fputs(line, stdout)",
+              "cells": [
+                [
+                  "line",
+                  "Luna ↵"
+                ],
+                [
+                  "position",
+                  "→ EOF"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lines",
+          "title": [
+            "Read one complete short line",
+            "用缓冲区接收一行短文本"
+          ],
+          "note": [
+            "fgets reads at most one less than the buffer size and keeps a newline when it fits. Locate that newline before trimming it.",
+            "fgets 最多读入容量减一的字节，放得下时会保留换行符。找到换行符的位置后就能把它截掉。"
+          ],
+          "code": "#include <stdio.h>\n#include <string.h>\n\nint main(void) {\n    char line[16];\n    if (fgets(line, sizeof line, stdin) == NULL) return 1;\n    size_t end = strcspn(line, \"\\n\");\n    line[end] = '\\0';\n    printf(\"[%s] %zu\\n\", line, end);\n    return 0;\n}\n",
+          "output": "[red sky] 7",
+          "states": [
+            {
+              "at": "fgets",
+              "cells": [
+                [
+                  "line",
+                  "red sky ↵"
+                ]
+              ]
+            },
+            {
+              "at": "end = strcspn",
+              "cells": [
+                [
+                  "end",
+                  "7"
+                ],
+                [
+                  "line[7]",
+                  "↵"
+                ]
+              ]
+            },
+            {
+              "at": "line[end] =",
+              "cells": [
+                [
+                  "line[7]",
+                  "0"
+                ],
+                [
+                  "%s",
+                  "red sky"
+                ]
+              ]
+            }
+          ],
+          "stdin": "red sky\n"
+        },
+        {
+          "id": "parse",
+          "title": [
+            "Separate a number from its suffix",
+            "分开数字和单位"
+          ],
+          "note": [
+            "strtol reports where the numeric prefix ends. Compare its end pointer with the start to detect missing digits, and inspect errno for an out-of-range value.",
+            "strtol 给出数字部分结束的位置。结束指针若等于起点，说明没有读到数字；数值超出范围时可检查 errno。"
+          ],
+          "code": "#include <stdio.h>\n#include <stdlib.h>\n#include <errno.h>\n\nint main(void) {\n    const char *text = \"120m\";\n    char *end;\n    errno = 0;\n    long height = strtol(text, &end, 10);\n    if (end == text || errno == ERANGE) return 1;\n    printf(\"%ld %s\\n\", height, end);\n    return 0;\n}\n",
+          "output": "120 m",
+          "states": [
+            {
+              "at": "text =",
+              "cells": [
+                [
+                  "text",
+                  "120m"
+                ]
+              ]
+            },
+            {
+              "at": "strtol",
+              "cells": [
+                [
+                  "height",
+                  "120"
+                ],
+                [
+                  "end",
+                  "→ m"
+                ]
+              ]
+            },
+            {
+              "at": "printf",
+              "cells": [
+                [
+                  "errno",
+                  "0"
+                ],
+                [
+                  "stdout",
+                  "120 m"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "open-path",
+          "title": [
+            "Open a named file for writing or reading",
+            "按文件名写入和读取"
+          ],
+          "note": [
+            "Open a new file in exclusive creation mode to avoid overwriting an existing file. Close it after writing, reopen it for reading, then remove the example file.",
+            "用独占创建模式新建文件，已有同名文件时会打开失败。写完关闭，再按读取模式打开，最后删除示例文件。"
+          ],
+          "code": "#include <stdio.h>\n\nint main(void) {\n    const char *path = \"sky-demo.txt\";\n    FILE *out = fopen(path, \"wx\");\n    if (!out) return 1;\n    int failed = fputs(\"Io\\n\", out) == EOF;\n    if (fclose(out) == EOF || failed) return 1;\n\n    FILE *in = fopen(path, \"r\");\n    if (!in) return 1;\n    char word[8];\n    if (fgets(word, sizeof word, in)) fputs(word, stdout);\n    failed = ferror(in);\n    if (fclose(in) == EOF || failed) return 1;\n    if (remove(path) != 0) return 1;\n    return 0;\n}\n",
+          "output": "Io",
+          "states": [
+            {
+              "at": "fopen(path, \"wx\")",
+              "cells": [
+                [
+                  "sky-demo.txt",
+                  "∅"
+                ],
+                [
+                  "out",
+                  "→ sky-demo.txt"
+                ]
+              ]
+            },
+            {
+              "at": "fputs(\"Io",
+              "cells": [
+                [
+                  "out",
+                  "Io ↵"
+                ]
+              ]
+            },
+            {
+              "at": "fopen(path, \"r\")",
+              "cells": [
+                [
+                  "in",
+                  "→ I"
+                ]
+              ]
+            },
+            {
+              "at": "fputs(word, stdout)",
+              "cells": [
+                [
+                  "word",
+                  "Io ↵"
+                ],
+                [
+                  "stdout",
+                  "Io ↵"
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "building-blocks",
+      "title": [
+        "Headers, macros and callbacks",
+        "头文件、宏与回调"
+      ],
+      "group": "techniques",
+      "topics": [
+        {
+          "id": "macro",
+          "title": [
+            "Expand a macro before compilation",
+            "编译前展开宏"
+          ],
+          "note": [
+            "The preprocessor substitutes the macro body. Parentheses preserve the grouping of the argument and the surrounding expression.",
+            "预处理器会把宏替换成宏体。给参数和整个表达式加括号，能保留原本的运算分组。"
+          ],
+          "code": "#include <stdio.h>\n\n#define DOUBLE(x) ((x) * 2)\n\nint main(void) {\n    int units = 2;\n    int length = 3 * DOUBLE(units + 1);\n    printf(\"%d\\n\", length);\n    return 0;\n}\n",
+          "output": "18",
+          "states": [
+            {
+              "at": "units = 2",
+              "cells": [
+                [
+                  "units",
+                  "2"
+                ]
+              ]
+            },
+            {
+              "at": "3 * DOUBLE",
+              "cells": [
+                [
+                  "DOUBLE(units + 1)",
+                  "((units + 1) * 2)"
+                ],
+                [
+                  "units + 1",
+                  "3"
+                ]
+              ]
+            },
+            {
+              "at": "printf",
+              "cells": [
+                [
+                  "length",
+                  "3 × 6"
+                ],
+                [
+                  "stdout",
+                  "18"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "prototype",
+          "title": [
+            "Declare a function before calling it",
+            "先声明，再调用函数"
+          ],
+          "note": [
+            "A prototype tells the compiler the parameter and return types. The definition can follow main, or live in another source file with its declaration in a shared header.",
+            "函数原型告诉编译器参数类型和返回类型。定义可以写在 main 之后，也可以放在另一份源文件中，让两个文件共享头文件里的声明。"
+          ],
+          "code": "#include <stdio.h>\n\nint add(int a, int b);\n\nint main(void) {\n    int score = add(2, 5);\n    printf(\"%d\\n\", score);\n    return 0;\n}\n\nint add(int a, int b) {\n    return a + b;\n}\n",
+          "output": "7",
+          "states": [
+            {
+              "at": "int score",
+              "cells": [
+                [
+                  "add(2, 5)",
+                  "?"
+                ]
+              ]
+            },
+            {
+              "at": "return a + b",
+              "cells": [
+                [
+                  "a",
+                  "2"
+                ],
+                [
+                  "b",
+                  "5"
+                ],
+                [
+                  "a + b",
+                  "7"
+                ]
+              ]
+            },
+            {
+              "at": "printf",
+              "cells": [
+                [
+                  "score",
+                  "7"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "callback",
+          "title": [
+            "Pass an operation into a function",
+            "把要执行的运算传给函数"
+          ],
+          "note": [
+            "A function pointer selects which operation to run. The same caller can apply an increment or a square to the same input.",
+            "函数指针决定实际调用哪个运算。同一段调用代码可以对同一个输入执行加一或平方。"
+          ],
+          "code": "#include <stdio.h>\n\nint increment(int x) { return x + 1; }\nint square(int x) { return x * x; }\n\nint apply(int value, int (*fn)(int)) {\n    return fn(value);\n}\n\nint main(void) {\n    int a = apply(3, increment);\n    int b = apply(3, square);\n    printf(\"%d %d\\n\", a, b);\n    return 0;\n}\n",
+          "output": "4 9",
+          "states": [
+            {
+              "at": "return x + 1",
+              "cells": [
+                [
+                  "fn",
+                  "→ increment"
+                ],
+                [
+                  "x",
+                  "3"
+                ],
+                [
+                  "x + 1",
+                  "4"
+                ]
+              ]
+            },
+            {
+              "at": "return x * x",
+              "cells": [
+                [
+                  "fn",
+                  "→ square"
+                ],
+                [
+                  "x",
+                  "3"
+                ],
+                [
+                  "x × x",
+                  "9"
+                ]
+              ]
+            },
+            {
+              "at": "printf",
+              "cells": [
+                [
+                  "a",
+                  "4"
+                ],
+                [
+                  "b",
+                  "9"
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "data-structures",
+      "title": [
+        "Build three small data structures",
+        "动手做三种数据结构"
+      ],
+      "group": "practice",
+      "topics": [
+        {
+          "id": "stack",
+          "title": [
+            "Push and pop a stack",
+            "压栈与出栈"
+          ],
+          "note": [
+            "The count marks the next free slot. A push writes there and increases the count. A pop decreases the count before reading the last item.",
+            "计数指向下一个空位。入栈时先写入再增加计数；出栈时先减少计数，再取出栈顶元素。"
+          ],
+          "code": "#include <stdio.h>\n\nint main(void) {\n    int stack[3] = {0};\n    size_t count = 0;\n    stack[count++] = 4;\n    stack[count++] = 9;\n    int top = stack[--count];\n    printf(\"%d %zu\\n\", top, count);\n    return 0;\n}\n",
+          "output": "9 1",
+          "states": [
+            {
+              "at": "count++] = 4",
+              "cells": [
+                [
+                  "count",
+                  "1"
+                ],
+                [
+                  "stack[0..count)",
+                  "[4]"
+                ]
+              ]
+            },
+            {
+              "at": "count++] = 9",
+              "cells": [
+                [
+                  "count",
+                  "2"
+                ],
+                [
+                  "stack[0..count)",
+                  "[4, 9]"
+                ]
+              ]
+            },
+            {
+              "at": "top = stack",
+              "cells": [
+                [
+                  "count",
+                  "1"
+                ],
+                [
+                  "stack[0..count)",
+                  "[4]"
+                ],
+                [
+                  "top",
+                  "9"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "list",
+          "title": [
+            "Follow links between nodes",
+            "沿着指针遍历链表"
+          ],
+          "note": [
+            "Each node stores a value and a link to the next node. Move the cursor along next until it reaches the null pointer.",
+            "每个节点保存一个值和一个后继指针。游标沿 next 前进，遇到空指针就结束。"
+          ],
+          "code": "#include <stdio.h>\n\nstruct Node {\n    int value;\n    struct Node *next;\n};\n\nint main(void) {\n    struct Node tail = {5, NULL};\n    struct Node head = {2, &tail};\n    int sum = 0;\n    const struct Node *p = &head;\n    while (p != NULL) {\n        sum += p->value;\n        p = p->next;\n    }\n    printf(\"%d\\n\", sum);\n    return 0;\n}\n",
+          "output": "7",
+          "states": [
+            {
+              "at": "p = &head",
+              "cells": [
+                [
+                  "p",
+                  "→ head"
+                ],
+                [
+                  "sum",
+                  "0"
+                ]
+              ]
+            },
+            {
+              "at": "sum += p->value",
+              "cells": [
+                [
+                  "p",
+                  "→ head"
+                ],
+                [
+                  "sum",
+                  "2"
+                ]
+              ]
+            },
+            {
+              "at": "sum += p->value",
+              "cells": [
+                [
+                  "p",
+                  "→ tail"
+                ],
+                [
+                  "sum",
+                  "7"
+                ]
+              ]
+            },
+            {
+              "at": "printf",
+              "cells": [
+                [
+                  "p",
+                  "NULL"
+                ],
+                [
+                  "sum",
+                  "7"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "search",
+          "title": [
+            "Halve a sorted search range",
+            "在有序数组中逐步折半"
+          ],
+          "note": [
+            "Keep a half-open range with its right endpoint excluded. Comparing the middle value discards one half on each iteration.",
+            "用左闭右开的区间保存候选范围。每次比较中间值，就能排除一半候选元素。"
+          ],
+          "code": "#include <stdio.h>\n\nint main(void) {\n    int sorted[] = {2, 4, 6, 8, 10};\n    size_t lo = 0, hi = 5;\n    while (lo < hi) {\n        size_t mid = lo + (hi - lo) / 2;\n        if (sorted[mid] < 8) lo = mid + 1;\n        else hi = mid;\n    }\n    if (lo < 5 && sorted[lo] == 8) printf(\"%zu\\n\", lo);\n    return 0;\n}\n",
+          "output": "3",
+          "states": [
+            {
+              "at": "lo = 0",
+              "cells": [
+                [
+                  "[lo, hi)",
+                  "[0, 5)"
+                ]
+              ]
+            },
+            {
+              "at": "lo = mid + 1",
+              "cells": [
+                [
+                  "mid",
+                  "2"
+                ],
+                [
+                  "sorted[mid]",
+                  "6"
+                ],
+                [
+                  "[lo, hi)",
+                  "[3, 5)"
+                ]
+              ]
+            },
+            {
+              "at": "else hi = mid",
+              "cells": [
+                [
+                  "mid",
+                  "4"
+                ],
+                [
+                  "sorted[mid]",
+                  "10"
+                ],
+                [
+                  "[lo, hi)",
+                  "[3, 4)"
+                ]
+              ]
+            },
+            {
+              "at": "else hi = mid",
+              "cells": [
+                [
+                  "mid",
+                  "3"
+                ],
+                [
+                  "sorted[mid]",
+                  "8"
+                ],
+                [
+                  "[lo, hi)",
+                  "[3, 3)"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "insertion-sort",
+          "title": [
+            "Slide a value into sorted order",
+            "把一个值插入已排好序的部分"
+          ],
+          "note": [
+            "Keep the left portion sorted. Save the next value, shift larger neighbors one slot to the right, then put the saved value into the gap.",
+            "让左侧保持有序。先拿起下一个值，把比它大的邻居向右挪一格，再把它放入空位。"
+          ],
+          "code": "#include <stdio.h>\n\nint main(void) {\n    int a[] = {5, 2, 4};\n    for (size_t i = 1; i < 3; ++i) {\n        int key = a[i];\n        size_t j = i;\n        while (j > 0 && a[j - 1] > key) {\n            a[j] = a[j - 1];\n            --j;\n        }\n        a[j] = key;\n    }\n    printf(\"%d %d %d\\n\", a[0], a[1], a[2]);\n    return 0;\n}\n",
+          "output": "2 4 5",
+          "states": [
+            {
+              "at": "key = a[i]",
+              "cells": [
+                [
+                  "i",
+                  "1"
+                ],
+                [
+                  "key",
+                  "2"
+                ],
+                [
+                  "a",
+                  "[5, 2, 4]"
+                ]
+              ]
+            },
+            {
+              "at": "a[j] = a[j - 1]",
+              "cells": [
+                [
+                  "j",
+                  "1"
+                ],
+                [
+                  "key",
+                  "2"
+                ],
+                [
+                  "a",
+                  "[5, 5, 4]"
+                ]
+              ]
+            },
+            {
+              "at": "a[j] = key",
+              "cells": [
+                [
+                  "j",
+                  "0"
+                ],
+                [
+                  "a",
+                  "[2, 5, 4]"
+                ]
+              ]
+            },
+            {
+              "at": "a[j] = key",
+              "cells": [
+                [
+                  "j",
+                  "1"
+                ],
+                [
+                  "key",
+                  "4"
+                ],
+                [
+                  "a",
+                  "[2, 4, 5]"
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "field-project",
+      "title": [
+        "Project: analyze temperature readings",
+        "实作：温度统计器"
+      ],
+      "group": "practice",
+      "topics": [
+        {
+          "id": "filter",
+          "title": [
+            "Count usable readings",
+            "统计有效读数"
+          ],
+          "note": [
+            "Visit the readings once. A sentinel represents a missing measurement. Only valid readings contribute to the running count and sum.",
+            "把读数扫一遍。用一个特殊值标记缺测，只把有效读数计入个数和总和。"
+          ],
+          "code": "#include <stdio.h>\n\nint main(void) {\n    const int missing = -999;\n    int readings[] = {12, missing, 18};\n    int count = 0, sum = 0;\n    for (size_t i = 0; i < 3; ++i) {\n        if (readings[i] == missing) continue;\n        ++count;\n        sum += readings[i];\n    }\n    printf(\"%d %d\\n\", count, sum);\n    return 0;\n}\n",
+          "output": "2 30",
+          "states": [
+            {
+              "at": "sum += readings",
+              "cells": [
+                [
+                  "i",
+                  "0"
+                ],
+                [
+                  "count",
+                  "1"
+                ],
+                [
+                  "sum",
+                  "12"
+                ]
+              ]
+            },
+            {
+              "at": "continue",
+              "cells": [
+                [
+                  "i",
+                  "1"
+                ],
+                [
+                  "count",
+                  "1"
+                ],
+                [
+                  "sum",
+                  "12"
+                ]
+              ]
+            },
+            {
+              "at": "sum += readings",
+              "cells": [
+                [
+                  "i",
+                  "2"
+                ],
+                [
+                  "count",
+                  "2"
+                ],
+                [
+                  "sum",
+                  "30"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "report",
+          "title": [
+            "Return the results as one record",
+            "用一条记录返回统计结果"
+          ],
+          "note": [
+            "Start with the first reading as the maximum. Return count, total and maximum together, then divide using a floating-point operand to obtain the mean.",
+            "用第一个读数初始化最大值。将个数、总和及最大值一起返回，再用浮点数相除求平均值。"
+          ],
+          "code": "#include <stdio.h>\n\ntypedef struct {\n    size_t count;\n    int sum;\n    int peak;\n} Stats;\n\n/* count must be at least one. */\nStats measure(const int r[], size_t count) {\n    Stats s = {count, 0, r[0]};\n    for (size_t i = 0; i < count; ++i) {\n        s.sum += r[i];\n        if (r[i] > s.peak) s.peak = r[i];\n    }\n    return s;\n}\n\nint main(void) {\n    int readings[] = {12, 18, 15};\n    Stats s = measure(readings, 3);\n    printf(\"%d %.1f\\n\", s.peak, (double)s.sum / s.count);\n    return 0;\n}\n",
+          "output": "18 15.0",
+          "states": [
+            {
+              "at": "Stats s = {",
+              "cells": [
+                [
+                  "s.peak",
+                  "12"
+                ],
+                [
+                  "s.count",
+                  "3"
+                ]
+              ]
+            },
+            {
+              "at": "if (r[i] > s.peak)",
+              "cells": [
+                [
+                  "i",
+                  "1"
+                ],
+                [
+                  "s.sum",
+                  "30"
+                ],
+                [
+                  "s.peak",
+                  "18"
+                ]
+              ]
+            },
+            {
+              "at": "return s",
+              "cells": [
+                [
+                  "s.count",
+                  "3"
+                ],
+                [
+                  "s.sum",
+                  "45"
+                ],
+                [
+                  "s.peak",
+                  "18"
+                ]
+              ]
+            },
+            {
+              "at": "printf",
+              "cells": [
+                [
+                  "s.peak",
+                  "18"
+                ],
+                [
+                  "45.0 / 3",
+                  "15.0"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "histogram",
+          "title": [
+            "Turn a day of readings into a chart",
+            "把一组读数变成直方图"
+          ],
+          "note": [
+            "Integer division assigns each reading from zero to twenty-nine to a ten-degree bucket. One mark represents one reading in the printed chart.",
+            "把零到二十九度的读数整除以十，就能分入三个温度区间。图表里的每个星号代表一次读数。"
+          ],
+          "code": "#include <stdio.h>\n\nint main(void) {\n    int readings[] = {3, 12, 18, 22};\n    int bins[3] = {0};\n    for (size_t i = 0; i < 4; ++i) {\n        int bucket = readings[i] / 10;\n        ++bins[bucket];\n    }\n    for (int b = 0; b < 3; ++b) {\n        printf(\"%02d \", 10 * b);\n        for (int j = 0; j < bins[b]; ++j) putchar('*');\n        putchar('\\n');\n    }\n    return 0;\n}\n",
+          "output": "00 *\n10 **\n20 *",
+          "states": [
+            {
+              "at": "++bins[bucket]",
+              "cells": [
+                [
+                  "readings[i]",
+                  "3"
+                ],
+                [
+                  "bucket",
+                  "0"
+                ],
+                [
+                  "bins",
+                  "[1, 0, 0]"
+                ]
+              ]
+            },
+            {
+              "at": "++bins[bucket]",
+              "cells": [
+                [
+                  "readings[i]",
+                  "12"
+                ],
+                [
+                  "bucket",
+                  "1"
+                ],
+                [
+                  "bins",
+                  "[1, 1, 0]"
+                ]
+              ]
+            },
+            {
+              "at": "++bins[bucket]",
+              "cells": [
+                [
+                  "readings[i]",
+                  "18"
+                ],
+                [
+                  "bucket",
+                  "1"
+                ],
+                [
+                  "bins",
+                  "[1, 2, 0]"
+                ]
+              ]
+            },
+            {
+              "at": "++bins[bucket]",
+              "cells": [
+                [
+                  "readings[i]",
+                  "22"
+                ],
+                [
+                  "bucket",
+                  "2"
+                ],
+                [
+                  "bins",
+                  "[1, 2, 1]"
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+#include <stdio.h>
+
+int increment(int x) { return x + 1; }
+int square(int x) { return x * x; }
+
+int apply(int value, int (*fn)(int)) {
+    return fn(value);
+}
+
+int main(void) {
+    int a = apply(3, increment);
+    int b = apply(3, square);
+    printf("%d %d\n", a, b);
+    return 0;
+}

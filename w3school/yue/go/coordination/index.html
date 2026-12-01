@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="yue" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>等待、互斥同取消 · Go 圖解教學 · WikiFig</title>
+<meta name="description" content="啟動前先登記兩個任務。每個 goroutine 寫自己嗰格，再叫 Done。Wait 傳返之後，main 就可以按索引讀晒兩格。">
+<link rel="canonical" href="https://wikifig.github.io/w3school/yue/go/coordination/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/trace.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/yue/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/yue/go/">Go</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/yue/go/coordination/">等待、互斥同取消</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="課程大綱"><i class="sidebar-icon" aria-hidden="true"></i><span>課程大綱</span></summary><nav aria-label="課程大綱"><a class="lesson-link" href="/w3school/yue/go/"><span>課程概覽</span></a><section><h3>入門</h3><a class="lesson-link" href="/w3school/yue/go/first-program/"><span class="ordinal">01</span><span>由原始碼去到終端機</span></a><a class="lesson-link" href="/w3school/yue/go/values/"><span class="ordinal">02</span><span>變數、類型同文字</span></a><a class="lesson-link" href="/w3school/yue/go/decisions/"><span class="ordinal">03</span><span>條件分支同迴圈</span></a><a class="lesson-link" href="/w3school/yue/go/functions/"><span class="ordinal">04</span><span>函式、傳返值同閉包</span></a><a class="lesson-link" href="/w3school/yue/go/sequences/"><span class="ordinal">05</span><span>陣列同切片</span></a></section><section><h3>語言用法</h3><a class="lesson-link" href="/w3school/yue/go/records/"><span class="ordinal">06</span><span>映射、結構體同指標</span></a><a class="lesson-link" href="/w3school/yue/go/interfaces/"><span class="ordinal">07</span><span>方法同介面</span></a><a class="lesson-link" href="/w3school/yue/go/errors/"><span class="ordinal">08</span><span>錯誤同延後執行</span></a><a class="lesson-link" href="/w3school/yue/go/generics/"><span class="ordinal">09</span><span>泛型函式同類型</span></a><a class="lesson-link" href="/w3school/yue/go/channels/"><span class="ordinal">10</span><span>Goroutine 同通道</span></a><a class="lesson-link" href="/w3school/yue/go/coordination/" aria-current="page"><span class="ordinal">11</span><span>等待、互斥同取消</span></a><div class="topic-links" role="group" aria-label="呢章嘅主題"><a class="" href="#waitgroup">等齊所有結果先讀</a><a class="" href="#mutex">共同計數點樣避免互相覆蓋？</a><a class="" href="#cancel">點樣收到取消訊號？</a></div></section><section><h3>項目同練習</h3><a class="lesson-link" href="/w3school/yue/go/checks/"><span class="ordinal">12</span><span>輸入、解碼同測試</span></a><a class="lesson-link" href="/w3school/yue/go/projects/"><span class="ordinal">13</span><span>實作：整理一批觀測數據</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>等待、互斥同取消</h1></header><section class="topic-card trace-card" id="waitgroup"><h2>等齊所有結果先讀</h2><p>啟動前先登記兩個任務。每個 goroutine 寫自己嗰格，再叫 Done。Wait 傳返之後，main 就可以按索引讀晒兩格。</p><div class="trace-board"><div class="trace-steps" hidden><button type="button" aria-pressed="false"><span>01</span><code dir="ltr" translate="no"><mark>squares :=</mark> make([]int, len(values))</code></button><button type="button" aria-pressed="false"><span>02</span><code dir="ltr" translate="no"><mark>tasks.Add</mark>(len(values))</code></button><button type="button" aria-pressed="false"><span>03</span><code dir="ltr" translate="no"><mark>tasks.Wait()</mark></code></button><button type="button" aria-pressed="false"><span>04</span><code dir="ltr" translate="no"><mark>fmt.Println</mark>(squares)</code></button></div><div class="trace-display"><div aria-live="polite"><div class="trace-frame"><small>步驟 1 / 4</small><code class="trace-instruction" dir="ltr" translate="no"><mark>squares :=</mark> make([]int, len(values))</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>squares</dt><dd><span class="trace-array"><b>0</b><b>0</b></span></dd></div></dl></div><div class="trace-frame"><small>步驟 2 / 4</small><code class="trace-instruction" dir="ltr" translate="no"><mark>tasks.Add</mark>(len(values))</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>tasks</dt><dd>2</dd></div><div><dt>squares</dt><dd><span class="trace-array"><b>0</b><b>0</b></span></dd></div></dl></div><div class="trace-frame"><small>步驟 3 / 4</small><code class="trace-instruction" dir="ltr" translate="no"><mark>tasks.Wait()</mark></code><dl class="trace-cells" dir="ltr" translate="no"><div class="trace-change"><dt>tasks</dt><dd><small>2 → </small>0</dd></div><div class="trace-change"><dt>squares</dt><dd><small>[0 0] → </small><span class="trace-array"><b>4</b><b>9</b></span></dd></div></dl></div><div class="trace-frame"><small>步驟 4 / 4</small><code class="trace-instruction" dir="ltr" translate="no"><mark>fmt.Println</mark>(squares)</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>stdout</dt><dd><span class="trace-array"><b>4</b><b>9</b></span></dd></div></dl></div></div><div class="trace-controls" hidden><button type="button" data-back aria-label="上一步">‹</button><button type="button" data-forward aria-label="下一步">›</button></div></div></div><details class="trace-output"><summary>估下會輸出乜，再睇結果</summary><pre dir="ltr" translate="no">[4 9]</pre></details><details class="trace-source"><summary>完整原始碼</summary><div><a href="/w3school/assets/examples/go/coordination/waitgroup/main.go.txt" download="main.go">↓ main.go</a><pre dir="ltr" translate="no"><code>package main
+
+import (
+	&quot;fmt&quot;
+	&quot;sync&quot;
+)
+
+func main() {
+	values := []int{2, 3}
+	squares := make([]int, len(values))
+	var tasks sync.WaitGroup
+	tasks.Add(len(values))
+	for i, value := range values {
+		go func(index, n int) {
+			defer tasks.Done()
+			squares[index] = n * n
+		}(i, value)
+	}
+	tasks.Wait()
+	fmt.Println(squares)
+}</code></pre><b>喺自己部電腦執行</b><pre dir="ltr" translate="no"><code>go run main.go</code></pre></div></details></section><section class="topic-card trace-card" id="mutex"><h2>共同計數點樣避免互相覆蓋？</h2><p>互斥鎖令同一時間只有一個 goroutine 可以讀寫計數器。兩個各自加一，所以邊個先攞鎖都唔影響總數。</p><div class="trace-board"><div class="trace-steps" hidden><button type="button" aria-pressed="false"><span>01</span><code dir="ltr" translate="no"><mark>count :=</mark> 0</code></button><button type="button" aria-pressed="false"><span>02</span><code dir="ltr" translate="no"><mark>count++</mark></code></button><button type="button" aria-pressed="false"><span>03</span><code dir="ltr" translate="no"><mark>count++</mark></code></button><button type="button" aria-pressed="false"><span>04</span><code dir="ltr" translate="no"><mark>tasks.Wait()</mark></code></button></div><div class="trace-display"><div aria-live="polite"><div class="trace-frame"><small>步驟 1 / 4</small><code class="trace-instruction" dir="ltr" translate="no"><mark>count :=</mark> 0</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>count</dt><dd>0</dd></div></dl></div><div class="trace-frame"><small>步驟 2 / 4</small><code class="trace-instruction" dir="ltr" translate="no"><mark>count++</mark></code><dl class="trace-cells" dir="ltr" translate="no"><div class="trace-change"><dt>count</dt><dd><small>0 → </small>1</dd></div><div><dt>mutex</dt><dd>locked</dd></div></dl></div><div class="trace-frame"><small>步驟 3 / 4</small><code class="trace-instruction" dir="ltr" translate="no"><mark>count++</mark></code><dl class="trace-cells" dir="ltr" translate="no"><div class="trace-change"><dt>count</dt><dd><small>1 → </small>2</dd></div><div><dt>mutex</dt><dd>locked</dd></div></dl></div><div class="trace-frame"><small>步驟 4 / 4</small><code class="trace-instruction" dir="ltr" translate="no"><mark>tasks.Wait()</mark></code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>tasks</dt><dd>0</dd></div><div><dt>count</dt><dd>2</dd></div></dl></div></div><div class="trace-controls" hidden><button type="button" data-back aria-label="上一步">‹</button><button type="button" data-forward aria-label="下一步">›</button></div></div></div><details class="trace-output"><summary>估下會輸出乜，再睇結果</summary><pre dir="ltr" translate="no">2</pre></details><details class="trace-source"><summary>完整原始碼</summary><div><a href="/w3school/assets/examples/go/coordination/mutex/main.go.txt" download="main.go">↓ main.go</a><pre dir="ltr" translate="no"><code>package main
+
+import (
+	&quot;fmt&quot;
+	&quot;sync&quot;
+)
+
+func main() {
+	var mu sync.Mutex
+	var tasks sync.WaitGroup
+	count := 0
+	tasks.Add(2)
+	for i := 0; i &lt; 2; i++ {
+		go func() {
+			defer tasks.Done()
+			mu.Lock()
+			count++
+			mu.Unlock()
+		}()
+	}
+	tasks.Wait()
+	fmt.Println(count)
+}</code></pre><b>喺自己部電腦執行</b><pre dir="ltr" translate="no"><code>go run main.go</code></pre></div></details></section><section class="topic-card trace-card" id="cancel"><h2>點樣收到取消訊號？</h2><p>叫 cancel 會關閉 context 嘅 Done 通道。之後接收會即刻傳返，Err 會話你知操作因咩停止。</p><div class="trace-board"><div class="trace-steps" hidden><button type="button" aria-pressed="false"><span>01</span><code dir="ltr" translate="no"><mark>fmt.Println(ctx.Err())</mark></code></button><button type="button" aria-pressed="false"><span>02</span><code dir="ltr" translate="no"><mark>cancel()</mark></code></button><button type="button" aria-pressed="false"><span>03</span><code dir="ltr" translate="no"><mark>&lt;-ctx.Done()</mark></code></button></div><div class="trace-display"><div aria-live="polite"><div class="trace-frame"><small>步驟 1 / 3</small><code class="trace-instruction" dir="ltr" translate="no"><mark>fmt.Println(ctx.Err())</mark></code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>ctx.Err()</dt><dd>nil</dd></div></dl></div><div class="trace-frame"><small>步驟 2 / 3</small><code class="trace-instruction" dir="ltr" translate="no"><mark>cancel()</mark></code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>ctx.Done()</dt><dd>closed</dd></div></dl></div><div class="trace-frame"><small>步驟 3 / 3</small><code class="trace-instruction" dir="ltr" translate="no"><mark>&lt;-ctx.Done()</mark></code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>ctx.Err()</dt><dd>context.Canceled</dd></div></dl></div></div><div class="trace-controls" hidden><button type="button" data-back aria-label="上一步">‹</button><button type="button" data-forward aria-label="下一步">›</button></div></div></div><details class="trace-output"><summary>估下會輸出乜，再睇結果</summary><pre dir="ltr" translate="no">&lt;nil&gt;
+context canceled</pre></details><details class="trace-source"><summary>完整原始碼</summary><div><a href="/w3school/assets/examples/go/coordination/cancel/main.go.txt" download="main.go">↓ main.go</a><pre dir="ltr" translate="no"><code>package main
+
+import (
+	&quot;context&quot;
+	&quot;fmt&quot;
+)
+
+func main() {
+	ctx, cancel := context.WithCancel(context.Background())
+	fmt.Println(ctx.Err())
+	cancel()
+	&lt;-ctx.Done()
+	fmt.Println(ctx.Err())
+}</code></pre><b>喺自己部電腦執行</b><pre dir="ltr" translate="no"><code>go run main.go</code></pre></div></details></section><nav class="paging"><a href="/w3school/yue/go/channels/"><small>上一堂課</small>Goroutine 同通道</a><a href="/w3school/yue/go/checks/"><small>下一堂課</small>輸入、解碼同測試</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

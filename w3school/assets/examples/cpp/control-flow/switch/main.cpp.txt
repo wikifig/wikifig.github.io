@@ -1,0 +1,12 @@
+#include <iostream>
+
+int main() {
+    char command = 'U';
+    int floor = 2;
+    switch (command) {
+        case 'U': ++floor; break;
+        case 'D': --floor; break;
+        default: break;
+    }
+    std::cout << floor << '\n';
+}

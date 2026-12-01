@@ -1,0 +1,14 @@
+package main
+
+import (
+	"fmt"
+)
+
+func main() {
+	counts := map[string]int{"moon": 0}
+	value, present := counts["moon"]
+	fmt.Println(value, present)
+	delete(counts, "moon")
+	value, present = counts["moon"]
+	fmt.Println(value, present)
+}

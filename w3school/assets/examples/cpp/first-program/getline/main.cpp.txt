@@ -1,0 +1,10 @@
+#include <iostream>
+#include <string>
+
+int main() {
+    int id = 0;
+    std::string name;
+    if (!(std::cin >> id)) return 1;
+    if (!std::getline(std::cin >> std::ws, name)) return 1;
+    std::cout << id << ": " << name << '\n';
+}

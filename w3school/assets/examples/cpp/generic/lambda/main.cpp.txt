@@ -1,0 +1,8 @@
+#include <iostream>
+
+int main() {
+    int limit = 5;
+    auto passes = [limit](int x) { return x >= limit; };
+    limit = 9;
+    std::cout << std::boolalpha << passes(6) << '\n';
+}

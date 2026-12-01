@@ -1,0 +1,9 @@
+#include <iostream>
+
+int main() {
+    int level = 14;
+    bool above = level >= 10;
+    bool below = level < 20;
+    bool lit = above && below;
+    std::cout << std::boolalpha << lit << '\n';
+}

@@ -1,0 +1,16 @@
+package main
+
+import (
+	"fmt"
+)
+
+func factorial(n uint) uint {
+	if n <= 1 {
+		return 1
+	}
+	return n * factorial(n-1)
+}
+func main() {
+	answer := factorial(3)
+	fmt.Println(answer)
+}

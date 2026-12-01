@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>آرایه‌ها و برش‌ها · آموزش تصویری زبان Go · WikiFig</title>
+<meta name="description" content="آرایه طول ثابت دارد. انتساب آرایهٔ اعداد صحیح تمام اعضایش را کپی می‌کند؛ پس تغییر آرایهٔ دوم به اولی دست نمی‌زند.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/fa/go/sequences/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/trace.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/fa/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/fa/go/">Go</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/fa/go/sequences/">آرایه‌ها و برش‌ها</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="طرح کلی دوره"><i class="sidebar-icon" aria-hidden="true"></i><span>طرح کلی دوره</span></summary><nav aria-label="طرح کلی دوره"><a class="lesson-link" href="/w3school/fa/go/"><span>نمای کلی دوره</span></a><section><h3>گام‌های نخست</h3><a class="lesson-link" href="/w3school/fa/go/first-program/"><span class="ordinal">01</span><span>اجرای برنامهٔ Go</span></a><a class="lesson-link" href="/w3school/fa/go/values/"><span class="ordinal">02</span><span>متغیرها، نوع‌ها و متن</span></a><a class="lesson-link" href="/w3school/fa/go/decisions/"><span class="ordinal">03</span><span>تصمیم‌ها و حلقه‌ها</span></a><a class="lesson-link" href="/w3school/fa/go/functions/"><span class="ordinal">04</span><span>توابع، نتایج و بستارها</span></a><a class="lesson-link" href="/w3school/fa/go/sequences/" aria-current="page"><span class="ordinal">05</span><span>آرایه‌ها و برش‌ها</span></a><div class="topic-links" role="group" aria-label="موضوعات این فصل"><a class="" href="#array">انتساب آرایه اعضای آن را کپی می‌کند</a><a class="" href="#view">برش با آرایهٔ زیرین حافظه مشترک دارد</a><a class="" href="#grow">append چه وقت حافظهٔ تازه می‌گیرد؟</a></div></section><section><h3>کاربرد زبان</h3><a class="lesson-link" href="/w3school/fa/go/records/"><span class="ordinal">06</span><span>نگاشت‌ها، ساختارها و اشاره‌گرها</span></a><a class="lesson-link" href="/w3school/fa/go/interfaces/"><span class="ordinal">07</span><span>متدها و واسط‌ها</span></a><a class="lesson-link" href="/w3school/fa/go/errors/"><span class="ordinal">08</span><span>خطاها و کارهای موکول‌شده</span></a><a class="lesson-link" href="/w3school/fa/go/generics/"><span class="ordinal">09</span><span>توابع و نوع‌های جنریک</span></a><a class="lesson-link" href="/w3school/fa/go/channels/"><span class="ordinal">10</span><span>گوروتین‌ها و کانال‌ها</span></a><a class="lesson-link" href="/w3school/fa/go/coordination/"><span class="ordinal">11</span><span>انتظار، قفل و لغو</span></a></section><section><h3>پروژه‌ها و تمرین‌ها</h3><a class="lesson-link" href="/w3school/fa/go/checks/"><span class="ordinal">12</span><span>ورودی، رمزگشایی و آزمون</span></a><a class="lesson-link" href="/w3school/fa/go/projects/"><span class="ordinal">13</span><span>ساخت زنجیرهٔ پردازش داده</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>آرایه‌ها و برش‌ها</h1></header><section class="topic-card trace-card" id="array"><h2>انتساب آرایه اعضای آن را کپی می‌کند</h2><p>آرایه طول ثابت دارد. انتساب آرایهٔ اعداد صحیح تمام اعضایش را کپی می‌کند؛ پس تغییر آرایهٔ دوم به اولی دست نمی‌زند.</p><div class="trace-board"><div class="trace-steps" hidden><button type="button" aria-pressed="false"><span>01</span><code dir="ltr" translate="no"><mark>a :=</mark> [3]int{2, 4, 8}</code></button><button type="button" aria-pressed="false"><span>02</span><code dir="ltr" translate="no"><mark>b :=</mark> a</code></button><button type="button" aria-pressed="false"><span>03</span><code dir="ltr" translate="no"><mark>b[0] =</mark> 9</code></button></div><div class="trace-display"><div aria-live="polite"><div class="trace-frame"><small>مرحله 1 / 3</small><code class="trace-instruction" dir="ltr" translate="no"><mark>a :=</mark> [3]int{2, 4, 8}</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>a</dt><dd><span class="trace-array"><b>2</b><b>4</b><b>8</b></span></dd></div></dl></div><div class="trace-frame"><small>مرحله 2 / 3</small><code class="trace-instruction" dir="ltr" translate="no"><mark>b :=</mark> a</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>a</dt><dd><span class="trace-array"><b>2</b><b>4</b><b>8</b></span></dd></div><div><dt>b</dt><dd><span class="trace-array"><b>2</b><b>4</b><b>8</b></span></dd></div></dl></div><div class="trace-frame"><small>مرحله 3 / 3</small><code class="trace-instruction" dir="ltr" translate="no"><mark>b[0] =</mark> 9</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>a</dt><dd><span class="trace-array"><b>2</b><b>4</b><b>8</b></span></dd></div><div class="trace-change"><dt>b</dt><dd><small>[2 4 8] → </small><span class="trace-array"><b>9</b><b>4</b><b>8</b></span></dd></div></dl></div></div><div class="trace-controls" hidden><button type="button" data-back aria-label="گام پیشین">‹</button><button type="button" data-forward aria-label="گام بعدی">›</button></div></div></div><details class="trace-output"><summary>خروجی را پیش‌بینی و بررسی کنید</summary><pre dir="ltr" translate="no">[2 4 8] [9 4 8]</pre></details><details class="trace-source"><summary>کد منبع کامل</summary><div><a href="/w3school/assets/examples/go/sequences/array/main.go.txt" download="main.go">↓ main.go</a><pre dir="ltr" translate="no"><code>package main
+
+import (
+	&quot;fmt&quot;
+)
+
+func main() {
+	a := [3]int{2, 4, 8}
+	b := a
+	b[0] = 9
+	fmt.Println(a, b)
+}</code></pre><b>اجرا روی رایانه</b><pre dir="ltr" translate="no"><code>go run main.go</code></pre></div></details></section><section class="topic-card trace-card" id="view"><h2>برش با آرایهٔ زیرین حافظه مشترک دارد</h2><p>کران پایین داخل و کران بالا بیرون بازه است. برش از اندیس یک شروع می‌شود، بنابراین تغییر خانهٔ نخست برش، خانهٔ دوم آرایه را عوض می‌کند.</p><div class="trace-board"><div class="trace-steps" hidden><button type="button" aria-pressed="false"><span>01</span><code dir="ltr" translate="no"><mark>a :=</mark> [4]int{2, 4, 6, 8}</code></button><button type="button" aria-pressed="false"><span>02</span><code dir="ltr" translate="no"><mark>middle :=</mark> a[1:3]</code></button><button type="button" aria-pressed="false"><span>03</span><code dir="ltr" translate="no"><mark>middle[0] =</mark> 9</code></button></div><div class="trace-display"><div aria-live="polite"><div class="trace-frame"><small>مرحله 1 / 3</small><code class="trace-instruction" dir="ltr" translate="no"><mark>a :=</mark> [4]int{2, 4, 6, 8}</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>a</dt><dd><span class="trace-array"><b>2</b><b>4</b><b>6</b><b>8</b></span></dd></div></dl></div><div class="trace-frame"><small>مرحله 2 / 3</small><code class="trace-instruction" dir="ltr" translate="no"><mark>middle :=</mark> a[1:3]</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>middle</dt><dd><span class="trace-array"><b>4</b><b>6</b></span></dd></div><div><dt>len(middle)</dt><dd>2</dd></div></dl></div><div class="trace-frame"><small>مرحله 3 / 3</small><code class="trace-instruction" dir="ltr" translate="no"><mark>middle[0] =</mark> 9</code><dl class="trace-cells" dir="ltr" translate="no"><div class="trace-change"><dt>middle</dt><dd><small>[4 6] → </small><span class="trace-array"><b>9</b><b>6</b></span></dd></div><div><dt>a</dt><dd><span class="trace-array"><b>2</b><b>9</b><b>6</b><b>8</b></span></dd></div></dl></div></div><div class="trace-controls" hidden><button type="button" data-back aria-label="گام پیشین">‹</button><button type="button" data-forward aria-label="گام بعدی">›</button></div></div></div><details class="trace-output"><summary>خروجی را پیش‌بینی و بررسی کنید</summary><pre dir="ltr" translate="no">[9 6] [2 9 6 8]</pre></details><details class="trace-source"><summary>کد منبع کامل</summary><div><a href="/w3school/assets/examples/go/sequences/view/main.go.txt" download="main.go">↓ main.go</a><pre dir="ltr" translate="no"><code>package main
+
+import (
+	&quot;fmt&quot;
+)
+
+func main() {
+	a := [4]int{2, 4, 6, 8}
+	middle := a[1:3]
+	middle[0] = 9
+	fmt.Println(middle, a)
+}</code></pre><b>اجرا روی رایانه</b><pre dir="ltr" translate="no"><code>go run main.go</code></pre></div></details></section><section class="topic-card trace-card" id="grow"><h2>append چه وقت حافظهٔ تازه می‌گیرد؟</h2><p>این برش از ابتدا پر است. افزودن عضو دیگر یک آرایهٔ زیرین تازه می‌سازد و تغییر نتیجه دیگر به آرایهٔ قبلی نمی‌رسد.</p><div class="trace-board"><div class="trace-steps" hidden><button type="button" aria-pressed="false"><span>01</span><code dir="ltr" translate="no"><mark>old :=</mark> []int{3, 5}</code></button><button type="button" aria-pressed="false"><span>02</span><code dir="ltr" translate="no"><mark>grown :=</mark> append(old, 8)</code></button><button type="button" aria-pressed="false"><span>03</span><code dir="ltr" translate="no"><mark>grown[0] =</mark> 9</code></button></div><div class="trace-display"><div aria-live="polite"><div class="trace-frame"><small>مرحله 1 / 3</small><code class="trace-instruction" dir="ltr" translate="no"><mark>old :=</mark> []int{3, 5}</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>len(old)</dt><dd>2</dd></div><div><dt>cap(old)</dt><dd>2</dd></div></dl></div><div class="trace-frame"><small>مرحله 2 / 3</small><code class="trace-instruction" dir="ltr" translate="no"><mark>grown :=</mark> append(old, 8)</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>old</dt><dd><span class="trace-array"><b>3</b><b>5</b></span></dd></div><div><dt>grown</dt><dd><span class="trace-array"><b>3</b><b>5</b><b>8</b></span></dd></div></dl></div><div class="trace-frame"><small>مرحله 3 / 3</small><code class="trace-instruction" dir="ltr" translate="no"><mark>grown[0] =</mark> 9</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>old</dt><dd><span class="trace-array"><b>3</b><b>5</b></span></dd></div><div class="trace-change"><dt>grown</dt><dd><small>[3 5 8] → </small><span class="trace-array"><b>9</b><b>5</b><b>8</b></span></dd></div></dl></div></div><div class="trace-controls" hidden><button type="button" data-back aria-label="گام پیشین">‹</button><button type="button" data-forward aria-label="گام بعدی">›</button></div></div></div><details class="trace-output"><summary>خروجی را پیش‌بینی و بررسی کنید</summary><pre dir="ltr" translate="no">[3 5] [9 5 8]</pre></details><details class="trace-source"><summary>کد منبع کامل</summary><div><a href="/w3school/assets/examples/go/sequences/grow/main.go.txt" download="main.go">↓ main.go</a><pre dir="ltr" translate="no"><code>package main
+
+import (
+	&quot;fmt&quot;
+)
+
+func main() {
+	old := []int{3, 5}
+	grown := append(old, 8)
+	grown[0] = 9
+	fmt.Println(old, grown)
+}</code></pre><b>اجرا روی رایانه</b><pre dir="ltr" translate="no"><code>go run main.go</code></pre></div></details></section><nav class="paging"><a href="/w3school/fa/go/functions/"><small>درس قبلی</small>توابع، نتایج و بستارها</a><a href="/w3school/fa/go/records/"><small>درس بعدی</small>نگاشت‌ها، ساختارها و اشاره‌گرها</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

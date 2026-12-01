@@ -1,0 +1,14 @@
+package main
+
+import (
+	"fmt"
+)
+
+func split(n int) (int, int) {
+	return n / 60, n % 60
+}
+func main() {
+	seconds := 125
+	minutes, remainder := split(seconds)
+	fmt.Println(minutes, remainder)
+}

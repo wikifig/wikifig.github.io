@@ -1,0 +1,18 @@
+#include <stdio.h>
+
+int main(void) {
+    const char *path = "sky-demo.txt";
+    FILE *out = fopen(path, "wx");
+    if (!out) return 1;
+    int failed = fputs("Io\n", out) == EOF;
+    if (fclose(out) == EOF || failed) return 1;
+
+    FILE *in = fopen(path, "r");
+    if (!in) return 1;
+    char word[8];
+    if (fgets(word, sizeof word, in)) fputs(word, stdout);
+    failed = ferror(in);
+    if (fclose(in) == EOF || failed) return 1;
+    if (remove(path) != 0) return 1;
+    return 0;
+}

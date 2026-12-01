@@ -1,0 +1,11 @@
+#include <iostream>
+#include <memory>
+#include <utility>
+
+int main() {
+    auto first = std::make_unique<int>(8);
+    auto second = std::move(first);
+    *second += 1;
+    std::cout << std::boolalpha << (first == nullptr)
+              << ' ' << *second << '\n';
+}

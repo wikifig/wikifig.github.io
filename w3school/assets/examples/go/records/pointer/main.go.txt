@@ -1,0 +1,15 @@
+package main
+
+import (
+	"fmt"
+)
+
+func raise(target *int) {
+	*target += 1
+}
+func main() {
+	level := 4
+	p := &level
+	raise(p)
+	fmt.Println(level)
+}

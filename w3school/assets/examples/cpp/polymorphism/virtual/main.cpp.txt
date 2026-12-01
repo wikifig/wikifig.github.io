@@ -1,0 +1,22 @@
+#include <iostream>
+
+struct Shape {
+    virtual int sides() const = 0;
+    virtual ~Shape() = default;
+};
+struct Triangle : Shape {
+    int sides() const override { return 3; }
+};
+struct Hexagon : Shape {
+    int sides() const override { return 6; }
+};
+
+int edges(const Shape& shape) { return shape.sides(); }
+
+int main() {
+    Triangle triangle;
+    Hexagon hexagon;
+    int a = edges(triangle);
+    int b = edges(hexagon);
+    std::cout << a << ' ' << b << '\n';
+}

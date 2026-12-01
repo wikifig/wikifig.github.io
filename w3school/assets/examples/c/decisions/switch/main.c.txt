@@ -1,0 +1,18 @@
+#include <stdio.h>
+
+int main(void) {
+    char choice = 'W';
+    int step = 0;
+    switch (choice) {
+    case 'E':
+        step = 1;
+        break;
+    case 'W':
+        step = -1;
+        break;
+    default:
+        break;
+    }
+    printf("%d\n", step);
+    return 0;
+}

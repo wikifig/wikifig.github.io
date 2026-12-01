@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="ja" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>ファイル、解析、エラー処理 · 図解で学ぶ C++ · WikiFig</title>
+<meta name="description" content="整数を表す項目は順に読み取れます。単語に当たるとストリームに失敗フラグが立ち、ループが止まります。">
+<link rel="canonical" href="https://wikifig.github.io/w3school/ja/cpp/streams-errors/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/trace.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/ja/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/ja/cpp/">C++</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/ja/cpp/streams-errors/">ファイル、解析、エラー処理</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="コース概要"><i class="sidebar-icon" aria-hidden="true"></i><span>コース概要</span></summary><nav aria-label="コース概要"><a class="lesson-link" href="/w3school/ja/cpp/"><span>コース概要</span></a><section><h3>入門</h3><a class="lesson-link" href="/w3school/ja/cpp/first-program/"><span class="ordinal">01</span><span>コンパイルとテキストの入出力</span></a><a class="lesson-link" href="/w3school/ja/cpp/types/"><span class="ordinal">02</span><span>型、演算、参照</span></a><a class="lesson-link" href="/w3school/ja/cpp/control-flow/"><span class="ordinal">03</span><span>条件分岐とループ</span></a><a class="lesson-link" href="/w3school/ja/cpp/functions/"><span class="ordinal">04</span><span>関数とコールスタック</span></a><a class="lesson-link" href="/w3school/ja/cpp/sequences/"><span class="ordinal">05</span><span>文字列、配列、vector</span></a></section><section><h3>言語の使い方</h3><a class="lesson-link" href="/w3school/ja/cpp/collections/"><span class="ordinal">06</span><span>用途に合うコンテナを選ぶ</span></a><a class="lesson-link" href="/w3school/ja/cpp/classes/"><span class="ordinal">07</span><span>オブジェクト、コンストラクタ、演算子</span></a><a class="lesson-link" href="/w3school/ja/cpp/polymorphism/"><span class="ordinal">08</span><span>継承と動的ディスパッチ</span></a><a class="lesson-link" href="/w3school/ja/cpp/ownership/"><span class="ordinal">09</span><span>ポインタ、寿命、所有権</span></a><a class="lesson-link" href="/w3school/ja/cpp/generic/"><span class="ordinal">10</span><span>テンプレート、イテレータ、ラムダ式</span></a><a class="lesson-link" href="/w3school/ja/cpp/algorithms/"><span class="ordinal">11</span><span>整列、探索、集計</span></a></section><section><h3>プロジェクトと演習</h3><a class="lesson-link" href="/w3school/ja/cpp/streams-errors/" aria-current="page"><span class="ordinal">12</span><span>ファイル、解析、エラー処理</span></a><div class="topic-links" role="group" aria-label="この章のトピック"><a class="" href="#parse">読めない項目まで数を取り出す</a><a class="" href="#file">一時ファイルの先頭に戻る</a><a class="" href="#fstream">ファイルストリームで書いて読み戻す</a><a class="" href="#exception">範囲検査の例外を捕捉する</a></div><a class="lesson-link" href="/w3school/ja/cpp/projects/"><span class="ordinal">13</span><span>3つの小さなプログラム</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>ファイル、解析、エラー処理</h1></header><section class="topic-card trace-card" id="parse"><h2>読めない項目まで数を取り出す</h2><p>整数を表す項目は順に読み取れます。単語に当たるとストリームに失敗フラグが立ち、ループが止まります。</p><div class="trace-board"><div class="trace-steps" hidden><button type="button" aria-pressed="false"><span>01</span><code dir="ltr" translate="no"><mark>total += n</mark>;</code></button><button type="button" aria-pressed="false"><span>02</span><code dir="ltr" translate="no"><mark>total += n</mark>;</code></button><button type="button" aria-pressed="false"><span>03</span><code dir="ltr" translate="no"><mark>std::cout &lt;&lt; total</mark> &lt;&lt; &#x27; &#x27; &lt;&lt; std::boolalpha &lt;&lt; row.fail() &lt;&lt; &#x27;\n&#x27;;</code></button></div><div class="trace-display"><div aria-live="polite"><div class="trace-frame"><small>ステップ 1 / 3</small><code class="trace-instruction" dir="ltr" translate="no"><mark>total += n</mark>;</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>n</dt><dd>4</dd></div><div><dt>total</dt><dd>4</dd></div></dl></div><div class="trace-frame"><small>ステップ 2 / 3</small><code class="trace-instruction" dir="ltr" translate="no"><mark>total += n</mark>;</code><dl class="trace-cells" dir="ltr" translate="no"><div class="trace-change"><dt>n</dt><dd><small>4 → </small>7</dd></div><div class="trace-change"><dt>total</dt><dd><small>4 → </small>11</dd></div></dl></div><div class="trace-frame"><small>ステップ 3 / 3</small><code class="trace-instruction" dir="ltr" translate="no"><mark>std::cout &lt;&lt; total</mark> &lt;&lt; &#x27; &#x27; &lt;&lt; std::boolalpha &lt;&lt; row.fail() &lt;&lt; &#x27;\n&#x27;;</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>row.fail()</dt><dd>true</dd></div><div><dt>total</dt><dd>11</dd></div></dl></div></div><div class="trace-controls" hidden><button type="button" data-back aria-label="前のステップ">‹</button><button type="button" data-forward aria-label="次のステップ">›</button></div></div></div><details class="trace-output"><summary>出力を予想して確かめる</summary><pre dir="ltr" translate="no">11 true</pre></details><details class="trace-source"><summary>ソースコード全体</summary><div><a href="/w3school/assets/examples/cpp/streams-errors/parse/main.cpp.txt" download="main.cpp">↓ main.cpp</a><pre dir="ltr" translate="no"><code>#include &lt;iostream&gt;
+#include &lt;sstream&gt;
+
+int main() {
+    std::istringstream row{&quot;4 7 end&quot;};
+    int total = 0, n = 0;
+    while (row &gt;&gt; n) {
+        total += n;
+    }
+    std::cout &lt;&lt; total &lt;&lt; &#x27; &#x27; &lt;&lt; std::boolalpha &lt;&lt; row.fail() &lt;&lt; &#x27;\n&#x27;;
+}</code></pre><b>自分のパソコンで実行</b><pre dir="ltr" translate="no"><code>c++ -std=c++17 main.cpp -o main &amp;&amp; ./main</code></pre></div></details></section><section class="topic-card trace-card" id="file"><h2>一時ファイルの先頭に戻る</h2><p>一時ファイルに1行書きます。rewind で現在位置を先頭に戻すと、その行をもう一度読めます。</p><div class="trace-board"><div class="trace-steps" hidden><button type="button" aria-pressed="false"><span>01</span><code dir="ltr" translate="no">if (<mark>std::fputs</mark>(&quot;Orbit\n&quot;, file.get()) &lt; 0) return 1;</code></button><button type="button" aria-pressed="false"><span>02</span><code dir="ltr" translate="no"><mark>std::rewind</mark>(file.get());</code></button><button type="button" aria-pressed="false"><span>03</span><code dir="ltr" translate="no">if (!<mark>std::fgets</mark>(line, sizeof line, file.get())) return 1;</code></button></div><div class="trace-display"><div aria-live="polite"><div class="trace-frame"><small>ステップ 1 / 3</small><code class="trace-instruction" dir="ltr" translate="no">if (<mark>std::fputs</mark>(&quot;Orbit\n&quot;, file.get()) &lt; 0) return 1;</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>FILE</dt><dd>Orbit ↵</dd></div><div><dt>position</dt><dd><span class="trace-pointer">→ <b>EOF</b></span></dd></div></dl></div><div class="trace-frame"><small>ステップ 2 / 3</small><code class="trace-instruction" dir="ltr" translate="no"><mark>std::rewind</mark>(file.get());</code><dl class="trace-cells" dir="ltr" translate="no"><div class="trace-change"><dt>position</dt><dd><small>→ EOF → </small><span class="trace-pointer">→ <b>O</b></span></dd></div></dl></div><div class="trace-frame"><small>ステップ 3 / 3</small><code class="trace-instruction" dir="ltr" translate="no">if (!<mark>std::fgets</mark>(line, sizeof line, file.get())) return 1;</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>line</dt><dd>Orbit ↵</dd></div></dl></div></div><div class="trace-controls" hidden><button type="button" data-back aria-label="前のステップ">‹</button><button type="button" data-forward aria-label="次のステップ">›</button></div></div></div><details class="trace-output"><summary>出力を予想して確かめる</summary><pre dir="ltr" translate="no">Orbit</pre></details><details class="trace-source"><summary>ソースコード全体</summary><div><a href="/w3school/assets/examples/cpp/streams-errors/file/main.cpp.txt" download="main.cpp">↓ main.cpp</a><pre dir="ltr" translate="no"><code>#include &lt;iostream&gt;
+#include &lt;cstdio&gt;
+#include &lt;memory&gt;
+
+int main() {
+    using File = std::unique_ptr&lt;std::FILE, int (*)(std::FILE*)&gt;;
+    File file{std::tmpfile(), &amp;std::fclose};
+    if (!file) return 1;
+    if (std::fputs(&quot;Orbit\n&quot;, file.get()) &lt; 0) return 1;
+    std::rewind(file.get());
+    char line[16]{};
+    if (!std::fgets(line, sizeof line, file.get())) return 1;
+    std::cout &lt;&lt; line;
+}</code></pre><b>自分のパソコンで実行</b><pre dir="ltr" translate="no"><code>c++ -std=c++17 main.cpp -o main &amp;&amp; ./main</code></pre></div></details></section><section class="topic-card trace-card" id="fstream"><h2>ファイルストリームで書いて読み戻す</h2><p>この例は新しい作業フォルダで実行します。出力ストリームを閉じるとバッファの内容が書き出され、入力ストリームで同じファイルを開けます。</p><div class="trace-board"><div class="trace-steps" hidden><button type="button" aria-pressed="false"><span>01</span><code dir="ltr" translate="no"><mark>out &lt;&lt; &quot;Blue Moon</mark>\n&quot;;</code></button><button type="button" aria-pressed="false"><span>02</span><code dir="ltr" translate="no"><mark>out.close()</mark>;</code></button><button type="button" aria-pressed="false"><span>03</span><code dir="ltr" translate="no">if (!<mark>std::getline</mark>(in, line)) return 1;</code></button></div><div class="trace-display"><div aria-live="polite"><div class="trace-frame"><small>ステップ 1 / 3</small><code class="trace-instruction" dir="ltr" translate="no"><mark>out &lt;&lt; &quot;Blue Moon</mark>\n&quot;;</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>out</dt><dd>Blue Moon ↵</dd></div></dl></div><div class="trace-frame"><small>ステップ 2 / 3</small><code class="trace-instruction" dir="ltr" translate="no"><mark>out.close()</mark>;</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>wikifig-sample.txt</dt><dd>Blue Moon ↵</dd></div></dl></div><div class="trace-frame"><small>ステップ 3 / 3</small><code class="trace-instruction" dir="ltr" translate="no">if (!<mark>std::getline</mark>(in, line)) return 1;</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>line</dt><dd>Blue Moon</dd></div></dl></div></div><div class="trace-controls" hidden><button type="button" data-back aria-label="前のステップ">‹</button><button type="button" data-forward aria-label="次のステップ">›</button></div></div></div><details class="trace-output"><summary>出力を予想して確かめる</summary><pre dir="ltr" translate="no">Blue Moon</pre></details><details class="trace-source"><summary>ソースコード全体</summary><div><a href="/w3school/assets/examples/cpp/streams-errors/fstream/main.cpp.txt" download="main.cpp">↓ main.cpp</a><pre dir="ltr" translate="no"><code>#include &lt;iostream&gt;
+#include &lt;fstream&gt;
+#include &lt;string&gt;
+
+int main() {
+    const char* path = &quot;wikifig-sample.txt&quot;;
+    std::ofstream out{path};
+    if (!out) return 1;
+    out &lt;&lt; &quot;Blue Moon\n&quot;;
+    out.close();
+    if (!out) return 1;
+    std::ifstream in{path};
+    std::string line;
+    if (!std::getline(in, line)) return 1;
+    std::cout &lt;&lt; line &lt;&lt; &#x27;\n&#x27;;
+}</code></pre><b>自分のパソコンで実行</b><pre dir="ltr" translate="no"><code>c++ -std=c++17 main.cpp -o main &amp;&amp; ./main</code></pre></div></details></section><section class="topic-card trace-card" id="exception"><h2>範囲検査の例外を捕捉する</h2><p>at は要素を返す前に添字を検査します。範囲外なら該当する catch に移り、前に保存した値は残ります。</p><div class="trace-board"><div class="trace-steps" hidden><button type="button" aria-pressed="false"><span>01</span><code dir="ltr" translate="no">int <mark>last = nums.at(0)</mark>;</code></button><button type="button" aria-pressed="false"><span>02</span><code dir="ltr" translate="no">last = <mark>nums.at(3)</mark>;</code></button><button type="button" aria-pressed="false"><span>03</span><code dir="ltr" translate="no">} <mark>catch (</mark>const std::out_of_range&amp;) {</code></button></div><div class="trace-display"><div aria-live="polite"><div class="trace-frame"><small>ステップ 1 / 3</small><code class="trace-instruction" dir="ltr" translate="no">int <mark>last = nums.at(0)</mark>;</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>last</dt><dd>4</dd></div><div><dt>nums.size()</dt><dd>2</dd></div></dl></div><div class="trace-frame"><small>ステップ 2 / 3</small><code class="trace-instruction" dir="ltr" translate="no">last = <mark>nums.at(3)</mark>;</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>index</dt><dd>3</dd></div><div><dt>exception</dt><dd>std::out_of_range</dd></div></dl></div><div class="trace-frame"><small>ステップ 3 / 3</small><code class="trace-instruction" dir="ltr" translate="no">} <mark>catch (</mark>const std::out_of_range&amp;) {</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>last</dt><dd>4</dd></div><div><dt>stdout</dt><dd>range␠</dd></div></dl></div></div><div class="trace-controls" hidden><button type="button" data-back aria-label="前のステップ">‹</button><button type="button" data-forward aria-label="次のステップ">›</button></div></div></div><details class="trace-output"><summary>出力を予想して確かめる</summary><pre dir="ltr" translate="no">range 4</pre></details><details class="trace-source"><summary>ソースコード全体</summary><div><a href="/w3school/assets/examples/cpp/streams-errors/exception/main.cpp.txt" download="main.cpp">↓ main.cpp</a><pre dir="ltr" translate="no"><code>#include &lt;iostream&gt;
+#include &lt;vector&gt;
+#include &lt;stdexcept&gt;
+
+int main() {
+    std::vector&lt;int&gt; nums{4, 9};
+    int last = nums.at(0);
+    try {
+        last = nums.at(3);
+    } catch (const std::out_of_range&amp;) {
+        std::cout &lt;&lt; &quot;range &quot;;
+    }
+    std::cout &lt;&lt; last &lt;&lt; &#x27;\n&#x27;;
+}</code></pre><b>自分のパソコンで実行</b><pre dir="ltr" translate="no"><code>c++ -std=c++17 main.cpp -o main &amp;&amp; ./main</code></pre></div></details></section><nav class="paging"><a href="/w3school/ja/cpp/algorithms/"><small>前回のレッスン</small>整列、探索、集計</a><a href="/w3school/ja/cpp/projects/"><small>次のレッスン</small>3つの小さなプログラム</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

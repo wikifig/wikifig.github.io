@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="ch" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="robots" content="noindex,follow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>Inheritance and dynamic dispatch · C++ in pictures · WikiFig</title>
+<meta name="description" content="The derived constructor forwards the identifier to the base constructor. The finished object combines its inherited accessor with its own width.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/en/cpp/polymorphism/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/trace.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/ch/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/ch/cpp/">C++</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/ch/cpp/polymorphism/">Inheritance and dynamic dispatch</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="Esplikan i klas"><i class="sidebar-icon" aria-hidden="true"></i><span>Esplikan i klas</span></summary><nav aria-label="Esplikan i klas"><a class="lesson-link" href="/w3school/ch/cpp/"><span>Inatan i kurso</span></a><section><h3>Leksion siha I</h3><a class="lesson-link" href="/w3school/ch/cpp/first-program/"><span class="ordinal">01</span><span lang="en" dir="auto">Build a program and exchange text</span></a><a class="lesson-link" href="/w3school/ch/cpp/types/"><span class="ordinal">02</span><span lang="en" dir="auto">Types, arithmetic and references</span></a><a class="lesson-link" href="/w3school/ch/cpp/control-flow/"><span class="ordinal">03</span><span lang="en" dir="auto">Branches and loops</span></a><a class="lesson-link" href="/w3school/ch/cpp/functions/"><span class="ordinal">04</span><span lang="en" dir="auto">Functions and the call stack</span></a><a class="lesson-link" href="/w3school/ch/cpp/sequences/"><span class="ordinal">05</span><span lang="en" dir="auto">Strings, arrays and vectors</span></a></section><section><h3>Leksion siha II</h3><a class="lesson-link" href="/w3school/ch/cpp/collections/"><span class="ordinal">06</span><span lang="en" dir="auto">Choose a collection</span></a><a class="lesson-link" href="/w3school/ch/cpp/classes/"><span class="ordinal">07</span><span lang="en" dir="auto">Objects, constructors and operators</span></a><a class="lesson-link" href="/w3school/ch/cpp/polymorphism/" aria-current="page"><span class="ordinal">08</span><span lang="en" dir="auto">Inheritance and dynamic dispatch</span></a><div class="topic-links" role="group" aria-label="I asunto siha gi este na kapitulu" lang="en" dir="auto"><a class="" href="#base">Initialize the base before the derived part</a><a class="" href="#virtual">Call the override through a base reference</a><a class="" href="#composition">Build an object out of parts</a></div><a class="lesson-link" href="/w3school/ch/cpp/ownership/"><span class="ordinal">09</span><span lang="en" dir="auto">Pointers, lifetimes and ownership</span></a><a class="lesson-link" href="/w3school/ch/cpp/generic/"><span class="ordinal">10</span><span lang="en" dir="auto">Templates, iterators and lambdas</span></a><a class="lesson-link" href="/w3school/ch/cpp/algorithms/"><span class="ordinal">11</span><span lang="en" dir="auto">Sort, search and aggregate</span></a></section><section><h3>Leksion siha III</h3><a class="lesson-link" href="/w3school/ch/cpp/streams-errors/"><span class="ordinal">12</span><span lang="en" dir="auto">Files, parsing and error paths</span></a><a class="lesson-link" href="/w3school/ch/cpp/projects/"><span class="ordinal">13</span><span lang="en" dir="auto">Three small programs</span></a></section></nav></details><main class="course-content"><div class="course-translation"><span lang="en">English</span> → <button type="button" hidden>Chamoru</button> <a class="" href="https://translate.google.com/translate?sl=en&amp;tl=ch&amp;u=https%3A%2F%2Fwikifig.github.io%2Fw3school%2Fen%2Fcpp%2Fpolymorphism%2F">Chamoru · Google Translate</a></div><header class="lesson-head"><h1 lang="en" dir="auto">Inheritance and dynamic dispatch</h1></header><section class="topic-card trace-card" id="base"><h2 lang="en" dir="auto">Initialize the base before the derived part</h2><p lang="en" dir="auto">The derived constructor forwards the identifier to the base constructor. The finished object combines its inherited accessor with its own width.</p><div class="trace-board"><div class="trace-steps" hidden><button type="button" aria-pressed="false"><span>01</span><code dir="ltr" translate="no">explicit Part(int id) : <mark>id_(id)</mark> {}</code></button><button type="button" aria-pressed="false"><span>02</span><code dir="ltr" translate="no">Panel(int id, int w) : Part(id), <mark>width(w)</mark> {}</code></button><button type="button" aria-pressed="false"><span>03</span><code dir="ltr" translate="no"><mark>std::cout &lt;&lt; p.id()</mark> &lt;&lt; &#x27; &#x27; &lt;&lt; p.width &lt;&lt; &#x27;\n&#x27;;</code></button></div><div class="trace-display"><div aria-live="polite"><div class="trace-frame"><small>Pas 1 / 3</small><code class="trace-instruction" dir="ltr" translate="no">explicit Part(int id) : <mark>id_(id)</mark> {}</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>id_</dt><dd>7</dd></div></dl></div><div class="trace-frame"><small>Pas 2 / 3</small><code class="trace-instruction" dir="ltr" translate="no">Panel(int id, int w) : Part(id), <mark>width(w)</mark> {}</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>id_</dt><dd>7</dd></div><div><dt>width</dt><dd>12</dd></div></dl></div><div class="trace-frame"><small>Pas 3 / 3</small><code class="trace-instruction" dir="ltr" translate="no"><mark>std::cout &lt;&lt; p.id()</mark> &lt;&lt; &#x27; &#x27; &lt;&lt; p.width &lt;&lt; &#x27;\n&#x27;;</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>p.id()</dt><dd>7</dd></div><div><dt>p.width</dt><dd>12</dd></div></dl></div></div><div class="trace-controls" hidden><button type="button" data-back aria-label="Pas −1">‹</button><button type="button" data-forward aria-label="Pas +1">›</button></div></div></div><details class="trace-output"><summary>Fa&#x27;nu&#x27;i i risulta</summary><pre dir="ltr" translate="no">7 12</pre></details><details class="trace-source"><summary>C++ na fuetsa</summary><div><a href="/w3school/assets/examples/cpp/polymorphism/base/main.cpp.txt" download="main.cpp">↓ main.cpp</a><pre dir="ltr" translate="no"><code>#include &lt;iostream&gt;
+
+class Part {
+    int id_;
+public:
+    explicit Part(int id) : id_(id) {}
+    int id() const { return id_; }
+};
+
+struct Panel : Part {
+    int width;
+    Panel(int id, int w) : Part(id), width(w) {}
+};
+
+int main() {
+    Panel p{7, 12};
+    std::cout &lt;&lt; p.id() &lt;&lt; &#x27; &#x27; &lt;&lt; p.width &lt;&lt; &#x27;\n&#x27;;
+}</code></pre><b>Fa&#x27;nu&#x27;i i risulta</b><pre dir="ltr" translate="no"><code>c++ -std=c++17 main.cpp -o main &amp;&amp; ./main</code></pre></div></details></section><section class="topic-card trace-card" id="virtual"><h2 lang="en" dir="auto">Call the override through a base reference</h2><p lang="en" dir="auto">A base reference can bind to either shape. The virtual call uses the implementation belonging to the object it currently refers to.</p><div class="trace-board"><div class="trace-steps" hidden><button type="button" aria-pressed="false"><span>01</span><code dir="ltr" translate="no">int sides() const override { <mark>return 3;</mark> }</code></button><button type="button" aria-pressed="false"><span>02</span><code dir="ltr" translate="no">int sides() const override { <mark>return 6;</mark> }</code></button><button type="button" aria-pressed="false"><span>03</span><code dir="ltr" translate="no"><mark>std::cout &lt;&lt; a</mark> &lt;&lt; &#x27; &#x27; &lt;&lt; b &lt;&lt; &#x27;\n&#x27;;</code></button></div><div class="trace-display"><div aria-live="polite"><div class="trace-frame"><small>Pas 1 / 3</small><code class="trace-instruction" dir="ltr" translate="no">int sides() const override { <mark>return 3;</mark> }</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>shape</dt><dd><span class="trace-pointer">→ <b>triangle</b></span></dd></div><div><dt>sides()</dt><dd>3</dd></div></dl></div><div class="trace-frame"><small>Pas 2 / 3</small><code class="trace-instruction" dir="ltr" translate="no">int sides() const override { <mark>return 6;</mark> }</code><dl class="trace-cells" dir="ltr" translate="no"><div class="trace-change"><dt>shape</dt><dd><small>→ triangle → </small><span class="trace-pointer">→ <b>hexagon</b></span></dd></div><div class="trace-change"><dt>sides()</dt><dd><small>3 → </small>6</dd></div></dl></div><div class="trace-frame"><small>Pas 3 / 3</small><code class="trace-instruction" dir="ltr" translate="no"><mark>std::cout &lt;&lt; a</mark> &lt;&lt; &#x27; &#x27; &lt;&lt; b &lt;&lt; &#x27;\n&#x27;;</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>a</dt><dd>3</dd></div><div><dt>b</dt><dd>6</dd></div></dl></div></div><div class="trace-controls" hidden><button type="button" data-back aria-label="Pas −1">‹</button><button type="button" data-forward aria-label="Pas +1">›</button></div></div></div><details class="trace-output"><summary>Fa&#x27;nu&#x27;i i risulta</summary><pre dir="ltr" translate="no">3 6</pre></details><details class="trace-source"><summary>C++ na fuetsa</summary><div><a href="/w3school/assets/examples/cpp/polymorphism/virtual/main.cpp.txt" download="main.cpp">↓ main.cpp</a><pre dir="ltr" translate="no"><code>#include &lt;iostream&gt;
+
+struct Shape {
+    virtual int sides() const = 0;
+    virtual ~Shape() = default;
+};
+struct Triangle : Shape {
+    int sides() const override { return 3; }
+};
+struct Hexagon : Shape {
+    int sides() const override { return 6; }
+};
+
+int edges(const Shape&amp; shape) { return shape.sides(); }
+
+int main() {
+    Triangle triangle;
+    Hexagon hexagon;
+    int a = edges(triangle);
+    int b = edges(hexagon);
+    std::cout &lt;&lt; a &lt;&lt; &#x27; &#x27; &lt;&lt; b &lt;&lt; &#x27;\n&#x27;;
+}</code></pre><b>Fa&#x27;nu&#x27;i i risulta</b><pre dir="ltr" translate="no"><code>c++ -std=c++17 main.cpp -o main &amp;&amp; ./main</code></pre></div></details></section><section class="topic-card trace-card" id="composition"><h2 lang="en" dir="auto">Build an object out of parts</h2><p lang="en" dir="auto">A timer contains a display. Resetting the timer asks that member to draw zero and the timer retains the changed display.</p><div class="trace-board"><div class="trace-steps" hidden><button type="button" aria-pressed="false"><span>01</span><code dir="ltr" translate="no"><mark>Timer timer</mark>{{8}};</code></button><button type="button" aria-pressed="false"><span>02</span><code dir="ltr" translate="no">void reset() { <mark>screen.draw(0)</mark>; }</code></button><button type="button" aria-pressed="false"><span>03</span><code dir="ltr" translate="no">void draw(int n) { <mark>digit = n</mark>; }</code></button></div><div class="trace-display"><div aria-live="polite"><div class="trace-frame"><small>Pas 1 / 3</small><code class="trace-instruction" dir="ltr" translate="no"><mark>Timer timer</mark>{{8}};</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>timer.screen.digit</dt><dd>8</dd></div></dl></div><div class="trace-frame"><small>Pas 2 / 3</small><code class="trace-instruction" dir="ltr" translate="no">void reset() { <mark>screen.draw(0)</mark>; }</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>screen</dt><dd><span class="trace-pointer">→ <b>timer.screen</b></span></dd></div><div><dt>n</dt><dd>0</dd></div></dl></div><div class="trace-frame"><small>Pas 3 / 3</small><code class="trace-instruction" dir="ltr" translate="no">void draw(int n) { <mark>digit = n</mark>; }</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>timer.screen.digit</dt><dd>0</dd></div></dl></div></div><div class="trace-controls" hidden><button type="button" data-back aria-label="Pas −1">‹</button><button type="button" data-forward aria-label="Pas +1">›</button></div></div></div><details class="trace-output"><summary>Fa&#x27;nu&#x27;i i risulta</summary><pre dir="ltr" translate="no">0</pre></details><details class="trace-source"><summary>C++ na fuetsa</summary><div><a href="/w3school/assets/examples/cpp/polymorphism/composition/main.cpp.txt" download="main.cpp">↓ main.cpp</a><pre dir="ltr" translate="no"><code>#include &lt;iostream&gt;
+
+struct Display {
+    int digit;
+    void draw(int n) { digit = n; }
+};
+struct Timer {
+    Display screen;
+    void reset() { screen.draw(0); }
+};
+
+int main() {
+    Timer timer{{8}};
+    timer.reset();
+    std::cout &lt;&lt; timer.screen.digit &lt;&lt; &#x27;\n&#x27;;
+}</code></pre><b>Fa&#x27;nu&#x27;i i risulta</b><pre dir="ltr" translate="no"><code>c++ -std=c++17 main.cpp -o main &amp;&amp; ./main</code></pre></div></details></section><nav class="paging"><a href="/w3school/ch/cpp/classes/"><small>Leksion antes</small><span lang="en" dir="auto">Objects, constructors and operators</span></a><a href="/w3school/ch/cpp/ownership/"><small>sigiente na leksion</small><span lang="en" dir="auto">Pointers, lifetimes and ownership</span></a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

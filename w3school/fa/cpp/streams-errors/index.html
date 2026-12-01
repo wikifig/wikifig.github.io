@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>پرونده، تجزیه و مسیر خطا · آموزش تصویری زبان C++ · WikiFig</title>
+<meta name="description" content="استخراج برای هر عدد صحیح موفق است. رسیدن به یک واژه پرچم خطای جریان را فعال می‌کند و حلقه تمام می‌شود.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/fa/cpp/streams-errors/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/trace.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/fa/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/fa/cpp/">C++</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/fa/cpp/streams-errors/">پرونده، تجزیه و مسیر خطا</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="طرح کلی دوره"><i class="sidebar-icon" aria-hidden="true"></i><span>طرح کلی دوره</span></summary><nav aria-label="طرح کلی دوره"><a class="lesson-link" href="/w3school/fa/cpp/"><span>نمای کلی دوره</span></a><section><h3>گام‌های نخست</h3><a class="lesson-link" href="/w3school/fa/cpp/first-program/"><span class="ordinal">01</span><span>ساخت برنامه و تبادل متن</span></a><a class="lesson-link" href="/w3school/fa/cpp/types/"><span class="ordinal">02</span><span>نوع، محاسبه و ارجاع</span></a><a class="lesson-link" href="/w3school/fa/cpp/control-flow/"><span class="ordinal">03</span><span>انشعاب و حلقه</span></a><a class="lesson-link" href="/w3school/fa/cpp/functions/"><span class="ordinal">04</span><span>توابع و پشتهٔ فراخوانی</span></a><a class="lesson-link" href="/w3school/fa/cpp/sequences/"><span class="ordinal">05</span><span>رشته‌ها، آرایه‌ها و بردارها</span></a></section><section><h3>کاربرد زبان</h3><a class="lesson-link" href="/w3school/fa/cpp/collections/"><span class="ordinal">06</span><span>انتخاب ظرف داده</span></a><a class="lesson-link" href="/w3school/fa/cpp/classes/"><span class="ordinal">07</span><span>اشیا، سازنده‌ها و عملگرها</span></a><a class="lesson-link" href="/w3school/fa/cpp/polymorphism/"><span class="ordinal">08</span><span>وراثت و انتخاب روش در زمان اجرا</span></a><a class="lesson-link" href="/w3school/fa/cpp/ownership/"><span class="ordinal">09</span><span>اشاره‌گرها، طول عمر و مالکیت</span></a><a class="lesson-link" href="/w3school/fa/cpp/generic/"><span class="ordinal">10</span><span>قالب‌ها، پیمایشگرها و لامبداها</span></a><a class="lesson-link" href="/w3school/fa/cpp/algorithms/"><span class="ordinal">11</span><span>مرتب‌سازی، جست‌وجو و تجمیع</span></a></section><section><h3>پروژه‌ها و تمرین‌ها</h3><a class="lesson-link" href="/w3school/fa/cpp/streams-errors/" aria-current="page"><span class="ordinal">12</span><span>پرونده، تجزیه و مسیر خطا</span></a><div class="topic-links" role="group" aria-label="موضوعات این فصل"><a class="" href="#parse">خواندن تا نخستین دادهٔ نامعتبر</a><a class="" href="#file">بازگشت به ابتدای پروندهٔ موقت</a><a class="" href="#fstream">نوشتن و خواندن متن با جریان پرونده</a><a class="" href="#exception">گرفتن خطای اندیس خارج از محدوده</a></div><a class="lesson-link" href="/w3school/fa/cpp/projects/"><span class="ordinal">13</span><span>سه برنامهٔ کوچک</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>پرونده، تجزیه و مسیر خطا</h1></header><section class="topic-card trace-card" id="parse"><h2>خواندن تا نخستین دادهٔ نامعتبر</h2><p>استخراج برای هر عدد صحیح موفق است. رسیدن به یک واژه پرچم خطای جریان را فعال می‌کند و حلقه تمام می‌شود.</p><div class="trace-board"><div class="trace-steps" hidden><button type="button" aria-pressed="false"><span>01</span><code dir="ltr" translate="no"><mark>total += n</mark>;</code></button><button type="button" aria-pressed="false"><span>02</span><code dir="ltr" translate="no"><mark>total += n</mark>;</code></button><button type="button" aria-pressed="false"><span>03</span><code dir="ltr" translate="no"><mark>std::cout &lt;&lt; total</mark> &lt;&lt; &#x27; &#x27; &lt;&lt; std::boolalpha &lt;&lt; row.fail() &lt;&lt; &#x27;\n&#x27;;</code></button></div><div class="trace-display"><div aria-live="polite"><div class="trace-frame"><small>مرحله 1 / 3</small><code class="trace-instruction" dir="ltr" translate="no"><mark>total += n</mark>;</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>n</dt><dd>4</dd></div><div><dt>total</dt><dd>4</dd></div></dl></div><div class="trace-frame"><small>مرحله 2 / 3</small><code class="trace-instruction" dir="ltr" translate="no"><mark>total += n</mark>;</code><dl class="trace-cells" dir="ltr" translate="no"><div class="trace-change"><dt>n</dt><dd><small>4 → </small>7</dd></div><div class="trace-change"><dt>total</dt><dd><small>4 → </small>11</dd></div></dl></div><div class="trace-frame"><small>مرحله 3 / 3</small><code class="trace-instruction" dir="ltr" translate="no"><mark>std::cout &lt;&lt; total</mark> &lt;&lt; &#x27; &#x27; &lt;&lt; std::boolalpha &lt;&lt; row.fail() &lt;&lt; &#x27;\n&#x27;;</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>row.fail()</dt><dd>true</dd></div><div><dt>total</dt><dd>11</dd></div></dl></div></div><div class="trace-controls" hidden><button type="button" data-back aria-label="گام پیشین">‹</button><button type="button" data-forward aria-label="گام بعدی">›</button></div></div></div><details class="trace-output"><summary>خروجی را پیش‌بینی و بررسی کنید</summary><pre dir="ltr" translate="no">11 true</pre></details><details class="trace-source"><summary>کد منبع کامل</summary><div><a href="/w3school/assets/examples/cpp/streams-errors/parse/main.cpp.txt" download="main.cpp">↓ main.cpp</a><pre dir="ltr" translate="no"><code>#include &lt;iostream&gt;
+#include &lt;sstream&gt;
+
+int main() {
+    std::istringstream row{&quot;4 7 end&quot;};
+    int total = 0, n = 0;
+    while (row &gt;&gt; n) {
+        total += n;
+    }
+    std::cout &lt;&lt; total &lt;&lt; &#x27; &#x27; &lt;&lt; std::boolalpha &lt;&lt; row.fail() &lt;&lt; &#x27;\n&#x27;;
+}</code></pre><b>اجرا روی رایانه</b><pre dir="ltr" translate="no"><code>c++ -std=c++17 main.cpp -o main &amp;&amp; ./main</code></pre></div></details></section><section class="topic-card trace-card" id="file"><h2>بازگشت به ابتدای پروندهٔ موقت</h2><p>برنامه در پروندهٔ موقت یک خط می‌نویسد. با برگرداندن موقعیت خواندن به ابتدا، همان خط دوباره قابل خواندن است.</p><div class="trace-board"><div class="trace-steps" hidden><button type="button" aria-pressed="false"><span>01</span><code dir="ltr" translate="no">if (<mark>std::fputs</mark>(&quot;Orbit\n&quot;, file.get()) &lt; 0) return 1;</code></button><button type="button" aria-pressed="false"><span>02</span><code dir="ltr" translate="no"><mark>std::rewind</mark>(file.get());</code></button><button type="button" aria-pressed="false"><span>03</span><code dir="ltr" translate="no">if (!<mark>std::fgets</mark>(line, sizeof line, file.get())) return 1;</code></button></div><div class="trace-display"><div aria-live="polite"><div class="trace-frame"><small>مرحله 1 / 3</small><code class="trace-instruction" dir="ltr" translate="no">if (<mark>std::fputs</mark>(&quot;Orbit\n&quot;, file.get()) &lt; 0) return 1;</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>FILE</dt><dd>Orbit ↵</dd></div><div><dt>position</dt><dd><span class="trace-pointer">→ <b>EOF</b></span></dd></div></dl></div><div class="trace-frame"><small>مرحله 2 / 3</small><code class="trace-instruction" dir="ltr" translate="no"><mark>std::rewind</mark>(file.get());</code><dl class="trace-cells" dir="ltr" translate="no"><div class="trace-change"><dt>position</dt><dd><small>→ EOF → </small><span class="trace-pointer">→ <b>O</b></span></dd></div></dl></div><div class="trace-frame"><small>مرحله 3 / 3</small><code class="trace-instruction" dir="ltr" translate="no">if (!<mark>std::fgets</mark>(line, sizeof line, file.get())) return 1;</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>line</dt><dd>Orbit ↵</dd></div></dl></div></div><div class="trace-controls" hidden><button type="button" data-back aria-label="گام پیشین">‹</button><button type="button" data-forward aria-label="گام بعدی">›</button></div></div></div><details class="trace-output"><summary>خروجی را پیش‌بینی و بررسی کنید</summary><pre dir="ltr" translate="no">Orbit</pre></details><details class="trace-source"><summary>کد منبع کامل</summary><div><a href="/w3school/assets/examples/cpp/streams-errors/file/main.cpp.txt" download="main.cpp">↓ main.cpp</a><pre dir="ltr" translate="no"><code>#include &lt;iostream&gt;
+#include &lt;cstdio&gt;
+#include &lt;memory&gt;
+
+int main() {
+    using File = std::unique_ptr&lt;std::FILE, int (*)(std::FILE*)&gt;;
+    File file{std::tmpfile(), &amp;std::fclose};
+    if (!file) return 1;
+    if (std::fputs(&quot;Orbit\n&quot;, file.get()) &lt; 0) return 1;
+    std::rewind(file.get());
+    char line[16]{};
+    if (!std::fgets(line, sizeof line, file.get())) return 1;
+    std::cout &lt;&lt; line;
+}</code></pre><b>اجرا روی رایانه</b><pre dir="ltr" translate="no"><code>c++ -std=c++17 main.cpp -o main &amp;&amp; ./main</code></pre></div></details></section><section class="topic-card trace-card" id="fstream"><h2>نوشتن و خواندن متن با جریان پرونده</h2><p>مثال را در پوشهٔ کاری تازه اجرا کنید. بستن جریان خروجی داده‌های بافرشده را می‌نویسد؛ سپس جریان ورودی پرونده را با نام باز می‌کند.</p><div class="trace-board"><div class="trace-steps" hidden><button type="button" aria-pressed="false"><span>01</span><code dir="ltr" translate="no"><mark>out &lt;&lt; &quot;Blue Moon</mark>\n&quot;;</code></button><button type="button" aria-pressed="false"><span>02</span><code dir="ltr" translate="no"><mark>out.close()</mark>;</code></button><button type="button" aria-pressed="false"><span>03</span><code dir="ltr" translate="no">if (!<mark>std::getline</mark>(in, line)) return 1;</code></button></div><div class="trace-display"><div aria-live="polite"><div class="trace-frame"><small>مرحله 1 / 3</small><code class="trace-instruction" dir="ltr" translate="no"><mark>out &lt;&lt; &quot;Blue Moon</mark>\n&quot;;</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>out</dt><dd>Blue Moon ↵</dd></div></dl></div><div class="trace-frame"><small>مرحله 2 / 3</small><code class="trace-instruction" dir="ltr" translate="no"><mark>out.close()</mark>;</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>wikifig-sample.txt</dt><dd>Blue Moon ↵</dd></div></dl></div><div class="trace-frame"><small>مرحله 3 / 3</small><code class="trace-instruction" dir="ltr" translate="no">if (!<mark>std::getline</mark>(in, line)) return 1;</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>line</dt><dd>Blue Moon</dd></div></dl></div></div><div class="trace-controls" hidden><button type="button" data-back aria-label="گام پیشین">‹</button><button type="button" data-forward aria-label="گام بعدی">›</button></div></div></div><details class="trace-output"><summary>خروجی را پیش‌بینی و بررسی کنید</summary><pre dir="ltr" translate="no">Blue Moon</pre></details><details class="trace-source"><summary>کد منبع کامل</summary><div><a href="/w3school/assets/examples/cpp/streams-errors/fstream/main.cpp.txt" download="main.cpp">↓ main.cpp</a><pre dir="ltr" translate="no"><code>#include &lt;iostream&gt;
+#include &lt;fstream&gt;
+#include &lt;string&gt;
+
+int main() {
+    const char* path = &quot;wikifig-sample.txt&quot;;
+    std::ofstream out{path};
+    if (!out) return 1;
+    out &lt;&lt; &quot;Blue Moon\n&quot;;
+    out.close();
+    if (!out) return 1;
+    std::ifstream in{path};
+    std::string line;
+    if (!std::getline(in, line)) return 1;
+    std::cout &lt;&lt; line &lt;&lt; &#x27;\n&#x27;;
+}</code></pre><b>اجرا روی رایانه</b><pre dir="ltr" translate="no"><code>c++ -std=c++17 main.cpp -o main &amp;&amp; ./main</code></pre></div></details></section><section class="topic-card trace-card" id="exception"><h2>گرفتن خطای اندیس خارج از محدوده</h2><p>at پیش از برگرداندن عضو اندیس را می‌سنجد. دسترسی ناموفق اجرا را به کنترل‌کنندهٔ مناسب می‌برد و نتیجهٔ قبلی حفظ می‌شود.</p><div class="trace-board"><div class="trace-steps" hidden><button type="button" aria-pressed="false"><span>01</span><code dir="ltr" translate="no">int <mark>last = nums.at(0)</mark>;</code></button><button type="button" aria-pressed="false"><span>02</span><code dir="ltr" translate="no">last = <mark>nums.at(3)</mark>;</code></button><button type="button" aria-pressed="false"><span>03</span><code dir="ltr" translate="no">} <mark>catch (</mark>const std::out_of_range&amp;) {</code></button></div><div class="trace-display"><div aria-live="polite"><div class="trace-frame"><small>مرحله 1 / 3</small><code class="trace-instruction" dir="ltr" translate="no">int <mark>last = nums.at(0)</mark>;</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>last</dt><dd>4</dd></div><div><dt>nums.size()</dt><dd>2</dd></div></dl></div><div class="trace-frame"><small>مرحله 2 / 3</small><code class="trace-instruction" dir="ltr" translate="no">last = <mark>nums.at(3)</mark>;</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>index</dt><dd>3</dd></div><div><dt>exception</dt><dd>std::out_of_range</dd></div></dl></div><div class="trace-frame"><small>مرحله 3 / 3</small><code class="trace-instruction" dir="ltr" translate="no">} <mark>catch (</mark>const std::out_of_range&amp;) {</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>last</dt><dd>4</dd></div><div><dt>stdout</dt><dd>range␠</dd></div></dl></div></div><div class="trace-controls" hidden><button type="button" data-back aria-label="گام پیشین">‹</button><button type="button" data-forward aria-label="گام بعدی">›</button></div></div></div><details class="trace-output"><summary>خروجی را پیش‌بینی و بررسی کنید</summary><pre dir="ltr" translate="no">range 4</pre></details><details class="trace-source"><summary>کد منبع کامل</summary><div><a href="/w3school/assets/examples/cpp/streams-errors/exception/main.cpp.txt" download="main.cpp">↓ main.cpp</a><pre dir="ltr" translate="no"><code>#include &lt;iostream&gt;
+#include &lt;vector&gt;
+#include &lt;stdexcept&gt;
+
+int main() {
+    std::vector&lt;int&gt; nums{4, 9};
+    int last = nums.at(0);
+    try {
+        last = nums.at(3);
+    } catch (const std::out_of_range&amp;) {
+        std::cout &lt;&lt; &quot;range &quot;;
+    }
+    std::cout &lt;&lt; last &lt;&lt; &#x27;\n&#x27;;
+}</code></pre><b>اجرا روی رایانه</b><pre dir="ltr" translate="no"><code>c++ -std=c++17 main.cpp -o main &amp;&amp; ./main</code></pre></div></details></section><nav class="paging"><a href="/w3school/fa/cpp/algorithms/"><small>درس قبلی</small>مرتب‌سازی، جست‌وجو و تجمیع</a><a href="/w3school/fa/cpp/projects/"><small>درس بعدی</small>سه برنامهٔ کوچک</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

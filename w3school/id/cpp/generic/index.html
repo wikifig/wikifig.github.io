@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="id" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>Templat, iterator, dan lambda · Belajar C++ dengan diagram · WikiFig</title>
+<meta name="description" content="Kompiler menyimpulkan tipe dari setiap pasangan argumen. Untuk string, pembandingan memakai urutan leksikografis.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/id/cpp/generic/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/trace.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/id/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/id/cpp/">C++</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/id/cpp/generic/">Templat, iterator, dan lambda</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="Garis besar kursus"><i class="sidebar-icon" aria-hidden="true"></i><span>Garis besar kursus</span></summary><nav aria-label="Garis besar kursus"><a class="lesson-link" href="/w3school/id/cpp/"><span>Ikhtisar kursus</span></a><section><h3>Langkah awal</h3><a class="lesson-link" href="/w3school/id/cpp/first-program/"><span class="ordinal">01</span><span>Kompilasi program dan pertukaran teks</span></a><a class="lesson-link" href="/w3school/id/cpp/types/"><span class="ordinal">02</span><span>Tipe, aritmetika, dan referensi</span></a><a class="lesson-link" href="/w3school/id/cpp/control-flow/"><span class="ordinal">03</span><span>Cabang dan perulangan</span></a><a class="lesson-link" href="/w3school/id/cpp/functions/"><span class="ordinal">04</span><span>Fungsi dan tumpukan pemanggilan</span></a><a class="lesson-link" href="/w3school/id/cpp/sequences/"><span class="ordinal">05</span><span>String, larik, dan vektor</span></a></section><section><h3>Teknik pemrograman</h3><a class="lesson-link" href="/w3school/id/cpp/collections/"><span class="ordinal">06</span><span>Memilih kontainer</span></a><a class="lesson-link" href="/w3school/id/cpp/classes/"><span class="ordinal">07</span><span>Objek, konstruktor, dan operator</span></a><a class="lesson-link" href="/w3school/id/cpp/polymorphism/"><span class="ordinal">08</span><span>Pewarisan dan pemilihan metode saat berjalan</span></a><a class="lesson-link" href="/w3school/id/cpp/ownership/"><span class="ordinal">09</span><span>Pointer, masa hidup, dan kepemilikan</span></a><a class="lesson-link" href="/w3school/id/cpp/generic/" aria-current="page"><span class="ordinal">10</span><span>Templat, iterator, dan lambda</span></a><div class="topic-links" role="group" aria-label="Topik dalam bab ini"><a class="" href="#template">Gunakan satu fungsi untuk dua tipe</a><a class="" href="#iterators">Gerakkan iterator di dalam rentang</a><a class="" href="#lambda">Tangkap ambang dalam fungsi penguji</a></div><a class="lesson-link" href="/w3school/id/cpp/algorithms/"><span class="ordinal">11</span><span>Mengurutkan, mencari, dan mengakumulasi</span></a></section><section><h3>Proyek dan latihan</h3><a class="lesson-link" href="/w3school/id/cpp/streams-errors/"><span class="ordinal">12</span><span>Berkas, penguraian, dan jalur kesalahan</span></a><a class="lesson-link" href="/w3school/id/cpp/projects/"><span class="ordinal">13</span><span>Tiga program kecil</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>Templat, iterator, dan lambda</h1></header><section class="topic-card trace-card" id="template"><h2>Gunakan satu fungsi untuk dua tipe</h2><p>Kompiler menyimpulkan tipe dari setiap pasangan argumen. Untuk string, pembandingan memakai urutan leksikografis.</p><div class="trace-board"><div class="trace-steps" hidden><button type="button" aria-pressed="false"><span>01</span><code dir="ltr" translate="no"><mark>return a &lt; b</mark> ? b : a;</code></button><button type="button" aria-pressed="false"><span>02</span><code dir="ltr" translate="no"><mark>return a &lt; b</mark> ? b : a;</code></button><button type="button" aria-pressed="false"><span>03</span><code dir="ltr" translate="no"><mark>std::cout &lt;&lt; points</mark> &lt;&lt; &#x27; &#x27; &lt;&lt; tag &lt;&lt; &#x27;\n&#x27;;</code></button></div><div class="trace-display"><div aria-live="polite"><div class="trace-frame"><small>Langkah 1 / 3</small><code class="trace-instruction" dir="ltr" translate="no"><mark>return a &lt; b</mark> ? b : a;</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>T</dt><dd>int</dd></div><div><dt>a</dt><dd>4</dd></div><div><dt>b</dt><dd>9</dd></div></dl></div><div class="trace-frame"><small>Langkah 2 / 3</small><code class="trace-instruction" dir="ltr" translate="no"><mark>return a &lt; b</mark> ? b : a;</code><dl class="trace-cells" dir="ltr" translate="no"><div class="trace-change"><dt>T</dt><dd><small>int → </small>std::string</dd></div><div class="trace-change"><dt>a</dt><dd><small>4 → </small>ant</dd></div><div class="trace-change"><dt>b</dt><dd><small>9 → </small>bee</dd></div></dl></div><div class="trace-frame"><small>Langkah 3 / 3</small><code class="trace-instruction" dir="ltr" translate="no"><mark>std::cout &lt;&lt; points</mark> &lt;&lt; &#x27; &#x27; &lt;&lt; tag &lt;&lt; &#x27;\n&#x27;;</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>points</dt><dd>9</dd></div><div><dt>tag</dt><dd>bee</dd></div></dl></div></div><div class="trace-controls" hidden><button type="button" data-back aria-label="Langkah sebelumnya">‹</button><button type="button" data-forward aria-label="Langkah berikutnya">›</button></div></div></div><details class="trace-output"><summary>Tebak keluarannya lalu periksa</summary><pre dir="ltr" translate="no">9 bee</pre></details><details class="trace-source"><summary>Kode sumber lengkap</summary><div><a href="/w3school/assets/examples/cpp/generic/template/main.cpp.txt" download="main.cpp">↓ main.cpp</a><pre dir="ltr" translate="no"><code>#include &lt;iostream&gt;
+#include &lt;string&gt;
+
+template&lt;class T&gt;
+T larger(T a, T b) {
+    return a &lt; b ? b : a;
+}
+
+int main() {
+    int points = larger(4, 9);
+    std::string tag = larger(std::string{&quot;ant&quot;}, std::string{&quot;bee&quot;});
+    std::cout &lt;&lt; points &lt;&lt; &#x27; &#x27; &lt;&lt; tag &lt;&lt; &#x27;\n&#x27;;
+}</code></pre><b>Jalankan di komputer</b><pre dir="ltr" translate="no"><code>c++ -std=c++17 main.cpp -o main &amp;&amp; ./main</code></pre></div></details></section><section class="topic-card trace-card" id="iterators"><h2>Gerakkan iterator di dalam rentang</h2><p>begin menunjuk elemen pertama. end menandai posisi sesudah elemen terakhir. Periksa end sebelum melakukan dereferensi.</p><div class="trace-board"><div class="trace-steps" hidden><button type="button" aria-pressed="false"><span>01</span><code dir="ltr" translate="no">auto <mark>it = nums.begin()</mark>;</code></button><button type="button" aria-pressed="false"><span>02</span><code dir="ltr" translate="no"><mark>++it;</mark></code></button><button type="button" aria-pressed="false"><span>03</span><code dir="ltr" translate="no"><mark>++it;</mark></code></button></div><div class="trace-display"><div aria-live="polite"><div class="trace-frame"><small>Langkah 1 / 3</small><code class="trace-instruction" dir="ltr" translate="no">auto <mark>it = nums.begin()</mark>;</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>it</dt><dd><span class="trace-pointer">→ <b>nums[0]</b></span></dd></div><div><dt>*it</dt><dd>3</dd></div></dl></div><div class="trace-frame"><small>Langkah 2 / 3</small><code class="trace-instruction" dir="ltr" translate="no"><mark>++it;</mark></code><dl class="trace-cells" dir="ltr" translate="no"><div class="trace-change"><dt>it</dt><dd><small>→ nums[0] → </small><span class="trace-pointer">→ <b>nums[1]</b></span></dd></div><div class="trace-change"><dt>*it</dt><dd><small>3 → </small>8</dd></div></dl></div><div class="trace-frame"><small>Langkah 3 / 3</small><code class="trace-instruction" dir="ltr" translate="no"><mark>++it;</mark></code><dl class="trace-cells" dir="ltr" translate="no"><div class="trace-change"><dt>it</dt><dd><small>→ nums[1] → </small>nums.end()</dd></div><div><dt>it != nums.end()</dt><dd>false</dd></div></dl></div></div><div class="trace-controls" hidden><button type="button" data-back aria-label="Langkah sebelumnya">‹</button><button type="button" data-forward aria-label="Langkah berikutnya">›</button></div></div></div><details class="trace-output"><summary>Tebak keluarannya lalu periksa</summary><pre dir="ltr" translate="no">3
+8</pre></details><details class="trace-source"><summary>Kode sumber lengkap</summary><div><a href="/w3school/assets/examples/cpp/generic/iterators/main.cpp.txt" download="main.cpp">↓ main.cpp</a><pre dir="ltr" translate="no"><code>#include &lt;iostream&gt;
+#include &lt;vector&gt;
+
+int main() {
+    std::vector&lt;int&gt; nums{3, 8};
+    auto it = nums.begin();
+    while (it != nums.end()) {
+        std::cout &lt;&lt; *it &lt;&lt; &#x27;\n&#x27;;
+        ++it;
+    }
+}</code></pre><b>Jalankan di komputer</b><pre dir="ltr" translate="no"><code>c++ -std=c++17 main.cpp -o main &amp;&amp; ./main</code></pre></div></details></section><section class="topic-card trace-card" id="lambda"><h2>Tangkap ambang dalam fungsi penguji</h2><p>Lambda menangkap ambang sebagai salinan nilai. Mengubah variabel asli sesudahnya tidak mengubah ambang tersimpan yang bernilai lima.</p><div class="trace-board"><div class="trace-steps" hidden><button type="button" aria-pressed="false"><span>01</span><code dir="ltr" translate="no"><mark>auto passes</mark> = [limit](int x) { return x &gt;= limit; };</code></button><button type="button" aria-pressed="false"><span>02</span><code dir="ltr" translate="no"><mark>limit = 9</mark>;</code></button><button type="button" aria-pressed="false"><span>03</span><code dir="ltr" translate="no">auto passes = [limit](int x) { <mark>return x &gt;= limit</mark>; };</code></button></div><div class="trace-display"><div aria-live="polite"><div class="trace-frame"><small>Langkah 1 / 3</small><code class="trace-instruction" dir="ltr" translate="no"><mark>auto passes</mark> = [limit](int x) { return x &gt;= limit; };</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>limit</dt><dd>5</dd></div><div><dt>passes.limit</dt><dd>5</dd></div></dl></div><div class="trace-frame"><small>Langkah 2 / 3</small><code class="trace-instruction" dir="ltr" translate="no"><mark>limit = 9</mark>;</code><dl class="trace-cells" dir="ltr" translate="no"><div class="trace-change"><dt>limit</dt><dd><small>5 → </small>9</dd></div><div><dt>passes.limit</dt><dd>5</dd></div></dl></div><div class="trace-frame"><small>Langkah 3 / 3</small><code class="trace-instruction" dir="ltr" translate="no">auto passes = [limit](int x) { <mark>return x &gt;= limit</mark>; };</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>x</dt><dd>6</dd></div><div><dt>6 &gt;= 5</dt><dd>true</dd></div></dl></div></div><div class="trace-controls" hidden><button type="button" data-back aria-label="Langkah sebelumnya">‹</button><button type="button" data-forward aria-label="Langkah berikutnya">›</button></div></div></div><details class="trace-output"><summary>Tebak keluarannya lalu periksa</summary><pre dir="ltr" translate="no">true</pre></details><details class="trace-source"><summary>Kode sumber lengkap</summary><div><a href="/w3school/assets/examples/cpp/generic/lambda/main.cpp.txt" download="main.cpp">↓ main.cpp</a><pre dir="ltr" translate="no"><code>#include &lt;iostream&gt;
+
+int main() {
+    int limit = 5;
+    auto passes = [limit](int x) { return x &gt;= limit; };
+    limit = 9;
+    std::cout &lt;&lt; std::boolalpha &lt;&lt; passes(6) &lt;&lt; &#x27;\n&#x27;;
+}</code></pre><b>Jalankan di komputer</b><pre dir="ltr" translate="no"><code>c++ -std=c++17 main.cpp -o main &amp;&amp; ./main</code></pre></div></details></section><nav class="paging"><a href="/w3school/id/cpp/ownership/"><small>Pelajaran sebelumnya</small>Pointer, masa hidup, dan kepemilikan</a><a href="/w3school/id/cpp/algorithms/"><small>Pelajaran selanjutnya</small>Mengurutkan, mencari, dan mengakumulasi</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

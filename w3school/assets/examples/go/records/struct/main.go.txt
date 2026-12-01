@@ -1,0 +1,17 @@
+package main
+
+import (
+	"fmt"
+)
+
+type Reading struct {
+	Site  string
+	Level int
+}
+
+func main() {
+	first := Reading{Site: "A", Level: 4}
+	next := first
+	next.Level++
+	fmt.Println(first.Level, next.Level)
+}

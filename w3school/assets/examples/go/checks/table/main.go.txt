@@ -1,0 +1,23 @@
+package main
+
+import (
+	"fmt"
+	"testing"
+)
+
+func clamp(n int) int { return min(10, max(0, n)) }
+
+var cases = []struct{ input, want int }{{-1, 0}, {5, 5}, {11, 10}}
+
+func TestClamp(t *testing.T) {
+	for _, test := range cases {
+		if got := clamp(test.input); got != test.want {
+			t.Errorf("clamp(%d) = %d, want %d", test.input, got, test.want)
+		}
+	}
+}
+func main() {
+	for _, test := range cases {
+		fmt.Println(test.input, clamp(test.input), test.want)
+	}
+}

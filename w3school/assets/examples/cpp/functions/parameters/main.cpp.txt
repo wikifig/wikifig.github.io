@@ -1,0 +1,11 @@
+#include <iostream>
+
+void deposit(int& balance, int amount) {
+    balance += amount;
+}
+
+int main() {
+    int coins = 4;
+    deposit(coins, 3);
+    std::cout << coins << '\n';
+}

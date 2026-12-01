@@ -1,0 +1,12 @@
+#include <stdio.h>
+#include <stdlib.h>
+
+int main(void) {
+    int *data = calloc(3, sizeof *data);
+    if (data == NULL) return 1;
+    data[1] = 7;
+    printf("%d %d %d\n", data[0], data[1], data[2]);
+    free(data);
+    data = NULL;
+    return 0;
+}

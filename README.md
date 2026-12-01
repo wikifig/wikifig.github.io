@@ -13,3 +13,7 @@ HTML 课程顺序、入门实验与测验在 `w3school/courses/html/course.json`
 修改课程源文件后执行 `python3 w3school/build.py`，将生成的静态页面和源文件一起发布。课程入口 `/w3school/html/` 沿用站点语言，分享 `/w3school/zh-Hans/html/dom-tree/` 则直接打开简体中文的 DOM 树课。所有课程使用 `shared/i18n/` 中的语言选择器。
 
 项目主页 `/w3school/` 读取 `w3school/courses/*/course.json` 生成课程卡片，课时数由清单计算。规划中的课程只在 `w3school/catalog/planned.json` 登记名称；同名课程发布后，构建会自动把它从规划区移到可学习的课程列表。总览文案在 `w3school/catalog/languages.json`，与各门课程的正文分别维护。
+
+C、C++ 和 Go 课程分别维护在 `w3school/courses/c/`、`cpp/` 和 `go/`。各自的 `course.json` 保存中英文讲解、可运行的完整程序、样例输入输出和逐步状态。每一步的 `at` 对应源码中的表达式，`cells` 记录该步完成时的值。其他静态译文在同目录的 `locales/`。运行同一条构建命令即可更新课程页及可下载源码。安装 C17、C++17 编译器和 Go 1.21 或更高版本后，可执行 `python3 w3school/check_programs.py` 逐例核对输出。
+
+三门课程沿用全站语言选择。尚无站内译文时，页面显示英文讲解并提供目标语言的 Google 翻译入口。支持本机翻译的浏览器可直接翻译讲解，源码与状态图中的变量保留原文。

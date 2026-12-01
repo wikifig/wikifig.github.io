@@ -1,0 +1,8 @@
+#include <iostream>
+
+int main() {
+    int width = 0, height = 0;
+    if (!(std::cin >> width >> height)) return 1;
+    int area = width * height;
+    std::cout << area << '\n';
+}

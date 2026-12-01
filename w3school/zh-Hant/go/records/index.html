@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="zh-Hant" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>映射、結構體與指針 · Go 圖解教程 · WikiFig</title>
+<meta name="description" content="缺少鍵時，讀取 map 會得到值類型的零值。用第二個返回值 ok 區分存入的 0 和缺少的鍵。">
+<link rel="canonical" href="https://wikifig.github.io/w3school/zh-Hant/go/records/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/trace.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/zh-Hant/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/zh-Hant/go/">Go</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/zh-Hant/go/records/">映射、結構體與指針</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="課程目錄"><i class="sidebar-icon" aria-hidden="true"></i><span>課程目錄</span></summary><nav aria-label="課程目錄"><a class="lesson-link" href="/w3school/zh-Hant/go/"><span>課程概覽</span></a><section><h3>基礎入門</h3><a class="lesson-link" href="/w3school/zh-Hant/go/first-program/"><span class="ordinal">01</span><span>從源碼到終端</span></a><a class="lesson-link" href="/w3school/zh-Hant/go/values/"><span class="ordinal">02</span><span>變量、類型與文字</span></a><a class="lesson-link" href="/w3school/zh-Hant/go/decisions/"><span class="ordinal">03</span><span>條件分支與循環</span></a><a class="lesson-link" href="/w3school/zh-Hant/go/functions/"><span class="ordinal">04</span><span>函數、返回值與閉包</span></a><a class="lesson-link" href="/w3school/zh-Hant/go/sequences/"><span class="ordinal">05</span><span>數組與切片</span></a></section><section><h3>進階用法</h3><a class="lesson-link" href="/w3school/zh-Hant/go/records/" aria-current="page"><span class="ordinal">06</span><span>映射、結構體與指針</span></a><div class="topic-links" role="group" aria-label="本章知識點"><a class="" href="#map">值為零的鍵存在嗎？</a><a class="" href="#struct">用字段保存一次讀數</a><a class="" href="#pointer">沿著指針改寫同一個值</a></div><a class="lesson-link" href="/w3school/zh-Hant/go/interfaces/"><span class="ordinal">07</span><span>方法與接口</span></a><a class="lesson-link" href="/w3school/zh-Hant/go/errors/"><span class="ordinal">08</span><span>錯誤與延遲執行</span></a><a class="lesson-link" href="/w3school/zh-Hant/go/generics/"><span class="ordinal">09</span><span>泛型函數與類型</span></a><a class="lesson-link" href="/w3school/zh-Hant/go/channels/"><span class="ordinal">10</span><span>協程與通道</span></a><a class="lesson-link" href="/w3school/zh-Hant/go/coordination/"><span class="ordinal">11</span><span>等待、互斥與取消</span></a></section><section><h3>項目與練習</h3><a class="lesson-link" href="/w3school/zh-Hant/go/checks/"><span class="ordinal">12</span><span>輸入、解碼與測試</span></a><a class="lesson-link" href="/w3school/zh-Hant/go/projects/"><span class="ordinal">13</span><span>實作：整理一批觀測數據</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>映射、結構體與指針</h1></header><section class="topic-card trace-card" id="map"><h2>值為零的鍵存在嗎？</h2><p>缺少鍵時，讀取 map 會得到值類型的零值。用第二個返回值 ok 區分存入的 0 和缺少的鍵。</p><div class="trace-board"><div class="trace-steps" hidden><button type="button" aria-pressed="false"><span>01</span><code dir="ltr" translate="no"><mark>value, present :=</mark> counts[&quot;moon&quot;]</code></button><button type="button" aria-pressed="false"><span>02</span><code dir="ltr" translate="no"><mark>delete(counts</mark>, &quot;moon&quot;)</code></button><button type="button" aria-pressed="false"><span>03</span><code dir="ltr" translate="no"><mark>value, present =</mark> counts[&quot;moon&quot;]</code></button></div><div class="trace-display"><div aria-live="polite"><div class="trace-frame"><small>步驟 1 / 3</small><code class="trace-instruction" dir="ltr" translate="no"><mark>value, present :=</mark> counts[&quot;moon&quot;]</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>value</dt><dd>0</dd></div><div><dt>present</dt><dd>true</dd></div></dl></div><div class="trace-frame"><small>步驟 2 / 3</small><code class="trace-instruction" dir="ltr" translate="no"><mark>delete(counts</mark>, &quot;moon&quot;)</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>len(counts)</dt><dd>0</dd></div></dl></div><div class="trace-frame"><small>步驟 3 / 3</small><code class="trace-instruction" dir="ltr" translate="no"><mark>value, present =</mark> counts[&quot;moon&quot;]</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>value</dt><dd>0</dd></div><div><dt>present</dt><dd>false</dd></div></dl></div></div><div class="trace-controls" hidden><button type="button" data-back aria-label="上一步">‹</button><button type="button" data-forward aria-label="下一步">›</button></div></div></div><details class="trace-output"><summary>預測輸出，再查看結果</summary><pre dir="ltr" translate="no">0 true
+0 false</pre></details><details class="trace-source"><summary>完整源碼</summary><div><a href="/w3school/assets/examples/go/records/map/main.go.txt" download="main.go">↓ main.go</a><pre dir="ltr" translate="no"><code>package main
+
+import (
+	&quot;fmt&quot;
+)
+
+func main() {
+	counts := map[string]int{&quot;moon&quot;: 0}
+	value, present := counts[&quot;moon&quot;]
+	fmt.Println(value, present)
+	delete(counts, &quot;moon&quot;)
+	value, present = counts[&quot;moon&quot;]
+	fmt.Println(value, present)
+}</code></pre><b>在本機運行</b><pre dir="ltr" translate="no"><code>go run main.go</code></pre></div></details></section><section class="topic-card trace-card" id="struct"><h2>用字段保存一次讀數</h2><p>結構體為每個字段指定名字和類型。複製這個結構體後，兩個副本各有一個整數字段，可以分別修改。</p><div class="trace-board"><div class="trace-steps" hidden><button type="button" aria-pressed="false"><span>01</span><code dir="ltr" translate="no"><mark>first :=</mark> Reading{Site: &quot;A&quot;, Level: 4}</code></button><button type="button" aria-pressed="false"><span>02</span><code dir="ltr" translate="no"><mark>next :=</mark> first</code></button><button type="button" aria-pressed="false"><span>03</span><code dir="ltr" translate="no"><mark>next.Level++</mark></code></button></div><div class="trace-display"><div aria-live="polite"><div class="trace-frame"><small>步驟 1 / 3</small><code class="trace-instruction" dir="ltr" translate="no"><mark>first :=</mark> Reading{Site: &quot;A&quot;, Level: 4}</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>first.Site</dt><dd>A</dd></div><div><dt>first.Level</dt><dd>4</dd></div></dl></div><div class="trace-frame"><small>步驟 2 / 3</small><code class="trace-instruction" dir="ltr" translate="no"><mark>next :=</mark> first</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>first.Level</dt><dd>4</dd></div><div><dt>next.Level</dt><dd>4</dd></div></dl></div><div class="trace-frame"><small>步驟 3 / 3</small><code class="trace-instruction" dir="ltr" translate="no"><mark>next.Level++</mark></code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>first.Level</dt><dd>4</dd></div><div class="trace-change"><dt>next.Level</dt><dd><small>4 → </small>5</dd></div></dl></div></div><div class="trace-controls" hidden><button type="button" data-back aria-label="上一步">‹</button><button type="button" data-forward aria-label="下一步">›</button></div></div></div><details class="trace-output"><summary>預測輸出，再查看結果</summary><pre dir="ltr" translate="no">4 5</pre></details><details class="trace-source"><summary>完整源碼</summary><div><a href="/w3school/assets/examples/go/records/struct/main.go.txt" download="main.go">↓ main.go</a><pre dir="ltr" translate="no"><code>package main
+
+import (
+	&quot;fmt&quot;
+)
+
+type Reading struct {
+	Site  string
+	Level int
+}
+
+func main() {
+	first := Reading{Site: &quot;A&quot;, Level: 4}
+	next := first
+	next.Level++
+	fmt.Println(first.Level, next.Level)
+}</code></pre><b>在本機運行</b><pre dir="ltr" translate="no"><code>go run main.go</code></pre></div></details></section><section class="topic-card trace-card" id="pointer"><h2>沿著指針改寫同一個值</h2><p>取地址得到指向變量的指針。把指針傳入函數後，通過它寫入的仍是原變量。</p><div class="trace-board"><div class="trace-steps" hidden><button type="button" aria-pressed="false"><span>01</span><code dir="ltr" translate="no"><mark>level :=</mark> 4</code></button><button type="button" aria-pressed="false"><span>02</span><code dir="ltr" translate="no"><mark>p :=</mark> &amp;level</code></button><button type="button" aria-pressed="false"><span>03</span><code dir="ltr" translate="no"><mark>*target += 1</mark></code></button></div><div class="trace-display"><div aria-live="polite"><div class="trace-frame"><small>步驟 1 / 3</small><code class="trace-instruction" dir="ltr" translate="no"><mark>level :=</mark> 4</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>level</dt><dd>4</dd></div></dl></div><div class="trace-frame"><small>步驟 2 / 3</small><code class="trace-instruction" dir="ltr" translate="no"><mark>p :=</mark> &amp;level</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>p</dt><dd><span class="trace-pointer">→ <b>level</b></span></dd></div><div><dt>*p</dt><dd>4</dd></div></dl></div><div class="trace-frame"><small>步驟 3 / 3</small><code class="trace-instruction" dir="ltr" translate="no"><mark>*target += 1</mark></code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>target</dt><dd><span class="trace-pointer">→ <b>level</b></span></dd></div><div><dt>level</dt><dd>5</dd></div></dl></div></div><div class="trace-controls" hidden><button type="button" data-back aria-label="上一步">‹</button><button type="button" data-forward aria-label="下一步">›</button></div></div></div><details class="trace-output"><summary>預測輸出，再查看結果</summary><pre dir="ltr" translate="no">5</pre></details><details class="trace-source"><summary>完整源碼</summary><div><a href="/w3school/assets/examples/go/records/pointer/main.go.txt" download="main.go">↓ main.go</a><pre dir="ltr" translate="no"><code>package main
+
+import (
+	&quot;fmt&quot;
+)
+
+func raise(target *int) {
+	*target += 1
+}
+func main() {
+	level := 4
+	p := &amp;level
+	raise(p)
+	fmt.Println(level)
+}</code></pre><b>在本機運行</b><pre dir="ltr" translate="no"><code>go run main.go</code></pre></div></details></section><nav class="paging"><a href="/w3school/zh-Hant/go/sequences/"><small>上一課</small>數組與切片</a><a href="/w3school/zh-Hant/go/interfaces/"><small>下一課</small>方法與接口</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

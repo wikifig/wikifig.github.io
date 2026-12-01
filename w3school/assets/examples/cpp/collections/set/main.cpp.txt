@@ -1,0 +1,10 @@
+#include <iostream>
+#include <set>
+
+int main() {
+    std::set<int> badges{2, 7};
+    auto duplicate = badges.insert(7);
+    auto fresh = badges.insert(9);
+    std::cout << std::boolalpha << duplicate.second << ' '
+              << fresh.second << ' ' << badges.size() << '\n';
+}

@@ -1,0 +1,14 @@
+package main
+
+import (
+	"fmt"
+)
+
+func main() {
+	level := 5
+	label := "low"
+	if level >= 5 {
+		label = "high"
+	}
+	fmt.Println(label)
+}

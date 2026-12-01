@@ -1,0 +1,22 @@
+package main
+
+import (
+	"fmt"
+)
+
+type Source interface{ Read() int }
+type Fixed int
+
+func (f Fixed) Read() int { return int(f) }
+
+type Pair struct{ a, b int }
+
+func (p Pair) Read() int { return p.a + p.b }
+func main() {
+	sources := []Source{Fixed(3), Pair{2, 4}}
+	total := 0
+	for _, s := range sources {
+		total += s.Read()
+	}
+	fmt.Println(total)
+}

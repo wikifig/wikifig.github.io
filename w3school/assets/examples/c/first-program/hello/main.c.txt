@@ -1,0 +1,7 @@
+#include <stdio.h>
+
+int main(void) {
+    puts("Sky");
+    puts("Map");
+    return 0;
+}

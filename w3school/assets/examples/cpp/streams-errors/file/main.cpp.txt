@@ -1,0 +1,14 @@
+#include <iostream>
+#include <cstdio>
+#include <memory>
+
+int main() {
+    using File = std::unique_ptr<std::FILE, int (*)(std::FILE*)>;
+    File file{std::tmpfile(), &std::fclose};
+    if (!file) return 1;
+    if (std::fputs("Orbit\n", file.get()) < 0) return 1;
+    std::rewind(file.get());
+    char line[16]{};
+    if (!std::fgets(line, sizeof line, file.get())) return 1;
+    std::cout << line;
+}

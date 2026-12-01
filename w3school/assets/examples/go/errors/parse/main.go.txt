@@ -1,0 +1,18 @@
+package main
+
+import (
+	"fmt"
+	"strconv"
+)
+
+func main() {
+	total := 0
+	for _, text := range []string{"4", "?", "6"} {
+		n, err := strconv.Atoi(text)
+		if err != nil {
+			continue
+		}
+		total += n
+	}
+	fmt.Println(total)
+}

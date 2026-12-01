@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>انشعاب و حلقه · آموزش تصویری زبان C · WikiFig</title>
+<meta name="description" content="نخستین شرط درست، بازه را تعیین می‌کند. درست در دمای 20 درجه، مقایسهٔ اول نادرست و مقایسهٔ دوم درست است.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/fa/c/decisions/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/trace.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/fa/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/fa/c/">C</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/fa/c/decisions/">انشعاب و حلقه</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="طرح کلی دوره"><i class="sidebar-icon" aria-hidden="true"></i><span>طرح کلی دوره</span></summary><nav aria-label="طرح کلی دوره"><a class="lesson-link" href="/w3school/fa/c/"><span>نمای کلی دوره</span></a><section><h3>گام‌های نخست</h3><a class="lesson-link" href="/w3school/fa/c/first-program/"><span class="ordinal">01</span><span>از پروندهٔ منبع تا صفحه‌نمایش</span></a><a class="lesson-link" href="/w3school/fa/c/values/"><span class="ordinal">02</span><span>عددها، نوع‌ها و عملگرها</span></a><a class="lesson-link" href="/w3school/fa/c/decisions/" aria-current="page"><span class="ordinal">03</span><span>انشعاب و حلقه</span></a><div class="topic-links" role="group" aria-label="موضوعات این فصل"><a class="" href="#branch">انتخاب بازهٔ دما</a><a class="" href="#switch">انتخاب مسیر از منو</a><a class="" href="#loops">رد شدن از خوانش نامعتبر و توقف روی نشانه</a><a class="" href="#retry">اول بخوانید، سپس دربارهٔ تکرار تصمیم بگیرید</a></div><a class="lesson-link" href="/w3school/fa/c/sequences/"><span class="ordinal">04</span><span>آرایه، شبکه و رشته</span></a><a class="lesson-link" href="/w3school/fa/c/functions/"><span class="ordinal">05</span><span>توابع و طول عمر متغیرها</span></a></section><section><h3>کاربرد زبان</h3><a class="lesson-link" href="/w3school/fa/c/pointers/"><span class="ordinal">06</span><span>نشانی‌ها و اشاره‌گرها</span></a><a class="lesson-link" href="/w3school/fa/c/storage/"><span class="ordinal">07</span><span>گرفتن، بزرگ کردن و آزاد کردن حافظه</span></a><a class="lesson-link" href="/w3school/fa/c/records/"><span class="ordinal">08</span><span>ساختار، شمارش و اجتماع</span></a><a class="lesson-link" href="/w3school/fa/c/files/"><span class="ordinal">09</span><span>جریان‌ها، پرونده‌ها و تجزیهٔ متن</span></a><a class="lesson-link" href="/w3school/fa/c/building-blocks/"><span class="ordinal">10</span><span>سرآیندها، ماکروها و توابع بازفراخوان</span></a></section><section><h3>پروژه‌ها و تمرین‌ها</h3><a class="lesson-link" href="/w3school/fa/c/data-structures/"><span class="ordinal">11</span><span>ساخت سه ساختار دادهٔ کوچک</span></a><a class="lesson-link" href="/w3school/fa/c/field-project/"><span class="ordinal">12</span><span>پروژهٔ تحلیل دما</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>انشعاب و حلقه</h1></header><section class="topic-card trace-card" id="branch"><h2>انتخاب بازهٔ دما</h2><p>نخستین شرط درست، بازه را تعیین می‌کند. درست در دمای 20 درجه، مقایسهٔ اول نادرست و مقایسهٔ دوم درست است.</p><div class="trace-board"><div class="trace-steps" hidden><button type="button" aria-pressed="false"><span>01</span><code dir="ltr" translate="no">int <mark>degrees = 20</mark>;</code></button><button type="button" aria-pressed="false"><span>02</span><code dir="ltr" translate="no">if (<mark>degrees &lt; 10</mark>) {</code></button><button type="button" aria-pressed="false"><span>03</span><code dir="ltr" translate="no">} else if (<mark>degrees &lt; 25</mark>) {</code></button><button type="button" aria-pressed="false"><span>04</span><code dir="ltr" translate="no"><mark>band = &quot;mild&quot;</mark>;</code></button></div><div class="trace-display"><div aria-live="polite"><div class="trace-frame"><small>مرحله 1 / 4</small><code class="trace-instruction" dir="ltr" translate="no">int <mark>degrees = 20</mark>;</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>degrees</dt><dd>20</dd></div></dl></div><div class="trace-frame"><small>مرحله 2 / 4</small><code class="trace-instruction" dir="ltr" translate="no">if (<mark>degrees &lt; 10</mark>) {</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>20 &lt; 10</dt><dd>0</dd></div></dl></div><div class="trace-frame"><small>مرحله 3 / 4</small><code class="trace-instruction" dir="ltr" translate="no">} else if (<mark>degrees &lt; 25</mark>) {</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>20 &lt; 25</dt><dd>1</dd></div></dl></div><div class="trace-frame"><small>مرحله 4 / 4</small><code class="trace-instruction" dir="ltr" translate="no"><mark>band = &quot;mild&quot;</mark>;</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>band</dt><dd>mild</dd></div></dl></div></div><div class="trace-controls" hidden><button type="button" data-back aria-label="گام پیشین">‹</button><button type="button" data-forward aria-label="گام بعدی">›</button></div></div></div><details class="trace-output"><summary>خروجی را پیش‌بینی و بررسی کنید</summary><pre dir="ltr" translate="no">mild</pre></details><details class="trace-source"><summary>کد منبع کامل</summary><div><a href="/w3school/assets/examples/c/decisions/branch/main.c.txt" download="main.c">↓ main.c</a><pre dir="ltr" translate="no"><code>#include &lt;stdio.h&gt;
+
+int main(void) {
+    int degrees = 20;
+    const char *band;
+    if (degrees &lt; 10) {
+        band = &quot;cold&quot;;
+    } else if (degrees &lt; 25) {
+        band = &quot;mild&quot;;
+    } else {
+        band = &quot;hot&quot;;
+    }
+    puts(band);
+    return 0;
+}</code></pre><b>اجرا روی رایانه</b><pre dir="ltr" translate="no"><code>cc -std=c17 main.c -o main &amp;&amp; ./main</code></pre></div></details></section><section class="topic-card trace-card" id="switch"><h2>انتخاب مسیر از منو</h2><p>switch به case متناظر با انتخاب می‌پرد. break پیش از اجرای شاخهٔ بعدی از switch خارج می‌شود.</p><div class="trace-board"><div class="trace-steps" hidden><button type="button" aria-pressed="false"><span>01</span><code dir="ltr" translate="no">char <mark>choice = &#x27;W&#x27;</mark>;</code></button><button type="button" aria-pressed="false"><span>02</span><code dir="ltr" translate="no"><mark>switch (choice)</mark> {</code></button><button type="button" aria-pressed="false"><span>03</span><code dir="ltr" translate="no"><mark>step = -1</mark>;</code></button></div><div class="trace-display"><div aria-live="polite"><div class="trace-frame"><small>مرحله 1 / 3</small><code class="trace-instruction" dir="ltr" translate="no">char <mark>choice = &#x27;W&#x27;</mark>;</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>choice</dt><dd>&#x27;W&#x27;</dd></div></dl></div><div class="trace-frame"><small>مرحله 2 / 3</small><code class="trace-instruction" dir="ltr" translate="no"><mark>switch (choice)</mark> {</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>step</dt><dd>0</dd></div><div><dt>case</dt><dd>&#x27;W&#x27;</dd></div></dl></div><div class="trace-frame"><small>مرحله 3 / 3</small><code class="trace-instruction" dir="ltr" translate="no"><mark>step = -1</mark>;</code><dl class="trace-cells" dir="ltr" translate="no"><div class="trace-change"><dt>step</dt><dd><small>0 → </small>-1</dd></div></dl></div></div><div class="trace-controls" hidden><button type="button" data-back aria-label="گام پیشین">‹</button><button type="button" data-forward aria-label="گام بعدی">›</button></div></div></div><details class="trace-output"><summary>خروجی را پیش‌بینی و بررسی کنید</summary><pre dir="ltr" translate="no">-1</pre></details><details class="trace-source"><summary>کد منبع کامل</summary><div><a href="/w3school/assets/examples/c/decisions/switch/main.c.txt" download="main.c">↓ main.c</a><pre dir="ltr" translate="no"><code>#include &lt;stdio.h&gt;
+
+int main(void) {
+    char choice = &#x27;W&#x27;;
+    int step = 0;
+    switch (choice) {
+    case &#x27;E&#x27;:
+        step = 1;
+        break;
+    case &#x27;W&#x27;:
+        step = -1;
+        break;
+    default:
+        break;
+    }
+    printf(&quot;%d\n&quot;, step);
+    return 0;
+}</code></pre><b>اجرا روی رایانه</b><pre dir="ltr" translate="no"><code>cc -std=c17 main.c -o main &amp;&amp; ./main</code></pre></div></details></section><section class="topic-card trace-card" id="loops"><h2>رد شدن از خوانش نامعتبر و توقف روی نشانه</h2><p>حلقهٔ for خوانش‌ها را به ترتیب بررسی می‌کند. مقدار منفی با continue از این دور می‌گذرد و صفر با break جست‌وجو را تمام می‌کند.</p><div class="trace-board"><div class="trace-steps" hidden><button type="button" aria-pressed="false"><span>01</span><code dir="ltr" translate="no"><mark>total += sky[i]</mark>;</code></button><button type="button" aria-pressed="false"><span>02</span><code dir="ltr" translate="no">if (sky[i] &lt; 0) <mark>continue</mark>;</code></button><button type="button" aria-pressed="false"><span>03</span><code dir="ltr" translate="no"><mark>total += sky[i]</mark>;</code></button><button type="button" aria-pressed="false"><span>04</span><code dir="ltr" translate="no">if (sky[i] == 0) <mark>break</mark>;</code></button></div><div class="trace-display"><div aria-live="polite"><div class="trace-frame"><small>مرحله 1 / 4</small><code class="trace-instruction" dir="ltr" translate="no"><mark>total += sky[i]</mark>;</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>i</dt><dd>0</dd></div><div><dt>sky[i]</dt><dd>2</dd></div><div><dt>total</dt><dd>2</dd></div></dl></div><div class="trace-frame"><small>مرحله 2 / 4</small><code class="trace-instruction" dir="ltr" translate="no">if (sky[i] &lt; 0) <mark>continue</mark>;</code><dl class="trace-cells" dir="ltr" translate="no"><div class="trace-change"><dt>i</dt><dd><small>0 → </small>1</dd></div><div class="trace-change"><dt>sky[i]</dt><dd><small>2 → </small>-1</dd></div><div><dt>total</dt><dd>2</dd></div></dl></div><div class="trace-frame"><small>مرحله 3 / 4</small><code class="trace-instruction" dir="ltr" translate="no"><mark>total += sky[i]</mark>;</code><dl class="trace-cells" dir="ltr" translate="no"><div class="trace-change"><dt>i</dt><dd><small>1 → </small>2</dd></div><div class="trace-change"><dt>sky[i]</dt><dd><small>-1 → </small>5</dd></div><div class="trace-change"><dt>total</dt><dd><small>2 → </small>7</dd></div></dl></div><div class="trace-frame"><small>مرحله 4 / 4</small><code class="trace-instruction" dir="ltr" translate="no">if (sky[i] == 0) <mark>break</mark>;</code><dl class="trace-cells" dir="ltr" translate="no"><div class="trace-change"><dt>i</dt><dd><small>2 → </small>3</dd></div><div class="trace-change"><dt>sky[i]</dt><dd><small>5 → </small>0</dd></div><div><dt>total</dt><dd>7</dd></div></dl></div></div><div class="trace-controls" hidden><button type="button" data-back aria-label="گام پیشین">‹</button><button type="button" data-forward aria-label="گام بعدی">›</button></div></div></div><details class="trace-output"><summary>خروجی را پیش‌بینی و بررسی کنید</summary><pre dir="ltr" translate="no">7</pre></details><details class="trace-source"><summary>کد منبع کامل</summary><div><a href="/w3school/assets/examples/c/decisions/loops/main.c.txt" download="main.c">↓ main.c</a><pre dir="ltr" translate="no"><code>#include &lt;stdio.h&gt;
+
+int main(void) {
+    int sky[] = {2, -1, 5, 0, 9};
+    int total = 0;
+    for (size_t i = 0; i &lt; 5; ++i) {
+        if (sky[i] == 0) break;
+        if (sky[i] &lt; 0) continue;
+        total += sky[i];
+    }
+    printf(&quot;%d\n&quot;, total);
+    return 0;
+}</code></pre><b>اجرا روی رایانه</b><pre dir="ltr" translate="no"><code>cc -std=c17 main.c -o main &amp;&amp; ./main</code></pre></div></details></section><section class="topic-card trace-card" id="retry"><h2>اول بخوانید، سپس دربارهٔ تکرار تصمیم بگیرید</h2><p>شرط do-while پس از اجرای بدنه بررسی می‌شود. در ورودی این مثال، عدد اول بیرون از بازه است و دومی پذیرفته می‌شود.</p><div class="trace-input"><b>stdin</b><pre dir="ltr" translate="no">8 2</pre></div><div class="trace-board"><div class="trace-steps" hidden><button type="button" aria-pressed="false"><span>01</span><code dir="ltr" translate="no">if (<mark>scanf</mark>(&quot;%d&quot;, &amp;level) != 1) return 1;</code></button><button type="button" aria-pressed="false"><span>02</span><code dir="ltr" translate="no">} <mark>while (level</mark> &lt; 1 || level &gt; 3);</code></button><button type="button" aria-pressed="false"><span>03</span><code dir="ltr" translate="no">if (<mark>scanf</mark>(&quot;%d&quot;, &amp;level) != 1) return 1;</code></button><button type="button" aria-pressed="false"><span>04</span><code dir="ltr" translate="no"><mark>printf</mark>(&quot;%d\n&quot;, level);</code></button></div><div class="trace-display"><div aria-live="polite"><div class="trace-frame"><small>مرحله 1 / 4</small><code class="trace-instruction" dir="ltr" translate="no">if (<mark>scanf</mark>(&quot;%d&quot;, &amp;level) != 1) return 1;</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>level</dt><dd>8</dd></div><div><dt>stdin</dt><dd>2</dd></div></dl></div><div class="trace-frame"><small>مرحله 2 / 4</small><code class="trace-instruction" dir="ltr" translate="no">} <mark>while (level</mark> &lt; 1 || level &gt; 3);</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>level</dt><dd>8</dd></div><div><dt>8 &gt; 3</dt><dd>1</dd></div></dl></div><div class="trace-frame"><small>مرحله 3 / 4</small><code class="trace-instruction" dir="ltr" translate="no">if (<mark>scanf</mark>(&quot;%d&quot;, &amp;level) != 1) return 1;</code><dl class="trace-cells" dir="ltr" translate="no"><div class="trace-change"><dt>level</dt><dd><small>8 → </small>2</dd></div></dl></div><div class="trace-frame"><small>مرحله 4 / 4</small><code class="trace-instruction" dir="ltr" translate="no"><mark>printf</mark>(&quot;%d\n&quot;, level);</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>stdout</dt><dd>2</dd></div></dl></div></div><div class="trace-controls" hidden><button type="button" data-back aria-label="گام پیشین">‹</button><button type="button" data-forward aria-label="گام بعدی">›</button></div></div></div><details class="trace-output"><summary>خروجی را پیش‌بینی و بررسی کنید</summary><pre dir="ltr" translate="no">2</pre></details><details class="trace-source"><summary>کد منبع کامل</summary><div><a href="/w3school/assets/examples/c/decisions/retry/main.c.txt" download="main.c">↓ main.c</a><pre dir="ltr" translate="no"><code>#include &lt;stdio.h&gt;
+
+int main(void) {
+    int level;
+    do {
+        if (scanf(&quot;%d&quot;, &amp;level) != 1) return 1;
+    } while (level &lt; 1 || level &gt; 3);
+    printf(&quot;%d\n&quot;, level);
+    return 0;
+}</code></pre><b>اجرا روی رایانه</b><pre dir="ltr" translate="no"><code>cc -std=c17 main.c -o main &amp;&amp; ./main</code></pre></div></details></section><nav class="paging"><a href="/w3school/fa/c/values/"><small>درس قبلی</small>عددها، نوع‌ها و عملگرها</a><a href="/w3school/fa/c/sequences/"><small>درس بعدی</small>آرایه، شبکه و رشته</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

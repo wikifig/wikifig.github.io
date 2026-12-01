@@ -1,0 +1,16 @@
+package main
+
+import (
+	"fmt"
+)
+
+func sum(values ...int) int {
+	total := 0
+	for _, v := range values {
+		total += v
+	}
+	return total
+}
+func main() {
+	fmt.Println(sum(3, 4, 5))
+}

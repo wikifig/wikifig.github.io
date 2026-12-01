@@ -1,0 +1,242 @@
+{
+  "ar": {
+    "fundamentals": "الخطوات الأولى",
+    "techniques": "تقنيات اللغة",
+    "practice": "مشاريع وتمارين",
+    "predict": "توقّع المخرجات ثم تحقّق",
+    "fullSource": "الشيفرة المصدرية الكاملة",
+    "localRun": "التشغيل على جهازك",
+    "backStep": "الخطوة السابقة",
+    "nextStep": "الخطوة التالية"
+  },
+  "de": {
+    "fundamentals": "Einstieg",
+    "techniques": "Sprachtechniken",
+    "practice": "Projekte und Übungen",
+    "predict": "Ausgabe vorhersagen und prüfen",
+    "fullSource": "Vollständiger Quellcode",
+    "localRun": "Auf dem eigenen Rechner ausführen",
+    "backStep": "Vorheriger Schritt",
+    "nextStep": "Nächster Schritt"
+  },
+  "en": {
+    "fundamentals": "Getting started",
+    "techniques": "Language in practice",
+    "practice": "Projects and practice",
+    "predict": "Predict the output, then reveal it",
+    "fullSource": "Full source code",
+    "localRun": "Run on your computer",
+    "backStep": "Previous step",
+    "nextStep": "Next step"
+  },
+  "es": {
+    "fundamentals": "Primeros pasos",
+    "techniques": "Técnicas del lenguaje",
+    "practice": "Proyectos y práctica",
+    "predict": "Predice la salida y compruébala",
+    "fullSource": "Código fuente completo",
+    "localRun": "Ejecutar en tu equipo",
+    "backStep": "Paso anterior",
+    "nextStep": "Paso siguiente"
+  },
+  "fa": {
+    "fundamentals": "گام‌های نخست",
+    "techniques": "کاربرد زبان",
+    "practice": "پروژه‌ها و تمرین‌ها",
+    "predict": "خروجی را پیش‌بینی و بررسی کنید",
+    "fullSource": "کد منبع کامل",
+    "localRun": "اجرا روی رایانه",
+    "backStep": "گام پیشین",
+    "nextStep": "گام بعدی"
+  },
+  "fa-AF": {
+    "fundamentals": "گام‌های نخست",
+    "techniques": "کاربرد زبان",
+    "practice": "پروژه‌ها و تمرین‌ها",
+    "predict": "خروجی را پیش‌بینی و بررسی کنید",
+    "fullSource": "کد منبع کامل",
+    "localRun": "اجرا روی رایانه",
+    "backStep": "گام پیشین",
+    "nextStep": "گام بعدی"
+  },
+  "fr": {
+    "fundamentals": "Premiers pas",
+    "techniques": "Techniques du langage",
+    "practice": "Projets et exercices",
+    "predict": "Prédire la sortie et vérifier",
+    "fullSource": "Code source complet",
+    "localRun": "Exécuter sur votre ordinateur",
+    "backStep": "Étape précédente",
+    "nextStep": "Étape suivante"
+  },
+  "fr-CA": {
+    "fundamentals": "Premiers pas",
+    "techniques": "Techniques du langage",
+    "practice": "Projets et exercices",
+    "predict": "Prédire la sortie et vérifier",
+    "fullSource": "Code source complet",
+    "localRun": "Exécuter sur votre ordinateur",
+    "backStep": "Étape précédente",
+    "nextStep": "Étape suivante"
+  },
+  "hi": {
+    "fundamentals": "शुरुआत",
+    "techniques": "भाषा का प्रयोग",
+    "practice": "प्रोजेक्ट और अभ्यास",
+    "predict": "आउटपुट का अनुमान लगाएँ और जाँचें",
+    "fullSource": "पूरा सोर्स कोड",
+    "localRun": "अपने कंप्यूटर पर चलाएँ",
+    "backStep": "पिछला चरण",
+    "nextStep": "अगला चरण"
+  },
+  "id": {
+    "fundamentals": "Langkah awal",
+    "techniques": "Teknik pemrograman",
+    "practice": "Proyek dan latihan",
+    "predict": "Tebak keluarannya lalu periksa",
+    "fullSource": "Kode sumber lengkap",
+    "localRun": "Jalankan di komputer",
+    "backStep": "Langkah sebelumnya",
+    "nextStep": "Langkah berikutnya"
+  },
+  "it": {
+    "fundamentals": "Primi passi",
+    "techniques": "Tecniche del linguaggio",
+    "practice": "Progetti ed esercizi",
+    "predict": "Prevedi il risultato e verificalo",
+    "fullSource": "Codice sorgente completo",
+    "localRun": "Esegui sul tuo computer",
+    "backStep": "Passaggio precedente",
+    "nextStep": "Passaggio successivo"
+  },
+  "ja": {
+    "fundamentals": "入門",
+    "techniques": "言語の使い方",
+    "practice": "プロジェクトと演習",
+    "predict": "出力を予想して確かめる",
+    "fullSource": "ソースコード全体",
+    "localRun": "自分のパソコンで実行",
+    "backStep": "前のステップ",
+    "nextStep": "次のステップ"
+  },
+  "ko": {
+    "fundamentals": "시작하기",
+    "techniques": "언어 활용",
+    "practice": "프로젝트와 연습",
+    "predict": "출력을 예상하고 확인하기",
+    "fullSource": "전체 소스 코드",
+    "localRun": "내 컴퓨터에서 실행",
+    "backStep": "이전 단계",
+    "nextStep": "다음 단계"
+  },
+  "nl": {
+    "fundamentals": "Aan de slag",
+    "techniques": "Taaltechnieken",
+    "practice": "Projecten en oefeningen",
+    "predict": "Voorspel de uitvoer en controleer deze",
+    "fullSource": "Volledige broncode",
+    "localRun": "Uitvoeren op je computer",
+    "backStep": "Vorige stap",
+    "nextStep": "Volgende stap"
+  },
+  "pl": {
+    "fundamentals": "Pierwsze kroki",
+    "techniques": "Techniki programowania",
+    "practice": "Projekty i ćwiczenia",
+    "predict": "Przewidź wynik i sprawdź",
+    "fullSource": "Pełny kod źródłowy",
+    "localRun": "Uruchom na komputerze",
+    "backStep": "Poprzedni krok",
+    "nextStep": "Następny krok"
+  },
+  "pt": {
+    "fundamentals": "Primeiros passos",
+    "techniques": "Técnicas da linguagem",
+    "practice": "Projetos e prática",
+    "predict": "Preveja a saída e confira",
+    "fullSource": "Código-fonte completo",
+    "localRun": "Executar no computador",
+    "backStep": "Passo anterior",
+    "nextStep": "Próximo passo"
+  },
+  "pt-PT": {
+    "fundamentals": "Primeiros passos",
+    "techniques": "Técnicas da linguagem",
+    "practice": "Projetos e prática",
+    "predict": "Preveja o resultado e confirme",
+    "fullSource": "Código-fonte completo",
+    "localRun": "Executar no computador",
+    "backStep": "Passo anterior",
+    "nextStep": "Passo seguinte"
+  },
+  "ru": {
+    "fundamentals": "Первые шаги",
+    "techniques": "Приёмы программирования",
+    "practice": "Проекты и практика",
+    "predict": "Предскажите вывод и проверьте",
+    "fullSource": "Полный исходный код",
+    "localRun": "Запуск на компьютере",
+    "backStep": "Предыдущий шаг",
+    "nextStep": "Следующий шаг"
+  },
+  "tr": {
+    "fundamentals": "İlk adımlar",
+    "techniques": "Programlama teknikleri",
+    "practice": "Projeler ve alıştırmalar",
+    "predict": "Çıktıyı tahmin et ve kontrol et",
+    "fullSource": "Kaynak kodun tamamı",
+    "localRun": "Bilgisayarında çalıştır",
+    "backStep": "Önceki adım",
+    "nextStep": "Sonraki adım"
+  },
+  "uk": {
+    "fundamentals": "Перші кроки",
+    "techniques": "Прийоми програмування",
+    "practice": "Проєкти та вправи",
+    "predict": "Передбачте вивід і перевірте",
+    "fullSource": "Повний вихідний код",
+    "localRun": "Запустити на комп’ютері",
+    "backStep": "Попередній крок",
+    "nextStep": "Наступний крок"
+  },
+  "vi": {
+    "fundamentals": "Bắt đầu",
+    "techniques": "Kỹ thuật lập trình",
+    "practice": "Dự án và bài tập",
+    "predict": "Dự đoán kết quả rồi kiểm tra",
+    "fullSource": "Mã nguồn đầy đủ",
+    "localRun": "Chạy trên máy tính",
+    "backStep": "Bước trước",
+    "nextStep": "Bước tiếp theo"
+  },
+  "yue": {
+    "fundamentals": "入門",
+    "techniques": "語言用法",
+    "practice": "項目同練習",
+    "predict": "估下會輸出乜，再睇結果",
+    "fullSource": "完整原始碼",
+    "localRun": "喺自己部電腦執行",
+    "backStep": "上一步",
+    "nextStep": "下一步"
+  },
+  "zh-Hans": {
+    "fundamentals": "基础入门",
+    "techniques": "进阶用法",
+    "practice": "项目与练习",
+    "predict": "预测输出，再查看结果",
+    "fullSource": "完整源码",
+    "localRun": "在本机运行",
+    "backStep": "上一步",
+    "nextStep": "下一步"
+  },
+  "zh-Hant": {
+    "fundamentals": "基礎入門",
+    "techniques": "進階用法",
+    "practice": "項目與練習",
+    "predict": "預測輸出，再查看結果",
+    "fullSource": "完整源碼",
+    "localRun": "在本機運行",
+    "backStep": "上一步",
+    "nextStep": "下一步"
+  }
+}

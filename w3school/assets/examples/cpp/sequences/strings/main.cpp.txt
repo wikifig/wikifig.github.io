@@ -1,0 +1,10 @@
+#include <iostream>
+#include <string>
+
+int main() {
+    std::string label = "bin-blue";
+    auto dash = label.find('-');
+    if (dash == std::string::npos) return 1;
+    auto color = label.substr(dash + 1);
+    std::cout << color << '\n';
+}

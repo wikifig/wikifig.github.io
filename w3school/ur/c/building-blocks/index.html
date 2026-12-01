@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="ur" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="robots" content="noindex,follow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>Headers, macros and callbacks · C in pictures · WikiFig</title>
+<meta name="description" content="The preprocessor substitutes the macro body. Parentheses preserve the grouping of the argument and the surrounding expression.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/en/c/building-blocks/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/trace.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/ur/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/ur/c/">C</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/ur/c/building-blocks/">Headers, macros and callbacks</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="کورس کا خاکہ"><i class="sidebar-icon" aria-hidden="true"></i><span>کورس کا خاکہ</span></summary><nav aria-label="کورس کا خاکہ"><a class="lesson-link" href="/w3school/ur/c/"><span>کورس کا جائزہ</span></a><section><h3>اسباق I</h3><a class="lesson-link" href="/w3school/ur/c/first-program/"><span class="ordinal">01</span><span lang="en" dir="auto">From source to output</span></a><a class="lesson-link" href="/w3school/ur/c/values/"><span class="ordinal">02</span><span lang="en" dir="auto">Numbers, types and operators</span></a><a class="lesson-link" href="/w3school/ur/c/decisions/"><span class="ordinal">03</span><span lang="en" dir="auto">Branches and loops</span></a><a class="lesson-link" href="/w3school/ur/c/sequences/"><span class="ordinal">04</span><span lang="en" dir="auto">Arrays, grids and strings</span></a><a class="lesson-link" href="/w3school/ur/c/functions/"><span class="ordinal">05</span><span lang="en" dir="auto">Functions and their lifetimes</span></a></section><section><h3>اسباق II</h3><a class="lesson-link" href="/w3school/ur/c/pointers/"><span class="ordinal">06</span><span lang="en" dir="auto">Addresses and pointers</span></a><a class="lesson-link" href="/w3school/ur/c/storage/"><span class="ordinal">07</span><span lang="en" dir="auto">Allocate, resize and release memory</span></a><a class="lesson-link" href="/w3school/ur/c/records/"><span class="ordinal">08</span><span lang="en" dir="auto">Records and named alternatives</span></a><a class="lesson-link" href="/w3school/ur/c/files/"><span class="ordinal">09</span><span lang="en" dir="auto">Streams, files and parsing</span></a><a class="lesson-link" href="/w3school/ur/c/building-blocks/" aria-current="page"><span class="ordinal">10</span><span lang="en" dir="auto">Headers, macros and callbacks</span></a><div class="topic-links" role="group" aria-label="اس باب میں موضوعات" lang="en" dir="auto"><a class="" href="#macro">Expand a macro before compilation</a><a class="" href="#prototype">Declare a function before calling it</a><a class="" href="#callback">Pass an operation into a function</a></div></section><section><h3>اسباق III</h3><a class="lesson-link" href="/w3school/ur/c/data-structures/"><span class="ordinal">11</span><span lang="en" dir="auto">Build three small data structures</span></a><a class="lesson-link" href="/w3school/ur/c/field-project/"><span class="ordinal">12</span><span lang="en" dir="auto">Project: analyze temperature readings</span></a></section></nav></details><main class="course-content"><div class="course-translation"><span lang="en">English</span> → <button type="button" hidden>اردو</button> <a class="" href="https://translate.google.com/translate?sl=en&amp;tl=ur&amp;u=https%3A%2F%2Fwikifig.github.io%2Fw3school%2Fen%2Fc%2Fbuilding-blocks%2F">اردو · Google Translate</a></div><header class="lesson-head"><h1 lang="en" dir="auto">Headers, macros and callbacks</h1></header><section class="topic-card trace-card" id="macro"><h2 lang="en" dir="auto">Expand a macro before compilation</h2><p lang="en" dir="auto">The preprocessor substitutes the macro body. Parentheses preserve the grouping of the argument and the surrounding expression.</p><div class="trace-board"><div class="trace-steps" hidden><button type="button" aria-pressed="false"><span>01</span><code dir="ltr" translate="no">int <mark>units = 2</mark>;</code></button><button type="button" aria-pressed="false"><span>02</span><code dir="ltr" translate="no">int length = <mark>3 * DOUBLE</mark>(units + 1);</code></button><button type="button" aria-pressed="false"><span>03</span><code dir="ltr" translate="no"><mark>printf</mark>(&quot;%d\n&quot;, length);</code></button></div><div class="trace-display"><div aria-live="polite"><div class="trace-frame"><small>قدم 1 / 3</small><code class="trace-instruction" dir="ltr" translate="no">int <mark>units = 2</mark>;</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>units</dt><dd>2</dd></div></dl></div><div class="trace-frame"><small>قدم 2 / 3</small><code class="trace-instruction" dir="ltr" translate="no">int length = <mark>3 * DOUBLE</mark>(units + 1);</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>DOUBLE(units + 1)</dt><dd>((units + 1) * 2)</dd></div><div><dt>units + 1</dt><dd>3</dd></div></dl></div><div class="trace-frame"><small>قدم 3 / 3</small><code class="trace-instruction" dir="ltr" translate="no"><mark>printf</mark>(&quot;%d\n&quot;, length);</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>length</dt><dd>3 × 6</dd></div><div><dt>stdout</dt><dd>18</dd></div></dl></div></div><div class="trace-controls" hidden><button type="button" data-back aria-label="قدم −1">‹</button><button type="button" data-forward aria-label="قدم +1">›</button></div></div></div><details class="trace-output"><summary>نتیجہ دکھائیں۔</summary><pre dir="ltr" translate="no">18</pre></details><details class="trace-source"><summary>C ماخذ</summary><div><a href="/w3school/assets/examples/c/building-blocks/macro/main.c.txt" download="main.c">↓ main.c</a><pre dir="ltr" translate="no"><code>#include &lt;stdio.h&gt;
+
+#define DOUBLE(x) ((x) * 2)
+
+int main(void) {
+    int units = 2;
+    int length = 3 * DOUBLE(units + 1);
+    printf(&quot;%d\n&quot;, length);
+    return 0;
+}</code></pre><b>نتیجہ دکھائیں۔</b><pre dir="ltr" translate="no"><code>cc -std=c17 main.c -o main &amp;&amp; ./main</code></pre></div></details></section><section class="topic-card trace-card" id="prototype"><h2 lang="en" dir="auto">Declare a function before calling it</h2><p lang="en" dir="auto">A prototype tells the compiler the parameter and return types. The definition can follow main, or live in another source file with its declaration in a shared header.</p><div class="trace-board"><div class="trace-steps" hidden><button type="button" aria-pressed="false"><span>01</span><code dir="ltr" translate="no"><mark>int score</mark> = add(2, 5);</code></button><button type="button" aria-pressed="false"><span>02</span><code dir="ltr" translate="no"><mark>return a + b</mark>;</code></button><button type="button" aria-pressed="false"><span>03</span><code dir="ltr" translate="no"><mark>printf</mark>(&quot;%d\n&quot;, score);</code></button></div><div class="trace-display"><div aria-live="polite"><div class="trace-frame"><small>قدم 1 / 3</small><code class="trace-instruction" dir="ltr" translate="no"><mark>int score</mark> = add(2, 5);</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>add(2, 5)</dt><dd>?</dd></div></dl></div><div class="trace-frame"><small>قدم 2 / 3</small><code class="trace-instruction" dir="ltr" translate="no"><mark>return a + b</mark>;</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>a</dt><dd>2</dd></div><div><dt>b</dt><dd>5</dd></div><div><dt>a + b</dt><dd>7</dd></div></dl></div><div class="trace-frame"><small>قدم 3 / 3</small><code class="trace-instruction" dir="ltr" translate="no"><mark>printf</mark>(&quot;%d\n&quot;, score);</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>score</dt><dd>7</dd></div></dl></div></div><div class="trace-controls" hidden><button type="button" data-back aria-label="قدم −1">‹</button><button type="button" data-forward aria-label="قدم +1">›</button></div></div></div><details class="trace-output"><summary>نتیجہ دکھائیں۔</summary><pre dir="ltr" translate="no">7</pre></details><details class="trace-source"><summary>C ماخذ</summary><div><a href="/w3school/assets/examples/c/building-blocks/prototype/main.c.txt" download="main.c">↓ main.c</a><pre dir="ltr" translate="no"><code>#include &lt;stdio.h&gt;
+
+int add(int a, int b);
+
+int main(void) {
+    int score = add(2, 5);
+    printf(&quot;%d\n&quot;, score);
+    return 0;
+}
+
+int add(int a, int b) {
+    return a + b;
+}</code></pre><b>نتیجہ دکھائیں۔</b><pre dir="ltr" translate="no"><code>cc -std=c17 main.c -o main &amp;&amp; ./main</code></pre></div></details></section><section class="topic-card trace-card" id="callback"><h2 lang="en" dir="auto">Pass an operation into a function</h2><p lang="en" dir="auto">A function pointer selects which operation to run. The same caller can apply an increment or a square to the same input.</p><div class="trace-board"><div class="trace-steps" hidden><button type="button" aria-pressed="false"><span>01</span><code dir="ltr" translate="no">int increment(int x) { <mark>return x + 1</mark>; }</code></button><button type="button" aria-pressed="false"><span>02</span><code dir="ltr" translate="no">int square(int x) { <mark>return x * x</mark>; }</code></button><button type="button" aria-pressed="false"><span>03</span><code dir="ltr" translate="no"><mark>printf</mark>(&quot;%d %d\n&quot;, a, b);</code></button></div><div class="trace-display"><div aria-live="polite"><div class="trace-frame"><small>قدم 1 / 3</small><code class="trace-instruction" dir="ltr" translate="no">int increment(int x) { <mark>return x + 1</mark>; }</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>fn</dt><dd><span class="trace-pointer">→ <b>increment</b></span></dd></div><div><dt>x</dt><dd>3</dd></div><div><dt>x + 1</dt><dd>4</dd></div></dl></div><div class="trace-frame"><small>قدم 2 / 3</small><code class="trace-instruction" dir="ltr" translate="no">int square(int x) { <mark>return x * x</mark>; }</code><dl class="trace-cells" dir="ltr" translate="no"><div class="trace-change"><dt>fn</dt><dd><small>→ increment → </small><span class="trace-pointer">→ <b>square</b></span></dd></div><div><dt>x</dt><dd>3</dd></div><div><dt>x × x</dt><dd>9</dd></div></dl></div><div class="trace-frame"><small>قدم 3 / 3</small><code class="trace-instruction" dir="ltr" translate="no"><mark>printf</mark>(&quot;%d %d\n&quot;, a, b);</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>a</dt><dd>4</dd></div><div><dt>b</dt><dd>9</dd></div></dl></div></div><div class="trace-controls" hidden><button type="button" data-back aria-label="قدم −1">‹</button><button type="button" data-forward aria-label="قدم +1">›</button></div></div></div><details class="trace-output"><summary>نتیجہ دکھائیں۔</summary><pre dir="ltr" translate="no">4 9</pre></details><details class="trace-source"><summary>C ماخذ</summary><div><a href="/w3school/assets/examples/c/building-blocks/callback/main.c.txt" download="main.c">↓ main.c</a><pre dir="ltr" translate="no"><code>#include &lt;stdio.h&gt;
+
+int increment(int x) { return x + 1; }
+int square(int x) { return x * x; }
+
+int apply(int value, int (*fn)(int)) {
+    return fn(value);
+}
+
+int main(void) {
+    int a = apply(3, increment);
+    int b = apply(3, square);
+    printf(&quot;%d %d\n&quot;, a, b);
+    return 0;
+}</code></pre><b>نتیجہ دکھائیں۔</b><pre dir="ltr" translate="no"><code>cc -std=c17 main.c -o main &amp;&amp; ./main</code></pre></div></details></section><nav class="paging"><a href="/w3school/ur/c/files/"><small>پچھلا سبق</small><span lang="en" dir="auto">Streams, files and parsing</span></a><a href="/w3school/ur/c/data-structures/"><small>اگلا سبق</small><span lang="en" dir="auto">Build three small data structures</span></a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

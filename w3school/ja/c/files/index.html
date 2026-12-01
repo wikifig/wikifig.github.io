@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="ja" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>ストリーム、ファイル、数値の解析 · 図解で学ぶ C · WikiFig</title>
+<meta name="description" content="ストリームには現在位置があります。2行書いたら先頭に戻り、1行ずつ読みます。最後に fclose で一時ファイルを閉じます。">
+<link rel="canonical" href="https://wikifig.github.io/w3school/ja/c/files/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/trace.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/ja/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/ja/c/">C</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/ja/c/files/">ストリーム、ファイル、数値の解析</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="コース概要"><i class="sidebar-icon" aria-hidden="true"></i><span>コース概要</span></summary><nav aria-label="コース概要"><a class="lesson-link" href="/w3school/ja/c/"><span>コース概要</span></a><section><h3>入門</h3><a class="lesson-link" href="/w3school/ja/c/first-program/"><span class="ordinal">01</span><span>ソースコードから出力まで</span></a><a class="lesson-link" href="/w3school/ja/c/values/"><span class="ordinal">02</span><span>数値、型、演算子</span></a><a class="lesson-link" href="/w3school/ja/c/decisions/"><span class="ordinal">03</span><span>条件分岐とループ</span></a><a class="lesson-link" href="/w3school/ja/c/sequences/"><span class="ordinal">04</span><span>配列、格子、文字列</span></a><a class="lesson-link" href="/w3school/ja/c/functions/"><span class="ordinal">05</span><span>関数と変数の寿命</span></a></section><section><h3>言語の使い方</h3><a class="lesson-link" href="/w3school/ja/c/pointers/"><span class="ordinal">06</span><span>アドレスとポインタ</span></a><a class="lesson-link" href="/w3school/ja/c/storage/"><span class="ordinal">07</span><span>メモリの確保、拡張、解放</span></a><a class="lesson-link" href="/w3school/ja/c/records/"><span class="ordinal">08</span><span>レコードと名前付きの選択肢</span></a><a class="lesson-link" href="/w3school/ja/c/files/" aria-current="page"><span class="ordinal">09</span><span>ストリーム、ファイル、数値の解析</span></a><div class="topic-links" role="group" aria-label="この章のトピック"><a class="" href="#file">ファイルに書いて読み戻す</a><a class="" href="#lines">短い1行を読み取る</a><a class="" href="#parse">数値と後ろの文字を分ける</a><a class="" href="#open-path">名前のあるファイルを開く</a></div><a class="lesson-link" href="/w3school/ja/c/building-blocks/"><span class="ordinal">10</span><span>ヘッダー、マクロ、コールバック</span></a></section><section><h3>プロジェクトと演習</h3><a class="lesson-link" href="/w3school/ja/c/data-structures/"><span class="ordinal">11</span><span>3種類のデータ構造を作る</span></a><a class="lesson-link" href="/w3school/ja/c/field-project/"><span class="ordinal">12</span><span>実践：気温の観測値を分析する</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>ストリーム、ファイル、数値の解析</h1></header><section class="topic-card trace-card" id="file"><h2>ファイルに書いて読み戻す</h2><p>ストリームには現在位置があります。2行書いたら先頭に戻り、1行ずつ読みます。最後に fclose で一時ファイルを閉じます。</p><div class="trace-board"><div class="trace-steps" hidden><button type="button" aria-pressed="false"><span>01</span><code dir="ltr" translate="no">if (<mark>fputs(&quot;Io</mark>\nLuna\n&quot;, stream) == EOF) {</code></button><button type="button" aria-pressed="false"><span>02</span><code dir="ltr" translate="no"><mark>rewind</mark>(stream);</code></button><button type="button" aria-pressed="false"><span>03</span><code dir="ltr" translate="no"><mark>fputs(line, stdout)</mark>;</code></button><button type="button" aria-pressed="false"><span>04</span><code dir="ltr" translate="no"><mark>fputs(line, stdout)</mark>;</code></button></div><div class="trace-display"><div aria-live="polite"><div class="trace-frame"><small>ステップ 1 / 4</small><code class="trace-instruction" dir="ltr" translate="no">if (<mark>fputs(&quot;Io</mark>\nLuna\n&quot;, stream) == EOF) {</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>stream</dt><dd>Io ↵ Luna ↵</dd></div><div><dt>position</dt><dd><span class="trace-pointer">→ <b>EOF</b></span></dd></div></dl></div><div class="trace-frame"><small>ステップ 2 / 4</small><code class="trace-instruction" dir="ltr" translate="no"><mark>rewind</mark>(stream);</code><dl class="trace-cells" dir="ltr" translate="no"><div class="trace-change"><dt>position</dt><dd><small>→ EOF → </small><span class="trace-pointer">→ <b>I</b></span></dd></div></dl></div><div class="trace-frame"><small>ステップ 3 / 4</small><code class="trace-instruction" dir="ltr" translate="no"><mark>fputs(line, stdout)</mark>;</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>line</dt><dd>Io ↵</dd></div><div class="trace-change"><dt>position</dt><dd><small>→ I → </small><span class="trace-pointer">→ <b>L</b></span></dd></div></dl></div><div class="trace-frame"><small>ステップ 4 / 4</small><code class="trace-instruction" dir="ltr" translate="no"><mark>fputs(line, stdout)</mark>;</code><dl class="trace-cells" dir="ltr" translate="no"><div class="trace-change"><dt>line</dt><dd><small>Io ↵ → </small>Luna ↵</dd></div><div class="trace-change"><dt>position</dt><dd><small>→ L → </small><span class="trace-pointer">→ <b>EOF</b></span></dd></div></dl></div></div><div class="trace-controls" hidden><button type="button" data-back aria-label="前のステップ">‹</button><button type="button" data-forward aria-label="次のステップ">›</button></div></div></div><details class="trace-output"><summary>出力を予想して確かめる</summary><pre dir="ltr" translate="no">Io
+Luna</pre></details><details class="trace-source"><summary>ソースコード全体</summary><div><a href="/w3school/assets/examples/c/files/file/main.c.txt" download="main.c">↓ main.c</a><pre dir="ltr" translate="no"><code>#include &lt;stdio.h&gt;
+#include &lt;errno.h&gt;
+
+int main(void) {
+    FILE *stream = tmpfile();
+    if (stream == NULL) return 1;
+    if (fputs(&quot;Io\nLuna\n&quot;, stream) == EOF) {
+        fclose(stream);
+        return 1;
+    }
+    errno = 0;
+    rewind(stream);
+    if (errno != 0) {
+        fclose(stream);
+        return 1;
+    }
+    char line[16];
+    while (fgets(line, sizeof line, stream)) {
+        fputs(line, stdout);
+    }
+    int failed = ferror(stream);
+    return fclose(stream) == EOF || failed;
+}</code></pre><b>自分のパソコンで実行</b><pre dir="ltr" translate="no"><code>cc -std=c17 main.c -o main &amp;&amp; ./main</code></pre></div></details></section><section class="topic-card trace-card" id="lines"><h2>短い1行を読み取る</h2><p>fgets が読むのは最大でバッファサイズから1を引いた分です。改行が収まればそれも残るので、取り除く前に位置を調べます。</p><div class="trace-input"><b>stdin</b><pre dir="ltr" translate="no">red sky</pre></div><div class="trace-board"><div class="trace-steps" hidden><button type="button" aria-pressed="false"><span>01</span><code dir="ltr" translate="no">if (<mark>fgets</mark>(line, sizeof line, stdin) == NULL) return 1;</code></button><button type="button" aria-pressed="false"><span>02</span><code dir="ltr" translate="no">size_t <mark>end = strcspn</mark>(line, &quot;\n&quot;);</code></button><button type="button" aria-pressed="false"><span>03</span><code dir="ltr" translate="no"><mark>line[end] =</mark> &#x27;\0&#x27;;</code></button></div><div class="trace-display"><div aria-live="polite"><div class="trace-frame"><small>ステップ 1 / 3</small><code class="trace-instruction" dir="ltr" translate="no">if (<mark>fgets</mark>(line, sizeof line, stdin) == NULL) return 1;</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>line</dt><dd>red sky ↵</dd></div></dl></div><div class="trace-frame"><small>ステップ 2 / 3</small><code class="trace-instruction" dir="ltr" translate="no">size_t <mark>end = strcspn</mark>(line, &quot;\n&quot;);</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>end</dt><dd>7</dd></div><div><dt>line[7]</dt><dd>↵</dd></div></dl></div><div class="trace-frame"><small>ステップ 3 / 3</small><code class="trace-instruction" dir="ltr" translate="no"><mark>line[end] =</mark> &#x27;\0&#x27;;</code><dl class="trace-cells" dir="ltr" translate="no"><div class="trace-change"><dt>line[7]</dt><dd><small>↵ → </small>0</dd></div><div><dt>%s</dt><dd>red sky</dd></div></dl></div></div><div class="trace-controls" hidden><button type="button" data-back aria-label="前のステップ">‹</button><button type="button" data-forward aria-label="次のステップ">›</button></div></div></div><details class="trace-output"><summary>出力を予想して確かめる</summary><pre dir="ltr" translate="no">[red sky] 7</pre></details><details class="trace-source"><summary>ソースコード全体</summary><div><a href="/w3school/assets/examples/c/files/lines/main.c.txt" download="main.c">↓ main.c</a><pre dir="ltr" translate="no"><code>#include &lt;stdio.h&gt;
+#include &lt;string.h&gt;
+
+int main(void) {
+    char line[16];
+    if (fgets(line, sizeof line, stdin) == NULL) return 1;
+    size_t end = strcspn(line, &quot;\n&quot;);
+    line[end] = &#x27;\0&#x27;;
+    printf(&quot;[%s] %zu\n&quot;, line, end);
+    return 0;
+}</code></pre><b>自分のパソコンで実行</b><pre dir="ltr" translate="no"><code>cc -std=c17 main.c -o main &amp;&amp; ./main</code></pre></div></details></section><section class="topic-card trace-card" id="parse"><h2>数値と後ろの文字を分ける</h2><p>strtol は数値部分の終端をポインタで示します。先頭と同じなら数字がなく、範囲外の値は errno で判別できます。</p><div class="trace-board"><div class="trace-steps" hidden><button type="button" aria-pressed="false"><span>01</span><code dir="ltr" translate="no">const char *<mark>text =</mark> &quot;120m&quot;;</code></button><button type="button" aria-pressed="false"><span>02</span><code dir="ltr" translate="no">long height = <mark>strtol</mark>(text, &amp;end, 10);</code></button><button type="button" aria-pressed="false"><span>03</span><code dir="ltr" translate="no"><mark>printf</mark>(&quot;%ld %s\n&quot;, height, end);</code></button></div><div class="trace-display"><div aria-live="polite"><div class="trace-frame"><small>ステップ 1 / 3</small><code class="trace-instruction" dir="ltr" translate="no">const char *<mark>text =</mark> &quot;120m&quot;;</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>text</dt><dd>120m</dd></div></dl></div><div class="trace-frame"><small>ステップ 2 / 3</small><code class="trace-instruction" dir="ltr" translate="no">long height = <mark>strtol</mark>(text, &amp;end, 10);</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>height</dt><dd>120</dd></div><div><dt>end</dt><dd><span class="trace-pointer">→ <b>m</b></span></dd></div></dl></div><div class="trace-frame"><small>ステップ 3 / 3</small><code class="trace-instruction" dir="ltr" translate="no"><mark>printf</mark>(&quot;%ld %s\n&quot;, height, end);</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>errno</dt><dd>0</dd></div><div><dt>stdout</dt><dd>120 m</dd></div></dl></div></div><div class="trace-controls" hidden><button type="button" data-back aria-label="前のステップ">‹</button><button type="button" data-forward aria-label="次のステップ">›</button></div></div></div><details class="trace-output"><summary>出力を予想して確かめる</summary><pre dir="ltr" translate="no">120 m</pre></details><details class="trace-source"><summary>ソースコード全体</summary><div><a href="/w3school/assets/examples/c/files/parse/main.c.txt" download="main.c">↓ main.c</a><pre dir="ltr" translate="no"><code>#include &lt;stdio.h&gt;
+#include &lt;stdlib.h&gt;
+#include &lt;errno.h&gt;
+
+int main(void) {
+    const char *text = &quot;120m&quot;;
+    char *end;
+    errno = 0;
+    long height = strtol(text, &amp;end, 10);
+    if (end == text || errno == ERANGE) return 1;
+    printf(&quot;%ld %s\n&quot;, height, end);
+    return 0;
+}</code></pre><b>自分のパソコンで実行</b><pre dir="ltr" translate="no"><code>cc -std=c17 main.c -o main &amp;&amp; ./main</code></pre></div></details></section><section class="topic-card trace-card" id="open-path"><h2>名前のあるファイルを開く</h2><p>排他的な新規作成モードを使えば既存ファイルを上書きしません。書いたら閉じ、読み取り用に開き直し、最後に例のファイルを削除します。</p><div class="trace-board"><div class="trace-steps" hidden><button type="button" aria-pressed="false"><span>01</span><code dir="ltr" translate="no">FILE *out = <mark>fopen(path, &quot;wx&quot;)</mark>;</code></button><button type="button" aria-pressed="false"><span>02</span><code dir="ltr" translate="no">int failed = <mark>fputs(&quot;Io</mark>\n&quot;, out) == EOF;</code></button><button type="button" aria-pressed="false"><span>03</span><code dir="ltr" translate="no">FILE *in = <mark>fopen(path, &quot;r&quot;)</mark>;</code></button><button type="button" aria-pressed="false"><span>04</span><code dir="ltr" translate="no">if (fgets(word, sizeof word, in)) <mark>fputs(word, stdout)</mark>;</code></button></div><div class="trace-display"><div aria-live="polite"><div class="trace-frame"><small>ステップ 1 / 4</small><code class="trace-instruction" dir="ltr" translate="no">FILE *out = <mark>fopen(path, &quot;wx&quot;)</mark>;</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>sky-demo.txt</dt><dd>∅</dd></div><div><dt>out</dt><dd><span class="trace-pointer">→ <b>sky-demo.txt</b></span></dd></div></dl></div><div class="trace-frame"><small>ステップ 2 / 4</small><code class="trace-instruction" dir="ltr" translate="no">int failed = <mark>fputs(&quot;Io</mark>\n&quot;, out) == EOF;</code><dl class="trace-cells" dir="ltr" translate="no"><div class="trace-change"><dt>out</dt><dd><small>→ sky-demo.txt → </small>Io ↵</dd></div></dl></div><div class="trace-frame"><small>ステップ 3 / 4</small><code class="trace-instruction" dir="ltr" translate="no">FILE *in = <mark>fopen(path, &quot;r&quot;)</mark>;</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>in</dt><dd><span class="trace-pointer">→ <b>I</b></span></dd></div></dl></div><div class="trace-frame"><small>ステップ 4 / 4</small><code class="trace-instruction" dir="ltr" translate="no">if (fgets(word, sizeof word, in)) <mark>fputs(word, stdout)</mark>;</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>word</dt><dd>Io ↵</dd></div><div><dt>stdout</dt><dd>Io ↵</dd></div></dl></div></div><div class="trace-controls" hidden><button type="button" data-back aria-label="前のステップ">‹</button><button type="button" data-forward aria-label="次のステップ">›</button></div></div></div><details class="trace-output"><summary>出力を予想して確かめる</summary><pre dir="ltr" translate="no">Io</pre></details><details class="trace-source"><summary>ソースコード全体</summary><div><a href="/w3school/assets/examples/c/files/open-path/main.c.txt" download="main.c">↓ main.c</a><pre dir="ltr" translate="no"><code>#include &lt;stdio.h&gt;
+
+int main(void) {
+    const char *path = &quot;sky-demo.txt&quot;;
+    FILE *out = fopen(path, &quot;wx&quot;);
+    if (!out) return 1;
+    int failed = fputs(&quot;Io\n&quot;, out) == EOF;
+    if (fclose(out) == EOF || failed) return 1;
+
+    FILE *in = fopen(path, &quot;r&quot;);
+    if (!in) return 1;
+    char word[8];
+    if (fgets(word, sizeof word, in)) fputs(word, stdout);
+    failed = ferror(in);
+    if (fclose(in) == EOF || failed) return 1;
+    if (remove(path) != 0) return 1;
+    return 0;
+}</code></pre><b>自分のパソコンで実行</b><pre dir="ltr" translate="no"><code>cc -std=c17 main.c -o main &amp;&amp; ./main</code></pre></div></details></section><nav class="paging"><a href="/w3school/ja/c/records/"><small>前回のレッスン</small>レコードと名前付きの選択肢</a><a href="/w3school/ja/c/building-blocks/"><small>次のレッスン</small>ヘッダー、マクロ、コールバック</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

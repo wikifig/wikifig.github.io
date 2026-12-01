@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="pt" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>Ramos e ciclos · C++ em imagens · WikiFig</title>
+<meta name="description" content="O primeiro ramo verdadeiro define a tarifa. Aos 16 anos, o passageiro passa pela tarifa infantil e entra na dos menores de 18.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/pt/cpp/control-flow/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/trace.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/pt/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/pt/cpp/">C++</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/pt/cpp/control-flow/">Ramos e ciclos</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="Esboço do curso"><i class="sidebar-icon" aria-hidden="true"></i><span>Esboço do curso</span></summary><nav aria-label="Esboço do curso"><a class="lesson-link" href="/w3school/pt/cpp/"><span>Visão geral do curso</span></a><section><h3>Primeiros passos</h3><a class="lesson-link" href="/w3school/pt/cpp/first-program/"><span class="ordinal">01</span><span>Compilar um programa e trocar texto</span></a><a class="lesson-link" href="/w3school/pt/cpp/types/"><span class="ordinal">02</span><span>Tipos, aritmética e referências</span></a><a class="lesson-link" href="/w3school/pt/cpp/control-flow/" aria-current="page"><span class="ordinal">03</span><span>Ramos e ciclos</span></a><div class="topic-links" role="group" aria-label="Tópicos neste capítulo"><a class="" href="#branch">Escolher uma tarifa</a><a class="" href="#switch">Escolher uma ação com switch</a><a class="" href="#loop">Saltar uma leitura e terminar ao encontrar a marca</a><a class="" href="#while">Contar os algarismos de um número</a></div><a class="lesson-link" href="/w3school/pt/cpp/functions/"><span class="ordinal">04</span><span>Funções e pilha de chamadas</span></a><a class="lesson-link" href="/w3school/pt/cpp/sequences/"><span class="ordinal">05</span><span>Cadeias de texto, arrays e vetores</span></a></section><section><h3>Técnicas da linguagem</h3><a class="lesson-link" href="/w3school/pt/cpp/collections/"><span class="ordinal">06</span><span>Escolher uma coleção</span></a><a class="lesson-link" href="/w3school/pt/cpp/classes/"><span class="ordinal">07</span><span>Objetos, construtores e operadores</span></a><a class="lesson-link" href="/w3school/pt/cpp/polymorphism/"><span class="ordinal">08</span><span>Herança e despacho dinâmico</span></a><a class="lesson-link" href="/w3school/pt/cpp/ownership/"><span class="ordinal">09</span><span>Ponteiros, duração e propriedade</span></a><a class="lesson-link" href="/w3school/pt/cpp/generic/"><span class="ordinal">10</span><span>Templates, iteradores e lambdas</span></a><a class="lesson-link" href="/w3school/pt/cpp/algorithms/"><span class="ordinal">11</span><span>Ordenar, pesquisar e acumular</span></a></section><section><h3>Projetos e prática</h3><a class="lesson-link" href="/w3school/pt/cpp/streams-errors/"><span class="ordinal">12</span><span>Arquivos, análise de texto e erros</span></a><a class="lesson-link" href="/w3school/pt/cpp/projects/"><span class="ordinal">13</span><span>Três pequenos programas</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>Ramos e ciclos</h1></header><section class="topic-card trace-card" id="branch"><h2>Escolher uma tarifa</h2><p>O primeiro ramo verdadeiro define a tarifa. Aos 16 anos, o passageiro passa pela tarifa infantil e entra na dos menores de 18.</p><div class="trace-board"><div class="trace-steps" hidden><button type="button" aria-pressed="false"><span>01</span><code dir="ltr" translate="no">int <mark>fare = 5</mark>;</code></button><button type="button" aria-pressed="false"><span>02</span><code dir="ltr" translate="no">if (<mark>age &lt; 12</mark>) {</code></button><button type="button" aria-pressed="false"><span>03</span><code dir="ltr" translate="no"><mark>fare = 3</mark>;</code></button></div><div class="trace-display"><div aria-live="polite"><div class="trace-frame"><small>Passo 1 / 3</small><code class="trace-instruction" dir="ltr" translate="no">int <mark>fare = 5</mark>;</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>age</dt><dd>16</dd></div><div><dt>fare</dt><dd>5</dd></div></dl></div><div class="trace-frame"><small>Passo 2 / 3</small><code class="trace-instruction" dir="ltr" translate="no">if (<mark>age &lt; 12</mark>) {</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>16 &lt; 12</dt><dd>false</dd></div></dl></div><div class="trace-frame"><small>Passo 3 / 3</small><code class="trace-instruction" dir="ltr" translate="no"><mark>fare = 3</mark>;</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>16 &lt; 18</dt><dd>true</dd></div><div><dt>fare</dt><dd>3</dd></div></dl></div></div><div class="trace-controls" hidden><button type="button" data-back aria-label="Passo anterior">‹</button><button type="button" data-forward aria-label="Próximo passo">›</button></div></div></div><details class="trace-output"><summary>Preveja a saída e confira</summary><pre dir="ltr" translate="no">3</pre></details><details class="trace-source"><summary>Código-fonte completo</summary><div><a href="/w3school/assets/examples/cpp/control-flow/branch/main.cpp.txt" download="main.cpp">↓ main.cpp</a><pre dir="ltr" translate="no"><code>#include &lt;iostream&gt;
+
+int main() {
+    int age = 16;
+    int fare = 5;
+    if (age &lt; 12) {
+        fare = 0;
+    } else if (age &lt; 18) {
+        fare = 3;
+    }
+    std::cout &lt;&lt; fare &lt;&lt; &#x27;\n&#x27;;
+}</code></pre><b>Executar no computador</b><pre dir="ltr" translate="no"><code>c++ -std=c++17 main.cpp -o main &amp;&amp; ./main</code></pre></div></details></section><section class="topic-card trace-card" id="switch"><h2>Escolher uma ação com switch</h2><p>Cada case corresponde a um valor exato. O ramo escolhido muda o piso e break salta para a instrução a seguir ao switch.</p><div class="trace-board"><div class="trace-steps" hidden><button type="button" aria-pressed="false"><span>01</span><code dir="ltr" translate="no">int <mark>floor = 2</mark>;</code></button><button type="button" aria-pressed="false"><span>02</span><code dir="ltr" translate="no"><mark>case &#x27;U&#x27;:</mark> ++floor; break;</code></button><button type="button" aria-pressed="false"><span>03</span><code dir="ltr" translate="no">case &#x27;U&#x27;: <mark>++floor</mark>; break;</code></button></div><div class="trace-display"><div aria-live="polite"><div class="trace-frame"><small>Passo 1 / 3</small><code class="trace-instruction" dir="ltr" translate="no">int <mark>floor = 2</mark>;</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>command</dt><dd>&#x27;U&#x27;</dd></div><div><dt>floor</dt><dd>2</dd></div></dl></div><div class="trace-frame"><small>Passo 2 / 3</small><code class="trace-instruction" dir="ltr" translate="no"><mark>case &#x27;U&#x27;:</mark> ++floor; break;</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>command</dt><dd>&#x27;U&#x27;</dd></div><div><dt>floor</dt><dd>2</dd></div></dl></div><div class="trace-frame"><small>Passo 3 / 3</small><code class="trace-instruction" dir="ltr" translate="no">case &#x27;U&#x27;: <mark>++floor</mark>; break;</code><dl class="trace-cells" dir="ltr" translate="no"><div class="trace-change"><dt>floor</dt><dd><small>2 → </small>3</dd></div></dl></div></div><div class="trace-controls" hidden><button type="button" data-back aria-label="Passo anterior">‹</button><button type="button" data-forward aria-label="Próximo passo">›</button></div></div></div><details class="trace-output"><summary>Preveja a saída e confira</summary><pre dir="ltr" translate="no">3</pre></details><details class="trace-source"><summary>Código-fonte completo</summary><div><a href="/w3school/assets/examples/cpp/control-flow/switch/main.cpp.txt" download="main.cpp">↓ main.cpp</a><pre dir="ltr" translate="no"><code>#include &lt;iostream&gt;
+
+int main() {
+    char command = &#x27;U&#x27;;
+    int floor = 2;
+    switch (command) {
+        case &#x27;U&#x27;: ++floor; break;
+        case &#x27;D&#x27;: --floor; break;
+        default: break;
+    }
+    std::cout &lt;&lt; floor &lt;&lt; &#x27;\n&#x27;;
+}</code></pre><b>Executar no computador</b><pre dir="ltr" translate="no"><code>c++ -std=c++17 main.cpp -o main &amp;&amp; ./main</code></pre></div></details></section><section class="topic-card trace-card" id="loop"><h2>Saltar uma leitura e terminar ao encontrar a marca</h2><p>O ciclo percorre as leituras por ordem. continue salta o zero e break termina o percurso quando surge a marca negativa.</p><div class="trace-board"><div class="trace-steps" hidden><button type="button" aria-pressed="false"><span>01</span><code dir="ltr" translate="no"><mark>total += value</mark>;</code></button><button type="button" aria-pressed="false"><span>02</span><code dir="ltr" translate="no">if (value == 0) <mark>continue;</mark></code></button><button type="button" aria-pressed="false"><span>03</span><code dir="ltr" translate="no"><mark>total += value</mark>;</code></button><button type="button" aria-pressed="false"><span>04</span><code dir="ltr" translate="no">if (value &lt; 0) <mark>break;</mark></code></button></div><div class="trace-display"><div aria-live="polite"><div class="trace-frame"><small>Passo 1 / 4</small><code class="trace-instruction" dir="ltr" translate="no"><mark>total += value</mark>;</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>value</dt><dd>3</dd></div><div><dt>total</dt><dd>3</dd></div></dl></div><div class="trace-frame"><small>Passo 2 / 4</small><code class="trace-instruction" dir="ltr" translate="no">if (value == 0) <mark>continue;</mark></code><dl class="trace-cells" dir="ltr" translate="no"><div class="trace-change"><dt>value</dt><dd><small>3 → </small>0</dd></div><div><dt>total</dt><dd>3</dd></div></dl></div><div class="trace-frame"><small>Passo 3 / 4</small><code class="trace-instruction" dir="ltr" translate="no"><mark>total += value</mark>;</code><dl class="trace-cells" dir="ltr" translate="no"><div class="trace-change"><dt>value</dt><dd><small>0 → </small>4</dd></div><div class="trace-change"><dt>total</dt><dd><small>3 → </small>7</dd></div></dl></div><div class="trace-frame"><small>Passo 4 / 4</small><code class="trace-instruction" dir="ltr" translate="no">if (value &lt; 0) <mark>break;</mark></code><dl class="trace-cells" dir="ltr" translate="no"><div class="trace-change"><dt>value</dt><dd><small>4 → </small>−1</dd></div><div><dt>total</dt><dd>7</dd></div></dl></div></div><div class="trace-controls" hidden><button type="button" data-back aria-label="Passo anterior">‹</button><button type="button" data-forward aria-label="Próximo passo">›</button></div></div></div><details class="trace-output"><summary>Preveja a saída e confira</summary><pre dir="ltr" translate="no">7</pre></details><details class="trace-source"><summary>Código-fonte completo</summary><div><a href="/w3school/assets/examples/cpp/control-flow/loop/main.cpp.txt" download="main.cpp">↓ main.cpp</a><pre dir="ltr" translate="no"><code>#include &lt;iostream&gt;
+
+int main() {
+    int total = 0;
+    int readings[] = {3, 0, 4, -1, 9};
+    for (int value : readings) {
+        if (value &lt; 0) break;
+        if (value == 0) continue;
+        total += value;
+    }
+    std::cout &lt;&lt; total &lt;&lt; &#x27;\n&#x27;;
+}</code></pre><b>Executar no computador</b><pre dir="ltr" translate="no"><code>c++ -std=c++17 main.cpp -o main &amp;&amp; ./main</code></pre></div></details></section><section class="topic-card trace-card" id="while"><h2>Contar os algarismos de um número</h2><p>Cada divisão inteira por dez retira o último algarismo decimal. O corpo do do-while executa pelo menos uma vez, mesmo quando o número é zero.</p><div class="trace-board"><div class="trace-steps" hidden><button type="button" aria-pressed="false"><span>01</span><code dir="ltr" translate="no"><mark>++digits</mark>;</code></button><button type="button" aria-pressed="false"><span>02</span><code dir="ltr" translate="no"><mark>++digits</mark>;</code></button><button type="button" aria-pressed="false"><span>03</span><code dir="ltr" translate="no"><mark>++digits</mark>;</code></button></div><div class="trace-display"><div aria-live="polite"><div class="trace-frame"><small>Passo 1 / 3</small><code class="trace-instruction" dir="ltr" translate="no"><mark>++digits</mark>;</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>number</dt><dd>30</dd></div><div><dt>digits</dt><dd>1</dd></div></dl></div><div class="trace-frame"><small>Passo 2 / 3</small><code class="trace-instruction" dir="ltr" translate="no"><mark>++digits</mark>;</code><dl class="trace-cells" dir="ltr" translate="no"><div class="trace-change"><dt>number</dt><dd><small>30 → </small>3</dd></div><div class="trace-change"><dt>digits</dt><dd><small>1 → </small>2</dd></div></dl></div><div class="trace-frame"><small>Passo 3 / 3</small><code class="trace-instruction" dir="ltr" translate="no"><mark>++digits</mark>;</code><dl class="trace-cells" dir="ltr" translate="no"><div class="trace-change"><dt>number</dt><dd><small>3 → </small>0</dd></div><div class="trace-change"><dt>digits</dt><dd><small>2 → </small>3</dd></div></dl></div></div><div class="trace-controls" hidden><button type="button" data-back aria-label="Passo anterior">‹</button><button type="button" data-forward aria-label="Próximo passo">›</button></div></div></div><details class="trace-output"><summary>Preveja a saída e confira</summary><pre dir="ltr" translate="no">3</pre></details><details class="trace-source"><summary>Código-fonte completo</summary><div><a href="/w3school/assets/examples/cpp/control-flow/while/main.cpp.txt" download="main.cpp">↓ main.cpp</a><pre dir="ltr" translate="no"><code>#include &lt;iostream&gt;
+
+int main() {
+    int number = 304, digits = 0;
+    do {
+        number /= 10;
+        ++digits;
+    } while (number &gt; 0);
+    std::cout &lt;&lt; digits &lt;&lt; &#x27;\n&#x27;;
+}</code></pre><b>Executar no computador</b><pre dir="ltr" translate="no"><code>c++ -std=c++17 main.cpp -o main &amp;&amp; ./main</code></pre></div></details></section><nav class="paging"><a href="/w3school/pt/cpp/types/"><small>Lição anterior</small>Tipos, aritmética e referências</a><a href="/w3school/pt/cpp/functions/"><small>Próxima lição</small>Funções e pilha de chamadas</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

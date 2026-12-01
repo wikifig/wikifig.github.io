@@ -1,0 +1,17 @@
+package main
+
+import (
+	"fmt"
+)
+
+func main() {
+	queue := make(chan int, 2)
+	queue <- 3
+	queue <- 5
+	close(queue)
+	sum := 0
+	for v := range queue {
+		sum += v
+	}
+	fmt.Println(sum)
+}

@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="sn" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="robots" content="noindex,follow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>Run a Go program · Go in pictures · WikiFig</title>
+<meta name="description" content="Save the source as main.go and run go run main.go. The command compiles the program and starts main; Println writes one line.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/en/go/first-program/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/trace.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/sn/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/sn/go/">Go</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/sn/go/first-program/">Run a Go program</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="Rondedzero yekosi"><i class="sidebar-icon" aria-hidden="true"></i><span>Rondedzero yekosi</span></summary><nav aria-label="Rondedzero yekosi"><a class="lesson-link" href="/w3school/sn/go/"><span>Kosi muchidimbu</span></a><section><h3>Zvidzidzo I</h3><a class="lesson-link" href="/w3school/sn/go/first-program/" aria-current="page"><span class="ordinal">01</span><span lang="en" dir="auto">Run a Go program</span></a><div class="topic-links" role="group" aria-label="Misoro iri muchitsauko chino" lang="en" dir="auto"><a class="" href="#hello">Where does execution begin?</a><a class="" href="#packages">Where does a package name lead?</a></div><a class="lesson-link" href="/w3school/sn/go/values/"><span class="ordinal">02</span><span lang="en" dir="auto">Variables, types and text</span></a><a class="lesson-link" href="/w3school/sn/go/decisions/"><span class="ordinal">03</span><span lang="en" dir="auto">Decisions and loops</span></a><a class="lesson-link" href="/w3school/sn/go/functions/"><span class="ordinal">04</span><span lang="en" dir="auto">Functions, results and closures</span></a><a class="lesson-link" href="/w3school/sn/go/sequences/"><span class="ordinal">05</span><span lang="en" dir="auto">Arrays and slices</span></a></section><section><h3>Zvidzidzo II</h3><a class="lesson-link" href="/w3school/sn/go/records/"><span class="ordinal">06</span><span lang="en" dir="auto">Maps, structs and pointers</span></a><a class="lesson-link" href="/w3school/sn/go/interfaces/"><span class="ordinal">07</span><span lang="en" dir="auto">Methods and interfaces</span></a><a class="lesson-link" href="/w3school/sn/go/errors/"><span class="ordinal">08</span><span lang="en" dir="auto">Errors and deferred work</span></a><a class="lesson-link" href="/w3school/sn/go/generics/"><span class="ordinal">09</span><span lang="en" dir="auto">Generic functions and types</span></a><a class="lesson-link" href="/w3school/sn/go/channels/"><span class="ordinal">10</span><span lang="en" dir="auto">Goroutines and channels</span></a><a class="lesson-link" href="/w3school/sn/go/coordination/"><span class="ordinal">11</span><span lang="en" dir="auto">Waiting, locking and cancellation</span></a></section><section><h3>Zvidzidzo III</h3><a class="lesson-link" href="/w3school/sn/go/checks/"><span class="ordinal">12</span><span lang="en" dir="auto">Input, decoding and tests</span></a><a class="lesson-link" href="/w3school/sn/go/projects/"><span class="ordinal">13</span><span lang="en" dir="auto">Build a small data pipeline</span></a></section></nav></details><main class="course-content"><div class="course-translation"><span lang="en">English</span> → <button type="button" hidden>chiShona</button> <a class="" href="https://translate.google.com/translate?sl=en&amp;tl=sn&amp;u=https%3A%2F%2Fwikifig.github.io%2Fw3school%2Fen%2Fgo%2Ffirst-program%2F">chiShona · Google Translate</a></div><header class="lesson-head"><h1 lang="en" dir="auto">Run a Go program</h1></header><section class="topic-card trace-card" id="hello"><h2 lang="en" dir="auto">Where does execution begin?</h2><p lang="en" dir="auto">Save the source as main.go and run go run main.go. The command compiles the program and starts main; Println writes one line.</p><div class="trace-board"><div class="trace-steps" hidden><button type="button" aria-pressed="false"><span>01</span><code dir="ltr" translate="no"><mark>name :=</mark> &quot;Ada&quot;</code></button><button type="button" aria-pressed="false"><span>02</span><code dir="ltr" translate="no"><mark>message :=</mark> &quot;Hello, &quot; + name</code></button><button type="button" aria-pressed="false"><span>03</span><code dir="ltr" translate="no"><mark>fmt.Println</mark>(message)</code></button></div><div class="trace-display"><div aria-live="polite"><div class="trace-frame"><small>Danho 1 / 3</small><code class="trace-instruction" dir="ltr" translate="no"><mark>name :=</mark> &quot;Ada&quot;</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>name</dt><dd>Ada</dd></div></dl></div><div class="trace-frame"><small>Danho 2 / 3</small><code class="trace-instruction" dir="ltr" translate="no"><mark>message :=</mark> &quot;Hello, &quot; + name</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>name</dt><dd>Ada</dd></div><div><dt>message</dt><dd>Hello, Ada</dd></div></dl></div><div class="trace-frame"><small>Danho 3 / 3</small><code class="trace-instruction" dir="ltr" translate="no"><mark>fmt.Println</mark>(message)</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>stdout</dt><dd>Hello, Ada</dd></div></dl></div></div><div class="trace-controls" hidden><button type="button" data-back aria-label="Danho −1">‹</button><button type="button" data-forward aria-label="Danho +1">›</button></div></div></div><details class="trace-output"><summary>Ratidza mhinduro</summary><pre dir="ltr" translate="no">Hello, Ada</pre></details><details class="trace-source"><summary>Go source</summary><div><a href="/w3school/assets/examples/go/first-program/hello/main.go.txt" download="main.go">↓ main.go</a><pre dir="ltr" translate="no"><code>package main
+
+import (
+	&quot;fmt&quot;
+)
+
+func main() {
+	name := &quot;Ada&quot;
+	message := &quot;Hello, &quot; + name
+	fmt.Println(message)
+}</code></pre><b>Ratidza mhinduro</b><pre dir="ltr" translate="no"><code>go run main.go</code></pre></div></details></section><section class="topic-card trace-card" id="packages"><h2 lang="en" dir="auto">Where does a package name lead?</h2><p lang="en" dir="auto">A module groups packages. In a new directory, go mod init example.com/sky creates go.mod; go build . builds the command. The two imported packages here ship with Go.</p><div class="trace-board"><div class="trace-steps" hidden><button type="button" aria-pressed="false"><span>01</span><code dir="ltr" translate="no"><mark>raw :=</mark> &quot; moon &quot;</code></button><button type="button" aria-pressed="false"><span>02</span><code dir="ltr" translate="no"><mark>trimmed :=</mark> strings.TrimSpace(raw)</code></button><button type="button" aria-pressed="false"><span>03</span><code dir="ltr" translate="no"><mark>fmt.Println</mark>(strings.ToUpper(trimmed))</code></button></div><div class="trace-display"><div aria-live="polite"><div class="trace-frame"><small>Danho 1 / 3</small><code class="trace-instruction" dir="ltr" translate="no"><mark>raw :=</mark> &quot; moon &quot;</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>raw</dt><dd>&quot; moon &quot;</dd></div></dl></div><div class="trace-frame"><small>Danho 2 / 3</small><code class="trace-instruction" dir="ltr" translate="no"><mark>trimmed :=</mark> strings.TrimSpace(raw)</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>trimmed</dt><dd>moon</dd></div></dl></div><div class="trace-frame"><small>Danho 3 / 3</small><code class="trace-instruction" dir="ltr" translate="no"><mark>fmt.Println</mark>(strings.ToUpper(trimmed))</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>strings.ToUpper(trimmed)</dt><dd>MOON</dd></div><div><dt>stdout</dt><dd>MOON</dd></div></dl></div></div><div class="trace-controls" hidden><button type="button" data-back aria-label="Danho −1">‹</button><button type="button" data-forward aria-label="Danho +1">›</button></div></div></div><details class="trace-output"><summary>Ratidza mhinduro</summary><pre dir="ltr" translate="no">MOON</pre></details><details class="trace-source"><summary>Go source</summary><div><a href="/w3school/assets/examples/go/first-program/packages/main.go.txt" download="main.go">↓ main.go</a><pre dir="ltr" translate="no"><code>package main
+
+import (
+	&quot;fmt&quot;
+	&quot;strings&quot;
+)
+
+func main() {
+	raw := &quot; moon &quot;
+	trimmed := strings.TrimSpace(raw)
+	fmt.Println(strings.ToUpper(trimmed))
+}</code></pre><b>Ratidza mhinduro</b><pre dir="ltr" translate="no"><code>go run main.go</code></pre></div></details></section><nav class="paging"><a class="" href="/w3school/sn/go/">Kosi muchidimbu</a><a href="/w3school/sn/go/values/"><small>Chidzidzo chinotevera</small><span lang="en" dir="auto">Variables, types and text</span></a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

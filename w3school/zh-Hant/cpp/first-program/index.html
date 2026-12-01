@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="zh-Hant" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>編譯程序，讀寫文本 · C++ 圖解教程 · WikiFig</title>
+<meta name="description" content="把源碼存為 main.cpp，用課程頁上的命令編譯運行。程序從 main 開始，每次向輸出流插入內容，終端就多一段文字。">
+<link rel="canonical" href="https://wikifig.github.io/w3school/zh-Hant/cpp/first-program/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/trace.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/zh-Hant/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/zh-Hant/cpp/">C++</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/zh-Hant/cpp/first-program/">編譯程序，讀寫文本</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="課程目錄"><i class="sidebar-icon" aria-hidden="true"></i><span>課程目錄</span></summary><nav aria-label="課程目錄"><a class="lesson-link" href="/w3school/zh-Hant/cpp/"><span>課程概覽</span></a><section><h3>基礎入門</h3><a class="lesson-link" href="/w3school/zh-Hant/cpp/first-program/" aria-current="page"><span class="ordinal">01</span><span>編譯程序，讀寫文本</span></a><div class="topic-links" role="group" aria-label="本章知識點"><a class="" href="#output">從源碼走到終端</a><a class="" href="#input">按順序讀入兩個數</a><a class="" href="#getline">把名字中的空格也讀進來</a></div><a class="lesson-link" href="/w3school/zh-Hant/cpp/types/"><span class="ordinal">02</span><span>類型、運算與引用</span></a><a class="lesson-link" href="/w3school/zh-Hant/cpp/control-flow/"><span class="ordinal">03</span><span>分支與循環</span></a><a class="lesson-link" href="/w3school/zh-Hant/cpp/functions/"><span class="ordinal">04</span><span>函數與調用棧</span></a><a class="lesson-link" href="/w3school/zh-Hant/cpp/sequences/"><span class="ordinal">05</span><span>字符串、數組與向量</span></a></section><section><h3>進階用法</h3><a class="lesson-link" href="/w3school/zh-Hant/cpp/collections/"><span class="ordinal">06</span><span>選擇合適的容器</span></a><a class="lesson-link" href="/w3school/zh-Hant/cpp/classes/"><span class="ordinal">07</span><span>對象、構造函數與運算符</span></a><a class="lesson-link" href="/w3school/zh-Hant/cpp/polymorphism/"><span class="ordinal">08</span><span>繼承與動態分派</span></a><a class="lesson-link" href="/w3school/zh-Hant/cpp/ownership/"><span class="ordinal">09</span><span>指針、生命週期與所有權</span></a><a class="lesson-link" href="/w3school/zh-Hant/cpp/generic/"><span class="ordinal">10</span><span>模板、迭代器與匿名函數</span></a><a class="lesson-link" href="/w3school/zh-Hant/cpp/algorithms/"><span class="ordinal">11</span><span>排序、查找與匯總</span></a></section><section><h3>項目與練習</h3><a class="lesson-link" href="/w3school/zh-Hant/cpp/streams-errors/"><span class="ordinal">12</span><span>文件、解析與錯誤處理</span></a><a class="lesson-link" href="/w3school/zh-Hant/cpp/projects/"><span class="ordinal">13</span><span>三個小項目</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>編譯程序，讀寫文本</h1></header><section class="topic-card trace-card" id="output"><h2>從源碼走到終端</h2><p>把源碼存為 main.cpp，用課程頁上的命令編譯運行。程序從 main 開始，每次向輸出流插入內容，終端就多一段文字。</p><div class="trace-board"><div class="trace-steps" hidden><button type="button" aria-pressed="false"><span>01</span><code dir="ltr" translate="no">std::cout <mark>&lt;&lt; &quot;Atlas&quot;</mark>;</code></button><button type="button" aria-pressed="false"><span>02</span><code dir="ltr" translate="no">std::cout <mark>&lt;&lt; &#x27; &#x27;</mark>;</code></button><button type="button" aria-pressed="false"><span>03</span><code dir="ltr" translate="no">std::cout <mark>&lt;&lt; 17</mark> &lt;&lt; &#x27;\n&#x27;;</code></button></div><div class="trace-display"><div aria-live="polite"><div class="trace-frame"><small>步驟 1 / 3</small><code class="trace-instruction" dir="ltr" translate="no">std::cout <mark>&lt;&lt; &quot;Atlas&quot;</mark>;</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>stdout</dt><dd>Atlas</dd></div></dl></div><div class="trace-frame"><small>步驟 2 / 3</small><code class="trace-instruction" dir="ltr" translate="no">std::cout <mark>&lt;&lt; &#x27; &#x27;</mark>;</code><dl class="trace-cells" dir="ltr" translate="no"><div class="trace-change"><dt>stdout</dt><dd><small>Atlas → </small>Atlas␠</dd></div></dl></div><div class="trace-frame"><small>步驟 3 / 3</small><code class="trace-instruction" dir="ltr" translate="no">std::cout <mark>&lt;&lt; 17</mark> &lt;&lt; &#x27;\n&#x27;;</code><dl class="trace-cells" dir="ltr" translate="no"><div class="trace-change"><dt>stdout</dt><dd><small>Atlas␠ → </small>Atlas 17</dd></div></dl></div></div><div class="trace-controls" hidden><button type="button" data-back aria-label="上一步">‹</button><button type="button" data-forward aria-label="下一步">›</button></div></div></div><details class="trace-output"><summary>預測輸出，再查看結果</summary><pre dir="ltr" translate="no">Atlas 17</pre></details><details class="trace-source"><summary>完整源碼</summary><div><a href="/w3school/assets/examples/cpp/first-program/output/main.cpp.txt" download="main.cpp">↓ main.cpp</a><pre dir="ltr" translate="no"><code>#include &lt;iostream&gt;
+
+int main() {
+    std::cout &lt;&lt; &quot;Atlas&quot;;
+    std::cout &lt;&lt; &#x27; &#x27;;
+    std::cout &lt;&lt; 17 &lt;&lt; &#x27;\n&#x27;;
+}</code></pre><b>在本機運行</b><pre dir="ltr" translate="no"><code>c++ -std=c++17 main.cpp -o main &amp;&amp; ./main</code></pre></div></details></section><section class="topic-card trace-card" id="input"><h2>按順序讀入兩個數</h2><p>每次提取讀取下一個由空白分隔的數。任意一個數讀取失敗時，程序會在計算前退出。</p><div class="trace-input"><b>stdin</b><pre dir="ltr" translate="no">3 4</pre></div><div class="trace-board"><div class="trace-steps" hidden><button type="button" aria-pressed="false"><span>01</span><code dir="ltr" translate="no">int width = 0, <mark>height = 0</mark>;</code></button><button type="button" aria-pressed="false"><span>02</span><code dir="ltr" translate="no">if (!(<mark>std::cin &gt;&gt; width &gt;&gt; height</mark>)) return 1;</code></button><button type="button" aria-pressed="false"><span>03</span><code dir="ltr" translate="no">int area = <mark>width * height</mark>;</code></button></div><div class="trace-display"><div aria-live="polite"><div class="trace-frame"><small>步驟 1 / 3</small><code class="trace-instruction" dir="ltr" translate="no">int width = 0, <mark>height = 0</mark>;</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>width</dt><dd>0</dd></div><div><dt>height</dt><dd>0</dd></div></dl></div><div class="trace-frame"><small>步驟 2 / 3</small><code class="trace-instruction" dir="ltr" translate="no">if (!(<mark>std::cin &gt;&gt; width &gt;&gt; height</mark>)) return 1;</code><dl class="trace-cells" dir="ltr" translate="no"><div class="trace-change"><dt>width</dt><dd><small>0 → </small>3</dd></div><div class="trace-change"><dt>height</dt><dd><small>0 → </small>4</dd></div></dl></div><div class="trace-frame"><small>步驟 3 / 3</small><code class="trace-instruction" dir="ltr" translate="no">int area = <mark>width * height</mark>;</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>area</dt><dd>12</dd></div></dl></div></div><div class="trace-controls" hidden><button type="button" data-back aria-label="上一步">‹</button><button type="button" data-forward aria-label="下一步">›</button></div></div></div><details class="trace-output"><summary>預測輸出，再查看結果</summary><pre dir="ltr" translate="no">12</pre></details><details class="trace-source"><summary>完整源碼</summary><div><a href="/w3school/assets/examples/cpp/first-program/input/main.cpp.txt" download="main.cpp">↓ main.cpp</a><pre dir="ltr" translate="no"><code>#include &lt;iostream&gt;
+
+int main() {
+    int width = 0, height = 0;
+    if (!(std::cin &gt;&gt; width &gt;&gt; height)) return 1;
+    int area = width * height;
+    std::cout &lt;&lt; area &lt;&lt; &#x27;\n&#x27;;
+}</code></pre><b>在本機運行</b><pre dir="ltr" translate="no"><code>c++ -std=c++17 main.cpp -o main &amp;&amp; ./main</code></pre></div></details></section><section class="topic-card trace-card" id="getline"><h2>把名字中的空格也讀進來</h2><p>按數字讀取後，換行符還留在輸入流里。std::ws 跳過開頭的空白，getline 隨後讀入整行，保留兩個詞之間的空格。</p><div class="trace-input"><b>stdin</b><pre dir="ltr" translate="no">8
+Blue Moon</pre></div><div class="trace-board"><div class="trace-steps" hidden><button type="button" aria-pressed="false"><span>01</span><code dir="ltr" translate="no"><mark>std::string name</mark>;</code></button><button type="button" aria-pressed="false"><span>02</span><code dir="ltr" translate="no">if (!(<mark>std::cin &gt;&gt; id</mark>)) return 1;</code></button><button type="button" aria-pressed="false"><span>03</span><code dir="ltr" translate="no">if (!<mark>std::getline</mark>(std::cin &gt;&gt; std::ws, name)) return 1;</code></button></div><div class="trace-display"><div aria-live="polite"><div class="trace-frame"><small>步驟 1 / 3</small><code class="trace-instruction" dir="ltr" translate="no"><mark>std::string name</mark>;</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>id</dt><dd>0</dd></div><div><dt>name</dt><dd>&quot;&quot;</dd></div></dl></div><div class="trace-frame"><small>步驟 2 / 3</small><code class="trace-instruction" dir="ltr" translate="no">if (!(<mark>std::cin &gt;&gt; id</mark>)) return 1;</code><dl class="trace-cells" dir="ltr" translate="no"><div class="trace-change"><dt>id</dt><dd><small>0 → </small>8</dd></div></dl></div><div class="trace-frame"><small>步驟 3 / 3</small><code class="trace-instruction" dir="ltr" translate="no">if (!<mark>std::getline</mark>(std::cin &gt;&gt; std::ws, name)) return 1;</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>id</dt><dd>8</dd></div><div><dt>name</dt><dd>Blue Moon</dd></div></dl></div></div><div class="trace-controls" hidden><button type="button" data-back aria-label="上一步">‹</button><button type="button" data-forward aria-label="下一步">›</button></div></div></div><details class="trace-output"><summary>預測輸出，再查看結果</summary><pre dir="ltr" translate="no">8: Blue Moon</pre></details><details class="trace-source"><summary>完整源碼</summary><div><a href="/w3school/assets/examples/cpp/first-program/getline/main.cpp.txt" download="main.cpp">↓ main.cpp</a><pre dir="ltr" translate="no"><code>#include &lt;iostream&gt;
+#include &lt;string&gt;
+
+int main() {
+    int id = 0;
+    std::string name;
+    if (!(std::cin &gt;&gt; id)) return 1;
+    if (!std::getline(std::cin &gt;&gt; std::ws, name)) return 1;
+    std::cout &lt;&lt; id &lt;&lt; &quot;: &quot; &lt;&lt; name &lt;&lt; &#x27;\n&#x27;;
+}</code></pre><b>在本機運行</b><pre dir="ltr" translate="no"><code>c++ -std=c++17 main.cpp -o main &amp;&amp; ./main</code></pre></div></details></section><nav class="paging"><a class="" href="/w3school/zh-Hant/cpp/">課程概覽</a><a href="/w3school/zh-Hant/cpp/types/"><small>下一課</small>類型、運算與引用</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

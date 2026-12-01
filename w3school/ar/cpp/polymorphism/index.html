@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>الوراثة واختيار الطريقة وقت التشغيل · لغة C++ بالرسوم · WikiFig</title>
+<meta name="description" content="يمرّر الباني المشتق المعرّف إلى باني الأساس. يجمع الكائن النهائي دالة الوصول الموروثة مع حقل العرض الخاص به.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/ar/cpp/polymorphism/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/trace.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/ar/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/ar/cpp/">C++</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/ar/cpp/polymorphism/">الوراثة واختيار الطريقة وقت التشغيل</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="الخطوط العريضة للدورة"><i class="sidebar-icon" aria-hidden="true"></i><span>الخطوط العريضة للدورة</span></summary><nav aria-label="الخطوط العريضة للدورة"><a class="lesson-link" href="/w3school/ar/cpp/"><span>نظرة عامة على الدورة</span></a><section><h3>الخطوات الأولى</h3><a class="lesson-link" href="/w3school/ar/cpp/first-program/"><span class="ordinal">01</span><span>بناء برنامج وتبادل النصوص</span></a><a class="lesson-link" href="/w3school/ar/cpp/types/"><span class="ordinal">02</span><span>الأنواع والحساب والمراجع</span></a><a class="lesson-link" href="/w3school/ar/cpp/control-flow/"><span class="ordinal">03</span><span>التفرعات والحلقات</span></a><a class="lesson-link" href="/w3school/ar/cpp/functions/"><span class="ordinal">04</span><span>الدوال ومكدس الاستدعاءات</span></a><a class="lesson-link" href="/w3school/ar/cpp/sequences/"><span class="ordinal">05</span><span>السلاسل والمصفوفات والمتجهات</span></a></section><section><h3>تقنيات اللغة</h3><a class="lesson-link" href="/w3school/ar/cpp/collections/"><span class="ordinal">06</span><span>اختيار حاوية</span></a><a class="lesson-link" href="/w3school/ar/cpp/classes/"><span class="ordinal">07</span><span>الكائنات والبواني والعوامل</span></a><a class="lesson-link" href="/w3school/ar/cpp/polymorphism/" aria-current="page"><span class="ordinal">08</span><span>الوراثة واختيار الطريقة وقت التشغيل</span></a><div class="topic-links" role="group" aria-label="المواضيع في هذا الفصل"><a class="" href="#base">تهيئة الأساس قبل الجزء المشتق</a><a class="" href="#virtual">استدعاء التنفيذ المعاد تعريفه عبر مرجع أساسي</a><a class="" href="#composition">تركيب كائن من أجزائه</a></div><a class="lesson-link" href="/w3school/ar/cpp/ownership/"><span class="ordinal">09</span><span>المؤشرات والأعمار والملكية</span></a><a class="lesson-link" href="/w3school/ar/cpp/generic/"><span class="ordinal">10</span><span>القوالب والمكرّرات ودوال لامبدا</span></a><a class="lesson-link" href="/w3school/ar/cpp/algorithms/"><span class="ordinal">11</span><span>الترتيب والبحث والتجميع</span></a></section><section><h3>مشاريع وتمارين</h3><a class="lesson-link" href="/w3school/ar/cpp/streams-errors/"><span class="ordinal">12</span><span>الملفات والتحليل ومسارات الخطأ</span></a><a class="lesson-link" href="/w3school/ar/cpp/projects/"><span class="ordinal">13</span><span>ثلاثة برامج صغيرة</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>الوراثة واختيار الطريقة وقت التشغيل</h1></header><section class="topic-card trace-card" id="base"><h2>تهيئة الأساس قبل الجزء المشتق</h2><p>يمرّر الباني المشتق المعرّف إلى باني الأساس. يجمع الكائن النهائي دالة الوصول الموروثة مع حقل العرض الخاص به.</p><div class="trace-board"><div class="trace-steps" hidden><button type="button" aria-pressed="false"><span>01</span><code dir="ltr" translate="no">explicit Part(int id) : <mark>id_(id)</mark> {}</code></button><button type="button" aria-pressed="false"><span>02</span><code dir="ltr" translate="no">Panel(int id, int w) : Part(id), <mark>width(w)</mark> {}</code></button><button type="button" aria-pressed="false"><span>03</span><code dir="ltr" translate="no"><mark>std::cout &lt;&lt; p.id()</mark> &lt;&lt; &#x27; &#x27; &lt;&lt; p.width &lt;&lt; &#x27;\n&#x27;;</code></button></div><div class="trace-display"><div aria-live="polite"><div class="trace-frame"><small>خطوة 1 / 3</small><code class="trace-instruction" dir="ltr" translate="no">explicit Part(int id) : <mark>id_(id)</mark> {}</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>id_</dt><dd>7</dd></div></dl></div><div class="trace-frame"><small>خطوة 2 / 3</small><code class="trace-instruction" dir="ltr" translate="no">Panel(int id, int w) : Part(id), <mark>width(w)</mark> {}</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>id_</dt><dd>7</dd></div><div><dt>width</dt><dd>12</dd></div></dl></div><div class="trace-frame"><small>خطوة 3 / 3</small><code class="trace-instruction" dir="ltr" translate="no"><mark>std::cout &lt;&lt; p.id()</mark> &lt;&lt; &#x27; &#x27; &lt;&lt; p.width &lt;&lt; &#x27;\n&#x27;;</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>p.id()</dt><dd>7</dd></div><div><dt>p.width</dt><dd>12</dd></div></dl></div></div><div class="trace-controls" hidden><button type="button" data-back aria-label="الخطوة السابقة">‹</button><button type="button" data-forward aria-label="الخطوة التالية">›</button></div></div></div><details class="trace-output"><summary>توقّع المخرجات ثم تحقّق</summary><pre dir="ltr" translate="no">7 12</pre></details><details class="trace-source"><summary>الشيفرة المصدرية الكاملة</summary><div><a href="/w3school/assets/examples/cpp/polymorphism/base/main.cpp.txt" download="main.cpp">↓ main.cpp</a><pre dir="ltr" translate="no"><code>#include &lt;iostream&gt;
+
+class Part {
+    int id_;
+public:
+    explicit Part(int id) : id_(id) {}
+    int id() const { return id_; }
+};
+
+struct Panel : Part {
+    int width;
+    Panel(int id, int w) : Part(id), width(w) {}
+};
+
+int main() {
+    Panel p{7, 12};
+    std::cout &lt;&lt; p.id() &lt;&lt; &#x27; &#x27; &lt;&lt; p.width &lt;&lt; &#x27;\n&#x27;;
+}</code></pre><b>التشغيل على جهازك</b><pre dir="ltr" translate="no"><code>c++ -std=c++17 main.cpp -o main &amp;&amp; ./main</code></pre></div></details></section><section class="topic-card trace-card" id="virtual"><h2>استدعاء التنفيذ المعاد تعريفه عبر مرجع أساسي</h2><p>يمكن لمرجع أساسي أن يشير إلى أي من الشكلين. يختار الاستدعاء الافتراضي تنفيذ الكائن الذي يشير إليه المرجع حاليًا.</p><div class="trace-board"><div class="trace-steps" hidden><button type="button" aria-pressed="false"><span>01</span><code dir="ltr" translate="no">int sides() const override { <mark>return 3;</mark> }</code></button><button type="button" aria-pressed="false"><span>02</span><code dir="ltr" translate="no">int sides() const override { <mark>return 6;</mark> }</code></button><button type="button" aria-pressed="false"><span>03</span><code dir="ltr" translate="no"><mark>std::cout &lt;&lt; a</mark> &lt;&lt; &#x27; &#x27; &lt;&lt; b &lt;&lt; &#x27;\n&#x27;;</code></button></div><div class="trace-display"><div aria-live="polite"><div class="trace-frame"><small>خطوة 1 / 3</small><code class="trace-instruction" dir="ltr" translate="no">int sides() const override { <mark>return 3;</mark> }</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>shape</dt><dd><span class="trace-pointer">→ <b>triangle</b></span></dd></div><div><dt>sides()</dt><dd>3</dd></div></dl></div><div class="trace-frame"><small>خطوة 2 / 3</small><code class="trace-instruction" dir="ltr" translate="no">int sides() const override { <mark>return 6;</mark> }</code><dl class="trace-cells" dir="ltr" translate="no"><div class="trace-change"><dt>shape</dt><dd><small>→ triangle → </small><span class="trace-pointer">→ <b>hexagon</b></span></dd></div><div class="trace-change"><dt>sides()</dt><dd><small>3 → </small>6</dd></div></dl></div><div class="trace-frame"><small>خطوة 3 / 3</small><code class="trace-instruction" dir="ltr" translate="no"><mark>std::cout &lt;&lt; a</mark> &lt;&lt; &#x27; &#x27; &lt;&lt; b &lt;&lt; &#x27;\n&#x27;;</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>a</dt><dd>3</dd></div><div><dt>b</dt><dd>6</dd></div></dl></div></div><div class="trace-controls" hidden><button type="button" data-back aria-label="الخطوة السابقة">‹</button><button type="button" data-forward aria-label="الخطوة التالية">›</button></div></div></div><details class="trace-output"><summary>توقّع المخرجات ثم تحقّق</summary><pre dir="ltr" translate="no">3 6</pre></details><details class="trace-source"><summary>الشيفرة المصدرية الكاملة</summary><div><a href="/w3school/assets/examples/cpp/polymorphism/virtual/main.cpp.txt" download="main.cpp">↓ main.cpp</a><pre dir="ltr" translate="no"><code>#include &lt;iostream&gt;
+
+struct Shape {
+    virtual int sides() const = 0;
+    virtual ~Shape() = default;
+};
+struct Triangle : Shape {
+    int sides() const override { return 3; }
+};
+struct Hexagon : Shape {
+    int sides() const override { return 6; }
+};
+
+int edges(const Shape&amp; shape) { return shape.sides(); }
+
+int main() {
+    Triangle triangle;
+    Hexagon hexagon;
+    int a = edges(triangle);
+    int b = edges(hexagon);
+    std::cout &lt;&lt; a &lt;&lt; &#x27; &#x27; &lt;&lt; b &lt;&lt; &#x27;\n&#x27;;
+}</code></pre><b>التشغيل على جهازك</b><pre dir="ltr" translate="no"><code>c++ -std=c++17 main.cpp -o main &amp;&amp; ./main</code></pre></div></details></section><section class="topic-card trace-card" id="composition"><h2>تركيب كائن من أجزائه</h2><p>يحتوي المؤقت على شاشة. عند تصفيره يطلب من هذا العضو عرض صفر ويحتفظ المؤقت بالشاشة بعد تعديلها.</p><div class="trace-board"><div class="trace-steps" hidden><button type="button" aria-pressed="false"><span>01</span><code dir="ltr" translate="no"><mark>Timer timer</mark>{{8}};</code></button><button type="button" aria-pressed="false"><span>02</span><code dir="ltr" translate="no">void reset() { <mark>screen.draw(0)</mark>; }</code></button><button type="button" aria-pressed="false"><span>03</span><code dir="ltr" translate="no">void draw(int n) { <mark>digit = n</mark>; }</code></button></div><div class="trace-display"><div aria-live="polite"><div class="trace-frame"><small>خطوة 1 / 3</small><code class="trace-instruction" dir="ltr" translate="no"><mark>Timer timer</mark>{{8}};</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>timer.screen.digit</dt><dd>8</dd></div></dl></div><div class="trace-frame"><small>خطوة 2 / 3</small><code class="trace-instruction" dir="ltr" translate="no">void reset() { <mark>screen.draw(0)</mark>; }</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>screen</dt><dd><span class="trace-pointer">→ <b>timer.screen</b></span></dd></div><div><dt>n</dt><dd>0</dd></div></dl></div><div class="trace-frame"><small>خطوة 3 / 3</small><code class="trace-instruction" dir="ltr" translate="no">void draw(int n) { <mark>digit = n</mark>; }</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>timer.screen.digit</dt><dd>0</dd></div></dl></div></div><div class="trace-controls" hidden><button type="button" data-back aria-label="الخطوة السابقة">‹</button><button type="button" data-forward aria-label="الخطوة التالية">›</button></div></div></div><details class="trace-output"><summary>توقّع المخرجات ثم تحقّق</summary><pre dir="ltr" translate="no">0</pre></details><details class="trace-source"><summary>الشيفرة المصدرية الكاملة</summary><div><a href="/w3school/assets/examples/cpp/polymorphism/composition/main.cpp.txt" download="main.cpp">↓ main.cpp</a><pre dir="ltr" translate="no"><code>#include &lt;iostream&gt;
+
+struct Display {
+    int digit;
+    void draw(int n) { digit = n; }
+};
+struct Timer {
+    Display screen;
+    void reset() { screen.draw(0); }
+};
+
+int main() {
+    Timer timer{{8}};
+    timer.reset();
+    std::cout &lt;&lt; timer.screen.digit &lt;&lt; &#x27;\n&#x27;;
+}</code></pre><b>التشغيل على جهازك</b><pre dir="ltr" translate="no"><code>c++ -std=c++17 main.cpp -o main &amp;&amp; ./main</code></pre></div></details></section><nav class="paging"><a href="/w3school/ar/cpp/classes/"><small>الدرس السابق</small>الكائنات والبواني والعوامل</a><a href="/w3school/ar/cpp/ownership/"><small>الدرس القادم</small>المؤشرات والأعمار والملكية</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

@@ -200,3 +200,53 @@ h2 {font-size:clamp(1.25rem,2vw,1.65rem);line-height:1.3}
 .topic-editor {padding:.5rem .8rem .8rem}
 .topic-editor textarea {display:block;width:100%;min-height:10rem;margin:0 0 .5rem;background:#102a2d;color:#f8f1df;border:1px solid #71928a;border-radius:.35rem;font:.85rem/1.5 ui-monospace,monospace;padding:.65rem;resize:vertical}
 .topic-editor button {min-height:40px;margin-inline-end:.4rem;padding:.35rem .65rem;border:1px solid #78938b;border-radius:.4rem;background:transparent;color:#ecf2e8}
+
+.program-cover {min-width:0;padding:clamp(1rem,3vw,2rem);border-radius:1rem;background:#173b3b;color:#e0eee6}
+.program-cover p {margin:0 0 .8rem;color:#ffce83;font:600 1.05rem ui-monospace,monospace}
+.program-cover ol {padding:0;margin:0;list-style:none;display:grid}
+.program-cover li {display:flex;align-items:baseline;flex-wrap:wrap;gap:.3rem .8rem;padding:.8rem 0;border-top:1px solid #46625c}
+.program-cover li code {flex:1 1 12rem;overflow-wrap:anywhere}
+.program-cover li b {color:#a1e5c7;font:600 1rem ui-monospace,monospace}
+.trace-board {display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);border:1px solid var(--line);border-radius:.7rem;overflow:hidden;background:#eaf1e8}
+.trace-steps {background:#19373a;padding:.55rem;display:grid;align-content:start;gap:.2rem}
+.trace-steps button {display:flex;align-items:baseline;gap:.7rem;text-align:start;color:#deebe4;background:transparent;border:1px solid transparent;border-radius:.35rem;padding:.6rem;min-height:42px;min-width:0}
+.trace-steps button[aria-pressed=true] {background:#345450;border-color:#73958a;color:#ffdc9f}
+.trace-steps span {font:.8rem ui-monospace,monospace;opacity:.8}
+.trace-steps code,.trace-instruction {overflow-wrap:anywhere;white-space:pre-wrap}
+.trace-steps code {text-align:left}
+.trace-display {min-width:0;padding:.9rem 1rem;display:flex;flex-direction:column;justify-content:space-between;gap:.65rem}
+.trace-board:has(.trace-steps[hidden]) {display:block}
+.trace-frame {min-width:0}
+.trace-frame small {display:block;color:#445f58;font-size:.82rem;margin-bottom:.4rem}
+.trace-instruction {display:block;color:#153e38;font-weight:600;text-align:left}
+.trace-cells {margin:.9rem 0 .3rem;display:flex;gap:.5rem;flex-wrap:wrap}
+.trace-cells div {border:1px solid #a4beb0;border-top:3px solid #40816e;background:#fffef8;border-radius:.4rem;padding:.4rem .75rem;min-width:3.3rem;max-width:100%;overflow-wrap:anywhere}
+.trace-cells dt,.trace-cells dd {font-family:ui-monospace,monospace}
+.trace-cells dt {font-size:.75rem;color:#48685f}
+.trace-cells dd {font-size:1.06rem;margin:.2rem 0 0;color:#173d34}
+.trace-controls {display:flex;gap:.4rem;justify-content:end}
+.trace-controls button {min-width:42px;min-height:40px;font-size:1.25rem;border:1px solid #8ea699;border-radius:.35rem;color:#194b40;background:#fffef8}
+.trace-controls button:disabled {opacity:.4;cursor:default}
+[dir=rtl] .trace-controls button {transform:scaleX(-1)}
+.trace-output,.trace-source {border-bottom:1px solid var(--line)}
+.trace-card summary {cursor:pointer;padding:.65rem 0;color:var(--teal);font-weight:600}
+.trace-card details pre,.trace-input pre {margin:.4rem 0 1rem;white-space:pre-wrap;overflow-wrap:anywhere;line-height:1.5;text-align:left}
+.trace-source div {background:#19373a;color:#eef4e9;border-radius:.5rem;padding:.85rem 1rem}
+.trace-source a {color:#b4e7ce}
+.trace-input b,.trace-source b {font-size:.83rem}
+@container(max-width:620px){.trace-board{grid-template-columns:minmax(0,1fr)}}
+
+.trace-instruction mark {background:#f6dba2;color:#183a36;border-radius:.2rem;padding:.07rem .1rem}
+.course-run {margin:0 0 1.4rem}
+.course-run summary {cursor:pointer;color:var(--teal)}
+.course-run pre {padding:.65rem;background:#e8eee4;overflow-wrap:anywhere;white-space:pre-wrap}
+.course-translation {margin-bottom:1rem;color:var(--teal);font-size:.9rem}
+
+.trace-cells .trace-change {border-top-color:#a56723;background:#fff7e4}
+.trace-cells dd small {display:inline;color:#58635c;font-size:.79rem}
+.trace-array {display:inline-flex;flex-wrap:wrap;vertical-align:middle}
+.trace-array b {font-weight:500;min-width:1.5em;padding:0 .25em;text-align:center;border:1px solid #a8bdaf}
+.trace-array b+b {border-inline-start:0}
+.trace-pointer {color:#9b6124}.trace-pointer b {color:#205a47;border:1px solid #93ad9e;padding:.05em .28em;border-radius:.23rem}
+.trace-steps mark {color:inherit;background:none}
+.trace-steps button[aria-pressed=true] mark {text-decoration:underline;text-decoration-color:#8ba99a;text-underline-offset:.2em}

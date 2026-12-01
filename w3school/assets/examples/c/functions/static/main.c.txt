@@ -1,0 +1,13 @@
+#include <stdio.h>
+
+int next(void) {
+    static int count = 0;
+    return ++count;
+}
+
+int main(void) {
+    int first = next();
+    int second = next();
+    printf("%d %d\n", first, second);
+    return 0;
+}

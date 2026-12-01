@@ -1,0 +1,9 @@
+#include <stdio.h>
+
+int main(void) {
+    int level = 4;
+    int *p = &level;
+    *p = 9;
+    printf("%d %d\n", level, *p);
+    return 0;
+}

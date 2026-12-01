@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="ru" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>Построить небольшой конвейер данных · Go в иллюстрациях · WikiFig</title>
+<meta name="description" content="Разбейте каждую запись на поля, преобразуйте показание в число и прибавьте его к сумме станции. Сортировка ключей задаёт постоянный порядок строк отчёта.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/ru/go/projects/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/trace.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/ru/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/ru/go/">Go</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/ru/go/projects/">Построить небольшой конвейер данных</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="План курса"><i class="sidebar-icon" aria-hidden="true"></i><span>План курса</span></summary><nav aria-label="План курса"><a class="lesson-link" href="/w3school/ru/go/"><span>Обзор курса</span></a><section><h3>Первые шаги</h3><a class="lesson-link" href="/w3school/ru/go/first-program/"><span class="ordinal">01</span><span>Запуск программы на Go</span></a><a class="lesson-link" href="/w3school/ru/go/values/"><span class="ordinal">02</span><span>Переменные, типы и текст</span></a><a class="lesson-link" href="/w3school/ru/go/decisions/"><span class="ordinal">03</span><span>Условия и циклы</span></a><a class="lesson-link" href="/w3school/ru/go/functions/"><span class="ordinal">04</span><span>Функции, результаты и замыкания</span></a><a class="lesson-link" href="/w3school/ru/go/sequences/"><span class="ordinal">05</span><span>Массивы и срезы</span></a></section><section><h3>Приёмы программирования</h3><a class="lesson-link" href="/w3school/ru/go/records/"><span class="ordinal">06</span><span>Отображения, структуры и указатели</span></a><a class="lesson-link" href="/w3school/ru/go/interfaces/"><span class="ordinal">07</span><span>Методы и интерфейсы</span></a><a class="lesson-link" href="/w3school/ru/go/errors/"><span class="ordinal">08</span><span>Ошибки и отложенные вызовы</span></a><a class="lesson-link" href="/w3school/ru/go/generics/"><span class="ordinal">09</span><span>Обобщённые функции и типы</span></a><a class="lesson-link" href="/w3school/ru/go/channels/"><span class="ordinal">10</span><span>Горутины и каналы</span></a><a class="lesson-link" href="/w3school/ru/go/coordination/"><span class="ordinal">11</span><span>Ожидание, блокировки и отмена</span></a></section><section><h3>Проекты и практика</h3><a class="lesson-link" href="/w3school/ru/go/checks/"><span class="ordinal">12</span><span>Ввод, декодирование и тесты</span></a><a class="lesson-link" href="/w3school/ru/go/projects/" aria-current="page"><span class="ordinal">13</span><span>Построить небольшой конвейер данных</span></a><div class="topic-links" role="group" aria-label="Темы в этой главе"><a class="" href="#report">Составить отчёт по станциям</a><a class="" href="#pipeline">Обозначить конец потока</a><a class="" href="#search">Найти первое показание выше порога</a></div></section></nav></details><main class="course-content"><header class="lesson-head"><h1>Построить небольшой конвейер данных</h1></header><section class="topic-card trace-card" id="report"><h2>Составить отчёт по станциям</h2><p>Разбейте каждую запись на поля, преобразуйте показание в число и прибавьте его к сумме станции. Сортировка ключей задаёт постоянный порядок строк отчёта.</p><div class="trace-board"><div class="trace-steps" hidden><button type="button" aria-pressed="false"><span>01</span><code dir="ltr" translate="no"><mark>totals[site] +=</mark> value</code></button><button type="button" aria-pressed="false"><span>02</span><code dir="ltr" translate="no"><mark>totals[site] +=</mark> value</code></button><button type="button" aria-pressed="false"><span>03</span><code dir="ltr" translate="no"><mark>totals[site] +=</mark> value</code></button><button type="button" aria-pressed="false"><span>04</span><code dir="ltr" translate="no"><mark>sort.Strings</mark>(keys)</code></button></div><div class="trace-display"><div aria-live="polite"><div class="trace-frame"><small>Шаг 1 / 4</small><code class="trace-instruction" dir="ltr" translate="no"><mark>totals[site] +=</mark> value</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>site</dt><dd>B</dd></div><div><dt>totals[B]</dt><dd>3</dd></div></dl></div><div class="trace-frame"><small>Шаг 2 / 4</small><code class="trace-instruction" dir="ltr" translate="no"><mark>totals[site] +=</mark> value</code><dl class="trace-cells" dir="ltr" translate="no"><div class="trace-change"><dt>site</dt><dd><small>B → </small>A</dd></div><div><dt>totals[A]</dt><dd>5</dd></div></dl></div><div class="trace-frame"><small>Шаг 3 / 4</small><code class="trace-instruction" dir="ltr" translate="no"><mark>totals[site] +=</mark> value</code><dl class="trace-cells" dir="ltr" translate="no"><div class="trace-change"><dt>site</dt><dd><small>A → </small>B</dd></div><div><dt>totals[B]</dt><dd>7</dd></div></dl></div><div class="trace-frame"><small>Шаг 4 / 4</small><code class="trace-instruction" dir="ltr" translate="no"><mark>sort.Strings</mark>(keys)</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>keys</dt><dd><span class="trace-array"><b>A</b><b>B</b></span></dd></div></dl></div></div><div class="trace-controls" hidden><button type="button" data-back aria-label="Предыдущий шаг">‹</button><button type="button" data-forward aria-label="Следующий шаг">›</button></div></div></div><details class="trace-output"><summary>Предскажите вывод и проверьте</summary><pre dir="ltr" translate="no">A 5
+B 7</pre></details><details class="trace-source"><summary>Полный исходный код</summary><div><a href="/w3school/assets/examples/go/projects/report/main.go.txt" download="main.go">↓ main.go</a><pre dir="ltr" translate="no"><code>package main
+
+import (
+	&quot;fmt&quot;
+	&quot;sort&quot;
+	&quot;strconv&quot;
+	&quot;strings&quot;
+)
+
+func main() {
+	rows := []string{&quot;B,3&quot;, &quot;A,5&quot;, &quot;B,4&quot;}
+	totals := make(map[string]int)
+	for _, row := range rows {
+		site, text, ok := strings.Cut(row, &quot;,&quot;)
+		value, err := strconv.Atoi(text)
+		if !ok || err != nil {
+			continue
+		}
+		totals[site] += value
+	}
+	keys := make([]string, 0, len(totals))
+	for site := range totals {
+		keys = append(keys, site)
+	}
+	sort.Strings(keys)
+	for _, site := range keys {
+		fmt.Println(site, totals[site])
+	}
+}</code></pre><b>Запуск на компьютере</b><pre dir="ltr" translate="no"><code>go run main.go</code></pre></div></details></section><section class="topic-card trace-card" id="pipeline"><h2>Обозначить конец потока</h2><p>Горутина-отправитель закрывает канал после последнего значения. Получатель обновляет максимум и завершает цикл, когда прочитаны все показания.</p><div class="trace-board"><div class="trace-steps" hidden><button type="button" aria-pressed="false"><span>01</span><code dir="ltr" translate="no"><mark>seen = true</mark></code></button><button type="button" aria-pressed="false"><span>02</span><code dir="ltr" translate="no"><mark>seen = true</mark></code></button><button type="button" aria-pressed="false"><span>03</span><code dir="ltr" translate="no"><mark>seen = true</mark></code></button><button type="button" aria-pressed="false"><span>04</span><code dir="ltr" translate="no"><mark>fmt.Println(peak)</mark></code></button></div><div class="trace-display"><div aria-live="polite"><div class="trace-frame"><small>Шаг 1 / 4</small><code class="trace-instruction" dir="ltr" translate="no"><mark>seen = true</mark></code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>n</dt><dd>4</dd></div><div><dt>peak</dt><dd>4</dd></div><div><dt>seen</dt><dd>true</dd></div></dl></div><div class="trace-frame"><small>Шаг 2 / 4</small><code class="trace-instruction" dir="ltr" translate="no"><mark>seen = true</mark></code><dl class="trace-cells" dir="ltr" translate="no"><div class="trace-change"><dt>n</dt><dd><small>4 → </small>7</dd></div><div class="trace-change"><dt>peak</dt><dd><small>4 → </small>7</dd></div><div><dt>seen</dt><dd>true</dd></div></dl></div><div class="trace-frame"><small>Шаг 3 / 4</small><code class="trace-instruction" dir="ltr" translate="no"><mark>seen = true</mark></code><dl class="trace-cells" dir="ltr" translate="no"><div class="trace-change"><dt>n</dt><dd><small>7 → </small>5</dd></div><div><dt>peak</dt><dd>7</dd></div><div><dt>seen</dt><dd>true</dd></div></dl></div><div class="trace-frame"><small>Шаг 4 / 4</small><code class="trace-instruction" dir="ltr" translate="no"><mark>fmt.Println(peak)</mark></code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>stdout</dt><dd>7</dd></div></dl></div></div><div class="trace-controls" hidden><button type="button" data-back aria-label="Предыдущий шаг">‹</button><button type="button" data-forward aria-label="Следующий шаг">›</button></div></div></div><details class="trace-output"><summary>Предскажите вывод и проверьте</summary><pre dir="ltr" translate="no">7</pre></details><details class="trace-source"><summary>Полный исходный код</summary><div><a href="/w3school/assets/examples/go/projects/pipeline/main.go.txt" download="main.go">↓ main.go</a><pre dir="ltr" translate="no"><code>package main
+
+import (
+	&quot;fmt&quot;
+)
+
+func main() {
+	readings := make(chan int)
+	go func() {
+		defer close(readings)
+		for _, n := range []int{4, 7, 5} {
+			readings &lt;- n
+		}
+	}()
+	peak, seen := 0, false
+	for n := range readings {
+		if !seen || n &gt; peak {
+			peak = n
+		}
+		seen = true
+	}
+	if seen {
+		fmt.Println(peak)
+	}
+}</code></pre><b>Запуск на компьютере</b><pre dir="ltr" translate="no"><code>go run main.go</code></pre></div></details></section><section class="topic-card trace-card" id="search"><h2>Найти первое показание выше порога</h2><p>В отсортированных показаниях сохраняйте полуинтервал поиска. Сравнение среднего показания с порогом отбрасывает половину диапазона, пока его границы не совпадут.</p><div class="trace-board"><div class="trace-steps" hidden><button type="button" aria-pressed="false"><span>01</span><code dir="ltr" translate="no"><mark>lo, hi :=</mark> 0, len(readings)</code></button><button type="button" aria-pressed="false"><span>02</span><code dir="ltr" translate="no"><mark>hi = mid</mark></code></button><button type="button" aria-pressed="false"><span>03</span><code dir="ltr" translate="no"><mark>lo = mid + 1</mark></code></button><button type="button" aria-pressed="false"><span>04</span><code dir="ltr" translate="no"><mark>fmt.Println(lo)</mark></code></button></div><div class="trace-display"><div aria-live="polite"><div class="trace-frame"><small>Шаг 1 / 4</small><code class="trace-instruction" dir="ltr" translate="no"><mark>lo, hi :=</mark> 0, len(readings)</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>lo</dt><dd>0</dd></div><div><dt>hi</dt><dd>5</dd></div></dl></div><div class="trace-frame"><small>Шаг 2 / 4</small><code class="trace-instruction" dir="ltr" translate="no"><mark>hi = mid</mark></code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>mid</dt><dd>2</dd></div><div><dt>readings[mid]</dt><dd>7</dd></div><div class="trace-change"><dt>hi</dt><dd><small>5 → </small>2</dd></div></dl></div><div class="trace-frame"><small>Шаг 3 / 4</small><code class="trace-instruction" dir="ltr" translate="no"><mark>lo = mid + 1</mark></code><dl class="trace-cells" dir="ltr" translate="no"><div class="trace-change"><dt>mid</dt><dd><small>2 → </small>1</dd></div><div class="trace-change"><dt>readings[mid]</dt><dd><small>7 → </small>4</dd></div><div><dt>lo</dt><dd>2</dd></div></dl></div><div class="trace-frame"><small>Шаг 4 / 4</small><code class="trace-instruction" dir="ltr" translate="no"><mark>fmt.Println(lo)</mark></code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>lo</dt><dd>2</dd></div><div><dt>hi</dt><dd>2</dd></div><div><dt>readings[lo]</dt><dd>7</dd></div></dl></div></div><div class="trace-controls" hidden><button type="button" data-back aria-label="Предыдущий шаг">‹</button><button type="button" data-forward aria-label="Следующий шаг">›</button></div></div></div><details class="trace-output"><summary>Предскажите вывод и проверьте</summary><pre dir="ltr" translate="no">2</pre></details><details class="trace-source"><summary>Полный исходный код</summary><div><a href="/w3school/assets/examples/go/projects/search/main.go.txt" download="main.go">↓ main.go</a><pre dir="ltr" translate="no"><code>package main
+
+import (
+	&quot;fmt&quot;
+)
+
+func main() {
+	readings := []int{2, 4, 7, 7, 9}
+	limit := 7
+	lo, hi := 0, len(readings)
+	for lo &lt; hi {
+		mid := lo + (hi-lo)/2
+		if readings[mid] &lt; limit {
+			lo = mid + 1
+		} else {
+			hi = mid
+		}
+	}
+	fmt.Println(lo)
+}</code></pre><b>Запуск на компьютере</b><pre dir="ltr" translate="no"><code>go run main.go</code></pre></div></details></section><nav class="paging"><a href="/w3school/ru/go/checks/"><small>Предыдущий урок</small>Ввод, декодирование и тесты</a><a class="" href="/w3school/ru/go/">Обзор курса</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

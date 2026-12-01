@@ -1,0 +1,21 @@
+package main
+
+import (
+	"fmt"
+	"sync"
+)
+
+func main() {
+	values := []int{2, 3}
+	squares := make([]int, len(values))
+	var tasks sync.WaitGroup
+	tasks.Add(len(values))
+	for i, value := range values {
+		go func(index, n int) {
+			defer tasks.Done()
+			squares[index] = n * n
+		}(i, value)
+	}
+	tasks.Wait()
+	fmt.Println(squares)
+}

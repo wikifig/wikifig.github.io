@@ -1,0 +1,11 @@
+#include <iostream>
+#include <algorithm>
+#include <vector>
+
+int main() {
+    std::vector<int> nums{9, 2, 5};
+    std::sort(nums.begin(), nums.end());
+    auto pos = std::lower_bound(nums.begin(), nums.end(), 4);
+    auto index = pos - nums.begin();
+    std::cout << index << ' ' << *pos << '\n';
+}

@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="es" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>Decisiones y bucles · Go en imágenes · WikiFig</title>
+<meta name="description" content="La primera condición verdadera decide la etiqueta. Una lectura igual al umbral satisface la condición de mayor o igual.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/es/go/decisions/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/trace.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/es/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/es/go/">Go</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/es/go/decisions/">Decisiones y bucles</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="Esquema del curso"><i class="sidebar-icon" aria-hidden="true"></i><span>Esquema del curso</span></summary><nav aria-label="Esquema del curso"><a class="lesson-link" href="/w3school/es/go/"><span>Resumen del curso</span></a><section><h3>Primeros pasos</h3><a class="lesson-link" href="/w3school/es/go/first-program/"><span class="ordinal">01</span><span>Ejecutar un programa en Go</span></a><a class="lesson-link" href="/w3school/es/go/values/"><span class="ordinal">02</span><span>Variables, tipos y texto</span></a><a class="lesson-link" href="/w3school/es/go/decisions/" aria-current="page"><span class="ordinal">03</span><span>Decisiones y bucles</span></a><div class="topic-links" role="group" aria-label="Temas de este capítulo"><a class="" href="#if">Elegir una rama</a><a class="" href="#for">Seguir una suma acumulada</a><a class="" href="#switch">Elegir un caso y salir</a></div><a class="lesson-link" href="/w3school/es/go/functions/"><span class="ordinal">04</span><span>Funciones, resultados y clausuras</span></a><a class="lesson-link" href="/w3school/es/go/sequences/"><span class="ordinal">05</span><span>Arrays y slices</span></a></section><section><h3>Técnicas del lenguaje</h3><a class="lesson-link" href="/w3school/es/go/records/"><span class="ordinal">06</span><span>Mapas, estructuras y punteros</span></a><a class="lesson-link" href="/w3school/es/go/interfaces/"><span class="ordinal">07</span><span>Métodos e interfaces</span></a><a class="lesson-link" href="/w3school/es/go/errors/"><span class="ordinal">08</span><span>Errores y llamadas diferidas</span></a><a class="lesson-link" href="/w3school/es/go/generics/"><span class="ordinal">09</span><span>Funciones y tipos genéricos</span></a><a class="lesson-link" href="/w3school/es/go/channels/"><span class="ordinal">10</span><span>Goroutines y canales</span></a><a class="lesson-link" href="/w3school/es/go/coordination/"><span class="ordinal">11</span><span>Espera, exclusión mutua y cancelación</span></a></section><section><h3>Proyectos y práctica</h3><a class="lesson-link" href="/w3school/es/go/checks/"><span class="ordinal">12</span><span>Entrada, decodificación y pruebas</span></a><a class="lesson-link" href="/w3school/es/go/projects/"><span class="ordinal">13</span><span>Un pequeño flujo de datos</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>Decisiones y bucles</h1></header><section class="topic-card trace-card" id="if"><h2>Elegir una rama</h2><p>La primera condición verdadera decide la etiqueta. Una lectura igual al umbral satisface la condición de mayor o igual.</p><div class="trace-board"><div class="trace-steps" hidden><button type="button" aria-pressed="false"><span>01</span><code dir="ltr" translate="no"><mark>level :=</mark> 5</code></button><button type="button" aria-pressed="false"><span>02</span><code dir="ltr" translate="no"><mark>label :=</mark> &quot;low&quot;</code></button><button type="button" aria-pressed="false"><span>03</span><code dir="ltr" translate="no"><mark>label = &quot;high&quot;</mark></code></button></div><div class="trace-display"><div aria-live="polite"><div class="trace-frame"><small>paso 1 / 3</small><code class="trace-instruction" dir="ltr" translate="no"><mark>level :=</mark> 5</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>level</dt><dd>5</dd></div></dl></div><div class="trace-frame"><small>paso 2 / 3</small><code class="trace-instruction" dir="ltr" translate="no"><mark>label :=</mark> &quot;low&quot;</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>label</dt><dd>low</dd></div><div><dt>level ≥ 5</dt><dd>true</dd></div></dl></div><div class="trace-frame"><small>paso 3 / 3</small><code class="trace-instruction" dir="ltr" translate="no"><mark>label = &quot;high&quot;</mark></code><dl class="trace-cells" dir="ltr" translate="no"><div class="trace-change"><dt>label</dt><dd><small>low → </small>high</dd></div></dl></div></div><div class="trace-controls" hidden><button type="button" data-back aria-label="Paso anterior">‹</button><button type="button" data-forward aria-label="Paso siguiente">›</button></div></div></div><details class="trace-output"><summary>Predice la salida y compruébala</summary><pre dir="ltr" translate="no">high</pre></details><details class="trace-source"><summary>Código fuente completo</summary><div><a href="/w3school/assets/examples/go/decisions/if/main.go.txt" download="main.go">↓ main.go</a><pre dir="ltr" translate="no"><code>package main
+
+import (
+	&quot;fmt&quot;
+)
+
+func main() {
+	level := 5
+	label := &quot;low&quot;
+	if level &gt;= 5 {
+		label = &quot;high&quot;
+	}
+	fmt.Println(label)
+}</code></pre><b>Ejecutar en tu equipo</b><pre dir="ltr" translate="no"><code>go run main.go</code></pre></div></details></section><section class="topic-card trace-card" id="for"><h2>Seguir una suma acumulada</h2><p>Cada vuelta añade el número actual. Después de sumar el tercero, el contador pasa a cuatro y la condición deja de cumplirse.</p><div class="trace-board"><div class="trace-steps" hidden><button type="button" aria-pressed="false"><span>01</span><code dir="ltr" translate="no"><mark>sum += n</mark></code></button><button type="button" aria-pressed="false"><span>02</span><code dir="ltr" translate="no"><mark>sum += n</mark></code></button><button type="button" aria-pressed="false"><span>03</span><code dir="ltr" translate="no"><mark>sum += n</mark></code></button></div><div class="trace-display"><div aria-live="polite"><div class="trace-frame"><small>paso 1 / 3</small><code class="trace-instruction" dir="ltr" translate="no"><mark>sum += n</mark></code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>n</dt><dd>1</dd></div><div><dt>sum</dt><dd>1</dd></div></dl></div><div class="trace-frame"><small>paso 2 / 3</small><code class="trace-instruction" dir="ltr" translate="no"><mark>sum += n</mark></code><dl class="trace-cells" dir="ltr" translate="no"><div class="trace-change"><dt>n</dt><dd><small>1 → </small>2</dd></div><div class="trace-change"><dt>sum</dt><dd><small>1 → </small>3</dd></div></dl></div><div class="trace-frame"><small>paso 3 / 3</small><code class="trace-instruction" dir="ltr" translate="no"><mark>sum += n</mark></code><dl class="trace-cells" dir="ltr" translate="no"><div class="trace-change"><dt>n</dt><dd><small>2 → </small>3</dd></div><div class="trace-change"><dt>sum</dt><dd><small>3 → </small>6</dd></div></dl></div></div><div class="trace-controls" hidden><button type="button" data-back aria-label="Paso anterior">‹</button><button type="button" data-forward aria-label="Paso siguiente">›</button></div></div></div><details class="trace-output"><summary>Predice la salida y compruébala</summary><pre dir="ltr" translate="no">6</pre></details><details class="trace-source"><summary>Código fuente completo</summary><div><a href="/w3school/assets/examples/go/decisions/for/main.go.txt" download="main.go">↓ main.go</a><pre dir="ltr" translate="no"><code>package main
+
+import (
+	&quot;fmt&quot;
+)
+
+func main() {
+	sum := 0
+	for n := 1; n &lt;= 3; n++ {
+		sum += n
+	}
+	fmt.Println(sum)
+}</code></pre><b>Ejecutar en tu equipo</b><pre dir="ltr" translate="no"><code>go run main.go</code></pre></div></details></section><section class="topic-card trace-card" id="switch"><h2>Elegir un caso y salir</h2><p>El caso que coincide se ejecuta y el switch termina. Cuando ningún caso coincide, se ejecuta default.</p><div class="trace-board"><div class="trace-steps" hidden><button type="button" aria-pressed="false"><span>01</span><code dir="ltr" translate="no"><mark>phase :=</mark> 2</code></button><button type="button" aria-pressed="false"><span>02</span><code dir="ltr" translate="no"><mark>label :=</mark> &quot;?&quot;</code></button><button type="button" aria-pressed="false"><span>03</span><code dir="ltr" translate="no"><mark>label = &quot;full&quot;</mark></code></button></div><div class="trace-display"><div aria-live="polite"><div class="trace-frame"><small>paso 1 / 3</small><code class="trace-instruction" dir="ltr" translate="no"><mark>phase :=</mark> 2</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>phase</dt><dd>2</dd></div></dl></div><div class="trace-frame"><small>paso 2 / 3</small><code class="trace-instruction" dir="ltr" translate="no"><mark>label :=</mark> &quot;?&quot;</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>phase</dt><dd>2</dd></div><div><dt>label</dt><dd>?</dd></div></dl></div><div class="trace-frame"><small>paso 3 / 3</small><code class="trace-instruction" dir="ltr" translate="no"><mark>label = &quot;full&quot;</mark></code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>phase</dt><dd>2</dd></div><div class="trace-change"><dt>label</dt><dd><small>? → </small>full</dd></div></dl></div></div><div class="trace-controls" hidden><button type="button" data-back aria-label="Paso anterior">‹</button><button type="button" data-forward aria-label="Paso siguiente">›</button></div></div></div><details class="trace-output"><summary>Predice la salida y compruébala</summary><pre dir="ltr" translate="no">full</pre></details><details class="trace-source"><summary>Código fuente completo</summary><div><a href="/w3school/assets/examples/go/decisions/switch/main.go.txt" download="main.go">↓ main.go</a><pre dir="ltr" translate="no"><code>package main
+
+import (
+	&quot;fmt&quot;
+)
+
+func main() {
+	phase := 2
+	label := &quot;?&quot;
+	switch phase {
+	case 1:
+		label = &quot;new&quot;
+	case 2:
+		label = &quot;full&quot;
+	default:
+		label = &quot;other&quot;
+	}
+	fmt.Println(label)
+}</code></pre><b>Ejecutar en tu equipo</b><pre dir="ltr" translate="no"><code>go run main.go</code></pre></div></details></section><nav class="paging"><a href="/w3school/es/go/values/"><small>Lección anterior</small>Variables, tipos y texto</a><a href="/w3school/es/go/functions/"><small>Próxima lección</small>Funciones, resultados y clausuras</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

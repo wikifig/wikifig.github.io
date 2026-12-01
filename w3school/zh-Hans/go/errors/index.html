@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="zh-Hans" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>错误与延迟执行 · Go 图解教程 · WikiFig</title>
+<meta name="description" content="转换函数同时返回数值和错误。累加之前检查 err，就能跳过无效读数，保留前后两次有效输入。">
+<link rel="canonical" href="https://wikifig.github.io/w3school/zh-Hans/go/errors/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/trace.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/zh-Hans/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/zh-Hans/go/">Go</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/zh-Hans/go/errors/">错误与延迟执行</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="课程目录"><i class="sidebar-icon" aria-hidden="true"></i><span>课程目录</span></summary><nav aria-label="课程目录"><a class="lesson-link" href="/w3school/zh-Hans/go/"><span>课程概览</span></a><section><h3>基础入门</h3><a class="lesson-link" href="/w3school/zh-Hans/go/first-program/"><span class="ordinal">01</span><span>从源码到终端</span></a><a class="lesson-link" href="/w3school/zh-Hans/go/values/"><span class="ordinal">02</span><span>变量、类型与文字</span></a><a class="lesson-link" href="/w3school/zh-Hans/go/decisions/"><span class="ordinal">03</span><span>条件分支与循环</span></a><a class="lesson-link" href="/w3school/zh-Hans/go/functions/"><span class="ordinal">04</span><span>函数、返回值与闭包</span></a><a class="lesson-link" href="/w3school/zh-Hans/go/sequences/"><span class="ordinal">05</span><span>数组与切片</span></a></section><section><h3>进阶用法</h3><a class="lesson-link" href="/w3school/zh-Hans/go/records/"><span class="ordinal">06</span><span>映射、结构体与指针</span></a><a class="lesson-link" href="/w3school/zh-Hans/go/interfaces/"><span class="ordinal">07</span><span>方法与接口</span></a><a class="lesson-link" href="/w3school/zh-Hans/go/errors/" aria-current="page"><span class="ordinal">08</span><span>错误与延迟执行</span></a><div class="topic-links" role="group" aria-label="本章知识点"><a class="" href="#parse">遇到转换错误时往哪走？</a><a class="" href="#wrap">补充上下文后怎样识别原始错误？</a><a class="" href="#defer">defer 怎样倒序执行？</a></div><a class="lesson-link" href="/w3school/zh-Hans/go/generics/"><span class="ordinal">09</span><span>泛型函数与类型</span></a><a class="lesson-link" href="/w3school/zh-Hans/go/channels/"><span class="ordinal">10</span><span>协程与通道</span></a><a class="lesson-link" href="/w3school/zh-Hans/go/coordination/"><span class="ordinal">11</span><span>等待、互斥与取消</span></a></section><section><h3>项目与练习</h3><a class="lesson-link" href="/w3school/zh-Hans/go/checks/"><span class="ordinal">12</span><span>输入、解码与测试</span></a><a class="lesson-link" href="/w3school/zh-Hans/go/projects/"><span class="ordinal">13</span><span>实作：整理一批观测数据</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>错误与延迟执行</h1></header><section class="topic-card trace-card" id="parse"><h2>遇到转换错误时往哪走？</h2><p>转换函数同时返回数值和错误。累加之前检查 err，就能跳过无效读数，保留前后两次有效输入。</p><div class="trace-board"><div class="trace-steps" hidden><button type="button" aria-pressed="false"><span>01</span><code dir="ltr" translate="no"><mark>total +=</mark> n</code></button><button type="button" aria-pressed="false"><span>02</span><code dir="ltr" translate="no"><mark>continue</mark></code></button><button type="button" aria-pressed="false"><span>03</span><code dir="ltr" translate="no"><mark>total +=</mark> n</code></button></div><div class="trace-display"><div aria-live="polite"><div class="trace-frame"><small>步骤 1 / 3</small><code class="trace-instruction" dir="ltr" translate="no"><mark>total +=</mark> n</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>text</dt><dd>4</dd></div><div><dt>n</dt><dd>4</dd></div><div><dt>total</dt><dd>4</dd></div></dl></div><div class="trace-frame"><small>步骤 2 / 3</small><code class="trace-instruction" dir="ltr" translate="no"><mark>continue</mark></code><dl class="trace-cells" dir="ltr" translate="no"><div class="trace-change"><dt>text</dt><dd><small>4 → </small>?</dd></div><div><dt>err ≠ nil</dt><dd>true</dd></div><div><dt>total</dt><dd>4</dd></div></dl></div><div class="trace-frame"><small>步骤 3 / 3</small><code class="trace-instruction" dir="ltr" translate="no"><mark>total +=</mark> n</code><dl class="trace-cells" dir="ltr" translate="no"><div class="trace-change"><dt>text</dt><dd><small>? → </small>6</dd></div><div><dt>n</dt><dd>6</dd></div><div class="trace-change"><dt>total</dt><dd><small>4 → </small>10</dd></div></dl></div></div><div class="trace-controls" hidden><button type="button" data-back aria-label="上一步">‹</button><button type="button" data-forward aria-label="下一步">›</button></div></div></div><details class="trace-output"><summary>预测输出，再查看结果</summary><pre dir="ltr" translate="no">10</pre></details><details class="trace-source"><summary>完整源码</summary><div><a href="/w3school/assets/examples/go/errors/parse/main.go.txt" download="main.go">↓ main.go</a><pre dir="ltr" translate="no"><code>package main
+
+import (
+	&quot;fmt&quot;
+	&quot;strconv&quot;
+)
+
+func main() {
+	total := 0
+	for _, text := range []string{&quot;4&quot;, &quot;?&quot;, &quot;6&quot;} {
+		n, err := strconv.Atoi(text)
+		if err != nil {
+			continue
+		}
+		total += n
+	}
+	fmt.Println(total)
+}</code></pre><b>在本机运行</b><pre dir="ltr" translate="no"><code>go run main.go</code></pre></div></details></section><section class="topic-card trace-card" id="wrap"><h2>补充上下文后怎样识别原始错误？</h2><p>用 %w 包装错误可以补充上下文。调用方通过 errors.Is 识别错误链里的原始错误，同时保留外层说明。</p><div class="trace-board"><div class="trace-steps" hidden><button type="button" aria-pressed="false"><span>01</span><code dir="ltr" translate="no"><mark>cause :=</mark> errors.New(&quot;empty&quot;)</code></button><button type="button" aria-pressed="false"><span>02</span><code dir="ltr" translate="no"><mark>wrapped :=</mark> fmt.Errorf(&quot;reading: %w&quot;, cause)</code></button><button type="button" aria-pressed="false"><span>03</span><code dir="ltr" translate="no"><mark>matches :=</mark> errors.Is(wrapped, cause)</code></button></div><div class="trace-display"><div aria-live="polite"><div class="trace-frame"><small>步骤 1 / 3</small><code class="trace-instruction" dir="ltr" translate="no"><mark>cause :=</mark> errors.New(&quot;empty&quot;)</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>cause</dt><dd>empty</dd></div></dl></div><div class="trace-frame"><small>步骤 2 / 3</small><code class="trace-instruction" dir="ltr" translate="no"><mark>wrapped :=</mark> fmt.Errorf(&quot;reading: %w&quot;, cause)</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>wrapped</dt><dd>reading: empty</dd></div><div><dt>%w</dt><dd><span class="trace-pointer">→ <b>cause</b></span></dd></div></dl></div><div class="trace-frame"><small>步骤 3 / 3</small><code class="trace-instruction" dir="ltr" translate="no"><mark>matches :=</mark> errors.Is(wrapped, cause)</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>matches</dt><dd>true</dd></div></dl></div></div><div class="trace-controls" hidden><button type="button" data-back aria-label="上一步">‹</button><button type="button" data-forward aria-label="下一步">›</button></div></div></div><details class="trace-output"><summary>预测输出，再查看结果</summary><pre dir="ltr" translate="no">reading: empty true</pre></details><details class="trace-source"><summary>完整源码</summary><div><a href="/w3school/assets/examples/go/errors/wrap/main.go.txt" download="main.go">↓ main.go</a><pre dir="ltr" translate="no"><code>package main
+
+import (
+	&quot;errors&quot;
+	&quot;fmt&quot;
+)
+
+func main() {
+	cause := errors.New(&quot;empty&quot;)
+	wrapped := fmt.Errorf(&quot;reading: %w&quot;, cause)
+	matches := errors.Is(wrapped, cause)
+	fmt.Println(wrapped, matches)
+}</code></pre><b>在本机运行</b><pre dir="ltr" translate="no"><code>go run main.go</code></pre></div></details></section><section class="topic-card trace-card" id="defer"><h2>defer 怎样倒序执行？</h2><p>defer 登记的调用在当前函数退出时执行。后登记的先执行，观察终端里的数字顺序。</p><div class="trace-board"><div class="trace-steps" hidden><button type="button" aria-pressed="false"><span>01</span><code dir="ltr" translate="no"><mark>defer fmt.Print(1)</mark></code></button><button type="button" aria-pressed="false"><span>02</span><code dir="ltr" translate="no"><mark>defer fmt.Print(2)</mark></code></button><button type="button" aria-pressed="false"><span>03</span><code dir="ltr" translate="no"><mark>fmt.Print(3)</mark></code></button><button type="button" aria-pressed="false"><span>04</span><code dir="ltr" translate="no"><mark>defer fmt.Print(2)</mark></code></button><button type="button" aria-pressed="false"><span>05</span><code dir="ltr" translate="no"><mark>defer fmt.Print(1)</mark></code></button></div><div class="trace-display"><div aria-live="polite"><div class="trace-frame"><small>步骤 1 / 5</small><code class="trace-instruction" dir="ltr" translate="no"><mark>defer fmt.Print(1)</mark></code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>defer</dt><dd><span class="trace-array"><b>1</b></span></dd></div><div><dt>stdout</dt><dd>∅</dd></div></dl></div><div class="trace-frame"><small>步骤 2 / 5</small><code class="trace-instruction" dir="ltr" translate="no"><mark>defer fmt.Print(2)</mark></code><dl class="trace-cells" dir="ltr" translate="no"><div class="trace-change"><dt>defer</dt><dd><small>[1] → </small><span class="trace-array"><b>1</b><b>2</b></span></dd></div><div><dt>stdout</dt><dd>∅</dd></div></dl></div><div class="trace-frame"><small>步骤 3 / 5</small><code class="trace-instruction" dir="ltr" translate="no"><mark>fmt.Print(3)</mark></code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>defer</dt><dd><span class="trace-array"><b>1</b><b>2</b></span></dd></div><div class="trace-change"><dt>stdout</dt><dd><small>∅ → </small>3</dd></div></dl></div><div class="trace-frame"><small>步骤 4 / 5</small><code class="trace-instruction" dir="ltr" translate="no"><mark>defer fmt.Print(2)</mark></code><dl class="trace-cells" dir="ltr" translate="no"><div class="trace-change"><dt>defer</dt><dd><small>[1, 2] → </small><span class="trace-array"><b>1</b></span></dd></div><div class="trace-change"><dt>stdout</dt><dd><small>3 → </small>32</dd></div></dl></div><div class="trace-frame"><small>步骤 5 / 5</small><code class="trace-instruction" dir="ltr" translate="no"><mark>defer fmt.Print(1)</mark></code><dl class="trace-cells" dir="ltr" translate="no"><div class="trace-change"><dt>defer</dt><dd><small>[1] → </small>[]</dd></div><div class="trace-change"><dt>stdout</dt><dd><small>32 → </small>321</dd></div></dl></div></div><div class="trace-controls" hidden><button type="button" data-back aria-label="上一步">‹</button><button type="button" data-forward aria-label="下一步">›</button></div></div></div><details class="trace-output"><summary>预测输出，再查看结果</summary><pre dir="ltr" translate="no">321</pre></details><details class="trace-source"><summary>完整源码</summary><div><a href="/w3school/assets/examples/go/errors/defer/main.go.txt" download="main.go">↓ main.go</a><pre dir="ltr" translate="no"><code>package main
+
+import (
+	&quot;fmt&quot;
+)
+
+func main() {
+	defer fmt.Print(1)
+	defer fmt.Print(2)
+	fmt.Print(3)
+}</code></pre><b>在本机运行</b><pre dir="ltr" translate="no"><code>go run main.go</code></pre></div></details></section><nav class="paging"><a href="/w3school/zh-Hans/go/interfaces/"><small>上一课</small>方法与接口</a><a href="/w3school/zh-Hans/go/generics/"><small>下一课</small>泛型函数与类型</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

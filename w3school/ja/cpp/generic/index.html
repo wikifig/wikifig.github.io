@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="ja" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>テンプレート、イテレータ、ラムダ式 · 図解で学ぶ C++ · WikiFig</title>
+<meta name="description" content="コンパイラは引数の組から型を推論します。文字列を渡すと辞書式順序で比較します。">
+<link rel="canonical" href="https://wikifig.github.io/w3school/ja/cpp/generic/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/trace.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/ja/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/ja/cpp/">C++</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/ja/cpp/generic/">テンプレート、イテレータ、ラムダ式</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="コース概要"><i class="sidebar-icon" aria-hidden="true"></i><span>コース概要</span></summary><nav aria-label="コース概要"><a class="lesson-link" href="/w3school/ja/cpp/"><span>コース概要</span></a><section><h3>入門</h3><a class="lesson-link" href="/w3school/ja/cpp/first-program/"><span class="ordinal">01</span><span>コンパイルとテキストの入出力</span></a><a class="lesson-link" href="/w3school/ja/cpp/types/"><span class="ordinal">02</span><span>型、演算、参照</span></a><a class="lesson-link" href="/w3school/ja/cpp/control-flow/"><span class="ordinal">03</span><span>条件分岐とループ</span></a><a class="lesson-link" href="/w3school/ja/cpp/functions/"><span class="ordinal">04</span><span>関数とコールスタック</span></a><a class="lesson-link" href="/w3school/ja/cpp/sequences/"><span class="ordinal">05</span><span>文字列、配列、vector</span></a></section><section><h3>言語の使い方</h3><a class="lesson-link" href="/w3school/ja/cpp/collections/"><span class="ordinal">06</span><span>用途に合うコンテナを選ぶ</span></a><a class="lesson-link" href="/w3school/ja/cpp/classes/"><span class="ordinal">07</span><span>オブジェクト、コンストラクタ、演算子</span></a><a class="lesson-link" href="/w3school/ja/cpp/polymorphism/"><span class="ordinal">08</span><span>継承と動的ディスパッチ</span></a><a class="lesson-link" href="/w3school/ja/cpp/ownership/"><span class="ordinal">09</span><span>ポインタ、寿命、所有権</span></a><a class="lesson-link" href="/w3school/ja/cpp/generic/" aria-current="page"><span class="ordinal">10</span><span>テンプレート、イテレータ、ラムダ式</span></a><div class="topic-links" role="group" aria-label="この章のトピック"><a class="" href="#template">1つの関数を2種類の型で使う</a><a class="" href="#iterators">範囲の中をイテレータで進む</a><a class="" href="#lambda">判定関数にしきい値を取り込む</a></div><a class="lesson-link" href="/w3school/ja/cpp/algorithms/"><span class="ordinal">11</span><span>整列、探索、集計</span></a></section><section><h3>プロジェクトと演習</h3><a class="lesson-link" href="/w3school/ja/cpp/streams-errors/"><span class="ordinal">12</span><span>ファイル、解析、エラー処理</span></a><a class="lesson-link" href="/w3school/ja/cpp/projects/"><span class="ordinal">13</span><span>3つの小さなプログラム</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>テンプレート、イテレータ、ラムダ式</h1></header><section class="topic-card trace-card" id="template"><h2>1つの関数を2種類の型で使う</h2><p>コンパイラは引数の組から型を推論します。文字列を渡すと辞書式順序で比較します。</p><div class="trace-board"><div class="trace-steps" hidden><button type="button" aria-pressed="false"><span>01</span><code dir="ltr" translate="no"><mark>return a &lt; b</mark> ? b : a;</code></button><button type="button" aria-pressed="false"><span>02</span><code dir="ltr" translate="no"><mark>return a &lt; b</mark> ? b : a;</code></button><button type="button" aria-pressed="false"><span>03</span><code dir="ltr" translate="no"><mark>std::cout &lt;&lt; points</mark> &lt;&lt; &#x27; &#x27; &lt;&lt; tag &lt;&lt; &#x27;\n&#x27;;</code></button></div><div class="trace-display"><div aria-live="polite"><div class="trace-frame"><small>ステップ 1 / 3</small><code class="trace-instruction" dir="ltr" translate="no"><mark>return a &lt; b</mark> ? b : a;</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>T</dt><dd>int</dd></div><div><dt>a</dt><dd>4</dd></div><div><dt>b</dt><dd>9</dd></div></dl></div><div class="trace-frame"><small>ステップ 2 / 3</small><code class="trace-instruction" dir="ltr" translate="no"><mark>return a &lt; b</mark> ? b : a;</code><dl class="trace-cells" dir="ltr" translate="no"><div class="trace-change"><dt>T</dt><dd><small>int → </small>std::string</dd></div><div class="trace-change"><dt>a</dt><dd><small>4 → </small>ant</dd></div><div class="trace-change"><dt>b</dt><dd><small>9 → </small>bee</dd></div></dl></div><div class="trace-frame"><small>ステップ 3 / 3</small><code class="trace-instruction" dir="ltr" translate="no"><mark>std::cout &lt;&lt; points</mark> &lt;&lt; &#x27; &#x27; &lt;&lt; tag &lt;&lt; &#x27;\n&#x27;;</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>points</dt><dd>9</dd></div><div><dt>tag</dt><dd>bee</dd></div></dl></div></div><div class="trace-controls" hidden><button type="button" data-back aria-label="前のステップ">‹</button><button type="button" data-forward aria-label="次のステップ">›</button></div></div></div><details class="trace-output"><summary>出力を予想して確かめる</summary><pre dir="ltr" translate="no">9 bee</pre></details><details class="trace-source"><summary>ソースコード全体</summary><div><a href="/w3school/assets/examples/cpp/generic/template/main.cpp.txt" download="main.cpp">↓ main.cpp</a><pre dir="ltr" translate="no"><code>#include &lt;iostream&gt;
+#include &lt;string&gt;
+
+template&lt;class T&gt;
+T larger(T a, T b) {
+    return a &lt; b ? b : a;
+}
+
+int main() {
+    int points = larger(4, 9);
+    std::string tag = larger(std::string{&quot;ant&quot;}, std::string{&quot;bee&quot;});
+    std::cout &lt;&lt; points &lt;&lt; &#x27; &#x27; &lt;&lt; tag &lt;&lt; &#x27;\n&#x27;;
+}</code></pre><b>自分のパソコンで実行</b><pre dir="ltr" translate="no"><code>c++ -std=c++17 main.cpp -o main &amp;&amp; ./main</code></pre></div></details></section><section class="topic-card trace-card" id="iterators"><h2>範囲の中をイテレータで進む</h2><p>begin は先頭要素、end は末尾の次の位置を示します。間接参照する前に end に届いていないか確かめます。</p><div class="trace-board"><div class="trace-steps" hidden><button type="button" aria-pressed="false"><span>01</span><code dir="ltr" translate="no">auto <mark>it = nums.begin()</mark>;</code></button><button type="button" aria-pressed="false"><span>02</span><code dir="ltr" translate="no"><mark>++it;</mark></code></button><button type="button" aria-pressed="false"><span>03</span><code dir="ltr" translate="no"><mark>++it;</mark></code></button></div><div class="trace-display"><div aria-live="polite"><div class="trace-frame"><small>ステップ 1 / 3</small><code class="trace-instruction" dir="ltr" translate="no">auto <mark>it = nums.begin()</mark>;</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>it</dt><dd><span class="trace-pointer">→ <b>nums[0]</b></span></dd></div><div><dt>*it</dt><dd>3</dd></div></dl></div><div class="trace-frame"><small>ステップ 2 / 3</small><code class="trace-instruction" dir="ltr" translate="no"><mark>++it;</mark></code><dl class="trace-cells" dir="ltr" translate="no"><div class="trace-change"><dt>it</dt><dd><small>→ nums[0] → </small><span class="trace-pointer">→ <b>nums[1]</b></span></dd></div><div class="trace-change"><dt>*it</dt><dd><small>3 → </small>8</dd></div></dl></div><div class="trace-frame"><small>ステップ 3 / 3</small><code class="trace-instruction" dir="ltr" translate="no"><mark>++it;</mark></code><dl class="trace-cells" dir="ltr" translate="no"><div class="trace-change"><dt>it</dt><dd><small>→ nums[1] → </small>nums.end()</dd></div><div><dt>it != nums.end()</dt><dd>false</dd></div></dl></div></div><div class="trace-controls" hidden><button type="button" data-back aria-label="前のステップ">‹</button><button type="button" data-forward aria-label="次のステップ">›</button></div></div></div><details class="trace-output"><summary>出力を予想して確かめる</summary><pre dir="ltr" translate="no">3
+8</pre></details><details class="trace-source"><summary>ソースコード全体</summary><div><a href="/w3school/assets/examples/cpp/generic/iterators/main.cpp.txt" download="main.cpp">↓ main.cpp</a><pre dir="ltr" translate="no"><code>#include &lt;iostream&gt;
+#include &lt;vector&gt;
+
+int main() {
+    std::vector&lt;int&gt; nums{3, 8};
+    auto it = nums.begin();
+    while (it != nums.end()) {
+        std::cout &lt;&lt; *it &lt;&lt; &#x27;\n&#x27;;
+        ++it;
+    }
+}</code></pre><b>自分のパソコンで実行</b><pre dir="ltr" translate="no"><code>c++ -std=c++17 main.cpp -o main &amp;&amp; ./main</code></pre></div></details></section><section class="topic-card trace-card" id="lambda"><h2>判定関数にしきい値を取り込む</h2><p>ラムダ式がしきい値を値でキャプチャします。後で元の変数を変えても、保存したしきい値は 5 のままです。</p><div class="trace-board"><div class="trace-steps" hidden><button type="button" aria-pressed="false"><span>01</span><code dir="ltr" translate="no"><mark>auto passes</mark> = [limit](int x) { return x &gt;= limit; };</code></button><button type="button" aria-pressed="false"><span>02</span><code dir="ltr" translate="no"><mark>limit = 9</mark>;</code></button><button type="button" aria-pressed="false"><span>03</span><code dir="ltr" translate="no">auto passes = [limit](int x) { <mark>return x &gt;= limit</mark>; };</code></button></div><div class="trace-display"><div aria-live="polite"><div class="trace-frame"><small>ステップ 1 / 3</small><code class="trace-instruction" dir="ltr" translate="no"><mark>auto passes</mark> = [limit](int x) { return x &gt;= limit; };</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>limit</dt><dd>5</dd></div><div><dt>passes.limit</dt><dd>5</dd></div></dl></div><div class="trace-frame"><small>ステップ 2 / 3</small><code class="trace-instruction" dir="ltr" translate="no"><mark>limit = 9</mark>;</code><dl class="trace-cells" dir="ltr" translate="no"><div class="trace-change"><dt>limit</dt><dd><small>5 → </small>9</dd></div><div><dt>passes.limit</dt><dd>5</dd></div></dl></div><div class="trace-frame"><small>ステップ 3 / 3</small><code class="trace-instruction" dir="ltr" translate="no">auto passes = [limit](int x) { <mark>return x &gt;= limit</mark>; };</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>x</dt><dd>6</dd></div><div><dt>6 &gt;= 5</dt><dd>true</dd></div></dl></div></div><div class="trace-controls" hidden><button type="button" data-back aria-label="前のステップ">‹</button><button type="button" data-forward aria-label="次のステップ">›</button></div></div></div><details class="trace-output"><summary>出力を予想して確かめる</summary><pre dir="ltr" translate="no">true</pre></details><details class="trace-source"><summary>ソースコード全体</summary><div><a href="/w3school/assets/examples/cpp/generic/lambda/main.cpp.txt" download="main.cpp">↓ main.cpp</a><pre dir="ltr" translate="no"><code>#include &lt;iostream&gt;
+
+int main() {
+    int limit = 5;
+    auto passes = [limit](int x) { return x &gt;= limit; };
+    limit = 9;
+    std::cout &lt;&lt; std::boolalpha &lt;&lt; passes(6) &lt;&lt; &#x27;\n&#x27;;
+}</code></pre><b>自分のパソコンで実行</b><pre dir="ltr" translate="no"><code>c++ -std=c++17 main.cpp -o main &amp;&amp; ./main</code></pre></div></details></section><nav class="paging"><a href="/w3school/ja/cpp/ownership/"><small>前回のレッスン</small>ポインタ、寿命、所有権</a><a href="/w3school/ja/cpp/algorithms/"><small>次のレッスン</small>整列、探索、集計</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

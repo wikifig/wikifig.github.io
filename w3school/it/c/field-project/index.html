@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="it" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>Progetto: analizzare le temperature · Il C illustrato · WikiFig</title>
+<meta name="description" content="Visita le letture una sola volta. Una sentinella rappresenta una misura mancante. Solo i valori validi contribuiscono al conteggio e alla somma.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/it/c/field-project/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/trace.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/it/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/it/c/">C</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/it/c/field-project/">Progetto: analizzare le temperature</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="Schema del corso"><i class="sidebar-icon" aria-hidden="true"></i><span>Schema del corso</span></summary><nav aria-label="Schema del corso"><a class="lesson-link" href="/w3school/it/c/"><span>Panoramica del corso</span></a><section><h3>Primi passi</h3><a class="lesson-link" href="/w3school/it/c/first-program/"><span class="ordinal">01</span><span>Dal sorgente al risultato</span></a><a class="lesson-link" href="/w3school/it/c/values/"><span class="ordinal">02</span><span>Numeri, tipi e operatori</span></a><a class="lesson-link" href="/w3school/it/c/decisions/"><span class="ordinal">03</span><span>Rami e cicli</span></a><a class="lesson-link" href="/w3school/it/c/sequences/"><span class="ordinal">04</span><span>Array, griglie e stringhe</span></a><a class="lesson-link" href="/w3school/it/c/functions/"><span class="ordinal">05</span><span>Funzioni e durata delle variabili</span></a></section><section><h3>Tecniche del linguaggio</h3><a class="lesson-link" href="/w3school/it/c/pointers/"><span class="ordinal">06</span><span>Indirizzi e puntatori</span></a><a class="lesson-link" href="/w3school/it/c/storage/"><span class="ordinal">07</span><span>Allocare, ridimensionare e liberare memoria</span></a><a class="lesson-link" href="/w3school/it/c/records/"><span class="ordinal">08</span><span>Record e alternative con nome</span></a><a class="lesson-link" href="/w3school/it/c/files/"><span class="ordinal">09</span><span>Flussi, file e analisi dei dati</span></a><a class="lesson-link" href="/w3school/it/c/building-blocks/"><span class="ordinal">10</span><span>Header, macro e callback</span></a></section><section><h3>Progetti ed esercizi</h3><a class="lesson-link" href="/w3school/it/c/data-structures/"><span class="ordinal">11</span><span>Costruire tre strutture dati</span></a><a class="lesson-link" href="/w3school/it/c/field-project/" aria-current="page"><span class="ordinal">12</span><span>Progetto: analizzare le temperature</span></a><div class="topic-links" role="group" aria-label="Argomenti in questo capitolo"><a class="" href="#filter">Contare le letture utilizzabili</a><a class="" href="#report">Restituire i risultati in un record</a><a class="" href="#histogram">Rappresentare le letture del giorno in un grafico</a></div></section></nav></details><main class="course-content"><header class="lesson-head"><h1>Progetto: analizzare le temperature</h1></header><section class="topic-card trace-card" id="filter"><h2>Contare le letture utilizzabili</h2><p>Visita le letture una sola volta. Una sentinella rappresenta una misura mancante. Solo i valori validi contribuiscono al conteggio e alla somma.</p><div class="trace-board"><div class="trace-steps" hidden><button type="button" aria-pressed="false"><span>01</span><code dir="ltr" translate="no"><mark>sum += readings</mark>[i];</code></button><button type="button" aria-pressed="false"><span>02</span><code dir="ltr" translate="no">if (readings[i] == missing) <mark>continue</mark>;</code></button><button type="button" aria-pressed="false"><span>03</span><code dir="ltr" translate="no"><mark>sum += readings</mark>[i];</code></button></div><div class="trace-display"><div aria-live="polite"><div class="trace-frame"><small>Passo 1 / 3</small><code class="trace-instruction" dir="ltr" translate="no"><mark>sum += readings</mark>[i];</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>i</dt><dd>0</dd></div><div><dt>count</dt><dd>1</dd></div><div><dt>sum</dt><dd>12</dd></div></dl></div><div class="trace-frame"><small>Passo 2 / 3</small><code class="trace-instruction" dir="ltr" translate="no">if (readings[i] == missing) <mark>continue</mark>;</code><dl class="trace-cells" dir="ltr" translate="no"><div class="trace-change"><dt>i</dt><dd><small>0 → </small>1</dd></div><div><dt>count</dt><dd>1</dd></div><div><dt>sum</dt><dd>12</dd></div></dl></div><div class="trace-frame"><small>Passo 3 / 3</small><code class="trace-instruction" dir="ltr" translate="no"><mark>sum += readings</mark>[i];</code><dl class="trace-cells" dir="ltr" translate="no"><div class="trace-change"><dt>i</dt><dd><small>1 → </small>2</dd></div><div class="trace-change"><dt>count</dt><dd><small>1 → </small>2</dd></div><div class="trace-change"><dt>sum</dt><dd><small>12 → </small>30</dd></div></dl></div></div><div class="trace-controls" hidden><button type="button" data-back aria-label="Passaggio precedente">‹</button><button type="button" data-forward aria-label="Passaggio successivo">›</button></div></div></div><details class="trace-output"><summary>Prevedi il risultato e verificalo</summary><pre dir="ltr" translate="no">2 30</pre></details><details class="trace-source"><summary>Codice sorgente completo</summary><div><a href="/w3school/assets/examples/c/field-project/filter/main.c.txt" download="main.c">↓ main.c</a><pre dir="ltr" translate="no"><code>#include &lt;stdio.h&gt;
+
+int main(void) {
+    const int missing = -999;
+    int readings[] = {12, missing, 18};
+    int count = 0, sum = 0;
+    for (size_t i = 0; i &lt; 3; ++i) {
+        if (readings[i] == missing) continue;
+        ++count;
+        sum += readings[i];
+    }
+    printf(&quot;%d %d\n&quot;, count, sum);
+    return 0;
+}</code></pre><b>Esegui sul tuo computer</b><pre dir="ltr" translate="no"><code>cc -std=c17 main.c -o main &amp;&amp; ./main</code></pre></div></details></section><section class="topic-card trace-card" id="report"><h2>Restituire i risultati in un record</h2><p>Usa la prima lettura come massimo iniziale. Restituisci insieme conteggio, totale e massimo, poi dividi con un operando in virgola mobile per ottenere la media.</p><div class="trace-board"><div class="trace-steps" hidden><button type="button" aria-pressed="false"><span>01</span><code dir="ltr" translate="no"><mark>Stats s = {</mark>count, 0, r[0]};</code></button><button type="button" aria-pressed="false"><span>02</span><code dir="ltr" translate="no"><mark>if (r[i] &gt; s.peak)</mark> s.peak = r[i];</code></button><button type="button" aria-pressed="false"><span>03</span><code dir="ltr" translate="no"><mark>return s</mark>;</code></button><button type="button" aria-pressed="false"><span>04</span><code dir="ltr" translate="no"><mark>printf</mark>(&quot;%d %.1f\n&quot;, s.peak, (double)s.sum / s.count);</code></button></div><div class="trace-display"><div aria-live="polite"><div class="trace-frame"><small>Passo 1 / 4</small><code class="trace-instruction" dir="ltr" translate="no"><mark>Stats s = {</mark>count, 0, r[0]};</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>s.peak</dt><dd>12</dd></div><div><dt>s.count</dt><dd>3</dd></div></dl></div><div class="trace-frame"><small>Passo 2 / 4</small><code class="trace-instruction" dir="ltr" translate="no"><mark>if (r[i] &gt; s.peak)</mark> s.peak = r[i];</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>i</dt><dd>1</dd></div><div><dt>s.sum</dt><dd>30</dd></div><div class="trace-change"><dt>s.peak</dt><dd><small>12 → </small>18</dd></div></dl></div><div class="trace-frame"><small>Passo 3 / 4</small><code class="trace-instruction" dir="ltr" translate="no"><mark>return s</mark>;</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>s.count</dt><dd>3</dd></div><div class="trace-change"><dt>s.sum</dt><dd><small>30 → </small>45</dd></div><div><dt>s.peak</dt><dd>18</dd></div></dl></div><div class="trace-frame"><small>Passo 4 / 4</small><code class="trace-instruction" dir="ltr" translate="no"><mark>printf</mark>(&quot;%d %.1f\n&quot;, s.peak, (double)s.sum / s.count);</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>s.peak</dt><dd>18</dd></div><div><dt>45.0 / 3</dt><dd>15.0</dd></div></dl></div></div><div class="trace-controls" hidden><button type="button" data-back aria-label="Passaggio precedente">‹</button><button type="button" data-forward aria-label="Passaggio successivo">›</button></div></div></div><details class="trace-output"><summary>Prevedi il risultato e verificalo</summary><pre dir="ltr" translate="no">18 15.0</pre></details><details class="trace-source"><summary>Codice sorgente completo</summary><div><a href="/w3school/assets/examples/c/field-project/report/main.c.txt" download="main.c">↓ main.c</a><pre dir="ltr" translate="no"><code>#include &lt;stdio.h&gt;
+
+typedef struct {
+    size_t count;
+    int sum;
+    int peak;
+} Stats;
+
+/* count must be at least one. */
+Stats measure(const int r[], size_t count) {
+    Stats s = {count, 0, r[0]};
+    for (size_t i = 0; i &lt; count; ++i) {
+        s.sum += r[i];
+        if (r[i] &gt; s.peak) s.peak = r[i];
+    }
+    return s;
+}
+
+int main(void) {
+    int readings[] = {12, 18, 15};
+    Stats s = measure(readings, 3);
+    printf(&quot;%d %.1f\n&quot;, s.peak, (double)s.sum / s.count);
+    return 0;
+}</code></pre><b>Esegui sul tuo computer</b><pre dir="ltr" translate="no"><code>cc -std=c17 main.c -o main &amp;&amp; ./main</code></pre></div></details></section><section class="topic-card trace-card" id="histogram"><h2>Rappresentare le letture del giorno in un grafico</h2><p>La divisione intera assegna ogni lettura da 0 a 29 a una fascia di dieci gradi. Nel grafico ogni segno indica una lettura.</p><div class="trace-board"><div class="trace-steps" hidden><button type="button" aria-pressed="false"><span>01</span><code dir="ltr" translate="no"><mark>++bins[bucket]</mark>;</code></button><button type="button" aria-pressed="false"><span>02</span><code dir="ltr" translate="no"><mark>++bins[bucket]</mark>;</code></button><button type="button" aria-pressed="false"><span>03</span><code dir="ltr" translate="no"><mark>++bins[bucket]</mark>;</code></button><button type="button" aria-pressed="false"><span>04</span><code dir="ltr" translate="no"><mark>++bins[bucket]</mark>;</code></button></div><div class="trace-display"><div aria-live="polite"><div class="trace-frame"><small>Passo 1 / 4</small><code class="trace-instruction" dir="ltr" translate="no"><mark>++bins[bucket]</mark>;</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>readings[i]</dt><dd>3</dd></div><div><dt>bucket</dt><dd>0</dd></div><div><dt>bins</dt><dd><span class="trace-array"><b>1</b><b>0</b><b>0</b></span></dd></div></dl></div><div class="trace-frame"><small>Passo 2 / 4</small><code class="trace-instruction" dir="ltr" translate="no"><mark>++bins[bucket]</mark>;</code><dl class="trace-cells" dir="ltr" translate="no"><div class="trace-change"><dt>readings[i]</dt><dd><small>3 → </small>12</dd></div><div class="trace-change"><dt>bucket</dt><dd><small>0 → </small>1</dd></div><div class="trace-change"><dt>bins</dt><dd><small>[1, 0, 0] → </small><span class="trace-array"><b>1</b><b>1</b><b>0</b></span></dd></div></dl></div><div class="trace-frame"><small>Passo 3 / 4</small><code class="trace-instruction" dir="ltr" translate="no"><mark>++bins[bucket]</mark>;</code><dl class="trace-cells" dir="ltr" translate="no"><div class="trace-change"><dt>readings[i]</dt><dd><small>12 → </small>18</dd></div><div><dt>bucket</dt><dd>1</dd></div><div class="trace-change"><dt>bins</dt><dd><small>[1, 1, 0] → </small><span class="trace-array"><b>1</b><b>2</b><b>0</b></span></dd></div></dl></div><div class="trace-frame"><small>Passo 4 / 4</small><code class="trace-instruction" dir="ltr" translate="no"><mark>++bins[bucket]</mark>;</code><dl class="trace-cells" dir="ltr" translate="no"><div class="trace-change"><dt>readings[i]</dt><dd><small>18 → </small>22</dd></div><div class="trace-change"><dt>bucket</dt><dd><small>1 → </small>2</dd></div><div class="trace-change"><dt>bins</dt><dd><small>[1, 2, 0] → </small><span class="trace-array"><b>1</b><b>2</b><b>1</b></span></dd></div></dl></div></div><div class="trace-controls" hidden><button type="button" data-back aria-label="Passaggio precedente">‹</button><button type="button" data-forward aria-label="Passaggio successivo">›</button></div></div></div><details class="trace-output"><summary>Prevedi il risultato e verificalo</summary><pre dir="ltr" translate="no">00 *
+10 **
+20 *</pre></details><details class="trace-source"><summary>Codice sorgente completo</summary><div><a href="/w3school/assets/examples/c/field-project/histogram/main.c.txt" download="main.c">↓ main.c</a><pre dir="ltr" translate="no"><code>#include &lt;stdio.h&gt;
+
+int main(void) {
+    int readings[] = {3, 12, 18, 22};
+    int bins[3] = {0};
+    for (size_t i = 0; i &lt; 4; ++i) {
+        int bucket = readings[i] / 10;
+        ++bins[bucket];
+    }
+    for (int b = 0; b &lt; 3; ++b) {
+        printf(&quot;%02d &quot;, 10 * b);
+        for (int j = 0; j &lt; bins[b]; ++j) putchar(&#x27;*&#x27;);
+        putchar(&#x27;\n&#x27;);
+    }
+    return 0;
+}</code></pre><b>Esegui sul tuo computer</b><pre dir="ltr" translate="no"><code>cc -std=c17 main.c -o main &amp;&amp; ./main</code></pre></div></details></section><nav class="paging"><a href="/w3school/it/c/data-structures/"><small>Lezione precedente</small>Costruire tre strutture dati</a><a class="" href="/w3school/it/c/">Panoramica del corso</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

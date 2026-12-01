@@ -1,0 +1,9 @@
+#include <iostream>
+#include <vector>
+
+int main() {
+    std::vector<int> ids{2, 5};
+    ids.push_back(8);
+    ids.pop_back();
+    std::cout << ids.size() << ' ' << ids.back() << '\n';
+}

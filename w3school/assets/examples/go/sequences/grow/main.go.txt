@@ -1,0 +1,12 @@
+package main
+
+import (
+	"fmt"
+)
+
+func main() {
+	old := []int{3, 5}
+	grown := append(old, 8)
+	grown[0] = 9
+	fmt.Println(old, grown)
+}

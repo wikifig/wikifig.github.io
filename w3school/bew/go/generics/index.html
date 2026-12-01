@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="bew" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="robots" content="noindex,follow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>Generic functions and types · Go in pictures · WikiFig</title>
+<meta name="description" content="The type parameter takes its type from each argument. Returning a boolean alongside the element handles an empty slice without indexing it.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/en/go/generics/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/trace.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/bew/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/bew/go/">Go</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/bew/go/generics/">Generic functions and types</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="Garis besar mata kuliah"><i class="sidebar-icon" aria-hidden="true"></i><span>Garis besar mata kuliah</span></summary><nav aria-label="Garis besar mata kuliah"><a class="lesson-link" href="/w3school/bew/go/"><span>Tinjauan mata kuliah</span></a><section><h3>Pelajaran I</h3><a class="lesson-link" href="/w3school/bew/go/first-program/"><span class="ordinal">01</span><span lang="en" dir="auto">Run a Go program</span></a><a class="lesson-link" href="/w3school/bew/go/values/"><span class="ordinal">02</span><span lang="en" dir="auto">Variables, types and text</span></a><a class="lesson-link" href="/w3school/bew/go/decisions/"><span class="ordinal">03</span><span lang="en" dir="auto">Decisions and loops</span></a><a class="lesson-link" href="/w3school/bew/go/functions/"><span class="ordinal">04</span><span lang="en" dir="auto">Functions, results and closures</span></a><a class="lesson-link" href="/w3school/bew/go/sequences/"><span class="ordinal">05</span><span lang="en" dir="auto">Arrays and slices</span></a></section><section><h3>Pelajaran II</h3><a class="lesson-link" href="/w3school/bew/go/records/"><span class="ordinal">06</span><span lang="en" dir="auto">Maps, structs and pointers</span></a><a class="lesson-link" href="/w3school/bew/go/interfaces/"><span class="ordinal">07</span><span lang="en" dir="auto">Methods and interfaces</span></a><a class="lesson-link" href="/w3school/bew/go/errors/"><span class="ordinal">08</span><span lang="en" dir="auto">Errors and deferred work</span></a><a class="lesson-link" href="/w3school/bew/go/generics/" aria-current="page"><span class="ordinal">09</span><span lang="en" dir="auto">Generic functions and types</span></a><div class="topic-links" role="group" aria-label="Topik di bab ini" lang="en" dir="auto"><a class="" href="#last">Reuse one function for two types</a><a class="" href="#constraint">Constrain keys that can be compared</a><a class="" href="#stack">Make a typed stack</a></div><a class="lesson-link" href="/w3school/bew/go/channels/"><span class="ordinal">10</span><span lang="en" dir="auto">Goroutines and channels</span></a><a class="lesson-link" href="/w3school/bew/go/coordination/"><span class="ordinal">11</span><span lang="en" dir="auto">Waiting, locking and cancellation</span></a></section><section><h3>Pelajaran III</h3><a class="lesson-link" href="/w3school/bew/go/checks/"><span class="ordinal">12</span><span lang="en" dir="auto">Input, decoding and tests</span></a><a class="lesson-link" href="/w3school/bew/go/projects/"><span class="ordinal">13</span><span lang="en" dir="auto">Build a small data pipeline</span></a></section></nav></details><main class="course-content"><div class="course-translation"><span lang="en">English</span> → <button type="button" hidden>Betawi</button> <a class="" href="https://translate.google.com/translate?sl=en&amp;tl=bew&amp;u=https%3A%2F%2Fwikifig.github.io%2Fw3school%2Fen%2Fgo%2Fgenerics%2F">Betawi · Google Translate</a></div><header class="lesson-head"><h1 lang="en" dir="auto">Generic functions and types</h1></header><section class="topic-card trace-card" id="last"><h2 lang="en" dir="auto">Reuse one function for two types</h2><p lang="en" dir="auto">The type parameter takes its type from each argument. Returning a boolean alongside the element handles an empty slice without indexing it.</p><div class="trace-board"><div class="trace-steps" hidden><button type="button" aria-pressed="false"><span>01</span><code dir="ltr" translate="no"><mark>n, _ :=</mark> last([]int{2, 5})</code></button><button type="button" aria-pressed="false"><span>02</span><code dir="ltr" translate="no"><mark>word, _ :=</mark> last([]string{&quot;sun&quot;, &quot;moon&quot;})</code></button><button type="button" aria-pressed="false"><span>03</span><code dir="ltr" translate="no"><mark>_, ok :=</mark> last([]int{})</code></button></div><div class="trace-display"><div aria-live="polite"><div class="trace-frame"><small>Langkah 1 / 3</small><code class="trace-instruction" dir="ltr" translate="no"><mark>n, _ :=</mark> last([]int{2, 5})</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>T</dt><dd>int</dd></div><div><dt>n</dt><dd>5</dd></div></dl></div><div class="trace-frame"><small>Langkah 2 / 3</small><code class="trace-instruction" dir="ltr" translate="no"><mark>word, _ :=</mark> last([]string{&quot;sun&quot;, &quot;moon&quot;})</code><dl class="trace-cells" dir="ltr" translate="no"><div class="trace-change"><dt>T</dt><dd><small>int → </small>string</dd></div><div><dt>word</dt><dd>moon</dd></div></dl></div><div class="trace-frame"><small>Langkah 3 / 3</small><code class="trace-instruction" dir="ltr" translate="no"><mark>_, ok :=</mark> last([]int{})</code><dl class="trace-cells" dir="ltr" translate="no"><div class="trace-change"><dt>T</dt><dd><small>string → </small>int</dd></div><div><dt>len(xs)</dt><dd>0</dd></div><div><dt>ok</dt><dd>false</dd></div></dl></div></div><div class="trace-controls" hidden><button type="button" data-back aria-label="Langkah −1">‹</button><button type="button" data-forward aria-label="Langkah +1">›</button></div></div></div><details class="trace-output"><summary>Tunjukin hasil</summary><pre dir="ltr" translate="no">5 moon false</pre></details><details class="trace-source"><summary>sumber Go</summary><div><a href="/w3school/assets/examples/go/generics/last/main.go.txt" download="main.go">↓ main.go</a><pre dir="ltr" translate="no"><code>package main
+
+import (
+	&quot;fmt&quot;
+)
+
+func last[T any](xs []T) (T, bool) {
+	if len(xs) == 0 {
+		var zero T
+		return zero, false
+	}
+	return xs[len(xs)-1], true
+}
+func main() {
+	n, _ := last([]int{2, 5})
+	word, _ := last([]string{&quot;sun&quot;, &quot;moon&quot;})
+	_, ok := last([]int{})
+	fmt.Println(n, word, ok)
+}</code></pre><b>Tunjukin hasil</b><pre dir="ltr" translate="no"><code>go run main.go</code></pre></div></details></section><section class="topic-card trace-card" id="constraint"><h2 lang="en" dir="auto">Constrain keys that can be compared</h2><p lang="en" dir="auto">The comparable constraint permits a type to be used as a map key. An existing count grows when the same key appears again.</p><div class="trace-board"><div class="trace-steps" hidden><button type="button" aria-pressed="false"><span>01</span><code dir="ltr" translate="no"><mark>counts[key]++</mark></code></button><button type="button" aria-pressed="false"><span>02</span><code dir="ltr" translate="no"><mark>counts[key]++</mark></code></button><button type="button" aria-pressed="false"><span>03</span><code dir="ltr" translate="no"><mark>counts[key]++</mark></code></button></div><div class="trace-display"><div aria-live="polite"><div class="trace-frame"><small>Langkah 1 / 3</small><code class="trace-instruction" dir="ltr" translate="no"><mark>counts[key]++</mark></code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>key</dt><dd>A</dd></div><div><dt>counts[A]</dt><dd>1</dd></div></dl></div><div class="trace-frame"><small>Langkah 2 / 3</small><code class="trace-instruction" dir="ltr" translate="no"><mark>counts[key]++</mark></code><dl class="trace-cells" dir="ltr" translate="no"><div class="trace-change"><dt>key</dt><dd><small>A → </small>B</dd></div><div><dt>counts[A]</dt><dd>1</dd></div><div><dt>counts[B]</dt><dd>1</dd></div></dl></div><div class="trace-frame"><small>Langkah 3 / 3</small><code class="trace-instruction" dir="ltr" translate="no"><mark>counts[key]++</mark></code><dl class="trace-cells" dir="ltr" translate="no"><div class="trace-change"><dt>key</dt><dd><small>B → </small>A</dd></div><div class="trace-change"><dt>counts[A]</dt><dd><small>1 → </small>2</dd></div><div><dt>counts[B]</dt><dd>1</dd></div></dl></div></div><div class="trace-controls" hidden><button type="button" data-back aria-label="Langkah −1">‹</button><button type="button" data-forward aria-label="Langkah +1">›</button></div></div></div><details class="trace-output"><summary>Tunjukin hasil</summary><pre dir="ltr" translate="no">2 1</pre></details><details class="trace-source"><summary>sumber Go</summary><div><a href="/w3school/assets/examples/go/generics/constraint/main.go.txt" download="main.go">↓ main.go</a><pre dir="ltr" translate="no"><code>package main
+
+import (
+	&quot;fmt&quot;
+)
+
+func count[T comparable](items []T) map[T]int {
+	counts := make(map[T]int)
+	for _, key := range items {
+		counts[key]++
+	}
+	return counts
+}
+func main() {
+	counts := count([]string{&quot;A&quot;, &quot;B&quot;, &quot;A&quot;})
+	fmt.Println(counts[&quot;A&quot;], counts[&quot;B&quot;])
+}</code></pre><b>Tunjukin hasil</b><pre dir="ltr" translate="no"><code>go run main.go</code></pre></div></details></section><section class="topic-card trace-card" id="stack"><h2 lang="en" dir="auto">Make a typed stack</h2><p lang="en" dir="auto">A stack appends at one end and pops from the same end. The type argument fixes the element type for every operation.</p><div class="trace-board"><div class="trace-steps" hidden><button type="button" aria-pressed="false"><span>01</span><code dir="ltr" translate="no"><mark>s.Push(2)</mark></code></button><button type="button" aria-pressed="false"><span>02</span><code dir="ltr" translate="no"><mark>s.Push(5)</mark></code></button><button type="button" aria-pressed="false"><span>03</span><code dir="ltr" translate="no"><mark>v, ok :=</mark> s.Pop()</code></button></div><div class="trace-display"><div aria-live="polite"><div class="trace-frame"><small>Langkah 1 / 3</small><code class="trace-instruction" dir="ltr" translate="no"><mark>s.Push(2)</mark></code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>s</dt><dd><span class="trace-array"><b>2</b></span></dd></div></dl></div><div class="trace-frame"><small>Langkah 2 / 3</small><code class="trace-instruction" dir="ltr" translate="no"><mark>s.Push(5)</mark></code><dl class="trace-cells" dir="ltr" translate="no"><div class="trace-change"><dt>s</dt><dd><small>[2] → </small><span class="trace-array"><b>2</b><b>5</b></span></dd></div></dl></div><div class="trace-frame"><small>Langkah 3 / 3</small><code class="trace-instruction" dir="ltr" translate="no"><mark>v, ok :=</mark> s.Pop()</code><dl class="trace-cells" dir="ltr" translate="no"><div class="trace-change"><dt>s</dt><dd><small>[2, 5] → </small><span class="trace-array"><b>2</b></span></dd></div><div><dt>v</dt><dd>5</dd></div><div><dt>ok</dt><dd>true</dd></div></dl></div></div><div class="trace-controls" hidden><button type="button" data-back aria-label="Langkah −1">‹</button><button type="button" data-forward aria-label="Langkah +1">›</button></div></div></div><details class="trace-output"><summary>Tunjukin hasil</summary><pre dir="ltr" translate="no">5 true 1</pre></details><details class="trace-source"><summary>sumber Go</summary><div><a href="/w3school/assets/examples/go/generics/stack/main.go.txt" download="main.go">↓ main.go</a><pre dir="ltr" translate="no"><code>package main
+
+import (
+	&quot;fmt&quot;
+)
+
+type Stack[T any] []T
+
+func (s *Stack[T]) Push(v T) {
+	*s = append(*s, v)
+}
+func (s *Stack[T]) Pop() (T, bool) {
+	var zero T
+	n := len(*s)
+	if n == 0 {
+		return zero, false
+	}
+	v := (*s)[n-1]
+	(*s)[n-1] = zero
+	*s = (*s)[:n-1]
+	return v, true
+}
+func main() {
+	var s Stack[int]
+	s.Push(2)
+	s.Push(5)
+	v, ok := s.Pop()
+	fmt.Println(v, ok, len(s))
+}</code></pre><b>Tunjukin hasil</b><pre dir="ltr" translate="no"><code>go run main.go</code></pre></div></details></section><nav class="paging"><a href="/w3school/bew/go/errors/"><small>Pelajaran sebelumnye</small><span lang="en" dir="auto">Errors and deferred work</span></a><a href="/w3school/bew/go/channels/"><small>Pelajaran selanjutnye</small><span lang="en" dir="auto">Goroutines and channels</span></a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

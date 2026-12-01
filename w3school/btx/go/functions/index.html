@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="btx" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="robots" content="noindex,follow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>Functions, results and closures · Go in pictures · WikiFig</title>
+<meta name="description" content="An argument is copied into the parameter. One return gives the caller both the number of complete minutes and the remaining seconds.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/en/go/functions/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/trace.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/btx/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/btx/go/">Go</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/btx/go/functions/">Functions, results and closures</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="Garis besar kursus ."><i class="sidebar-icon" aria-hidden="true"></i><span>Garis besar kursus .</span></summary><nav aria-label="Garis besar kursus ."><a class="lesson-link" href="/w3school/btx/go/"><span>Ikhtisar kursus .</span></a><section><h3>Pelajaren I</h3><a class="lesson-link" href="/w3school/btx/go/first-program/"><span class="ordinal">01</span><span lang="en" dir="auto">Run a Go program</span></a><a class="lesson-link" href="/w3school/btx/go/values/"><span class="ordinal">02</span><span lang="en" dir="auto">Variables, types and text</span></a><a class="lesson-link" href="/w3school/btx/go/decisions/"><span class="ordinal">03</span><span lang="en" dir="auto">Decisions and loops</span></a><a class="lesson-link" href="/w3school/btx/go/functions/" aria-current="page"><span class="ordinal">04</span><span lang="en" dir="auto">Functions, results and closures</span></a><div class="topic-links" role="group" aria-label="Topik-topik i bas pasal enda ." lang="en" dir="auto"><a class="" href="#pair">Return two measurements</a><a class="" href="#variadic">Collect optional arguments</a><a class="" href="#closure">What does a closure remember?</a><a class="" href="#recursion">Unwind a recursive call</a></div><a class="lesson-link" href="/w3school/btx/go/sequences/"><span class="ordinal">05</span><span lang="en" dir="auto">Arrays and slices</span></a></section><section><h3>Pelajaren II</h3><a class="lesson-link" href="/w3school/btx/go/records/"><span class="ordinal">06</span><span lang="en" dir="auto">Maps, structs and pointers</span></a><a class="lesson-link" href="/w3school/btx/go/interfaces/"><span class="ordinal">07</span><span lang="en" dir="auto">Methods and interfaces</span></a><a class="lesson-link" href="/w3school/btx/go/errors/"><span class="ordinal">08</span><span lang="en" dir="auto">Errors and deferred work</span></a><a class="lesson-link" href="/w3school/btx/go/generics/"><span class="ordinal">09</span><span lang="en" dir="auto">Generic functions and types</span></a><a class="lesson-link" href="/w3school/btx/go/channels/"><span class="ordinal">10</span><span lang="en" dir="auto">Goroutines and channels</span></a><a class="lesson-link" href="/w3school/btx/go/coordination/"><span class="ordinal">11</span><span lang="en" dir="auto">Waiting, locking and cancellation</span></a></section><section><h3>Pelajaren III</h3><a class="lesson-link" href="/w3school/btx/go/checks/"><span class="ordinal">12</span><span lang="en" dir="auto">Input, decoding and tests</span></a><a class="lesson-link" href="/w3school/btx/go/projects/"><span class="ordinal">13</span><span lang="en" dir="auto">Build a small data pipeline</span></a></section></nav></details><main class="course-content"><div class="course-translation"><span lang="en">English</span> → <button type="button" hidden>cakap Karo</button> <a class="" href="https://translate.google.com/translate?sl=en&amp;tl=btx&amp;u=https%3A%2F%2Fwikifig.github.io%2Fw3school%2Fen%2Fgo%2Ffunctions%2F">cakap Karo · Google Translate</a></div><header class="lesson-head"><h1 lang="en" dir="auto">Functions, results and closures</h1></header><section class="topic-card trace-card" id="pair"><h2 lang="en" dir="auto">Return two measurements</h2><p lang="en" dir="auto">An argument is copied into the parameter. One return gives the caller both the number of complete minutes and the remaining seconds.</p><div class="trace-board"><div class="trace-steps" hidden><button type="button" aria-pressed="false"><span>01</span><code dir="ltr" translate="no"><mark>seconds :=</mark> 125</code></button><button type="button" aria-pressed="false"><span>02</span><code dir="ltr" translate="no"><mark>return n / 60</mark>, n % 60</code></button><button type="button" aria-pressed="false"><span>03</span><code dir="ltr" translate="no"><mark>fmt.Println</mark>(minutes, remainder)</code></button></div><div class="trace-display"><div aria-live="polite"><div class="trace-frame"><small>Langkah . 1 / 3</small><code class="trace-instruction" dir="ltr" translate="no"><mark>seconds :=</mark> 125</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>seconds</dt><dd>125</dd></div></dl></div><div class="trace-frame"><small>Langkah . 2 / 3</small><code class="trace-instruction" dir="ltr" translate="no"><mark>return n / 60</mark>, n % 60</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>n</dt><dd>125</dd></div><div><dt>n / 60</dt><dd>2</dd></div><div><dt>n % 60</dt><dd>5</dd></div></dl></div><div class="trace-frame"><small>Langkah . 3 / 3</small><code class="trace-instruction" dir="ltr" translate="no"><mark>fmt.Println</mark>(minutes, remainder)</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>minutes</dt><dd>2</dd></div><div><dt>remainder</dt><dd>5</dd></div></dl></div></div><div class="trace-controls" hidden><button type="button" data-back aria-label="Langkah . −1">‹</button><button type="button" data-forward aria-label="Langkah . +1">›</button></div></div></div><details class="trace-output"><summary>Cidahken hasilna</summary><pre dir="ltr" translate="no">2 5</pre></details><details class="trace-source"><summary>Sumber Go .</summary><div><a href="/w3school/assets/examples/go/functions/pair/main.go.txt" download="main.go">↓ main.go</a><pre dir="ltr" translate="no"><code>package main
+
+import (
+	&quot;fmt&quot;
+)
+
+func split(n int) (int, int) {
+	return n / 60, n % 60
+}
+func main() {
+	seconds := 125
+	minutes, remainder := split(seconds)
+	fmt.Println(minutes, remainder)
+}</code></pre><b>Cidahken hasilna</b><pre dir="ltr" translate="no"><code>go run main.go</code></pre></div></details></section><section class="topic-card trace-card" id="variadic"><h2 lang="en" dir="auto">Collect optional arguments</h2><p lang="en" dir="auto">A variadic parameter collects the supplied ints in a slice. Loop over that slice to reuse the same function with different argument counts.</p><div class="trace-board"><div class="trace-steps" hidden><button type="button" aria-pressed="false"><span>01</span><code dir="ltr" translate="no"><mark>total += v</mark></code></button><button type="button" aria-pressed="false"><span>02</span><code dir="ltr" translate="no"><mark>total += v</mark></code></button><button type="button" aria-pressed="false"><span>03</span><code dir="ltr" translate="no"><mark>total += v</mark></code></button></div><div class="trace-display"><div aria-live="polite"><div class="trace-frame"><small>Langkah . 1 / 3</small><code class="trace-instruction" dir="ltr" translate="no"><mark>total += v</mark></code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>v</dt><dd>3</dd></div><div><dt>total</dt><dd>3</dd></div></dl></div><div class="trace-frame"><small>Langkah . 2 / 3</small><code class="trace-instruction" dir="ltr" translate="no"><mark>total += v</mark></code><dl class="trace-cells" dir="ltr" translate="no"><div class="trace-change"><dt>v</dt><dd><small>3 → </small>4</dd></div><div class="trace-change"><dt>total</dt><dd><small>3 → </small>7</dd></div></dl></div><div class="trace-frame"><small>Langkah . 3 / 3</small><code class="trace-instruction" dir="ltr" translate="no"><mark>total += v</mark></code><dl class="trace-cells" dir="ltr" translate="no"><div class="trace-change"><dt>v</dt><dd><small>4 → </small>5</dd></div><div class="trace-change"><dt>total</dt><dd><small>7 → </small>12</dd></div></dl></div></div><div class="trace-controls" hidden><button type="button" data-back aria-label="Langkah . −1">‹</button><button type="button" data-forward aria-label="Langkah . +1">›</button></div></div></div><details class="trace-output"><summary>Cidahken hasilna</summary><pre dir="ltr" translate="no">12</pre></details><details class="trace-source"><summary>Sumber Go .</summary><div><a href="/w3school/assets/examples/go/functions/variadic/main.go.txt" download="main.go">↓ main.go</a><pre dir="ltr" translate="no"><code>package main
+
+import (
+	&quot;fmt&quot;
+)
+
+func sum(values ...int) int {
+	total := 0
+	for _, v := range values {
+		total += v
+	}
+	return total
+}
+func main() {
+	fmt.Println(sum(3, 4, 5))
+}</code></pre><b>Cidahken hasilna</b><pre dir="ltr" translate="no"><code>go run main.go</code></pre></div></details></section><section class="topic-card trace-card" id="closure"><h2 lang="en" dir="auto">What does a closure remember?</h2><p lang="en" dir="auto">The returned function keeps access to the same counter after its enclosing function returns. Both calls below increment that one counter.</p><div class="trace-board"><div class="trace-steps" hidden><button type="button" aria-pressed="false"><span>01</span><code dir="ltr" translate="no"><mark>n := 0</mark></code></button><button type="button" aria-pressed="false"><span>02</span><code dir="ltr" translate="no"><mark>first := next()</mark></code></button><button type="button" aria-pressed="false"><span>03</span><code dir="ltr" translate="no"><mark>second := next()</mark></code></button></div><div class="trace-display"><div aria-live="polite"><div class="trace-frame"><small>Langkah . 1 / 3</small><code class="trace-instruction" dir="ltr" translate="no"><mark>n := 0</mark></code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>n</dt><dd>0</dd></div></dl></div><div class="trace-frame"><small>Langkah . 2 / 3</small><code class="trace-instruction" dir="ltr" translate="no"><mark>first := next()</mark></code><dl class="trace-cells" dir="ltr" translate="no"><div class="trace-change"><dt>n</dt><dd><small>0 → </small>1</dd></div><div><dt>first</dt><dd>1</dd></div></dl></div><div class="trace-frame"><small>Langkah . 3 / 3</small><code class="trace-instruction" dir="ltr" translate="no"><mark>second := next()</mark></code><dl class="trace-cells" dir="ltr" translate="no"><div class="trace-change"><dt>n</dt><dd><small>1 → </small>2</dd></div><div><dt>second</dt><dd>2</dd></div></dl></div></div><div class="trace-controls" hidden><button type="button" data-back aria-label="Langkah . −1">‹</button><button type="button" data-forward aria-label="Langkah . +1">›</button></div></div></div><details class="trace-output"><summary>Cidahken hasilna</summary><pre dir="ltr" translate="no">1 2</pre></details><details class="trace-source"><summary>Sumber Go .</summary><div><a href="/w3school/assets/examples/go/functions/closure/main.go.txt" download="main.go">↓ main.go</a><pre dir="ltr" translate="no"><code>package main
+
+import (
+	&quot;fmt&quot;
+)
+
+func counter() func() int {
+	n := 0
+	return func() int {
+		n++
+		return n
+	}
+}
+func main() {
+	next := counter()
+	first := next()
+	second := next()
+	fmt.Println(first, second)
+}</code></pre><b>Cidahken hasilna</b><pre dir="ltr" translate="no"><code>go run main.go</code></pre></div></details></section><section class="topic-card trace-card" id="recursion"><h2 lang="en" dir="auto">Unwind a recursive call</h2><p lang="en" dir="auto">Each call reduces the argument by one. The base case returns one, then each waiting call multiplies by its own argument as the stack unwinds.</p><div class="trace-board"><div class="trace-steps" hidden><button type="button" aria-pressed="false"><span>01</span><code dir="ltr" translate="no"><mark>return 1</mark></code></button><button type="button" aria-pressed="false"><span>02</span><code dir="ltr" translate="no"><mark>return n *</mark> factorial(n-1)</code></button><button type="button" aria-pressed="false"><span>03</span><code dir="ltr" translate="no"><mark>return n *</mark> factorial(n-1)</code></button></div><div class="trace-display"><div aria-live="polite"><div class="trace-frame"><small>Langkah . 1 / 3</small><code class="trace-instruction" dir="ltr" translate="no"><mark>return 1</mark></code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>n</dt><dd>1</dd></div><div><dt>factorial(1)</dt><dd>1</dd></div></dl></div><div class="trace-frame"><small>Langkah . 2 / 3</small><code class="trace-instruction" dir="ltr" translate="no"><mark>return n *</mark> factorial(n-1)</code><dl class="trace-cells" dir="ltr" translate="no"><div class="trace-change"><dt>n</dt><dd><small>1 → </small>2</dd></div><div><dt>factorial(1)</dt><dd>1</dd></div><div><dt>factorial(2)</dt><dd>2</dd></div></dl></div><div class="trace-frame"><small>Langkah . 3 / 3</small><code class="trace-instruction" dir="ltr" translate="no"><mark>return n *</mark> factorial(n-1)</code><dl class="trace-cells" dir="ltr" translate="no"><div class="trace-change"><dt>n</dt><dd><small>2 → </small>3</dd></div><div><dt>factorial(2)</dt><dd>2</dd></div><div><dt>factorial(3)</dt><dd>6</dd></div></dl></div></div><div class="trace-controls" hidden><button type="button" data-back aria-label="Langkah . −1">‹</button><button type="button" data-forward aria-label="Langkah . +1">›</button></div></div></div><details class="trace-output"><summary>Cidahken hasilna</summary><pre dir="ltr" translate="no">6</pre></details><details class="trace-source"><summary>Sumber Go .</summary><div><a href="/w3school/assets/examples/go/functions/recursion/main.go.txt" download="main.go">↓ main.go</a><pre dir="ltr" translate="no"><code>package main
+
+import (
+	&quot;fmt&quot;
+)
+
+func factorial(n uint) uint {
+	if n &lt;= 1 {
+		return 1
+	}
+	return n * factorial(n-1)
+}
+func main() {
+	answer := factorial(3)
+	fmt.Println(answer)
+}</code></pre><b>Cidahken hasilna</b><pre dir="ltr" translate="no"><code>go run main.go</code></pre></div></details></section><nav class="paging"><a href="/w3school/btx/go/decisions/"><small>Pelajaren si lewat .</small><span lang="en" dir="auto">Decisions and loops</span></a><a href="/w3school/btx/go/sequences/"><small>Pelajaren seterusna .</small><span lang="en" dir="auto">Arrays and slices</span></a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

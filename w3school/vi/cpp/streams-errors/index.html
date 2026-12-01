@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="vi" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>Tệp, phân tích dữ liệu và nhánh lỗi · Học C++ qua sơ đồ · WikiFig</title>
+<meta name="description" content="Mỗi mục số nguyên được đọc thành công. Khi gặp một từ, luồng đặt cờ lỗi và vòng lặp dừng.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/vi/cpp/streams-errors/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/trace.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/vi/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/vi/cpp/">C++</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/vi/cpp/streams-errors/">Tệp, phân tích dữ liệu và nhánh lỗi</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="Đề cương khóa học"><i class="sidebar-icon" aria-hidden="true"></i><span>Đề cương khóa học</span></summary><nav aria-label="Đề cương khóa học"><a class="lesson-link" href="/w3school/vi/cpp/"><span>Tổng quan về khóa học</span></a><section><h3>Bắt đầu</h3><a class="lesson-link" href="/w3school/vi/cpp/first-program/"><span class="ordinal">01</span><span>Biên dịch chương trình và trao đổi văn bản</span></a><a class="lesson-link" href="/w3school/vi/cpp/types/"><span class="ordinal">02</span><span>Kiểu dữ liệu, số học và tham chiếu</span></a><a class="lesson-link" href="/w3school/vi/cpp/control-flow/"><span class="ordinal">03</span><span>Rẽ nhánh và vòng lặp</span></a><a class="lesson-link" href="/w3school/vi/cpp/functions/"><span class="ordinal">04</span><span>Hàm và ngăn xếp lời gọi</span></a><a class="lesson-link" href="/w3school/vi/cpp/sequences/"><span class="ordinal">05</span><span>Chuỗi, mảng và vector</span></a></section><section><h3>Kỹ thuật lập trình</h3><a class="lesson-link" href="/w3school/vi/cpp/collections/"><span class="ordinal">06</span><span>Chọn bộ chứa</span></a><a class="lesson-link" href="/w3school/vi/cpp/classes/"><span class="ordinal">07</span><span>Đối tượng, hàm tạo và toán tử</span></a><a class="lesson-link" href="/w3school/vi/cpp/polymorphism/"><span class="ordinal">08</span><span>Kế thừa và phân phối động</span></a><a class="lesson-link" href="/w3school/vi/cpp/ownership/"><span class="ordinal">09</span><span>Con trỏ, thời gian sống và quyền sở hữu</span></a><a class="lesson-link" href="/w3school/vi/cpp/generic/"><span class="ordinal">10</span><span>Khuôn mẫu, bộ lặp và lambda</span></a><a class="lesson-link" href="/w3school/vi/cpp/algorithms/"><span class="ordinal">11</span><span>Sắp xếp, tìm kiếm và tích lũy</span></a></section><section><h3>Dự án và bài tập</h3><a class="lesson-link" href="/w3school/vi/cpp/streams-errors/" aria-current="page"><span class="ordinal">12</span><span>Tệp, phân tích dữ liệu và nhánh lỗi</span></a><div class="topic-links" role="group" aria-label="Các chủ đề trong chương này"><a class="" href="#parse">Đọc cho đến khi gặp mục không hợp lệ</a><a class="" href="#file">Đưa vị trí tệp tạm về đầu</a><a class="" href="#fstream">Ghi và đọc lại văn bản qua luồng tệp</a><a class="" href="#exception">Bắt lỗi vượt giới hạn chỉ số</a></div><a class="lesson-link" href="/w3school/vi/cpp/projects/"><span class="ordinal">13</span><span>Ba chương trình nhỏ</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>Tệp, phân tích dữ liệu và nhánh lỗi</h1></header><section class="topic-card trace-card" id="parse"><h2>Đọc cho đến khi gặp mục không hợp lệ</h2><p>Mỗi mục số nguyên được đọc thành công. Khi gặp một từ, luồng đặt cờ lỗi và vòng lặp dừng.</p><div class="trace-board"><div class="trace-steps" hidden><button type="button" aria-pressed="false"><span>01</span><code dir="ltr" translate="no"><mark>total += n</mark>;</code></button><button type="button" aria-pressed="false"><span>02</span><code dir="ltr" translate="no"><mark>total += n</mark>;</code></button><button type="button" aria-pressed="false"><span>03</span><code dir="ltr" translate="no"><mark>std::cout &lt;&lt; total</mark> &lt;&lt; &#x27; &#x27; &lt;&lt; std::boolalpha &lt;&lt; row.fail() &lt;&lt; &#x27;\n&#x27;;</code></button></div><div class="trace-display"><div aria-live="polite"><div class="trace-frame"><small>Bước 1 / 3</small><code class="trace-instruction" dir="ltr" translate="no"><mark>total += n</mark>;</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>n</dt><dd>4</dd></div><div><dt>total</dt><dd>4</dd></div></dl></div><div class="trace-frame"><small>Bước 2 / 3</small><code class="trace-instruction" dir="ltr" translate="no"><mark>total += n</mark>;</code><dl class="trace-cells" dir="ltr" translate="no"><div class="trace-change"><dt>n</dt><dd><small>4 → </small>7</dd></div><div class="trace-change"><dt>total</dt><dd><small>4 → </small>11</dd></div></dl></div><div class="trace-frame"><small>Bước 3 / 3</small><code class="trace-instruction" dir="ltr" translate="no"><mark>std::cout &lt;&lt; total</mark> &lt;&lt; &#x27; &#x27; &lt;&lt; std::boolalpha &lt;&lt; row.fail() &lt;&lt; &#x27;\n&#x27;;</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>row.fail()</dt><dd>true</dd></div><div><dt>total</dt><dd>11</dd></div></dl></div></div><div class="trace-controls" hidden><button type="button" data-back aria-label="Bước trước">‹</button><button type="button" data-forward aria-label="Bước tiếp theo">›</button></div></div></div><details class="trace-output"><summary>Dự đoán kết quả rồi kiểm tra</summary><pre dir="ltr" translate="no">11 true</pre></details><details class="trace-source"><summary>Mã nguồn đầy đủ</summary><div><a href="/w3school/assets/examples/cpp/streams-errors/parse/main.cpp.txt" download="main.cpp">↓ main.cpp</a><pre dir="ltr" translate="no"><code>#include &lt;iostream&gt;
+#include &lt;sstream&gt;
+
+int main() {
+    std::istringstream row{&quot;4 7 end&quot;};
+    int total = 0, n = 0;
+    while (row &gt;&gt; n) {
+        total += n;
+    }
+    std::cout &lt;&lt; total &lt;&lt; &#x27; &#x27; &lt;&lt; std::boolalpha &lt;&lt; row.fail() &lt;&lt; &#x27;\n&#x27;;
+}</code></pre><b>Chạy trên máy tính</b><pre dir="ltr" translate="no"><code>c++ -std=c++17 main.cpp -o main &amp;&amp; ./main</code></pre></div></details></section><section class="topic-card trace-card" id="file"><h2>Đưa vị trí tệp tạm về đầu</h2><p>Chương trình ghi một dòng vào tệp tạm. rewind đưa vị trí đọc về đầu để có thể đọc lại dòng đó.</p><div class="trace-board"><div class="trace-steps" hidden><button type="button" aria-pressed="false"><span>01</span><code dir="ltr" translate="no">if (<mark>std::fputs</mark>(&quot;Orbit\n&quot;, file.get()) &lt; 0) return 1;</code></button><button type="button" aria-pressed="false"><span>02</span><code dir="ltr" translate="no"><mark>std::rewind</mark>(file.get());</code></button><button type="button" aria-pressed="false"><span>03</span><code dir="ltr" translate="no">if (!<mark>std::fgets</mark>(line, sizeof line, file.get())) return 1;</code></button></div><div class="trace-display"><div aria-live="polite"><div class="trace-frame"><small>Bước 1 / 3</small><code class="trace-instruction" dir="ltr" translate="no">if (<mark>std::fputs</mark>(&quot;Orbit\n&quot;, file.get()) &lt; 0) return 1;</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>FILE</dt><dd>Orbit ↵</dd></div><div><dt>position</dt><dd><span class="trace-pointer">→ <b>EOF</b></span></dd></div></dl></div><div class="trace-frame"><small>Bước 2 / 3</small><code class="trace-instruction" dir="ltr" translate="no"><mark>std::rewind</mark>(file.get());</code><dl class="trace-cells" dir="ltr" translate="no"><div class="trace-change"><dt>position</dt><dd><small>→ EOF → </small><span class="trace-pointer">→ <b>O</b></span></dd></div></dl></div><div class="trace-frame"><small>Bước 3 / 3</small><code class="trace-instruction" dir="ltr" translate="no">if (!<mark>std::fgets</mark>(line, sizeof line, file.get())) return 1;</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>line</dt><dd>Orbit ↵</dd></div></dl></div></div><div class="trace-controls" hidden><button type="button" data-back aria-label="Bước trước">‹</button><button type="button" data-forward aria-label="Bước tiếp theo">›</button></div></div></div><details class="trace-output"><summary>Dự đoán kết quả rồi kiểm tra</summary><pre dir="ltr" translate="no">Orbit</pre></details><details class="trace-source"><summary>Mã nguồn đầy đủ</summary><div><a href="/w3school/assets/examples/cpp/streams-errors/file/main.cpp.txt" download="main.cpp">↓ main.cpp</a><pre dir="ltr" translate="no"><code>#include &lt;iostream&gt;
+#include &lt;cstdio&gt;
+#include &lt;memory&gt;
+
+int main() {
+    using File = std::unique_ptr&lt;std::FILE, int (*)(std::FILE*)&gt;;
+    File file{std::tmpfile(), &amp;std::fclose};
+    if (!file) return 1;
+    if (std::fputs(&quot;Orbit\n&quot;, file.get()) &lt; 0) return 1;
+    std::rewind(file.get());
+    char line[16]{};
+    if (!std::fgets(line, sizeof line, file.get())) return 1;
+    std::cout &lt;&lt; line;
+}</code></pre><b>Chạy trên máy tính</b><pre dir="ltr" translate="no"><code>c++ -std=c++17 main.cpp -o main &amp;&amp; ./main</code></pre></div></details></section><section class="topic-card trace-card" id="fstream"><h2>Ghi và đọc lại văn bản qua luồng tệp</h2><p>Chạy ví dụ trong một thư mục làm việc mới. Đóng luồng xuất để đẩy dữ liệu từ bộ đệm xuống tệp trước khi luồng nhập mở lại tệp theo tên.</p><div class="trace-board"><div class="trace-steps" hidden><button type="button" aria-pressed="false"><span>01</span><code dir="ltr" translate="no"><mark>out &lt;&lt; &quot;Blue Moon</mark>\n&quot;;</code></button><button type="button" aria-pressed="false"><span>02</span><code dir="ltr" translate="no"><mark>out.close()</mark>;</code></button><button type="button" aria-pressed="false"><span>03</span><code dir="ltr" translate="no">if (!<mark>std::getline</mark>(in, line)) return 1;</code></button></div><div class="trace-display"><div aria-live="polite"><div class="trace-frame"><small>Bước 1 / 3</small><code class="trace-instruction" dir="ltr" translate="no"><mark>out &lt;&lt; &quot;Blue Moon</mark>\n&quot;;</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>out</dt><dd>Blue Moon ↵</dd></div></dl></div><div class="trace-frame"><small>Bước 2 / 3</small><code class="trace-instruction" dir="ltr" translate="no"><mark>out.close()</mark>;</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>wikifig-sample.txt</dt><dd>Blue Moon ↵</dd></div></dl></div><div class="trace-frame"><small>Bước 3 / 3</small><code class="trace-instruction" dir="ltr" translate="no">if (!<mark>std::getline</mark>(in, line)) return 1;</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>line</dt><dd>Blue Moon</dd></div></dl></div></div><div class="trace-controls" hidden><button type="button" data-back aria-label="Bước trước">‹</button><button type="button" data-forward aria-label="Bước tiếp theo">›</button></div></div></div><details class="trace-output"><summary>Dự đoán kết quả rồi kiểm tra</summary><pre dir="ltr" translate="no">Blue Moon</pre></details><details class="trace-source"><summary>Mã nguồn đầy đủ</summary><div><a href="/w3school/assets/examples/cpp/streams-errors/fstream/main.cpp.txt" download="main.cpp">↓ main.cpp</a><pre dir="ltr" translate="no"><code>#include &lt;iostream&gt;
+#include &lt;fstream&gt;
+#include &lt;string&gt;
+
+int main() {
+    const char* path = &quot;wikifig-sample.txt&quot;;
+    std::ofstream out{path};
+    if (!out) return 1;
+    out &lt;&lt; &quot;Blue Moon\n&quot;;
+    out.close();
+    if (!out) return 1;
+    std::ifstream in{path};
+    std::string line;
+    if (!std::getline(in, line)) return 1;
+    std::cout &lt;&lt; line &lt;&lt; &#x27;\n&#x27;;
+}</code></pre><b>Chạy trên máy tính</b><pre dir="ltr" translate="no"><code>c++ -std=c++17 main.cpp -o main &amp;&amp; ./main</code></pre></div></details></section><section class="topic-card trace-card" id="exception"><h2>Bắt lỗi vượt giới hạn chỉ số</h2><p>at kiểm tra chỉ số trước khi trả về phần tử. Truy cập vượt giới hạn chuyển điều khiển tới khối xử lý phù hợp, còn kết quả cũ được giữ lại.</p><div class="trace-board"><div class="trace-steps" hidden><button type="button" aria-pressed="false"><span>01</span><code dir="ltr" translate="no">int <mark>last = nums.at(0)</mark>;</code></button><button type="button" aria-pressed="false"><span>02</span><code dir="ltr" translate="no">last = <mark>nums.at(3)</mark>;</code></button><button type="button" aria-pressed="false"><span>03</span><code dir="ltr" translate="no">} <mark>catch (</mark>const std::out_of_range&amp;) {</code></button></div><div class="trace-display"><div aria-live="polite"><div class="trace-frame"><small>Bước 1 / 3</small><code class="trace-instruction" dir="ltr" translate="no">int <mark>last = nums.at(0)</mark>;</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>last</dt><dd>4</dd></div><div><dt>nums.size()</dt><dd>2</dd></div></dl></div><div class="trace-frame"><small>Bước 2 / 3</small><code class="trace-instruction" dir="ltr" translate="no">last = <mark>nums.at(3)</mark>;</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>index</dt><dd>3</dd></div><div><dt>exception</dt><dd>std::out_of_range</dd></div></dl></div><div class="trace-frame"><small>Bước 3 / 3</small><code class="trace-instruction" dir="ltr" translate="no">} <mark>catch (</mark>const std::out_of_range&amp;) {</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>last</dt><dd>4</dd></div><div><dt>stdout</dt><dd>range␠</dd></div></dl></div></div><div class="trace-controls" hidden><button type="button" data-back aria-label="Bước trước">‹</button><button type="button" data-forward aria-label="Bước tiếp theo">›</button></div></div></div><details class="trace-output"><summary>Dự đoán kết quả rồi kiểm tra</summary><pre dir="ltr" translate="no">range 4</pre></details><details class="trace-source"><summary>Mã nguồn đầy đủ</summary><div><a href="/w3school/assets/examples/cpp/streams-errors/exception/main.cpp.txt" download="main.cpp">↓ main.cpp</a><pre dir="ltr" translate="no"><code>#include &lt;iostream&gt;
+#include &lt;vector&gt;
+#include &lt;stdexcept&gt;
+
+int main() {
+    std::vector&lt;int&gt; nums{4, 9};
+    int last = nums.at(0);
+    try {
+        last = nums.at(3);
+    } catch (const std::out_of_range&amp;) {
+        std::cout &lt;&lt; &quot;range &quot;;
+    }
+    std::cout &lt;&lt; last &lt;&lt; &#x27;\n&#x27;;
+}</code></pre><b>Chạy trên máy tính</b><pre dir="ltr" translate="no"><code>c++ -std=c++17 main.cpp -o main &amp;&amp; ./main</code></pre></div></details></section><nav class="paging"><a href="/w3school/vi/cpp/algorithms/"><small>Bài học trước</small>Sắp xếp, tìm kiếm và tích lũy</a><a href="/w3school/vi/cpp/projects/"><small>Bài học tiếp theo</small>Ba chương trình nhỏ</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

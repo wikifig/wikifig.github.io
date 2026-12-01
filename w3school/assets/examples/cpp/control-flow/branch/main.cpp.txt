@@ -1,0 +1,12 @@
+#include <iostream>
+
+int main() {
+    int age = 16;
+    int fare = 5;
+    if (age < 12) {
+        fare = 0;
+    } else if (age < 18) {
+        fare = 3;
+    }
+    std::cout << fare << '\n';
+}

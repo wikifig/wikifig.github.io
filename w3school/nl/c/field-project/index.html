@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="nl" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>Project: temperaturen analyseren · C in beeld · WikiFig</title>
+<meta name="description" content="Loop één keer door de metingen. Een speciale waarde markeert een ontbrekende meting. Alleen geldige waarden tellen mee voor aantal en som.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/nl/c/field-project/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/trace.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/nl/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/nl/c/">C</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/nl/c/field-project/">Project: temperaturen analyseren</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="Cursusoverzicht"><i class="sidebar-icon" aria-hidden="true"></i><span>Cursusoverzicht</span></summary><nav aria-label="Cursusoverzicht"><a class="lesson-link" href="/w3school/nl/c/"><span>Cursusoverzicht</span></a><section><h3>Aan de slag</h3><a class="lesson-link" href="/w3school/nl/c/first-program/"><span class="ordinal">01</span><span>Van broncode naar uitvoer</span></a><a class="lesson-link" href="/w3school/nl/c/values/"><span class="ordinal">02</span><span>Getallen, typen en operatoren</span></a><a class="lesson-link" href="/w3school/nl/c/decisions/"><span class="ordinal">03</span><span>Vertakkingen en lussen</span></a><a class="lesson-link" href="/w3school/nl/c/sequences/"><span class="ordinal">04</span><span>Arrays, roosters en tekenreeksen</span></a><a class="lesson-link" href="/w3school/nl/c/functions/"><span class="ordinal">05</span><span>Functies en levensduur</span></a></section><section><h3>Taaltechnieken</h3><a class="lesson-link" href="/w3school/nl/c/pointers/"><span class="ordinal">06</span><span>Adressen en pointers</span></a><a class="lesson-link" href="/w3school/nl/c/storage/"><span class="ordinal">07</span><span>Geheugen reserveren, vergroten en vrijgeven</span></a><a class="lesson-link" href="/w3school/nl/c/records/"><span class="ordinal">08</span><span>Records en benoemde alternatieven</span></a><a class="lesson-link" href="/w3school/nl/c/files/"><span class="ordinal">09</span><span>Stromen, bestanden en tekst ontleden</span></a><a class="lesson-link" href="/w3school/nl/c/building-blocks/"><span class="ordinal">10</span><span>Headers, macro’s en callbacks</span></a></section><section><h3>Projecten en oefeningen</h3><a class="lesson-link" href="/w3school/nl/c/data-structures/"><span class="ordinal">11</span><span>Drie kleine datastructuren bouwen</span></a><a class="lesson-link" href="/w3school/nl/c/field-project/" aria-current="page"><span class="ordinal">12</span><span>Project: temperaturen analyseren</span></a><div class="topic-links" role="group" aria-label="Onderwerpen in dit hoofdstuk"><a class="" href="#filter">Bruikbare metingen tellen</a><a class="" href="#report">Alle resultaten als één record teruggeven</a><a class="" href="#histogram">Een grafiek van de metingen maken</a></div></section></nav></details><main class="course-content"><header class="lesson-head"><h1>Project: temperaturen analyseren</h1></header><section class="topic-card trace-card" id="filter"><h2>Bruikbare metingen tellen</h2><p>Loop één keer door de metingen. Een speciale waarde markeert een ontbrekende meting. Alleen geldige waarden tellen mee voor aantal en som.</p><div class="trace-board"><div class="trace-steps" hidden><button type="button" aria-pressed="false"><span>01</span><code dir="ltr" translate="no"><mark>sum += readings</mark>[i];</code></button><button type="button" aria-pressed="false"><span>02</span><code dir="ltr" translate="no">if (readings[i] == missing) <mark>continue</mark>;</code></button><button type="button" aria-pressed="false"><span>03</span><code dir="ltr" translate="no"><mark>sum += readings</mark>[i];</code></button></div><div class="trace-display"><div aria-live="polite"><div class="trace-frame"><small>Stap 1 / 3</small><code class="trace-instruction" dir="ltr" translate="no"><mark>sum += readings</mark>[i];</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>i</dt><dd>0</dd></div><div><dt>count</dt><dd>1</dd></div><div><dt>sum</dt><dd>12</dd></div></dl></div><div class="trace-frame"><small>Stap 2 / 3</small><code class="trace-instruction" dir="ltr" translate="no">if (readings[i] == missing) <mark>continue</mark>;</code><dl class="trace-cells" dir="ltr" translate="no"><div class="trace-change"><dt>i</dt><dd><small>0 → </small>1</dd></div><div><dt>count</dt><dd>1</dd></div><div><dt>sum</dt><dd>12</dd></div></dl></div><div class="trace-frame"><small>Stap 3 / 3</small><code class="trace-instruction" dir="ltr" translate="no"><mark>sum += readings</mark>[i];</code><dl class="trace-cells" dir="ltr" translate="no"><div class="trace-change"><dt>i</dt><dd><small>1 → </small>2</dd></div><div class="trace-change"><dt>count</dt><dd><small>1 → </small>2</dd></div><div class="trace-change"><dt>sum</dt><dd><small>12 → </small>30</dd></div></dl></div></div><div class="trace-controls" hidden><button type="button" data-back aria-label="Vorige stap">‹</button><button type="button" data-forward aria-label="Volgende stap">›</button></div></div></div><details class="trace-output"><summary>Voorspel de uitvoer en controleer deze</summary><pre dir="ltr" translate="no">2 30</pre></details><details class="trace-source"><summary>Volledige broncode</summary><div><a href="/w3school/assets/examples/c/field-project/filter/main.c.txt" download="main.c">↓ main.c</a><pre dir="ltr" translate="no"><code>#include &lt;stdio.h&gt;
+
+int main(void) {
+    const int missing = -999;
+    int readings[] = {12, missing, 18};
+    int count = 0, sum = 0;
+    for (size_t i = 0; i &lt; 3; ++i) {
+        if (readings[i] == missing) continue;
+        ++count;
+        sum += readings[i];
+    }
+    printf(&quot;%d %d\n&quot;, count, sum);
+    return 0;
+}</code></pre><b>Uitvoeren op je computer</b><pre dir="ltr" translate="no"><code>cc -std=c17 main.c -o main &amp;&amp; ./main</code></pre></div></details></section><section class="topic-card trace-card" id="report"><h2>Alle resultaten als één record teruggeven</h2><p>Begin met de eerste meting als maximum. Geef aantal, som en maximum samen terug en bereken het gemiddelde met een kommagetaldeling.</p><div class="trace-board"><div class="trace-steps" hidden><button type="button" aria-pressed="false"><span>01</span><code dir="ltr" translate="no"><mark>Stats s = {</mark>count, 0, r[0]};</code></button><button type="button" aria-pressed="false"><span>02</span><code dir="ltr" translate="no"><mark>if (r[i] &gt; s.peak)</mark> s.peak = r[i];</code></button><button type="button" aria-pressed="false"><span>03</span><code dir="ltr" translate="no"><mark>return s</mark>;</code></button><button type="button" aria-pressed="false"><span>04</span><code dir="ltr" translate="no"><mark>printf</mark>(&quot;%d %.1f\n&quot;, s.peak, (double)s.sum / s.count);</code></button></div><div class="trace-display"><div aria-live="polite"><div class="trace-frame"><small>Stap 1 / 4</small><code class="trace-instruction" dir="ltr" translate="no"><mark>Stats s = {</mark>count, 0, r[0]};</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>s.peak</dt><dd>12</dd></div><div><dt>s.count</dt><dd>3</dd></div></dl></div><div class="trace-frame"><small>Stap 2 / 4</small><code class="trace-instruction" dir="ltr" translate="no"><mark>if (r[i] &gt; s.peak)</mark> s.peak = r[i];</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>i</dt><dd>1</dd></div><div><dt>s.sum</dt><dd>30</dd></div><div class="trace-change"><dt>s.peak</dt><dd><small>12 → </small>18</dd></div></dl></div><div class="trace-frame"><small>Stap 3 / 4</small><code class="trace-instruction" dir="ltr" translate="no"><mark>return s</mark>;</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>s.count</dt><dd>3</dd></div><div class="trace-change"><dt>s.sum</dt><dd><small>30 → </small>45</dd></div><div><dt>s.peak</dt><dd>18</dd></div></dl></div><div class="trace-frame"><small>Stap 4 / 4</small><code class="trace-instruction" dir="ltr" translate="no"><mark>printf</mark>(&quot;%d %.1f\n&quot;, s.peak, (double)s.sum / s.count);</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>s.peak</dt><dd>18</dd></div><div><dt>45.0 / 3</dt><dd>15.0</dd></div></dl></div></div><div class="trace-controls" hidden><button type="button" data-back aria-label="Vorige stap">‹</button><button type="button" data-forward aria-label="Volgende stap">›</button></div></div></div><details class="trace-output"><summary>Voorspel de uitvoer en controleer deze</summary><pre dir="ltr" translate="no">18 15.0</pre></details><details class="trace-source"><summary>Volledige broncode</summary><div><a href="/w3school/assets/examples/c/field-project/report/main.c.txt" download="main.c">↓ main.c</a><pre dir="ltr" translate="no"><code>#include &lt;stdio.h&gt;
+
+typedef struct {
+    size_t count;
+    int sum;
+    int peak;
+} Stats;
+
+/* count must be at least one. */
+Stats measure(const int r[], size_t count) {
+    Stats s = {count, 0, r[0]};
+    for (size_t i = 0; i &lt; count; ++i) {
+        s.sum += r[i];
+        if (r[i] &gt; s.peak) s.peak = r[i];
+    }
+    return s;
+}
+
+int main(void) {
+    int readings[] = {12, 18, 15};
+    Stats s = measure(readings, 3);
+    printf(&quot;%d %.1f\n&quot;, s.peak, (double)s.sum / s.count);
+    return 0;
+}</code></pre><b>Uitvoeren op je computer</b><pre dir="ltr" translate="no"><code>cc -std=c17 main.c -o main &amp;&amp; ./main</code></pre></div></details></section><section class="topic-card trace-card" id="histogram"><h2>Een grafiek van de metingen maken</h2><p>Gehele deling deelt metingen van nul tot negenentwintig in bakken van tien graden in. Elke afgedrukte ster staat voor één meting.</p><div class="trace-board"><div class="trace-steps" hidden><button type="button" aria-pressed="false"><span>01</span><code dir="ltr" translate="no"><mark>++bins[bucket]</mark>;</code></button><button type="button" aria-pressed="false"><span>02</span><code dir="ltr" translate="no"><mark>++bins[bucket]</mark>;</code></button><button type="button" aria-pressed="false"><span>03</span><code dir="ltr" translate="no"><mark>++bins[bucket]</mark>;</code></button><button type="button" aria-pressed="false"><span>04</span><code dir="ltr" translate="no"><mark>++bins[bucket]</mark>;</code></button></div><div class="trace-display"><div aria-live="polite"><div class="trace-frame"><small>Stap 1 / 4</small><code class="trace-instruction" dir="ltr" translate="no"><mark>++bins[bucket]</mark>;</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>readings[i]</dt><dd>3</dd></div><div><dt>bucket</dt><dd>0</dd></div><div><dt>bins</dt><dd><span class="trace-array"><b>1</b><b>0</b><b>0</b></span></dd></div></dl></div><div class="trace-frame"><small>Stap 2 / 4</small><code class="trace-instruction" dir="ltr" translate="no"><mark>++bins[bucket]</mark>;</code><dl class="trace-cells" dir="ltr" translate="no"><div class="trace-change"><dt>readings[i]</dt><dd><small>3 → </small>12</dd></div><div class="trace-change"><dt>bucket</dt><dd><small>0 → </small>1</dd></div><div class="trace-change"><dt>bins</dt><dd><small>[1, 0, 0] → </small><span class="trace-array"><b>1</b><b>1</b><b>0</b></span></dd></div></dl></div><div class="trace-frame"><small>Stap 3 / 4</small><code class="trace-instruction" dir="ltr" translate="no"><mark>++bins[bucket]</mark>;</code><dl class="trace-cells" dir="ltr" translate="no"><div class="trace-change"><dt>readings[i]</dt><dd><small>12 → </small>18</dd></div><div><dt>bucket</dt><dd>1</dd></div><div class="trace-change"><dt>bins</dt><dd><small>[1, 1, 0] → </small><span class="trace-array"><b>1</b><b>2</b><b>0</b></span></dd></div></dl></div><div class="trace-frame"><small>Stap 4 / 4</small><code class="trace-instruction" dir="ltr" translate="no"><mark>++bins[bucket]</mark>;</code><dl class="trace-cells" dir="ltr" translate="no"><div class="trace-change"><dt>readings[i]</dt><dd><small>18 → </small>22</dd></div><div class="trace-change"><dt>bucket</dt><dd><small>1 → </small>2</dd></div><div class="trace-change"><dt>bins</dt><dd><small>[1, 2, 0] → </small><span class="trace-array"><b>1</b><b>2</b><b>1</b></span></dd></div></dl></div></div><div class="trace-controls" hidden><button type="button" data-back aria-label="Vorige stap">‹</button><button type="button" data-forward aria-label="Volgende stap">›</button></div></div></div><details class="trace-output"><summary>Voorspel de uitvoer en controleer deze</summary><pre dir="ltr" translate="no">00 *
+10 **
+20 *</pre></details><details class="trace-source"><summary>Volledige broncode</summary><div><a href="/w3school/assets/examples/c/field-project/histogram/main.c.txt" download="main.c">↓ main.c</a><pre dir="ltr" translate="no"><code>#include &lt;stdio.h&gt;
+
+int main(void) {
+    int readings[] = {3, 12, 18, 22};
+    int bins[3] = {0};
+    for (size_t i = 0; i &lt; 4; ++i) {
+        int bucket = readings[i] / 10;
+        ++bins[bucket];
+    }
+    for (int b = 0; b &lt; 3; ++b) {
+        printf(&quot;%02d &quot;, 10 * b);
+        for (int j = 0; j &lt; bins[b]; ++j) putchar(&#x27;*&#x27;);
+        putchar(&#x27;\n&#x27;);
+    }
+    return 0;
+}</code></pre><b>Uitvoeren op je computer</b><pre dir="ltr" translate="no"><code>cc -std=c17 main.c -o main &amp;&amp; ./main</code></pre></div></details></section><nav class="paging"><a href="/w3school/nl/c/data-structures/"><small>Vorige les</small>Drie kleine datastructuren bouwen</a><a class="" href="/w3school/nl/c/">Cursusoverzicht</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

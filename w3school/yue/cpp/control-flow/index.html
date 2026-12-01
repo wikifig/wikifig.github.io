@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="yue" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>分支同迴圈 · C++ 圖解教學 · WikiFig</title>
+<meta name="description" content="第一個成立嘅分支決定車費。16 歲乘客會略過小童票價，行入未滿 18 歲嗰條分支。">
+<link rel="canonical" href="https://wikifig.github.io/w3school/yue/cpp/control-flow/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/trace.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/yue/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/yue/cpp/">C++</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/yue/cpp/control-flow/">分支同迴圈</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="課程大綱"><i class="sidebar-icon" aria-hidden="true"></i><span>課程大綱</span></summary><nav aria-label="課程大綱"><a class="lesson-link" href="/w3school/yue/cpp/"><span>課程概覽</span></a><section><h3>入門</h3><a class="lesson-link" href="/w3school/yue/cpp/first-program/"><span class="ordinal">01</span><span>編譯程式同收發文字</span></a><a class="lesson-link" href="/w3school/yue/cpp/types/"><span class="ordinal">02</span><span>類型、算術同參考</span></a><a class="lesson-link" href="/w3school/yue/cpp/control-flow/" aria-current="page"><span class="ordinal">03</span><span>分支同迴圈</span></a><div class="topic-links" role="group" aria-label="呢章嘅主題"><a class="" href="#branch">揀啱車費</a><a class="" href="#switch">用 switch 分派指令</a><a class="" href="#loop">略過一個讀數，遇到標記就停</a><a class="" href="#while">一個數有幾多位？</a></div><a class="lesson-link" href="/w3school/yue/cpp/functions/"><span class="ordinal">04</span><span>函式同呼叫堆疊</span></a><a class="lesson-link" href="/w3school/yue/cpp/sequences/"><span class="ordinal">05</span><span>字串、陣列同向量</span></a></section><section><h3>語言用法</h3><a class="lesson-link" href="/w3school/yue/cpp/collections/"><span class="ordinal">06</span><span>揀啱容器</span></a><a class="lesson-link" href="/w3school/yue/cpp/classes/"><span class="ordinal">07</span><span>物件、建構函式同運算符</span></a><a class="lesson-link" href="/w3school/yue/cpp/polymorphism/"><span class="ordinal">08</span><span>繼承同動態分派</span></a><a class="lesson-link" href="/w3school/yue/cpp/ownership/"><span class="ordinal">09</span><span>指標、生命週期同擁有權</span></a><a class="lesson-link" href="/w3school/yue/cpp/generic/"><span class="ordinal">10</span><span>範本、迭代器同 lambda</span></a><a class="lesson-link" href="/w3school/yue/cpp/algorithms/"><span class="ordinal">11</span><span>排序、搜尋同累計</span></a></section><section><h3>項目同練習</h3><a class="lesson-link" href="/w3school/yue/cpp/streams-errors/"><span class="ordinal">12</span><span>檔案、文字解析同錯誤分支</span></a><a class="lesson-link" href="/w3school/yue/cpp/projects/"><span class="ordinal">13</span><span>三個實作小程式</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>分支同迴圈</h1></header><section class="topic-card trace-card" id="branch"><h2>揀啱車費</h2><p>第一個成立嘅分支決定車費。16 歲乘客會略過小童票價，行入未滿 18 歲嗰條分支。</p><div class="trace-board"><div class="trace-steps" hidden><button type="button" aria-pressed="false"><span>01</span><code dir="ltr" translate="no">int <mark>fare = 5</mark>;</code></button><button type="button" aria-pressed="false"><span>02</span><code dir="ltr" translate="no">if (<mark>age &lt; 12</mark>) {</code></button><button type="button" aria-pressed="false"><span>03</span><code dir="ltr" translate="no"><mark>fare = 3</mark>;</code></button></div><div class="trace-display"><div aria-live="polite"><div class="trace-frame"><small>步驟 1 / 3</small><code class="trace-instruction" dir="ltr" translate="no">int <mark>fare = 5</mark>;</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>age</dt><dd>16</dd></div><div><dt>fare</dt><dd>5</dd></div></dl></div><div class="trace-frame"><small>步驟 2 / 3</small><code class="trace-instruction" dir="ltr" translate="no">if (<mark>age &lt; 12</mark>) {</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>16 &lt; 12</dt><dd>false</dd></div></dl></div><div class="trace-frame"><small>步驟 3 / 3</small><code class="trace-instruction" dir="ltr" translate="no"><mark>fare = 3</mark>;</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>16 &lt; 18</dt><dd>true</dd></div><div><dt>fare</dt><dd>3</dd></div></dl></div></div><div class="trace-controls" hidden><button type="button" data-back aria-label="上一步">‹</button><button type="button" data-forward aria-label="下一步">›</button></div></div></div><details class="trace-output"><summary>估下會輸出乜，再睇結果</summary><pre dir="ltr" translate="no">3</pre></details><details class="trace-source"><summary>完整原始碼</summary><div><a href="/w3school/assets/examples/cpp/control-flow/branch/main.cpp.txt" download="main.cpp">↓ main.cpp</a><pre dir="ltr" translate="no"><code>#include &lt;iostream&gt;
+
+int main() {
+    int age = 16;
+    int fare = 5;
+    if (age &lt; 12) {
+        fare = 0;
+    } else if (age &lt; 18) {
+        fare = 3;
+    }
+    std::cout &lt;&lt; fare &lt;&lt; &#x27;\n&#x27;;
+}</code></pre><b>喺自己部電腦執行</b><pre dir="ltr" translate="no"><code>c++ -std=c++17 main.cpp -o main &amp;&amp; ./main</code></pre></div></details></section><section class="topic-card trace-card" id="switch"><h2>用 switch 分派指令</h2><p>case 會對應確實數值。吻合嗰條分支先改樓層，再用 break 跳去 switch 後面嘅指令。</p><div class="trace-board"><div class="trace-steps" hidden><button type="button" aria-pressed="false"><span>01</span><code dir="ltr" translate="no">int <mark>floor = 2</mark>;</code></button><button type="button" aria-pressed="false"><span>02</span><code dir="ltr" translate="no"><mark>case &#x27;U&#x27;:</mark> ++floor; break;</code></button><button type="button" aria-pressed="false"><span>03</span><code dir="ltr" translate="no">case &#x27;U&#x27;: <mark>++floor</mark>; break;</code></button></div><div class="trace-display"><div aria-live="polite"><div class="trace-frame"><small>步驟 1 / 3</small><code class="trace-instruction" dir="ltr" translate="no">int <mark>floor = 2</mark>;</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>command</dt><dd>&#x27;U&#x27;</dd></div><div><dt>floor</dt><dd>2</dd></div></dl></div><div class="trace-frame"><small>步驟 2 / 3</small><code class="trace-instruction" dir="ltr" translate="no"><mark>case &#x27;U&#x27;:</mark> ++floor; break;</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>command</dt><dd>&#x27;U&#x27;</dd></div><div><dt>floor</dt><dd>2</dd></div></dl></div><div class="trace-frame"><small>步驟 3 / 3</small><code class="trace-instruction" dir="ltr" translate="no">case &#x27;U&#x27;: <mark>++floor</mark>; break;</code><dl class="trace-cells" dir="ltr" translate="no"><div class="trace-change"><dt>floor</dt><dd><small>2 → </small>3</dd></div></dl></div></div><div class="trace-controls" hidden><button type="button" data-back aria-label="上一步">‹</button><button type="button" data-forward aria-label="下一步">›</button></div></div></div><details class="trace-output"><summary>估下會輸出乜，再睇結果</summary><pre dir="ltr" translate="no">3</pre></details><details class="trace-source"><summary>完整原始碼</summary><div><a href="/w3school/assets/examples/cpp/control-flow/switch/main.cpp.txt" download="main.cpp">↓ main.cpp</a><pre dir="ltr" translate="no"><code>#include &lt;iostream&gt;
+
+int main() {
+    char command = &#x27;U&#x27;;
+    int floor = 2;
+    switch (command) {
+        case &#x27;U&#x27;: ++floor; break;
+        case &#x27;D&#x27;: --floor; break;
+        default: break;
+    }
+    std::cout &lt;&lt; floor &lt;&lt; &#x27;\n&#x27;;
+}</code></pre><b>喺自己部電腦執行</b><pre dir="ltr" translate="no"><code>c++ -std=c++17 main.cpp -o main &amp;&amp; ./main</code></pre></div></details></section><section class="topic-card trace-card" id="loop"><h2>略過一個讀數，遇到標記就停</h2><p>範圍迴圈順序讀取各個數值。遇到零就用 continue 略過，遇到負數標記就用 break 停低。</p><div class="trace-board"><div class="trace-steps" hidden><button type="button" aria-pressed="false"><span>01</span><code dir="ltr" translate="no"><mark>total += value</mark>;</code></button><button type="button" aria-pressed="false"><span>02</span><code dir="ltr" translate="no">if (value == 0) <mark>continue;</mark></code></button><button type="button" aria-pressed="false"><span>03</span><code dir="ltr" translate="no"><mark>total += value</mark>;</code></button><button type="button" aria-pressed="false"><span>04</span><code dir="ltr" translate="no">if (value &lt; 0) <mark>break;</mark></code></button></div><div class="trace-display"><div aria-live="polite"><div class="trace-frame"><small>步驟 1 / 4</small><code class="trace-instruction" dir="ltr" translate="no"><mark>total += value</mark>;</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>value</dt><dd>3</dd></div><div><dt>total</dt><dd>3</dd></div></dl></div><div class="trace-frame"><small>步驟 2 / 4</small><code class="trace-instruction" dir="ltr" translate="no">if (value == 0) <mark>continue;</mark></code><dl class="trace-cells" dir="ltr" translate="no"><div class="trace-change"><dt>value</dt><dd><small>3 → </small>0</dd></div><div><dt>total</dt><dd>3</dd></div></dl></div><div class="trace-frame"><small>步驟 3 / 4</small><code class="trace-instruction" dir="ltr" translate="no"><mark>total += value</mark>;</code><dl class="trace-cells" dir="ltr" translate="no"><div class="trace-change"><dt>value</dt><dd><small>0 → </small>4</dd></div><div class="trace-change"><dt>total</dt><dd><small>3 → </small>7</dd></div></dl></div><div class="trace-frame"><small>步驟 4 / 4</small><code class="trace-instruction" dir="ltr" translate="no">if (value &lt; 0) <mark>break;</mark></code><dl class="trace-cells" dir="ltr" translate="no"><div class="trace-change"><dt>value</dt><dd><small>4 → </small>−1</dd></div><div><dt>total</dt><dd>7</dd></div></dl></div></div><div class="trace-controls" hidden><button type="button" data-back aria-label="上一步">‹</button><button type="button" data-forward aria-label="下一步">›</button></div></div></div><details class="trace-output"><summary>估下會輸出乜，再睇結果</summary><pre dir="ltr" translate="no">7</pre></details><details class="trace-source"><summary>完整原始碼</summary><div><a href="/w3school/assets/examples/cpp/control-flow/loop/main.cpp.txt" download="main.cpp">↓ main.cpp</a><pre dir="ltr" translate="no"><code>#include &lt;iostream&gt;
+
+int main() {
+    int total = 0;
+    int readings[] = {3, 0, 4, -1, 9};
+    for (int value : readings) {
+        if (value &lt; 0) break;
+        if (value == 0) continue;
+        total += value;
+    }
+    std::cout &lt;&lt; total &lt;&lt; &#x27;\n&#x27;;
+}</code></pre><b>喺自己部電腦執行</b><pre dir="ltr" translate="no"><code>c++ -std=c++17 main.cpp -o main &amp;&amp; ./main</code></pre></div></details></section><section class="topic-card trace-card" id="while"><h2>一個數有幾多位？</h2><p>每輪用整數除法除十，刪走最後一個十進制數字。就算輸入零，do-while 都會行一次。</p><div class="trace-board"><div class="trace-steps" hidden><button type="button" aria-pressed="false"><span>01</span><code dir="ltr" translate="no"><mark>++digits</mark>;</code></button><button type="button" aria-pressed="false"><span>02</span><code dir="ltr" translate="no"><mark>++digits</mark>;</code></button><button type="button" aria-pressed="false"><span>03</span><code dir="ltr" translate="no"><mark>++digits</mark>;</code></button></div><div class="trace-display"><div aria-live="polite"><div class="trace-frame"><small>步驟 1 / 3</small><code class="trace-instruction" dir="ltr" translate="no"><mark>++digits</mark>;</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>number</dt><dd>30</dd></div><div><dt>digits</dt><dd>1</dd></div></dl></div><div class="trace-frame"><small>步驟 2 / 3</small><code class="trace-instruction" dir="ltr" translate="no"><mark>++digits</mark>;</code><dl class="trace-cells" dir="ltr" translate="no"><div class="trace-change"><dt>number</dt><dd><small>30 → </small>3</dd></div><div class="trace-change"><dt>digits</dt><dd><small>1 → </small>2</dd></div></dl></div><div class="trace-frame"><small>步驟 3 / 3</small><code class="trace-instruction" dir="ltr" translate="no"><mark>++digits</mark>;</code><dl class="trace-cells" dir="ltr" translate="no"><div class="trace-change"><dt>number</dt><dd><small>3 → </small>0</dd></div><div class="trace-change"><dt>digits</dt><dd><small>2 → </small>3</dd></div></dl></div></div><div class="trace-controls" hidden><button type="button" data-back aria-label="上一步">‹</button><button type="button" data-forward aria-label="下一步">›</button></div></div></div><details class="trace-output"><summary>估下會輸出乜，再睇結果</summary><pre dir="ltr" translate="no">3</pre></details><details class="trace-source"><summary>完整原始碼</summary><div><a href="/w3school/assets/examples/cpp/control-flow/while/main.cpp.txt" download="main.cpp">↓ main.cpp</a><pre dir="ltr" translate="no"><code>#include &lt;iostream&gt;
+
+int main() {
+    int number = 304, digits = 0;
+    do {
+        number /= 10;
+        ++digits;
+    } while (number &gt; 0);
+    std::cout &lt;&lt; digits &lt;&lt; &#x27;\n&#x27;;
+}</code></pre><b>喺自己部電腦執行</b><pre dir="ltr" translate="no"><code>c++ -std=c++17 main.cpp -o main &amp;&amp; ./main</code></pre></div></details></section><nav class="paging"><a href="/w3school/yue/cpp/types/"><small>上一堂課</small>類型、算術同參考</a><a href="/w3school/yue/cpp/functions/"><small>下一堂課</small>函式同呼叫堆疊</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

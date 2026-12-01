@@ -1,0 +1,10 @@
+#include <stdio.h>
+
+int main(int argc, char **argv) {
+    char tag[4] = {0};
+    const char *word = argc > 1 ? argv[1] : "North";
+    int needed = snprintf(tag, sizeof tag, "%s", word);
+    if (needed < 0) return 1;
+    printf("%s %d\n", tag, needed);
+    return 0;
+}

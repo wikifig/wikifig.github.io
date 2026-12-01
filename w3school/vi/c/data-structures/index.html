@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="vi" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>Xây dựng ba cấu trúc dữ liệu nhỏ · Học C qua sơ đồ · WikiFig</title>
+<meta name="description" content="Số phần tử chỉ ô trống kế tiếp. Khi đẩy, ghi vào đó rồi tăng bộ đếm. Khi lấy ra, giảm bộ đếm trước khi đọc phần tử cuối.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/vi/c/data-structures/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/trace.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/vi/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/vi/c/">C</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/vi/c/data-structures/">Xây dựng ba cấu trúc dữ liệu nhỏ</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="Đề cương khóa học"><i class="sidebar-icon" aria-hidden="true"></i><span>Đề cương khóa học</span></summary><nav aria-label="Đề cương khóa học"><a class="lesson-link" href="/w3school/vi/c/"><span>Tổng quan về khóa học</span></a><section><h3>Bắt đầu</h3><a class="lesson-link" href="/w3school/vi/c/first-program/"><span class="ordinal">01</span><span>Từ mã nguồn đến kết quả</span></a><a class="lesson-link" href="/w3school/vi/c/values/"><span class="ordinal">02</span><span>Số, kiểu dữ liệu và toán tử</span></a><a class="lesson-link" href="/w3school/vi/c/decisions/"><span class="ordinal">03</span><span>Rẽ nhánh và vòng lặp</span></a><a class="lesson-link" href="/w3school/vi/c/sequences/"><span class="ordinal">04</span><span>Mảng, lưới và chuỗi</span></a><a class="lesson-link" href="/w3school/vi/c/functions/"><span class="ordinal">05</span><span>Hàm và thời gian sống của biến</span></a></section><section><h3>Kỹ thuật lập trình</h3><a class="lesson-link" href="/w3school/vi/c/pointers/"><span class="ordinal">06</span><span>Địa chỉ và con trỏ</span></a><a class="lesson-link" href="/w3school/vi/c/storage/"><span class="ordinal">07</span><span>Cấp phát, đổi kích thước và giải phóng bộ nhớ</span></a><a class="lesson-link" href="/w3school/vi/c/records/"><span class="ordinal">08</span><span>Bản ghi và các lựa chọn có tên</span></a><a class="lesson-link" href="/w3school/vi/c/files/"><span class="ordinal">09</span><span>Luồng, tệp và phân tích dữ liệu</span></a><a class="lesson-link" href="/w3school/vi/c/building-blocks/"><span class="ordinal">10</span><span>Tệp tiêu đề, macro và hàm gọi lại</span></a></section><section><h3>Dự án và bài tập</h3><a class="lesson-link" href="/w3school/vi/c/data-structures/" aria-current="page"><span class="ordinal">11</span><span>Xây dựng ba cấu trúc dữ liệu nhỏ</span></a><div class="topic-links" role="group" aria-label="Các chủ đề trong chương này"><a class="" href="#stack">Đẩy và lấy phần tử trên ngăn xếp</a><a class="" href="#list">Lần theo liên kết giữa các nút</a><a class="" href="#search">Chia đôi khoảng tìm kiếm đã sắp xếp</a><a class="" href="#insertion-sort">Chèn giá trị vào vị trí đã sắp xếp</a></div><a class="lesson-link" href="/w3school/vi/c/field-project/"><span class="ordinal">12</span><span>Dự án phân tích nhiệt độ</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>Xây dựng ba cấu trúc dữ liệu nhỏ</h1></header><section class="topic-card trace-card" id="stack"><h2>Đẩy và lấy phần tử trên ngăn xếp</h2><p>Số phần tử chỉ ô trống kế tiếp. Khi đẩy, ghi vào đó rồi tăng bộ đếm. Khi lấy ra, giảm bộ đếm trước khi đọc phần tử cuối.</p><div class="trace-board"><div class="trace-steps" hidden><button type="button" aria-pressed="false"><span>01</span><code dir="ltr" translate="no">stack[<mark>count++] = 4</mark>;</code></button><button type="button" aria-pressed="false"><span>02</span><code dir="ltr" translate="no">stack[<mark>count++] = 9</mark>;</code></button><button type="button" aria-pressed="false"><span>03</span><code dir="ltr" translate="no">int <mark>top = stack</mark>[--count];</code></button></div><div class="trace-display"><div aria-live="polite"><div class="trace-frame"><small>Bước 1 / 3</small><code class="trace-instruction" dir="ltr" translate="no">stack[<mark>count++] = 4</mark>;</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>count</dt><dd>1</dd></div><div><dt>stack[0..count)</dt><dd><span class="trace-array"><b>4</b></span></dd></div></dl></div><div class="trace-frame"><small>Bước 2 / 3</small><code class="trace-instruction" dir="ltr" translate="no">stack[<mark>count++] = 9</mark>;</code><dl class="trace-cells" dir="ltr" translate="no"><div class="trace-change"><dt>count</dt><dd><small>1 → </small>2</dd></div><div class="trace-change"><dt>stack[0..count)</dt><dd><small>[4] → </small><span class="trace-array"><b>4</b><b>9</b></span></dd></div></dl></div><div class="trace-frame"><small>Bước 3 / 3</small><code class="trace-instruction" dir="ltr" translate="no">int <mark>top = stack</mark>[--count];</code><dl class="trace-cells" dir="ltr" translate="no"><div class="trace-change"><dt>count</dt><dd><small>2 → </small>1</dd></div><div class="trace-change"><dt>stack[0..count)</dt><dd><small>[4, 9] → </small><span class="trace-array"><b>4</b></span></dd></div><div><dt>top</dt><dd>9</dd></div></dl></div></div><div class="trace-controls" hidden><button type="button" data-back aria-label="Bước trước">‹</button><button type="button" data-forward aria-label="Bước tiếp theo">›</button></div></div></div><details class="trace-output"><summary>Dự đoán kết quả rồi kiểm tra</summary><pre dir="ltr" translate="no">9 1</pre></details><details class="trace-source"><summary>Mã nguồn đầy đủ</summary><div><a href="/w3school/assets/examples/c/data-structures/stack/main.c.txt" download="main.c">↓ main.c</a><pre dir="ltr" translate="no"><code>#include &lt;stdio.h&gt;
+
+int main(void) {
+    int stack[3] = {0};
+    size_t count = 0;
+    stack[count++] = 4;
+    stack[count++] = 9;
+    int top = stack[--count];
+    printf(&quot;%d %zu\n&quot;, top, count);
+    return 0;
+}</code></pre><b>Chạy trên máy tính</b><pre dir="ltr" translate="no"><code>cc -std=c17 main.c -o main &amp;&amp; ./main</code></pre></div></details></section><section class="topic-card trace-card" id="list"><h2>Lần theo liên kết giữa các nút</h2><p>Mỗi nút lưu một giá trị và liên kết tới nút kế tiếp. Di chuyển con trỏ theo next cho đến khi gặp con trỏ rỗng.</p><div class="trace-board"><div class="trace-steps" hidden><button type="button" aria-pressed="false"><span>01</span><code dir="ltr" translate="no">const struct Node *<mark>p = &amp;head</mark>;</code></button><button type="button" aria-pressed="false"><span>02</span><code dir="ltr" translate="no"><mark>sum += p-&gt;value</mark>;</code></button><button type="button" aria-pressed="false"><span>03</span><code dir="ltr" translate="no"><mark>sum += p-&gt;value</mark>;</code></button><button type="button" aria-pressed="false"><span>04</span><code dir="ltr" translate="no"><mark>printf</mark>(&quot;%d\n&quot;, sum);</code></button></div><div class="trace-display"><div aria-live="polite"><div class="trace-frame"><small>Bước 1 / 4</small><code class="trace-instruction" dir="ltr" translate="no">const struct Node *<mark>p = &amp;head</mark>;</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>p</dt><dd><span class="trace-pointer">→ <b>head</b></span></dd></div><div><dt>sum</dt><dd>0</dd></div></dl></div><div class="trace-frame"><small>Bước 2 / 4</small><code class="trace-instruction" dir="ltr" translate="no"><mark>sum += p-&gt;value</mark>;</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>p</dt><dd><span class="trace-pointer">→ <b>head</b></span></dd></div><div class="trace-change"><dt>sum</dt><dd><small>0 → </small>2</dd></div></dl></div><div class="trace-frame"><small>Bước 3 / 4</small><code class="trace-instruction" dir="ltr" translate="no"><mark>sum += p-&gt;value</mark>;</code><dl class="trace-cells" dir="ltr" translate="no"><div class="trace-change"><dt>p</dt><dd><small>→ head → </small><span class="trace-pointer">→ <b>tail</b></span></dd></div><div class="trace-change"><dt>sum</dt><dd><small>2 → </small>7</dd></div></dl></div><div class="trace-frame"><small>Bước 4 / 4</small><code class="trace-instruction" dir="ltr" translate="no"><mark>printf</mark>(&quot;%d\n&quot;, sum);</code><dl class="trace-cells" dir="ltr" translate="no"><div class="trace-change"><dt>p</dt><dd><small>→ tail → </small>NULL</dd></div><div><dt>sum</dt><dd>7</dd></div></dl></div></div><div class="trace-controls" hidden><button type="button" data-back aria-label="Bước trước">‹</button><button type="button" data-forward aria-label="Bước tiếp theo">›</button></div></div></div><details class="trace-output"><summary>Dự đoán kết quả rồi kiểm tra</summary><pre dir="ltr" translate="no">7</pre></details><details class="trace-source"><summary>Mã nguồn đầy đủ</summary><div><a href="/w3school/assets/examples/c/data-structures/list/main.c.txt" download="main.c">↓ main.c</a><pre dir="ltr" translate="no"><code>#include &lt;stdio.h&gt;
+
+struct Node {
+    int value;
+    struct Node *next;
+};
+
+int main(void) {
+    struct Node tail = {5, NULL};
+    struct Node head = {2, &amp;tail};
+    int sum = 0;
+    const struct Node *p = &amp;head;
+    while (p != NULL) {
+        sum += p-&gt;value;
+        p = p-&gt;next;
+    }
+    printf(&quot;%d\n&quot;, sum);
+    return 0;
+}</code></pre><b>Chạy trên máy tính</b><pre dir="ltr" translate="no"><code>cc -std=c17 main.c -o main &amp;&amp; ./main</code></pre></div></details></section><section class="topic-card trace-card" id="search"><h2>Chia đôi khoảng tìm kiếm đã sắp xếp</h2><p>Giữ một khoảng nửa mở không chứa cận phải. Mỗi lần so sánh giá trị giữa sẽ loại được một nửa khoảng.</p><div class="trace-board"><div class="trace-steps" hidden><button type="button" aria-pressed="false"><span>01</span><code dir="ltr" translate="no">size_t <mark>lo = 0</mark>, hi = 5;</code></button><button type="button" aria-pressed="false"><span>02</span><code dir="ltr" translate="no">if (sorted[mid] &lt; 8) <mark>lo = mid + 1</mark>;</code></button><button type="button" aria-pressed="false"><span>03</span><code dir="ltr" translate="no"><mark>else hi = mid</mark>;</code></button><button type="button" aria-pressed="false"><span>04</span><code dir="ltr" translate="no"><mark>else hi = mid</mark>;</code></button></div><div class="trace-display"><div aria-live="polite"><div class="trace-frame"><small>Bước 1 / 4</small><code class="trace-instruction" dir="ltr" translate="no">size_t <mark>lo = 0</mark>, hi = 5;</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>[lo, hi)</dt><dd>[0, 5)</dd></div></dl></div><div class="trace-frame"><small>Bước 2 / 4</small><code class="trace-instruction" dir="ltr" translate="no">if (sorted[mid] &lt; 8) <mark>lo = mid + 1</mark>;</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>mid</dt><dd>2</dd></div><div><dt>sorted[mid]</dt><dd>6</dd></div><div class="trace-change"><dt>[lo, hi)</dt><dd><small>[0, 5) → </small>[3, 5)</dd></div></dl></div><div class="trace-frame"><small>Bước 3 / 4</small><code class="trace-instruction" dir="ltr" translate="no"><mark>else hi = mid</mark>;</code><dl class="trace-cells" dir="ltr" translate="no"><div class="trace-change"><dt>mid</dt><dd><small>2 → </small>4</dd></div><div class="trace-change"><dt>sorted[mid]</dt><dd><small>6 → </small>10</dd></div><div class="trace-change"><dt>[lo, hi)</dt><dd><small>[3, 5) → </small>[3, 4)</dd></div></dl></div><div class="trace-frame"><small>Bước 4 / 4</small><code class="trace-instruction" dir="ltr" translate="no"><mark>else hi = mid</mark>;</code><dl class="trace-cells" dir="ltr" translate="no"><div class="trace-change"><dt>mid</dt><dd><small>4 → </small>3</dd></div><div class="trace-change"><dt>sorted[mid]</dt><dd><small>10 → </small>8</dd></div><div class="trace-change"><dt>[lo, hi)</dt><dd><small>[3, 4) → </small>[3, 3)</dd></div></dl></div></div><div class="trace-controls" hidden><button type="button" data-back aria-label="Bước trước">‹</button><button type="button" data-forward aria-label="Bước tiếp theo">›</button></div></div></div><details class="trace-output"><summary>Dự đoán kết quả rồi kiểm tra</summary><pre dir="ltr" translate="no">3</pre></details><details class="trace-source"><summary>Mã nguồn đầy đủ</summary><div><a href="/w3school/assets/examples/c/data-structures/search/main.c.txt" download="main.c">↓ main.c</a><pre dir="ltr" translate="no"><code>#include &lt;stdio.h&gt;
+
+int main(void) {
+    int sorted[] = {2, 4, 6, 8, 10};
+    size_t lo = 0, hi = 5;
+    while (lo &lt; hi) {
+        size_t mid = lo + (hi - lo) / 2;
+        if (sorted[mid] &lt; 8) lo = mid + 1;
+        else hi = mid;
+    }
+    if (lo &lt; 5 &amp;&amp; sorted[lo] == 8) printf(&quot;%zu\n&quot;, lo);
+    return 0;
+}</code></pre><b>Chạy trên máy tính</b><pre dir="ltr" translate="no"><code>cc -std=c17 main.c -o main &amp;&amp; ./main</code></pre></div></details></section><section class="topic-card trace-card" id="insertion-sort"><h2>Chèn giá trị vào vị trí đã sắp xếp</h2><p>Giữ phần bên trái có thứ tự. Lưu giá trị kế tiếp, dời các phần tử lớn hơn sang phải một ô rồi đặt giá trị đã lưu vào chỗ trống.</p><div class="trace-board"><div class="trace-steps" hidden><button type="button" aria-pressed="false"><span>01</span><code dir="ltr" translate="no">int <mark>key = a[i]</mark>;</code></button><button type="button" aria-pressed="false"><span>02</span><code dir="ltr" translate="no"><mark>a[j] = a[j - 1]</mark>;</code></button><button type="button" aria-pressed="false"><span>03</span><code dir="ltr" translate="no"><mark>a[j] = key</mark>;</code></button><button type="button" aria-pressed="false"><span>04</span><code dir="ltr" translate="no"><mark>a[j] = key</mark>;</code></button></div><div class="trace-display"><div aria-live="polite"><div class="trace-frame"><small>Bước 1 / 4</small><code class="trace-instruction" dir="ltr" translate="no">int <mark>key = a[i]</mark>;</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>i</dt><dd>1</dd></div><div><dt>key</dt><dd>2</dd></div><div><dt>a</dt><dd><span class="trace-array"><b>5</b><b>2</b><b>4</b></span></dd></div></dl></div><div class="trace-frame"><small>Bước 2 / 4</small><code class="trace-instruction" dir="ltr" translate="no"><mark>a[j] = a[j - 1]</mark>;</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>j</dt><dd>1</dd></div><div><dt>key</dt><dd>2</dd></div><div class="trace-change"><dt>a</dt><dd><small>[5, 2, 4] → </small><span class="trace-array"><b>5</b><b>5</b><b>4</b></span></dd></div></dl></div><div class="trace-frame"><small>Bước 3 / 4</small><code class="trace-instruction" dir="ltr" translate="no"><mark>a[j] = key</mark>;</code><dl class="trace-cells" dir="ltr" translate="no"><div class="trace-change"><dt>j</dt><dd><small>1 → </small>0</dd></div><div class="trace-change"><dt>a</dt><dd><small>[5, 5, 4] → </small><span class="trace-array"><b>2</b><b>5</b><b>4</b></span></dd></div></dl></div><div class="trace-frame"><small>Bước 4 / 4</small><code class="trace-instruction" dir="ltr" translate="no"><mark>a[j] = key</mark>;</code><dl class="trace-cells" dir="ltr" translate="no"><div class="trace-change"><dt>j</dt><dd><small>0 → </small>1</dd></div><div><dt>key</dt><dd>4</dd></div><div class="trace-change"><dt>a</dt><dd><small>[2, 5, 4] → </small><span class="trace-array"><b>2</b><b>4</b><b>5</b></span></dd></div></dl></div></div><div class="trace-controls" hidden><button type="button" data-back aria-label="Bước trước">‹</button><button type="button" data-forward aria-label="Bước tiếp theo">›</button></div></div></div><details class="trace-output"><summary>Dự đoán kết quả rồi kiểm tra</summary><pre dir="ltr" translate="no">2 4 5</pre></details><details class="trace-source"><summary>Mã nguồn đầy đủ</summary><div><a href="/w3school/assets/examples/c/data-structures/insertion-sort/main.c.txt" download="main.c">↓ main.c</a><pre dir="ltr" translate="no"><code>#include &lt;stdio.h&gt;
+
+int main(void) {
+    int a[] = {5, 2, 4};
+    for (size_t i = 1; i &lt; 3; ++i) {
+        int key = a[i];
+        size_t j = i;
+        while (j &gt; 0 &amp;&amp; a[j - 1] &gt; key) {
+            a[j] = a[j - 1];
+            --j;
+        }
+        a[j] = key;
+    }
+    printf(&quot;%d %d %d\n&quot;, a[0], a[1], a[2]);
+    return 0;
+}</code></pre><b>Chạy trên máy tính</b><pre dir="ltr" translate="no"><code>cc -std=c17 main.c -o main &amp;&amp; ./main</code></pre></div></details></section><nav class="paging"><a href="/w3school/vi/c/building-blocks/"><small>Bài học trước</small>Tệp tiêu đề, macro và hàm gọi lại</a><a href="/w3school/vi/c/field-project/"><small>Bài học tiếp theo</small>Dự án phân tích nhiệt độ</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

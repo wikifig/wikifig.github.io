@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="fa-AF" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>توابع و طول عمر متغیرها · آموزش تصویری C · WikiFig</title>
+<meta name="description" content="پارامتر یک کپی از آرگومان می‌گیرد. تابع آن را دو برابر می‌کند و نتیجه را برمی‌گرداند. مقدار اصلی نزد فراخواننده حفظ می‌شود.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/fa-AF/c/functions/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/trace.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/fa-AF/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/fa-AF/c/">C</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/fa-AF/c/functions/">توابع و طول عمر متغیرها</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="طرح کورس"><i class="sidebar-icon" aria-hidden="true"></i><span>طرح کورس</span></summary><nav aria-label="طرح کورس"><a class="lesson-link" href="/w3school/fa-AF/c/"><span>مرور کورس</span></a><section><h3>گام‌های نخست</h3><a class="lesson-link" href="/w3school/fa-AF/c/first-program/"><span class="ordinal">01</span><span>از فایل منبع تا صفحهٔ نمایش</span></a><a class="lesson-link" href="/w3school/fa-AF/c/values/"><span class="ordinal">02</span><span>عددها، نوع‌ها و عملگرها</span></a><a class="lesson-link" href="/w3school/fa-AF/c/decisions/"><span class="ordinal">03</span><span>انشعاب و حلقه</span></a><a class="lesson-link" href="/w3school/fa-AF/c/sequences/"><span class="ordinal">04</span><span>آرایه، شبکه و رشته</span></a><a class="lesson-link" href="/w3school/fa-AF/c/functions/" aria-current="page"><span class="ordinal">05</span><span>توابع و طول عمر متغیرها</span></a><div class="topic-links" role="group" aria-label="موضوعات در این فصل"><a class="" href="#value">ارسال یک کپی به تابع</a><a class="" href="#recursion">بازگشت از سه فراخوانی بازگشتی</a><a class="" href="#static">نگهداری شمارنده بین فراخوانی‌ها</a></div></section><section><h3>کاربرد زبان</h3><a class="lesson-link" href="/w3school/fa-AF/c/pointers/"><span class="ordinal">06</span><span>نشانی‌ها و اشاره‌گرها</span></a><a class="lesson-link" href="/w3school/fa-AF/c/storage/"><span class="ordinal">07</span><span>گرفتن، بزرگ کردن و آزاد کردن حافظه</span></a><a class="lesson-link" href="/w3school/fa-AF/c/records/"><span class="ordinal">08</span><span>ساختار، شمارش و اجتماع</span></a><a class="lesson-link" href="/w3school/fa-AF/c/files/"><span class="ordinal">09</span><span>جریان داده، فایل و تجزیهٔ متن</span></a><a class="lesson-link" href="/w3school/fa-AF/c/building-blocks/"><span class="ordinal">10</span><span>سرآیندها، ماکروها و توابع بازفراخوان</span></a></section><section><h3>پروژه‌ها و تمرین‌ها</h3><a class="lesson-link" href="/w3school/fa-AF/c/data-structures/"><span class="ordinal">11</span><span>سه ساختمان دادهٔ کوچک بسازید</span></a><a class="lesson-link" href="/w3school/fa-AF/c/field-project/"><span class="ordinal">12</span><span>تمرین عملی: تحلیل درجهٔ حرارت</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>توابع و طول عمر متغیرها</h1></header><section class="topic-card trace-card" id="value"><h2>ارسال یک کپی به تابع</h2><p>پارامتر یک کپی از آرگومان می‌گیرد. تابع آن را دو برابر می‌کند و نتیجه را برمی‌گرداند. مقدار اصلی نزد فراخواننده حفظ می‌شود.</p><div class="trace-board"><div class="trace-steps" hidden><button type="button" aria-pressed="false"><span>01</span><code dir="ltr" translate="no">int <mark>seed = 4</mark>;</code></button><button type="button" aria-pressed="false"><span>02</span><code dir="ltr" translate="no"><mark>n *= 2</mark>;</code></button><button type="button" aria-pressed="false"><span>03</span><code dir="ltr" translate="no"><mark>printf</mark>(&quot;%d %d\n&quot;, seed, result);</code></button></div><div class="trace-display"><div aria-live="polite"><div class="trace-frame"><small>مرحله 1 / 3</small><code class="trace-instruction" dir="ltr" translate="no">int <mark>seed = 4</mark>;</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>seed</dt><dd>4</dd></div></dl></div><div class="trace-frame"><small>مرحله 2 / 3</small><code class="trace-instruction" dir="ltr" translate="no"><mark>n *= 2</mark>;</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>seed</dt><dd>4</dd></div><div><dt>n</dt><dd>8</dd></div></dl></div><div class="trace-frame"><small>مرحله 3 / 3</small><code class="trace-instruction" dir="ltr" translate="no"><mark>printf</mark>(&quot;%d %d\n&quot;, seed, result);</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>seed</dt><dd>4</dd></div><div><dt>result</dt><dd>8</dd></div></dl></div></div><div class="trace-controls" hidden><button type="button" data-back aria-label="گام پیشین">‹</button><button type="button" data-forward aria-label="گام بعدی">›</button></div></div></div><details class="trace-output"><summary>خروجی را پیش‌بینی و بررسی کنید</summary><pre dir="ltr" translate="no">4 8</pre></details><details class="trace-source"><summary>کد منبع کامل</summary><div><a href="/w3school/assets/examples/c/functions/value/main.c.txt" download="main.c">↓ main.c</a><pre dir="ltr" translate="no"><code>#include &lt;stdio.h&gt;
+
+int twice(int n) {
+    n *= 2;
+    return n;
+}
+
+int main(void) {
+    int seed = 4;
+    int result = twice(seed);
+    printf(&quot;%d %d\n&quot;, seed, result);
+    return 0;
+}</code></pre><b>اجرا روی رایانه</b><pre dir="ltr" translate="no"><code>cc -std=c17 main.c -o main &amp;&amp; ./main</code></pre></div></details></section><section class="topic-card trace-card" id="recursion"><h2>بازگشت از سه فراخوانی بازگشتی</h2><p>حالت پایه صفر را برمی‌گرداند. در مسیر بازگشت، هر فراخوانی معلق n خودش را به پاسخ دریافتی اضافه می‌کند.</p><div class="trace-board"><div class="trace-steps" hidden><button type="button" aria-pressed="false"><span>01</span><code dir="ltr" translate="no"><mark>return n + sum</mark>(n - 1);</code></button><button type="button" aria-pressed="false"><span>02</span><code dir="ltr" translate="no"><mark>if (n == 0)</mark> return 0;</code></button><button type="button" aria-pressed="false"><span>03</span><code dir="ltr" translate="no"><mark>return n + sum</mark>(n - 1);</code></button><button type="button" aria-pressed="false"><span>04</span><code dir="ltr" translate="no"><mark>return n + sum</mark>(n - 1);</code></button><button type="button" aria-pressed="false"><span>05</span><code dir="ltr" translate="no"><mark>return n + sum</mark>(n - 1);</code></button></div><div class="trace-display"><div aria-live="polite"><div class="trace-frame"><small>مرحله 1 / 5</small><code class="trace-instruction" dir="ltr" translate="no"><mark>return n + sum</mark>(n - 1);</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>n</dt><dd>3</dd></div><div><dt>sum(3)</dt><dd>3 + sum(2)</dd></div></dl></div><div class="trace-frame"><small>مرحله 2 / 5</small><code class="trace-instruction" dir="ltr" translate="no"><mark>if (n == 0)</mark> return 0;</code><dl class="trace-cells" dir="ltr" translate="no"><div class="trace-change"><dt>n</dt><dd><small>3 → </small>0</dd></div><div><dt>sum(0)</dt><dd>0</dd></div></dl></div><div class="trace-frame"><small>مرحله 3 / 5</small><code class="trace-instruction" dir="ltr" translate="no"><mark>return n + sum</mark>(n - 1);</code><dl class="trace-cells" dir="ltr" translate="no"><div class="trace-change"><dt>n</dt><dd><small>0 → </small>1</dd></div><div><dt>sum(1)</dt><dd>1 + 0</dd></div></dl></div><div class="trace-frame"><small>مرحله 4 / 5</small><code class="trace-instruction" dir="ltr" translate="no"><mark>return n + sum</mark>(n - 1);</code><dl class="trace-cells" dir="ltr" translate="no"><div class="trace-change"><dt>n</dt><dd><small>1 → </small>2</dd></div><div><dt>sum(2)</dt><dd>2 + 1</dd></div></dl></div><div class="trace-frame"><small>مرحله 5 / 5</small><code class="trace-instruction" dir="ltr" translate="no"><mark>return n + sum</mark>(n - 1);</code><dl class="trace-cells" dir="ltr" translate="no"><div class="trace-change"><dt>n</dt><dd><small>2 → </small>3</dd></div><div><dt>sum(3)</dt><dd>3 + 3</dd></div></dl></div></div><div class="trace-controls" hidden><button type="button" data-back aria-label="گام پیشین">‹</button><button type="button" data-forward aria-label="گام بعدی">›</button></div></div></div><details class="trace-output"><summary>خروجی را پیش‌بینی و بررسی کنید</summary><pre dir="ltr" translate="no">6</pre></details><details class="trace-source"><summary>کد منبع کامل</summary><div><a href="/w3school/assets/examples/c/functions/recursion/main.c.txt" download="main.c">↓ main.c</a><pre dir="ltr" translate="no"><code>#include &lt;stdio.h&gt;
+
+int sum(int n) {
+    if (n == 0) return 0;
+    return n + sum(n - 1);
+}
+
+int main(void) {
+    printf(&quot;%d\n&quot;, sum(3));
+    return 0;
+}</code></pre><b>اجرا روی رایانه</b><pre dir="ltr" translate="no"><code>cc -std=c17 main.c -o main &amp;&amp; ./main</code></pre></div></details></section><section class="topic-card trace-card" id="static"><h2>نگهداری شمارنده بین فراخوانی‌ها</h2><p>متغیر محلی static تنها یک بار مقداردهی اولیه می‌شود. هر فراخوانی شمارش را از مقدارِ به‌جامانده از فراخوانی قبل ادامه می‌دهد.</p><div class="trace-board"><div class="trace-steps" hidden><button type="button" aria-pressed="false"><span>01</span><code dir="ltr" translate="no">return <mark>++count</mark>;</code></button><button type="button" aria-pressed="false"><span>02</span><code dir="ltr" translate="no"><mark>int second</mark> = next();</code></button><button type="button" aria-pressed="false"><span>03</span><code dir="ltr" translate="no">return <mark>++count</mark>;</code></button><button type="button" aria-pressed="false"><span>04</span><code dir="ltr" translate="no"><mark>printf</mark>(&quot;%d %d\n&quot;, first, second);</code></button></div><div class="trace-display"><div aria-live="polite"><div class="trace-frame"><small>مرحله 1 / 4</small><code class="trace-instruction" dir="ltr" translate="no">return <mark>++count</mark>;</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>count</dt><dd>1</dd></div></dl></div><div class="trace-frame"><small>مرحله 2 / 4</small><code class="trace-instruction" dir="ltr" translate="no"><mark>int second</mark> = next();</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>first</dt><dd>1</dd></div><div><dt>count</dt><dd>1</dd></div></dl></div><div class="trace-frame"><small>مرحله 3 / 4</small><code class="trace-instruction" dir="ltr" translate="no">return <mark>++count</mark>;</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>first</dt><dd>1</dd></div><div class="trace-change"><dt>count</dt><dd><small>1 → </small>2</dd></div></dl></div><div class="trace-frame"><small>مرحله 4 / 4</small><code class="trace-instruction" dir="ltr" translate="no"><mark>printf</mark>(&quot;%d %d\n&quot;, first, second);</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>first</dt><dd>1</dd></div><div><dt>second</dt><dd>2</dd></div></dl></div></div><div class="trace-controls" hidden><button type="button" data-back aria-label="گام پیشین">‹</button><button type="button" data-forward aria-label="گام بعدی">›</button></div></div></div><details class="trace-output"><summary>خروجی را پیش‌بینی و بررسی کنید</summary><pre dir="ltr" translate="no">1 2</pre></details><details class="trace-source"><summary>کد منبع کامل</summary><div><a href="/w3school/assets/examples/c/functions/static/main.c.txt" download="main.c">↓ main.c</a><pre dir="ltr" translate="no"><code>#include &lt;stdio.h&gt;
+
+int next(void) {
+    static int count = 0;
+    return ++count;
+}
+
+int main(void) {
+    int first = next();
+    int second = next();
+    printf(&quot;%d %d\n&quot;, first, second);
+    return 0;
+}</code></pre><b>اجرا روی رایانه</b><pre dir="ltr" translate="no"><code>cc -std=c17 main.c -o main &amp;&amp; ./main</code></pre></div></details></section><nav class="paging"><a href="/w3school/fa-AF/c/sequences/"><small>درس قبلی</small>آرایه، شبکه و رشته</a><a href="/w3school/fa-AF/c/pointers/"><small>درس بعدی</small>نشانی‌ها و اشاره‌گرها</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

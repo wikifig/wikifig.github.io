@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="id" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>Rekaman dan pilihan bernama · Belajar C dengan diagram · WikiFig</title>
+<meta name="description" content="struct menyimpan beberapa bidang bersama. typedef memberi tipe itu nama singkat. Akses bidang dengan titik pada nilai atau tanda panah pada pointer.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/id/c/records/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/trace.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/id/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/id/c/">C</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/id/c/records/">Rekaman dan pilihan bernama</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="Garis besar kursus"><i class="sidebar-icon" aria-hidden="true"></i><span>Garis besar kursus</span></summary><nav aria-label="Garis besar kursus"><a class="lesson-link" href="/w3school/id/c/"><span>Ikhtisar kursus</span></a><section><h3>Langkah awal</h3><a class="lesson-link" href="/w3school/id/c/first-program/"><span class="ordinal">01</span><span>Dari kode sumber ke keluaran</span></a><a class="lesson-link" href="/w3school/id/c/values/"><span class="ordinal">02</span><span>Angka, tipe, dan operator</span></a><a class="lesson-link" href="/w3school/id/c/decisions/"><span class="ordinal">03</span><span>Percabangan dan perulangan</span></a><a class="lesson-link" href="/w3school/id/c/sequences/"><span class="ordinal">04</span><span>Larik, kisi, dan string</span></a><a class="lesson-link" href="/w3school/id/c/functions/"><span class="ordinal">05</span><span>Fungsi dan masa hidup variabel</span></a></section><section><h3>Teknik pemrograman</h3><a class="lesson-link" href="/w3school/id/c/pointers/"><span class="ordinal">06</span><span>Alamat dan pointer</span></a><a class="lesson-link" href="/w3school/id/c/storage/"><span class="ordinal">07</span><span>Alokasi, perubahan ukuran, dan pelepasan memori</span></a><a class="lesson-link" href="/w3school/id/c/records/" aria-current="page"><span class="ordinal">08</span><span>Rekaman dan pilihan bernama</span></a><div class="topic-links" role="group" aria-label="Topik dalam bab ini"><a class="" href="#struct">Ubah satu bidang rekaman</a><a class="" href="#enum">Beri nama keadaan lampu sinyal</a><a class="" href="#union">Tentukan anggota union yang berisi nilai</a></div><a class="lesson-link" href="/w3school/id/c/files/"><span class="ordinal">09</span><span>Aliran, berkas, dan penguraian data</span></a><a class="lesson-link" href="/w3school/id/c/building-blocks/"><span class="ordinal">10</span><span>Header, makro, dan callback</span></a></section><section><h3>Proyek dan latihan</h3><a class="lesson-link" href="/w3school/id/c/data-structures/"><span class="ordinal">11</span><span>Buat tiga struktur data kecil</span></a><a class="lesson-link" href="/w3school/id/c/field-project/"><span class="ordinal">12</span><span>Proyek analisis suhu</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>Rekaman dan pilihan bernama</h1></header><section class="topic-card trace-card" id="struct"><h2>Ubah satu bidang rekaman</h2><p>struct menyimpan beberapa bidang bersama. typedef memberi tipe itu nama singkat. Akses bidang dengan titik pada nilai atau tanda panah pada pointer.</p><div class="trace-board"><div class="trace-steps" hidden><button type="button" aria-pressed="false"><span>01</span><code dir="ltr" translate="no"><mark>Star star</mark> = {.name = &quot;Io&quot;, .count = 2};</code></button><button type="button" aria-pressed="false"><span>02</span><code dir="ltr" translate="no">Star *<mark>p = &amp;star</mark>;</code></button><button type="button" aria-pressed="false"><span>03</span><code dir="ltr" translate="no"><mark>p-&gt;count +=</mark> 3;</code></button></div><div class="trace-display"><div aria-live="polite"><div class="trace-frame"><small>Langkah 1 / 3</small><code class="trace-instruction" dir="ltr" translate="no"><mark>Star star</mark> = {.name = &quot;Io&quot;, .count = 2};</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>star.name</dt><dd>Io</dd></div><div><dt>star.count</dt><dd>2</dd></div></dl></div><div class="trace-frame"><small>Langkah 2 / 3</small><code class="trace-instruction" dir="ltr" translate="no">Star *<mark>p = &amp;star</mark>;</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>p</dt><dd><span class="trace-pointer">→ <b>star</b></span></dd></div><div><dt>p-&gt;count</dt><dd>2</dd></div></dl></div><div class="trace-frame"><small>Langkah 3 / 3</small><code class="trace-instruction" dir="ltr" translate="no"><mark>p-&gt;count +=</mark> 3;</code><dl class="trace-cells" dir="ltr" translate="no"><div class="trace-change"><dt>p-&gt;count</dt><dd><small>2 → </small>5</dd></div><div><dt>star.count</dt><dd>5</dd></div></dl></div></div><div class="trace-controls" hidden><button type="button" data-back aria-label="Langkah sebelumnya">‹</button><button type="button" data-forward aria-label="Langkah berikutnya">›</button></div></div></div><details class="trace-output"><summary>Tebak keluarannya lalu periksa</summary><pre dir="ltr" translate="no">Io 5</pre></details><details class="trace-source"><summary>Kode sumber lengkap</summary><div><a href="/w3school/assets/examples/c/records/struct/main.c.txt" download="main.c">↓ main.c</a><pre dir="ltr" translate="no"><code>#include &lt;stdio.h&gt;
+
+typedef struct {
+    const char *name;
+    int count;
+} Star;
+
+int main(void) {
+    Star star = {.name = &quot;Io&quot;, .count = 2};
+    Star *p = &amp;star;
+    p-&gt;count += 3;
+    printf(&quot;%s %d\n&quot;, star.name, star.count);
+    return 0;
+}</code></pre><b>Jalankan di komputer</b><pre dir="ltr" translate="no"><code>cc -std=c17 main.c -o main &amp;&amp; ./main</code></pre></div></details></section><section class="topic-card trace-card" id="enum"><h2>Beri nama keadaan lampu sinyal</h2><p>enum memberi nama pada setiap keadaan. Menetapkan nama keadaan berikutnya membuat perpindahan mudah dibaca tanpa mengingat kode angka.</p><div class="trace-board"><div class="trace-steps" hidden><button type="button" aria-pressed="false"><span>01</span><code dir="ltr" translate="no">enum Light <mark>lamp = RED</mark>;</code></button><button type="button" aria-pressed="false"><span>02</span><code dir="ltr" translate="no"><mark>lamp = GREEN</mark>;</code></button><button type="button" aria-pressed="false"><span>03</span><code dir="ltr" translate="no">if (lamp == GREEN) <mark>lamp = AMBER</mark>;</code></button></div><div class="trace-display"><div aria-live="polite"><div class="trace-frame"><small>Langkah 1 / 3</small><code class="trace-instruction" dir="ltr" translate="no">enum Light <mark>lamp = RED</mark>;</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>lamp</dt><dd>RED (0)</dd></div></dl></div><div class="trace-frame"><small>Langkah 2 / 3</small><code class="trace-instruction" dir="ltr" translate="no"><mark>lamp = GREEN</mark>;</code><dl class="trace-cells" dir="ltr" translate="no"><div class="trace-change"><dt>lamp</dt><dd><small>RED (0) → </small>GREEN (1)</dd></div></dl></div><div class="trace-frame"><small>Langkah 3 / 3</small><code class="trace-instruction" dir="ltr" translate="no">if (lamp == GREEN) <mark>lamp = AMBER</mark>;</code><dl class="trace-cells" dir="ltr" translate="no"><div class="trace-change"><dt>lamp</dt><dd><small>GREEN (1) → </small>AMBER (2)</dd></div></dl></div></div><div class="trace-controls" hidden><button type="button" data-back aria-label="Langkah sebelumnya">‹</button><button type="button" data-forward aria-label="Langkah berikutnya">›</button></div></div></div><details class="trace-output"><summary>Tebak keluarannya lalu periksa</summary><pre dir="ltr" translate="no">2</pre></details><details class="trace-source"><summary>Kode sumber lengkap</summary><div><a href="/w3school/assets/examples/c/records/enum/main.c.txt" download="main.c">↓ main.c</a><pre dir="ltr" translate="no"><code>#include &lt;stdio.h&gt;
+
+enum Light { RED, GREEN, AMBER };
+
+int main(void) {
+    enum Light lamp = RED;
+    lamp = GREEN;
+    if (lamp == GREEN) lamp = AMBER;
+    printf(&quot;%d\n&quot;, (int)lamp);
+    return 0;
+}</code></pre><b>Jalankan di komputer</b><pre dir="ltr" translate="no"><code>cc -std=c17 main.c -o main &amp;&amp; ./main</code></pre></div></details></section><section class="topic-card trace-card" id="union"><h2>Tentukan anggota union yang berisi nilai</h2><p>Anggota union berbagi tempat penyimpanan. Simpan penanda jenis secara terpisah dan baca anggota yang sesuai dengan penanda itu.</p><div class="trace-board"><div class="trace-steps" hidden><button type="button" aria-pressed="false"><span>01</span><code dir="ltr" translate="no"><mark>struct Reading r</mark> = {.kind = COUNT, .data.count = 3};</code></button><button type="button" aria-pressed="false"><span>02</span><code dir="ltr" translate="no"><mark>r.data.level =</mark> 2.5;</code></button><button type="button" aria-pressed="false"><span>03</span><code dir="ltr" translate="no"><mark>r.kind = LEVEL</mark>;</code></button></div><div class="trace-display"><div aria-live="polite"><div class="trace-frame"><small>Langkah 1 / 3</small><code class="trace-instruction" dir="ltr" translate="no"><mark>struct Reading r</mark> = {.kind = COUNT, .data.count = 3};</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>r.kind</dt><dd>COUNT</dd></div><div><dt>r.data.count</dt><dd>3</dd></div></dl></div><div class="trace-frame"><small>Langkah 2 / 3</small><code class="trace-instruction" dir="ltr" translate="no"><mark>r.data.level =</mark> 2.5;</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>r.data.level</dt><dd>2.5</dd></div></dl></div><div class="trace-frame"><small>Langkah 3 / 3</small><code class="trace-instruction" dir="ltr" translate="no"><mark>r.kind = LEVEL</mark>;</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>r.kind</dt><dd>LEVEL</dd></div><div><dt>r.data.level</dt><dd>2.5</dd></div></dl></div></div><div class="trace-controls" hidden><button type="button" data-back aria-label="Langkah sebelumnya">‹</button><button type="button" data-forward aria-label="Langkah berikutnya">›</button></div></div></div><details class="trace-output"><summary>Tebak keluarannya lalu periksa</summary><pre dir="ltr" translate="no">3 2.5</pre></details><details class="trace-source"><summary>Kode sumber lengkap</summary><div><a href="/w3school/assets/examples/c/records/union/main.c.txt" download="main.c">↓ main.c</a><pre dir="ltr" translate="no"><code>#include &lt;stdio.h&gt;
+
+enum Kind { COUNT, LEVEL };
+struct Reading {
+    enum Kind kind;
+    union {
+        int count;
+        double level;
+    } data;
+};
+
+int main(void) {
+    struct Reading r = {.kind = COUNT, .data.count = 3};
+    printf(&quot;%d &quot;, r.data.count);
+    r.data.level = 2.5;
+    r.kind = LEVEL;
+    if (r.kind == LEVEL) printf(&quot;%.1f\n&quot;, r.data.level);
+    return 0;
+}</code></pre><b>Jalankan di komputer</b><pre dir="ltr" translate="no"><code>cc -std=c17 main.c -o main &amp;&amp; ./main</code></pre></div></details></section><nav class="paging"><a href="/w3school/id/c/storage/"><small>Pelajaran sebelumnya</small>Alokasi, perubahan ukuran, dan pelepasan memori</a><a href="/w3school/id/c/files/"><small>Pelajaran selanjutnya</small>Aliran, berkas, dan penguraian data</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

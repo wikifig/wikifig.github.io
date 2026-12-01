@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="nl" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>Variabelen, typen en tekst · Go in beeld · WikiFig</title>
+<meta name="description" content="Een int begint bij nul. Een constante legt de versterkingsfactor vast. De vermenigvuldiging berekent de nieuwe meting zonder de factor te veranderen.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/nl/go/values/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/trace.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/nl/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/nl/go/">Go</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/nl/go/values/">Variabelen, typen en tekst</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="Cursusoverzicht"><i class="sidebar-icon" aria-hidden="true"></i><span>Cursusoverzicht</span></summary><nav aria-label="Cursusoverzicht"><a class="lesson-link" href="/w3school/nl/go/"><span>Cursusoverzicht</span></a><section><h3>Aan de slag</h3><a class="lesson-link" href="/w3school/nl/go/first-program/"><span class="ordinal">01</span><span>Een Go-programma uitvoeren</span></a><a class="lesson-link" href="/w3school/nl/go/values/" aria-current="page"><span class="ordinal">02</span><span>Variabelen, typen en tekst</span></a><div class="topic-links" role="group" aria-label="Onderwerpen in dit hoofdstuk"><a class="" href="#zero">Van nul naar een meting</a><a class="" href="#divide">De fractie behouden</a><a class="" href="#runes">Bytes en Unicode-codepunten</a></div><a class="lesson-link" href="/w3school/nl/go/decisions/"><span class="ordinal">03</span><span>Keuzen en lussen</span></a><a class="lesson-link" href="/w3school/nl/go/functions/"><span class="ordinal">04</span><span>Functies, resultaten en closures</span></a><a class="lesson-link" href="/w3school/nl/go/sequences/"><span class="ordinal">05</span><span>Arrays en slices</span></a></section><section><h3>Taaltechnieken</h3><a class="lesson-link" href="/w3school/nl/go/records/"><span class="ordinal">06</span><span>Maps, structs en pointers</span></a><a class="lesson-link" href="/w3school/nl/go/interfaces/"><span class="ordinal">07</span><span>Methoden en interfaces</span></a><a class="lesson-link" href="/w3school/nl/go/errors/"><span class="ordinal">08</span><span>Fouten en uitgestelde aanroepen</span></a><a class="lesson-link" href="/w3school/nl/go/generics/"><span class="ordinal">09</span><span>Generieke functies en typen</span></a><a class="lesson-link" href="/w3school/nl/go/channels/"><span class="ordinal">10</span><span>Goroutines en kanalen</span></a><a class="lesson-link" href="/w3school/nl/go/coordination/"><span class="ordinal">11</span><span>Wachten, vergrendelen en annuleren</span></a></section><section><h3>Projecten en oefeningen</h3><a class="lesson-link" href="/w3school/nl/go/checks/"><span class="ordinal">12</span><span>Invoer, decoderen en testen</span></a><a class="lesson-link" href="/w3school/nl/go/projects/"><span class="ordinal">13</span><span>Een kleine verwerkingsketen bouwen</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>Variabelen, typen en tekst</h1></header><section class="topic-card trace-card" id="zero"><h2>Van nul naar een meting</h2><p>Een int begint bij nul. Een constante legt de versterkingsfactor vast. De vermenigvuldiging berekent de nieuwe meting zonder de factor te veranderen.</p><div class="trace-board"><div class="trace-steps" hidden><button type="button" aria-pressed="false"><span>01</span><code dir="ltr" translate="no"><mark>var reading</mark> int</code></button><button type="button" aria-pressed="false"><span>02</span><code dir="ltr" translate="no"><mark>const gain</mark> = 2</code></button><button type="button" aria-pressed="false"><span>03</span><code dir="ltr" translate="no"><mark>reading = 7</mark> * gain</code></button></div><div class="trace-display"><div aria-live="polite"><div class="trace-frame"><small>Stap 1 / 3</small><code class="trace-instruction" dir="ltr" translate="no"><mark>var reading</mark> int</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>reading</dt><dd>0</dd></div></dl></div><div class="trace-frame"><small>Stap 2 / 3</small><code class="trace-instruction" dir="ltr" translate="no"><mark>const gain</mark> = 2</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>reading</dt><dd>0</dd></div><div><dt>gain</dt><dd>2</dd></div></dl></div><div class="trace-frame"><small>Stap 3 / 3</small><code class="trace-instruction" dir="ltr" translate="no"><mark>reading = 7</mark> * gain</code><dl class="trace-cells" dir="ltr" translate="no"><div class="trace-change"><dt>reading</dt><dd><small>0 → </small>14</dd></div><div><dt>gain</dt><dd>2</dd></div></dl></div></div><div class="trace-controls" hidden><button type="button" data-back aria-label="Vorige stap">‹</button><button type="button" data-forward aria-label="Volgende stap">›</button></div></div></div><details class="trace-output"><summary>Voorspel de uitvoer en controleer deze</summary><pre dir="ltr" translate="no">14</pre></details><details class="trace-source"><summary>Volledige broncode</summary><div><a href="/w3school/assets/examples/go/values/zero/main.go.txt" download="main.go">↓ main.go</a><pre dir="ltr" translate="no"><code>package main
+
+import (
+	&quot;fmt&quot;
+)
+
+func main() {
+	var reading int
+	const gain = 2
+	reading = 7 * gain
+	fmt.Println(reading)
+}</code></pre><b>Uitvoeren op je computer</b><pre dir="ltr" translate="no"><code>go run main.go</code></pre></div></details></section><section class="topic-card trace-card" id="divide"><h2>De fractie behouden</h2><p>Twee int-waarden geven een geheel quotiënt. Zet de teller vóór het delen om voor een resultaat met fractie.</p><div class="trace-board"><div class="trace-steps" hidden><button type="button" aria-pressed="false"><span>01</span><code dir="ltr" translate="no"><mark>total :=</mark> 7</code></button><button type="button" aria-pressed="false"><span>02</span><code dir="ltr" translate="no"><mark>whole :=</mark> total / 2</code></button><button type="button" aria-pressed="false"><span>03</span><code dir="ltr" translate="no"><mark>mean :=</mark> float64(total) / 2</code></button></div><div class="trace-display"><div aria-live="polite"><div class="trace-frame"><small>Stap 1 / 3</small><code class="trace-instruction" dir="ltr" translate="no"><mark>total :=</mark> 7</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>total</dt><dd>7</dd></div></dl></div><div class="trace-frame"><small>Stap 2 / 3</small><code class="trace-instruction" dir="ltr" translate="no"><mark>whole :=</mark> total / 2</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>whole</dt><dd>3</dd></div></dl></div><div class="trace-frame"><small>Stap 3 / 3</small><code class="trace-instruction" dir="ltr" translate="no"><mark>mean :=</mark> float64(total) / 2</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>whole</dt><dd>3</dd></div><div><dt>mean</dt><dd>3.5</dd></div></dl></div></div><div class="trace-controls" hidden><button type="button" data-back aria-label="Vorige stap">‹</button><button type="button" data-forward aria-label="Volgende stap">›</button></div></div></div><details class="trace-output"><summary>Voorspel de uitvoer en controleer deze</summary><pre dir="ltr" translate="no">3 3.5</pre></details><details class="trace-source"><summary>Volledige broncode</summary><div><a href="/w3school/assets/examples/go/values/divide/main.go.txt" download="main.go">↓ main.go</a><pre dir="ltr" translate="no"><code>package main
+
+import (
+	&quot;fmt&quot;
+)
+
+func main() {
+	total := 7
+	whole := total / 2
+	mean := float64(total) / 2
+	fmt.Println(whole, mean)
+}</code></pre><b>Uitvoeren op je computer</b><pre dir="ltr" translate="no"><code>go run main.go</code></pre></div></details></section><section class="topic-card trace-card" id="runes"><h2>Bytes en Unicode-codepunten</h2><p>len telt bytes in een tekenreeks. range decodeert runes en geeft voor elke rune de positie in bytes.</p><div class="trace-board"><div class="trace-steps" hidden><button type="button" aria-pressed="false"><span>01</span><code dir="ltr" translate="no">fmt.Println(<mark>len(word)</mark>)</code></button><button type="button" aria-pressed="false"><span>02</span><code dir="ltr" translate="no"><mark>fmt.Printf</mark>(&quot;%d %c\n&quot;, offset, letter)</code></button><button type="button" aria-pressed="false"><span>03</span><code dir="ltr" translate="no"><mark>fmt.Printf</mark>(&quot;%d %c\n&quot;, offset, letter)</code></button></div><div class="trace-display"><div aria-live="polite"><div class="trace-frame"><small>Stap 1 / 3</small><code class="trace-instruction" dir="ltr" translate="no">fmt.Println(<mark>len(word)</mark>)</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>word</dt><dd>A月</dd></div><div><dt>len(word)</dt><dd>4</dd></div></dl></div><div class="trace-frame"><small>Stap 2 / 3</small><code class="trace-instruction" dir="ltr" translate="no"><mark>fmt.Printf</mark>(&quot;%d %c\n&quot;, offset, letter)</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>offset</dt><dd>0</dd></div><div><dt>letter</dt><dd>A</dd></div></dl></div><div class="trace-frame"><small>Stap 3 / 3</small><code class="trace-instruction" dir="ltr" translate="no"><mark>fmt.Printf</mark>(&quot;%d %c\n&quot;, offset, letter)</code><dl class="trace-cells" dir="ltr" translate="no"><div class="trace-change"><dt>offset</dt><dd><small>0 → </small>1</dd></div><div class="trace-change"><dt>letter</dt><dd><small>A → </small>月</dd></div></dl></div></div><div class="trace-controls" hidden><button type="button" data-back aria-label="Vorige stap">‹</button><button type="button" data-forward aria-label="Volgende stap">›</button></div></div></div><details class="trace-output"><summary>Voorspel de uitvoer en controleer deze</summary><pre dir="ltr" translate="no">4
+0 A
+1 月</pre></details><details class="trace-source"><summary>Volledige broncode</summary><div><a href="/w3school/assets/examples/go/values/runes/main.go.txt" download="main.go">↓ main.go</a><pre dir="ltr" translate="no"><code>package main
+
+import (
+	&quot;fmt&quot;
+)
+
+func main() {
+	word := &quot;A月&quot;
+	fmt.Println(len(word))
+	for offset, letter := range word {
+		fmt.Printf(&quot;%d %c\n&quot;, offset, letter)
+	}
+}</code></pre><b>Uitvoeren op je computer</b><pre dir="ltr" translate="no"><code>go run main.go</code></pre></div></details></section><nav class="paging"><a href="/w3school/nl/go/first-program/"><small>Vorige les</small>Een Go-programma uitvoeren</a><a href="/w3school/nl/go/decisions/"><small>Volgende les</small>Keuzen en lussen</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>
