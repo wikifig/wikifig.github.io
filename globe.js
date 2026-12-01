@@ -149,7 +149,7 @@ function chart() {
   }
   ctx.fillStyle = '#ffce8a';
   ctx.font = '16px sans-serif';
-  ctx.fillText('太阳光', 40, 246);
+  ctx.fillText(canvas.dataset.sun, 40, 246, 114);
   for (const y of [258, 269, 280]) {
     strokeLine(40, y, 142, y, '#d2a571');
     strokeLine(137, y - 3, 142, y, '#d2a571');
@@ -172,7 +172,7 @@ function refresh() {
   lastTime = undefined;
   lastPaint = undefined;
   button.classList.toggle('paused', !playing);
-  button.querySelector('.action').textContent = playing ? '暂停' : '播放';
+  button.querySelector('.action').textContent = playing ? button.dataset.pause : button.dataset.play;
   if (playing && !document.hidden) frame = requestAnimationFrame(tick);
 }
 
@@ -202,6 +202,7 @@ button.hidden = false;
 button.addEventListener('click', () => { playing = !playing; refresh(); });
 motion.addEventListener('change', () => { playing = !motion.matches; refresh(); });
 document.addEventListener('visibilitychange', refresh);
+document.addEventListener('wikifig-language', chart);
 window.addEventListener('resize', resize);
 resize();
 refresh();

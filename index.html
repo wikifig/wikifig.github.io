@@ -1,28 +1,38 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#101722">
-  <title>Hello, World! · WikiFig 图解百科</title>
-  <meta name="description" content="WikiFig 图解百科的第一幅动图：看地球自转，看昼夜交替。">
+  <title>Hello, World! · WikiFig</title>
+  <meta name="description" content="Explore the world in pictures, starting with a rotating Earth.">
   <link rel="preload" as="image" href="./assets/blue-marble.webp">
   <link rel="stylesheet" href="./style.css">
+  <script defer src="./locale.js"></script>
   <script defer src="./globe.js"></script>
 </head>
 <body>
   <div class="page">
-    <header><span class="brand"><i class="mark" aria-hidden="true"></i>WikiFig</span><span class="mast">图解百科</span></header>
+    <header>
+      <span class="brand" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</span>
+      <div class="header-tools">
+        <span class="mast">Visual encyclopedia</span>
+        <label class="language" hidden>
+          <span class="sr-only">Choose a language</span>
+          <select id="language" dir="auto"></select>
+        </label>
+      </div>
+    </header>
     <main>
       <section class="intro">
-        <h1 lang="en">Hello,<br><em>World!</em></h1>
-        <p>你好，世界。<br>欢迎来到 WikiFig，从一颗旋转的地球开始。</p>
+        <h1><span>Hello, </span><em>World!</em></h1>
+        <p>Explore the world in pictures, starting with a rotating Earth.</p>
       </section>
       <figure>
-        <canvas width="640" height="540" aria-label="地球自转示意图。阳光从左侧照来，标记点随地球转动，依次经过白天和黑夜。">阳光照亮地球朝向太阳的一侧，地球自转使同一个地点经历昼夜。</canvas>
-        <figcaption><span><b>地球自转</b><small>跟着赤道上的橙点，看昼夜交替。</small><small class="credit">卫星影像 · <a href="https://science.nasa.gov/earth/earth-observatory/the-blue-marble-true-color-global-imagery-at-1km-resolution/" lang="en">NASA Blue Marble</a></small></span>
-          <button type="button" hidden><span aria-hidden="true" class="icon"></span><span class="action">暂停</span></button>
-        </figcaption>
+        <canvas width="640" height="540" role="img" dir="ltr" aria-label="The orange dot on the equator moves between sunlight and darkness as Earth rotates." data-sun="Sunlight"></canvas>
+        <div class="controls">
+          <button type="button" hidden data-pause="Pause" data-play="Play animation"><span aria-hidden="true" class="icon"></span><span class="action">Pause</span></button>
+        </div>
       </figure>
     </main>
   </div>
