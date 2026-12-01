@@ -5,6 +5,7 @@ const search = picker.querySelector('input');
 const list = picker.querySelector('ul');
 const count = picker.querySelector('output');
 const preferenceKey = 'wikifig.language';
+const catalogURL = new URL('./languages.json', document.currentScript.src);
 
 // Match the requested script before falling back to the base language.
 // For example, zh-HK and zh-MO normally use Traditional Chinese.
@@ -70,7 +71,7 @@ function applyLanguage(tag, strings) {
 }
 
 async function initializeLanguages() {
-  const response = await fetch('./assets/languages.json');
+  const response = await fetch(catalogURL);
   if (!response.ok) throw new Error('Language catalog could not be loaded');
   const catalog = await response.json();
   let saved;

@@ -189,7 +189,7 @@ map.onload = () => {
   resize();
   refresh();
 };
-map.src = './assets/blue-marble.webp';
+map.src = new URL('./blue-marble.webp', document.currentScript.src).href;
 
 button.hidden = false;
 button.addEventListener('click', () => { playing = !playing; refresh(); });
