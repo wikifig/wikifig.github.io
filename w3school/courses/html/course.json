@@ -1,0 +1,261 @@
+{
+  "groups": [
+    "tools",
+    "data",
+    "compose"
+  ],
+  "lessons": [
+    {
+      "id": "first-page",
+      "group": "tools",
+      "examples": [
+        "<!doctype html>\n<html lang=\"en\">\n<head><title>Night Atlas</title></head>\n<body></body>\n</html>",
+        "<!doctype html>\n<html lang=\"en\">\n<head><title>Night Atlas</title></head>\n<body>\n  <h1>Night Atlas</h1>\n</body>\n</html>",
+        "<!doctype html>\n<html lang=\"en\">\n<head><title>Night Atlas</title></head>\n<body>\n  <h1>Night Atlas</h1>\n  <p>A field guide to the sky.</p>\n</body>\n</html>"
+      ],
+      "quiz": {
+        "choices": [
+          "<title>",
+          "<h1>"
+        ],
+        "answer": 0
+      },
+      "focus": [
+        "title",
+        "h1",
+        "p"
+      ]
+    },
+    {
+      "id": "dom-tree",
+      "group": "tools",
+      "examples": [
+        "<section><h2>Moon</h2></section>",
+        "<section>\n  <h2>Moon</h2>\n  <p>Look east.</p>\n</section>",
+        "<section>\n  <h2>Moon</h2>\n  <p>Look <em>east</em>.</p>\n</section>"
+      ],
+      "quiz": {
+        "choices": [
+          "<section>",
+          "<p>"
+        ],
+        "answer": 1
+      },
+      "focus": [
+        "section",
+        "p",
+        "em"
+      ]
+    },
+    {
+      "id": "text",
+      "group": "tools",
+      "examples": [
+        "<p>Night Atlas</p>\n<p>Moonrise</p>",
+        "<h1>Night Atlas</h1>\n<h2>Moonrise</h2>\n<p>Look east.</p>",
+        "<h1>Night Atlas</h1>\n<h2>Moonrise</h2>\n<p>Bring a <strong>red light</strong>.</p>"
+      ],
+      "quiz": {
+        "choices": [
+          "<strong>",
+          "<h2>"
+        ],
+        "answer": 1
+      },
+      "focus": [
+        "p",
+        "h2",
+        "strong"
+      ]
+    },
+    {
+      "id": "lists",
+      "group": "tools",
+      "examples": [
+        "<ul>\n  <li>Map</li>\n  <li>Light</li>\n</ul>",
+        "<ol>\n  <li>Map</li>\n  <li>Light</li>\n</ol>",
+        "<ol>\n  <li>Map</li>\n  <li>Compass</li>\n  <li>Light</li>\n</ol>"
+      ],
+      "quiz": {
+        "choices": [
+          "<ol>",
+          "<ul>"
+        ],
+        "answer": 0
+      },
+      "focus": [
+        "ul",
+        "ol",
+        "li:nth-child(2)"
+      ]
+    },
+    {
+      "id": "links",
+      "group": "data",
+      "examples": [
+        "<a>Moon notes</a>",
+        "<a href=\"#moon\">Moon notes</a>",
+        "<a href=\"#moon\">Moon notes</a>\n<p>Field journal</p>\n<h2 id=\"moon\">Moon notes</h2>"
+      ],
+      "quiz": {
+        "choices": [
+          "#moon",
+          ".moon"
+        ],
+        "answer": 0
+      },
+      "focus": [
+        "a",
+        "a",
+        "h2"
+      ]
+    },
+    {
+      "id": "images",
+      "group": "data",
+      "examples": [
+        "<img src=\"/pages/home/blue-marble.webp\" alt=\"Earth map\" width=\"200\">",
+        "<img src=\"data:,\" alt=\"Earth map\" width=\"200\">",
+        "<figure>\n  <img src=\"/pages/home/blue-marble.webp\" alt=\"Earth map\" width=\"200\">\n  <figcaption>Blue Marble · NASA</figcaption>\n</figure>"
+      ],
+      "quiz": {
+        "choices": [
+          "src",
+          "alt"
+        ],
+        "answer": 1
+      },
+      "focus": [
+        "img",
+        "img",
+        "figcaption"
+      ]
+    },
+    {
+      "id": "tables",
+      "group": "data",
+      "examples": [
+        "<table><tbody>\n  <tr><td>Moon</td><td>21:00</td></tr>\n</tbody></table>",
+        "<table>\n  <thead><tr><th scope=\"col\">Object</th><th scope=\"col\">Time</th></tr></thead>\n  <tbody><tr><td>Moon</td><td>21:00</td></tr></tbody>\n</table>",
+        "<table>\n  <tr><th scope=\"col\">Object</th><th scope=\"col\">Time</th></tr>\n  <tr><td>Moon</td><td>21:00</td></tr>\n  <tr><td>Mars</td><td>22:00</td></tr>\n</table>"
+      ],
+      "quiz": {
+        "choices": [
+          "<tr>",
+          "<td>"
+        ],
+        "answer": 0
+      },
+      "focus": [
+        "td",
+        "th",
+        "tr:last-child td:last-child"
+      ]
+    },
+    {
+      "id": "styles",
+      "group": "data",
+      "examples": [
+        "<style>p { color: teal; }</style>\n<p>Moon</p>\n<p>Mars</p>",
+        "<style>.note { color: teal; }</style>\n<p class=\"note\">Moon</p>\n<p>Mars</p>",
+        "<style>#mars { color: coral; }</style>\n<p>Moon</p>\n<p id=\"mars\">Mars</p>"
+      ],
+      "quiz": {
+        "choices": [
+          "#note",
+          ".note"
+        ],
+        "answer": 1
+      },
+      "focus": [
+        "p",
+        ".note",
+        "#mars"
+      ]
+    },
+    {
+      "id": "landmarks",
+      "group": "compose",
+      "examples": [
+        "<header><h1>Night Atlas</h1></header>",
+        "<header>Night Atlas</header>\n<main><h2>Tonight</h2><p>Watch the Moon.</p></main>",
+        "<header>Night Atlas</header>\n<main><h2>Tonight</h2></main>\n<footer>Field notes</footer>"
+      ],
+      "quiz": {
+        "choices": [
+          "<main>",
+          "<footer>"
+        ],
+        "answer": 0
+      },
+      "focus": [
+        "header",
+        "main",
+        "footer"
+      ]
+    },
+    {
+      "id": "forms",
+      "group": "compose",
+      "examples": [
+        "<input id=\"observer\" name=\"observer\">",
+        "<label for=\"observer\">Observer</label>\n<input id=\"observer\" name=\"observer\">",
+        "<form>\n  <label for=\"observer\">Observer</label>\n  <input id=\"observer\" name=\"observer\" required>\n  <button>Save</button>\n</form>"
+      ],
+      "quiz": {
+        "choices": [
+          "name",
+          "id"
+        ],
+        "answer": 1
+      },
+      "focus": [
+        "input",
+        "label",
+        "input"
+      ]
+    },
+    {
+      "id": "details",
+      "group": "compose",
+      "examples": [
+        "<details>\n  <summary>Moon log</summary>\n  <p>Clear sky.</p>\n</details>",
+        "<details open>\n  <summary>Moon log</summary>\n  <p>Clear sky.</p>\n</details>"
+      ],
+      "quiz": {
+        "choices": [
+          "open",
+          "hidden"
+        ],
+        "answer": 0
+      },
+      "focus": [
+        "summary",
+        "details"
+      ]
+    },
+    {
+      "id": "field-guide",
+      "group": "compose",
+      "examples": [
+        "<header><h1>Night Atlas</h1></header>\n<main><h2>Tonight</h2></main>",
+        "<header><h1>Night Atlas</h1></header>\n<main>\n  <h2>Tonight</h2>\n  <ul><li>Map</li><li>Light</li></ul>\n</main>",
+        "<header><h1>Night Atlas</h1></header>\n<main>\n  <h2>Tonight</h2>\n  <ul><li>Map</li><li>Light</li></ul>\n  <details open><summary>Moon log</summary><p>Clear sky.</p></details>\n</main>"
+      ],
+      "quiz": {
+        "choices": [
+          "<li>",
+          "<ol>"
+        ],
+        "answer": 0
+      },
+      "focus": [
+        "header",
+        "ul",
+        "details"
+      ]
+    }
+  ],
+  "id": "html",
+  "label": "HTML"
+}

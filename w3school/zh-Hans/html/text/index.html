@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="zh-Hans" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>让文字有层次 · WikiFig</title>
+<meta name="description" content="两个 p 是同一级的段落，浏览器会在它们之间留出间距。">
+<link rel="canonical" href="https://wikifig.github.io/w3school/zh-Hans/html/text/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/lab.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/zh-Hans/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/zh-Hans/html/">HTML</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/zh-Hans/html/text/">让文字有层次</a></nav>
+<main><div class="lesson-head"><h1>让文字有层次</h1></div>
+<div class="steps" role="group" aria-label="步骤"><button class="step-button" type="button" data-step="0" aria-pressed="true"><span>01</span>段落</button><button class="step-button" type="button" data-step="1" aria-pressed="false"><span>02</span>标题层级</button><button class="step-button" type="button" data-step="2" aria-pressed="false"><span>03</span>强调</button></div>
+<p class="step-note" aria-live="polite">两个 p 是同一级的段落，浏览器会在它们之间留出间距。</p>
+<div class="lab">
+<section class="source-section"><h2>HTML 源码</h2>
+<pre dir="ltr"><code class="source-code">&lt;p&gt;Night Atlas&lt;/p&gt;
+&lt;p&gt;Moonrise&lt;/p&gt;</code></pre>
+<textarea dir="ltr" class="source-editor" aria-label="编辑 HTML" spellcheck="false" hidden></textarea>
+<div class="lab-actions"><button class="action-button" data-edit type="button">编辑 HTML</button><button class="action-button" data-reset type="button">重置</button></div></section>
+<section class="tree-section"><h2>文档树</h2><ul class="node-tree" aria-label="文档树"></ul></section>
+<section><h2>浏览器预览</h2><span class="tab-title" dir="ltr">index.html</span><iframe class="browser-frame" title="浏览器预览" sandbox="allow-same-origin allow-forms" referrerpolicy="no-referrer"></iframe></section>
+</div>
+<p class="helper">点选树中的标签，找到它在预览里对应的元素。</p>
+
+<section class="quiz"><h2>检验一下</h2><p>示例中，章节标题由哪个标签表示？</p>
+<button data-answer type="button" aria-pressed="false"><code dir="ltr">&lt;strong&gt;</code></button> <button data-answer type="button" aria-pressed="false"><code dir="ltr">&lt;h2&gt;</code></button> <output class="quiz-result" aria-live="polite"></output>
+</section>
+<nav class="paging"><a href="/w3school/zh-Hans/html/dom-tree/"><small>上一课</small>标签怎样变成一棵树？</a><a href="/w3school/zh-Hans/html/lists/"><small>下一课</small>清单什么时候需要顺序？</a></nav>
+<script type="application/json" id="lesson-model">{"edit": "编辑 HTML", "run": "查看效果", "correct": "答对了", "retry": "再试一次", "examples": ["\u003cp>Night Atlas\u003c/p>\n\u003cp>Moonrise\u003c/p>", "\u003ch1>Night Atlas\u003c/h1>\n\u003ch2>Moonrise\u003c/h2>\n\u003cp>Look east.\u003c/p>", "\u003ch1>Night Atlas\u003c/h1>\n\u003ch2>Moonrise\u003c/h2>\n\u003cp>Bring a \u003cstrong>red light\u003c/strong>.\u003c/p>"], "notes": ["两个 p 是同一级的段落，浏览器会在它们之间留出间距。", "h1 标明整页主题，h2 引出下一级章节。对照树和预览看它们的顺序。", "strong 标明重要内容。被强调的字仍在原段落中，不会另起一行。"], "focus": ["p", "h2", "strong"], "answer": 1}</script>
+</main>
+</div>
+</body></html>

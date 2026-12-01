@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="bg" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>Как таговете се превръщат в дърво? · WikiFig</title>
+<meta name="description" content="Секция групира съдържание наблизо. Неговите отварящи и затварящи тагове обхващат неговите деца.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/bg/html/dom-tree/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/lab.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/bg/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/bg/html/">HTML</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/bg/html/dom-tree/">Как таговете се превръщат в дърво?</a></nav>
+<main><div class="lesson-head"><h1>Как таговете се превръщат в дърво?</h1></div>
+<div class="steps" role="group" aria-label="стъпка"><button class="step-button" type="button" data-step="0" aria-pressed="true"><span>01</span>Родител</button><button class="step-button" type="button" data-step="1" aria-pressed="false"><span>02</span>брат или сестра</button><button class="step-button" type="button" data-step="2" aria-pressed="false"><span>03</span>Потомък</button></div>
+<p class="step-note" aria-live="polite">Секция групира съдържание наблизо. Неговите отварящи и затварящи тагове обхващат неговите деца.</p>
+<div class="lab">
+<section class="source-section"><h2>HTML източник</h2>
+<pre dir="ltr"><code class="source-code">&lt;section&gt;&lt;h2&gt;Moon&lt;/h2&gt;&lt;/section&gt;</code></pre>
+<textarea dir="ltr" class="source-editor" aria-label="Редактиране на HTML" spellcheck="false" hidden></textarea>
+<div class="lab-actions"><button class="action-button" data-edit type="button">Редактиране на HTML</button><button class="action-button" data-reset type="button">Нулиране</button></div></section>
+<section class="tree-section"><h2>Дърво на документи</h2><ul class="node-tree" aria-label="Дърво на документи"></ul></section>
+<section><h2>Предварителен преглед на браузъра</h2><span class="tab-title" dir="ltr">index.html</span><iframe class="browser-frame" title="Предварителен преглед на браузъра" sandbox="allow-same-origin allow-forms" referrerpolicy="no-referrer"></iframe></section>
+</div>
+<p class="helper">Изберете етикет, за да намерите неговия елемент във визуализацията.</p>
+
+<section class="quiz"><h2>Проверете вашето разбиране</h2><p>Кой елемент е пряк родител на ударената дума?</p>
+<button data-answer type="button" aria-pressed="false"><code dir="ltr">&lt;section&gt;</code></button> <button data-answer type="button" aria-pressed="false"><code dir="ltr">&lt;p&gt;</code></button> <output class="quiz-result" aria-live="polite"></output>
+</section>
+<nav class="paging"><a href="/w3school/bg/html/first-page/"><small>Предишен урок</small>Къде започва една страница?</a><a href="/w3school/bg/html/text/"><small>Следващ урок</small>Дайте на думите йерархия</a></nav>
+<script type="application/json" id="lesson-model">{"edit": "Редактиране на HTML", "run": "Покажи резултата", "correct": "Правилно", "retry": "Опитайте отново", "examples": ["\u003csection>\u003ch2>Moon\u003c/h2>\u003c/section>", "\u003csection>\n  \u003ch2>Moon\u003c/h2>\n  \u003cp>Look east.\u003c/p>\n\u003c/section>", "\u003csection>\n  \u003ch2>Moon\u003c/h2>\n  \u003cp>Look \u003cem>east\u003c/em>.\u003c/p>\n\u003c/section>"], "notes": ["Секция групира съдържание наблизо. Неговите отварящи и затварящи тагове обхващат неговите деца.", "Заглавието и абзацът имат един и същ родител. Следвайте двата им клона.", "Подчертаната дума живее вътре в абзаца. Изберете неговия клон, за да го намерите на страницата."], "focus": ["section", "p", "em"], "answer": 1}</script>
+</main>
+</div>
+</body></html>

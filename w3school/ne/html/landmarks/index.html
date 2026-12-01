@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="ne" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>पृष्ठलाई नक्सा दिनुहोस् · WikiFig</title>
+<meta name="description" content="हेडरले गाइडको परिचय दिन्छ। रंगिएको रूपरेखाले यो रेखाचित्रमा क्षेत्र देखाउँछ।">
+<link rel="canonical" href="https://wikifig.github.io/w3school/ne/html/landmarks/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/lab.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/ne/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/ne/html/">HTML</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/ne/html/landmarks/">पृष्ठलाई नक्सा दिनुहोस्</a></nav>
+<main><div class="lesson-head"><h1>पृष्ठलाई नक्सा दिनुहोस्</h1></div>
+<div class="steps" role="group" aria-label="चरण"><button class="step-button" type="button" data-step="0" aria-pressed="true"><span>01</span>हेडर</button><button class="step-button" type="button" data-step="1" aria-pressed="false"><span>02</span>मुख्य</button><button class="step-button" type="button" data-step="2" aria-pressed="false"><span>03</span>फुटर</button></div>
+<p class="step-note" aria-live="polite">हेडरले गाइडको परिचय दिन्छ। रंगिएको रूपरेखाले यो रेखाचित्रमा क्षेत्र देखाउँछ।</p>
+<div class="lab">
+<section class="source-section"><h2>HTML स्रोत</h2>
+<pre dir="ltr"><code class="source-code">&lt;header&gt;&lt;h1&gt;Night Atlas&lt;/h1&gt;&lt;/header&gt;</code></pre>
+<textarea dir="ltr" class="source-editor" aria-label="HTML सम्पादन गर्नुहोस्" spellcheck="false" hidden></textarea>
+<div class="lab-actions"><button class="action-button" data-edit type="button">HTML सम्पादन गर्नुहोस्</button><button class="action-button" data-reset type="button">रिसेट गर्नुहोस्</button></div></section>
+<section class="tree-section"><h2>कागजात रूख</h2><ul class="node-tree" aria-label="कागजात रूख"></ul></section>
+<section><h2>ब्राउजर पूर्वावलोकन</h2><span class="tab-title" dir="ltr">index.html</span><iframe class="browser-frame" title="ब्राउजर पूर्वावलोकन" sandbox="allow-same-origin allow-forms" referrerpolicy="no-referrer"></iframe></section>
+</div>
+<p class="helper">पूर्वावलोकनमा यसको तत्व फेला पार्न ट्याग चयन गर्नुहोस्।</p>
+
+<section class="quiz"><h2>आफ्नो समझ जाँच गर्नुहोस्</h2><p>कुन तत्वले केन्द्रीय सामग्री पहिचान गर्छ?</p>
+<button data-answer type="button" aria-pressed="false"><code dir="ltr">&lt;main&gt;</code></button> <button data-answer type="button" aria-pressed="false"><code dir="ltr">&lt;footer&gt;</code></button> <output class="quiz-result" aria-live="polite"></output>
+</section>
+<nav class="paging"><a href="/w3school/ne/html/styles/"><small>अघिल्लो पाठ</small>कुन तत्वहरूले शैली साझा गर्छन्?</a><a href="/w3school/ne/html/forms/"><small>अर्को पाठ</small>एउटा फिल्डमा लेबल जडान गर्नुहोस्</a></nav>
+<script type="application/json" id="lesson-model">{"edit": "HTML सम्पादन गर्नुहोस्", "run": "परिणाम देखाउनुहोस्", "correct": "सहि", "retry": "पुन: प्रयास गर्नुहोस्", "examples": ["\u003cheader>\u003ch1>Night Atlas\u003c/h1>\u003c/header>", "\u003cheader>Night Atlas\u003c/header>\n\u003cmain>\u003ch2>Tonight\u003c/h2>\u003cp>Watch the Moon.\u003c/p>\u003c/main>", "\u003cheader>Night Atlas\u003c/header>\n\u003cmain>\u003ch2>Tonight\u003c/h2>\u003c/main>\n\u003cfooter>Field notes\u003c/footer>"], "notes": ["हेडरले गाइडको परिचय दिन्छ। रंगिएको रूपरेखाले यो रेखाचित्रमा क्षेत्र देखाउँछ।", "मुख्यले केन्द्रीय सामग्री समावेश गर्दछ। यसको हेडिङ सो क्षेत्र भित्र पर्छ।", "फुटरले मुख्य सामग्रीलाई पछ्याउँछ। ल्यान्डमार्कहरूले पाठकहरूलाई सहायक प्रविधि प्रयोग गरेर पृष्ठ नेभिगेट गर्न मद्दत गर्दछ।"], "focus": ["header", "main", "footer"], "answer": 0}</script>
+</main>
+</div>
+</body></html>

@@ -5,3 +5,9 @@
 地球纹理使用 NASA Goddard Space Flight Center 的卫星合成影像。来源为 [NASA Earth Observatory · Blue Marble (2002)](https://science.nasa.gov/earth/earth-observatory/the-blue-marble-true-color-global-imagery-at-1km-resolution/)。
 
 首页的翻译随站点静态发布在 `pages/home/languages.json`。初稿使用 Google 翻译，部分界面文案已人工调整。语言自称优先使用浏览器的 Intl 数据，备用名称参考 [Wikimedia language-data](https://github.com/wikimedia/language-data)。添加译文时按现有条目填写全部字段。
+
+## W3School 图解课程
+
+HTML 的课程顺序、每一步的示例和测验在 `w3school/courses/html/course.json`，正文按语言保存在同目录的 `locales/`。中文和英文是原创稿，其他版本主要来自机器翻译。代码关键字和示例中的手册名称保留原文。选题参考 [W3School HTML 教程](https://www.w3school.com.cn/html/index.asp)。
+
+修改课程源文件后执行 `python3 w3school/build.py`，将生成的静态页面和源文件一起发布。课程入口 `/w3school/html/` 沿用站点语言，分享 `/w3school/zh-Hans/html/dom-tree/` 则直接打开简体中文的 DOM 树课。所有课程使用 `shared/i18n/` 中的语言选择器。

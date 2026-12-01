@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="ko" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>이미지가 누락되면 어떻게 되나요? · WikiFig</title>
+<meta name="description" content="source 속성은 이미지를 찾습니다. 아래 지도는 이 사이트에서 로드됩니다.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/ko/html/images/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/lab.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/ko/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/ko/html/">HTML</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/ko/html/images/">이미지가 누락되면 어떻게 되나요?</a></nav>
+<main><div class="lesson-head"><h1>이미지가 누락되면 어떻게 되나요?</h1></div>
+<div class="steps" role="group" aria-label="단계"><button class="step-button" type="button" data-step="0" aria-pressed="true"><span>01</span>이미지</button><button class="step-button" type="button" data-step="1" aria-pressed="false"><span>02</span>대안</button><button class="step-button" type="button" data-step="2" aria-pressed="false"><span>03</span>캡션</button></div>
+<p class="step-note" aria-live="polite">source 속성은 이미지를 찾습니다. 아래 지도는 이 사이트에서 로드됩니다.</p>
+<div class="lab">
+<section class="source-section"><h2>HTML 소스</h2>
+<pre dir="ltr"><code class="source-code">&lt;img src=&quot;/pages/home/blue-marble.webp&quot; alt=&quot;Earth map&quot; width=&quot;200&quot;&gt;</code></pre>
+<textarea dir="ltr" class="source-editor" aria-label="HTML 편집" spellcheck="false" hidden></textarea>
+<div class="lab-actions"><button class="action-button" data-edit type="button">HTML 편집</button><button class="action-button" data-reset type="button">재설정</button></div></section>
+<section class="tree-section"><h2>문서 트리</h2><ul class="node-tree" aria-label="문서 트리"></ul></section>
+<section><h2>브라우저 미리보기</h2><span class="tab-title" dir="ltr">index.html</span><iframe class="browser-frame" title="브라우저 미리보기" sandbox="allow-same-origin allow-forms" referrerpolicy="no-referrer"></iframe></section>
+</div>
+<p class="helper">미리보기에서 해당 요소를 찾으려면 태그를 선택하세요.</p>
+
+<section class="quiz"><h2>이해도를 확인해보세요</h2><p>파일을 사용할 수 없을 때 이미지를 설명하는 속성은 무엇입니까?</p>
+<button data-answer type="button" aria-pressed="false"><code dir="ltr">src</code></button> <button data-answer type="button" aria-pressed="false"><code dir="ltr">alt</code></button> <output class="quiz-result" aria-live="polite"></output>
+</section>
+<nav class="paging"><a href="/w3school/ko/html/links/"><small>이전 수업</small>링크는 어떻게 대상을 찾나요?</a><a href="/w3school/ko/html/tables/"><small>다음 수업</small>행과 열별로 테이블 읽기</a></nav>
+<script type="application/json" id="lesson-model">{"edit": "HTML 편집", "run": "결과 표시", "correct": "맞다", "retry": "다시 시도하세요", "examples": ["\u003cimg src=\"/pages/home/blue-marble.webp\" alt=\"Earth map\" width=\"200\">", "\u003cimg src=\"data:,\" alt=\"Earth map\" width=\"200\">", "\u003cfigure>\n  \u003cimg src=\"/pages/home/blue-marble.webp\" alt=\"Earth map\" width=\"200\">\n  \u003cfigcaption>Blue Marble · NASA\u003c/figcaption>\n\u003c/figure>"], "notes": ["source 속성은 이미지를 찾습니다. 아래 지도는 이 사이트에서 로드됩니다.", "사용할 수 없는 소스는 대체 텍스트를 표시합니다. 누락된 이미지를 설명하는 텍스트를 편집하세요.", "캡션은 이미지가 로드되는 동안에도 표시됩니다. 그림은 지도와 함께 그룹화됩니다."], "focus": ["img", "img", "figcaption"], "answer": 1}</script>
+</main>
+</div>
+</body></html>

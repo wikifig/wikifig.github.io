@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="ur" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>کسی لیبل کو فیلڈ سے جوڑیں۔ · WikiFig</title>
+<meta name="description" content="ایک ان پٹ متن کو قبول کرتا ہے۔ بذات خود یہ قاری کو نہیں بتاتا کہ کیا داخل ہونا ہے۔">
+<link rel="canonical" href="https://wikifig.github.io/w3school/ur/html/forms/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/lab.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/ur/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/ur/html/">HTML</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/ur/html/forms/">کسی لیبل کو فیلڈ سے جوڑیں۔</a></nav>
+<main><div class="lesson-head"><h1>کسی لیبل کو فیلڈ سے جوڑیں۔</h1></div>
+<div class="steps" role="group" aria-label="قدم"><button class="step-button" type="button" data-step="0" aria-pressed="true"><span>01</span>میدان</button><button class="step-button" type="button" data-step="1" aria-pressed="false"><span>02</span>لیبل</button><button class="step-button" type="button" data-step="2" aria-pressed="false"><span>03</span>توثیق</button></div>
+<p class="step-note" aria-live="polite">ایک ان پٹ متن کو قبول کرتا ہے۔ بذات خود یہ قاری کو نہیں بتاتا کہ کیا داخل ہونا ہے۔</p>
+<div class="lab">
+<section class="source-section"><h2>HTML ماخذ</h2>
+<pre dir="ltr"><code class="source-code">&lt;input id=&quot;observer&quot; name=&quot;observer&quot;&gt;</code></pre>
+<textarea dir="ltr" class="source-editor" aria-label="HTML میں ترمیم کریں۔" spellcheck="false" hidden></textarea>
+<div class="lab-actions"><button class="action-button" data-edit type="button">HTML میں ترمیم کریں۔</button><button class="action-button" data-reset type="button">دوبارہ ترتیب دیں۔</button></div></section>
+<section class="tree-section"><h2>دستاویز کا درخت</h2><ul class="node-tree" aria-label="دستاویز کا درخت"></ul></section>
+<section><h2>براؤزر کا پیش نظارہ</h2><span class="tab-title" dir="ltr">index.html</span><iframe class="browser-frame" title="براؤزر کا پیش نظارہ" sandbox="allow-same-origin allow-forms" referrerpolicy="no-referrer"></iframe></section>
+</div>
+<p class="helper">پیش منظر میں اس کے عنصر کو تلاش کرنے کے لیے ٹیگ کو منتخب کریں۔</p>
+
+<section class="quiz"><h2>اپنی سمجھ کی جانچ کریں۔</h2><p>کون سا ان پٹ انتساب لیبل کے انتساب سے مماثل ہونا چاہیے؟</p>
+<button data-answer type="button" aria-pressed="false"><code dir="ltr">name</code></button> <button data-answer type="button" aria-pressed="false"><code dir="ltr">id</code></button> <output class="quiz-result" aria-live="polite"></output>
+</section>
+<nav class="paging"><a href="/w3school/ur/html/landmarks/"><small>پچھلا سبق</small>صفحہ کو نقشہ دیں۔</a><a href="/w3school/ur/html/details/"><small>اگلا سبق</small>چھپے ہوئے مشاہدے کو ظاہر کریں۔</a></nav>
+<script type="application/json" id="lesson-model">{"edit": "HTML میں ترمیم کریں۔", "run": "نتیجہ دکھائیں۔", "correct": "درست", "retry": "دوبارہ کوشش کریں۔", "examples": ["\u003cinput id=\"observer\" name=\"observer\">", "\u003clabel for=\"observer\">Observer\u003c/label>\n\u003cinput id=\"observer\" name=\"observer\">", "\u003cform>\n  \u003clabel for=\"observer\">Observer\u003c/label>\n  \u003cinput id=\"observer\" name=\"observer\" required>\n  \u003cbutton>Save\u003c/button>\n\u003c/form>"], "notes": ["ایک ان پٹ متن کو قبول کرتا ہے۔ بذات خود یہ قاری کو نہیں بتاتا کہ کیا داخل ہونا ہے۔", "لیبل پر کلک کریں۔ اس کا مماثل شناخت کنندہ فوکس کو ان پٹ میں منتقل کرتا ہے۔", "ایک خالی فارم محفوظ کرنے کی کوشش کریں، پھر ایک نام درج کریں۔ مطلوبہ براؤزر جمع کرانے سے پہلے فیلڈ کو چیک کرتا ہے۔"], "focus": ["input", "label", "input"], "answer": 1}</script>
+</main>
+</div>
+</body></html>

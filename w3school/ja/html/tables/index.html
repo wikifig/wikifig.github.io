@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="ja" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>テーブルを行と列ごとに読み取る · WikiFig</title>
+<meta name="description" content="この例では、表の行はセルを左から右に並べています。">
+<link rel="canonical" href="https://wikifig.github.io/w3school/ja/html/tables/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/lab.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/ja/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/ja/html/">HTML</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/ja/html/tables/">テーブルを行と列ごとに読み取る</a></nav>
+<main><div class="lesson-head"><h1>テーブルを行と列ごとに読み取る</h1></div>
+<div class="steps" role="group" aria-label="ステップ"><button class="step-button" type="button" data-step="0" aria-pressed="true"><span>01</span>行</button><button class="step-button" type="button" data-step="1" aria-pressed="false"><span>02</span>ヘッダー</button><button class="step-button" type="button" data-step="2" aria-pressed="false"><span>03</span>2列目</button></div>
+<p class="step-note" aria-live="polite">この例では、表の行はセルを左から右に並べています。</p>
+<div class="lab">
+<section class="source-section"><h2>HTMLソース</h2>
+<pre dir="ltr"><code class="source-code">&lt;table&gt;&lt;tbody&gt;
+  &lt;tr&gt;&lt;td&gt;Moon&lt;/td&gt;&lt;td&gt;21:00&lt;/td&gt;&lt;/tr&gt;
+&lt;/tbody&gt;&lt;/table&gt;</code></pre>
+<textarea dir="ltr" class="source-editor" aria-label="HTMLの編集" spellcheck="false" hidden></textarea>
+<div class="lab-actions"><button class="action-button" data-edit type="button">HTMLの編集</button><button class="action-button" data-reset type="button">リセット</button></div></section>
+<section class="tree-section"><h2>ドキュメントツリー</h2><ul class="node-tree" aria-label="ドキュメントツリー"></ul></section>
+<section><h2>ブラウザプレビュー</h2><span class="tab-title" dir="ltr">index.html</span><iframe class="browser-frame" title="ブラウザプレビュー" sandbox="allow-same-origin allow-forms" referrerpolicy="no-referrer"></iframe></section>
+</div>
+<p class="helper">タグを選択して、プレビューでその要素を見つけます。</p>
+
+<section class="quiz"><h2>理解度を確認してください</h2><p>1 行のセルを保持する要素はどれですか?</p>
+<button data-answer type="button" aria-pressed="false"><code dir="ltr">&lt;tr&gt;</code></button> <button data-answer type="button" aria-pressed="false"><code dir="ltr">&lt;td&gt;</code></button> <output class="quiz-result" aria-live="polite"></output>
+</section>
+<nav class="paging"><a href="/w3school/ja/html/images/"><small>前回のレッスン</small>画像が見つからない場合はどうなりますか?</a><a href="/w3school/ja/html/styles/"><small>次のレッスン</small>どの要素がスタイルを共有していますか?</a></nav>
+<script type="application/json" id="lesson-model">{"edit": "HTMLの編集", "run": "結果を表示", "correct": "正しい", "retry": "もう一度試してください", "examples": ["\u003ctable>\u003ctbody>\n  \u003ctr>\u003ctd>Moon\u003c/td>\u003ctd>21:00\u003c/td>\u003c/tr>\n\u003c/tbody>\u003c/table>", "\u003ctable>\n  \u003cthead>\u003ctr>\u003cth scope=\"col\">Object\u003c/th>\u003cth scope=\"col\">Time\u003c/th>\u003c/tr>\u003c/thead>\n  \u003ctbody>\u003ctr>\u003ctd>Moon\u003c/td>\u003ctd>21:00\u003c/td>\u003c/tr>\u003c/tbody>\n\u003c/table>", "\u003ctable>\n  \u003ctr>\u003cth scope=\"col\">Object\u003c/th>\u003cth scope=\"col\">Time\u003c/th>\u003c/tr>\n  \u003ctr>\u003ctd>Moon\u003c/td>\u003ctd>21:00\u003c/td>\u003c/tr>\n  \u003ctr>\u003ctd>Mars\u003c/td>\u003ctd>22:00\u003c/td>\u003c/tr>\n\u003c/table>"], "notes": ["この例では、表の行はセルを左から右に並べています。", "列ヘッダーはその下のセルについて説明します。スコープは、各ヘッダーを列ヘッダーとして識別します。", "2 行目は同じ列を使用します。観測値を比較するには、時間の列を読んでください。"], "focus": ["td", "th", "tr:last-child td:last-child"], "answer": 0}</script>
+</main>
+</div>
+</body></html>

@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="hr" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>Što se događa ako slika nedostaje? · WikiFig</title>
+<meta name="description" content="Izvorni atribut locira sliku. Karta ispod je učitana s ove stranice.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/hr/html/images/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/lab.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/hr/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/hr/html/">HTML</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/hr/html/images/">Što se događa ako slika nedostaje?</a></nav>
+<main><div class="lesson-head"><h1>Što se događa ako slika nedostaje?</h1></div>
+<div class="steps" role="group" aria-label="Korak"><button class="step-button" type="button" data-step="0" aria-pressed="true"><span>01</span>Slika</button><button class="step-button" type="button" data-step="1" aria-pressed="false"><span>02</span>alternativa</button><button class="step-button" type="button" data-step="2" aria-pressed="false"><span>03</span>Natpis</button></div>
+<p class="step-note" aria-live="polite">Izvorni atribut locira sliku. Karta ispod je učitana s ove stranice.</p>
+<div class="lab">
+<section class="source-section"><h2>HTML izvor</h2>
+<pre dir="ltr"><code class="source-code">&lt;img src=&quot;/pages/home/blue-marble.webp&quot; alt=&quot;Earth map&quot; width=&quot;200&quot;&gt;</code></pre>
+<textarea dir="ltr" class="source-editor" aria-label="Uredi HTML" spellcheck="false" hidden></textarea>
+<div class="lab-actions"><button class="action-button" data-edit type="button">Uredi HTML</button><button class="action-button" data-reset type="button">Resetiraj</button></div></section>
+<section class="tree-section"><h2>Stablo dokumenata</h2><ul class="node-tree" aria-label="Stablo dokumenata"></ul></section>
+<section><h2>Pregled preglednika</h2><span class="tab-title" dir="ltr">index.html</span><iframe class="browser-frame" title="Pregled preglednika" sandbox="allow-same-origin allow-forms" referrerpolicy="no-referrer"></iframe></section>
+</div>
+<p class="helper">Odaberite oznaku da biste pronašli njezin element u pregledu.</p>
+
+<section class="quiz"><h2>Provjerite svoje razumijevanje</h2><p>Koji atribut opisuje sliku kada je datoteka nedostupna?</p>
+<button data-answer type="button" aria-pressed="false"><code dir="ltr">src</code></button> <button data-answer type="button" aria-pressed="false"><code dir="ltr">alt</code></button> <output class="quiz-result" aria-live="polite"></output>
+</section>
+<nav class="paging"><a href="/w3school/hr/html/links/"><small>Prethodna lekcija</small>Kako poveznica pronalazi svoju metu?</a><a href="/w3school/hr/html/tables/"><small>Sljedeća lekcija</small>Čitajte tablicu po retku i stupcu</a></nav>
+<script type="application/json" id="lesson-model">{"edit": "Uredi HTML", "run": "Prikaži rezultat", "correct": "Točno", "retry": "Pokušajte ponovno", "examples": ["\u003cimg src=\"/pages/home/blue-marble.webp\" alt=\"Earth map\" width=\"200\">", "\u003cimg src=\"data:,\" alt=\"Earth map\" width=\"200\">", "\u003cfigure>\n  \u003cimg src=\"/pages/home/blue-marble.webp\" alt=\"Earth map\" width=\"200\">\n  \u003cfigcaption>Blue Marble · NASA\u003c/figcaption>\n\u003c/figure>"], "notes": ["Izvorni atribut locira sliku. Karta ispod je učitana s ove stranice.", "Nedostupan izvor ostavlja alternativni tekst vidljivim. Uredite tekst da biste opisali sliku koja nedostaje.", "Natpis je vidljiv čak i kada se slika učita. Slika ga grupira s kartom."], "focus": ["img", "img", "figcaption"], "answer": 1}</script>
+</main>
+</div>
+</body></html>

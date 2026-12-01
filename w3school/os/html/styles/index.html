@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="os" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>Цавæр элементтæн ис иу стиль? · WikiFig</title>
+<meta name="description" content="Фæтк ацы дæнцæджы алы абзац дæр ныв кæны. Агурут дыууæ æмхуызон элементы.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/os/html/styles/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/lab.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/os/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/os/html/">HTML</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/os/html/styles/">Цавæр элементтæн ис иу стиль?</a></nav>
+<main><div class="lesson-head"><h1>Цавæр элементтæн ис иу стиль?</h1></div>
+<div class="steps" role="group" aria-label="Къахдзæф"><button class="step-button" type="button" data-step="0" aria-pressed="true"><span>01</span>Элементтæ</button><button class="step-button" type="button" data-step="1" aria-pressed="false"><span>02</span>Кълас</button><button class="step-button" type="button" data-step="2" aria-pressed="false"><span>03</span>ID</button></div>
+<p class="step-note" aria-live="polite">Фæтк ацы дæнцæджы алы абзац дæр ныв кæны. Агурут дыууæ æмхуызон элементы.</p>
+<div class="lab">
+<section class="source-section"><h2>HTML-ы равзæрæн</h2>
+<pre dir="ltr"><code class="source-code">&lt;style&gt;p { color: teal; }&lt;/style&gt;
+&lt;p&gt;Moon&lt;/p&gt;
+&lt;p&gt;Mars&lt;/p&gt;</code></pre>
+<textarea dir="ltr" class="source-editor" aria-label="HTML ивын" spellcheck="false" hidden></textarea>
+<div class="lab-actions"><button class="action-button" data-edit type="button">HTML ивын</button><button class="action-button" data-reset type="button">Сног кæнын</button></div></section>
+<section class="tree-section"><h2>Документты бæлас</h2><ul class="node-tree" aria-label="Документты бæлас"></ul></section>
+<section><h2>Браузеры развæлгъау равдыст</h2><span class="tab-title" dir="ltr">index.html</span><iframe class="browser-frame" title="Браузеры развæлгъау равдыст" sandbox="allow-same-origin allow-forms" referrerpolicy="no-referrer"></iframe></section>
+</div>
+<p class="helper">Равзарут нысан, цæмæй йын йæ элемент ссара развæлгъау равдысты.</p>
+
+<section class="quiz"><h2>Сбæрæг кæнут уæ æмбарынад</h2><p>Цавæр æвзæрстгæнæгæн йæ бон у æмдзу кæна цалдæр элементæн, кæцытæ дих кæнынц иу кълас?</p>
+<button data-answer type="button" aria-pressed="false"><code dir="ltr">#note</code></button> <button data-answer type="button" aria-pressed="false"><code dir="ltr">.note</code></button> <output class="quiz-result" aria-live="polite"></output>
+</section>
+<nav class="paging"><a href="/w3school/os/html/tables/"><small>Раздæры урок</small>Бакæсут таблицæ рæнхъ æмæ цæджындзмæ</a><a href="/w3school/os/html/landmarks/"><small>Иннæ урок</small>Сыфæн ратт картæ</a></nav>
+<script type="application/json" id="lesson-model">{"edit": "HTML ивын", "run": "Равдисын фæстиуæг", "correct": "Раст", "retry": "Ногæй бафæлвар", "examples": ["\u003cstyle>p { color: teal; }\u003c/style>\n\u003cp>Moon\u003c/p>\n\u003cp>Mars\u003c/p>", "\u003cstyle>.note { color: teal; }\u003c/style>\n\u003cp class=\"note\">Moon\u003c/p>\n\u003cp>Mars\u003c/p>", "\u003cstyle>#mars { color: coral; }\u003c/style>\n\u003cp>Moon\u003c/p>\n\u003cp id=\"mars\">Mars\u003c/p>"], "notes": ["Фæтк ацы дæнцæджы алы абзац дæр ныв кæны. Агурут дыууæ æмхуызон элементы.", "Къласæй ис ногæй спайда кæнæн. Æрмæстдæр абзац, кæцыйы ис æмхуызон кълас, ивы йæ хуыз.", "Хеш-æвзарæг нысан кæны иу ID. Документы мидæг алы ID дæр хъуамæ уа уникалон."], "focus": ["p", ".note", "#mars"], "answer": 1}</script>
+</main>
+</div>
+</body></html>

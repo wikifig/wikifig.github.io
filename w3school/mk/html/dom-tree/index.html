@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="mk" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>Како ознаките стануваат дрво? · WikiFig</title>
+<meta name="description" content="Еден дел групира содржини во близина. Нејзините ознаки за отворање и затворање ги затвораат нејзините деца.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/mk/html/dom-tree/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/lab.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/mk/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/mk/html/">HTML</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/mk/html/dom-tree/">Како ознаките стануваат дрво?</a></nav>
+<main><div class="lesson-head"><h1>Како ознаките стануваат дрво?</h1></div>
+<div class="steps" role="group" aria-label="Чекор"><button class="step-button" type="button" data-step="0" aria-pressed="true"><span>01</span>Родител</button><button class="step-button" type="button" data-step="1" aria-pressed="false"><span>02</span>Брат или сестра</button><button class="step-button" type="button" data-step="2" aria-pressed="false"><span>03</span>Потомок</button></div>
+<p class="step-note" aria-live="polite">Еден дел групира содржини во близина. Нејзините ознаки за отворање и затворање ги затвораат нејзините деца.</p>
+<div class="lab">
+<section class="source-section"><h2>HTML извор</h2>
+<pre dir="ltr"><code class="source-code">&lt;section&gt;&lt;h2&gt;Moon&lt;/h2&gt;&lt;/section&gt;</code></pre>
+<textarea dir="ltr" class="source-editor" aria-label="Уреди HTML" spellcheck="false" hidden></textarea>
+<div class="lab-actions"><button class="action-button" data-edit type="button">Уреди HTML</button><button class="action-button" data-reset type="button">Ресетирај</button></div></section>
+<section class="tree-section"><h2>Дрво на документи</h2><ul class="node-tree" aria-label="Дрво на документи"></ul></section>
+<section><h2>Преглед на прелистувачот</h2><span class="tab-title" dir="ltr">index.html</span><iframe class="browser-frame" title="Преглед на прелистувачот" sandbox="allow-same-origin allow-forms" referrerpolicy="no-referrer"></iframe></section>
+</div>
+<p class="helper">Изберете ознака за да го пронајдете нејзиниот елемент во прегледот.</p>
+
+<section class="quiz"><h2>Проверете го вашето разбирање</h2><p>Кој елемент е директен родител на нагласениот збор?</p>
+<button data-answer type="button" aria-pressed="false"><code dir="ltr">&lt;section&gt;</code></button> <button data-answer type="button" aria-pressed="false"><code dir="ltr">&lt;p&gt;</code></button> <output class="quiz-result" aria-live="polite"></output>
+</section>
+<nav class="paging"><a href="/w3school/mk/html/first-page/"><small>Претходна лекција</small>Каде започнува страницата?</a><a href="/w3school/mk/html/text/"><small>Следна лекција</small>Дајте им на зборовите хиерархија</a></nav>
+<script type="application/json" id="lesson-model">{"edit": "Уреди HTML", "run": "Прикажи резултат", "correct": "Точно", "retry": "Обидете се повторно", "examples": ["\u003csection>\u003ch2>Moon\u003c/h2>\u003c/section>", "\u003csection>\n  \u003ch2>Moon\u003c/h2>\n  \u003cp>Look east.\u003c/p>\n\u003c/section>", "\u003csection>\n  \u003ch2>Moon\u003c/h2>\n  \u003cp>Look \u003cem>east\u003c/em>.\u003c/p>\n\u003c/section>"], "notes": ["Еден дел групира содржини во близина. Нејзините ознаки за отворање и затворање ги затвораат нејзините деца.", "Насловот и параграфот имаат ист родител. Следете ги нивните две гранки.", "Нагласениот збор живее внатре во параграфот. Изберете ја нејзината гранка за да ја лоцирате на страницата."], "focus": ["section", "p", "em"], "answer": 1}</script>
+</main>
+</div>
+</body></html>

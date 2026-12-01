@@ -8,7 +8,8 @@
   <meta name="description" content="Explore the world in pictures, starting with a rotating Earth.">
   <link rel="preload" as="image" href="./pages/home/blue-marble.webp">
   <link rel="stylesheet" href="./pages/home/style.css">
-  <script defer src="./pages/home/locale.js"></script>
+  <link rel="stylesheet" href="./shared/i18n/picker.css">
+  <script type="module" src="./pages/home/locale.js"></script>
   <script defer src="./pages/home/globe.js"></script>
 </head>
 <body>
@@ -36,6 +37,7 @@
       <section class="intro">
         <h1><span>Hello, </span><em>World!</em></h1>
         <p>Explore the world in pictures, starting with a rotating Earth.</p>
+        <a class="course-entry" href="/w3school/">W3School <span>HTML</span></a>
       </section>
       <figure>
         <canvas width="640" height="540" role="img" dir="ltr" aria-label="The orange dot on the equator moves between sunlight and darkness as Earth rotates."></canvas>

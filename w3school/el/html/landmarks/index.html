@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="el" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>Δώστε στη σελίδα έναν χάρτη · WikiFig</title>
+<meta name="description" content="Η κεφαλίδα εισάγει τον οδηγό. Το χρωματισμένο περίγραμμα δείχνει την περιοχή σε αυτό το διάγραμμα.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/el/html/landmarks/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/lab.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/el/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/el/html/">HTML</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/el/html/landmarks/">Δώστε στη σελίδα έναν χάρτη</a></nav>
+<main><div class="lesson-head"><h1>Δώστε στη σελίδα έναν χάρτη</h1></div>
+<div class="steps" role="group" aria-label="Βήμα"><button class="step-button" type="button" data-step="0" aria-pressed="true"><span>01</span>Κεφαλίδα</button><button class="step-button" type="button" data-step="1" aria-pressed="false"><span>02</span>Κύρια</button><button class="step-button" type="button" data-step="2" aria-pressed="false"><span>03</span>Υποσέλιδο</button></div>
+<p class="step-note" aria-live="polite">Η κεφαλίδα εισάγει τον οδηγό. Το χρωματισμένο περίγραμμα δείχνει την περιοχή σε αυτό το διάγραμμα.</p>
+<div class="lab">
+<section class="source-section"><h2>Πηγή HTML</h2>
+<pre dir="ltr"><code class="source-code">&lt;header&gt;&lt;h1&gt;Night Atlas&lt;/h1&gt;&lt;/header&gt;</code></pre>
+<textarea dir="ltr" class="source-editor" aria-label="Επεξεργασία HTML" spellcheck="false" hidden></textarea>
+<div class="lab-actions"><button class="action-button" data-edit type="button">Επεξεργασία HTML</button><button class="action-button" data-reset type="button">Επαναφορά</button></div></section>
+<section class="tree-section"><h2>Δέντρο εγγράφων</h2><ul class="node-tree" aria-label="Δέντρο εγγράφων"></ul></section>
+<section><h2>Προεπισκόπηση προγράμματος περιήγησης</h2><span class="tab-title" dir="ltr">index.html</span><iframe class="browser-frame" title="Προεπισκόπηση προγράμματος περιήγησης" sandbox="allow-same-origin allow-forms" referrerpolicy="no-referrer"></iframe></section>
+</div>
+<p class="helper">Επιλέξτε μια ετικέτα για να βρείτε το στοιχείο της στην προεπισκόπηση.</p>
+
+<section class="quiz"><h2>Ελέγξτε την κατανόησή σας</h2><p>Ποιο στοιχείο προσδιορίζει το κεντρικό περιεχόμενο;</p>
+<button data-answer type="button" aria-pressed="false"><code dir="ltr">&lt;main&gt;</code></button> <button data-answer type="button" aria-pressed="false"><code dir="ltr">&lt;footer&gt;</code></button> <output class="quiz-result" aria-live="polite"></output>
+</section>
+<nav class="paging"><a href="/w3school/el/html/styles/"><small>Προηγούμενο μάθημα</small>Ποια στοιχεία μοιράζονται ένα στυλ;</a><a href="/w3school/el/html/forms/"><small>Επόμενο μάθημα</small>Συνδέστε μια ετικέτα σε ένα πεδίο</a></nav>
+<script type="application/json" id="lesson-model">{"edit": "Επεξεργασία HTML", "run": "Εμφάνιση αποτελέσματος", "correct": "Σωστό", "retry": "Προσπαθήστε ξανά", "examples": ["\u003cheader>\u003ch1>Night Atlas\u003c/h1>\u003c/header>", "\u003cheader>Night Atlas\u003c/header>\n\u003cmain>\u003ch2>Tonight\u003c/h2>\u003cp>Watch the Moon.\u003c/p>\u003c/main>", "\u003cheader>Night Atlas\u003c/header>\n\u003cmain>\u003ch2>Tonight\u003c/h2>\u003c/main>\n\u003cfooter>Field notes\u003c/footer>"], "notes": ["Η κεφαλίδα εισάγει τον οδηγό. Το χρωματισμένο περίγραμμα δείχνει την περιοχή σε αυτό το διάγραμμα.", "Το κύριο περιέχει το κεντρικό περιεχόμενο. Ο τίτλος του ανήκει στην περιοχή αυτή.", "Το υποσέλιδο ακολουθεί το κύριο περιεχόμενο. Τα ορόσημα βοηθούν τους αναγνώστες που χρησιμοποιούν υποβοηθητική τεχνολογία να πλοηγηθούν στη σελίδα."], "focus": ["header", "main", "footer"], "answer": 0}</script>
+</main>
+</div>
+</body></html>

@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="yue" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>連結點樣搵到佢嘅目標？ · WikiFig</title>
+<meta name="description" content="冇目的地嘅錨點係佔位符。單單係佢嘅文字唔會建立一個正常運作嘅連結。">
+<link rel="canonical" href="https://wikifig.github.io/w3school/yue/html/links/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/lab.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/yue/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/yue/html/">HTML</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/yue/html/links/">連結點樣搵到佢嘅目標？</a></nav>
+<main><div class="lesson-head"><h1>連結點樣搵到佢嘅目標？</h1></div>
+<div class="steps" role="group" aria-label="步驟"><button class="step-button" type="button" data-step="0" aria-pressed="true"><span>01</span>文字</button><button class="step-button" type="button" data-step="1" aria-pressed="false"><span>02</span>目的地</button><button class="step-button" type="button" data-step="2" aria-pressed="false"><span>03</span>書籤</button></div>
+<p class="step-note" aria-live="polite">冇目的地嘅錨點係佔位符。單單係佢嘅文字唔會建立一個正常運作嘅連結。</p>
+<div class="lab">
+<section class="source-section"><h2>HTML 來源</h2>
+<pre dir="ltr"><code class="source-code">&lt;a&gt;Moon notes&lt;/a&gt;</code></pre>
+<textarea dir="ltr" class="source-editor" aria-label="編輯 HTML" spellcheck="false" hidden></textarea>
+<div class="lab-actions"><button class="action-button" data-edit type="button">編輯 HTML</button><button class="action-button" data-reset type="button">重設</button></div></section>
+<section class="tree-section"><h2>文件樹</h2><ul class="node-tree" aria-label="文件樹"></ul></section>
+<section><h2>瀏覽器預覽</h2><span class="tab-title" dir="ltr">index.html</span><iframe class="browser-frame" title="瀏覽器預覽" sandbox="allow-same-origin allow-forms" referrerpolicy="no-referrer"></iframe></section>
+</div>
+<p class="helper">揀個標籤嚟喺預覽入面搵佢嘅元素。</p>
+
+<section class="quiz"><h2>檢查你嘅理解</h2><p>呢頁邊個目的地可以搵到同 ID 相符嘅標題？</p>
+<button data-answer type="button" aria-pressed="false"><code dir="ltr">#moon</code></button> <button data-answer type="button" aria-pressed="false"><code dir="ltr">.moon</code></button> <output class="quiz-result" aria-live="polite"></output>
+</section>
+<nav class="paging"><a href="/w3school/yue/html/lists/"><small>上一堂課</small>訂單幾時重要？</a><a href="/w3school/yue/html/images/"><small>下一堂課</small>如果圖片唔見咗會點？</a></nav>
+<script type="application/json" id="lesson-model">{"edit": "編輯 HTML", "run": "顯示結果", "correct": "正確", "retry": "再試多次", "examples": ["\u003ca>Moon notes\u003c/a>", "\u003ca href=\"#moon\">Moon notes\u003c/a>", "\u003ca href=\"#moon\">Moon notes\u003c/a>\n\u003cp>Field journal\u003c/p>\n\u003ch2 id=\"moon\">Moon notes\u003c/h2>"], "notes": ["冇目的地嘅錨點係佔位符。單單係佢嘅文字唔會建立一個正常運作嘅連結。", "哈希之後嘅片段係指呢份文件入面嘅元素 ID 。", "標題而家有個匹配嘅 ID 。撳一下連結就可以跳到標記咗嘅標題。"], "focus": ["a", "a", "h2"], "answer": 0}</script>
+</main>
+</div>
+</body></html>

@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="zh-Hans" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>标签怎样变成一棵树？ · WikiFig</title>
+<meta name="description" content="section 表示一个章节，开始和结束标签之间是它的子节点。">
+<link rel="canonical" href="https://wikifig.github.io/w3school/zh-Hans/html/dom-tree/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/lab.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/zh-Hans/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/zh-Hans/html/">HTML</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/zh-Hans/html/dom-tree/">标签怎样变成一棵树？</a></nav>
+<main><div class="lesson-head"><h1>标签怎样变成一棵树？</h1></div>
+<div class="steps" role="group" aria-label="步骤"><button class="step-button" type="button" data-step="0" aria-pressed="true"><span>01</span>父节点</button><button class="step-button" type="button" data-step="1" aria-pressed="false"><span>02</span>兄弟节点</button><button class="step-button" type="button" data-step="2" aria-pressed="false"><span>03</span>再深入一层</button></div>
+<p class="step-note" aria-live="polite">section 表示一个章节，开始和结束标签之间是它的子节点。</p>
+<div class="lab">
+<section class="source-section"><h2>HTML 源码</h2>
+<pre dir="ltr"><code class="source-code">&lt;section&gt;&lt;h2&gt;Moon&lt;/h2&gt;&lt;/section&gt;</code></pre>
+<textarea dir="ltr" class="source-editor" aria-label="编辑 HTML" spellcheck="false" hidden></textarea>
+<div class="lab-actions"><button class="action-button" data-edit type="button">编辑 HTML</button><button class="action-button" data-reset type="button">重置</button></div></section>
+<section class="tree-section"><h2>文档树</h2><ul class="node-tree" aria-label="文档树"></ul></section>
+<section><h2>浏览器预览</h2><span class="tab-title" dir="ltr">index.html</span><iframe class="browser-frame" title="浏览器预览" sandbox="allow-same-origin allow-forms" referrerpolicy="no-referrer"></iframe></section>
+</div>
+<p class="helper">点选树中的标签，找到它在预览里对应的元素。</p>
+
+<section class="quiz"><h2>检验一下</h2><p>最后一步里，em 的直接父元素是哪一个？</p>
+<button data-answer type="button" aria-pressed="false"><code dir="ltr">&lt;section&gt;</code></button> <button data-answer type="button" aria-pressed="false"><code dir="ltr">&lt;p&gt;</code></button> <output class="quiz-result" aria-live="polite"></output>
+</section>
+<nav class="paging"><a href="/w3school/zh-Hans/html/first-page/"><small>上一课</small>第一张网页从哪里开始？</a><a href="/w3school/zh-Hans/html/text/"><small>下一课</small>让文字有层次</a></nav>
+<script type="application/json" id="lesson-model">{"edit": "编辑 HTML", "run": "查看效果", "correct": "答对了", "retry": "再试一次", "examples": ["\u003csection>\u003ch2>Moon\u003c/h2>\u003c/section>", "\u003csection>\n  \u003ch2>Moon\u003c/h2>\n  \u003cp>Look east.\u003c/p>\n\u003c/section>", "\u003csection>\n  \u003ch2>Moon\u003c/h2>\n  \u003cp>Look \u003cem>east\u003c/em>.\u003c/p>\n\u003c/section>"], "notes": ["section 表示一个章节，开始和结束标签之间是它的子节点。", "标题和段落都在 section 里面。沿着树上的两条分支，就能找到这两个兄弟节点。", "强调的单词在段落里面，比段落再深一层。点选它的分支，看页面中对应的位置。"], "focus": ["section", "p", "em"], "answer": 1}</script>
+</main>
+</div>
+</body></html>

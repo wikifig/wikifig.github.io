@@ -1,0 +1,1002 @@
+{
+  "aa": {
+    "name": "Qafár af",
+    "choose": "Af doorita"
+  },
+  "ab": {
+    "name": "аԥсшәа",
+    "choose": "Абызшәа алхтәуп"
+  },
+  "ace": {
+    "name": "Acèh",
+    "choose": "Pileh saboh basa ."
+  },
+  "ach": {
+    "name": "Acoli",
+    "choose": "Yer leb"
+  },
+  "af": {
+    "name": "Afrikaans",
+    "choose": "Kies 'n taal"
+  },
+  "ak": {
+    "name": "Twi",
+    "choose": "Paw kasa bi"
+  },
+  "alz": {
+    "name": "Alur",
+    "choose": "Yer dhok"
+  },
+  "am": {
+    "name": "አማርኛ",
+    "choose": "ቋንቋ ይምረጡ"
+  },
+  "ar": {
+    "name": "العربية",
+    "choose": "اختر لغة"
+  },
+  "as": {
+    "name": "অসমীয়া",
+    "choose": "এটা ভাষা বাছি লওক"
+  },
+  "av": {
+    "name": "авар",
+    "choose": "МацӀ тӀаса бищи ."
+  },
+  "awa": {
+    "name": "अवधी",
+    "choose": "कौनो भाषा चुनौ"
+  },
+  "ay": {
+    "name": "Aymar aru",
+    "choose": "Mä aru ajlliñamawa"
+  },
+  "az": {
+    "name": "azərbaycanca",
+    "choose": "Dil seçin"
+  },
+  "ba": {
+    "name": "башҡортса",
+    "choose": "Тел һайлау ."
+  },
+  "bal": {
+    "name": "Baluchi",
+    "choose": "زبانے گچین کن"
+  },
+  "ban": {
+    "name": "Bali",
+    "choose": "Pilih basa"
+  },
+  "bbc": {
+    "name": "Batak Toba",
+    "choose": "Pillit ma bahasa ."
+  },
+  "bci": {
+    "name": "wawle",
+    "choose": "Fa aniɛn kun ."
+  },
+  "be": {
+    "name": "беларуская",
+    "choose": "Выберыце мову"
+  },
+  "bem": {
+    "name": "IciBemba",
+    "choose": "Saleni ululimi"
+  },
+  "ber": {
+    "name": "Tamazight (Tifinagh)",
+    "choose": "ⵙⵜⴰⵢ ⵢⴰⵜ ⵜⵓⵜⵍⴰⵢⵜ"
+  },
+  "ber-Latn": {
+    "name": "Tamazight",
+    "choose": "Fren yiwet n tutlayt"
+  },
+  "bew": {
+    "name": "Betawi",
+    "choose": "Pilih bahasa"
+  },
+  "bg": {
+    "name": "български",
+    "choose": "Изберете език"
+  },
+  "bho": {
+    "name": "भोजपुरी",
+    "choose": "कवनो भाषा चुनीं"
+  },
+  "bik": {
+    "name": "Bikol",
+    "choose": "Pumili nin tataramon"
+  },
+  "bm": {
+    "name": "bamanankan",
+    "choose": "Kan dɔ sugandi"
+  },
+  "bm-Nkoo": {
+    "name": "NKo",
+    "choose": "ߞߊ߲ ߘߐ߫ ߛߎߜ߭ߊ߲ߘߌ"
+  },
+  "bn": {
+    "name": "বাংলা",
+    "choose": "একটি ভাষা চয়ন করুন"
+  },
+  "bo": {
+    "name": "བོད་ཡིག",
+    "choose": "སྐད་ཡིག་འདེམས།"
+  },
+  "br": {
+    "name": "brezhoneg",
+    "choose": "Dibab ur yezh"
+  },
+  "bs": {
+    "name": "bosanski",
+    "choose": "Odaberite jezik"
+  },
+  "bts": {
+    "name": "Sahap Simalungun",
+    "choose": "Pilih ma sahap"
+  },
+  "btx": {
+    "name": "cakap Karo",
+    "choose": "Pilih sada bahasa ."
+  },
+  "bua": {
+    "name": "Buryat",
+    "choose": "Хэлэ шэлэхэ"
+  },
+  "ca": {
+    "name": "català",
+    "choose": "Trieu un idioma"
+  },
+  "ce": {
+    "name": "нохчийн",
+    "choose": "Мотт харжар ."
+  },
+  "ceb": {
+    "name": "Cebuano",
+    "choose": "Pagpili og pinulongan"
+  },
+  "cgg": {
+    "name": "Kiga",
+    "choose": "Toorana orurimi"
+  },
+  "ch": {
+    "name": "Chamoru",
+    "choose": "Pulan un lengguåhi"
+  },
+  "chk": {
+    "name": "Chuukese",
+    "choose": "Fili eú fós ."
+  },
+  "chm": {
+    "name": "Meadow Mari",
+    "choose": "Йылмым ойырен налза"
+  },
+  "ckb": {
+    "name": "کوردی",
+    "choose": "زمانێک هەڵبژێرە"
+  },
+  "cnh": {
+    "name": "Lai holh",
+    "choose": "Holh thim"
+  },
+  "co": {
+    "name": "corsu",
+    "choose": "Sceglite una lingua"
+  },
+  "crh": {
+    "name": "qırımtatarca",
+    "choose": "Тильни сечип алынъыз ."
+  },
+  "crh-Latn": {
+    "name": "Crimean Tatar (Latin)",
+    "choose": "Tilni seçip alıñız"
+  },
+  "crs": {
+    "name": "Seychellois Creole",
+    "choose": "swazir en langaz"
+  },
+  "cs": {
+    "name": "čeština",
+    "choose": "Vyberte jazyk"
+  },
+  "cv": {
+    "name": "чӑвашла",
+    "choose": "Чӗлхе суйласа ил"
+  },
+  "cy": {
+    "name": "Cymraeg",
+    "choose": "Dewiswch iaith"
+  },
+  "da": {
+    "name": "dansk",
+    "choose": "Vælg et sprog"
+  },
+  "de": {
+    "name": "Deutsch",
+    "choose": "Wählen Sie eine Sprache"
+  },
+  "din": {
+    "name": "Thuɔŋjäŋ",
+    "choose": "Kuany thoŋ"
+  },
+  "doi": {
+    "name": "डोगरी",
+    "choose": "कोई भाशा चुनो"
+  },
+  "dov": {
+    "name": "Dombe",
+    "choose": "Sala mwaambo"
+  },
+  "dv": {
+    "name": "ދިވެހިބަސް",
+    "choose": "ބަހެއް ހޮވާށެވެ"
+  },
+  "dyu": {
+    "name": "Julakan",
+    "choose": "Kaan dɔ sugandi ."
+  },
+  "dz": {
+    "name": "ཇོང་ཁ",
+    "choose": "སྐད་ཡིག་གདམ་ཁ་རྐྱབས།"
+  },
+  "ee": {
+    "name": "eʋegbe",
+    "choose": "Tia gbe aɖe"
+  },
+  "el": {
+    "name": "Ελληνικά",
+    "choose": "Επιλέξτε μια γλώσσα"
+  },
+  "en": {
+    "name": "English",
+    "choose": "Choose a language"
+  },
+  "eo": {
+    "name": "Esperanto",
+    "choose": "Elektu lingvon"
+  },
+  "es": {
+    "name": "español",
+    "choose": "Elige un idioma"
+  },
+  "et": {
+    "name": "eesti",
+    "choose": "Valige keel"
+  },
+  "eu": {
+    "name": "euskara",
+    "choose": "Aukeratu hizkuntza bat"
+  },
+  "fa": {
+    "name": "فارسی",
+    "choose": "یک زبان را انتخاب کنید"
+  },
+  "fa-AF": {
+    "name": "Dari",
+    "choose": "یک زبان را انتخاب کنید"
+  },
+  "ff": {
+    "name": "Fulfulde",
+    "choose": "Suɓo ɗemngal"
+  },
+  "fi": {
+    "name": "suomi",
+    "choose": "Valitse kieli"
+  },
+  "fil": {
+    "name": "Filipino",
+    "choose": "Pumili ng wika"
+  },
+  "fj": {
+    "name": "Na Vosa Vakaviti",
+    "choose": "Digitaka e dua na vosa ."
+  },
+  "fo": {
+    "name": "føroyskt",
+    "choose": "Vel eitt mál"
+  },
+  "fon": {
+    "name": "fɔ̀ngbè",
+    "choose": "Sɔ́ gbè ɖé ."
+  },
+  "fr": {
+    "name": "français",
+    "choose": "Choisissez une langue"
+  },
+  "fr-CA": {
+    "name": "French (Canada)",
+    "choose": "Choisissez une langue"
+  },
+  "fur": {
+    "name": "furlan",
+    "choose": "Sielzi une lenghe"
+  },
+  "fy": {
+    "name": "Frysk",
+    "choose": "Kies in taal"
+  },
+  "ga": {
+    "name": "Gaeilge",
+    "choose": "Roghnaigh teanga"
+  },
+  "gaa": {
+    "name": "Ga",
+    "choose": "Halamɔ wiemɔ ko"
+  },
+  "gd": {
+    "name": "Gàidhlig",
+    "choose": "Tagh cànan"
+  },
+  "gl": {
+    "name": "galego",
+    "choose": "Escolle un idioma"
+  },
+  "gn": {
+    "name": "Avañe'ẽ",
+    "choose": "Eiporavo peteĩ ñe’ẽ"
+  },
+  "gom": {
+    "name": "Konkani",
+    "choose": "भास वेंचून काडात"
+  },
+  "gu": {
+    "name": "ગુજરાતી",
+    "choose": "એક ભાષા પસંદ કરો"
+  },
+  "gv": {
+    "name": "Gaelg",
+    "choose": "Reih yn çhengey"
+  },
+  "ha": {
+    "name": "Hausa",
+    "choose": "Zaɓi harshe"
+  },
+  "haw": {
+    "name": "Hawaiʻi",
+    "choose": "E koho i kahi ʻōlelo"
+  },
+  "he": {
+    "name": "עברית",
+    "choose": "בחר שפה"
+  },
+  "hi": {
+    "name": "हिन्दी",
+    "choose": "एक भाषा चुनें"
+  },
+  "hil": {
+    "name": "Ilonggo",
+    "choose": "Magpili sang lenguahe"
+  },
+  "hmn": {
+    "name": "Hmong",
+    "choose": "Xaiv hom lus"
+  },
+  "hr": {
+    "name": "hrvatski",
+    "choose": "Odaberite jezik"
+  },
+  "hrx": {
+    "name": "Hunsrik",
+    "choose": "Tuu een xprooch raus suuche ."
+  },
+  "ht": {
+    "name": "Kreyòl ayisyen",
+    "choose": "Chwazi yon lang"
+  },
+  "hu": {
+    "name": "magyar",
+    "choose": "Válasszon nyelvet"
+  },
+  "hy": {
+    "name": "հայերեն",
+    "choose": "Ընտրեք լեզու"
+  },
+  "iba": {
+    "name": "Jaku Iban",
+    "choose": "Pilih jaku ."
+  },
+  "id": {
+    "name": "Bahasa Indonesia",
+    "choose": "Pilih bahasa"
+  },
+  "ig": {
+    "name": "Igbo",
+    "choose": "Họrọ asụsụ"
+  },
+  "ilo": {
+    "name": "Ilokano",
+    "choose": "Mangpili iti pagsasao"
+  },
+  "is": {
+    "name": "íslenska",
+    "choose": "Veldu tungumál"
+  },
+  "it": {
+    "name": "italiano",
+    "choose": "Scegli una lingua"
+  },
+  "iu": {
+    "name": "Inuktut (Syllabics)",
+    "choose": "ᓂᕈᐊᕐᓗᑎᑦ ᐅᖃᐅᓯᕐᒥᒃ"
+  },
+  "iu-Latn": {
+    "name": "Inuktut (Latin)",
+    "choose": "Niruarlutit uqausirmik"
+  },
+  "ja": {
+    "name": "日本語",
+    "choose": "言語を選択してください"
+  },
+  "jam": {
+    "name": "Patois",
+    "choose": "Choose a language"
+  },
+  "jv": {
+    "name": "Jawa",
+    "choose": "Pilih basa"
+  },
+  "ka": {
+    "name": "ქართული",
+    "choose": "აირჩიეთ ენა"
+  },
+  "kac": {
+    "name": "Jinghpaw",
+    "choose": "Ga langai hpe lata la u ."
+  },
+  "kek": {
+    "name": "Qʼeqchiʼ",
+    "choose": "Sikʼ ru junaq li aatinobʼaal ."
+  },
+  "kg": {
+    "name": "Kongo",
+    "choose": "Pona ndinga"
+  },
+  "kha": {
+    "name": "Khasi",
+    "choose": "Jied ia ka ktien ."
+  },
+  "kk": {
+    "name": "Kazakh",
+    "choose": "Тілді таңдаңыз"
+  },
+  "kl": {
+    "name": "kalaallisut",
+    "choose": "Oqaatsit toqqarlugit"
+  },
+  "km": {
+    "name": "ភាសាខ្មែរ",
+    "choose": "ជ្រើសរើសភាសា"
+  },
+  "kn": {
+    "name": "ಕನ್ನಡ",
+    "choose": "ಒಂದು ಭಾಷೆಯನ್ನು ಆರಿಸಿ"
+  },
+  "ko": {
+    "name": "한국어",
+    "choose": "언어를 선택하세요"
+  },
+  "kr": {
+    "name": "kanuri",
+    "choose": "Təlam karne"
+  },
+  "kri": {
+    "name": "Krio",
+    "choose": "Pik wan langwej"
+  },
+  "ktu": {
+    "name": "Kituba",
+    "choose": "Pona ndinga mosi"
+  },
+  "ku": {
+    "name": "Kurdish (Kurmanji)",
+    "choose": "Zimanek hilbijêre"
+  },
+  "kv": {
+    "name": "коми",
+    "choose": "Бӧрйы кыв ."
+  },
+  "ky": {
+    "name": "кыргызча",
+    "choose": "Тилди тандаңыз"
+  },
+  "la": {
+    "name": "Latina",
+    "choose": "Elige linguam"
+  },
+  "lb": {
+    "name": "Lëtzebuergesch",
+    "choose": "Wielt eng Sprooch"
+  },
+  "lg": {
+    "name": "Luganda",
+    "choose": "Londa olulimi"
+  },
+  "li": {
+    "name": "Limburgs",
+    "choose": "Keze un taol"
+  },
+  "lij": {
+    "name": "Ligure",
+    "choose": "Sceglie unna lengua"
+  },
+  "lmo": {
+    "name": "lombard",
+    "choose": "Scegli una lengua"
+  },
+  "ln": {
+    "name": "lingála",
+    "choose": "Pona monoko moko"
+  },
+  "lo": {
+    "name": "ລາວ",
+    "choose": "ເລືອກພາສາ"
+  },
+  "lt": {
+    "name": "lietuvių",
+    "choose": "Pasirinkite kalbą"
+  },
+  "ltg": {
+    "name": "latgaļu",
+    "choose": "Izvēlētīs volūdu ."
+  },
+  "lua": {
+    "name": "ciluba",
+    "choose": "Sungula muakulu"
+  },
+  "luo": {
+    "name": "dholuo",
+    "choose": "Yier dhok"
+  },
+  "lus": {
+    "name": "Mizo ţawng",
+    "choose": "Ṭawng pakhat thlang rawh"
+  },
+  "lv": {
+    "name": "latviešu",
+    "choose": "Izvēlieties valodu"
+  },
+  "mad": {
+    "name": "Madhurâ",
+    "choose": "Pèlè bhâsa"
+  },
+  "mai": {
+    "name": "मैथिली",
+    "choose": "कोनो भाषा चुनू"
+  },
+  "mak": {
+    "name": "Mangkasarak",
+    "choose": "Pilei se're basa"
+  },
+  "mam": {
+    "name": "Mam",
+    "choose": "Jyonxa jun yol"
+  },
+  "mfe": {
+    "name": "Morisyen",
+    "choose": "Swazir enn lang"
+  },
+  "mg": {
+    "name": "Malagasy",
+    "choose": "Misafidiana fiteny iray"
+  },
+  "mh": {
+    "name": "Ebon",
+    "choose": "Kālet juon kajin"
+  },
+  "mi": {
+    "name": "Māori",
+    "choose": "Kōwhiria he reo"
+  },
+  "min": {
+    "name": "Minangkabau",
+    "choose": "Piliah bahaso"
+  },
+  "mk": {
+    "name": "македонски",
+    "choose": "Изберете јазик"
+  },
+  "ml": {
+    "name": "മലയാളം",
+    "choose": "ഒരു ഭാഷ തിരഞ്ഞെടുക്കുക"
+  },
+  "mn": {
+    "name": "монгол",
+    "choose": "Хэл сонгоно уу"
+  },
+  "mni-Mtei": {
+    "name": "Meiteilon (Manipuri)",
+    "choose": "ꯂꯣꯜ ꯑꯃꯥ ꯈꯅꯕꯤꯌꯨ꯫"
+  },
+  "mr": {
+    "name": "मराठी",
+    "choose": "एक भाषा निवडा"
+  },
+  "ms": {
+    "name": "Bahasa Melayu",
+    "choose": "Pilih bahasa"
+  },
+  "ms-Arab": {
+    "name": "بهاس ملايو",
+    "choose": "ڤيليه بهاس"
+  },
+  "mt": {
+    "name": "Malti",
+    "choose": "Agħżel lingwa"
+  },
+  "mwr": {
+    "name": "Marwadi",
+    "choose": "कोई भाषा चुणो"
+  },
+  "my": {
+    "name": "မြန်မာဘာသာ",
+    "choose": "ဘာသာစကားတစ်ခုကို ရွေးပါ။"
+  },
+  "ndc-ZW": {
+    "name": "Ndau",
+    "choose": "Sarudza mutauro ."
+  },
+  "ne": {
+    "name": "नेपाली",
+    "choose": "एउटा भाषा छान्नुहोस्"
+  },
+  "new": {
+    "name": "नेपाल भाषा",
+    "choose": "छगू भाय् ल्य ।"
+  },
+  "nhe": {
+    "name": "Nahuatl (Eastern Huasteca)",
+    "choose": "Xijtlapejpeni se tlajtoli"
+  },
+  "nl": {
+    "name": "Nederlands",
+    "choose": "Kies een taal"
+  },
+  "no": {
+    "name": "norsk",
+    "choose": "Velg et språk"
+  },
+  "nr": {
+    "name": "isiNdebele seSewula",
+    "choose": "Khetha ilimi"
+  },
+  "nso": {
+    "name": "Sesotho sa Leboa",
+    "choose": "Kgetha leleme"
+  },
+  "nus": {
+    "name": "Thok Naath",
+    "choose": "Kuany thok ."
+  },
+  "ny": {
+    "name": "Chi-Chewa",
+    "choose": "Sankhani chinenero"
+  },
+  "oc": {
+    "name": "occitan",
+    "choose": "Causissètz una lenga"
+  },
+  "om": {
+    "name": "Oromoo",
+    "choose": "Afaan filadhu"
+  },
+  "or": {
+    "name": "ଓଡ଼ିଆ",
+    "choose": "ଏକ ଭାଷା ବାଛନ୍ତୁ |"
+  },
+  "os": {
+    "name": "ирон",
+    "choose": "Равзар æвзаг"
+  },
+  "pa": {
+    "name": "ਪੰਜਾਬੀ",
+    "choose": "ਇੱਕ ਭਾਸ਼ਾ ਚੁਣੋ"
+  },
+  "pa-Arab": {
+    "name": "Punjabi (Shahmukhi)",
+    "choose": "کوئی بولی چنو"
+  },
+  "pag": {
+    "name": "Pangasinan",
+    "choose": "Manpili na lenguahe"
+  },
+  "pam": {
+    "name": "Kapampangan",
+    "choose": "Mamili kang amanu"
+  },
+  "pap": {
+    "name": "Papiamentu",
+    "choose": "Skohe un idioma"
+  },
+  "pl": {
+    "name": "polski",
+    "choose": "Wybierz język"
+  },
+  "ps": {
+    "name": "پښتو",
+    "choose": "یوه ژبه غوره کړئ"
+  },
+  "pt": {
+    "name": "português",
+    "choose": "Escolha um idioma"
+  },
+  "pt-PT": {
+    "name": "Portuguese (Portugal)",
+    "choose": "Escolha um idioma"
+  },
+  "qu": {
+    "name": "Runa Simi",
+    "choose": "Huk simita akllay"
+  },
+  "rn": {
+    "name": "ikirundi",
+    "choose": "Hitamwo ururimi"
+  },
+  "ro": {
+    "name": "română",
+    "choose": "Alegeți o limbă"
+  },
+  "rom": {
+    "name": "Romani",
+    "choose": "Alosar jekh ćhib"
+  },
+  "ru": {
+    "name": "русский",
+    "choose": "Выберите язык"
+  },
+  "rw": {
+    "name": "Ikinyarwanda",
+    "choose": "Hitamo ururimi"
+  },
+  "sa": {
+    "name": "संस्कृतम्",
+    "choose": "भाषां चिनुत"
+  },
+  "sah": {
+    "name": "саха тыла",
+    "choose": "Тылы тал"
+  },
+  "sat": {
+    "name": "ᱥᱟᱱᱛᱟᱲᱤ",
+    "choose": "ᱢᱤᱫ ᱯᱟᱹᱨᱥᱤ ᱵᱟᱪᱷᱟᱣ ᱢᱮ"
+  },
+  "sat-Latn": {
+    "name": "Santali (Latin)",
+    "choose": "Mit̕ṭen pạrsi bachao me"
+  },
+  "scn": {
+    "name": "sicilianu",
+    "choose": "Scegghi na lingua"
+  },
+  "sd": {
+    "name": "سنڌي",
+    "choose": "ٻولي چونڊيو"
+  },
+  "se": {
+    "name": "davvisámegiella",
+    "choose": "Vállje giela"
+  },
+  "sg": {
+    "name": "Sängö",
+    "choose": "Soro mbeni yanga ti kodoro ."
+  },
+  "shn": {
+    "name": "တႆး",
+    "choose": "လိူၵ်ႈၽႃႇသႃႇ"
+  },
+  "si": {
+    "name": "සිංහල",
+    "choose": "භාෂාවක් තෝරන්න"
+  },
+  "sk": {
+    "name": "slovenčina",
+    "choose": "Vyberte jazyk"
+  },
+  "sl": {
+    "name": "slovenščina",
+    "choose": "Izberite jezik"
+  },
+  "sm": {
+    "name": "Gagana Samoa",
+    "choose": "Filifili se gagana"
+  },
+  "sn": {
+    "name": "chiShona",
+    "choose": "Sarudza mutauro"
+  },
+  "so": {
+    "name": "Soomaaliga",
+    "choose": "Dooro luqad"
+  },
+  "sq": {
+    "name": "shqip",
+    "choose": "Zgjidhni një gjuhë"
+  },
+  "sr": {
+    "name": "Serbian",
+    "choose": "Изаберите језик"
+  },
+  "sr-Latn": {
+    "name": "Srpski (latinica)",
+    "choose": "Izaberite jezik"
+  },
+  "ss": {
+    "name": "SiSwati",
+    "choose": "Khetsa lulwimi"
+  },
+  "st": {
+    "name": "Sesotho",
+    "choose": "Khetha puo"
+  },
+  "su": {
+    "name": "Sunda",
+    "choose": "Pilih basa"
+  },
+  "sus": {
+    "name": "Susu",
+    "choose": "Xui sugandi"
+  },
+  "sv": {
+    "name": "svenska",
+    "choose": "Välj ett språk"
+  },
+  "sw": {
+    "name": "Kiswahili",
+    "choose": "Chagua lugha"
+  },
+  "szl": {
+    "name": "ślůnski",
+    "choose": "Ôbiyraj jynzyk"
+  },
+  "ta": {
+    "name": "தமிழ்",
+    "choose": "ஒரு மொழியை தேர்வு செய்யவும்"
+  },
+  "tcy": {
+    "name": "ತುಳು",
+    "choose": "ಒಂಜಿ ಬಾಸೆನ್ ಆಯ್ಕೆ ಮಲ್ಪುಲೆ"
+  },
+  "te": {
+    "name": "తెలుగు",
+    "choose": "ఒక భాషను ఎంచుకోండి"
+  },
+  "tet": {
+    "name": "tetun",
+    "choose": "Hili lian ida"
+  },
+  "tg": {
+    "name": "тоҷикӣ",
+    "choose": "Забонеро интихоб кунед"
+  },
+  "th": {
+    "name": "ไทย",
+    "choose": "เลือกภาษา"
+  },
+  "ti": {
+    "name": "ትግርኛ",
+    "choose": "ቋንቋ ምረጽ"
+  },
+  "tiv": {
+    "name": "tiv",
+    "choose": "Tsua zwa ugen ."
+  },
+  "tk": {
+    "name": "Türkmençe",
+    "choose": "Dil saýlaň"
+  },
+  "tn": {
+    "name": "Setswana",
+    "choose": "Tlhopha puo"
+  },
+  "to": {
+    "name": "lea faka-Tonga",
+    "choose": "Fili ha lea ."
+  },
+  "tpi": {
+    "name": "Tok Pisin",
+    "choose": "Yu mas makim wanpela tokples"
+  },
+  "tr": {
+    "name": "Türkçe",
+    "choose": "Bir dil seçin"
+  },
+  "trp": {
+    "name": "Kokborok",
+    "choose": "Khoroksa kokthai chongdi"
+  },
+  "ts": {
+    "name": "Xitsonga",
+    "choose": "Hlawula ririmi"
+  },
+  "tt": {
+    "name": "татарча",
+    "choose": "Телне сайлагыз"
+  },
+  "tum": {
+    "name": "chiTumbuka",
+    "choose": "Sankhani chiyowoyero"
+  },
+  "ty": {
+    "name": "reo tahiti",
+    "choose": "Ma'iti i te hoê reo"
+  },
+  "tyv": {
+    "name": "тыва дыл",
+    "choose": "Дыл шилип ал"
+  },
+  "udm": {
+    "name": "удмурт",
+    "choose": "Кыл быръе"
+  },
+  "ug": {
+    "name": "Uyghur",
+    "choose": "تىل تاللاڭ"
+  },
+  "uk": {
+    "name": "українська",
+    "choose": "Виберіть мову"
+  },
+  "ur": {
+    "name": "اردو",
+    "choose": "ایک زبان کا انتخاب کریں۔"
+  },
+  "uz": {
+    "name": "oʻzbekcha",
+    "choose": "Til tanlang"
+  },
+  "ve": {
+    "name": "Tshivenda",
+    "choose": "Khethani luambo"
+  },
+  "vec": {
+    "name": "vèneto",
+    "choose": "Sèłier na łengua"
+  },
+  "vi": {
+    "name": "Tiếng Việt",
+    "choose": "Chọn một ngôn ngữ"
+  },
+  "war": {
+    "name": "Winaray",
+    "choose": "Pili hin yinaknan ."
+  },
+  "wo": {
+    "name": "Wolof",
+    "choose": "Tannal làkk"
+  },
+  "xh": {
+    "name": "isiXhosa",
+    "choose": "Khetha ulwimi"
+  },
+  "yi": {
+    "name": "ייִדיש",
+    "choose": "קלייַבן אַ שפּראַך"
+  },
+  "yo": {
+    "name": "Yorùbá",
+    "choose": "Yan ede kan"
+  },
+  "yua": {
+    "name": "Maaya T'aan",
+    "choose": "Yéey jump'éel t'aan"
+  },
+  "yue": {
+    "name": "粵語",
+    "choose": "揀一種語言"
+  },
+  "zap": {
+    "name": "Zapotec",
+    "choose": "Biyubi ti diidxaʼ ."
+  },
+  "zh-Hans": {
+    "name": "简体中文",
+    "choose": "选择语言"
+  },
+  "zh-Hant": {
+    "name": "繁體中文",
+    "choose": "選擇語言"
+  },
+  "zu": {
+    "name": "isiZulu",
+    "choose": "Khetha ulimi"
+  }
+}

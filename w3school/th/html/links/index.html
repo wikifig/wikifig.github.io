@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="th" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>ลิงค์ค้นหาเป้าหมายได้อย่างไร? · WikiFig</title>
+<meta name="description" content="สมอเรือที่ไม่มีปลายทางคือตัวยึดตำแหน่ง ข้อความเพียงอย่างเดียวไม่ได้สร้างลิงก์ที่ใช้งานได้">
+<link rel="canonical" href="https://wikifig.github.io/w3school/th/html/links/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/lab.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/th/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/th/html/">HTML</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/th/html/links/">ลิงค์ค้นหาเป้าหมายได้อย่างไร?</a></nav>
+<main><div class="lesson-head"><h1>ลิงค์ค้นหาเป้าหมายได้อย่างไร?</h1></div>
+<div class="steps" role="group" aria-label="ขั้นตอน"><button class="step-button" type="button" data-step="0" aria-pressed="true"><span>01</span>ข้อความ</button><button class="step-button" type="button" data-step="1" aria-pressed="false"><span>02</span>จุดหมายปลายทาง</button><button class="step-button" type="button" data-step="2" aria-pressed="false"><span>03</span>บุ๊กมาร์ก</button></div>
+<p class="step-note" aria-live="polite">สมอเรือที่ไม่มีปลายทางคือตัวยึดตำแหน่ง ข้อความเพียงอย่างเดียวไม่ได้สร้างลิงก์ที่ใช้งานได้</p>
+<div class="lab">
+<section class="source-section"><h2>แหล่งที่มา HTML</h2>
+<pre dir="ltr"><code class="source-code">&lt;a&gt;Moon notes&lt;/a&gt;</code></pre>
+<textarea dir="ltr" class="source-editor" aria-label="แก้ไข HTML" spellcheck="false" hidden></textarea>
+<div class="lab-actions"><button class="action-button" data-edit type="button">แก้ไข HTML</button><button class="action-button" data-reset type="button">รีเซ็ต</button></div></section>
+<section class="tree-section"><h2>แผนผังเอกสาร</h2><ul class="node-tree" aria-label="แผนผังเอกสาร"></ul></section>
+<section><h2>การแสดงตัวอย่างเบราว์เซอร์</h2><span class="tab-title" dir="ltr">index.html</span><iframe class="browser-frame" title="การแสดงตัวอย่างเบราว์เซอร์" sandbox="allow-same-origin allow-forms" referrerpolicy="no-referrer"></iframe></section>
+</div>
+<p class="helper">เลือกแท็กเพื่อค้นหาองค์ประกอบในหน้าตัวอย่าง</p>
+
+<section class="quiz"><h2>ตรวจสอบความเข้าใจของคุณ</h2><p>ปลายทางใดพบส่วนหัวที่มีรหัสตรงกันในหน้านี้</p>
+<button data-answer type="button" aria-pressed="false"><code dir="ltr">#moon</code></button> <button data-answer type="button" aria-pressed="false"><code dir="ltr">.moon</code></button> <output class="quiz-result" aria-live="polite"></output>
+</section>
+<nav class="paging"><a href="/w3school/th/html/lists/"><small>บทเรียนก่อนหน้า</small>คำสั่งซื้อมีความสำคัญเมื่อใด?</a><a href="/w3school/th/html/images/"><small>บทเรียนถัดไป</small>จะเกิดอะไรขึ้นหากภาพหายไป?</a></nav>
+<script type="application/json" id="lesson-model">{"edit": "แก้ไข HTML", "run": "แสดงผล", "correct": "ถูกต้อง", "retry": "ลองอีกครั้ง", "examples": ["\u003ca>Moon notes\u003c/a>", "\u003ca href=\"#moon\">Moon notes\u003c/a>", "\u003ca href=\"#moon\">Moon notes\u003c/a>\n\u003cp>Field journal\u003c/p>\n\u003ch2 id=\"moon\">Moon notes\u003c/h2>"], "notes": ["สมอเรือที่ไม่มีปลายทางคือตัวยึดตำแหน่ง ข้อความเพียงอย่างเดียวไม่ได้สร้างลิงก์ที่ใช้งานได้", "แฟรกเมนต์หลังแฮชอ้างอิงถึง ID องค์ประกอบในเอกสารนี้", "ขณะนี้ส่วนหัวมีรหัสที่ตรงกัน คลิกลิงก์เพื่อข้ามไปยังส่วนหัวที่ทำเครื่องหมายไว้"], "focus": ["a", "a", "h2"], "answer": 0}</script>
+</main>
+</div>
+</body></html>

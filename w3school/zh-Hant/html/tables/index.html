@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="zh-Hant" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>沿著行和列讀表格 · WikiFig</title>
+<meta name="description" content="在這個示例里，tr 中的兩個 td 從左到右排列，組成一行。">
+<link rel="canonical" href="https://wikifig.github.io/w3school/zh-Hant/html/tables/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/lab.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/zh-Hant/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/zh-Hant/html/">HTML</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/zh-Hant/html/tables/">沿著行和列讀表格</a></nav>
+<main><div class="lesson-head"><h1>沿著行和列讀表格</h1></div>
+<div class="steps" role="group" aria-label="步驟"><button class="step-button" type="button" data-step="0" aria-pressed="true"><span>01</span>一行</button><button class="step-button" type="button" data-step="1" aria-pressed="false"><span>02</span>表頭</button><button class="step-button" type="button" data-step="2" aria-pressed="false"><span>03</span>再加一行</button></div>
+<p class="step-note" aria-live="polite">在這個示例里，tr 中的兩個 td 從左到右排列，組成一行。</p>
+<div class="lab">
+<section class="source-section"><h2>HTML 源碼</h2>
+<pre dir="ltr"><code class="source-code">&lt;table&gt;&lt;tbody&gt;
+  &lt;tr&gt;&lt;td&gt;Moon&lt;/td&gt;&lt;td&gt;21:00&lt;/td&gt;&lt;/tr&gt;
+&lt;/tbody&gt;&lt;/table&gt;</code></pre>
+<textarea dir="ltr" class="source-editor" aria-label="編輯 HTML" spellcheck="false" hidden></textarea>
+<div class="lab-actions"><button class="action-button" data-edit type="button">編輯 HTML</button><button class="action-button" data-reset type="button">重置</button></div></section>
+<section class="tree-section"><h2>文檔樹</h2><ul class="node-tree" aria-label="文檔樹"></ul></section>
+<section><h2>瀏覽器預覽</h2><span class="tab-title" dir="ltr">index.html</span><iframe class="browser-frame" title="瀏覽器預覽" sandbox="allow-same-origin allow-forms" referrerpolicy="no-referrer"></iframe></section>
+</div>
+<p class="helper">點選樹中的標籤，找到它在預覽里對應的元素。</p>
+
+<section class="quiz"><h2>檢驗一下</h2><p>哪一個元素把同一行的單元格放在一起？</p>
+<button data-answer type="button" aria-pressed="false"><code dir="ltr">&lt;tr&gt;</code></button> <button data-answer type="button" aria-pressed="false"><code dir="ltr">&lt;td&gt;</code></button> <output class="quiz-result" aria-live="polite"></output>
+</section>
+<nav class="paging"><a href="/w3school/zh-Hant/html/images/"><small>上一課</small>圖片缺失時，讀者能看到甚麼？</a><a href="/w3school/zh-Hant/html/styles/"><small>下一課</small>哪些元素會共享樣式？</a></nav>
+<script type="application/json" id="lesson-model">{"edit": "編輯 HTML", "run": "查看效果", "correct": "答對了", "retry": "再試一次", "examples": ["\u003ctable>\u003ctbody>\n  \u003ctr>\u003ctd>Moon\u003c/td>\u003ctd>21:00\u003c/td>\u003c/tr>\n\u003c/tbody>\u003c/table>", "\u003ctable>\n  \u003cthead>\u003ctr>\u003cth scope=\"col\">Object\u003c/th>\u003cth scope=\"col\">Time\u003c/th>\u003c/tr>\u003c/thead>\n  \u003ctbody>\u003ctr>\u003ctd>Moon\u003c/td>\u003ctd>21:00\u003c/td>\u003c/tr>\u003c/tbody>\n\u003c/table>", "\u003ctable>\n  \u003ctr>\u003cth scope=\"col\">Object\u003c/th>\u003cth scope=\"col\">Time\u003c/th>\u003c/tr>\n  \u003ctr>\u003ctd>Moon\u003c/td>\u003ctd>21:00\u003c/td>\u003c/tr>\n  \u003ctr>\u003ctd>Mars\u003c/td>\u003ctd>22:00\u003c/td>\u003c/tr>\n\u003c/table>"], "notes": ["在這個示例里，tr 中的兩個 td 從左到右排列，組成一行。", "th 說明下方數據的含義。scope=\"col\" 告訴輔助技術它是列標題。", "第二行沿用同樣的兩列。沿時間列向下讀，就能比較兩次觀測。"], "focus": ["td", "th", "tr:last-child td:last-child"], "answer": 0}</script>
+</main>
+</div>
+</body></html>

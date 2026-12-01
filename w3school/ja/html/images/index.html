@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="ja" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>画像が見つからない場合はどうなりますか? · WikiFig</title>
+<meta name="description" content="source 属性は画像の場所を特定します。下の地図はこのサイトからロードしました。">
+<link rel="canonical" href="https://wikifig.github.io/w3school/ja/html/images/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/lab.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/ja/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/ja/html/">HTML</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/ja/html/images/">画像が見つからない場合はどうなりますか?</a></nav>
+<main><div class="lesson-head"><h1>画像が見つからない場合はどうなりますか?</h1></div>
+<div class="steps" role="group" aria-label="ステップ"><button class="step-button" type="button" data-step="0" aria-pressed="true"><span>01</span>画像</button><button class="step-button" type="button" data-step="1" aria-pressed="false"><span>02</span>代替案</button><button class="step-button" type="button" data-step="2" aria-pressed="false"><span>03</span>キャプション</button></div>
+<p class="step-note" aria-live="polite">source 属性は画像の場所を特定します。下の地図はこのサイトからロードしました。</p>
+<div class="lab">
+<section class="source-section"><h2>HTMLソース</h2>
+<pre dir="ltr"><code class="source-code">&lt;img src=&quot;/pages/home/blue-marble.webp&quot; alt=&quot;Earth map&quot; width=&quot;200&quot;&gt;</code></pre>
+<textarea dir="ltr" class="source-editor" aria-label="HTMLの編集" spellcheck="false" hidden></textarea>
+<div class="lab-actions"><button class="action-button" data-edit type="button">HTMLの編集</button><button class="action-button" data-reset type="button">リセット</button></div></section>
+<section class="tree-section"><h2>ドキュメントツリー</h2><ul class="node-tree" aria-label="ドキュメントツリー"></ul></section>
+<section><h2>ブラウザプレビュー</h2><span class="tab-title" dir="ltr">index.html</span><iframe class="browser-frame" title="ブラウザプレビュー" sandbox="allow-same-origin allow-forms" referrerpolicy="no-referrer"></iframe></section>
+</div>
+<p class="helper">タグを選択して、プレビューでその要素を見つけます。</p>
+
+<section class="quiz"><h2>理解度を確認してください</h2><p>ファイルが利用できない場合の画像を説明する属性はどれですか?</p>
+<button data-answer type="button" aria-pressed="false"><code dir="ltr">src</code></button> <button data-answer type="button" aria-pressed="false"><code dir="ltr">alt</code></button> <output class="quiz-result" aria-live="polite"></output>
+</section>
+<nav class="paging"><a href="/w3school/ja/html/links/"><small>前回のレッスン</small>リンクはどのようにしてターゲットを見つけるのでしょうか?</a><a href="/w3school/ja/html/tables/"><small>次のレッスン</small>テーブルを行と列ごとに読み取る</a></nav>
+<script type="application/json" id="lesson-model">{"edit": "HTMLの編集", "run": "結果を表示", "correct": "正しい", "retry": "もう一度試してください", "examples": ["\u003cimg src=\"/pages/home/blue-marble.webp\" alt=\"Earth map\" width=\"200\">", "\u003cimg src=\"data:,\" alt=\"Earth map\" width=\"200\">", "\u003cfigure>\n  \u003cimg src=\"/pages/home/blue-marble.webp\" alt=\"Earth map\" width=\"200\">\n  \u003cfigcaption>Blue Marble · NASA\u003c/figcaption>\n\u003c/figure>"], "notes": ["source 属性は画像の場所を特定します。下の地図はこのサイトからロードしました。", "ソースが利用できない場合は、代替テキストが表示されたままになります。不足している画像を説明するテキストを編集します。", "キャプションは、画像が読み込まれたときでも表示されます。図はそれを地図とグループ化したものです。"], "focus": ["img", "img", "figcaption"], "answer": 1}</script>
+</main>
+</div>
+</body></html>

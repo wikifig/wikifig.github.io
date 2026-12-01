@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="sr-Latn" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>Pročitajte tabelu po red i kolonu · WikiFig</title>
+<meta name="description" content="Red tabele poređa svoje ćelije s leva na desno u ovom primeru.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/sr-Latn/html/tables/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/lab.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/sr-Latn/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/sr-Latn/html/">HTML</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/sr-Latn/html/tables/">Pročitajte tabelu po red i kolonu</a></nav>
+<main><div class="lesson-head"><h1>Pročitajte tabelu po red i kolonu</h1></div>
+<div class="steps" role="group" aria-label="Korak"><button class="step-button" type="button" data-step="0" aria-pressed="true"><span>01</span>Red</button><button class="step-button" type="button" data-step="1" aria-pressed="false"><span>02</span>Zaglavlja</button><button class="step-button" type="button" data-step="2" aria-pressed="false"><span>03</span>Drugi red</button></div>
+<p class="step-note" aria-live="polite">Red tabele poređa svoje ćelije s leva na desno u ovom primeru.</p>
+<div class="lab">
+<section class="source-section"><h2>HTML izvor</h2>
+<pre dir="ltr"><code class="source-code">&lt;table&gt;&lt;tbody&gt;
+  &lt;tr&gt;&lt;td&gt;Moon&lt;/td&gt;&lt;td&gt;21:00&lt;/td&gt;&lt;/tr&gt;
+&lt;/tbody&gt;&lt;/table&gt;</code></pre>
+<textarea dir="ltr" class="source-editor" aria-label="Uredite HTML" spellcheck="false" hidden></textarea>
+<div class="lab-actions"><button class="action-button" data-edit type="button">Uredite HTML</button><button class="action-button" data-reset type="button">Resetuj</button></div></section>
+<section class="tree-section"><h2>Stablo dokumenta</h2><ul class="node-tree" aria-label="Stablo dokumenta"></ul></section>
+<section><h2>Pregled pretraživača</h2><span class="tab-title" dir="ltr">index.html</span><iframe class="browser-frame" title="Pregled pretraživača" sandbox="allow-same-origin allow-forms" referrerpolicy="no-referrer"></iframe></section>
+</div>
+<p class="helper">Izaberite oznaku da biste pronašli njen element u pregledu.</p>
+
+<section class="quiz"><h2>Proverite svoje razumevanje</h2><p>Koji element drži ćelije jednog reda?</p>
+<button data-answer type="button" aria-pressed="false"><code dir="ltr">&lt;tr&gt;</code></button> <button data-answer type="button" aria-pressed="false"><code dir="ltr">&lt;td&gt;</code></button> <output class="quiz-result" aria-live="polite"></output>
+</section>
+<nav class="paging"><a href="/w3school/sr-Latn/html/images/"><small>Prethodna lekcija</small>Šta se dešava ako slika nedostaje?</a><a href="/w3school/sr-Latn/html/styles/"><small>Sledeća lekcija</small>Koji elementi dele stil?</a></nav>
+<script type="application/json" id="lesson-model">{"edit": "Uredite HTML", "run": "Prikaži rezultat", "correct": "Tačno", "retry": "Pokušajte ponovo", "examples": ["\u003ctable>\u003ctbody>\n  \u003ctr>\u003ctd>Moon\u003c/td>\u003ctd>21:00\u003c/td>\u003c/tr>\n\u003c/tbody>\u003c/table>", "\u003ctable>\n  \u003cthead>\u003ctr>\u003cth scope=\"col\">Object\u003c/th>\u003cth scope=\"col\">Time\u003c/th>\u003c/tr>\u003c/thead>\n  \u003ctbody>\u003ctr>\u003ctd>Moon\u003c/td>\u003ctd>21:00\u003c/td>\u003c/tr>\u003c/tbody>\n\u003c/table>", "\u003ctable>\n  \u003ctr>\u003cth scope=\"col\">Object\u003c/th>\u003cth scope=\"col\">Time\u003c/th>\u003c/tr>\n  \u003ctr>\u003ctd>Moon\u003c/td>\u003ctd>21:00\u003c/td>\u003c/tr>\n  \u003ctr>\u003ctd>Mars\u003c/td>\u003ctd>22:00\u003c/td>\u003c/tr>\n\u003c/table>"], "notes": ["Red tabele poređa svoje ćelije s leva na desno u ovom primeru.", "Zaglavlja kolona opisuju ćelije ispod njih. Opseg identifikuje svako zaglavlje kao zaglavlje kolone.", "Drugi red koristi iste kolone. Pročitajte vremensku kolonu da biste uporedili zapažanja."], "focus": ["td", "th", "tr:last-child td:last-child"], "answer": 0}</script>
+</main>
+</div>
+</body></html>

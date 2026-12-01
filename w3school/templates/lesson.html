@@ -1,0 +1,18 @@
+<div class="lesson-head"><h1>$title</h1></div>
+<div class="steps" role="group" aria-label="$step_label">$steps</div>
+<p class="step-note" aria-live="polite">$first_note</p>
+<div class="lab">
+<section class="source-section"><h2>$code</h2>
+<pre dir="ltr"><code class="source-code">$first_code</code></pre>
+<textarea dir="ltr" class="source-editor" aria-label="$edit" spellcheck="false" hidden></textarea>
+<div class="lab-actions"><button class="action-button" data-edit type="button">$edit</button><button class="action-button" data-reset type="button">$reset</button></div></section>
+<section class="tree-section"><h2>$tree</h2><ul class="node-tree" aria-label="$tree"></ul></section>
+<section><h2>$preview</h2><span class="tab-title" dir="ltr">index.html</span><iframe class="browser-frame" title="$preview" sandbox="allow-same-origin allow-forms" referrerpolicy="no-referrer"></iframe></section>
+</div>
+<p class="helper">$select_node</p>
+$download
+<section class="quiz"><h2>$check</h2><p>$question</p>
+$choices <output class="quiz-result" aria-live="polite"></output>
+</section>
+<nav class="paging">$paging</nav>
+<script type="application/json" id="lesson-model">$model</script>

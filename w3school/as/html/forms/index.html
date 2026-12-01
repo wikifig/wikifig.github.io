@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="as" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>এটা লেবেল এটা ক্ষেত্ৰৰ সৈতে সংযোগ কৰক · WikiFig</title>
+<meta name="description" content="এটা ইনপুটে লিখনী গ্ৰহণ কৰে। নিজৰ দ্বাৰা ই পাঠকক কি প্ৰৱেশ কৰিব লাগে সেই কথা কোৱা নাই।">
+<link rel="canonical" href="https://wikifig.github.io/w3school/as/html/forms/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/lab.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/as/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/as/html/">HTML</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/as/html/forms/">এটা লেবেল এটা ক্ষেত্ৰৰ সৈতে সংযোগ কৰক</a></nav>
+<main><div class="lesson-head"><h1>এটা লেবেল এটা ক্ষেত্ৰৰ সৈতে সংযোগ কৰক</h1></div>
+<div class="steps" role="group" aria-label="ষ্টেপ"><button class="step-button" type="button" data-step="0" aria-pressed="true"><span>01</span>ফিল্ড</button><button class="step-button" type="button" data-step="1" aria-pressed="false"><span>02</span>লেবেল</button><button class="step-button" type="button" data-step="2" aria-pressed="false"><span>03</span>বৈধকৰণ</button></div>
+<p class="step-note" aria-live="polite">এটা ইনপুটে লিখনী গ্ৰহণ কৰে। নিজৰ দ্বাৰা ই পাঠকক কি প্ৰৱেশ কৰিব লাগে সেই কথা কোৱা নাই।</p>
+<div class="lab">
+<section class="source-section"><h2>HTML উৎস</h2>
+<pre dir="ltr"><code class="source-code">&lt;input id=&quot;observer&quot; name=&quot;observer&quot;&gt;</code></pre>
+<textarea dir="ltr" class="source-editor" aria-label="HTML সম্পাদনা কৰক" spellcheck="false" hidden></textarea>
+<div class="lab-actions"><button class="action-button" data-edit type="button">HTML সম্পাদনা কৰক</button><button class="action-button" data-reset type="button">ৰিছেট কৰক</button></div></section>
+<section class="tree-section"><h2>নথিপত্ৰ গছ</h2><ul class="node-tree" aria-label="নথিপত্ৰ গছ"></ul></section>
+<section><h2>ব্ৰাউজাৰ পূৰ্বদৰ্শন</h2><span class="tab-title" dir="ltr">index.html</span><iframe class="browser-frame" title="ব্ৰাউজাৰ পূৰ্বদৰ্শন" sandbox="allow-same-origin allow-forms" referrerpolicy="no-referrer"></iframe></section>
+</div>
+<p class="helper">পূৰ্বদৰ্শনত ইয়াৰ উপাদান বিচাৰিবলৈ এটা টেগ নিৰ্ব্বাচন কৰক।</p>
+
+<section class="quiz"><h2>আপোনাৰ বুজাবুজি পৰীক্ষা কৰক</h2><p>কোনটো ইনপুট বৈশিষ্ট্য বৈশিষ্ট্যৰ বাবে লেবেলৰ সৈতে মিলিব লাগিব?</p>
+<button data-answer type="button" aria-pressed="false"><code dir="ltr">name</code></button> <button data-answer type="button" aria-pressed="false"><code dir="ltr">id</code></button> <output class="quiz-result" aria-live="polite"></output>
+</section>
+<nav class="paging"><a href="/w3school/as/html/landmarks/"><small>পূৰ্বৰ পাঠ</small>পৃষ্ঠাটোক এখন মানচিত্ৰ দিয়ক</a><a href="/w3school/as/html/details/"><small>পৰৱৰ্তী পাঠ</small>এটা লুকাই থকা পৰ্যবেক্ষণ প্ৰকাশ কৰক</a></nav>
+<script type="application/json" id="lesson-model">{"edit": "HTML সম্পাদনা কৰক", "run": "ফলাফল দেখুৱাওক", "correct": "শুদ্ধ", "retry": "আকৌ এবাৰ চেষ্টা কৰক", "examples": ["\u003cinput id=\"observer\" name=\"observer\">", "\u003clabel for=\"observer\">Observer\u003c/label>\n\u003cinput id=\"observer\" name=\"observer\">", "\u003cform>\n  \u003clabel for=\"observer\">Observer\u003c/label>\n  \u003cinput id=\"observer\" name=\"observer\" required>\n  \u003cbutton>Save\u003c/button>\n\u003c/form>"], "notes": ["এটা ইনপুটে লিখনী গ্ৰহণ কৰে। নিজৰ দ্বাৰা ই পাঠকক কি প্ৰৱেশ কৰিব লাগে সেই কথা কোৱা নাই।", "লেবেলত ক্লিক কৰক। ইয়াৰ মিল থকা চিনাক্তকৰ্তাই ইনপুটলৈ ফ'কাচ লৈ যায়।", "এটা খালী প্ৰপত্ৰ সংৰক্ষণ কৰিবলৈ চেষ্টা কৰক, তাৰ পিছত এটা নাম দিয়ক। প্ৰয়োজনীয় ব্ৰাউজাৰক জমা দিয়াৰ আগতে ক্ষেত্ৰখন পৰীক্ষা কৰিবলৈ বাধ্য কৰে।"], "focus": ["input", "label", "input"], "answer": 1}</script>
+</main>
+</div>
+</body></html>

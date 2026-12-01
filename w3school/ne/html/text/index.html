@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="ne" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>शब्दहरूलाई पदानुक्रम दिनुहोस् · WikiFig</title>
+<meta name="description" content="दुई अनुच्छेदहरूको समान संरचनात्मक महत्त्व छ। तिनीहरू बीचको अन्तरलाई ध्यान दिनुहोस्।">
+<link rel="canonical" href="https://wikifig.github.io/w3school/ne/html/text/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/lab.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/ne/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/ne/html/">HTML</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/ne/html/text/">शब्दहरूलाई पदानुक्रम दिनुहोस्</a></nav>
+<main><div class="lesson-head"><h1>शब्दहरूलाई पदानुक्रम दिनुहोस्</h1></div>
+<div class="steps" role="group" aria-label="चरण"><button class="step-button" type="button" data-step="0" aria-pressed="true"><span>01</span>अनुच्छेदहरू</button><button class="step-button" type="button" data-step="1" aria-pressed="false"><span>02</span>शीर्षकहरू</button><button class="step-button" type="button" data-step="2" aria-pressed="false"><span>03</span>जोड</button></div>
+<p class="step-note" aria-live="polite">दुई अनुच्छेदहरूको समान संरचनात्मक महत्त्व छ। तिनीहरू बीचको अन्तरलाई ध्यान दिनुहोस्।</p>
+<div class="lab">
+<section class="source-section"><h2>HTML स्रोत</h2>
+<pre dir="ltr"><code class="source-code">&lt;p&gt;Night Atlas&lt;/p&gt;
+&lt;p&gt;Moonrise&lt;/p&gt;</code></pre>
+<textarea dir="ltr" class="source-editor" aria-label="HTML सम्पादन गर्नुहोस्" spellcheck="false" hidden></textarea>
+<div class="lab-actions"><button class="action-button" data-edit type="button">HTML सम्पादन गर्नुहोस्</button><button class="action-button" data-reset type="button">रिसेट गर्नुहोस्</button></div></section>
+<section class="tree-section"><h2>कागजात रूख</h2><ul class="node-tree" aria-label="कागजात रूख"></ul></section>
+<section><h2>ब्राउजर पूर्वावलोकन</h2><span class="tab-title" dir="ltr">index.html</span><iframe class="browser-frame" title="ब्राउजर पूर्वावलोकन" sandbox="allow-same-origin allow-forms" referrerpolicy="no-referrer"></iframe></section>
+</div>
+<p class="helper">पूर्वावलोकनमा यसको तत्व फेला पार्न ट्याग चयन गर्नुहोस्।</p>
+
+<section class="quiz"><h2>आफ्नो समझ जाँच गर्नुहोस्</h2><p>कुन ट्यागले खण्डलाई यसको शीर्षक दिन्छ?</p>
+<button data-answer type="button" aria-pressed="false"><code dir="ltr">&lt;strong&gt;</code></button> <button data-answer type="button" aria-pressed="false"><code dir="ltr">&lt;h2&gt;</code></button> <output class="quiz-result" aria-live="polite"></output>
+</section>
+<nav class="paging"><a href="/w3school/ne/html/dom-tree/"><small>अघिल्लो पाठ</small>ट्यागहरू कसरी रूख बन्छन्?</a><a href="/w3school/ne/html/lists/"><small>अर्को पाठ</small>आदेश कहिले महत्त्वपूर्ण छ?</a></nav>
+<script type="application/json" id="lesson-model">{"edit": "HTML सम्पादन गर्नुहोस्", "run": "परिणाम देखाउनुहोस्", "correct": "सहि", "retry": "पुन: प्रयास गर्नुहोस्", "examples": ["\u003cp>Night Atlas\u003c/p>\n\u003cp>Moonrise\u003c/p>", "\u003ch1>Night Atlas\u003c/h1>\n\u003ch2>Moonrise\u003c/h2>\n\u003cp>Look east.\u003c/p>", "\u003ch1>Night Atlas\u003c/h1>\n\u003ch2>Moonrise\u003c/h2>\n\u003cp>Bring a \u003cstrong>red light\u003c/strong>.\u003c/p>"], "notes": ["दुई अनुच्छेदहरूको समान संरचनात्मक महत्त्व छ। तिनीहरू बीचको अन्तरलाई ध्यान दिनुहोस्।", "मुख्य शीर्षकले पृष्ठको नाम दिन्छ। अर्को शीर्षकले यसको भित्र एउटा खण्ड सुरु गर्छ।", "बलियो चिन्ह महत्त्वपूर्ण सामग्री। वरपरको पाठ एउटै अनुच्छेदमा रहन्छ।"], "focus": ["p", "h2", "strong"], "answer": 1}</script>
+</main>
+</div>
+</body></html>

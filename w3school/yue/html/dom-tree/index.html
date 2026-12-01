@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="yue" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>標籤點樣變成樹？ · WikiFig</title>
+<meta name="description" content="一個部分將附近嘅內容分組。佢嘅開關標籤包圍住佢嘅子項目。">
+<link rel="canonical" href="https://wikifig.github.io/w3school/yue/html/dom-tree/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/lab.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/yue/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/yue/html/">HTML</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/yue/html/dom-tree/">標籤點樣變成樹？</a></nav>
+<main><div class="lesson-head"><h1>標籤點樣變成樹？</h1></div>
+<div class="steps" role="group" aria-label="步驟"><button class="step-button" type="button" data-step="0" aria-pressed="true"><span>01</span>家長</button><button class="step-button" type="button" data-step="1" aria-pressed="false"><span>02</span>兄弟姊妹</button><button class="step-button" type="button" data-step="2" aria-pressed="false"><span>03</span>後代</button></div>
+<p class="step-note" aria-live="polite">一個部分將附近嘅內容分組。佢嘅開關標籤包圍住佢嘅子項目。</p>
+<div class="lab">
+<section class="source-section"><h2>HTML 來源</h2>
+<pre dir="ltr"><code class="source-code">&lt;section&gt;&lt;h2&gt;Moon&lt;/h2&gt;&lt;/section&gt;</code></pre>
+<textarea dir="ltr" class="source-editor" aria-label="編輯 HTML" spellcheck="false" hidden></textarea>
+<div class="lab-actions"><button class="action-button" data-edit type="button">編輯 HTML</button><button class="action-button" data-reset type="button">重設</button></div></section>
+<section class="tree-section"><h2>文件樹</h2><ul class="node-tree" aria-label="文件樹"></ul></section>
+<section><h2>瀏覽器預覽</h2><span class="tab-title" dir="ltr">index.html</span><iframe class="browser-frame" title="瀏覽器預覽" sandbox="allow-same-origin allow-forms" referrerpolicy="no-referrer"></iframe></section>
+</div>
+<p class="helper">揀個標籤嚟喺預覽入面搵佢嘅元素。</p>
+
+<section class="quiz"><h2>檢查你嘅理解</h2><p>強調字嘅直接父母係邊個元素？</p>
+<button data-answer type="button" aria-pressed="false"><code dir="ltr">&lt;section&gt;</code></button> <button data-answer type="button" aria-pressed="false"><code dir="ltr">&lt;p&gt;</code></button> <output class="quiz-result" aria-live="polite"></output>
+</section>
+<nav class="paging"><a href="/w3school/yue/html/first-page/"><small>上一堂課</small>頁面由邊度開始？</a><a href="/w3school/yue/html/text/"><small>下一堂課</small>畀啲字有個層級</a></nav>
+<script type="application/json" id="lesson-model">{"edit": "編輯 HTML", "run": "顯示結果", "correct": "正確", "retry": "再試多次", "examples": ["\u003csection>\u003ch2>Moon\u003c/h2>\u003c/section>", "\u003csection>\n  \u003ch2>Moon\u003c/h2>\n  \u003cp>Look east.\u003c/p>\n\u003c/section>", "\u003csection>\n  \u003ch2>Moon\u003c/h2>\n  \u003cp>Look \u003cem>east\u003c/em>.\u003c/p>\n\u003c/section>"], "notes": ["一個部分將附近嘅內容分組。佢嘅開關標籤包圍住佢嘅子項目。", "標題同段落嘅父級係同一個。跟住佢哋兩間分店。", "強調嘅字喺段落入面。揀佢嘅分店就可以喺頁面上面搵到佢。"], "focus": ["section", "p", "em"], "answer": 1}</script>
+</main>
+</div>
+</body></html>

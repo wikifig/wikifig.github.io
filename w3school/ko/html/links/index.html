@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="ko" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>링크는 어떻게 대상을 찾나요? · WikiFig</title>
+<meta name="description" content="목적지가 없는 앵커는 자리 표시자입니다. 텍스트만으로는 작업 링크가 생성되지 않습니다.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/ko/html/links/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/lab.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/ko/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/ko/html/">HTML</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/ko/html/links/">링크는 어떻게 대상을 찾나요?</a></nav>
+<main><div class="lesson-head"><h1>링크는 어떻게 대상을 찾나요?</h1></div>
+<div class="steps" role="group" aria-label="단계"><button class="step-button" type="button" data-step="0" aria-pressed="true"><span>01</span>텍스트</button><button class="step-button" type="button" data-step="1" aria-pressed="false"><span>02</span>목적지</button><button class="step-button" type="button" data-step="2" aria-pressed="false"><span>03</span>북마크</button></div>
+<p class="step-note" aria-live="polite">목적지가 없는 앵커는 자리 표시자입니다. 텍스트만으로는 작업 링크가 생성되지 않습니다.</p>
+<div class="lab">
+<section class="source-section"><h2>HTML 소스</h2>
+<pre dir="ltr"><code class="source-code">&lt;a&gt;Moon notes&lt;/a&gt;</code></pre>
+<textarea dir="ltr" class="source-editor" aria-label="HTML 편집" spellcheck="false" hidden></textarea>
+<div class="lab-actions"><button class="action-button" data-edit type="button">HTML 편집</button><button class="action-button" data-reset type="button">재설정</button></div></section>
+<section class="tree-section"><h2>문서 트리</h2><ul class="node-tree" aria-label="문서 트리"></ul></section>
+<section><h2>브라우저 미리보기</h2><span class="tab-title" dir="ltr">index.html</span><iframe class="browser-frame" title="브라우저 미리보기" sandbox="allow-same-origin allow-forms" referrerpolicy="no-referrer"></iframe></section>
+</div>
+<p class="helper">미리보기에서 해당 요소를 찾으려면 태그를 선택하세요.</p>
+
+<section class="quiz"><h2>이해도를 확인해보세요</h2><p>이 페이지에서 ID가 일치하는 제목을 찾는 대상은 무엇입니까?</p>
+<button data-answer type="button" aria-pressed="false"><code dir="ltr">#moon</code></button> <button data-answer type="button" aria-pressed="false"><code dir="ltr">.moon</code></button> <output class="quiz-result" aria-live="polite"></output>
+</section>
+<nav class="paging"><a href="/w3school/ko/html/lists/"><small>이전 수업</small>순서는 언제 중요합니까?</a><a href="/w3school/ko/html/images/"><small>다음 수업</small>이미지가 누락되면 어떻게 되나요?</a></nav>
+<script type="application/json" id="lesson-model">{"edit": "HTML 편집", "run": "결과 표시", "correct": "맞다", "retry": "다시 시도하세요", "examples": ["\u003ca>Moon notes\u003c/a>", "\u003ca href=\"#moon\">Moon notes\u003c/a>", "\u003ca href=\"#moon\">Moon notes\u003c/a>\n\u003cp>Field journal\u003c/p>\n\u003ch2 id=\"moon\">Moon notes\u003c/h2>"], "notes": ["목적지가 없는 앵커는 자리 표시자입니다. 텍스트만으로는 작업 링크가 생성되지 않습니다.", "해시 뒤의 조각은 이 문서의 요소 ID를 나타냅니다.", "이제 제목에 일치하는 ID가 있습니다. 링크를 클릭하면 표시된 제목으로 이동합니다."], "focus": ["a", "a", "h2"], "answer": 0}</script>
+</main>
+</div>
+</body></html>

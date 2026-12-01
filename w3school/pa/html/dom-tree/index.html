@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="pa" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>ਟੈਗਸ ਇੱਕ ਰੁੱਖ ਕਿਵੇਂ ਬਣਦੇ ਹਨ? · WikiFig</title>
+<meta name="description" content="ਇੱਕ ਸੈਕਸ਼ਨ ਨਜ਼ਦੀਕੀ ਸਮੱਗਰੀ ਦਾ ਸਮੂਹ ਕਰਦਾ ਹੈ। ਇਸਦੇ ਸ਼ੁਰੂਆਤੀ ਅਤੇ ਬੰਦ ਹੋਣ ਦੇ ਟੈਗ ਇਸਦੇ ਬੱਚਿਆਂ ਨੂੰ ਘੇਰਦੇ ਹਨ.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/pa/html/dom-tree/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/lab.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/pa/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/pa/html/">HTML</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/pa/html/dom-tree/">ਟੈਗਸ ਇੱਕ ਰੁੱਖ ਕਿਵੇਂ ਬਣਦੇ ਹਨ?</a></nav>
+<main><div class="lesson-head"><h1>ਟੈਗਸ ਇੱਕ ਰੁੱਖ ਕਿਵੇਂ ਬਣਦੇ ਹਨ?</h1></div>
+<div class="steps" role="group" aria-label="ਕਦਮ"><button class="step-button" type="button" data-step="0" aria-pressed="true"><span>01</span>ਮਾਪੇ</button><button class="step-button" type="button" data-step="1" aria-pressed="false"><span>02</span>ਭੈਣ-ਭਰਾ</button><button class="step-button" type="button" data-step="2" aria-pressed="false"><span>03</span>ਵੰਸ਼ਜ</button></div>
+<p class="step-note" aria-live="polite">ਇੱਕ ਸੈਕਸ਼ਨ ਨਜ਼ਦੀਕੀ ਸਮੱਗਰੀ ਦਾ ਸਮੂਹ ਕਰਦਾ ਹੈ। ਇਸਦੇ ਸ਼ੁਰੂਆਤੀ ਅਤੇ ਬੰਦ ਹੋਣ ਦੇ ਟੈਗ ਇਸਦੇ ਬੱਚਿਆਂ ਨੂੰ ਘੇਰਦੇ ਹਨ.</p>
+<div class="lab">
+<section class="source-section"><h2>HTML ਸਰੋਤ</h2>
+<pre dir="ltr"><code class="source-code">&lt;section&gt;&lt;h2&gt;Moon&lt;/h2&gt;&lt;/section&gt;</code></pre>
+<textarea dir="ltr" class="source-editor" aria-label="HTML ਦਾ ਸੰਪਾਦਨ ਕਰੋ" spellcheck="false" hidden></textarea>
+<div class="lab-actions"><button class="action-button" data-edit type="button">HTML ਦਾ ਸੰਪਾਦਨ ਕਰੋ</button><button class="action-button" data-reset type="button">ਰੀਸੈਟ ਕਰੋ</button></div></section>
+<section class="tree-section"><h2>ਦਸਤਾਵੇਜ਼ ਦਾ ਰੁੱਖ</h2><ul class="node-tree" aria-label="ਦਸਤਾਵੇਜ਼ ਦਾ ਰੁੱਖ"></ul></section>
+<section><h2>ਬ੍ਰਾਊਜ਼ਰ ਪੂਰਵ-ਝਲਕ</h2><span class="tab-title" dir="ltr">index.html</span><iframe class="browser-frame" title="ਬ੍ਰਾਊਜ਼ਰ ਪੂਰਵ-ਝਲਕ" sandbox="allow-same-origin allow-forms" referrerpolicy="no-referrer"></iframe></section>
+</div>
+<p class="helper">ਪੂਰਵਦਰਸ਼ਨ ਵਿੱਚ ਇਸਦੇ ਤੱਤ ਨੂੰ ਲੱਭਣ ਲਈ ਇੱਕ ਟੈਗ ਚੁਣੋ।</p>
+
+<section class="quiz"><h2>ਆਪਣੀ ਸਮਝ ਦੀ ਜਾਂਚ ਕਰੋ</h2><p>ਕਿਹੜਾ ਤੱਤ ਜ਼ੋਰ ਦਿੱਤੇ ਸ਼ਬਦ ਦਾ ਸਿੱਧਾ ਮੂਲ ਹੈ?</p>
+<button data-answer type="button" aria-pressed="false"><code dir="ltr">&lt;section&gt;</code></button> <button data-answer type="button" aria-pressed="false"><code dir="ltr">&lt;p&gt;</code></button> <output class="quiz-result" aria-live="polite"></output>
+</section>
+<nav class="paging"><a href="/w3school/pa/html/first-page/"><small>ਪਿਛਲਾ ਪਾਠ</small>ਇੱਕ ਪੰਨਾ ਕਿੱਥੇ ਸ਼ੁਰੂ ਹੁੰਦਾ ਹੈ?</a><a href="/w3school/pa/html/text/"><small>ਅਗਲਾ ਪਾਠ</small>ਸ਼ਬਦਾਂ ਨੂੰ ਇੱਕ ਲੜੀ ਦਿਓ</a></nav>
+<script type="application/json" id="lesson-model">{"edit": "HTML ਦਾ ਸੰਪਾਦਨ ਕਰੋ", "run": "ਨਤੀਜਾ ਦਿਖਾਓ", "correct": "ਸਹੀ", "retry": "ਦੁਬਾਰਾ ਕੋਸ਼ਿਸ਼ ਕਰੋ", "examples": ["\u003csection>\u003ch2>Moon\u003c/h2>\u003c/section>", "\u003csection>\n  \u003ch2>Moon\u003c/h2>\n  \u003cp>Look east.\u003c/p>\n\u003c/section>", "\u003csection>\n  \u003ch2>Moon\u003c/h2>\n  \u003cp>Look \u003cem>east\u003c/em>.\u003c/p>\n\u003c/section>"], "notes": ["ਇੱਕ ਸੈਕਸ਼ਨ ਨਜ਼ਦੀਕੀ ਸਮੱਗਰੀ ਦਾ ਸਮੂਹ ਕਰਦਾ ਹੈ। ਇਸਦੇ ਸ਼ੁਰੂਆਤੀ ਅਤੇ ਬੰਦ ਹੋਣ ਦੇ ਟੈਗ ਇਸਦੇ ਬੱਚਿਆਂ ਨੂੰ ਘੇਰਦੇ ਹਨ.", "ਸਿਰਲੇਖ ਅਤੇ ਪੈਰੇ ਦੇ ਇੱਕੋ ਹੀ ਮਾਪੇ ਹਨ। ਉਹਨਾਂ ਦੀਆਂ ਦੋ ਸ਼ਾਖਾਵਾਂ ਦਾ ਪਾਲਣ ਕਰੋ.", "ਜ਼ੋਰ ਦਿੱਤਾ ਗਿਆ ਸ਼ਬਦ ਪੈਰੇ ਦੇ ਅੰਦਰ ਰਹਿੰਦਾ ਹੈ। ਇਸ ਨੂੰ ਪੰਨੇ 'ਤੇ ਲੱਭਣ ਲਈ ਇਸਦੀ ਸ਼ਾਖਾ ਚੁਣੋ।"], "focus": ["section", "p", "em"], "answer": 1}</script>
+</main>
+</div>
+</body></html>

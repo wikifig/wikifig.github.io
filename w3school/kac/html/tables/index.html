@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="kac" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>Table hpe row hte column hku nna hti u · WikiFig</title>
+<meta name="description" content="Ndai ga shadawn hta table row langai gaw shi a cell ni hpe hkra maga kaw nna pai maga de line up galaw da ai.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/kac/html/tables/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/lab.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/kac/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/kac/html/">HTML</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/kac/html/tables/">Table hpe row hte column hku nna hti u</a></nav>
+<main><div class="lesson-head"><h1>Table hpe row hte column hku nna hti u</h1></div>
+<div class="steps" role="group" aria-label="Lahkam"><button class="step-button" type="button" data-step="0" aria-pressed="true"><span>01</span>Row</button><button class="step-button" type="button" data-step="1" aria-pressed="false"><span>02</span>Baw ni</button><button class="step-button" type="button" data-step="2" aria-pressed="false"><span>03</span>Lahkawng ngu na row</button></div>
+<p class="step-note" aria-live="polite">Ndai ga shadawn hta table row langai gaw shi a cell ni hpe hkra maga kaw nna pai maga de line up galaw da ai.</p>
+<div class="lab">
+<section class="source-section"><h2>HTML npawt nhpang</h2>
+<pre dir="ltr"><code class="source-code">&lt;table&gt;&lt;tbody&gt;
+  &lt;tr&gt;&lt;td&gt;Moon&lt;/td&gt;&lt;td&gt;21:00&lt;/td&gt;&lt;/tr&gt;
+&lt;/tbody&gt;&lt;/table&gt;</code></pre>
+<textarea dir="ltr" class="source-editor" aria-label="HTML hpe gram lajang u" spellcheck="false" hidden></textarea>
+<div class="lab-actions"><button class="action-button" data-edit type="button">HTML hpe gram lajang u</button><button class="action-button" data-reset type="button">Reset</button></div></section>
+<section class="tree-section"><h2>Laika hpun</h2><ul class="node-tree" aria-label="Laika hpun"></ul></section>
+<section><h2>Browser shawng yu ai</h2><span class="tab-title" dir="ltr">index.html</span><iframe class="browser-frame" title="Browser shawng yu ai" sandbox="allow-same-origin allow-forms" referrerpolicy="no-referrer"></iframe></section>
+</div>
+<p class="helper">Preview kaw na shi a element hpe tam na matu tag langai hpe lata la u.</p>
+
+<section class="quiz"><h2>Nang chye na ai lam hpe jep yu u .</h2><p>Gara element gaw row langai a cell ni hpe hkam la ai kun?</p>
+<button data-answer type="button" aria-pressed="false"><code dir="ltr">&lt;tr&gt;</code></button> <button data-answer type="button" aria-pressed="false"><code dir="ltr">&lt;td&gt;</code></button> <output class="quiz-result" aria-live="polite"></output>
+</section>
+<nav class="paging"><a href="/w3school/kac/html/images/"><small>Shawng na sharin hpawng</small>Sumla langai mi n lawm yang hpa byin na kun?</a><a href="/w3school/kac/html/styles/"><small>Hpang na sharin hpawng</small>Gara element ni gaw style langai hpe garan gachyan ai kun?</a></nav>
+<script type="application/json" id="lesson-model">{"edit": "HTML hpe gram lajang u", "run": "Mahtai hpe madun u", "correct": "Teng ai", "retry": "Bai shakut yu u", "examples": ["\u003ctable>\u003ctbody>\n  \u003ctr>\u003ctd>Moon\u003c/td>\u003ctd>21:00\u003c/td>\u003c/tr>\n\u003c/tbody>\u003c/table>", "\u003ctable>\n  \u003cthead>\u003ctr>\u003cth scope=\"col\">Object\u003c/th>\u003cth scope=\"col\">Time\u003c/th>\u003c/tr>\u003c/thead>\n  \u003ctbody>\u003ctr>\u003ctd>Moon\u003c/td>\u003ctd>21:00\u003c/td>\u003c/tr>\u003c/tbody>\n\u003c/table>", "\u003ctable>\n  \u003ctr>\u003cth scope=\"col\">Object\u003c/th>\u003cth scope=\"col\">Time\u003c/th>\u003c/tr>\n  \u003ctr>\u003ctd>Moon\u003c/td>\u003ctd>21:00\u003c/td>\u003c/tr>\n  \u003ctr>\u003ctd>Mars\u003c/td>\u003ctd>22:00\u003c/td>\u003c/tr>\n\u003c/table>"], "notes": ["Ndai ga shadawn hta table row langai gaw shi a cell ni hpe hkra maga kaw nna pai maga de line up galaw da ai.", "Column baw ni gaw shanhte a lawu na cell ni hpe tsun dan ai. Scope gaw baw langai hpra hpe column baw hku nna chye ginhka ai.", "Lahkawng ngu na row hta mung dai zawn re ai column ni hpe lang ai. Mu mada ai lam ni hpe shingdaw na matu aten masat hpe hti yu u."], "focus": ["td", "th", "tr:last-child td:last-child"], "answer": 0}</script>
+</main>
+</div>
+</body></html>

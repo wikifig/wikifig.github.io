@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="gu" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>પંક્તિ અને કૉલમ દ્વારા કોષ્ટક વાંચો · WikiFig</title>
+<meta name="description" content="કોષ્ટક પંક્તિ આ ઉદાહરણમાં તેના કોષોને ડાબેથી જમણે લાઇન કરે છે.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/gu/html/tables/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<script defer src="/w3school/assets/lab.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/gu/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/gu/html/">HTML</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/gu/html/tables/">પંક્તિ અને કૉલમ દ્વારા કોષ્ટક વાંચો</a></nav>
+<main><div class="lesson-head"><h1>પંક્તિ અને કૉલમ દ્વારા કોષ્ટક વાંચો</h1></div>
+<div class="steps" role="group" aria-label="પગલું"><button class="step-button" type="button" data-step="0" aria-pressed="true"><span>01</span>પંક્તિ</button><button class="step-button" type="button" data-step="1" aria-pressed="false"><span>02</span>હેડરો</button><button class="step-button" type="button" data-step="2" aria-pressed="false"><span>03</span>બીજી પંક્તિ</button></div>
+<p class="step-note" aria-live="polite">કોષ્ટક પંક્તિ આ ઉદાહરણમાં તેના કોષોને ડાબેથી જમણે લાઇન કરે છે.</p>
+<div class="lab">
+<section class="source-section"><h2>HTML સ્ત્રોત</h2>
+<pre dir="ltr"><code class="source-code">&lt;table&gt;&lt;tbody&gt;
+  &lt;tr&gt;&lt;td&gt;Moon&lt;/td&gt;&lt;td&gt;21:00&lt;/td&gt;&lt;/tr&gt;
+&lt;/tbody&gt;&lt;/table&gt;</code></pre>
+<textarea dir="ltr" class="source-editor" aria-label="HTML સંપાદિત કરો" spellcheck="false" hidden></textarea>
+<div class="lab-actions"><button class="action-button" data-edit type="button">HTML સંપાદિત કરો</button><button class="action-button" data-reset type="button">રીસેટ કરો</button></div></section>
+<section class="tree-section"><h2>દસ્તાવેજ વૃક્ષ</h2><ul class="node-tree" aria-label="દસ્તાવેજ વૃક્ષ"></ul></section>
+<section><h2>બ્રાઉઝર પૂર્વાવલોકન</h2><span class="tab-title" dir="ltr">index.html</span><iframe class="browser-frame" title="બ્રાઉઝર પૂર્વાવલોકન" sandbox="allow-same-origin allow-forms" referrerpolicy="no-referrer"></iframe></section>
+</div>
+<p class="helper">પૂર્વાવલોકનમાં તેના ઘટકને શોધવા માટે ટેગ પસંદ કરો.</p>
+
+<section class="quiz"><h2>તમારી સમજ તપાસો</h2><p>કયું તત્વ એક પંક્તિના કોષોને ધરાવે છે?</p>
+<button data-answer type="button" aria-pressed="false"><code dir="ltr">&lt;tr&gt;</code></button> <button data-answer type="button" aria-pressed="false"><code dir="ltr">&lt;td&gt;</code></button> <output class="quiz-result" aria-live="polite"></output>
+</section>
+<nav class="paging"><a href="/w3school/gu/html/images/"><small>પાછલો પાઠ</small>જો કોઈ છબી ખૂટે તો શું થાય?</a><a href="/w3school/gu/html/styles/"><small>આગામી પાઠ</small>કયા તત્વો શૈલી શેર કરે છે?</a></nav>
+<script type="application/json" id="lesson-model">{"edit": "HTML સંપાદિત કરો", "run": "પરિણામ બતાવો", "correct": "સાચો", "retry": "ફરી પ્રયાસ કરો", "examples": ["\u003ctable>\u003ctbody>\n  \u003ctr>\u003ctd>Moon\u003c/td>\u003ctd>21:00\u003c/td>\u003c/tr>\n\u003c/tbody>\u003c/table>", "\u003ctable>\n  \u003cthead>\u003ctr>\u003cth scope=\"col\">Object\u003c/th>\u003cth scope=\"col\">Time\u003c/th>\u003c/tr>\u003c/thead>\n  \u003ctbody>\u003ctr>\u003ctd>Moon\u003c/td>\u003ctd>21:00\u003c/td>\u003c/tr>\u003c/tbody>\n\u003c/table>", "\u003ctable>\n  \u003ctr>\u003cth scope=\"col\">Object\u003c/th>\u003cth scope=\"col\">Time\u003c/th>\u003c/tr>\n  \u003ctr>\u003ctd>Moon\u003c/td>\u003ctd>21:00\u003c/td>\u003c/tr>\n  \u003ctr>\u003ctd>Mars\u003c/td>\u003ctd>22:00\u003c/td>\u003c/tr>\n\u003c/table>"], "notes": ["કોષ્ટક પંક્તિ આ ઉદાહરણમાં તેના કોષોને ડાબેથી જમણે લાઇન કરે છે.", "કૉલમ હેડરો તેમની નીચે કોષોનું વર્ણન કરે છે. સ્કોપ દરેક હેડરને કૉલમ હેડર તરીકે ઓળખે છે.", "બીજી પંક્તિ સમાન કૉલમનો ઉપયોગ કરે છે. અવલોકનોની સરખામણી કરવા માટે સમય કૉલમ વાંચો."], "focus": ["td", "th", "tr:last-child td:last-child"], "answer": 0}</script>
+</main>
+</div>
+</body></html>
