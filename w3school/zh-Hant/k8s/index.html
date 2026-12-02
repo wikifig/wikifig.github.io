@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="zh-Hant" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>Kubernetes 圖解教程 · WikiFig</title>
+<meta name="description" content="從第一個 Pod 到滾動更新，跟著請求走一遍，再在本地叢集部署同一個網站。">
+<link rel="canonical" href="https://wikifig.github.io/w3school/zh-Hant/k8s/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<link rel="stylesheet" href="/w3school/assets/diagram.css?v=32a5ac0252ad">
+
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/zh-Hant/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/zh-Hant/k8s/">Kubernetes</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="課程目錄"><i class="sidebar-icon" aria-hidden="true"></i><span>課程目錄</span></summary><nav aria-label="課程目錄"><a class="lesson-link" href="/w3school/zh-Hant/k8s/" aria-current="page"><span>課程概覽</span></a><section><h3>叢集與工作負載</h3><a class="lesson-link" href="/w3school/zh-Hant/k8s/cluster/"><span class="ordinal">01</span><span>誰讓容器跑起來？</span></a><a class="lesson-link" href="/w3school/zh-Hant/k8s/pods/"><span class="ordinal">02</span><span>一個 Pod 裡共享什麼？</span></a><a class="lesson-link" href="/w3school/zh-Hant/k8s/deployment/"><span class="ordinal">03</span><span>怎樣保持兩個副本？</span></a><a class="lesson-link" href="/w3school/zh-Hant/k8s/service/"><span class="ordinal">04</span><span>用穩定地址訪問一組 Pod</span></a></section><section><h3>設定與資源</h3><a class="lesson-link" href="/w3school/zh-Hant/k8s/configuration/"><span class="ordinal">05</span><span>把配置從映像檔中分離</span></a><a class="lesson-link" href="/w3school/zh-Hant/k8s/resources/"><span class="ordinal">06</span><span>節點還能放下這個 Pod 嗎？</span></a><a class="lesson-link" href="/w3school/zh-Hant/k8s/health/"><span class="ordinal">07</span><span>甚麼時候可以接收流量？</span></a><a class="lesson-link" href="/w3school/zh-Hant/k8s/storage/"><span class="ordinal">08</span><span>Pod 換了，數據還在嗎？</span></a></section><section><h3>維運與實作</h3><a class="lesson-link" href="/w3school/zh-Hant/k8s/rollout/"><span class="ordinal">09</span><span>擴容與滾動更新</span></a><a class="lesson-link" href="/w3school/zh-Hant/k8s/diagnostics/"><span class="ordinal">10</span><span>從現象定位故障</span></a><a class="lesson-link" href="/w3school/zh-Hant/k8s/web-lab/"><span class="ordinal">11</span><span>動手部署一個雙副本網站</span></a></section></nav></details><main class="course-content"><div class="spread"><div><h1>Kubernetes 圖解教程</h1><p class="lead">從第一個 Pod 到滾動更新，跟著請求走一遍，再在本地叢集部署同一個網站。</p><a class="cta" href="/w3school/zh-Hant/k8s/cluster/">開始學習</a></div><ol class="resource-flow" dir="ltr" translate="no"><li><span>Deployment web</span></li><li><span>ReplicaSet</span></li><li class="flow-focus"><span>Pod A</span><span>Pod B</span></li></ol></div><section class="atlas-index"><h2>課程目錄</h2><section><h3><a class="" href="/w3school/zh-Hant/k8s/cluster/">誰讓容器跑起來？</a></h3><div><a class="" href="/w3school/zh-Hant/k8s/cluster/#declare">聲明目標</a><a class="" href="/w3school/zh-Hant/k8s/cluster/#place">選擇節點</a></div></section><section><h3><a class="" href="/w3school/zh-Hant/k8s/pods/">一個 Pod 裡共享什麼？</a></h3><div><a class="" href="/w3school/zh-Hant/k8s/pods/#network">共用網路地址</a><a class="" href="/w3school/zh-Hant/k8s/pods/#replace">替換 Pod</a></div></section><section><h3><a class="" href="/w3school/zh-Hant/k8s/deployment/">怎樣保持兩個副本？</a></h3><div><a class="" href="/w3school/zh-Hant/k8s/deployment/#template">從模板創建副本</a><a class="" href="/w3school/zh-Hant/k8s/deployment/#reconcile">補齊副本</a></div></section><section><h3><a class="" href="/w3school/zh-Hant/k8s/service/">用穩定地址訪問一組 Pod</a></h3><div><a class="" href="/w3school/zh-Hant/k8s/service/#select">按標籤找到後端</a><a class="" href="/w3school/zh-Hant/k8s/service/#port">跟隨一次請求</a></div></section><section><h3><a class="" href="/w3school/zh-Hant/k8s/configuration/">把配置從映像檔中分離</a></h3><div><a class="" href="/w3school/zh-Hant/k8s/configuration/#mount">把配置掛載成網頁</a><a class="" href="/w3school/zh-Hant/k8s/configuration/#update">讀取變化的值</a></div></section><section><h3><a class="" href="/w3school/zh-Hant/k8s/resources/">節點還能放下這個 Pod 嗎？</a></h3><div><a class="" href="/w3school/zh-Hant/k8s/resources/#requests">按請求量調度</a><a class="" href="/w3school/zh-Hant/k8s/resources/#limits">觸及上限</a></div></section><section><h3><a class="" href="/w3school/zh-Hant/k8s/health/">甚麼時候可以接收流量？</a></h3><div><a class="" href="/w3school/zh-Hant/k8s/health/#ready">就緒後接入流量</a><a class="" href="/w3school/zh-Hant/k8s/health/#restart">重啓卡住的容器</a></div></section><section><h3><a class="" href="/w3school/zh-Hant/k8s/storage/">Pod 換了，數據還在嗎？</a></h3><div><a class="" href="/w3school/zh-Hant/k8s/storage/#temporary">跟蹤臨時文件</a><a class="" href="/w3school/zh-Hant/k8s/storage/#claim">掛載持久卷</a></div></section><section><h3><a class="" href="/w3school/zh-Hant/k8s/rollout/">擴容與滾動更新</a></h3><div><a class="" href="/w3school/zh-Hant/k8s/rollout/#scale">增加一個副本</a><a class="" href="/w3school/zh-Hant/k8s/rollout/#revision">更新模板</a><a class="" href="/w3school/zh-Hant/k8s/rollout/#undo">回到上一版本</a></div></section><section><h3><a class="" href="/w3school/zh-Hant/k8s/diagnostics/">從現象定位故障</a></h3><div><a class="" href="/w3school/zh-Hant/k8s/diagnostics/#pending">Pod 一直 Pending</a><a class="" href="/w3school/zh-Hant/k8s/diagnostics/#traffic">服務沒有就緒後端</a></div></section><section><h3><a class="" href="/w3school/zh-Hant/k8s/web-lab/">動手部署一個雙副本網站</a></h3><div><a class="" href="/w3school/zh-Hant/k8s/web-lab/#apply">應用清單</a><a class="" href="/w3school/zh-Hant/k8s/web-lab/#visit">打開網站</a><a class="" href="/w3school/zh-Hant/k8s/web-lab/#observe">觀察擴容結果</a><a class="" href="/w3school/zh-Hant/k8s/web-lab/#clean-up">清理練習環境</a></div></section></section><p class="reference">選題參考 · <a class="" href="https://kubernetes.io/docs/tutorials/kubernetes-basics/">Kubernetes Docs</a></p></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

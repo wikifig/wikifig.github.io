@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="rn" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="robots" content="noindex,follow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>Keep two replicas running · Kubernetes in pictures · WikiFig</title>
+<meta name="description" content="The Deployment describes a Pod template and the required replica count. Its ReplicaSet creates Pods with the template label app=web.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/en/k8s/deployment/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<link rel="stylesheet" href="/w3school/assets/diagram.css?v=32a5ac0252ad">
+<script defer src="/w3school/assets/diagram.js?v=bd5934339b9e"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/rn/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/rn/k8s/">Kubernetes</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/rn/k8s/deployment/">Keep two replicas running</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="Insiguro y&#x27;amashure"><i class="sidebar-icon" aria-hidden="true"></i><span>Insiguro y&#x27;amashure</span></summary><nav aria-label="Insiguro y&#x27;amashure"><a class="lesson-link" href="/w3school/rn/k8s/"><span>Incamake y&#x27;amashure</span></a><section><h3>Ivyigwa I</h3><a class="lesson-link" href="/w3school/rn/k8s/cluster/"><span class="ordinal">01</span><span lang="en" dir="auto">Who runs a container?</span></a><a class="lesson-link" href="/w3school/rn/k8s/pods/"><span class="ordinal">02</span><span lang="en" dir="auto">What does a Pod share?</span></a><a class="lesson-link" href="/w3school/rn/k8s/deployment/" aria-current="page"><span class="ordinal">03</span><span lang="en" dir="auto">Keep two replicas running</span></a><div class="topic-links" role="group" aria-label="Ingingo ziri muri iki kigabane" lang="en" dir="auto"><a class="" href="#template">Make copies of a template</a><a class="" href="#reconcile">Close the gap</a></div><a class="lesson-link" href="/w3school/rn/k8s/service/"><span class="ordinal">04</span><span lang="en" dir="auto">Give changing Pods a stable address</span></a></section><section><h3>Ivyigwa II</h3><a class="lesson-link" href="/w3school/rn/k8s/configuration/"><span class="ordinal">05</span><span lang="en" dir="auto">Separate settings from the image</span></a><a class="lesson-link" href="/w3school/rn/k8s/resources/"><span class="ordinal">06</span><span lang="en" dir="auto">Fit a workload onto a node</span></a><a class="lesson-link" href="/w3school/rn/k8s/health/"><span class="ordinal">07</span><span lang="en" dir="auto">Decide when a Pod can serve</span></a><a class="lesson-link" href="/w3school/rn/k8s/storage/"><span class="ordinal">08</span><span lang="en" dir="auto">Which data survives a new Pod?</span></a></section><section><h3>Ivyigwa III</h3><a class="lesson-link" href="/w3school/rn/k8s/rollout/"><span class="ordinal">09</span><span lang="en" dir="auto">Scale and roll out an update</span></a><a class="lesson-link" href="/w3school/rn/k8s/diagnostics/"><span class="ordinal">10</span><span lang="en" dir="auto">Find the first broken link</span></a><a class="lesson-link" href="/w3school/rn/k8s/web-lab/"><span class="ordinal">11</span><span lang="en" dir="auto">Deploy a two-replica website</span></a></section></nav></details><main class="course-content"><div class="course-translation"><span lang="en">English</span> → <button type="button" hidden>ikirundi</button> <a class="" href="https://translate.google.com/translate?sl=en&amp;tl=rn&amp;u=https%3A%2F%2Fwikifig.github.io%2Fw3school%2Fen%2Fk8s%2Fdeployment%2F">ikirundi · Google Translate</a></div><header class="lesson-head"><h1 lang="en" dir="auto">Keep two replicas running</h1></header><nav class="diagram-steps" aria-label="Intambwe"><a href="#template"><small>01</small> <span lang="en" dir="auto">Make copies of a template</span></a><a href="#reconcile"><small>02</small> <span lang="en" dir="auto">Close the gap</span></a></nav><section id="template" class="diagram-stage"><h2 lang="en" dir="auto">Make copies of a template</h2><ol class="resource-flow" dir="ltr" translate="no"><li><span>Deployment web</span></li><li class="flow-focus"><span>ReplicaSet</span></li><li><span>Pod A</span><span>Pod B</span></li></ol><p lang="en" dir="auto">The Deployment describes a Pod template and the required replica count. Its ReplicaSet creates Pods with the template label app=web.</p><pre dir="ltr" translate="no"><code><b>replicas</b>: 2
+<b>selector</b>:
+<b>  matchLabels</b>:
+<b>    app</b>: web</code></pre></section><section id="reconcile" class="diagram-stage"><h2 lang="en" dir="auto">Close the gap</h2><ol class="resource-flow" dir="ltr" translate="no"><li><span>replicas = 2</span></li><li><span>A ✓</span><span>B ×</span></li><li class="flow-focus"><span>A ✓</span><span>C …</span></li></ol><p lang="en" dir="auto">Suppose Pod B disappears. The ReplicaSet sees one Pod for a target of two and creates Pod C. Readiness may take longer than creating the replacement.</p><div class="replica-demo" hidden><label><code>spec.replicas</code> <select dir="ltr"><option>1</option><option selected>2</option><option>3</option><option>4</option></select></label><button type="button">Intambwe +1</button><output dir="ltr" aria-live="polite"></output></div><pre dir="ltr" translate="no"><code><b>kubectl</b> -n wikifig-lab get deployment,rs,pods</code></pre></section><p class="reference">Ishingiro ry&#x27;insanganyamatsiko · <a href="https://kubernetes.io/docs/concepts/workloads/controllers/deployment/">Kubernetes Docs</a></p><nav class="paging"><a href="/w3school/rn/k8s/pods/"><small>Icigwa c&#x27;imbere</small><span lang="en" dir="auto">What does a Pod share?</span></a><a href="/w3school/rn/k8s/service/"><small>Icigwa gikurikira</small><span lang="en" dir="auto">Give changing Pods a stable address</span></a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

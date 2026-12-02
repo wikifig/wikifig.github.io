@@ -1,0 +1,149 @@
+{
+  "en": {
+    "web": "Web development",
+    "code": "Programming languages",
+    "cloud": "Cloud infrastructure",
+    "search": "Search courses or topics",
+    "empty": "No matching courses"
+  },
+  "zh-Hans": {
+    "web": "网页开发",
+    "code": "编程语言",
+    "cloud": "云基础设施",
+    "search": "搜索课程或知识点",
+    "empty": "没有找到匹配的课程"
+  },
+  "zh-Hant": {
+    "web": "網頁開發",
+    "code": "程式語言",
+    "cloud": "雲端基礎設施",
+    "search": "搜尋課程或知識點",
+    "empty": "找不到相符的課程"
+  },
+  "ja": {
+    "web": "ウェブ開発",
+    "code": "プログラミング言語",
+    "cloud": "クラウド基盤",
+    "search": "コースやトピックを検索",
+    "empty": "一致するコースがありません"
+  },
+  "ko": {
+    "web": "웹 개발",
+    "code": "프로그래밍 언어",
+    "cloud": "클라우드 인프라",
+    "search": "강좌 또는 주제 검색",
+    "empty": "일치하는 강좌가 없습니다"
+  },
+  "es": {
+    "web": "Desarrollo web",
+    "code": "Lenguajes de programación",
+    "cloud": "Infraestructura en la nube",
+    "search": "Buscar cursos o temas",
+    "empty": "No se encontraron cursos"
+  },
+  "de": {
+    "web": "Webentwicklung",
+    "code": "Programmiersprachen",
+    "cloud": "Cloud-Infrastruktur",
+    "search": "Kurse oder Themen suchen",
+    "empty": "Keine passenden Kurse"
+  },
+  "fr": {
+    "web": "Développement web",
+    "code": "Langages de programmation",
+    "cloud": "Infrastructure cloud",
+    "search": "Rechercher un cours ou un sujet",
+    "empty": "Aucun cours correspondant"
+  },
+  "pt": {
+    "web": "Desenvolvimento web",
+    "code": "Linguagens de programação",
+    "cloud": "Infraestrutura de nuvem",
+    "search": "Buscar cursos ou tópicos",
+    "empty": "Nenhum curso encontrado"
+  },
+  "it": {
+    "web": "Sviluppo web",
+    "code": "Linguaggi di programmazione",
+    "cloud": "Infrastruttura cloud",
+    "search": "Cerca corsi o argomenti",
+    "empty": "Nessun corso trovato"
+  },
+  "ru": {
+    "web": "Веб-разработка",
+    "code": "Языки программирования",
+    "cloud": "Облачная инфраструктура",
+    "search": "Поиск курсов и тем",
+    "empty": "Курсы не найдены"
+  },
+  "ar": {
+    "web": "تطوير الويب",
+    "code": "لغات البرمجة",
+    "cloud": "البنية التحتية السحابية",
+    "search": "ابحث عن دورة أو موضوع",
+    "empty": "لم يتم العثور على دورات"
+  },
+  "hi": {
+    "web": "वेब विकास",
+    "code": "प्रोग्रामिंग भाषाएँ",
+    "cloud": "क्लाउड इन्फ्रास्ट्रक्चर",
+    "search": "पाठ्यक्रम या विषय खोजें",
+    "empty": "कोई पाठ्यक्रम नहीं मिला"
+  },
+  "tr": {
+    "web": "Web geliştirme",
+    "code": "Programlama dilleri",
+    "cloud": "Bulut altyapısı",
+    "search": "Kurs veya konu ara",
+    "empty": "Eşleşen kurs yok"
+  },
+  "nl": {
+    "web": "Webontwikkeling",
+    "code": "Programmeertalen",
+    "cloud": "Cloudinfrastructuur",
+    "search": "Zoek cursussen of onderwerpen",
+    "empty": "Geen cursussen gevonden"
+  },
+  "pl": {
+    "web": "Tworzenie stron",
+    "code": "Języki programowania",
+    "cloud": "Infrastruktura chmurowa",
+    "search": "Szukaj kursów lub tematów",
+    "empty": "Brak pasujących kursów"
+  },
+  "vi": {
+    "web": "Phát triển web",
+    "code": "Ngôn ngữ lập trình",
+    "cloud": "Hạ tầng đám mây",
+    "search": "Tìm khóa học hoặc chủ đề",
+    "empty": "Không tìm thấy khóa học"
+  },
+  "id": {
+    "web": "Pengembangan web",
+    "code": "Bahasa pemrograman",
+    "cloud": "Infrastruktur awan",
+    "search": "Cari kursus atau topik",
+    "empty": "Tidak ada kursus yang cocok"
+  },
+  "uk": {
+    "web": "Веброзробка",
+    "code": "Мови програмування",
+    "cloud": "Хмарна інфраструктура",
+    "search": "Пошук курсів або тем",
+    "empty": "Курсів не знайдено"
+  },
+  "fa": {
+    "web": "توسعهٔ وب",
+    "code": "زبان‌های برنامه‌نویسی",
+    "cloud": "زیرساخت ابری",
+    "search": "جستجوی دوره یا موضوع",
+    "empty": "دوره‌ای پیدا نشد"
+  },
+  "yue": {
+    "web": "網頁開發",
+    "code": "程式語言",
+    "cloud": "雲端基礎設施",
+    "search": "搜尋課程或知識點",
+    "empty": "找不到相符的課程"
+  }
+}

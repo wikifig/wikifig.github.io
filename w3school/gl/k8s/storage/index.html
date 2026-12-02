@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="gl" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="robots" content="noindex,follow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>Which data survives a new Pod? · Kubernetes in pictures · WikiFig</title>
+<meta name="description" content="Containers in a Pod can share an emptyDir. Its files survive a container restart in that Pod. They are removed when the Pod is removed from the node.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/en/k8s/storage/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<link rel="stylesheet" href="/w3school/assets/diagram.css?v=32a5ac0252ad">
+<script defer src="/w3school/assets/diagram.js?v=bd5934339b9e"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/gl/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/gl/k8s/">Kubernetes</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/gl/k8s/storage/">Which data survives a new Pod?</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="Esquema do curso"><i class="sidebar-icon" aria-hidden="true"></i><span>Esquema do curso</span></summary><nav aria-label="Esquema do curso"><a class="lesson-link" href="/w3school/gl/k8s/"><span>Visión xeral do curso</span></a><section><h3>Leccións I</h3><a class="lesson-link" href="/w3school/gl/k8s/cluster/"><span class="ordinal">01</span><span lang="en" dir="auto">Who runs a container?</span></a><a class="lesson-link" href="/w3school/gl/k8s/pods/"><span class="ordinal">02</span><span lang="en" dir="auto">What does a Pod share?</span></a><a class="lesson-link" href="/w3school/gl/k8s/deployment/"><span class="ordinal">03</span><span lang="en" dir="auto">Keep two replicas running</span></a><a class="lesson-link" href="/w3school/gl/k8s/service/"><span class="ordinal">04</span><span lang="en" dir="auto">Give changing Pods a stable address</span></a></section><section><h3>Leccións II</h3><a class="lesson-link" href="/w3school/gl/k8s/configuration/"><span class="ordinal">05</span><span lang="en" dir="auto">Separate settings from the image</span></a><a class="lesson-link" href="/w3school/gl/k8s/resources/"><span class="ordinal">06</span><span lang="en" dir="auto">Fit a workload onto a node</span></a><a class="lesson-link" href="/w3school/gl/k8s/health/"><span class="ordinal">07</span><span lang="en" dir="auto">Decide when a Pod can serve</span></a><a class="lesson-link" href="/w3school/gl/k8s/storage/" aria-current="page"><span class="ordinal">08</span><span lang="en" dir="auto">Which data survives a new Pod?</span></a><div class="topic-links" role="group" aria-label="Temas deste capítulo" lang="en" dir="auto"><a class="" href="#temporary">Follow a scratch file</a><a class="" href="#claim">Mount persistent storage</a></div></section><section><h3>Leccións III</h3><a class="lesson-link" href="/w3school/gl/k8s/rollout/"><span class="ordinal">09</span><span lang="en" dir="auto">Scale and roll out an update</span></a><a class="lesson-link" href="/w3school/gl/k8s/diagnostics/"><span class="ordinal">10</span><span lang="en" dir="auto">Find the first broken link</span></a><a class="lesson-link" href="/w3school/gl/k8s/web-lab/"><span class="ordinal">11</span><span lang="en" dir="auto">Deploy a two-replica website</span></a></section></nav></details><main class="course-content"><div class="course-translation"><span lang="en">English</span> → <button type="button" hidden>galego</button> <a class="" href="https://translate.google.com/translate?sl=en&amp;tl=gl&amp;u=https%3A%2F%2Fwikifig.github.io%2Fw3school%2Fen%2Fk8s%2Fstorage%2F">galego · Google Translate</a></div><header class="lesson-head"><h1 lang="en" dir="auto">Which data survives a new Pod?</h1></header><nav class="diagram-steps" aria-label="Paso"><a href="#temporary"><small>01</small> <span lang="en" dir="auto">Follow a scratch file</span></a><a href="#claim"><small>02</small> <span lang="en" dir="auto">Mount persistent storage</span></a></nav><section id="temporary" class="diagram-stage"><h2 lang="en" dir="auto">Follow a scratch file</h2><ol class="resource-flow" dir="ltr" translate="no"><li><span>Pod A</span></li><li><span>container 1</span><span>container 2</span></li><li class="flow-focus"><span>emptyDir</span></li></ol><p lang="en" dir="auto">Containers in a Pod can share an emptyDir. Its files survive a container restart in that Pod. They are removed when the Pod is removed from the node.</p><pre dir="ltr" translate="no"><code><b>volumes</b>:
+<b>  - name</b>: scratch
+<b>    emptyDir</b>: {}</code></pre></section><section id="claim" class="diagram-stage"><h2 lang="en" dir="auto">Mount persistent storage</h2><ol class="resource-flow" dir="ltr" translate="no"><li><span>Pod B</span></li><li class="flow-focus"><span>PVC data</span></li><li><span>PV</span></li></ol><p lang="en" dir="auto">A PVC requests storage and binds to a matching PV. A replacement Pod mounting the same claim can read the data again, subject to the volume access mode and placement constraints.</p><pre dir="ltr" translate="no"><code><b>volumes</b>:
+<b>  - name</b>: records
+<b>    persistentVolumeClaim</b>:
+<b>      claimName</b>: data</code></pre></section><p class="reference">Referencia do tema · <a href="https://kubernetes.io/docs/concepts/storage/persistent-volumes/">Kubernetes Docs</a></p><nav class="paging"><a href="/w3school/gl/k8s/health/"><small>Lección anterior</small><span lang="en" dir="auto">Decide when a Pod can serve</span></a><a href="/w3school/gl/k8s/rollout/"><small>Próxima lección</small><span lang="en" dir="auto">Scale and roll out an update</span></a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

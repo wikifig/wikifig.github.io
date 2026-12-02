@@ -1,4 +1,7 @@
 {
+  "category": "code",
+  "symbol": "Go",
+  "terms": ["slice", "goroutine", "channel"],
   "id": "go",
   "label": "Go",
   "format": "trace",

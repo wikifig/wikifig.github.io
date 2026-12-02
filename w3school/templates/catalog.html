@@ -1,9 +1,11 @@
-<header class="catalog-heading">
+<header class="directory-heading">
   <h1 lang="en" dir="ltr">W3School</h1>
-  <p>$intro</p>
+  <label class="course-search" hidden><i aria-hidden="true"></i><input type="search" aria-label="$search" placeholder="$search"></label>
 </header>
-<section class="catalog-section">
-  <h2>$available</h2>
-  <div class="project-courses">$cards</div>
-</section>
+<div class="directory" id="courses">
+  <nav class="subject-nav" aria-label="$available">$navigation</nav>
+  <div class="directory-results">$sections
+    <p class="directory-empty" role="status" hidden>$empty <button type="button">$reset</button></p>
+  </div>
+</div>
 $roadmap

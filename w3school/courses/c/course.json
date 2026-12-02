@@ -1,4 +1,7 @@
 {
+  "category": "code",
+  "symbol": "C",
+  "terms": ["stdio", "struct", "malloc"],
   "id": "c",
   "label": "C",
   "format": "trace",

@@ -17,3 +17,5 @@ HTML 课程顺序、入门实验与测验在 `w3school/courses/html/course.json`
 C、C++ 和 Go 课程分别维护在 `w3school/courses/c/`、`cpp/` 和 `go/`。各自的 `course.json` 保存中英文讲解、可运行的完整程序、样例输入输出和逐步状态。每一步的 `at` 对应源码中的表达式，`cells` 记录该步完成时的值。其他静态译文在同目录的 `locales/`。运行同一条构建命令即可更新课程页及可下载源码。安装 C17、C++17 编译器和 Go 1.21 或更高版本后，可执行 `python3 w3school/check_programs.py` 逐例核对输出。
 
 三门课程沿用全站语言选择。尚无站内译文时，页面显示英文讲解并提供目标语言的 Google 翻译入口。支持本机翻译的浏览器可直接翻译讲解，源码与状态图中的变量保留原文。
+
+课程目录按 `course.json` 的 `category` 分组，`symbol` 和 `terms` 分别设置图标文字与知识点。新增分类的名称放在 `w3school/catalog/subjects.json`。Kubernetes 课程使用 `diagram` 格式，每个步骤包含讲解、资源关系图和示例，实操清单位于 `w3school/courses/k8s/web.yaml`。

@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="be" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="robots" content="noindex,follow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>Find the first broken link · Kubernetes in pictures · WikiFig</title>
+<meta name="description" content="Start with scheduling events. When they report Insufficient cpu, compare requests with node capacity. Once assigned, check container events for image pull or mount failures.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/en/k8s/diagnostics/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<link rel="stylesheet" href="/w3school/assets/diagram.css?v=32a5ac0252ad">
+<script defer src="/w3school/assets/diagram.js?v=bd5934339b9e"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/be/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/be/k8s/">Kubernetes</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/be/k8s/diagnostics/">Find the first broken link</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="Канспект курса"><i class="sidebar-icon" aria-hidden="true"></i><span>Канспект курса</span></summary><nav aria-label="Канспект курса"><a class="lesson-link" href="/w3school/be/k8s/"><span>Агляд курса</span></a><section><h3>Урокі I</h3><a class="lesson-link" href="/w3school/be/k8s/cluster/"><span class="ordinal">01</span><span lang="en" dir="auto">Who runs a container?</span></a><a class="lesson-link" href="/w3school/be/k8s/pods/"><span class="ordinal">02</span><span lang="en" dir="auto">What does a Pod share?</span></a><a class="lesson-link" href="/w3school/be/k8s/deployment/"><span class="ordinal">03</span><span lang="en" dir="auto">Keep two replicas running</span></a><a class="lesson-link" href="/w3school/be/k8s/service/"><span class="ordinal">04</span><span lang="en" dir="auto">Give changing Pods a stable address</span></a></section><section><h3>Урокі II</h3><a class="lesson-link" href="/w3school/be/k8s/configuration/"><span class="ordinal">05</span><span lang="en" dir="auto">Separate settings from the image</span></a><a class="lesson-link" href="/w3school/be/k8s/resources/"><span class="ordinal">06</span><span lang="en" dir="auto">Fit a workload onto a node</span></a><a class="lesson-link" href="/w3school/be/k8s/health/"><span class="ordinal">07</span><span lang="en" dir="auto">Decide when a Pod can serve</span></a><a class="lesson-link" href="/w3school/be/k8s/storage/"><span class="ordinal">08</span><span lang="en" dir="auto">Which data survives a new Pod?</span></a></section><section><h3>Урокі III</h3><a class="lesson-link" href="/w3school/be/k8s/rollout/"><span class="ordinal">09</span><span lang="en" dir="auto">Scale and roll out an update</span></a><a class="lesson-link" href="/w3school/be/k8s/diagnostics/" aria-current="page"><span class="ordinal">10</span><span lang="en" dir="auto">Find the first broken link</span></a><div class="topic-links" role="group" aria-label="Тэмы ў гэтым раздзеле" lang="en" dir="auto"><a class="" href="#pending">A Pod stays Pending</a><a class="" href="#traffic">No ready backends</a></div><a class="lesson-link" href="/w3school/be/k8s/web-lab/"><span class="ordinal">11</span><span lang="en" dir="auto">Deploy a two-replica website</span></a></section></nav></details><main class="course-content"><div class="course-translation"><span lang="en">English</span> → <button type="button" hidden>беларуская</button> <a class="" href="https://translate.google.com/translate?sl=en&amp;tl=be&amp;u=https%3A%2F%2Fwikifig.github.io%2Fw3school%2Fen%2Fk8s%2Fdiagnostics%2F">беларуская · Google Translate</a></div><header class="lesson-head"><h1 lang="en" dir="auto">Find the first broken link</h1></header><nav class="diagram-steps" aria-label="Крок"><a href="#pending"><small>01</small> <span lang="en" dir="auto">A Pod stays Pending</span></a><a href="#traffic"><small>02</small> <span lang="en" dir="auto">No ready backends</span></a></nav><section id="pending" class="diagram-stage"><h2 lang="en" dir="auto">A Pod stays Pending</h2><ol class="resource-flow" dir="ltr" translate="no"><li><span>Pending</span></li><li class="flow-focus"><span>Events</span></li><li><span>FailedScheduling</span><span>FailedMount</span><span>ErrImagePull</span></li></ol><p lang="en" dir="auto">Start with scheduling events. When they report Insufficient cpu, compare requests with node capacity. Once assigned, check container events for image pull or mount failures.</p><pre dir="ltr" translate="no"><code><b>kubectl</b> -n wikifig-lab describe pods -l app=web</code></pre></section><section id="traffic" class="diagram-stage"><h2 lang="en" dir="auto">No ready backends</h2><ol class="resource-flow" dir="ltr" translate="no"><li><span>Service selector</span></li><li class="flow-focus"><span>Pod labels</span></li><li><span>Ready endpoints</span></li></ol><p lang="en" dir="auto">Compare Service selectors with Pod labels, then inspect EndpointSlices and readiness. If the application keeps crashing, read the previous container logs.</p><pre dir="ltr" translate="no"><code><b>kubectl</b> -n wikifig-lab get pods --show-labels
+<b>kubectl</b> -n wikifig-lab get endpointslices
+<b>kubectl</b> -n wikifig-lab logs -l app=web --previous</code></pre></section><p class="reference">Даведка па тэме · <a href="https://kubernetes.io/docs/tasks/debug/debug-application/">Kubernetes Docs</a></p><nav class="paging"><a href="/w3school/be/k8s/rollout/"><small>Папярэдні ўрок</small><span lang="en" dir="auto">Scale and roll out an update</span></a><a href="/w3school/be/k8s/web-lab/"><small>Наступны ўрок</small><span lang="en" dir="auto">Deploy a two-replica website</span></a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

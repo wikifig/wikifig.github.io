@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="zh-Hans" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>从现象定位故障 · Kubernetes 图解教程 · WikiFig</title>
+<meta name="description" content="先查看调度事件。若提示 Insufficient cpu，就对照请求量与节点可用容量。已分配节点时，再看拉取镜像或挂载卷是否失败。">
+<link rel="canonical" href="https://wikifig.github.io/w3school/zh-Hans/k8s/diagnostics/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<link rel="stylesheet" href="/w3school/assets/diagram.css?v=32a5ac0252ad">
+<script defer src="/w3school/assets/diagram.js?v=bd5934339b9e"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/zh-Hans/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/zh-Hans/k8s/">Kubernetes</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/zh-Hans/k8s/diagnostics/">从现象定位故障</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="课程目录"><i class="sidebar-icon" aria-hidden="true"></i><span>课程目录</span></summary><nav aria-label="课程目录"><a class="lesson-link" href="/w3school/zh-Hans/k8s/"><span>课程概览</span></a><section><h3>集群与工作负载</h3><a class="lesson-link" href="/w3school/zh-Hans/k8s/cluster/"><span class="ordinal">01</span><span>谁让容器跑起来？</span></a><a class="lesson-link" href="/w3school/zh-Hans/k8s/pods/"><span class="ordinal">02</span><span>一个 Pod 里共享什么？</span></a><a class="lesson-link" href="/w3school/zh-Hans/k8s/deployment/"><span class="ordinal">03</span><span>怎样保持两个副本？</span></a><a class="lesson-link" href="/w3school/zh-Hans/k8s/service/"><span class="ordinal">04</span><span>用稳定地址访问一组 Pod</span></a></section><section><h3>配置与资源</h3><a class="lesson-link" href="/w3school/zh-Hans/k8s/configuration/"><span class="ordinal">05</span><span>把配置从镜像中分离</span></a><a class="lesson-link" href="/w3school/zh-Hans/k8s/resources/"><span class="ordinal">06</span><span>节点还能放下这个 Pod 吗？</span></a><a class="lesson-link" href="/w3school/zh-Hans/k8s/health/"><span class="ordinal">07</span><span>什么时候可以接收流量？</span></a><a class="lesson-link" href="/w3school/zh-Hans/k8s/storage/"><span class="ordinal">08</span><span>Pod 换了，数据还在吗？</span></a></section><section><h3>运维与实战</h3><a class="lesson-link" href="/w3school/zh-Hans/k8s/rollout/"><span class="ordinal">09</span><span>扩容与滚动更新</span></a><a class="lesson-link" href="/w3school/zh-Hans/k8s/diagnostics/" aria-current="page"><span class="ordinal">10</span><span>从现象定位故障</span></a><div class="topic-links" role="group" aria-label="本章知识点"><a class="" href="#pending">Pod 一直 Pending</a><a class="" href="#traffic">服务没有就绪后端</a></div><a class="lesson-link" href="/w3school/zh-Hans/k8s/web-lab/"><span class="ordinal">11</span><span>动手部署一个双副本网站</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>从现象定位故障</h1></header><nav class="diagram-steps" aria-label="步骤"><a href="#pending"><small>01</small> <span>Pod 一直 Pending</span></a><a href="#traffic"><small>02</small> <span>服务没有就绪后端</span></a></nav><section id="pending" class="diagram-stage"><h2>Pod 一直 Pending</h2><ol class="resource-flow" dir="ltr" translate="no"><li><span>Pending</span></li><li class="flow-focus"><span>Events</span></li><li><span>FailedScheduling</span><span>FailedMount</span><span>ErrImagePull</span></li></ol><p>先查看调度事件。若提示 Insufficient cpu，就对照请求量与节点可用容量。已分配节点时，再看拉取镜像或挂载卷是否失败。</p><pre dir="ltr" translate="no"><code><b>kubectl</b> -n wikifig-lab describe pods -l app=web</code></pre></section><section id="traffic" class="diagram-stage"><h2>服务没有就绪后端</h2><ol class="resource-flow" dir="ltr" translate="no"><li><span>Service selector</span></li><li class="flow-focus"><span>Pod labels</span></li><li><span>Ready endpoints</span></li></ol><p>先核对 Service 选择器与 Pod 标签，再查看 EndpointSlice 和就绪状态。如果应用反复崩溃，可读取上一次容器的日志。</p><pre dir="ltr" translate="no"><code><b>kubectl</b> -n wikifig-lab get pods --show-labels
+<b>kubectl</b> -n wikifig-lab get endpointslices
+<b>kubectl</b> -n wikifig-lab logs -l app=web --previous</code></pre></section><p class="reference">选题参考 · <a href="https://kubernetes.io/docs/tasks/debug/debug-application/">Kubernetes Docs</a></p><nav class="paging"><a href="/w3school/zh-Hans/k8s/rollout/"><small>上一课</small>扩容与滚动更新</a><a href="/w3school/zh-Hans/k8s/web-lab/"><small>下一课</small>动手部署一个双副本网站</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

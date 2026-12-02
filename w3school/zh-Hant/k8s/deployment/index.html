@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="zh-Hant" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>怎樣保持兩個副本？ · Kubernetes 圖解教程 · WikiFig</title>
+<meta name="description" content="Deployment 定義 Pod 模板和副本數。它管理的 ReplicaSet 用這個模板創建 Pod，每個 Pod 都帶有 app=web 標籤。">
+<link rel="canonical" href="https://wikifig.github.io/w3school/zh-Hant/k8s/deployment/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<link rel="stylesheet" href="/w3school/assets/diagram.css?v=32a5ac0252ad">
+<script defer src="/w3school/assets/diagram.js?v=bd5934339b9e"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/zh-Hant/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/zh-Hant/k8s/">Kubernetes</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/zh-Hant/k8s/deployment/">怎樣保持兩個副本？</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="課程目錄"><i class="sidebar-icon" aria-hidden="true"></i><span>課程目錄</span></summary><nav aria-label="課程目錄"><a class="lesson-link" href="/w3school/zh-Hant/k8s/"><span>課程概覽</span></a><section><h3>叢集與工作負載</h3><a class="lesson-link" href="/w3school/zh-Hant/k8s/cluster/"><span class="ordinal">01</span><span>誰讓容器跑起來？</span></a><a class="lesson-link" href="/w3school/zh-Hant/k8s/pods/"><span class="ordinal">02</span><span>一個 Pod 裡共享什麼？</span></a><a class="lesson-link" href="/w3school/zh-Hant/k8s/deployment/" aria-current="page"><span class="ordinal">03</span><span>怎樣保持兩個副本？</span></a><div class="topic-links" role="group" aria-label="本章知識點"><a class="" href="#template">從模板創建副本</a><a class="" href="#reconcile">補齊副本</a></div><a class="lesson-link" href="/w3school/zh-Hant/k8s/service/"><span class="ordinal">04</span><span>用穩定地址訪問一組 Pod</span></a></section><section><h3>設定與資源</h3><a class="lesson-link" href="/w3school/zh-Hant/k8s/configuration/"><span class="ordinal">05</span><span>把配置從映像檔中分離</span></a><a class="lesson-link" href="/w3school/zh-Hant/k8s/resources/"><span class="ordinal">06</span><span>節點還能放下這個 Pod 嗎？</span></a><a class="lesson-link" href="/w3school/zh-Hant/k8s/health/"><span class="ordinal">07</span><span>甚麼時候可以接收流量？</span></a><a class="lesson-link" href="/w3school/zh-Hant/k8s/storage/"><span class="ordinal">08</span><span>Pod 換了，數據還在嗎？</span></a></section><section><h3>維運與實作</h3><a class="lesson-link" href="/w3school/zh-Hant/k8s/rollout/"><span class="ordinal">09</span><span>擴容與滾動更新</span></a><a class="lesson-link" href="/w3school/zh-Hant/k8s/diagnostics/"><span class="ordinal">10</span><span>從現象定位故障</span></a><a class="lesson-link" href="/w3school/zh-Hant/k8s/web-lab/"><span class="ordinal">11</span><span>動手部署一個雙副本網站</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>怎樣保持兩個副本？</h1></header><nav class="diagram-steps" aria-label="步驟"><a href="#template"><small>01</small> <span>從模板創建副本</span></a><a href="#reconcile"><small>02</small> <span>補齊副本</span></a></nav><section id="template" class="diagram-stage"><h2>從模板創建副本</h2><ol class="resource-flow" dir="ltr" translate="no"><li><span>Deployment web</span></li><li class="flow-focus"><span>ReplicaSet</span></li><li><span>Pod A</span><span>Pod B</span></li></ol><p>Deployment 定義 Pod 模板和副本數。它管理的 ReplicaSet 用這個模板創建 Pod，每個 Pod 都帶有 app=web 標籤。</p><pre dir="ltr" translate="no"><code><b>replicas</b>: 2
+<b>selector</b>:
+<b>  matchLabels</b>:
+<b>    app</b>: web</code></pre></section><section id="reconcile" class="diagram-stage"><h2>補齊副本</h2><ol class="resource-flow" dir="ltr" translate="no"><li><span>replicas = 2</span></li><li><span>A ✓</span><span>B ×</span></li><li class="flow-focus"><span>A ✓</span><span>C …</span></li></ol><p>假設 Pod B 消失。ReplicaSet 發現只剩一個副本，便創建 Pod C 補齊第二個。新 Pod 通過就緒檢查後才能接流量。</p><div class="replica-demo" hidden><label><code>spec.replicas</code> <select dir="ltr"><option>1</option><option selected>2</option><option>3</option><option>4</option></select></label><button type="button">下一步</button><output dir="ltr" aria-live="polite"></output></div><pre dir="ltr" translate="no"><code><b>kubectl</b> -n wikifig-lab get deployment,rs,pods</code></pre></section><p class="reference">選題參考 · <a href="https://kubernetes.io/docs/concepts/workloads/controllers/deployment/">Kubernetes Docs</a></p><nav class="paging"><a href="/w3school/zh-Hant/k8s/pods/"><small>上一課</small>一個 Pod 裡共享什麼？</a><a href="/w3school/zh-Hant/k8s/service/"><small>下一課</small>用穩定地址訪問一組 Pod</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

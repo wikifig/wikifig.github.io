@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="zh-Hant" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>動手部署一個雙副本網站 · Kubernetes 圖解教程 · WikiFig</title>
+<meta name="description" content="準備好本地練習叢集和已配置的 kubectl，下載本節的 web.yaml。先確認當前上下文指向練習叢集，再應用清單，一次創建命名空間、ConfigMap、Deployment 和 Service。">
+<link rel="canonical" href="https://wikifig.github.io/w3school/zh-Hant/k8s/web-lab/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<link rel="stylesheet" href="/w3school/assets/diagram.css?v=32a5ac0252ad">
+<script defer src="/w3school/assets/diagram.js?v=bd5934339b9e"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/zh-Hant/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/zh-Hant/k8s/">Kubernetes</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/zh-Hant/k8s/web-lab/">動手部署一個雙副本網站</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="課程目錄"><i class="sidebar-icon" aria-hidden="true"></i><span>課程目錄</span></summary><nav aria-label="課程目錄"><a class="lesson-link" href="/w3school/zh-Hant/k8s/"><span>課程概覽</span></a><section><h3>叢集與工作負載</h3><a class="lesson-link" href="/w3school/zh-Hant/k8s/cluster/"><span class="ordinal">01</span><span>誰讓容器跑起來？</span></a><a class="lesson-link" href="/w3school/zh-Hant/k8s/pods/"><span class="ordinal">02</span><span>一個 Pod 裡共享什麼？</span></a><a class="lesson-link" href="/w3school/zh-Hant/k8s/deployment/"><span class="ordinal">03</span><span>怎樣保持兩個副本？</span></a><a class="lesson-link" href="/w3school/zh-Hant/k8s/service/"><span class="ordinal">04</span><span>用穩定地址訪問一組 Pod</span></a></section><section><h3>設定與資源</h3><a class="lesson-link" href="/w3school/zh-Hant/k8s/configuration/"><span class="ordinal">05</span><span>把配置從映像檔中分離</span></a><a class="lesson-link" href="/w3school/zh-Hant/k8s/resources/"><span class="ordinal">06</span><span>節點還能放下這個 Pod 嗎？</span></a><a class="lesson-link" href="/w3school/zh-Hant/k8s/health/"><span class="ordinal">07</span><span>甚麼時候可以接收流量？</span></a><a class="lesson-link" href="/w3school/zh-Hant/k8s/storage/"><span class="ordinal">08</span><span>Pod 換了，數據還在嗎？</span></a></section><section><h3>維運與實作</h3><a class="lesson-link" href="/w3school/zh-Hant/k8s/rollout/"><span class="ordinal">09</span><span>擴容與滾動更新</span></a><a class="lesson-link" href="/w3school/zh-Hant/k8s/diagnostics/"><span class="ordinal">10</span><span>從現象定位故障</span></a><a class="lesson-link" href="/w3school/zh-Hant/k8s/web-lab/" aria-current="page"><span class="ordinal">11</span><span>動手部署一個雙副本網站</span></a><div class="topic-links" role="group" aria-label="本章知識點"><a class="" href="#apply">應用清單</a><a class="" href="#visit">打開網站</a><a class="" href="#observe">觀察擴容結果</a><a class="" href="#clean-up">清理練習環境</a></div></section></nav></details><main class="course-content"><header class="lesson-head"><h1>動手部署一個雙副本網站</h1></header><nav class="diagram-steps" aria-label="步驟"><a href="#apply"><small>01</small> <span>應用清單</span></a><a href="#visit"><small>02</small> <span>打開網站</span></a><a href="#observe"><small>03</small> <span>觀察擴容結果</span></a><a href="#clean-up"><small>04</small> <span>清理練習環境</span></a></nav><section id="apply" class="diagram-stage"><h2>應用清單</h2><ol class="resource-flow" dir="ltr" translate="no"><li><span>web.yaml</span></li><li class="flow-focus"><span>wikifig-lab</span></li><li><span>ConfigMap</span><span>Deployment</span><span>Service</span></li></ol><p>準備好本地練習叢集和已配置的 kubectl，下載本節的 web.yaml。先確認當前上下文指向練習叢集，再應用清單，一次創建命名空間、ConfigMap、Deployment 和 Service。</p><div class="lab-resources"><a class="cta" download href="/w3school/courses/k8s/web.yaml">↓ web.yaml</a><span><a href="https://minikube.sigs.k8s.io/docs/start/">minikube</a> · <a href="https://kubernetes.io/docs/tasks/tools/#kubectl">kubectl</a></span></div><pre dir="ltr" translate="no"><code><b>kubectl</b> config current-context
+<b>kubectl</b> apply -f web.yaml
+<b>kubectl</b> -n wikifig-lab rollout status deployment/web</code></pre></section><section id="visit" class="diagram-stage"><h2>打開網站</h2><ol class="resource-flow" dir="ltr" translate="no"><li><span>localhost:8080</span></li><li class="flow-focus"><span>port-forward</span></li><li><span>Pod :80</span></li></ol><p>檢查兩個副本是否都已就緒，然後轉發本地連接埠。打開 http://localhost:8080 就能看到 Hello from WikiFig。連接埠轉發選中一個 Pod，終端會一直運行，按 Ctrl+C 可結束。</p><pre dir="ltr" translate="no"><code><b>kubectl</b> -n wikifig-lab get deployment web
+<b>kubectl</b> -n wikifig-lab port-forward service/web 8080:80</code></pre></section><section id="observe" class="diagram-stage"><h2>觀察擴容結果</h2><ol class="resource-flow" dir="ltr" translate="no"><li><span>replicas: 2</span></li><li><span>scale → 3</span></li><li class="flow-focus"><span>AVAILABLE 3</span></li></ol><p>把副本數調到三，觀察 AVAILABLE 何時變為 3。想復原實驗時，再次應用 web.yaml，清單聲明的副本數為 2。</p><pre dir="ltr" translate="no"><code><b>kubectl</b> -n wikifig-lab scale deployment/web --replicas=3
+<b>kubectl</b> -n wikifig-lab rollout status deployment/web
+<b>kubectl</b> -n wikifig-lab get deployment web</code></pre></section><section id="clean-up" class="diagram-stage"><h2>清理練習環境</h2><ol class="resource-flow" dir="ltr" translate="no"><li><span>web.yaml</span></li><li class="flow-focus"><span>Namespace wikifig-lab</span></li><li><span>Deployment ×</span><span>Service ×</span><span>ConfigMap ×</span></li></ol><p>僅在 wikifig-lab 專用於本次練習時執行。刪除這份清單也會刪除整個 wikifig-lab 命名空間及其中所有資源。先確認目前的上下文。</p><pre dir="ltr" translate="no"><code><b>kubectl</b> config current-context
+<b>kubectl</b> delete -f web.yaml</code></pre></section><p class="reference">選題參考 · <a href="https://kubernetes.io/docs/tutorials/kubernetes-basics/">Kubernetes Docs</a></p><nav class="paging"><a href="/w3school/zh-Hant/k8s/diagnostics/"><small>上一課</small>從現象定位故障</a><a class="" href="/w3school/zh-Hant/k8s/">課程概覽</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

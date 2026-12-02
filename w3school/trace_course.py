@@ -10,6 +10,7 @@ SUFFIXES = {'c': 'c', 'cpp': 'cpp', 'go': 'go'}
 
 def source_text(course, index):
     text = {key: course[key][index] for key in ('title', 'intro')}
+    text.update({key: names[index] for key, names in course.get('groupTitles', {}).items()})
     for lesson in course['lessons']:
         key = lesson['id']
         text[key] = lesson['title'][index]

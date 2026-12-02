@@ -1,4 +1,7 @@
 {
+  "category": "code",
+  "symbol": "C++",
+  "terms": ["STL", "vector", "RAII"],
   "id": "cpp",
   "label": "C++",
   "format": "trace",

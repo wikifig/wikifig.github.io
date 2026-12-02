@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="ta" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="robots" content="noindex,follow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>Fit a workload onto a node · Kubernetes in pictures · WikiFig</title>
+<meta name="description" content="The scheduler compares resource requests with allocatable capacity left after existing requests. A Pod requesting 250m of CPU fits within 400m of remaining CPU if its other constraints also fit.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/en/k8s/resources/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<link rel="stylesheet" href="/w3school/assets/diagram.css?v=32a5ac0252ad">
+<script defer src="/w3school/assets/diagram.js?v=bd5934339b9e"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/ta/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/ta/k8s/">Kubernetes</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/ta/k8s/resources/">Fit a workload onto a node</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="பாட அவுட்லைன்"><i class="sidebar-icon" aria-hidden="true"></i><span>பாட அவுட்லைன்</span></summary><nav aria-label="பாட அவுட்லைன்"><a class="lesson-link" href="/w3school/ta/k8s/"><span>பாடத்தின் கண்ணோட்டம்</span></a><section><h3>பாடங்கள் I</h3><a class="lesson-link" href="/w3school/ta/k8s/cluster/"><span class="ordinal">01</span><span lang="en" dir="auto">Who runs a container?</span></a><a class="lesson-link" href="/w3school/ta/k8s/pods/"><span class="ordinal">02</span><span lang="en" dir="auto">What does a Pod share?</span></a><a class="lesson-link" href="/w3school/ta/k8s/deployment/"><span class="ordinal">03</span><span lang="en" dir="auto">Keep two replicas running</span></a><a class="lesson-link" href="/w3school/ta/k8s/service/"><span class="ordinal">04</span><span lang="en" dir="auto">Give changing Pods a stable address</span></a></section><section><h3>பாடங்கள் II</h3><a class="lesson-link" href="/w3school/ta/k8s/configuration/"><span class="ordinal">05</span><span lang="en" dir="auto">Separate settings from the image</span></a><a class="lesson-link" href="/w3school/ta/k8s/resources/" aria-current="page"><span class="ordinal">06</span><span lang="en" dir="auto">Fit a workload onto a node</span></a><div class="topic-links" role="group" aria-label="இந்த அத்தியாயத்தில் உள்ள தலைப்புகள்" lang="en" dir="auto"><a class="" href="#requests">Reserve capacity</a><a class="" href="#limits">Reach a limit</a></div><a class="lesson-link" href="/w3school/ta/k8s/health/"><span class="ordinal">07</span><span lang="en" dir="auto">Decide when a Pod can serve</span></a><a class="lesson-link" href="/w3school/ta/k8s/storage/"><span class="ordinal">08</span><span lang="en" dir="auto">Which data survives a new Pod?</span></a></section><section><h3>பாடங்கள் III</h3><a class="lesson-link" href="/w3school/ta/k8s/rollout/"><span class="ordinal">09</span><span lang="en" dir="auto">Scale and roll out an update</span></a><a class="lesson-link" href="/w3school/ta/k8s/diagnostics/"><span class="ordinal">10</span><span lang="en" dir="auto">Find the first broken link</span></a><a class="lesson-link" href="/w3school/ta/k8s/web-lab/"><span class="ordinal">11</span><span lang="en" dir="auto">Deploy a two-replica website</span></a></section></nav></details><main class="course-content"><div class="course-translation"><span lang="en">English</span> → <button type="button" hidden>தமிழ்</button> <a class="" href="https://translate.google.com/translate?sl=en&amp;tl=ta&amp;u=https%3A%2F%2Fwikifig.github.io%2Fw3school%2Fen%2Fk8s%2Fresources%2F">தமிழ் · Google Translate</a></div><header class="lesson-head"><h1 lang="en" dir="auto">Fit a workload onto a node</h1></header><nav class="diagram-steps" aria-label="படி"><a href="#requests"><small>01</small> <span lang="en" dir="auto">Reserve capacity</span></a><a href="#limits"><small>02</small> <span lang="en" dir="auto">Reach a limit</span></a></nav><section id="requests" class="diagram-stage"><h2 lang="en" dir="auto">Reserve capacity</h2><ol class="resource-flow" dir="ltr" translate="no"><li><span>CPU 400m</span></li><li class="flow-focus"><span>request 250m</span></li><li><span>150m</span></li></ol><p lang="en" dir="auto">The scheduler compares resource requests with allocatable capacity left after existing requests. A Pod requesting 250m of CPU fits within 400m of remaining CPU if its other constraints also fit.</p><pre dir="ltr" translate="no"><code><b>resources</b>:
+<b>  requests</b>:
+<b>    cpu</b>: 250m
+<b>    memory</b>: 64Mi</code></pre></section><section id="limits" class="diagram-stage"><h2 lang="en" dir="auto">Reach a limit</h2><ol class="resource-flow" dir="ltr" translate="no"><li><span>container</span></li><li class="flow-focus"><span>CPU → throttling</span><span>memory → OOMKilled</span></li></ol><p lang="en" dir="auto">A CPU limit can throttle work. Exceeding a memory limit can lead to an OOM kill. Check the last termination reason when a container keeps restarting.</p><pre dir="ltr" translate="no"><code><b>kubectl</b> -n wikifig-lab describe pods -l app=web</code></pre></section><p class="reference">தலைப்பு குறிப்பு · <a href="https://kubernetes.io/docs/concepts/configuration/manage-resources-containers/">Kubernetes Docs</a></p><nav class="paging"><a href="/w3school/ta/k8s/configuration/"><small>முந்தைய பாடம்</small><span lang="en" dir="auto">Separate settings from the image</span></a><a href="/w3school/ta/k8s/health/"><small>அடுத்த பாடம்</small><span lang="en" dir="auto">Decide when a Pod can serve</span></a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

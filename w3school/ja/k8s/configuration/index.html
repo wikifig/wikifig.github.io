@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="ja" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>設定とイメージを分ける · 図で学ぶ Kubernetes · WikiFig</title>
+<meta name="description" content="ConfigMap に index.html を保存します。ディレクトリとしてマウントすると、このキーが nginx の公開ディレクトリ内のファイルになり、両方のレプリカから読めます。">
+<link rel="canonical" href="https://wikifig.github.io/w3school/ja/k8s/configuration/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<link rel="stylesheet" href="/w3school/assets/diagram.css?v=32a5ac0252ad">
+<script defer src="/w3school/assets/diagram.js?v=bd5934339b9e"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/ja/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/ja/k8s/">Kubernetes</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/ja/k8s/configuration/">設定とイメージを分ける</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="コース概要"><i class="sidebar-icon" aria-hidden="true"></i><span>コース概要</span></summary><nav aria-label="コース概要"><a class="lesson-link" href="/w3school/ja/k8s/"><span>コース概要</span></a><section><h3>クラスタとワークロード</h3><a class="lesson-link" href="/w3school/ja/k8s/cluster/"><span class="ordinal">01</span><span>コンテナを起動するのは誰？</span></a><a class="lesson-link" href="/w3school/ja/k8s/pods/"><span class="ordinal">02</span><span>同じ Pod の中で何を共有する？</span></a><a class="lesson-link" href="/w3school/ja/k8s/deployment/"><span class="ordinal">03</span><span>レプリカをふたつに保つ</span></a><a class="lesson-link" href="/w3school/ja/k8s/service/"><span class="ordinal">04</span><span>入れ替わる Pod に固定の宛先を用意する</span></a></section><section><h3>設定とリソース</h3><a class="lesson-link" href="/w3school/ja/k8s/configuration/" aria-current="page"><span class="ordinal">05</span><span>設定とイメージを分ける</span></a><div class="topic-links" role="group" aria-label="この章のトピック"><a class="" href="#mount">ウェブページをマウントする</a><a class="" href="#update">更新した値を読み込む</a></div><a class="lesson-link" href="/w3school/ja/k8s/resources/"><span class="ordinal">06</span><span>この Pod はノードに収まる？</span></a><a class="lesson-link" href="/w3school/ja/k8s/health/"><span class="ordinal">07</span><span>いつトラフィックを受けられる？</span></a><a class="lesson-link" href="/w3school/ja/k8s/storage/"><span class="ordinal">08</span><span>新しい Pod にどのデータが残る？</span></a></section><section><h3>運用と実習</h3><a class="lesson-link" href="/w3school/ja/k8s/rollout/"><span class="ordinal">09</span><span>スケールとローリングアップデート</span></a><a class="lesson-link" href="/w3school/ja/k8s/diagnostics/"><span class="ordinal">10</span><span>障害箇所を絞り込む</span></a><a class="lesson-link" href="/w3school/ja/k8s/web-lab/"><span class="ordinal">11</span><span>レプリカふたつのサイトを作る</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>設定とイメージを分ける</h1></header><nav class="diagram-steps" aria-label="ステップ"><a href="#mount"><small>01</small> <span>ウェブページをマウントする</span></a><a href="#update"><small>02</small> <span>更新した値を読み込む</span></a></nav><section id="mount" class="diagram-stage"><h2>ウェブページをマウントする</h2><ol class="resource-flow" dir="ltr" translate="no"><li><span>ConfigMap web-page</span></li><li class="flow-focus"><span>index.html</span></li><li><span>Pod A</span><span>Pod B</span></li></ol><p>ConfigMap に index.html を保存します。ディレクトリとしてマウントすると、このキーが nginx の公開ディレクトリ内のファイルになり、両方のレプリカから読めます。</p><pre dir="ltr" translate="no"><code><b>volumes</b>:
+<b>  - name</b>: page
+<b>    configMap</b>:
+<b>      name</b>: web-page</code></pre></section><section id="update" class="diagram-stage"><h2>更新した値を読み込む</h2><ol class="resource-flow" dir="ltr" translate="no"><li><span>ConfigMap v2</span></li><li class="flow-focus"><span>volume → index.html</span><span>env → restart</span></li></ol><p>ConfigMap をマウントしたディレクトリには時間をおいて変更が反映されます。環境変数はコンテナ起動時に決まります。機密値には Secret を使い、読み取り権限を制限します。base64 だけではデータを保護できません。</p><pre dir="ltr" translate="no"><code><b>kubectl</b> -n wikifig-lab get configmap web-page -o yaml</code></pre></section><p class="reference">トピックの参照 · <a href="https://kubernetes.io/docs/concepts/configuration/configmap/">Kubernetes Docs</a></p><nav class="paging"><a href="/w3school/ja/k8s/service/"><small>前回のレッスン</small>入れ替わる Pod に固定の宛先を用意する</a><a href="/w3school/ja/k8s/resources/"><small>次のレッスン</small>この Pod はノードに収まる？</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

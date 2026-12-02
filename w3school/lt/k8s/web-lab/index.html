@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="lt" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="robots" content="noindex,follow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>Deploy a two-replica website · Kubernetes in pictures · WikiFig</title>
+<meta name="description" content="Use an existing local practice cluster with kubectl configured. Download web.yaml here. Check your current context, then apply it to create the lab namespace, ConfigMap, Deployment and Service.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/en/k8s/web-lab/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<link rel="stylesheet" href="/w3school/assets/diagram.css?v=32a5ac0252ad">
+<script defer src="/w3school/assets/diagram.js?v=bd5934339b9e"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/lt/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/lt/k8s/">Kubernetes</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/lt/k8s/web-lab/">Deploy a two-replica website</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="Kurso metmenys"><i class="sidebar-icon" aria-hidden="true"></i><span>Kurso metmenys</span></summary><nav aria-label="Kurso metmenys"><a class="lesson-link" href="/w3school/lt/k8s/"><span>Kurso apžvalga</span></a><section><h3>Pamokos I</h3><a class="lesson-link" href="/w3school/lt/k8s/cluster/"><span class="ordinal">01</span><span lang="en" dir="auto">Who runs a container?</span></a><a class="lesson-link" href="/w3school/lt/k8s/pods/"><span class="ordinal">02</span><span lang="en" dir="auto">What does a Pod share?</span></a><a class="lesson-link" href="/w3school/lt/k8s/deployment/"><span class="ordinal">03</span><span lang="en" dir="auto">Keep two replicas running</span></a><a class="lesson-link" href="/w3school/lt/k8s/service/"><span class="ordinal">04</span><span lang="en" dir="auto">Give changing Pods a stable address</span></a></section><section><h3>Pamokos II</h3><a class="lesson-link" href="/w3school/lt/k8s/configuration/"><span class="ordinal">05</span><span lang="en" dir="auto">Separate settings from the image</span></a><a class="lesson-link" href="/w3school/lt/k8s/resources/"><span class="ordinal">06</span><span lang="en" dir="auto">Fit a workload onto a node</span></a><a class="lesson-link" href="/w3school/lt/k8s/health/"><span class="ordinal">07</span><span lang="en" dir="auto">Decide when a Pod can serve</span></a><a class="lesson-link" href="/w3school/lt/k8s/storage/"><span class="ordinal">08</span><span lang="en" dir="auto">Which data survives a new Pod?</span></a></section><section><h3>Pamokos III</h3><a class="lesson-link" href="/w3school/lt/k8s/rollout/"><span class="ordinal">09</span><span lang="en" dir="auto">Scale and roll out an update</span></a><a class="lesson-link" href="/w3school/lt/k8s/diagnostics/"><span class="ordinal">10</span><span lang="en" dir="auto">Find the first broken link</span></a><a class="lesson-link" href="/w3school/lt/k8s/web-lab/" aria-current="page"><span class="ordinal">11</span><span lang="en" dir="auto">Deploy a two-replica website</span></a><div class="topic-links" role="group" aria-label="Šio skyriaus temos" lang="en" dir="auto"><a class="" href="#apply">Deploy the manifest</a><a class="" href="#visit">Visit the website</a><a class="" href="#observe">Watch a scaling change</a><a class="" href="#clean-up">Remove the lab</a></div></section></nav></details><main class="course-content"><div class="course-translation"><span lang="en">English</span> → <button type="button" hidden>lietuvių</button> <a class="" href="https://translate.google.com/translate?sl=en&amp;tl=lt&amp;u=https%3A%2F%2Fwikifig.github.io%2Fw3school%2Fen%2Fk8s%2Fweb-lab%2F">lietuvių · Google Translate</a></div><header class="lesson-head"><h1 lang="en" dir="auto">Deploy a two-replica website</h1></header><nav class="diagram-steps" aria-label="Žingsnis"><a href="#apply"><small>01</small> <span lang="en" dir="auto">Deploy the manifest</span></a><a href="#visit"><small>02</small> <span lang="en" dir="auto">Visit the website</span></a><a href="#observe"><small>03</small> <span lang="en" dir="auto">Watch a scaling change</span></a><a href="#clean-up"><small>04</small> <span lang="en" dir="auto">Remove the lab</span></a></nav><section id="apply" class="diagram-stage"><h2 lang="en" dir="auto">Deploy the manifest</h2><ol class="resource-flow" dir="ltr" translate="no"><li><span>web.yaml</span></li><li class="flow-focus"><span>wikifig-lab</span></li><li><span>ConfigMap</span><span>Deployment</span><span>Service</span></li></ol><p lang="en" dir="auto">Use an existing local practice cluster with kubectl configured. Download web.yaml here. Check your current context, then apply it to create the lab namespace, ConfigMap, Deployment and Service.</p><div class="lab-resources"><a class="cta" download href="/w3school/courses/k8s/web.yaml">↓ web.yaml</a><span><a href="https://minikube.sigs.k8s.io/docs/start/">minikube</a> · <a href="https://kubernetes.io/docs/tasks/tools/#kubectl">kubectl</a></span></div><pre dir="ltr" translate="no"><code><b>kubectl</b> config current-context
+<b>kubectl</b> apply -f web.yaml
+<b>kubectl</b> -n wikifig-lab rollout status deployment/web</code></pre></section><section id="visit" class="diagram-stage"><h2 lang="en" dir="auto">Visit the website</h2><ol class="resource-flow" dir="ltr" translate="no"><li><span>localhost:8080</span></li><li class="flow-focus"><span>port-forward</span></li><li><span>Pod :80</span></li></ol><p lang="en" dir="auto">Check for two ready replicas, then forward a local port. Open http://localhost:8080 to see Hello from WikiFig. Port-forward selects one Pod and keeps the terminal busy until you press Ctrl+C.</p><pre dir="ltr" translate="no"><code><b>kubectl</b> -n wikifig-lab get deployment web
+<b>kubectl</b> -n wikifig-lab port-forward service/web 8080:80</code></pre></section><section id="observe" class="diagram-stage"><h2 lang="en" dir="auto">Watch a scaling change</h2><ol class="resource-flow" dir="ltr" translate="no"><li><span>replicas: 2</span></li><li><span>scale → 3</span></li><li class="flow-focus"><span>AVAILABLE 3</span></li></ol><p lang="en" dir="auto">Scale to three replicas and watch AVAILABLE reach three. To repeat the original experiment, apply web.yaml again. Its template declares two replicas.</p><pre dir="ltr" translate="no"><code><b>kubectl</b> -n wikifig-lab scale deployment/web --replicas=3
+<b>kubectl</b> -n wikifig-lab rollout status deployment/web
+<b>kubectl</b> -n wikifig-lab get deployment web</code></pre></section><section id="clean-up" class="diagram-stage"><h2 lang="en" dir="auto">Remove the lab</h2><ol class="resource-flow" dir="ltr" translate="no"><li><span>web.yaml</span></li><li class="flow-focus"><span>Namespace wikifig-lab</span></li><li><span>Deployment ×</span><span>Service ×</span><span>ConfigMap ×</span></li></ol><p lang="en" dir="auto">Use this only for a namespace dedicated to this exercise. Deleting this manifest also deletes the wikifig-lab namespace and everything in it. Check the current context first.</p><pre dir="ltr" translate="no"><code><b>kubectl</b> config current-context
+<b>kubectl</b> delete -f web.yaml</code></pre></section><p class="reference">Temos nuoroda · <a href="https://kubernetes.io/docs/tutorials/kubernetes-basics/">Kubernetes Docs</a></p><nav class="paging"><a href="/w3school/lt/k8s/diagnostics/"><small>Ankstesnė pamoka</small><span lang="en" dir="auto">Find the first broken link</span></a><a class="" href="/w3school/lt/k8s/">Kurso apžvalga</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

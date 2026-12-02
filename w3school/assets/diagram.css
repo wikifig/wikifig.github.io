@@ -1,0 +1,22 @@
+.diagram-steps {display:flex;gap:.4rem;flex-wrap:wrap;margin:1.1rem 0}
+.diagram-steps a {display:inline-flex;gap:.4rem;align-items:center;text-decoration:none;padding:.55rem .75rem;min-height:44px;border:1px solid var(--line);border-radius:.4rem}
+.diagram-steps a[aria-current] {background:#184b48;color:white;border-color:#184b48}
+.diagram-steps small {font-family:monospace}
+.diagram-stage {margin-bottom:1.1rem}
+.diagram-stage h2 {font-size:1.15rem}
+.resource-flow {display:flex;align-items:stretch;list-style:none;padding:1.35rem;gap:1.5rem;margin:.75rem 0;background:#15383b;border-radius:.7rem;background-image:radial-gradient(#355450 1px,transparent 1px);background-size:16px 16px;color:#dcefe7}
+.resource-flow li {flex:1;min-width:0;position:relative;display:grid;align-content:center;gap:.35rem}
+.resource-flow li + li::before {content:"→";position:absolute;top:50%;left:-1.5rem;width:1.5rem;text-align:center;transform:translateY(-50%);color:#a8d2c4}
+.resource-flow span {display:block;text-align:center;padding:.7rem .35rem;background:#234a49;border:1px solid #76978f;border-radius:.4rem;font:600 .88rem/1.4 ui-monospace,monospace;overflow-wrap:anywhere}
+.resource-flow .flow-focus span {color:#f9d19c;background:#364b42;border-color:#d8ac70}
+.diagram-stage p {color:var(--sub);line-height:1.65;margin:.8rem 0;max-width:72ch}
+.diagram-stage pre {margin:.65rem 0;background:#192f34;color:#e9f2e8;border-inline-start:3px solid #66a295;border-radius:.45rem;padding:1rem;white-space:pre-wrap;overflow-wrap:anywhere;font:.9rem/1.55 ui-monospace,monospace;text-align:left}
+@container(max-width:520px){.resource-flow {flex-direction:column;gap:1.3rem;padding:1rem}.resource-flow li {display:flex;justify-content:center;flex-wrap:wrap}.resource-flow li+li::before {content:"↓";top:-1.25rem;left:50%;transform:translateX(-50%)}}
+.diagram-stage pre b {color:#a4ddce;font-weight:600}
+.replica-demo {display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;background:#e4eee5;border:1px solid var(--line);padding:.75rem;border-radius:.5rem}
+.replica-demo select,.replica-demo button {border:1px solid #8ba69b;border-radius:.36rem;padding:.4rem .6rem;background:#fffef8;color:var(--ink);min-height:40px;font:inherit}
+.replica-demo button:disabled {opacity:.48;cursor:default}
+.replica-demo output {flex-basis:100%;display:flex;align-items:center;flex-wrap:wrap;gap:.4rem;font:.85rem monospace}
+.replica-demo output b {border:1px solid #91b3a3;padding:.3rem;border-radius:.3rem;background:#fffef9}
+.lab-resources {display:flex;align-items:center;gap:1rem;flex-wrap:wrap;font-size:.9rem}
+.lab-resources span {color:var(--teal)}

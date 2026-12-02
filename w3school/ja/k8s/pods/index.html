@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="ja" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>同じ Pod の中で何を共有する？ · 図で学ぶ Kubernetes · WikiFig</title>
+<meta name="description" content="Pod はノードへの配置単位です。中のコンテナは同じノードで動き、Pod の IP とポートを共有します。コンテナ間の通信には localhost を使えます。">
+<link rel="canonical" href="https://wikifig.github.io/w3school/ja/k8s/pods/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<link rel="stylesheet" href="/w3school/assets/diagram.css?v=32a5ac0252ad">
+<script defer src="/w3school/assets/diagram.js?v=bd5934339b9e"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/ja/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/ja/k8s/">Kubernetes</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/ja/k8s/pods/">同じ Pod の中で何を共有する？</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="コース概要"><i class="sidebar-icon" aria-hidden="true"></i><span>コース概要</span></summary><nav aria-label="コース概要"><a class="lesson-link" href="/w3school/ja/k8s/"><span>コース概要</span></a><section><h3>クラスタとワークロード</h3><a class="lesson-link" href="/w3school/ja/k8s/cluster/"><span class="ordinal">01</span><span>コンテナを起動するのは誰？</span></a><a class="lesson-link" href="/w3school/ja/k8s/pods/" aria-current="page"><span class="ordinal">02</span><span>同じ Pod の中で何を共有する？</span></a><div class="topic-links" role="group" aria-label="この章のトピック"><a class="" href="#network">ひとつのネットワークアドレス</a><a class="" href="#replace">Pod を置き換える</a></div><a class="lesson-link" href="/w3school/ja/k8s/deployment/"><span class="ordinal">03</span><span>レプリカをふたつに保つ</span></a><a class="lesson-link" href="/w3school/ja/k8s/service/"><span class="ordinal">04</span><span>入れ替わる Pod に固定の宛先を用意する</span></a></section><section><h3>設定とリソース</h3><a class="lesson-link" href="/w3school/ja/k8s/configuration/"><span class="ordinal">05</span><span>設定とイメージを分ける</span></a><a class="lesson-link" href="/w3school/ja/k8s/resources/"><span class="ordinal">06</span><span>この Pod はノードに収まる？</span></a><a class="lesson-link" href="/w3school/ja/k8s/health/"><span class="ordinal">07</span><span>いつトラフィックを受けられる？</span></a><a class="lesson-link" href="/w3school/ja/k8s/storage/"><span class="ordinal">08</span><span>新しい Pod にどのデータが残る？</span></a></section><section><h3>運用と実習</h3><a class="lesson-link" href="/w3school/ja/k8s/rollout/"><span class="ordinal">09</span><span>スケールとローリングアップデート</span></a><a class="lesson-link" href="/w3school/ja/k8s/diagnostics/"><span class="ordinal">10</span><span>障害箇所を絞り込む</span></a><a class="lesson-link" href="/w3school/ja/k8s/web-lab/"><span class="ordinal">11</span><span>レプリカふたつのサイトを作る</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>同じ Pod の中で何を共有する？</h1></header><nav class="diagram-steps" aria-label="ステップ"><a href="#network"><small>01</small> <span>ひとつのネットワークアドレス</span></a><a href="#replace"><small>02</small> <span>Pod を置き換える</span></a></nav><section id="network" class="diagram-stage"><h2>ひとつのネットワークアドレス</h2><ol class="resource-flow" dir="ltr" translate="no"><li><span>node-a</span></li><li class="flow-focus"><span>Pod · 10.0.0.8</span></li><li><span>app :80</span><span>helper :9000</span></li></ol><p>Pod はノードへの配置単位です。中のコンテナは同じノードで動き、Pod の IP とポートを共有します。コンテナ間の通信には localhost を使えます。</p><pre dir="ltr" translate="no"><code><b>spec</b>:
+<b>  containers</b>:
+<b>    - name</b>: web
+<b>      image</b>: nginx:stable-alpine</code></pre></section><section id="replace" class="diagram-stage"><h2>Pod を置き換える</h2><ol class="resource-flow" dir="ltr" translate="no"><li><span>Pod A · UID 01</span></li><li><span>ReplicaSet</span></li><li class="flow-focus"><span>Pod B · UID 02</span></li></ol><p>コンテナが再起動しても同じ Pod に残れます。Deployment が Pod ごと置き換える場合、新しい Pod の UID は変わり、IP も変わることがあります。</p><pre dir="ltr" translate="no"><code><b>kubectl</b> -n wikifig-lab get pods -l app=web -o wide</code></pre></section><p class="reference">トピックの参照 · <a href="https://kubernetes.io/docs/concepts/workloads/pods/">Kubernetes Docs</a></p><nav class="paging"><a href="/w3school/ja/k8s/cluster/"><small>前回のレッスン</small>コンテナを起動するのは誰？</a><a href="/w3school/ja/k8s/deployment/"><small>次のレッスン</small>レプリカをふたつに保つ</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

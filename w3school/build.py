@@ -8,6 +8,7 @@ from pathlib import Path
 from string import Template
 from urllib.parse import urlencode
 
+import diagram_course
 import trace_course
 
 ROOT = Path(__file__).resolve().parent
@@ -42,13 +43,15 @@ def asset_url(name):
     return f'/w3school/assets/{name}?v={revision}'
 
 def lesson_assets(script_name):
+    if script_name in ('catalog.js', 'diagram.js'):
+        return f'<script defer src="{asset_url(script_name)}"></script>'
     if script_name == 'trace.js':
         return (f'<link rel="stylesheet" href="{asset_url("trace.css")}">\n'
                 f'<script defer data-manual src="{asset_url("vendor/prism/prism.min.js")}"></script>\n'
                 f'<script defer src="{asset_url(script_name)}"></script>')
     return f'<script defer src="/w3school/assets/{script_name}"></script>' if script_name else ''
 
-def page(tag, route, title, description, crumbs, body, script_name=None, entry_suffix=None, fallback=False):
+def page(tag, route, title, description, crumbs, body, script_name=None, entry_suffix=None, fallback=False, stylesheet=None):
     parts = tag.split('-')
     rtl = any(part in RTL_SCRIPTS for part in parts) or parts[0] in RTL_LANGUAGES
     nav = ' <span aria-hidden="true">/</span> '.join(link(url, label) for url, label in crumbs)
@@ -57,12 +60,14 @@ def page(tag, route, title, description, crumbs, body, script_name=None, entry_s
     course_css = asset_url('course.css') if script_name == 'trace.js' else '/w3school/assets/course.css'
     write(route, PAGE.substitute(course_css=course_css, adsense_meta=meta, language=tag, direction='rtl' if rtl else 'ltr',
         title=escape(title), description=escape(description), route=canonical, breadcrumbs=nav,
-        picker=PICKER, body=body, body_attrs='' if entry_suffix is None else f' data-entry="{escape(entry_suffix)}"', script=lesson_assets(script_name)))
+        picker=PICKER, body=body, body_attrs='' if entry_suffix is None else f' data-entry="{escape(entry_suffix)}"', script=((f'<link rel="stylesheet" href="{asset_url(stylesheet)}">\n' if stylesheet else '') + lesson_assets(script_name))))
 
 def overview(course, t, base):
     lessons = course['lessons']
     copy_language = ' lang="en" dir="auto"' if t.get('_english') else ''
     cover = trace_course.cover(course) if course.get('format') == 'trace' else PLATE
+    if course.get('format') == 'diagram':
+        cover = diagram_course.flow(course['cover'], len(course['cover']) - 1)
     hero = (f'<div class="spread"><div><h1{copy_language}>{escape(t["title"])}</h1><p class="lead"{copy_language}>{escape(t["intro"])}</p>'
             + link(base + lessons[0]['id'] + '/', t['start'], 'cta') + '</div>' + cover + '</div>')
     atlas = []
@@ -177,23 +182,31 @@ def lesson_page(course, num, t, base):
         model=json.dumps(model, ensure_ascii=False).replace('<',r'\u003c'))
 
 def course_card(course, text, url, fallback=False):
-    label = escape(course['label'])
-    count = len(course['lessons'])
+    terms = ' · '.join(course.get('terms', []))
+    keywords = ' '.join([course['id'], course['label'], text['intro'], *(text[lesson['id']] for lesson in course['lessons'])])
+    lang = ' lang="en" dir="auto"' if fallback else ''
     language = ' · English' if fallback else ''
-    copy_language = ' lang="en" dir="auto"' if fallback else ''
-    return (f'<article class="course-card"><div class="catalog-cover" aria-hidden="true">'
-            f'<span class="book" dir="ltr">{label}</span></div><div class="card-copy">'
-            f'<h3{copy_language}>{link(url, text["title"])}</h3>'
-            f'<span class="lesson-total">{escape(text["lessons"])} · {count}{language}</span>'
-            f'<p{copy_language}>{escape(text["intro"])}</p>{link(url, text["openCourse"], "cta")}</div></article>')
+    return (f'<a class="course-entry" href="{escape(url)}" data-course="{escape(course["id"])}" data-search="{escape(keywords)}">'
+            f'<span class="course-symbol" aria-hidden="true" dir="ltr">{escape(course.get("symbol", course["label"]))}</span>'
+            f'<span><b{lang}>{escape(text["title"])}</b><span class="terms" dir="ltr">{escape(terms)}</span></span>'
+            f'<span class="chapter-count">{escape(text["lessons"])} · {len(course["lessons"])}{language}</span><i aria-hidden="true"></i></a>')
 
-def catalog_body(text, cards, upcoming):
+def catalog_body(text, ui, subjects, groups, upcoming):
     roadmap = ''
     if upcoming:
         items = ''.join(f'<li><bdi>{escape(name)}</bdi></li>' for name in upcoming)
         roadmap = f'<section class="catalog-section"><h2>{escape(text["planned"])}</h2><ul class="roadmap">{items}</ul></section>'
-    return CATALOG.substitute(intro=escape(text['intro']), available=escape(text['available']),
-                              cards=''.join(cards), roadmap=roadmap)
+    total = sum(len(entries) for entries in groups.values())
+    navigation = [f'<a href="#courses">{escape(text["available"])}<small>{total}</small></a>']
+    sections = []
+    for key, entries in groups.items():
+        label = escape(subjects.get(key, key))
+        navigation.append(f'<a href="#{key}">{label}<small>{len(entries)}</small></a>')
+        sections.append(f'<section class="subject" id="{key}" data-group><h2>{label}</h2>'
+                        f'<div class="subject-list">{"".join(entries)}</div></section>')
+    return CATALOG.substitute(available=escape(text['available']), search=escape(subjects['search']),
+                              reset=escape(ui['reset']), empty=escape(subjects['empty']), navigation=''.join(navigation),
+                              sections=''.join(sections), roadmap=roadmap)
 
 def translation_link(route, tag, name):
     english = route.replace('/w3school/' + tag + '/', '/w3school/en/', 1)
@@ -253,49 +266,54 @@ def build():
     urls = []
     trace_ui = load(ROOT/'catalog/trace-ui.json')
     catalog_text = load(ROOT/'catalog/languages.json')
+    subject_names = load(ROOT/'catalog/subjects.json')
     planned = load(ROOT/'catalog/planned.json')
     published = {course['id'] for course in courses}
     upcoming = [name for slug, name in planned.items() if slug not in published]
     for course in courses:
         if course.get('format') == 'trace':
             trace_course.prepare_programs(course)
-        else:
+        elif course.get('format') != 'diagram':
             prepare_atlas(course)
         course_entry(course)
     for tag in tags:
         project = f'/w3school/{tag}/'
         crumbs = [(project, 'W3School')]
-        cards = []
+        groups = {}
         html_text = load(ROOT/'courses/html/locales'/f'{tag}.json')
         for course in courses:
             slug = course['id']
             base = project + slug + '/'
             trace = course.get('format') == 'trace'
-            if trace:
+            diagram = course.get('format') == 'diagram'
+            if trace or diagram:
                 translation = trace_course.translations(course, tag)
                 fallback = translation is None
                 controls = trace_ui.get(tag) or trace_course.diagram_labels(html_text, course['label'])
                 t = html_text | controls | (trace_course.source_text(course, 0) if fallback else translation)
+                if fallback:
+                    t.update({key: controls[key] for key in course.get('groupTitles', {})})
                 t['_english'] = fallback
             else:
                 fallback = False
                 t = html_text if slug == 'html' else load(ROOT/'courses'/slug/'locales'/f'{tag}.json')
-            cards.append(course_card(course, t, base, fallback))
+            groups.setdefault(course['category'], []).append(course_card(course, t, base, fallback))
             course_crumbs = crumbs + [(base, course['label'])]
             intro = overview(course,t,base)
             if fallback:
                 intro = translation_link(base, tag, tags[tag]['name']) + intro
-            page(tag, base, t['title'], t['intro'], course_crumbs, course_layout(course, t, base, intro), fallback=fallback)
+            page(tag, base, t['title'], t['intro'], course_crumbs, course_layout(course, t, base, intro), fallback=fallback, stylesheet='diagram.css' if diagram else None)
             if not fallback:
                 urls.append(base)
             for num, lesson in enumerate(course['lessons']):
                 key = lesson['id']
                 route = base + key + '/'
                 atlas = 'topics' in lesson
-                if trace:
+                if trace or diagram:
                     paging = lesson_paging(course['lessons'], num, t, base)
-                    content = trace_course.lesson_body(course, lesson, t) + f'<nav class="paging">{paging}</nav>'
-                    script = 'trace.js'
+                    renderer = diagram_course if diagram else trace_course
+                    content = renderer.lesson_body(course, lesson, t) + f'<nav class="paging">{paging}</nav>'
+                    script = 'diagram.js' if diagram else 'trace.js'
                 elif atlas:
                     content = atlas_page(course,num,t,base)
                     script = 'atlas.js'
@@ -307,15 +325,19 @@ def build():
                 body = course_layout(course, t, base, content, active=key)
                 first = lesson['topics'][0]['id'] if atlas else '1'
                 page(tag, route, t[key] + ' · ' + t['title'], t[key+'.'+first+'.note'],
-                     course_crumbs + [(route,t[key])], body, script_name=script, fallback=fallback)
+                     course_crumbs + [(route,t[key])], body, script_name=script, fallback=fallback, stylesheet='diagram.css' if diagram else None)
                 if not fallback:
                     urls.append(route)
         copy = catalog_text[tag]
-        body = '<main>' + catalog_body(copy, cards, upcoming) + '</main>'
+        subjects = subject_names.get(tag) or subject_names.get(tag.split('-')[0])
+        if subjects is None:
+            subjects = dict(web='Web', code='Code', cloud='Cloud', search=html_text['allCourses'], empty='0 · ' + html_text['allCourses'])
+        body = '<main>' + catalog_body(copy, html_text, subjects, groups, upcoming) + '</main>'
+        description = copy['available'] + ' · ' + ', '.join(course['label'] for course in courses)
         hub_crumbs = [('/', 'WikiFig'), (project, 'W3School')]
-        page(tag, project, 'W3School · ' + copy['available'], copy['intro'], hub_crumbs, body)
+        page(tag, project, 'W3School · ' + copy['available'], description, hub_crumbs, body, script_name='catalog.js', stylesheet='catalog.css')
         if tag == 'en':
-            page(tag, '/w3school/', 'W3School · ' + copy['available'], copy['intro'], hub_crumbs, body, entry_suffix='')
+            page(tag, '/w3school/', 'W3School · ' + copy['available'], description, hub_crumbs, body, script_name='catalog.js', stylesheet='catalog.css', entry_suffix='')
             urls.append('/w3school/')
         urls.append(project)
     write_sitemaps(tags, urls)

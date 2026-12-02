@@ -1,4 +1,7 @@
 {
+  "category": "web",
+  "symbol": "</>",
+  "terms": ["DOM", "CSS", "<form>"],
   "groups": [
     "tools",
     "data",

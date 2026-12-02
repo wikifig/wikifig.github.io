@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="ndc-ZW" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="robots" content="noindex,follow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>What does a Pod share? · Kubernetes in pictures · WikiFig</title>
+<meta name="description" content="A Pod is the scheduling unit. Its containers run on the same node and share a Pod IP and network ports. Two containers in one Pod can use localhost to talk to each other.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/en/k8s/pods/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<link rel="stylesheet" href="/w3school/assets/diagram.css?v=32a5ac0252ad">
+<script defer src="/w3school/assets/diagram.js?v=bd5934339b9e"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/ndc-ZW/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/ndc-ZW/k8s/">Kubernetes</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/ndc-ZW/k8s/pods/">What does a Pod share?</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="Mutsara wekosi"><i class="sidebar-icon" aria-hidden="true"></i><span>Mutsara wekosi</span></summary><nav aria-label="Mutsara wekosi"><a class="lesson-link" href="/w3school/ndc-ZW/k8s/"><span>Kuongorora kwekosi</span></a><section><h3>Zvidzidzo I</h3><a class="lesson-link" href="/w3school/ndc-ZW/k8s/cluster/"><span class="ordinal">01</span><span lang="en" dir="auto">Who runs a container?</span></a><a class="lesson-link" href="/w3school/ndc-ZW/k8s/pods/" aria-current="page"><span class="ordinal">02</span><span lang="en" dir="auto">What does a Pod share?</span></a><div class="topic-links" role="group" aria-label="Musoro wendaa uri muchitsauko ichi ." lang="en" dir="auto"><a class="" href="#network">One network address</a><a class="" href="#replace">Replace a Pod</a></div><a class="lesson-link" href="/w3school/ndc-ZW/k8s/deployment/"><span class="ordinal">03</span><span lang="en" dir="auto">Keep two replicas running</span></a><a class="lesson-link" href="/w3school/ndc-ZW/k8s/service/"><span class="ordinal">04</span><span lang="en" dir="auto">Give changing Pods a stable address</span></a></section><section><h3>Zvidzidzo II</h3><a class="lesson-link" href="/w3school/ndc-ZW/k8s/configuration/"><span class="ordinal">05</span><span lang="en" dir="auto">Separate settings from the image</span></a><a class="lesson-link" href="/w3school/ndc-ZW/k8s/resources/"><span class="ordinal">06</span><span lang="en" dir="auto">Fit a workload onto a node</span></a><a class="lesson-link" href="/w3school/ndc-ZW/k8s/health/"><span class="ordinal">07</span><span lang="en" dir="auto">Decide when a Pod can serve</span></a><a class="lesson-link" href="/w3school/ndc-ZW/k8s/storage/"><span class="ordinal">08</span><span lang="en" dir="auto">Which data survives a new Pod?</span></a></section><section><h3>Zvidzidzo III</h3><a class="lesson-link" href="/w3school/ndc-ZW/k8s/rollout/"><span class="ordinal">09</span><span lang="en" dir="auto">Scale and roll out an update</span></a><a class="lesson-link" href="/w3school/ndc-ZW/k8s/diagnostics/"><span class="ordinal">10</span><span lang="en" dir="auto">Find the first broken link</span></a><a class="lesson-link" href="/w3school/ndc-ZW/k8s/web-lab/"><span class="ordinal">11</span><span lang="en" dir="auto">Deploy a two-replica website</span></a></section></nav></details><main class="course-content"><div class="course-translation"><span lang="en">English</span> → <button type="button" hidden>Ndau</button> <a class="" href="https://translate.google.com/translate?sl=en&amp;tl=ndc-ZW&amp;u=https%3A%2F%2Fwikifig.github.io%2Fw3school%2Fen%2Fk8s%2Fpods%2F">Ndau · Google Translate</a></div><header class="lesson-head"><h1 lang="en" dir="auto">What does a Pod share?</h1></header><nav class="diagram-steps" aria-label="Nhanho"><a href="#network"><small>01</small> <span lang="en" dir="auto">One network address</span></a><a href="#replace"><small>02</small> <span lang="en" dir="auto">Replace a Pod</span></a></nav><section id="network" class="diagram-stage"><h2 lang="en" dir="auto">One network address</h2><ol class="resource-flow" dir="ltr" translate="no"><li><span>node-a</span></li><li class="flow-focus"><span>Pod · 10.0.0.8</span></li><li><span>app :80</span><span>helper :9000</span></li></ol><p lang="en" dir="auto">A Pod is the scheduling unit. Its containers run on the same node and share a Pod IP and network ports. Two containers in one Pod can use localhost to talk to each other.</p><pre dir="ltr" translate="no"><code><b>spec</b>:
+<b>  containers</b>:
+<b>    - name</b>: web
+<b>      image</b>: nginx:stable-alpine</code></pre></section><section id="replace" class="diagram-stage"><h2 lang="en" dir="auto">Replace a Pod</h2><ol class="resource-flow" dir="ltr" translate="no"><li><span>Pod A · UID 01</span></li><li><span>ReplicaSet</span></li><li class="flow-focus"><span>Pod B · UID 02</span></li></ol><p lang="en" dir="auto">A restarted container can stay inside the same Pod. When a Deployment replaces the Pod itself, the new Pod gets its own UID and may get a different IP.</p><pre dir="ltr" translate="no"><code><b>kubectl</b> -n wikifig-lab get pods -l app=web -o wide</code></pre></section><p class="reference">Musoro wendaa · <a href="https://kubernetes.io/docs/concepts/workloads/pods/">Kubernetes Docs</a></p><nav class="paging"><a href="/w3school/ndc-ZW/k8s/cluster/"><small>Chidzidzo chapfuura .</small><span lang="en" dir="auto">Who runs a container?</span></a><a href="/w3school/ndc-ZW/k8s/deployment/"><small>Chidzidzo chinotevera</small><span lang="en" dir="auto">Keep two replicas running</span></a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

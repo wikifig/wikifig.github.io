@@ -1,0 +1,799 @@
+{
+  "id": "k8s",
+  "label": "Kubernetes",
+  "category": "cloud",
+  "symbol": "K8s",
+  "terms": [
+    "Pod",
+    "Deployment",
+    "Service",
+    "kubectl"
+  ],
+  "format": "diagram",
+  "title": [
+    "Kubernetes in pictures",
+    "Kubernetes 图解教程"
+  ],
+  "intro": [
+    "Follow a small web service from its first Pod to a rolling update. Deploy the same application in a local cluster.",
+    "从第一个 Pod 到滚动更新，跟着请求走一遍，再在本地集群部署同一个网站。"
+  ],
+  "reference": "https://kubernetes.io/docs/tutorials/kubernetes-basics/",
+  "referenceLabel": "Kubernetes Docs",
+  "groups": [
+    "fundamentals",
+    "techniques",
+    "practice"
+  ],
+  "lessons": [
+    {
+      "id": "cluster",
+      "title": [
+        "Who runs a container?",
+        "谁让容器跑起来？"
+      ],
+      "group": "fundamentals",
+      "reference": "https://kubernetes.io/docs/concepts/architecture/",
+      "topics": [
+        {
+          "id": "declare",
+          "title": [
+            "Declare the goal",
+            "声明目标"
+          ],
+          "note": [
+            "kubectl sends a manifest to the API server. The cluster records the desired state. A successful apply means the request was accepted. The containers may still be starting.",
+            "kubectl 把清单交给 API Server。集群记下期望状态。apply 成功时，请求已被接受，容器可能还在启动。"
+          ],
+          "columns": [
+            [
+              "web.yaml"
+            ],
+            [
+              "API Server"
+            ],
+            [
+              "etcd"
+            ]
+          ],
+          "focus": 1,
+          "example": "kubectl config current-context\nkubectl get nodes"
+        },
+        {
+          "id": "place",
+          "title": [
+            "Choose a node",
+            "选择节点"
+          ],
+          "note": [
+            "The scheduler looks for a node that fits a pending Pod. After assignment, the kubelet on that node asks the container runtime to start the containers.",
+            "调度器为等待中的 Pod 选择合适的节点。分配完成后，该节点的 kubelet 通知容器运行时启动容器。"
+          ],
+          "columns": [
+            [
+              "Pod · Pending"
+            ],
+            [
+              "scheduler"
+            ],
+            [
+              "node-a ",
+              "kubelet"
+            ],
+            [
+              "Pod · Running"
+            ]
+          ],
+          "focus": 2,
+          "example": "kubectl -n wikifig-lab get pods -o wide"
+        }
+      ],
+      "practice": "web-lab"
+    },
+    {
+      "id": "pods",
+      "title": [
+        "What does a Pod share?",
+        "一个 Pod 里共享什么？"
+      ],
+      "group": "fundamentals",
+      "reference": "https://kubernetes.io/docs/concepts/workloads/pods/",
+      "topics": [
+        {
+          "id": "network",
+          "title": [
+            "One network address",
+            "共用网络地址"
+          ],
+          "note": [
+            "A Pod is the scheduling unit. Its containers run on the same node and share a Pod IP and network ports. Two containers in one Pod can use localhost to talk to each other.",
+            "Pod 是调度单位。里面的容器在同一节点运行，共用 Pod IP 和端口，可通过 localhost 通信。"
+          ],
+          "columns": [
+            [
+              "node-a"
+            ],
+            [
+              "Pod · 10.0.0.8"
+            ],
+            [
+              "app :80",
+              "helper :9000"
+            ]
+          ],
+          "focus": 1,
+          "example": "spec:\n  containers:\n    - name: web\n      image: nginx:stable-alpine"
+        },
+        {
+          "id": "replace",
+          "title": [
+            "Replace a Pod",
+            "替换 Pod"
+          ],
+          "note": [
+            "A restarted container can stay inside the same Pod. When a Deployment replaces the Pod itself, the new Pod gets its own UID and may get a different IP.",
+            "容器重启时可以留在同一个 Pod 里。Deployment 替换整个 Pod 时，新 Pod 有自己的 UID，IP 也可能变化。"
+          ],
+          "columns": [
+            [
+              "Pod A · UID 01"
+            ],
+            [
+              "ReplicaSet"
+            ],
+            [
+              "Pod B · UID 02"
+            ]
+          ],
+          "focus": 2,
+          "example": "kubectl -n wikifig-lab get pods -l app=web -o wide"
+        }
+      ]
+    },
+    {
+      "id": "deployment",
+      "title": [
+        "Keep two replicas running",
+        "怎样保持两个副本？"
+      ],
+      "group": "fundamentals",
+      "reference": "https://kubernetes.io/docs/concepts/workloads/controllers/deployment/",
+      "topics": [
+        {
+          "id": "template",
+          "title": [
+            "Make copies of a template",
+            "从模板创建副本"
+          ],
+          "note": [
+            "The Deployment describes a Pod template and the required replica count. Its ReplicaSet creates Pods with the template label app=web.",
+            "Deployment 定义 Pod 模板和副本数。它管理的 ReplicaSet 用这个模板创建 Pod，每个 Pod 都带有 app=web 标签。"
+          ],
+          "columns": [
+            [
+              "Deployment web"
+            ],
+            [
+              "ReplicaSet"
+            ],
+            [
+              "Pod A",
+              "Pod B"
+            ]
+          ],
+          "focus": 1,
+          "example": "replicas: 2\nselector:\n  matchLabels:\n    app: web"
+        },
+        {
+          "id": "reconcile",
+          "title": [
+            "Close the gap",
+            "补齐副本"
+          ],
+          "note": [
+            "Suppose Pod B disappears. The ReplicaSet sees one Pod for a target of two and creates Pod C. Readiness may take longer than creating the replacement.",
+            "假设 Pod B 消失。ReplicaSet 发现只剩一个副本，便创建 Pod C 补齐第二个。新 Pod 通过就绪检查后才能接流量。"
+          ],
+          "columns": [
+            [
+              "replicas = 2"
+            ],
+            [
+              "A ✓",
+              "B ×"
+            ],
+            [
+              "A ✓",
+              "C …"
+            ]
+          ],
+          "focus": 2,
+          "example": "kubectl -n wikifig-lab get deployment,rs,pods",
+          "replicaDemo": true
+        }
+      ]
+    },
+    {
+      "id": "service",
+      "title": [
+        "Give changing Pods a stable address",
+        "用稳定地址访问一组 Pod"
+      ],
+      "group": "fundamentals",
+      "reference": "https://kubernetes.io/docs/concepts/services-networking/service/",
+      "topics": [
+        {
+          "id": "select",
+          "title": [
+            "Match the label",
+            "按标签找到后端"
+          ],
+          "note": [
+            "A Service gives clients one name and a stable cluster IP. Its selector picks Pods in the same namespace. EndpointSlices record the matching addresses and readiness.",
+            "Service 提供固定名称和集群内 IP。选择器匹配同一命名空间内的 Pod，EndpointSlice 记录后端地址及就绪状态。"
+          ],
+          "columns": [
+            [
+              "web:80"
+            ],
+            [
+              "app=web"
+            ],
+            [
+              "Pod A :80",
+              "Pod B :80"
+            ]
+          ],
+          "focus": 1,
+          "example": "kubectl -n wikifig-lab get endpointslices -l kubernetes.io/service-name=web"
+        },
+        {
+          "id": "port",
+          "title": [
+            "Follow one request",
+            "跟随一次请求"
+          ],
+          "note": [
+            "A client in the same namespace calls web:80. The Service port maps to the named targetPort http, which the Pod declares as port 80. One connection reaches one eligible backend.",
+            "同一命名空间里的客户端访问 web:80。Service 把端口映射到名为 http 的 targetPort，Pod 将它声明为 80。一次连接会到达其中一个可用后端。"
+          ],
+          "columns": [
+            [
+              "client"
+            ],
+            [
+              "web:80"
+            ],
+            [
+              "Pod B :80"
+            ]
+          ],
+          "focus": 2,
+          "example": "ports:\n  - port: 80\n    targetPort: http"
+        }
+      ]
+    },
+    {
+      "id": "configuration",
+      "title": [
+        "Separate settings from the image",
+        "把配置从镜像中分离"
+      ],
+      "group": "techniques",
+      "reference": "https://kubernetes.io/docs/concepts/configuration/configmap/",
+      "topics": [
+        {
+          "id": "mount",
+          "title": [
+            "Mount a web page",
+            "把配置挂载成网页"
+          ],
+          "note": [
+            "The ConfigMap holds index.html. Mounting it as a directory makes that key a file under the nginx document root. Both replicas can read the same page.",
+            "把 index.html 存入 ConfigMap，再将它挂载到 nginx 的网页目录。这个键就成了文件，两个副本都能读到同一份网页。"
+          ],
+          "columns": [
+            [
+              "ConfigMap web-page"
+            ],
+            [
+              "index.html"
+            ],
+            [
+              "Pod A",
+              "Pod B"
+            ]
+          ],
+          "focus": 1,
+          "example": "volumes:\n  - name: page\n    configMap:\n      name: web-page"
+        },
+        {
+          "id": "update",
+          "title": [
+            "Read a changed value",
+            "读取变化的值"
+          ],
+          "note": [
+            "A mounted ConfigMap directory receives updates after a delay. An environment variable is set at container start. Use a Secret for sensitive values and restrict who can read it. Base64 alone does not protect data.",
+            "挂载目录中的配置会在一段延迟后更新。环境变量在容器启动时确定。敏感值应放入 Secret 并限制读取权限，单靠 base64 编码不能保护数据。"
+          ],
+          "columns": [
+            [
+              "ConfigMap v2"
+            ],
+            [
+              "volume → index.html",
+              "env → restart"
+            ]
+          ],
+          "focus": 1,
+          "example": "kubectl -n wikifig-lab get configmap web-page -o yaml"
+        }
+      ]
+    },
+    {
+      "id": "resources",
+      "title": [
+        "Fit a workload onto a node",
+        "节点还能放下这个 Pod 吗？"
+      ],
+      "group": "techniques",
+      "reference": "https://kubernetes.io/docs/concepts/configuration/manage-resources-containers/",
+      "topics": [
+        {
+          "id": "requests",
+          "title": [
+            "Reserve capacity",
+            "按请求量调度"
+          ],
+          "note": [
+            "The scheduler compares resource requests with allocatable capacity left after existing requests. A Pod requesting 250m of CPU fits within 400m of remaining CPU if its other constraints also fit.",
+            "调度器用节点可分配资源减去已有请求量。若剩余 400m CPU，申请 250m 的 Pod 在 CPU 上放得下，还要满足内存等条件。"
+          ],
+          "columns": [
+            [
+              "CPU 400m"
+            ],
+            [
+              "request 250m"
+            ],
+            [
+              "150m"
+            ]
+          ],
+          "focus": 1,
+          "example": "resources:\n  requests:\n    cpu: 250m\n    memory: 64Mi"
+        },
+        {
+          "id": "limits",
+          "title": [
+            "Reach a limit",
+            "触及上限"
+          ],
+          "note": [
+            "A CPU limit can throttle work. Exceeding a memory limit can lead to an OOM kill. Check the last termination reason when a container keeps restarting.",
+            "触及 CPU 上限时执行速度可能被限制。内存超限可能触发 OOM 终止。容器反复重启时，可查看上次终止原因。"
+          ],
+          "columns": [
+            [
+              "container"
+            ],
+            [
+              "CPU → throttling",
+              "memory → OOMKilled"
+            ]
+          ],
+          "focus": 1,
+          "example": "kubectl -n wikifig-lab describe pods -l app=web"
+        }
+      ]
+    },
+    {
+      "id": "health",
+      "title": [
+        "Decide when a Pod can serve",
+        "什么时候可以接收流量？"
+      ],
+      "group": "techniques",
+      "reference": "https://kubernetes.io/docs/concepts/workloads/pods/probes/",
+      "topics": [
+        {
+          "id": "ready",
+          "title": [
+            "Open the traffic gate",
+            "就绪后接入流量"
+          ],
+          "note": [
+            "The example probes HTTP /. While readiness fails, the container can keep running, but the Pod is excluded from regular Service traffic. A successful probe can make it eligible again.",
+            "示例用 HTTP 探测 /。就绪检查失败时，容器可以继续运行，但 Pod 暂停接收普通 Service 流量。恢复就绪后可重新接入。"
+          ],
+          "columns": [
+            [
+              "Service web"
+            ],
+            [
+              "A · Ready ✓",
+              "B · NotReady ×"
+            ],
+            [
+              "A :80"
+            ]
+          ],
+          "focus": 2,
+          "example": "readinessProbe:\n  httpGet:\n    path: /\n    port: http"
+        },
+        {
+          "id": "restart",
+          "title": [
+            "Restart a stuck container",
+            "重启卡住的容器"
+          ],
+          "note": [
+            "A liveness probe that fails enough times triggers a container restart according to its restart policy. If a startup probe is configured, readiness and liveness wait for startup to succeed.",
+            "存活探针连续失败达到阈值后，kubelet 按重启策略处理容器。配置启动探针时，就绪和存活探测都会等到启动探测成功后才开始。"
+          ],
+          "columns": [
+            [
+              "startup ✓"
+            ],
+            [
+              "readiness → traffic",
+              "liveness → restart"
+            ]
+          ],
+          "focus": 1,
+          "example": "kubectl -n wikifig-lab get pods -w"
+        }
+      ]
+    },
+    {
+      "id": "storage",
+      "title": [
+        "Which data survives a new Pod?",
+        "Pod 换了，数据还在吗？"
+      ],
+      "group": "techniques",
+      "reference": "https://kubernetes.io/docs/concepts/storage/persistent-volumes/",
+      "topics": [
+        {
+          "id": "temporary",
+          "title": [
+            "Follow a scratch file",
+            "跟踪临时文件"
+          ],
+          "note": [
+            "Containers in a Pod can share an emptyDir. Its files survive a container restart in that Pod. They are removed when the Pod is removed from the node.",
+            "同一 Pod 里的容器可共用 emptyDir。容器重启后文件仍在。Pod 从节点移除时，这些文件也会被清除。"
+          ],
+          "columns": [
+            [
+              "Pod A"
+            ],
+            [
+              "container 1",
+              "container 2"
+            ],
+            [
+              "emptyDir"
+            ]
+          ],
+          "focus": 2,
+          "example": "volumes:\n  - name: scratch\n    emptyDir: {}"
+        },
+        {
+          "id": "claim",
+          "title": [
+            "Mount persistent storage",
+            "挂载持久卷"
+          ],
+          "note": [
+            "A PVC requests storage and binds to a matching PV. A replacement Pod mounting the same claim can read the data again, subject to the volume access mode and placement constraints.",
+            "PVC 申请存储并与合适的 PV 绑定。替代 Pod 挂载同一份 PVC，可再次读取数据，前提是满足卷的访问模式和挂载位置约束。"
+          ],
+          "columns": [
+            [
+              "Pod B"
+            ],
+            [
+              "PVC data"
+            ],
+            [
+              "PV"
+            ]
+          ],
+          "focus": 1,
+          "example": "volumes:\n  - name: records\n    persistentVolumeClaim:\n      claimName: data"
+        }
+      ]
+    },
+    {
+      "id": "rollout",
+      "title": [
+        "Scale and roll out an update",
+        "扩容与滚动更新"
+      ],
+      "group": "practice",
+      "reference": "https://kubernetes.io/docs/concepts/workloads/controllers/deployment/",
+      "topics": [
+        {
+          "id": "scale",
+          "title": [
+            "Add a replica",
+            "增加一个副本"
+          ],
+          "note": [
+            "Scaling from two to three keeps the same Pod template. The current ReplicaSet adds one Pod. Watch READY to see when all three can serve.",
+            "从两个副本扩到三个时，Pod 模板保持一致，当前 ReplicaSet 新建一个 Pod。观察 READY 列即可看到三个副本何时全部就绪。"
+          ],
+          "columns": [
+            [
+              "web × 2"
+            ],
+            [
+              "replicas: 3"
+            ],
+            [
+              "Pod A",
+              "Pod B",
+              "Pod C"
+            ]
+          ],
+          "focus": 2,
+          "example": "kubectl -n wikifig-lab scale deployment/web --replicas=3\nkubectl -n wikifig-lab get deployment web -w"
+        },
+        {
+          "id": "revision",
+          "title": [
+            "Replace the template",
+            "更新模板"
+          ],
+          "note": [
+            "Changing the image changes the Pod template. A rolling update grows the new ReplicaSet while scaling down the old one. Rollout status waits for completion.",
+            "修改镜像会改变 Pod 模板。滚动更新会增加新 ReplicaSet 的副本，逐步缩小旧 ReplicaSet。rollout status 用来等待这次发布完成。"
+          ],
+          "columns": [
+            [
+              "Deployment"
+            ],
+            [
+              "ReplicaSet v1 ↓",
+              "ReplicaSet v2 ↑"
+            ],
+            [
+              "v2 ✓"
+            ]
+          ],
+          "focus": 1,
+          "example": "kubectl -n wikifig-lab set image deployment/web web=nginx:alpine\nkubectl -n wikifig-lab rollout status deployment/web"
+        },
+        {
+          "id": "undo",
+          "title": [
+            "Return to an earlier revision",
+            "回到上一版本"
+          ],
+          "note": [
+            "If the new image is faulty, undo restores the previous Pod template from revision history. Data in volumes and ConfigMap contents have their own lifecycles.",
+            "新镜像有问题时，undo 可从发布历史恢复上一版 Pod 模板。卷中的数据和 ConfigMap 内容各自独立管理。"
+          ],
+          "columns": [
+            [
+              "revision 2"
+            ],
+            [
+              "rollout undo"
+            ],
+            [
+              "template v1"
+            ]
+          ],
+          "focus": 1,
+          "example": "kubectl -n wikifig-lab rollout history deployment/web\nkubectl -n wikifig-lab rollout undo deployment/web"
+        }
+      ]
+    },
+    {
+      "id": "diagnostics",
+      "title": [
+        "Find the first broken link",
+        "从现象定位故障"
+      ],
+      "group": "practice",
+      "reference": "https://kubernetes.io/docs/tasks/debug/debug-application/",
+      "topics": [
+        {
+          "id": "pending",
+          "title": [
+            "A Pod stays Pending",
+            "Pod 一直 Pending"
+          ],
+          "note": [
+            "Start with scheduling events. When they report Insufficient cpu, compare requests with node capacity. Once assigned, check container events for image pull or mount failures.",
+            "先查看调度事件。若提示 Insufficient cpu，就对照请求量与节点可用容量。已分配节点时，再看拉取镜像或挂载卷是否失败。"
+          ],
+          "columns": [
+            [
+              "Pending"
+            ],
+            [
+              "Events"
+            ],
+            [
+              "FailedScheduling",
+              "FailedMount",
+              "ErrImagePull"
+            ]
+          ],
+          "focus": 1,
+          "example": "kubectl -n wikifig-lab describe pods -l app=web"
+        },
+        {
+          "id": "traffic",
+          "title": [
+            "No ready backends",
+            "服务没有就绪后端"
+          ],
+          "note": [
+            "Compare Service selectors with Pod labels, then inspect EndpointSlices and readiness. If the application keeps crashing, read the previous container logs.",
+            "先核对 Service 选择器与 Pod 标签，再查看 EndpointSlice 和就绪状态。如果应用反复崩溃，可读取上一次容器的日志。"
+          ],
+          "columns": [
+            [
+              "Service selector"
+            ],
+            [
+              "Pod labels"
+            ],
+            [
+              "Ready endpoints"
+            ]
+          ],
+          "focus": 1,
+          "example": "kubectl -n wikifig-lab get pods --show-labels\nkubectl -n wikifig-lab get endpointslices\nkubectl -n wikifig-lab logs -l app=web --previous"
+        }
+      ]
+    },
+    {
+      "id": "web-lab",
+      "title": [
+        "Deploy a two-replica website",
+        "动手部署一个双副本网站"
+      ],
+      "group": "practice",
+      "reference": "https://kubernetes.io/docs/tutorials/kubernetes-basics/",
+      "topics": [
+        {
+          "id": "apply",
+          "title": [
+            "Deploy the manifest",
+            "应用清单"
+          ],
+          "note": [
+            "Use an existing local practice cluster with kubectl configured. Download web.yaml here. Check your current context, then apply it to create the lab namespace, ConfigMap, Deployment and Service.",
+            "准备好本地练习集群和已配置的 kubectl，下载本节的 web.yaml。先确认当前上下文指向练习集群，再应用清单，一次创建命名空间、ConfigMap、Deployment 和 Service。"
+          ],
+          "columns": [
+            [
+              "web.yaml"
+            ],
+            [
+              "wikifig-lab"
+            ],
+            [
+              "ConfigMap",
+              "Deployment",
+              "Service"
+            ]
+          ],
+          "focus": 1,
+          "example": "kubectl config current-context\nkubectl apply -f web.yaml\nkubectl -n wikifig-lab rollout status deployment/web",
+          "download": "web.yaml",
+          "tools": {
+            "minikube": "https://minikube.sigs.k8s.io/docs/start/",
+            "kubectl": "https://kubernetes.io/docs/tasks/tools/#kubectl"
+          }
+        },
+        {
+          "id": "visit",
+          "title": [
+            "Visit the website",
+            "打开网站"
+          ],
+          "note": [
+            "Check for two ready replicas, then forward a local port. Open http://localhost:8080 to see Hello from WikiFig. Port-forward selects one Pod and keeps the terminal busy until you press Ctrl+C.",
+            "检查两个副本是否都已就绪，然后转发本地端口。打开 http://localhost:8080 就能看到 Hello from WikiFig。端口转发选中一个 Pod，终端会一直运行，按 Ctrl+C 可结束。"
+          ],
+          "columns": [
+            [
+              "localhost:8080"
+            ],
+            [
+              "port-forward"
+            ],
+            [
+              "Pod :80"
+            ]
+          ],
+          "focus": 1,
+          "example": "kubectl -n wikifig-lab get deployment web\nkubectl -n wikifig-lab port-forward service/web 8080:80"
+        },
+        {
+          "id": "observe",
+          "title": [
+            "Watch a scaling change",
+            "观察扩容结果"
+          ],
+          "note": [
+            "Scale to three replicas and watch AVAILABLE reach three. To repeat the original experiment, apply web.yaml again. Its template declares two replicas.",
+            "把副本数调到三，观察 AVAILABLE 何时变为 3。想复原实验时，再次应用 web.yaml，清单声明的副本数为 2。"
+          ],
+          "columns": [
+            [
+              "replicas: 2"
+            ],
+            [
+              "scale → 3"
+            ],
+            [
+              "AVAILABLE 3"
+            ]
+          ],
+          "focus": 2,
+          "example": "kubectl -n wikifig-lab scale deployment/web --replicas=3\nkubectl -n wikifig-lab rollout status deployment/web\nkubectl -n wikifig-lab get deployment web"
+        },
+        {
+          "id": "clean-up",
+          "title": [
+            "Remove the lab",
+            "清理练习环境"
+          ],
+          "note": [
+            "Use this only for a namespace dedicated to this exercise. Deleting this manifest also deletes the wikifig-lab namespace and everything in it. Check the current context first.",
+            "仅在 wikifig-lab 专用于本次练习时执行。删除这份清单也会删除整个 wikifig-lab 命名空间及其中所有资源。先确认当前上下文。"
+          ],
+          "columns": [
+            [
+              "web.yaml"
+            ],
+            [
+              "Namespace wikifig-lab"
+            ],
+            [
+              "Deployment ×",
+              "Service ×",
+              "ConfigMap ×"
+            ]
+          ],
+          "focus": 1,
+          "example": "kubectl config current-context\nkubectl delete -f web.yaml"
+        }
+      ]
+    }
+  ],
+  "cover": [
+    [
+      "Deployment web"
+    ],
+    [
+      "ReplicaSet"
+    ],
+    [
+      "Pod A",
+      "Pod B"
+    ]
+  ],
+  "groupTitles": {
+    "fundamentals": [
+      "Cluster and workloads",
+      "集群与工作负载"
+    ],
+    "techniques": [
+      "Configuration and resources",
+      "配置与资源"
+    ],
+    "practice": [
+      "Operations and practice",
+      "运维与实战"
+    ]
+  }
+}

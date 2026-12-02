@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="nl" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="robots" content="noindex,follow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>Decide when a Pod can serve · Kubernetes in pictures · WikiFig</title>
+<meta name="description" content="The example probes HTTP /. While readiness fails, the container can keep running, but the Pod is excluded from regular Service traffic. A successful probe can make it eligible again.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/en/k8s/health/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<link rel="stylesheet" href="/w3school/assets/diagram.css?v=32a5ac0252ad">
+<script defer src="/w3school/assets/diagram.js?v=bd5934339b9e"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/nl/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/nl/k8s/">Kubernetes</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/nl/k8s/health/">Decide when a Pod can serve</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="Cursusoverzicht"><i class="sidebar-icon" aria-hidden="true"></i><span>Cursusoverzicht</span></summary><nav aria-label="Cursusoverzicht"><a class="lesson-link" href="/w3school/nl/k8s/"><span>Cursusoverzicht</span></a><section><h3>Aan de slag</h3><a class="lesson-link" href="/w3school/nl/k8s/cluster/"><span class="ordinal">01</span><span lang="en" dir="auto">Who runs a container?</span></a><a class="lesson-link" href="/w3school/nl/k8s/pods/"><span class="ordinal">02</span><span lang="en" dir="auto">What does a Pod share?</span></a><a class="lesson-link" href="/w3school/nl/k8s/deployment/"><span class="ordinal">03</span><span lang="en" dir="auto">Keep two replicas running</span></a><a class="lesson-link" href="/w3school/nl/k8s/service/"><span class="ordinal">04</span><span lang="en" dir="auto">Give changing Pods a stable address</span></a></section><section><h3>Taaltechnieken</h3><a class="lesson-link" href="/w3school/nl/k8s/configuration/"><span class="ordinal">05</span><span lang="en" dir="auto">Separate settings from the image</span></a><a class="lesson-link" href="/w3school/nl/k8s/resources/"><span class="ordinal">06</span><span lang="en" dir="auto">Fit a workload onto a node</span></a><a class="lesson-link" href="/w3school/nl/k8s/health/" aria-current="page"><span class="ordinal">07</span><span lang="en" dir="auto">Decide when a Pod can serve</span></a><div class="topic-links" role="group" aria-label="Onderwerpen in dit hoofdstuk" lang="en" dir="auto"><a class="" href="#ready">Open the traffic gate</a><a class="" href="#restart">Restart a stuck container</a></div><a class="lesson-link" href="/w3school/nl/k8s/storage/"><span class="ordinal">08</span><span lang="en" dir="auto">Which data survives a new Pod?</span></a></section><section><h3>Projecten en oefeningen</h3><a class="lesson-link" href="/w3school/nl/k8s/rollout/"><span class="ordinal">09</span><span lang="en" dir="auto">Scale and roll out an update</span></a><a class="lesson-link" href="/w3school/nl/k8s/diagnostics/"><span class="ordinal">10</span><span lang="en" dir="auto">Find the first broken link</span></a><a class="lesson-link" href="/w3school/nl/k8s/web-lab/"><span class="ordinal">11</span><span lang="en" dir="auto">Deploy a two-replica website</span></a></section></nav></details><main class="course-content"><div class="course-translation"><span lang="en">English</span> → <button type="button" hidden>Nederlands</button> <a class="" href="https://translate.google.com/translate?sl=en&amp;tl=nl&amp;u=https%3A%2F%2Fwikifig.github.io%2Fw3school%2Fen%2Fk8s%2Fhealth%2F">Nederlands · Google Translate</a></div><header class="lesson-head"><h1 lang="en" dir="auto">Decide when a Pod can serve</h1></header><nav class="diagram-steps" aria-label="Stap"><a href="#ready"><small>01</small> <span lang="en" dir="auto">Open the traffic gate</span></a><a href="#restart"><small>02</small> <span lang="en" dir="auto">Restart a stuck container</span></a></nav><section id="ready" class="diagram-stage"><h2 lang="en" dir="auto">Open the traffic gate</h2><ol class="resource-flow" dir="ltr" translate="no"><li><span>Service web</span></li><li><span>A · Ready ✓</span><span>B · NotReady ×</span></li><li class="flow-focus"><span>A :80</span></li></ol><p lang="en" dir="auto">The example probes HTTP /. While readiness fails, the container can keep running, but the Pod is excluded from regular Service traffic. A successful probe can make it eligible again.</p><pre dir="ltr" translate="no"><code><b>readinessProbe</b>:
+<b>  httpGet</b>:
+<b>    path</b>: /
+<b>    port</b>: http</code></pre></section><section id="restart" class="diagram-stage"><h2 lang="en" dir="auto">Restart a stuck container</h2><ol class="resource-flow" dir="ltr" translate="no"><li><span>startup ✓</span></li><li class="flow-focus"><span>readiness → traffic</span><span>liveness → restart</span></li></ol><p lang="en" dir="auto">A liveness probe that fails enough times triggers a container restart according to its restart policy. If a startup probe is configured, readiness and liveness wait for startup to succeed.</p><pre dir="ltr" translate="no"><code><b>kubectl</b> -n wikifig-lab get pods -w</code></pre></section><p class="reference">Onderwerpreferentie · <a href="https://kubernetes.io/docs/concepts/workloads/pods/probes/">Kubernetes Docs</a></p><nav class="paging"><a href="/w3school/nl/k8s/resources/"><small>Vorige les</small><span lang="en" dir="auto">Fit a workload onto a node</span></a><a href="/w3school/nl/k8s/storage/"><small>Volgende les</small><span lang="en" dir="auto">Which data survives a new Pod?</span></a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>
