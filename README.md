@@ -21,3 +21,7 @@ C、C++ 和 Go 课程分别维护在 `w3school/courses/c/`、`cpp/` 和 `go/`。
 课程目录按 `course.json` 的 `category` 分组，`symbol` 和 `terms` 分别设置图标文字与知识点。新增分类的名称放在 `w3school/catalog/subjects.json`。Kubernetes 课程使用 `diagram` 格式，每个步骤包含讲解、资源关系图和示例，实操清单位于 `w3school/courses/k8s/web.yaml`。
 
 Docker 课程的练习项目位于 `w3school/courses/docker/web-lab/`。站点构建时按课程清单中的 `labFiles` 生成下载包。解压后在该目录运行 `docker compose up -d --build --wait`，浏览器可访问 `http://127.0.0.1:8080/`；运行 `docker compose run --rm reader` 可从项目网络访问同一网页。
+
+## Games 游戏厅
+
+游戏厅入口为 `/games/`。每款游戏使用独立目录 `games/<游戏名>/`，将入口保存为 `index.html`，图片、音频和脚本随游戏一起发布。第一款游戏上线时，将 `games/index.html` 的空目录提示替换为游戏链接，并在站点地图中登记公开网址。引入开源游戏时，核对代码和素材的许可，保留相应的许可证及署名。

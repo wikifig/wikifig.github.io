@@ -235,7 +235,7 @@ def urlset(entries):
 def write_sitemaps(tags, urls):
     # Retain the previously published course sitemap URL for existing subscribers.
     (ROOT/'sitemap.xml').write_text(urlset(url_entry(path) for path in urls))
-    (ROOT.parent/'sitemap-home.xml').write_text(urlset([url_entry('/'), url_entry('/w3school/')]))
+    (ROOT.parent/'sitemap-home.xml').write_text(urlset([url_entry('/'), url_entry('/w3school/'), url_entry('/games/')]))
     maps = ['/sitemap-home.xml']
     localized = {tag: [] for tag in tags}
     for path in urls:

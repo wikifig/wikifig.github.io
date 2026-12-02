@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#292542">
+  <title>Games · WikiFig</title>
+  <meta name="description" content="Explore the WikiFig collection of small games made to play in your browser.">
+  <link rel="canonical" href="https://wikifig.github.io/games/">
+  <link rel="icon" href="/favicon.ico" sizes="16x16 24x24 32x32 48x48 64x64">
+  <link rel="icon" href="/shared/favicon.svg" type="image/svg+xml" sizes="any">
+  <link rel="stylesheet" href="./style.css">
+  <script type="module" src="./locale.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="/"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+    <div class="tools">
+      <a href="/w3school/">W3School</a>
+      <select id="language" aria-label="Language" hidden>
+        <option value="en" lang="en">English</option>
+        <option value="zh-Hans" lang="zh-Hans">简体中文</option>
+        <option value="zh-Hant" lang="zh-Hant">繁體中文</option>
+      </select>
+    </div>
+  </header>
+  <main>
+    <section class="hero" aria-labelledby="title">
+      <div class="hero-copy">
+        <h1 id="title" data-copy>Games</h1>
+        <p id="intro" data-copy>Small games for a quick break, right in your browser.</p>
+      </div>
+      <div class="art" aria-hidden="true">
+        <i class="orbit"></i><i class="star"></i>
+        <img src="./handheld.png" width="320" height="202" alt="">
+      </div>
+    </section>
+    <section class="library" aria-labelledby="collection">
+      <h2 id="collection" data-copy>Game library</h2>
+      <div class="empty">
+        <i class="cartridge" aria-hidden="true"></i>
+        <p id="empty" data-copy>The first game will appear here when it’s ready.</p>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
