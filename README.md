@@ -24,4 +24,6 @@ Docker 课程的练习项目位于 `w3school/courses/docker/web-lab/`。站点�
 
 ## Games 游戏厅
 
-游戏厅入口为 `/games/`。每款游戏使用独立目录 `games/<游戏名>/`，将入口保存为 `index.html`，图片、音频和脚本随游戏一起发布。第一款游戏上线时，将 `games/index.html` 的空目录提示替换为游戏链接，并在站点地图中登记公开网址。引入开源游戏时，核对代码和素材的许可，保留相应的许可证及署名。
+游戏厅入口为 `/games/`。每款游戏使用独立目录 `games/<游戏名>/`，将入口保存为 `index.html`，图片、音频和脚本随游戏一起发布。新增游戏后，在 `games/index.html` 添加入口并补齐 `games/locale.js` 的目录文案。执行 `python3 w3school/build.py` 会将游戏子目录的入口加入站点地图。引入开源游戏时，核对代码和素材的许可，保留相应的许可证及署名。
+
+《魔塔》入口为 `/games/magic-tower/`。楼层布局、战斗数值和道具在 `games/magic-tower/engine.js`。修改关卡后，运行 `node --test tests/magic-tower*.test.mjs`，从新存档逐层验证三色门、商店、五个守卫和最终结局。

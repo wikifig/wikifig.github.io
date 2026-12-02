@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#171923">
+  <title>魔塔 · 50 层策略冒险 | WikiFig 游戏厅</title>
+  <meta name="description" content="在浏览器里挑战五十层魔塔。查看怪物伤害，规划钥匙和宝石的用法，击败塔顶守卫。支持键盘、触屏和本机自动存档。">
+  <link rel="canonical" href="https://wikifig.github.io/games/magic-tower/">
+  <link rel="icon" href="/favicon.ico" sizes="16x16 24x24 32x32 48x48 64x64">
+  <link rel="icon" href="/shared/favicon.svg" type="image/svg+xml" sizes="any">
+  <link rel="stylesheet" href="./sprites.css">
+  <link rel="stylesheet" href="./style.css">
+  <script type="module" src="./app.js"></script>
+</head>
+<body>
+  <header class="mast">
+    <nav class="crumbs" aria-label="面包屑">
+      <a class="brand" href="/" lang="en"><i class="planet" aria-hidden="true"></i>WikiFig</a>
+      <span aria-hidden="true">/</span><a href="/games/">游戏厅</a>
+    </nav>
+    <button class="plain" id="help" type="button"><i class="info-symbol" aria-hidden="true">?</i>玩法</button>
+  </header>
+  <main>
+    <div class="masthead">
+      <div class="title-group"><h1>魔塔</h1><p>五十层地牢冒险</p></div>
+      <div class="save-tools">
+        <span class="save-state" id="save-state">本机存档</span>
+        <button type="button" class="plain" id="restart"><span aria-hidden="true">↺</span> 重新开始</button>
+      </div>
+    </div>
+    <noscript>这款游戏需要启用 JavaScript 才能运行。</noscript>
+    <div class="game-layout">
+      <section class="arena panel" aria-labelledby="floor-title">
+        <header class="floor-header">
+          <div class="floor-badge" aria-hidden="true"><strong id="floor-num">01</strong><span>F</span></div>
+          <div class="floor-heading"><p id="zone">第 1 层</p><h2 id="floor-title">读取楼层中</h2></div>
+          <button type="button" class="small-button" id="bestiary">怪物手册</button>
+        </header>
+        <div class="map-frame">
+          <div id="map" role="application" tabindex="0" aria-label="魔塔棋盘，使用方向键移动" aria-describedby="nearby"></div>
+        </div>
+        <p class="sr-only" id="nearby"></p>
+        <p class="message" role="status" id="message">使用方向键或屏幕方向盘移动。</p>
+      </section>
+      <aside class="stats panel" aria-labelledby="hero-title">
+        <div class="portrait" aria-hidden="true"><span class="sprite" data-sprite="hero"></span></div>
+        <div class="hero-head"><h2 id="hero-title">勇者</h2><p>角色状态</p></div>
+        <dl class="values">
+          <div><dt><span aria-hidden="true" class="sprite" data-sprite="heart"></span>生命</dt><dd id="hp">—</dd></div>
+          <div><dt><span aria-hidden="true" class="sprite" data-sprite="sword"></span>攻击</dt><dd id="atk">—</dd></div>
+          <div><dt><span aria-hidden="true" class="sprite" data-sprite="shield"></span>防御</dt><dd id="def">—</dd></div>
+          <div><dt><span aria-hidden="true" class="sprite" data-sprite="coin"></span>金币</dt><dd id="gold">—</dd></div>
+        </dl>
+        <div class="keyring" aria-label="钥匙数量">
+          <span title="黄钥匙"><i class="sprite" aria-hidden="true" data-sprite="yellowKey"></i><span class="key-name">黄<span class="sr-only">钥匙</span></span><b id="yellow">0</b></span>
+          <span title="蓝钥匙"><i class="sprite" aria-hidden="true" data-sprite="blueKey"></i><span class="key-name">蓝<span class="sr-only">钥匙</span></span><b id="blue">0</b></span>
+          <span title="红钥匙"><i class="sprite" aria-hidden="true" data-sprite="redKey"></i><span class="key-name">红<span class="sr-only">钥匙</span></span><b id="red">0</b></span>
+        </div>
+      </aside>
+      <section class="controls panel" aria-label="移动和撤销">
+        <div class="control-copy"><h2>移动</h2><p class="keyboard-hint">方向键 / WASD</p><p class="touch-hint">点方向键或相邻格</p><button id="undo" class="text-button" type="button" disabled>撤销一步</button></div>
+        <div class="dpad" aria-label="方向盘">
+          <button type="button" data-dir="up" aria-label="向上移动">↑</button>
+          <button type="button" data-dir="left" aria-label="向左移动">←</button>
+          <button type="button" data-dir="down" aria-label="向下移动">↓</button>
+          <button type="button" data-dir="right" aria-label="向右移动">→</button>
+        </div>
+      </section>
+      <section class="objective panel" aria-labelledby="objective-title">
+        <div class="objective-head"><h2 id="objective-title">楼层线索</h2><span id="summit">最高 1 / 50 层</span></div>
+        <progress id="progress" max="50" value="1" aria-label="已登上的最高楼层"></progress>
+        <p id="hint">前往楼梯，逐层探索。</p>
+        <button type="button" id="travel-open" class="small-button" hidden>楼层传送</button>
+      </section>
+    </div>
+  </main>
+  <dialog id="sheet" aria-labelledby="sheet-title">
+    <div class="sheet-header"><h2 id="sheet-title"></h2><button type="button" class="close" id="close" aria-label="关闭">×</button></div>
+    <div id="sheet-body"></div>
+    <div class="sheet-actions" id="sheet-actions"></div>
+  </dialog>
+</body>
+</html>

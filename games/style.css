@@ -40,10 +40,18 @@ h1 { font-family: Georgia, "Songti SC", "Songti TC", serif; font-size: clamp(4.4
 .art img { position: relative; width: min(100%, 500px); height: auto; image-rendering: pixelated; }
 .library { margin-top: clamp(2.25rem, 4vw, 3.5rem); }
 h2 { font-size: clamp(1.45rem, 3vw, 2rem); letter-spacing: -.035em; }
-.empty { margin-top: 1.15rem; display: flex; align-items: center; gap: 1.25rem; padding: 1.65rem; border: 1px solid #d8d1c8; background: #f4f0e8; border-radius: 12px; color: #554f60; line-height: 1.6; }
-.cartridge { flex: none; position: relative; width: 29px; height: 32px; border: 2px solid #81758b; border-radius: 3px 3px 5px 3px; transform: rotate(-6deg); background: #e5dfe7; }
-.cartridge::before { content: ""; position: absolute; inset: 4px 3px 9px; border: 1px solid #93869b; background: #f3edf0; }
-.cartridge::after { content: ""; position: absolute; width: 12px; height: 3px; right: 3px; bottom: 3px; background: repeating-linear-gradient(90deg,#978b9c 0 2px, transparent 2px 4px); }
+.game-card {
+  display: grid; grid-template-columns: minmax(180px, .8fr) 1.2fr; align-items: stretch;
+  max-width: 760px; overflow: hidden; margin-top: 1.1rem;
+  border: 1px solid #d8d1c8; border-radius: 14px; background: #fffdf8;
+}
+.game-card:hover { border-color: #9784ab; text-decoration: none; }
+.game-card img { display: block; width: 100%; height: 100%; object-fit: cover; image-rendering: pixelated; }
+.game-copy { padding: clamp(18px, 2.4vw, 28px); }
+.game-copy h3 { margin: 0; font: 700 clamp(1.6rem, 3vw, 2.3rem)/1.2 Georgia, "Songti SC", serif; }
+.game-copy p { margin: .6rem 0 1.05rem; color: #595366; line-height: 1.5; }
+.play { color: #624685; font-size: .92rem; font-weight: 650; }
+.game-card:hover .play { text-decoration: underline; text-underline-offset: .2em; }
 @media (max-width: 600px) {
   .site-header { min-height: 64px; }
   .tools { gap: .7rem; }
@@ -54,5 +62,6 @@ h2 { font-size: clamp(1.45rem, 3vw, 2rem); letter-spacing: -.035em; }
   .art { height: 190px; min-height: 0; }
   .art img { width: min(100%, 300px); }
   .orbit { width: min(86%, 350px); }
-  .empty { padding: 1.2rem; gap: 1rem; }
+  .game-card { grid-template-columns: 1fr; }
+  .game-card img { height: auto; }
 }
