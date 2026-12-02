@@ -8,10 +8,12 @@
 <title>ジェネリック関数と型 · 図解で学ぶ Go · WikiFig</title>
 <meta name="description" content="型引数は実引数から推論されます。要素と真偽値を一緒に返せば、空スライスでは添字にアクセスせずに済みます。">
 <link rel="canonical" href="https://wikifig.github.io/w3school/ja/go/generics/">
-<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/w3school/assets/course.css?v=0ba47d328d96">
 <link rel="stylesheet" href="/shared/i18n/picker.css">
 <script type="module" src="/w3school/assets/navigation.js"></script>
-<script defer src="/w3school/assets/trace.js"></script>
+<link rel="stylesheet" href="/w3school/assets/trace.css?v=18785afce94c">
+<script defer data-manual src="/w3school/assets/vendor/prism/prism.min.js?v=2d73ef0d6ed4"></script>
+<script defer src="/w3school/assets/trace.js?v=f05a47fea124"></script>
 </head>
 <body>
 <div class="shell">
@@ -33,7 +35,25 @@
 
 </header>
 <nav class="crumbs"><a class="" href="/w3school/ja/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/ja/go/">Go</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/ja/go/generics/">ジェネリック関数と型</a></nav>
-<div class="course-layout"><details class="course-sidebar" open><summary title="コース概要"><i class="sidebar-icon" aria-hidden="true"></i><span>コース概要</span></summary><nav aria-label="コース概要"><a class="lesson-link" href="/w3school/ja/go/"><span>コース概要</span></a><section><h3>入門</h3><a class="lesson-link" href="/w3school/ja/go/first-program/"><span class="ordinal">01</span><span>Go プログラムを実行する</span></a><a class="lesson-link" href="/w3school/ja/go/values/"><span class="ordinal">02</span><span>変数、型、テキスト</span></a><a class="lesson-link" href="/w3school/ja/go/decisions/"><span class="ordinal">03</span><span>条件分岐とループ</span></a><a class="lesson-link" href="/w3school/ja/go/functions/"><span class="ordinal">04</span><span>関数、戻り値、クロージャ</span></a><a class="lesson-link" href="/w3school/ja/go/sequences/"><span class="ordinal">05</span><span>配列とスライス</span></a></section><section><h3>言語の使い方</h3><a class="lesson-link" href="/w3school/ja/go/records/"><span class="ordinal">06</span><span>マップ、構造体、ポインタ</span></a><a class="lesson-link" href="/w3school/ja/go/interfaces/"><span class="ordinal">07</span><span>メソッドとインターフェース</span></a><a class="lesson-link" href="/w3school/ja/go/errors/"><span class="ordinal">08</span><span>エラーと遅延実行</span></a><a class="lesson-link" href="/w3school/ja/go/generics/" aria-current="page"><span class="ordinal">09</span><span>ジェネリック関数と型</span></a><div class="topic-links" role="group" aria-label="この章のトピック"><a class="" href="#last">1つの関数を2種類の型で使う</a><a class="" href="#constraint">比較できるキーだけを受け取る</a><a class="" href="#stack">型を指定したスタックを作る</a></div><a class="lesson-link" href="/w3school/ja/go/channels/"><span class="ordinal">10</span><span>ゴルーチンとチャネル</span></a><a class="lesson-link" href="/w3school/ja/go/coordination/"><span class="ordinal">11</span><span>完了の待機、ロック、キャンセル</span></a></section><section><h3>プロジェクトと演習</h3><a class="lesson-link" href="/w3school/ja/go/checks/"><span class="ordinal">12</span><span>入力、デコード、テスト</span></a><a class="lesson-link" href="/w3school/ja/go/projects/"><span class="ordinal">13</span><span>小さなデータパイプラインを作る</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>ジェネリック関数と型</h1></header><section class="topic-card trace-card" id="last"><h2>1つの関数を2種類の型で使う</h2><p>型引数は実引数から推論されます。要素と真偽値を一緒に返せば、空スライスでは添字にアクセスせずに済みます。</p><div class="trace-board"><div class="trace-steps" hidden><button type="button" aria-pressed="false"><span>01</span><code dir="ltr" translate="no"><mark>n, _ :=</mark> last([]int{2, 5})</code></button><button type="button" aria-pressed="false"><span>02</span><code dir="ltr" translate="no"><mark>word, _ :=</mark> last([]string{&quot;sun&quot;, &quot;moon&quot;})</code></button><button type="button" aria-pressed="false"><span>03</span><code dir="ltr" translate="no"><mark>_, ok :=</mark> last([]int{})</code></button></div><div class="trace-display"><div aria-live="polite"><div class="trace-frame"><small>ステップ 1 / 3</small><code class="trace-instruction" dir="ltr" translate="no"><mark>n, _ :=</mark> last([]int{2, 5})</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>T</dt><dd>int</dd></div><div><dt>n</dt><dd>5</dd></div></dl></div><div class="trace-frame"><small>ステップ 2 / 3</small><code class="trace-instruction" dir="ltr" translate="no"><mark>word, _ :=</mark> last([]string{&quot;sun&quot;, &quot;moon&quot;})</code><dl class="trace-cells" dir="ltr" translate="no"><div class="trace-change"><dt>T</dt><dd><small>int → </small>string</dd></div><div><dt>word</dt><dd>moon</dd></div></dl></div><div class="trace-frame"><small>ステップ 3 / 3</small><code class="trace-instruction" dir="ltr" translate="no"><mark>_, ok :=</mark> last([]int{})</code><dl class="trace-cells" dir="ltr" translate="no"><div class="trace-change"><dt>T</dt><dd><small>string → </small>int</dd></div><div><dt>len(xs)</dt><dd>0</dd></div><div><dt>ok</dt><dd>false</dd></div></dl></div></div><div class="trace-controls" hidden><button type="button" data-back aria-label="前のステップ">‹</button><button type="button" data-forward aria-label="次のステップ">›</button></div></div></div><details class="trace-output"><summary>出力を予想して確かめる</summary><pre dir="ltr" translate="no">5 moon false</pre></details><details class="trace-source"><summary>ソースコード全体</summary><div><a href="/w3school/assets/examples/go/generics/last/main.go.txt" download="main.go">↓ main.go</a><pre dir="ltr" translate="no"><code>package main
+<div class="course-layout"><details class="course-sidebar" open><summary title="コース概要"><i class="sidebar-icon" aria-hidden="true"></i><span>コース概要</span></summary><nav aria-label="コース概要"><a class="lesson-link" href="/w3school/ja/go/"><span>コース概要</span></a><section><h3>入門</h3><a class="lesson-link" href="/w3school/ja/go/first-program/"><span class="ordinal">01</span><span>Go プログラムを実行する</span></a><a class="lesson-link" href="/w3school/ja/go/values/"><span class="ordinal">02</span><span>変数、型、テキスト</span></a><a class="lesson-link" href="/w3school/ja/go/decisions/"><span class="ordinal">03</span><span>条件分岐とループ</span></a><a class="lesson-link" href="/w3school/ja/go/functions/"><span class="ordinal">04</span><span>関数、戻り値、クロージャ</span></a><a class="lesson-link" href="/w3school/ja/go/sequences/"><span class="ordinal">05</span><span>配列とスライス</span></a></section><section><h3>言語の使い方</h3><a class="lesson-link" href="/w3school/ja/go/records/"><span class="ordinal">06</span><span>マップ、構造体、ポインタ</span></a><a class="lesson-link" href="/w3school/ja/go/interfaces/"><span class="ordinal">07</span><span>メソッドとインターフェース</span></a><a class="lesson-link" href="/w3school/ja/go/errors/"><span class="ordinal">08</span><span>エラーと遅延実行</span></a><a class="lesson-link" href="/w3school/ja/go/generics/" aria-current="page"><span class="ordinal">09</span><span>ジェネリック関数と型</span></a><div class="topic-links" role="group" aria-label="この章のトピック"><a class="" href="#last">1つの関数を2種類の型で使う</a><a class="" href="#constraint">比較できるキーだけを受け取る</a><a class="" href="#stack">型を指定したスタックを作る</a></div><a class="lesson-link" href="/w3school/ja/go/channels/"><span class="ordinal">10</span><span>ゴルーチンとチャネル</span></a><a class="lesson-link" href="/w3school/ja/go/coordination/"><span class="ordinal">11</span><span>完了の待機、ロック、キャンセル</span></a></section><section><h3>プロジェクトと演習</h3><a class="lesson-link" href="/w3school/ja/go/checks/"><span class="ordinal">12</span><span>入力、デコード、テスト</span></a><a class="lesson-link" href="/w3school/ja/go/projects/"><span class="ordinal">13</span><span>小さなデータパイプラインを作る</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>ジェネリック関数と型</h1></header><section class="topic-card trace-card" id="last"><h2>1つの関数を2種類の型で使う</h2><p>型引数は実引数から推論されます。要素と真偽値を一緒に返せば、空スライスでは添字にアクセスせずに済みます。</p><div class="trace-board"><div class="trace-source"><header><strong>ソースコード全体</strong><a href="/w3school/assets/examples/go/generics/last/main.go.txt" download="main.go" dir="ltr">↓ main.go</a></header><div class="source-scroll" tabindex="0" dir="ltr" role="region" aria-label="main.go"><div class="source-lines"><pre class="line-numbers" aria-hidden="true">1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19</pre><pre translate="no"><code class="language-go">package main
 
 import (
 	&quot;fmt&quot;
@@ -51,7 +71,23 @@ func main() {
 	word, _ := last([]string{&quot;sun&quot;, &quot;moon&quot;})
 	_, ok := last([]int{})
 	fmt.Println(n, word, ok)
-}</code></pre><b>自分のパソコンで実行</b><pre dir="ltr" translate="no"><code>go run main.go</code></pre></div></details></section><section class="topic-card trace-card" id="constraint"><h2>比較できるキーだけを受け取る</h2><p>comparable 制約を付けた型はマップのキーに使えます。同じキーが繰り返し現れると、登録済みの回数が増えます。</p><div class="trace-board"><div class="trace-steps" hidden><button type="button" aria-pressed="false"><span>01</span><code dir="ltr" translate="no"><mark>counts[key]++</mark></code></button><button type="button" aria-pressed="false"><span>02</span><code dir="ltr" translate="no"><mark>counts[key]++</mark></code></button><button type="button" aria-pressed="false"><span>03</span><code dir="ltr" translate="no"><mark>counts[key]++</mark></code></button></div><div class="trace-display"><div aria-live="polite"><div class="trace-frame"><small>ステップ 1 / 3</small><code class="trace-instruction" dir="ltr" translate="no"><mark>counts[key]++</mark></code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>key</dt><dd>A</dd></div><div><dt>counts[A]</dt><dd>1</dd></div></dl></div><div class="trace-frame"><small>ステップ 2 / 3</small><code class="trace-instruction" dir="ltr" translate="no"><mark>counts[key]++</mark></code><dl class="trace-cells" dir="ltr" translate="no"><div class="trace-change"><dt>key</dt><dd><small>A → </small>B</dd></div><div><dt>counts[A]</dt><dd>1</dd></div><div><dt>counts[B]</dt><dd>1</dd></div></dl></div><div class="trace-frame"><small>ステップ 3 / 3</small><code class="trace-instruction" dir="ltr" translate="no"><mark>counts[key]++</mark></code><dl class="trace-cells" dir="ltr" translate="no"><div class="trace-change"><dt>key</dt><dd><small>B → </small>A</dd></div><div class="trace-change"><dt>counts[A]</dt><dd><small>1 → </small>2</dd></div><div><dt>counts[B]</dt><dd>1</dd></div></dl></div></div><div class="trace-controls" hidden><button type="button" data-back aria-label="前のステップ">‹</button><button type="button" data-forward aria-label="次のステップ">›</button></div></div></div><details class="trace-output"><summary>出力を予想して確かめる</summary><pre dir="ltr" translate="no">2 1</pre></details><details class="trace-source"><summary>ソースコード全体</summary><div><a href="/w3school/assets/examples/go/generics/constraint/main.go.txt" download="main.go">↓ main.go</a><pre dir="ltr" translate="no"><code>package main
+}</code></pre></div></div></div><div class="trace-display"><div aria-live="polite"><div class="trace-frame"><strong>ステップ 1 / 3</strong><code class="trace-instruction" dir="ltr" translate="no">n, _ :=</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>T</dt><dd>int</dd></div><div><dt>n</dt><dd>5</dd></div></dl></div><div class="trace-frame"><strong>ステップ 2 / 3</strong><code class="trace-instruction" dir="ltr" translate="no">word, _ :=</code><dl class="trace-cells" dir="ltr" translate="no"><div class="trace-change"><dt>T</dt><dd><small>int → </small>string</dd></div><div><dt>word</dt><dd>moon</dd></div></dl></div><div class="trace-frame"><strong>ステップ 3 / 3</strong><code class="trace-instruction" dir="ltr" translate="no">_, ok :=</code><dl class="trace-cells" dir="ltr" translate="no"><div class="trace-change"><dt>T</dt><dd><small>string → </small>int</dd></div><div><dt>len(xs)</dt><dd>0</dd></div><div><dt>ok</dt><dd>false</dd></div></dl></div></div><div class="trace-controls" hidden><button type="button" data-back aria-label="前のステップ">‹</button><div class="trace-steps"><button type="button" data-line="15" aria-label="ステップ 1 · n, _ :=" title="ステップ 1 · n, _ :=" aria-pressed="false">01</button><button type="button" data-line="16" aria-label="ステップ 2 · word, _ :=" title="ステップ 2 · word, _ :=" aria-pressed="false">02</button><button type="button" data-line="17" aria-label="ステップ 3 · _, ok :=" title="ステップ 3 · _, ok :=" aria-pressed="false">03</button></div><button type="button" data-forward aria-label="次のステップ">›</button></div></div></div><details class="trace-output"><summary>出力を予想して確かめる</summary><div class="trace-terminal"><b>stdout</b><pre dir="ltr" translate="no">5 moon false</pre></div></details><details class="trace-run"><summary>自分のパソコンで実行</summary><pre class="trace-command" dir="ltr" translate="no"><code>go run main.go</code></pre></details></section><section class="topic-card trace-card" id="constraint"><h2>比較できるキーだけを受け取る</h2><p>comparable 制約を付けた型はマップのキーに使えます。同じキーが繰り返し現れると、登録済みの回数が増えます。</p><div class="trace-board"><div class="trace-source"><header><strong>ソースコード全体</strong><a href="/w3school/assets/examples/go/generics/constraint/main.go.txt" download="main.go" dir="ltr">↓ main.go</a></header><div class="source-scroll" tabindex="0" dir="ltr" role="region" aria-label="main.go"><div class="source-lines"><pre class="line-numbers" aria-hidden="true">1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17</pre><pre translate="no"><code class="language-go">package main
 
 import (
 	&quot;fmt&quot;
@@ -67,7 +103,35 @@ func count[T comparable](items []T) map[T]int {
 func main() {
 	counts := count([]string{&quot;A&quot;, &quot;B&quot;, &quot;A&quot;})
 	fmt.Println(counts[&quot;A&quot;], counts[&quot;B&quot;])
-}</code></pre><b>自分のパソコンで実行</b><pre dir="ltr" translate="no"><code>go run main.go</code></pre></div></details></section><section class="topic-card trace-card" id="stack"><h2>型を指定したスタックを作る</h2><p>スタックでは同じ端に要素を追加し、そこから取り出します。型引数がすべての操作で使う要素型を決めます。</p><div class="trace-board"><div class="trace-steps" hidden><button type="button" aria-pressed="false"><span>01</span><code dir="ltr" translate="no"><mark>s.Push(2)</mark></code></button><button type="button" aria-pressed="false"><span>02</span><code dir="ltr" translate="no"><mark>s.Push(5)</mark></code></button><button type="button" aria-pressed="false"><span>03</span><code dir="ltr" translate="no"><mark>v, ok :=</mark> s.Pop()</code></button></div><div class="trace-display"><div aria-live="polite"><div class="trace-frame"><small>ステップ 1 / 3</small><code class="trace-instruction" dir="ltr" translate="no"><mark>s.Push(2)</mark></code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>s</dt><dd><span class="trace-array"><b>2</b></span></dd></div></dl></div><div class="trace-frame"><small>ステップ 2 / 3</small><code class="trace-instruction" dir="ltr" translate="no"><mark>s.Push(5)</mark></code><dl class="trace-cells" dir="ltr" translate="no"><div class="trace-change"><dt>s</dt><dd><small>[2] → </small><span class="trace-array"><b>2</b><b>5</b></span></dd></div></dl></div><div class="trace-frame"><small>ステップ 3 / 3</small><code class="trace-instruction" dir="ltr" translate="no"><mark>v, ok :=</mark> s.Pop()</code><dl class="trace-cells" dir="ltr" translate="no"><div class="trace-change"><dt>s</dt><dd><small>[2, 5] → </small><span class="trace-array"><b>2</b></span></dd></div><div><dt>v</dt><dd>5</dd></div><div><dt>ok</dt><dd>true</dd></div></dl></div></div><div class="trace-controls" hidden><button type="button" data-back aria-label="前のステップ">‹</button><button type="button" data-forward aria-label="次のステップ">›</button></div></div></div><details class="trace-output"><summary>出力を予想して確かめる</summary><pre dir="ltr" translate="no">5 true 1</pre></details><details class="trace-source"><summary>ソースコード全体</summary><div><a href="/w3school/assets/examples/go/generics/stack/main.go.txt" download="main.go">↓ main.go</a><pre dir="ltr" translate="no"><code>package main
+}</code></pre></div></div></div><div class="trace-display"><div aria-live="polite"><div class="trace-frame"><strong>ステップ 1 / 3</strong><code class="trace-instruction" dir="ltr" translate="no">counts[key]++</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>key</dt><dd>A</dd></div><div><dt>counts[A]</dt><dd>1</dd></div></dl></div><div class="trace-frame"><strong>ステップ 2 / 3</strong><code class="trace-instruction" dir="ltr" translate="no">counts[key]++</code><dl class="trace-cells" dir="ltr" translate="no"><div class="trace-change"><dt>key</dt><dd><small>A → </small>B</dd></div><div><dt>counts[A]</dt><dd>1</dd></div><div><dt>counts[B]</dt><dd>1</dd></div></dl></div><div class="trace-frame"><strong>ステップ 3 / 3</strong><code class="trace-instruction" dir="ltr" translate="no">counts[key]++</code><dl class="trace-cells" dir="ltr" translate="no"><div class="trace-change"><dt>key</dt><dd><small>B → </small>A</dd></div><div class="trace-change"><dt>counts[A]</dt><dd><small>1 → </small>2</dd></div><div><dt>counts[B]</dt><dd>1</dd></div></dl></div></div><div class="trace-controls" hidden><button type="button" data-back aria-label="前のステップ">‹</button><div class="trace-steps"><button type="button" data-line="10" aria-label="ステップ 1 · counts[key]++" title="ステップ 1 · counts[key]++" aria-pressed="false">01</button><button type="button" data-line="10" aria-label="ステップ 2 · counts[key]++" title="ステップ 2 · counts[key]++" aria-pressed="false">02</button><button type="button" data-line="10" aria-label="ステップ 3 · counts[key]++" title="ステップ 3 · counts[key]++" aria-pressed="false">03</button></div><button type="button" data-forward aria-label="次のステップ">›</button></div></div></div><details class="trace-output"><summary>出力を予想して確かめる</summary><div class="trace-terminal"><b>stdout</b><pre dir="ltr" translate="no">2 1</pre></div></details><details class="trace-run"><summary>自分のパソコンで実行</summary><pre class="trace-command" dir="ltr" translate="no"><code>go run main.go</code></pre></details></section><section class="topic-card trace-card" id="stack"><h2>型を指定したスタックを作る</h2><p>スタックでは同じ端に要素を追加し、そこから取り出します。型引数がすべての操作で使う要素型を決めます。</p><div class="trace-board"><div class="trace-source"><header><strong>ソースコード全体</strong><a href="/w3school/assets/examples/go/generics/stack/main.go.txt" download="main.go" dir="ltr">↓ main.go</a></header><div class="source-scroll" tabindex="0" dir="ltr" role="region" aria-label="main.go"><div class="source-lines"><pre class="line-numbers" aria-hidden="true">1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29</pre><pre translate="no"><code class="language-go">package main
 
 import (
 	&quot;fmt&quot;
@@ -95,6 +159,6 @@ func main() {
 	s.Push(5)
 	v, ok := s.Pop()
 	fmt.Println(v, ok, len(s))
-}</code></pre><b>自分のパソコンで実行</b><pre dir="ltr" translate="no"><code>go run main.go</code></pre></div></details></section><nav class="paging"><a href="/w3school/ja/go/errors/"><small>前回のレッスン</small>エラーと遅延実行</a><a href="/w3school/ja/go/channels/"><small>次のレッスン</small>ゴルーチンとチャネル</a></nav></main><div class="course-ad-slot"></div></div>
+}</code></pre></div></div></div><div class="trace-display"><div aria-live="polite"><div class="trace-frame"><strong>ステップ 1 / 3</strong><code class="trace-instruction" dir="ltr" translate="no">s.Push(2)</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>s</dt><dd><span class="trace-array"><b>2</b></span></dd></div></dl></div><div class="trace-frame"><strong>ステップ 2 / 3</strong><code class="trace-instruction" dir="ltr" translate="no">s.Push(5)</code><dl class="trace-cells" dir="ltr" translate="no"><div class="trace-change"><dt>s</dt><dd><small>[2] → </small><span class="trace-array"><b>2</b><b>5</b></span></dd></div></dl></div><div class="trace-frame"><strong>ステップ 3 / 3</strong><code class="trace-instruction" dir="ltr" translate="no">v, ok :=</code><dl class="trace-cells" dir="ltr" translate="no"><div class="trace-change"><dt>s</dt><dd><small>[2, 5] → </small><span class="trace-array"><b>2</b></span></dd></div><div><dt>v</dt><dd>5</dd></div><div><dt>ok</dt><dd>true</dd></div></dl></div></div><div class="trace-controls" hidden><button type="button" data-back aria-label="前のステップ">‹</button><div class="trace-steps"><button type="button" data-line="25" aria-label="ステップ 1 · s.Push(2)" title="ステップ 1 · s.Push(2)" aria-pressed="false">01</button><button type="button" data-line="26" aria-label="ステップ 2 · s.Push(5)" title="ステップ 2 · s.Push(5)" aria-pressed="false">02</button><button type="button" data-line="27" aria-label="ステップ 3 · v, ok :=" title="ステップ 3 · v, ok :=" aria-pressed="false">03</button></div><button type="button" data-forward aria-label="次のステップ">›</button></div></div></div><details class="trace-output"><summary>出力を予想して確かめる</summary><div class="trace-terminal"><b>stdout</b><pre dir="ltr" translate="no">5 true 1</pre></div></details><details class="trace-run"><summary>自分のパソコンで実行</summary><pre class="trace-command" dir="ltr" translate="no"><code>go run main.go</code></pre></details></section><nav class="paging"><a href="/w3school/ja/go/errors/"><small>前回のレッスン</small>エラーと遅延実行</a><a href="/w3school/ja/go/channels/"><small>次のレッスン</small>ゴルーチンとチャネル</a></nav></main><div class="course-ad-slot"></div></div>
 </div>
 </body></html>

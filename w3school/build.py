@@ -1,5 +1,7 @@
 """Build the localized course pages with Python 3, using only the standard library."""
+from functools import lru_cache
 import gzip
+import hashlib
 from html import escape
 import json
 from pathlib import Path
@@ -34,15 +36,28 @@ def write(route, html):
     dest.parent.mkdir(parents=True, exist_ok=True)
     dest.write_text(html)
 
+@lru_cache(maxsize=None)
+def asset_url(name):
+    revision = hashlib.sha256((ROOT / 'assets' / name).read_bytes()).hexdigest()[:12]
+    return f'/w3school/assets/{name}?v={revision}'
+
+def lesson_assets(script_name):
+    if script_name == 'trace.js':
+        return (f'<link rel="stylesheet" href="{asset_url("trace.css")}">\n'
+                f'<script defer data-manual src="{asset_url("vendor/prism/prism.min.js")}"></script>\n'
+                f'<script defer src="{asset_url(script_name)}"></script>')
+    return f'<script defer src="/w3school/assets/{script_name}"></script>' if script_name else ''
+
 def page(tag, route, title, description, crumbs, body, script_name=None, entry_suffix=None, fallback=False):
     parts = tag.split('-')
     rtl = any(part in RTL_SCRIPTS for part in parts) or parts[0] in RTL_LANGUAGES
     nav = ' <span aria-hidden="true">/</span> '.join(link(url, label) for url, label in crumbs)
     canonical = route.replace('/w3school/' + tag + '/', '/w3school/en/', 1) if fallback else route
     meta = ADSENSE_META + ('\n<meta name="robots" content="noindex,follow">' if fallback else '')
-    write(route, PAGE.substitute(adsense_meta=meta, language=tag, direction='rtl' if rtl else 'ltr',
+    course_css = asset_url('course.css') if script_name == 'trace.js' else '/w3school/assets/course.css'
+    write(route, PAGE.substitute(course_css=course_css, adsense_meta=meta, language=tag, direction='rtl' if rtl else 'ltr',
         title=escape(title), description=escape(description), route=canonical, breadcrumbs=nav,
-        picker=PICKER, body=body, body_attrs='' if entry_suffix is None else f' data-entry="{escape(entry_suffix)}"', script=f'<script defer src="/w3school/assets/{script_name}"></script>' if script_name else ''))
+        picker=PICKER, body=body, body_attrs='' if entry_suffix is None else f' data-entry="{escape(entry_suffix)}"', script=lesson_assets(script_name)))
 
 def overview(course, t, base):
     lessons = course['lessons']

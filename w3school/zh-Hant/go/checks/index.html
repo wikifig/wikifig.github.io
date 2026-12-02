@@ -8,10 +8,12 @@
 <title>輸入、解碼與測試 · Go 圖解教程 · WikiFig</title>
 <meta name="description" content="Fscan 把以空白分隔的整數讀入變量地址。先檢查錯誤，再使用讀到的數。">
 <link rel="canonical" href="https://wikifig.github.io/w3school/zh-Hant/go/checks/">
-<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/w3school/assets/course.css?v=0ba47d328d96">
 <link rel="stylesheet" href="/shared/i18n/picker.css">
 <script type="module" src="/w3school/assets/navigation.js"></script>
-<script defer src="/w3school/assets/trace.js"></script>
+<link rel="stylesheet" href="/w3school/assets/trace.css?v=18785afce94c">
+<script defer data-manual src="/w3school/assets/vendor/prism/prism.min.js?v=2d73ef0d6ed4"></script>
+<script defer src="/w3school/assets/trace.js?v=f05a47fea124"></script>
 </head>
 <body>
 <div class="shell">
@@ -33,7 +35,22 @@
 
 </header>
 <nav class="crumbs"><a class="" href="/w3school/zh-Hant/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/zh-Hant/go/">Go</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/zh-Hant/go/checks/">輸入、解碼與測試</a></nav>
-<div class="course-layout"><details class="course-sidebar" open><summary title="課程目錄"><i class="sidebar-icon" aria-hidden="true"></i><span>課程目錄</span></summary><nav aria-label="課程目錄"><a class="lesson-link" href="/w3school/zh-Hant/go/"><span>課程概覽</span></a><section><h3>基礎入門</h3><a class="lesson-link" href="/w3school/zh-Hant/go/first-program/"><span class="ordinal">01</span><span>從源碼到終端</span></a><a class="lesson-link" href="/w3school/zh-Hant/go/values/"><span class="ordinal">02</span><span>變量、類型與文字</span></a><a class="lesson-link" href="/w3school/zh-Hant/go/decisions/"><span class="ordinal">03</span><span>條件分支與循環</span></a><a class="lesson-link" href="/w3school/zh-Hant/go/functions/"><span class="ordinal">04</span><span>函數、返回值與閉包</span></a><a class="lesson-link" href="/w3school/zh-Hant/go/sequences/"><span class="ordinal">05</span><span>數組與切片</span></a></section><section><h3>進階用法</h3><a class="lesson-link" href="/w3school/zh-Hant/go/records/"><span class="ordinal">06</span><span>映射、結構體與指針</span></a><a class="lesson-link" href="/w3school/zh-Hant/go/interfaces/"><span class="ordinal">07</span><span>方法與接口</span></a><a class="lesson-link" href="/w3school/zh-Hant/go/errors/"><span class="ordinal">08</span><span>錯誤與延遲執行</span></a><a class="lesson-link" href="/w3school/zh-Hant/go/generics/"><span class="ordinal">09</span><span>泛型函數與類型</span></a><a class="lesson-link" href="/w3school/zh-Hant/go/channels/"><span class="ordinal">10</span><span>協程與通道</span></a><a class="lesson-link" href="/w3school/zh-Hant/go/coordination/"><span class="ordinal">11</span><span>等待、互斥與取消</span></a></section><section><h3>項目與練習</h3><a class="lesson-link" href="/w3school/zh-Hant/go/checks/" aria-current="page"><span class="ordinal">12</span><span>輸入、解碼與測試</span></a><div class="topic-links" role="group" aria-label="本章知識點"><a class="" href="#reader">怎樣讀取標準輸入？</a><a class="" href="#json">JSON 怎樣變成有類型的字段？</a><a class="" href="#table">用 go test 檢查邊界值</a><a class="" href="#file">文件寫完後從哪裡開始讀？</a></div><a class="lesson-link" href="/w3school/zh-Hant/go/projects/"><span class="ordinal">13</span><span>實作：整理一批觀測數據</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>輸入、解碼與測試</h1></header><section class="topic-card trace-card" id="reader"><h2>怎樣讀取標準輸入？</h2><p>Fscan 把以空白分隔的整數讀入變量地址。先檢查錯誤，再使用讀到的數。</p><div class="trace-input"><b>stdin</b><pre dir="ltr" translate="no">7</pre></div><div class="trace-board"><div class="trace-steps" hidden><button type="button" aria-pressed="false"><span>01</span><code dir="ltr" translate="no"><mark>var n int</mark></code></button><button type="button" aria-pressed="false"><span>02</span><code dir="ltr" translate="no"><mark>_, err :=</mark> fmt.Fscan(os.Stdin, &amp;n)</code></button><button type="button" aria-pressed="false"><span>03</span><code dir="ltr" translate="no"><mark>fmt.Println(n * n)</mark></code></button></div><div class="trace-display"><div aria-live="polite"><div class="trace-frame"><small>步驟 1 / 3</small><code class="trace-instruction" dir="ltr" translate="no"><mark>var n int</mark></code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>n</dt><dd>0</dd></div><div><dt>stdin</dt><dd>7</dd></div></dl></div><div class="trace-frame"><small>步驟 2 / 3</small><code class="trace-instruction" dir="ltr" translate="no"><mark>_, err :=</mark> fmt.Fscan(os.Stdin, &amp;n)</code><dl class="trace-cells" dir="ltr" translate="no"><div class="trace-change"><dt>n</dt><dd><small>0 → </small>7</dd></div><div><dt>err</dt><dd>nil</dd></div></dl></div><div class="trace-frame"><small>步驟 3 / 3</small><code class="trace-instruction" dir="ltr" translate="no"><mark>fmt.Println(n * n)</mark></code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>n × n</dt><dd>49</dd></div><div><dt>stdout</dt><dd>49</dd></div></dl></div></div><div class="trace-controls" hidden><button type="button" data-back aria-label="上一步">‹</button><button type="button" data-forward aria-label="下一步">›</button></div></div></div><details class="trace-output"><summary>預測輸出，再查看結果</summary><pre dir="ltr" translate="no">49</pre></details><details class="trace-source"><summary>完整源碼</summary><div><a href="/w3school/assets/examples/go/checks/reader/main.go.txt" download="main.go">↓ main.go</a><pre dir="ltr" translate="no"><code>package main
+<div class="course-layout"><details class="course-sidebar" open><summary title="課程目錄"><i class="sidebar-icon" aria-hidden="true"></i><span>課程目錄</span></summary><nav aria-label="課程目錄"><a class="lesson-link" href="/w3school/zh-Hant/go/"><span>課程概覽</span></a><section><h3>基礎入門</h3><a class="lesson-link" href="/w3school/zh-Hant/go/first-program/"><span class="ordinal">01</span><span>從源碼到終端</span></a><a class="lesson-link" href="/w3school/zh-Hant/go/values/"><span class="ordinal">02</span><span>變量、類型與文字</span></a><a class="lesson-link" href="/w3school/zh-Hant/go/decisions/"><span class="ordinal">03</span><span>條件分支與循環</span></a><a class="lesson-link" href="/w3school/zh-Hant/go/functions/"><span class="ordinal">04</span><span>函數、返回值與閉包</span></a><a class="lesson-link" href="/w3school/zh-Hant/go/sequences/"><span class="ordinal">05</span><span>數組與切片</span></a></section><section><h3>進階用法</h3><a class="lesson-link" href="/w3school/zh-Hant/go/records/"><span class="ordinal">06</span><span>映射、結構體與指針</span></a><a class="lesson-link" href="/w3school/zh-Hant/go/interfaces/"><span class="ordinal">07</span><span>方法與接口</span></a><a class="lesson-link" href="/w3school/zh-Hant/go/errors/"><span class="ordinal">08</span><span>錯誤與延遲執行</span></a><a class="lesson-link" href="/w3school/zh-Hant/go/generics/"><span class="ordinal">09</span><span>泛型函數與類型</span></a><a class="lesson-link" href="/w3school/zh-Hant/go/channels/"><span class="ordinal">10</span><span>協程與通道</span></a><a class="lesson-link" href="/w3school/zh-Hant/go/coordination/"><span class="ordinal">11</span><span>等待、互斥與取消</span></a></section><section><h3>項目與練習</h3><a class="lesson-link" href="/w3school/zh-Hant/go/checks/" aria-current="page"><span class="ordinal">12</span><span>輸入、解碼與測試</span></a><div class="topic-links" role="group" aria-label="本章知識點"><a class="" href="#reader">怎樣讀取標準輸入？</a><a class="" href="#json">JSON 怎樣變成有類型的字段？</a><a class="" href="#table">用 go test 檢查邊界值</a><a class="" href="#file">文件寫完後從哪裡開始讀？</a></div><a class="lesson-link" href="/w3school/zh-Hant/go/projects/"><span class="ordinal">13</span><span>實作：整理一批觀測數據</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>輸入、解碼與測試</h1></header><section class="topic-card trace-card" id="reader"><h2>怎樣讀取標準輸入？</h2><p>Fscan 把以空白分隔的整數讀入變量地址。先檢查錯誤，再使用讀到的數。</p><div class="trace-terminal"><b>stdin</b><pre dir="ltr" translate="no">7</pre></div><div class="trace-board"><div class="trace-source"><header><strong>完整源碼</strong><a href="/w3school/assets/examples/go/checks/reader/main.go.txt" download="main.go" dir="ltr">↓ main.go</a></header><div class="source-scroll" tabindex="0" dir="ltr" role="region" aria-label="main.go"><div class="source-lines"><pre class="line-numbers" aria-hidden="true">1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16</pre><pre translate="no"><code class="language-go">package main
 
 import (
 	&quot;fmt&quot;
@@ -48,7 +65,27 @@ func main() {
 		return
 	}
 	fmt.Println(n * n)
-}</code></pre><b>在本機運行</b><pre dir="ltr" translate="no"><code>go run main.go</code></pre></div></details></section><section class="topic-card trace-card" id="json"><h2>JSON 怎樣變成有類型的字段？</h2><p>JSON 標籤把輸入裡的鍵對應到結構體的導出字段。Unmarshal 通過指針填入字段，遇到無效輸入會返回錯誤。</p><div class="trace-board"><div class="trace-steps" hidden><button type="button" aria-pressed="false"><span>01</span><code dir="ltr" translate="no"><mark>data :=</mark> []byte(`{&quot;station&quot;:&quot;A&quot;,&quot;value&quot;:7}`)</code></button><button type="button" aria-pressed="false"><span>02</span><code dir="ltr" translate="no"><mark>var r Reading</mark></code></button><button type="button" aria-pressed="false"><span>03</span><code dir="ltr" translate="no"><mark>fmt.Println(r.Site</mark>, r.Value)</code></button></div><div class="trace-display"><div aria-live="polite"><div class="trace-frame"><small>步驟 1 / 3</small><code class="trace-instruction" dir="ltr" translate="no"><mark>data :=</mark> []byte(`{&quot;station&quot;:&quot;A&quot;,&quot;value&quot;:7}`)</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>station</dt><dd>A</dd></div><div><dt>value</dt><dd>7</dd></div></dl></div><div class="trace-frame"><small>步驟 2 / 3</small><code class="trace-instruction" dir="ltr" translate="no"><mark>var r Reading</mark></code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>r.Site</dt><dd>&quot;&quot;</dd></div><div><dt>r.Value</dt><dd>0</dd></div></dl></div><div class="trace-frame"><small>步驟 3 / 3</small><code class="trace-instruction" dir="ltr" translate="no"><mark>fmt.Println(r.Site</mark>, r.Value)</code><dl class="trace-cells" dir="ltr" translate="no"><div class="trace-change"><dt>r.Site</dt><dd><small>&quot;&quot; → </small>A</dd></div><div class="trace-change"><dt>r.Value</dt><dd><small>0 → </small>7</dd></div></dl></div></div><div class="trace-controls" hidden><button type="button" data-back aria-label="上一步">‹</button><button type="button" data-forward aria-label="下一步">›</button></div></div></div><details class="trace-output"><summary>預測輸出，再查看結果</summary><pre dir="ltr" translate="no">A 7</pre></details><details class="trace-source"><summary>完整源碼</summary><div><a href="/w3school/assets/examples/go/checks/json/main.go.txt" download="main.go">↓ main.go</a><pre dir="ltr" translate="no"><code>package main
+}</code></pre></div></div></div><div class="trace-display"><div aria-live="polite"><div class="trace-frame"><strong>步驟 1 / 3</strong><code class="trace-instruction" dir="ltr" translate="no">var n int</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>n</dt><dd>0</dd></div><div class="trace-stream"><dt>stdin</dt><dd><pre>7</pre></dd></div></dl></div><div class="trace-frame"><strong>步驟 2 / 3</strong><code class="trace-instruction" dir="ltr" translate="no">_, err :=</code><dl class="trace-cells" dir="ltr" translate="no"><div class="trace-change"><dt>n</dt><dd><small>0 → </small>7</dd></div><div><dt>err</dt><dd>nil</dd></div></dl></div><div class="trace-frame"><strong>步驟 3 / 3</strong><code class="trace-instruction" dir="ltr" translate="no">fmt.Println(n * n)</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>n × n</dt><dd>49</dd></div><div class="trace-stream"><dt>stdout</dt><dd><pre>49</pre></dd></div></dl></div></div><div class="trace-controls" hidden><button type="button" data-back aria-label="上一步">‹</button><div class="trace-steps"><button type="button" data-line="9" aria-label="步驟 1 · var n int" title="步驟 1 · var n int" aria-pressed="false">01</button><button type="button" data-line="10" aria-label="步驟 2 · _, err :=" title="步驟 2 · _, err :=" aria-pressed="false">02</button><button type="button" data-line="15" aria-label="步驟 3 · fmt.Println(n * n)" title="步驟 3 · fmt.Println(n * n)" aria-pressed="false">03</button></div><button type="button" data-forward aria-label="下一步">›</button></div></div></div><details class="trace-output"><summary>預測輸出，再查看結果</summary><div class="trace-terminal"><b>stdout</b><pre dir="ltr" translate="no">49</pre></div></details><details class="trace-run"><summary>在本機運行</summary><pre class="trace-command" dir="ltr" translate="no"><code>go run main.go</code></pre></details></section><section class="topic-card trace-card" id="json"><h2>JSON 怎樣變成有類型的字段？</h2><p>JSON 標籤把輸入裡的鍵對應到結構體的導出字段。Unmarshal 通過指針填入字段，遇到無效輸入會返回錯誤。</p><div class="trace-board"><div class="trace-source"><header><strong>完整源碼</strong><a href="/w3school/assets/examples/go/checks/json/main.go.txt" download="main.go" dir="ltr">↓ main.go</a></header><div class="source-scroll" tabindex="0" dir="ltr" role="region" aria-label="main.go"><div class="source-lines"><pre class="line-numbers" aria-hidden="true">1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21</pre><pre translate="no"><code class="language-go">package main
 
 import (
 	&quot;encoding/json&quot;
@@ -68,9 +105,29 @@ func main() {
 		return
 	}
 	fmt.Println(r.Site, r.Value)
-}</code></pre><b>在本機運行</b><pre dir="ltr" translate="no"><code>go run main.go</code></pre></div></details></section><section class="topic-card trace-card" id="table"><h2>用 go test 檢查邊界值</h2><p>表格每行列出輸入和預期結果。運行例子可查看三組對照。將同一份源碼存為 main_test.go，再執行 go test -v main_test.go，即可運行 TestClamp。</p><div class="trace-board"><div class="trace-steps" hidden><button type="button" aria-pressed="false"><span>01</span><code dir="ltr" translate="no"><mark>fmt.Println</mark>(test.input, clamp(test.input), test.want)</code></button><button type="button" aria-pressed="false"><span>02</span><code dir="ltr" translate="no"><mark>fmt.Println</mark>(test.input, clamp(test.input), test.want)</code></button><button type="button" aria-pressed="false"><span>03</span><code dir="ltr" translate="no"><mark>fmt.Println</mark>(test.input, clamp(test.input), test.want)</code></button></div><div class="trace-display"><div aria-live="polite"><div class="trace-frame"><small>步驟 1 / 3</small><code class="trace-instruction" dir="ltr" translate="no"><mark>fmt.Println</mark>(test.input, clamp(test.input), test.want)</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>input</dt><dd>-1</dd></div><div><dt>clamp(input)</dt><dd>0</dd></div><div><dt>want</dt><dd>0</dd></div></dl></div><div class="trace-frame"><small>步驟 2 / 3</small><code class="trace-instruction" dir="ltr" translate="no"><mark>fmt.Println</mark>(test.input, clamp(test.input), test.want)</code><dl class="trace-cells" dir="ltr" translate="no"><div class="trace-change"><dt>input</dt><dd><small>-1 → </small>5</dd></div><div class="trace-change"><dt>clamp(input)</dt><dd><small>0 → </small>5</dd></div><div class="trace-change"><dt>want</dt><dd><small>0 → </small>5</dd></div></dl></div><div class="trace-frame"><small>步驟 3 / 3</small><code class="trace-instruction" dir="ltr" translate="no"><mark>fmt.Println</mark>(test.input, clamp(test.input), test.want)</code><dl class="trace-cells" dir="ltr" translate="no"><div class="trace-change"><dt>input</dt><dd><small>5 → </small>11</dd></div><div class="trace-change"><dt>clamp(input)</dt><dd><small>5 → </small>10</dd></div><div class="trace-change"><dt>want</dt><dd><small>5 → </small>10</dd></div></dl></div></div><div class="trace-controls" hidden><button type="button" data-back aria-label="上一步">‹</button><button type="button" data-forward aria-label="下一步">›</button></div></div></div><details class="trace-output"><summary>預測輸出，再查看結果</summary><pre dir="ltr" translate="no">-1 0 0
-5 5 5
-11 10 10</pre></details><details class="trace-source"><summary>完整源碼</summary><div><a href="/w3school/assets/examples/go/checks/table/main.go.txt" download="main.go">↓ main.go</a><pre dir="ltr" translate="no"><code>package main
+}</code></pre></div></div></div><div class="trace-display"><div aria-live="polite"><div class="trace-frame"><strong>步驟 1 / 3</strong><code class="trace-instruction" dir="ltr" translate="no">data :=</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>station</dt><dd>A</dd></div><div><dt>value</dt><dd>7</dd></div></dl></div><div class="trace-frame"><strong>步驟 2 / 3</strong><code class="trace-instruction" dir="ltr" translate="no">var r Reading</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>r.Site</dt><dd>&quot;&quot;</dd></div><div><dt>r.Value</dt><dd>0</dd></div></dl></div><div class="trace-frame"><strong>步驟 3 / 3</strong><code class="trace-instruction" dir="ltr" translate="no">fmt.Println(r.Site</code><dl class="trace-cells" dir="ltr" translate="no"><div class="trace-change"><dt>r.Site</dt><dd><small>&quot;&quot; → </small>A</dd></div><div class="trace-change"><dt>r.Value</dt><dd><small>0 → </small>7</dd></div></dl></div></div><div class="trace-controls" hidden><button type="button" data-back aria-label="上一步">‹</button><div class="trace-steps"><button type="button" data-line="14" aria-label="步驟 1 · data :=" title="步驟 1 · data :=" aria-pressed="false">01</button><button type="button" data-line="15" aria-label="步驟 2 · var r Reading" title="步驟 2 · var r Reading" aria-pressed="false">02</button><button type="button" data-line="20" aria-label="步驟 3 · fmt.Println(r.Site" title="步驟 3 · fmt.Println(r.Site" aria-pressed="false">03</button></div><button type="button" data-forward aria-label="下一步">›</button></div></div></div><details class="trace-output"><summary>預測輸出，再查看結果</summary><div class="trace-terminal"><b>stdout</b><pre dir="ltr" translate="no">A 7</pre></div></details><details class="trace-run"><summary>在本機運行</summary><pre class="trace-command" dir="ltr" translate="no"><code>go run main.go</code></pre></details></section><section class="topic-card trace-card" id="table"><h2>用 go test 檢查邊界值</h2><p>表格每行列出輸入和預期結果。運行例子可查看三組對照。將同一份源碼存為 main_test.go，再執行 go test -v main_test.go，即可運行 TestClamp。</p><div class="trace-board"><div class="trace-source"><header><strong>完整源碼</strong><a href="/w3school/assets/examples/go/checks/table/main.go.txt" download="main.go" dir="ltr">↓ main.go</a></header><div class="source-scroll" tabindex="0" dir="ltr" role="region" aria-label="main.go"><div class="source-lines"><pre class="line-numbers" aria-hidden="true">1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23</pre><pre translate="no"><code class="language-go">package main
 
 import (
 	&quot;fmt&quot;
@@ -92,7 +149,41 @@ func main() {
 	for _, test := range cases {
 		fmt.Println(test.input, clamp(test.input), test.want)
 	}
-}</code></pre><b>在本機運行</b><pre dir="ltr" translate="no"><code>go run main.go</code></pre></div></details></section><section class="topic-card trace-card" id="file"><h2>文件寫完後從哪裡開始讀？</h2><p>寫入後，文件偏移量已到末尾。先用 Seek 回到開頭，再讀取內容。main 返回時，defer 會依次關閉並移除這份臨時文件。</p><div class="trace-board"><div class="trace-steps" hidden><button type="button" aria-pressed="false"><span>01</span><code dir="ltr" translate="no">n, err := <mark>file.WriteString</mark>(&quot;moon&quot;)</code></button><button type="button" aria-pressed="false"><span>02</span><code dir="ltr" translate="no">_, err = <mark>file.Seek</mark>(0, io.SeekStart)</code></button><button type="button" aria-pressed="false"><span>03</span><code dir="ltr" translate="no">data, err := <mark>io.ReadAll</mark>(file)</code></button></div><div class="trace-display"><div aria-live="polite"><div class="trace-frame"><small>步驟 1 / 3</small><code class="trace-instruction" dir="ltr" translate="no">n, err := <mark>file.WriteString</mark>(&quot;moon&quot;)</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>file</dt><dd>moon</dd></div><div><dt>n</dt><dd>4</dd></div><div><dt>offset</dt><dd>4</dd></div></dl></div><div class="trace-frame"><small>步驟 2 / 3</small><code class="trace-instruction" dir="ltr" translate="no">_, err = <mark>file.Seek</mark>(0, io.SeekStart)</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>file</dt><dd>moon</dd></div><div class="trace-change"><dt>offset</dt><dd><small>4 → </small>0</dd></div></dl></div><div class="trace-frame"><small>步驟 3 / 3</small><code class="trace-instruction" dir="ltr" translate="no">data, err := <mark>io.ReadAll</mark>(file)</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>data</dt><dd>moon</dd></div><div class="trace-change"><dt>offset</dt><dd><small>0 → </small>4</dd></div></dl></div></div><div class="trace-controls" hidden><button type="button" data-back aria-label="上一步">‹</button><button type="button" data-forward aria-label="下一步">›</button></div></div></div><details class="trace-output"><summary>預測輸出，再查看結果</summary><pre dir="ltr" translate="no">4 moon</pre></details><details class="trace-source"><summary>完整源碼</summary><div><a href="/w3school/assets/examples/go/checks/file/main.go.txt" download="main.go">↓ main.go</a><pre dir="ltr" translate="no"><code>package main
+}</code></pre></div></div></div><div class="trace-display"><div aria-live="polite"><div class="trace-frame"><strong>步驟 1 / 3</strong><code class="trace-instruction" dir="ltr" translate="no">fmt.Println</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>input</dt><dd>-1</dd></div><div><dt>clamp(input)</dt><dd>0</dd></div><div><dt>want</dt><dd>0</dd></div></dl></div><div class="trace-frame"><strong>步驟 2 / 3</strong><code class="trace-instruction" dir="ltr" translate="no">fmt.Println</code><dl class="trace-cells" dir="ltr" translate="no"><div class="trace-change"><dt>input</dt><dd><small>-1 → </small>5</dd></div><div class="trace-change"><dt>clamp(input)</dt><dd><small>0 → </small>5</dd></div><div class="trace-change"><dt>want</dt><dd><small>0 → </small>5</dd></div></dl></div><div class="trace-frame"><strong>步驟 3 / 3</strong><code class="trace-instruction" dir="ltr" translate="no">fmt.Println</code><dl class="trace-cells" dir="ltr" translate="no"><div class="trace-change"><dt>input</dt><dd><small>5 → </small>11</dd></div><div class="trace-change"><dt>clamp(input)</dt><dd><small>5 → </small>10</dd></div><div class="trace-change"><dt>want</dt><dd><small>5 → </small>10</dd></div></dl></div></div><div class="trace-controls" hidden><button type="button" data-back aria-label="上一步">‹</button><div class="trace-steps"><button type="button" data-line="21" aria-label="步驟 1 · fmt.Println" title="步驟 1 · fmt.Println" aria-pressed="false">01</button><button type="button" data-line="21" aria-label="步驟 2 · fmt.Println" title="步驟 2 · fmt.Println" aria-pressed="false">02</button><button type="button" data-line="21" aria-label="步驟 3 · fmt.Println" title="步驟 3 · fmt.Println" aria-pressed="false">03</button></div><button type="button" data-forward aria-label="下一步">›</button></div></div></div><details class="trace-output"><summary>預測輸出，再查看結果</summary><div class="trace-terminal"><b>stdout</b><pre dir="ltr" translate="no">-1 0 0
+5 5 5
+11 10 10</pre></div></details><details class="trace-run"><summary>在本機運行</summary><pre class="trace-command" dir="ltr" translate="no"><code>go run main.go</code></pre></details></section><section class="topic-card trace-card" id="file"><h2>文件寫完後從哪裡開始讀？</h2><p>寫入後，文件偏移量已到末尾。先用 Seek 回到開頭，再讀取內容。main 返回時，defer 會依次關閉並移除這份臨時文件。</p><div class="trace-board"><div class="trace-source"><header><strong>完整源碼</strong><a href="/w3school/assets/examples/go/checks/file/main.go.txt" download="main.go" dir="ltr">↓ main.go</a></header><div class="source-scroll" tabindex="0" dir="ltr" role="region" aria-label="main.go"><div class="source-lines"><pre class="line-numbers" aria-hidden="true">1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33</pre><pre translate="no"><code class="language-go">package main
 
 import (
 	&quot;fmt&quot;
@@ -124,6 +215,6 @@ func main() {
 		return
 	}
 	fmt.Println(n, string(data))
-}</code></pre><b>在本機運行</b><pre dir="ltr" translate="no"><code>go run main.go</code></pre></div></details></section><nav class="paging"><a href="/w3school/zh-Hant/go/coordination/"><small>上一課</small>等待、互斥與取消</a><a href="/w3school/zh-Hant/go/projects/"><small>下一課</small>實作：整理一批觀測數據</a></nav></main><div class="course-ad-slot"></div></div>
+}</code></pre></div></div></div><div class="trace-display"><div aria-live="polite"><div class="trace-frame"><strong>步驟 1 / 3</strong><code class="trace-instruction" dir="ltr" translate="no">file.WriteString</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>file</dt><dd>moon</dd></div><div><dt>n</dt><dd>4</dd></div><div><dt>offset</dt><dd>4</dd></div></dl></div><div class="trace-frame"><strong>步驟 2 / 3</strong><code class="trace-instruction" dir="ltr" translate="no">file.Seek</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>file</dt><dd>moon</dd></div><div class="trace-change"><dt>offset</dt><dd><small>4 → </small>0</dd></div></dl></div><div class="trace-frame"><strong>步驟 3 / 3</strong><code class="trace-instruction" dir="ltr" translate="no">io.ReadAll</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>data</dt><dd>moon</dd></div><div class="trace-change"><dt>offset</dt><dd><small>0 → </small>4</dd></div></dl></div></div><div class="trace-controls" hidden><button type="button" data-back aria-label="上一步">‹</button><div class="trace-steps"><button type="button" data-line="17" aria-label="步驟 1 · file.WriteString" title="步驟 1 · file.WriteString" aria-pressed="false">01</button><button type="button" data-line="22" aria-label="步驟 2 · file.Seek" title="步驟 2 · file.Seek" aria-pressed="false">02</button><button type="button" data-line="27" aria-label="步驟 3 · io.ReadAll" title="步驟 3 · io.ReadAll" aria-pressed="false">03</button></div><button type="button" data-forward aria-label="下一步">›</button></div></div></div><details class="trace-output"><summary>預測輸出，再查看結果</summary><div class="trace-terminal"><b>stdout</b><pre dir="ltr" translate="no">4 moon</pre></div></details><details class="trace-run"><summary>在本機運行</summary><pre class="trace-command" dir="ltr" translate="no"><code>go run main.go</code></pre></details></section><nav class="paging"><a href="/w3school/zh-Hant/go/coordination/"><small>上一課</small>等待、互斥與取消</a><a href="/w3school/zh-Hant/go/projects/"><small>下一課</small>實作：整理一批觀測數據</a></nav></main><div class="course-ad-slot"></div></div>
 </div>
 </body></html>

@@ -72,37 +72,51 @@ def cell_value(raw):
     return escape(value)
 
 
-def state_board(topic, text):
+def source_panel(course, lesson, topic, text):
+    language = course['id']
+    filename = 'main.' + SUFFIXES[language]
+    code = topic['code'].rstrip('\n')
+    numbers = '\n'.join(str(i) for i in range(1, code.count('\n') + 2))
+    url = sample_path(course, lesson, topic)
+    return (f'<div class="trace-source"><header><strong>{escape(text["fullSource"])}</strong>'
+            f'<a href="{url}" download="{filename}" dir="ltr">↓ {filename}</a></header>'
+            f'<div class="source-scroll" tabindex="0" dir="ltr" role="region" aria-label="{filename}">'
+            f'<div class="source-lines"><pre class="line-numbers" aria-hidden="true">{numbers}</pre>'
+            f'<pre translate="no"><code class="language-{language}">{escape(code)}</code></pre></div></div></div>')
+
+
+def state_board(course, lesson, topic, text):
     states = topic['states']
     tabs, panels = [], []
     previous = {}
     for number, state in enumerate(states, 1):
         focus = state['at']
-        instruction = escape(focus)
-        pos = topic['code'].index(focus)
-        start = topic['code'].rfind('\n', 0, pos) + 1
-        stop = topic['code'].find('\n', pos + len(focus))
-        line = escape(topic['code'][start:pos].lstrip()) + '<mark>' + instruction + '</mark>'
-        line += escape(topic['code'][pos + len(focus):stop if stop >= 0 else None].rstrip())
-        tabs.append(f'<button type="button" aria-pressed="false"><span>{number:02}</span>'
-                    f'<code dir="ltr" translate="no">{line}</code></button>')
+        line = topic['code'].count('\n', 0, topic['code'].index(focus)) + 1
+        label = escape(f'{text["step"]} {number} · {focus}')
+        tabs.append(f'<button type="button" data-line="{line}" aria-label="{label}" '
+                    f'title="{label}" aria-pressed="false">{number:02}</button>')
         cells = []
-        for label, value in state['cells']:
-            before = previous.get(label)
+        for name, value in state['cells']:
+            if name in ('stdin', 'stdout', 'stderr'):
+                stream = escape(str(value).replace(' ↵ ', '\n'))
+                cells.append(f'<div class="trace-stream"><dt>{name}</dt><dd><pre>{stream}</pre></dd></div>')
+                continue
+            before = previous.get(name)
             changed = before is not None and before != value
             css = ' class="trace-change"' if changed else ''
             delta = ''
             if changed and len(str(before)) <= 20:
                 delta = f'<small>{escape(str(before))} → </small>'
-            cells.append(f'<div{css}><dt>{escape(str(label))}</dt><dd>{delta}{cell_value(value)}</dd></div>')
+            cells.append(f'<div{css}><dt>{escape(str(name))}</dt><dd>{delta}{cell_value(value)}</dd></div>')
         previous = dict(state['cells'])
-        panels.append(f'<div class="trace-frame"><small>{escape(text["step"])} {number} / {len(states)}</small>'
-                      f'<code class="trace-instruction" dir="ltr" translate="no">{line}</code>'
+        panels.append(f'<div class="trace-frame"><strong>{escape(text["step"])} {number} / {len(states)}</strong>'
+                      f'<code class="trace-instruction" dir="ltr" translate="no">{escape(focus)}</code>'
                       f'<dl class="trace-cells" dir="ltr" translate="no">{"".join(cells)}</dl></div>')
-    return (f'<div class="trace-board"><div class="trace-steps" hidden>{"".join(tabs)}</div>'
-            f'<div class="trace-display"><div aria-live="polite">{"".join(panels)}</div>'
-            f'<div class="trace-controls" hidden><button type="button" data-back aria-label="{escape(text["backStep"])}">‹</button>'
-            f'<button type="button" data-forward aria-label="{escape(text["nextStep"])}">›</button></div></div></div>')
+    return ('<div class="trace-board">' + source_panel(course, lesson, topic, text)
+            + f'<div class="trace-display"><div aria-live="polite">{"".join(panels)}</div>'
+              f'<div class="trace-controls" hidden><button type="button" data-back aria-label="{escape(text["backStep"])}">‹</button>'
+              f'<div class="trace-steps">{"".join(tabs)}</div>'
+              f'<button type="button" data-forward aria-label="{escape(text["nextStep"])}">›</button></div></div></div>')
 
 
 def lesson_body(course, lesson, text):
@@ -113,18 +127,13 @@ def lesson_body(course, lesson, text):
         anchor = topic['id']
         prefix = key + '.' + anchor
         title, note = escape(text[prefix]), escape(text[prefix + '.note'])
-        code = escape(topic['code'].rstrip())
-        filename = 'main.' + SUFFIXES[course['id']]
-        url = sample_path(course, lesson, topic)
         stdin = ''
         if 'stdin' in topic:
-            stdin = f'<div class="trace-input"><b>stdin</b><pre dir="ltr" translate="no">{escape(topic["stdin"].rstrip())}</pre></div>'
+            stdin = f'<div class="trace-terminal"><b>stdin</b><pre dir="ltr" translate="no">{escape(topic["stdin"].rstrip())}</pre></div>'
         cards.append(f'<section class="topic-card trace-card" id="{anchor}"><h2{copy_language}>{title}</h2><p{copy_language}>{note}</p>{stdin}'
-                     + state_board(topic, text)
+                     + state_board(course, lesson, topic, text)
                      + f'<details class="trace-output"><summary>{escape(text["predict"])}</summary>'
-                       f'<pre dir="ltr" translate="no">{escape(topic["output"].rstrip())}</pre></details>'
-                       f'<details class="trace-source"><summary>{escape(text["fullSource"])}</summary>'
-                       f'<div><a href="{url}" download="{filename}">↓ {filename}</a>'
-                       f'<pre dir="ltr" translate="no"><code>{code}</code></pre>'
-                       f'<b>{escape(text["localRun"])}</b><pre dir="ltr" translate="no"><code>{escape(course["run"])}</code></pre></div></details></section>')
+                       f'<div class="trace-terminal"><b>stdout</b><pre dir="ltr" translate="no">{escape(topic["output"].rstrip())}</pre></div></details>'
+                       f'<details class="trace-run"><summary>{escape(text["localRun"])}</summary>'
+                       f'<pre class="trace-command" dir="ltr" translate="no"><code>{escape(course["run"])}</code></pre></details></section>')
     return f'<header class="lesson-head"><h1{copy_language}>{escape(text[key])}</h1></header>' + ''.join(cards)

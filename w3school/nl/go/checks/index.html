@@ -8,10 +8,12 @@
 <title>Invoer, decoderen en testen · Go in beeld · WikiFig</title>
 <meta name="description" content="Fscan leest een geheel getal tussen witruimte en slaat het op het meegegeven adres op. Controleer de fout voordat je de waarde gebruikt.">
 <link rel="canonical" href="https://wikifig.github.io/w3school/nl/go/checks/">
-<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/w3school/assets/course.css?v=0ba47d328d96">
 <link rel="stylesheet" href="/shared/i18n/picker.css">
 <script type="module" src="/w3school/assets/navigation.js"></script>
-<script defer src="/w3school/assets/trace.js"></script>
+<link rel="stylesheet" href="/w3school/assets/trace.css?v=18785afce94c">
+<script defer data-manual src="/w3school/assets/vendor/prism/prism.min.js?v=2d73ef0d6ed4"></script>
+<script defer src="/w3school/assets/trace.js?v=f05a47fea124"></script>
 </head>
 <body>
 <div class="shell">
@@ -33,7 +35,22 @@
 
 </header>
 <nav class="crumbs"><a class="" href="/w3school/nl/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/nl/go/">Go</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/nl/go/checks/">Invoer, decoderen en testen</a></nav>
-<div class="course-layout"><details class="course-sidebar" open><summary title="Cursusoverzicht"><i class="sidebar-icon" aria-hidden="true"></i><span>Cursusoverzicht</span></summary><nav aria-label="Cursusoverzicht"><a class="lesson-link" href="/w3school/nl/go/"><span>Cursusoverzicht</span></a><section><h3>Aan de slag</h3><a class="lesson-link" href="/w3school/nl/go/first-program/"><span class="ordinal">01</span><span>Een Go-programma uitvoeren</span></a><a class="lesson-link" href="/w3school/nl/go/values/"><span class="ordinal">02</span><span>Variabelen, typen en tekst</span></a><a class="lesson-link" href="/w3school/nl/go/decisions/"><span class="ordinal">03</span><span>Keuzen en lussen</span></a><a class="lesson-link" href="/w3school/nl/go/functions/"><span class="ordinal">04</span><span>Functies, resultaten en closures</span></a><a class="lesson-link" href="/w3school/nl/go/sequences/"><span class="ordinal">05</span><span>Arrays en slices</span></a></section><section><h3>Taaltechnieken</h3><a class="lesson-link" href="/w3school/nl/go/records/"><span class="ordinal">06</span><span>Maps, structs en pointers</span></a><a class="lesson-link" href="/w3school/nl/go/interfaces/"><span class="ordinal">07</span><span>Methoden en interfaces</span></a><a class="lesson-link" href="/w3school/nl/go/errors/"><span class="ordinal">08</span><span>Fouten en uitgestelde aanroepen</span></a><a class="lesson-link" href="/w3school/nl/go/generics/"><span class="ordinal">09</span><span>Generieke functies en typen</span></a><a class="lesson-link" href="/w3school/nl/go/channels/"><span class="ordinal">10</span><span>Goroutines en kanalen</span></a><a class="lesson-link" href="/w3school/nl/go/coordination/"><span class="ordinal">11</span><span>Wachten, vergrendelen en annuleren</span></a></section><section><h3>Projecten en oefeningen</h3><a class="lesson-link" href="/w3school/nl/go/checks/" aria-current="page"><span class="ordinal">12</span><span>Invoer, decoderen en testen</span></a><div class="topic-links" role="group" aria-label="Onderwerpen in dit hoofdstuk"><a class="" href="#reader">Een waarde van standaardinvoer lezen</a><a class="" href="#json">JSON naar benoemde velden decoderen</a><a class="" href="#table">Grensgevallen testen met go test</a><a class="" href="#file">Een bestand schrijven, terugzetten en lezen</a></div><a class="lesson-link" href="/w3school/nl/go/projects/"><span class="ordinal">13</span><span>Een kleine verwerkingsketen bouwen</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>Invoer, decoderen en testen</h1></header><section class="topic-card trace-card" id="reader"><h2>Een waarde van standaardinvoer lezen</h2><p>Fscan leest een geheel getal tussen witruimte en slaat het op het meegegeven adres op. Controleer de fout voordat je de waarde gebruikt.</p><div class="trace-input"><b>stdin</b><pre dir="ltr" translate="no">7</pre></div><div class="trace-board"><div class="trace-steps" hidden><button type="button" aria-pressed="false"><span>01</span><code dir="ltr" translate="no"><mark>var n int</mark></code></button><button type="button" aria-pressed="false"><span>02</span><code dir="ltr" translate="no"><mark>_, err :=</mark> fmt.Fscan(os.Stdin, &amp;n)</code></button><button type="button" aria-pressed="false"><span>03</span><code dir="ltr" translate="no"><mark>fmt.Println(n * n)</mark></code></button></div><div class="trace-display"><div aria-live="polite"><div class="trace-frame"><small>Stap 1 / 3</small><code class="trace-instruction" dir="ltr" translate="no"><mark>var n int</mark></code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>n</dt><dd>0</dd></div><div><dt>stdin</dt><dd>7</dd></div></dl></div><div class="trace-frame"><small>Stap 2 / 3</small><code class="trace-instruction" dir="ltr" translate="no"><mark>_, err :=</mark> fmt.Fscan(os.Stdin, &amp;n)</code><dl class="trace-cells" dir="ltr" translate="no"><div class="trace-change"><dt>n</dt><dd><small>0 → </small>7</dd></div><div><dt>err</dt><dd>nil</dd></div></dl></div><div class="trace-frame"><small>Stap 3 / 3</small><code class="trace-instruction" dir="ltr" translate="no"><mark>fmt.Println(n * n)</mark></code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>n × n</dt><dd>49</dd></div><div><dt>stdout</dt><dd>49</dd></div></dl></div></div><div class="trace-controls" hidden><button type="button" data-back aria-label="Vorige stap">‹</button><button type="button" data-forward aria-label="Volgende stap">›</button></div></div></div><details class="trace-output"><summary>Voorspel de uitvoer en controleer deze</summary><pre dir="ltr" translate="no">49</pre></details><details class="trace-source"><summary>Volledige broncode</summary><div><a href="/w3school/assets/examples/go/checks/reader/main.go.txt" download="main.go">↓ main.go</a><pre dir="ltr" translate="no"><code>package main
+<div class="course-layout"><details class="course-sidebar" open><summary title="Cursusoverzicht"><i class="sidebar-icon" aria-hidden="true"></i><span>Cursusoverzicht</span></summary><nav aria-label="Cursusoverzicht"><a class="lesson-link" href="/w3school/nl/go/"><span>Cursusoverzicht</span></a><section><h3>Aan de slag</h3><a class="lesson-link" href="/w3school/nl/go/first-program/"><span class="ordinal">01</span><span>Een Go-programma uitvoeren</span></a><a class="lesson-link" href="/w3school/nl/go/values/"><span class="ordinal">02</span><span>Variabelen, typen en tekst</span></a><a class="lesson-link" href="/w3school/nl/go/decisions/"><span class="ordinal">03</span><span>Keuzen en lussen</span></a><a class="lesson-link" href="/w3school/nl/go/functions/"><span class="ordinal">04</span><span>Functies, resultaten en closures</span></a><a class="lesson-link" href="/w3school/nl/go/sequences/"><span class="ordinal">05</span><span>Arrays en slices</span></a></section><section><h3>Taaltechnieken</h3><a class="lesson-link" href="/w3school/nl/go/records/"><span class="ordinal">06</span><span>Maps, structs en pointers</span></a><a class="lesson-link" href="/w3school/nl/go/interfaces/"><span class="ordinal">07</span><span>Methoden en interfaces</span></a><a class="lesson-link" href="/w3school/nl/go/errors/"><span class="ordinal">08</span><span>Fouten en uitgestelde aanroepen</span></a><a class="lesson-link" href="/w3school/nl/go/generics/"><span class="ordinal">09</span><span>Generieke functies en typen</span></a><a class="lesson-link" href="/w3school/nl/go/channels/"><span class="ordinal">10</span><span>Goroutines en kanalen</span></a><a class="lesson-link" href="/w3school/nl/go/coordination/"><span class="ordinal">11</span><span>Wachten, vergrendelen en annuleren</span></a></section><section><h3>Projecten en oefeningen</h3><a class="lesson-link" href="/w3school/nl/go/checks/" aria-current="page"><span class="ordinal">12</span><span>Invoer, decoderen en testen</span></a><div class="topic-links" role="group" aria-label="Onderwerpen in dit hoofdstuk"><a class="" href="#reader">Een waarde van standaardinvoer lezen</a><a class="" href="#json">JSON naar benoemde velden decoderen</a><a class="" href="#table">Grensgevallen testen met go test</a><a class="" href="#file">Een bestand schrijven, terugzetten en lezen</a></div><a class="lesson-link" href="/w3school/nl/go/projects/"><span class="ordinal">13</span><span>Een kleine verwerkingsketen bouwen</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>Invoer, decoderen en testen</h1></header><section class="topic-card trace-card" id="reader"><h2>Een waarde van standaardinvoer lezen</h2><p>Fscan leest een geheel getal tussen witruimte en slaat het op het meegegeven adres op. Controleer de fout voordat je de waarde gebruikt.</p><div class="trace-terminal"><b>stdin</b><pre dir="ltr" translate="no">7</pre></div><div class="trace-board"><div class="trace-source"><header><strong>Volledige broncode</strong><a href="/w3school/assets/examples/go/checks/reader/main.go.txt" download="main.go" dir="ltr">↓ main.go</a></header><div class="source-scroll" tabindex="0" dir="ltr" role="region" aria-label="main.go"><div class="source-lines"><pre class="line-numbers" aria-hidden="true">1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16</pre><pre translate="no"><code class="language-go">package main
 
 import (
 	&quot;fmt&quot;
@@ -48,7 +65,27 @@ func main() {
 		return
 	}
 	fmt.Println(n * n)
-}</code></pre><b>Uitvoeren op je computer</b><pre dir="ltr" translate="no"><code>go run main.go</code></pre></div></details></section><section class="topic-card trace-card" id="json"><h2>JSON naar benoemde velden decoderen</h2><p>JSON-tags koppelen invoersleutels aan geëxporteerde structvelden. Unmarshal vult de velden via de doelpointer en geeft een fout bij ongeldige JSON.</p><div class="trace-board"><div class="trace-steps" hidden><button type="button" aria-pressed="false"><span>01</span><code dir="ltr" translate="no"><mark>data :=</mark> []byte(`{&quot;station&quot;:&quot;A&quot;,&quot;value&quot;:7}`)</code></button><button type="button" aria-pressed="false"><span>02</span><code dir="ltr" translate="no"><mark>var r Reading</mark></code></button><button type="button" aria-pressed="false"><span>03</span><code dir="ltr" translate="no"><mark>fmt.Println(r.Site</mark>, r.Value)</code></button></div><div class="trace-display"><div aria-live="polite"><div class="trace-frame"><small>Stap 1 / 3</small><code class="trace-instruction" dir="ltr" translate="no"><mark>data :=</mark> []byte(`{&quot;station&quot;:&quot;A&quot;,&quot;value&quot;:7}`)</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>station</dt><dd>A</dd></div><div><dt>value</dt><dd>7</dd></div></dl></div><div class="trace-frame"><small>Stap 2 / 3</small><code class="trace-instruction" dir="ltr" translate="no"><mark>var r Reading</mark></code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>r.Site</dt><dd>&quot;&quot;</dd></div><div><dt>r.Value</dt><dd>0</dd></div></dl></div><div class="trace-frame"><small>Stap 3 / 3</small><code class="trace-instruction" dir="ltr" translate="no"><mark>fmt.Println(r.Site</mark>, r.Value)</code><dl class="trace-cells" dir="ltr" translate="no"><div class="trace-change"><dt>r.Site</dt><dd><small>&quot;&quot; → </small>A</dd></div><div class="trace-change"><dt>r.Value</dt><dd><small>0 → </small>7</dd></div></dl></div></div><div class="trace-controls" hidden><button type="button" data-back aria-label="Vorige stap">‹</button><button type="button" data-forward aria-label="Volgende stap">›</button></div></div></div><details class="trace-output"><summary>Voorspel de uitvoer en controleer deze</summary><pre dir="ltr" translate="no">A 7</pre></details><details class="trace-source"><summary>Volledige broncode</summary><div><a href="/w3school/assets/examples/go/checks/json/main.go.txt" download="main.go">↓ main.go</a><pre dir="ltr" translate="no"><code>package main
+}</code></pre></div></div></div><div class="trace-display"><div aria-live="polite"><div class="trace-frame"><strong>Stap 1 / 3</strong><code class="trace-instruction" dir="ltr" translate="no">var n int</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>n</dt><dd>0</dd></div><div class="trace-stream"><dt>stdin</dt><dd><pre>7</pre></dd></div></dl></div><div class="trace-frame"><strong>Stap 2 / 3</strong><code class="trace-instruction" dir="ltr" translate="no">_, err :=</code><dl class="trace-cells" dir="ltr" translate="no"><div class="trace-change"><dt>n</dt><dd><small>0 → </small>7</dd></div><div><dt>err</dt><dd>nil</dd></div></dl></div><div class="trace-frame"><strong>Stap 3 / 3</strong><code class="trace-instruction" dir="ltr" translate="no">fmt.Println(n * n)</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>n × n</dt><dd>49</dd></div><div class="trace-stream"><dt>stdout</dt><dd><pre>49</pre></dd></div></dl></div></div><div class="trace-controls" hidden><button type="button" data-back aria-label="Vorige stap">‹</button><div class="trace-steps"><button type="button" data-line="9" aria-label="Stap 1 · var n int" title="Stap 1 · var n int" aria-pressed="false">01</button><button type="button" data-line="10" aria-label="Stap 2 · _, err :=" title="Stap 2 · _, err :=" aria-pressed="false">02</button><button type="button" data-line="15" aria-label="Stap 3 · fmt.Println(n * n)" title="Stap 3 · fmt.Println(n * n)" aria-pressed="false">03</button></div><button type="button" data-forward aria-label="Volgende stap">›</button></div></div></div><details class="trace-output"><summary>Voorspel de uitvoer en controleer deze</summary><div class="trace-terminal"><b>stdout</b><pre dir="ltr" translate="no">49</pre></div></details><details class="trace-run"><summary>Uitvoeren op je computer</summary><pre class="trace-command" dir="ltr" translate="no"><code>go run main.go</code></pre></details></section><section class="topic-card trace-card" id="json"><h2>JSON naar benoemde velden decoderen</h2><p>JSON-tags koppelen invoersleutels aan geëxporteerde structvelden. Unmarshal vult de velden via de doelpointer en geeft een fout bij ongeldige JSON.</p><div class="trace-board"><div class="trace-source"><header><strong>Volledige broncode</strong><a href="/w3school/assets/examples/go/checks/json/main.go.txt" download="main.go" dir="ltr">↓ main.go</a></header><div class="source-scroll" tabindex="0" dir="ltr" role="region" aria-label="main.go"><div class="source-lines"><pre class="line-numbers" aria-hidden="true">1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21</pre><pre translate="no"><code class="language-go">package main
 
 import (
 	&quot;encoding/json&quot;
@@ -68,9 +105,29 @@ func main() {
 		return
 	}
 	fmt.Println(r.Site, r.Value)
-}</code></pre><b>Uitvoeren op je computer</b><pre dir="ltr" translate="no"><code>go run main.go</code></pre></div></details></section><section class="topic-card trace-card" id="table"><h2>Grensgevallen testen met go test</h2><p>Elke rij koppelt een invoer aan de verwachte uitkomst. Voer het voorbeeld uit om de rijen te zien. Sla dezelfde broncode op als main_test.go en voer go test -v main_test.go uit voor TestClamp.</p><div class="trace-board"><div class="trace-steps" hidden><button type="button" aria-pressed="false"><span>01</span><code dir="ltr" translate="no"><mark>fmt.Println</mark>(test.input, clamp(test.input), test.want)</code></button><button type="button" aria-pressed="false"><span>02</span><code dir="ltr" translate="no"><mark>fmt.Println</mark>(test.input, clamp(test.input), test.want)</code></button><button type="button" aria-pressed="false"><span>03</span><code dir="ltr" translate="no"><mark>fmt.Println</mark>(test.input, clamp(test.input), test.want)</code></button></div><div class="trace-display"><div aria-live="polite"><div class="trace-frame"><small>Stap 1 / 3</small><code class="trace-instruction" dir="ltr" translate="no"><mark>fmt.Println</mark>(test.input, clamp(test.input), test.want)</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>input</dt><dd>-1</dd></div><div><dt>clamp(input)</dt><dd>0</dd></div><div><dt>want</dt><dd>0</dd></div></dl></div><div class="trace-frame"><small>Stap 2 / 3</small><code class="trace-instruction" dir="ltr" translate="no"><mark>fmt.Println</mark>(test.input, clamp(test.input), test.want)</code><dl class="trace-cells" dir="ltr" translate="no"><div class="trace-change"><dt>input</dt><dd><small>-1 → </small>5</dd></div><div class="trace-change"><dt>clamp(input)</dt><dd><small>0 → </small>5</dd></div><div class="trace-change"><dt>want</dt><dd><small>0 → </small>5</dd></div></dl></div><div class="trace-frame"><small>Stap 3 / 3</small><code class="trace-instruction" dir="ltr" translate="no"><mark>fmt.Println</mark>(test.input, clamp(test.input), test.want)</code><dl class="trace-cells" dir="ltr" translate="no"><div class="trace-change"><dt>input</dt><dd><small>5 → </small>11</dd></div><div class="trace-change"><dt>clamp(input)</dt><dd><small>5 → </small>10</dd></div><div class="trace-change"><dt>want</dt><dd><small>5 → </small>10</dd></div></dl></div></div><div class="trace-controls" hidden><button type="button" data-back aria-label="Vorige stap">‹</button><button type="button" data-forward aria-label="Volgende stap">›</button></div></div></div><details class="trace-output"><summary>Voorspel de uitvoer en controleer deze</summary><pre dir="ltr" translate="no">-1 0 0
-5 5 5
-11 10 10</pre></details><details class="trace-source"><summary>Volledige broncode</summary><div><a href="/w3school/assets/examples/go/checks/table/main.go.txt" download="main.go">↓ main.go</a><pre dir="ltr" translate="no"><code>package main
+}</code></pre></div></div></div><div class="trace-display"><div aria-live="polite"><div class="trace-frame"><strong>Stap 1 / 3</strong><code class="trace-instruction" dir="ltr" translate="no">data :=</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>station</dt><dd>A</dd></div><div><dt>value</dt><dd>7</dd></div></dl></div><div class="trace-frame"><strong>Stap 2 / 3</strong><code class="trace-instruction" dir="ltr" translate="no">var r Reading</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>r.Site</dt><dd>&quot;&quot;</dd></div><div><dt>r.Value</dt><dd>0</dd></div></dl></div><div class="trace-frame"><strong>Stap 3 / 3</strong><code class="trace-instruction" dir="ltr" translate="no">fmt.Println(r.Site</code><dl class="trace-cells" dir="ltr" translate="no"><div class="trace-change"><dt>r.Site</dt><dd><small>&quot;&quot; → </small>A</dd></div><div class="trace-change"><dt>r.Value</dt><dd><small>0 → </small>7</dd></div></dl></div></div><div class="trace-controls" hidden><button type="button" data-back aria-label="Vorige stap">‹</button><div class="trace-steps"><button type="button" data-line="14" aria-label="Stap 1 · data :=" title="Stap 1 · data :=" aria-pressed="false">01</button><button type="button" data-line="15" aria-label="Stap 2 · var r Reading" title="Stap 2 · var r Reading" aria-pressed="false">02</button><button type="button" data-line="20" aria-label="Stap 3 · fmt.Println(r.Site" title="Stap 3 · fmt.Println(r.Site" aria-pressed="false">03</button></div><button type="button" data-forward aria-label="Volgende stap">›</button></div></div></div><details class="trace-output"><summary>Voorspel de uitvoer en controleer deze</summary><div class="trace-terminal"><b>stdout</b><pre dir="ltr" translate="no">A 7</pre></div></details><details class="trace-run"><summary>Uitvoeren op je computer</summary><pre class="trace-command" dir="ltr" translate="no"><code>go run main.go</code></pre></details></section><section class="topic-card trace-card" id="table"><h2>Grensgevallen testen met go test</h2><p>Elke rij koppelt een invoer aan de verwachte uitkomst. Voer het voorbeeld uit om de rijen te zien. Sla dezelfde broncode op als main_test.go en voer go test -v main_test.go uit voor TestClamp.</p><div class="trace-board"><div class="trace-source"><header><strong>Volledige broncode</strong><a href="/w3school/assets/examples/go/checks/table/main.go.txt" download="main.go" dir="ltr">↓ main.go</a></header><div class="source-scroll" tabindex="0" dir="ltr" role="region" aria-label="main.go"><div class="source-lines"><pre class="line-numbers" aria-hidden="true">1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23</pre><pre translate="no"><code class="language-go">package main
 
 import (
 	&quot;fmt&quot;
@@ -92,7 +149,41 @@ func main() {
 	for _, test := range cases {
 		fmt.Println(test.input, clamp(test.input), test.want)
 	}
-}</code></pre><b>Uitvoeren op je computer</b><pre dir="ltr" translate="no"><code>go run main.go</code></pre></div></details></section><section class="topic-card trace-card" id="file"><h2>Een bestand schrijven, terugzetten en lezen</h2><p>Schrijven verplaatst de bestandspositie naar het einde. Ga vóór het lezen terug naar het begin. Uitgestelde aanroepen sluiten en verwijderen het tijdelijke bestand bij het einde van main.</p><div class="trace-board"><div class="trace-steps" hidden><button type="button" aria-pressed="false"><span>01</span><code dir="ltr" translate="no">n, err := <mark>file.WriteString</mark>(&quot;moon&quot;)</code></button><button type="button" aria-pressed="false"><span>02</span><code dir="ltr" translate="no">_, err = <mark>file.Seek</mark>(0, io.SeekStart)</code></button><button type="button" aria-pressed="false"><span>03</span><code dir="ltr" translate="no">data, err := <mark>io.ReadAll</mark>(file)</code></button></div><div class="trace-display"><div aria-live="polite"><div class="trace-frame"><small>Stap 1 / 3</small><code class="trace-instruction" dir="ltr" translate="no">n, err := <mark>file.WriteString</mark>(&quot;moon&quot;)</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>file</dt><dd>moon</dd></div><div><dt>n</dt><dd>4</dd></div><div><dt>offset</dt><dd>4</dd></div></dl></div><div class="trace-frame"><small>Stap 2 / 3</small><code class="trace-instruction" dir="ltr" translate="no">_, err = <mark>file.Seek</mark>(0, io.SeekStart)</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>file</dt><dd>moon</dd></div><div class="trace-change"><dt>offset</dt><dd><small>4 → </small>0</dd></div></dl></div><div class="trace-frame"><small>Stap 3 / 3</small><code class="trace-instruction" dir="ltr" translate="no">data, err := <mark>io.ReadAll</mark>(file)</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>data</dt><dd>moon</dd></div><div class="trace-change"><dt>offset</dt><dd><small>0 → </small>4</dd></div></dl></div></div><div class="trace-controls" hidden><button type="button" data-back aria-label="Vorige stap">‹</button><button type="button" data-forward aria-label="Volgende stap">›</button></div></div></div><details class="trace-output"><summary>Voorspel de uitvoer en controleer deze</summary><pre dir="ltr" translate="no">4 moon</pre></details><details class="trace-source"><summary>Volledige broncode</summary><div><a href="/w3school/assets/examples/go/checks/file/main.go.txt" download="main.go">↓ main.go</a><pre dir="ltr" translate="no"><code>package main
+}</code></pre></div></div></div><div class="trace-display"><div aria-live="polite"><div class="trace-frame"><strong>Stap 1 / 3</strong><code class="trace-instruction" dir="ltr" translate="no">fmt.Println</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>input</dt><dd>-1</dd></div><div><dt>clamp(input)</dt><dd>0</dd></div><div><dt>want</dt><dd>0</dd></div></dl></div><div class="trace-frame"><strong>Stap 2 / 3</strong><code class="trace-instruction" dir="ltr" translate="no">fmt.Println</code><dl class="trace-cells" dir="ltr" translate="no"><div class="trace-change"><dt>input</dt><dd><small>-1 → </small>5</dd></div><div class="trace-change"><dt>clamp(input)</dt><dd><small>0 → </small>5</dd></div><div class="trace-change"><dt>want</dt><dd><small>0 → </small>5</dd></div></dl></div><div class="trace-frame"><strong>Stap 3 / 3</strong><code class="trace-instruction" dir="ltr" translate="no">fmt.Println</code><dl class="trace-cells" dir="ltr" translate="no"><div class="trace-change"><dt>input</dt><dd><small>5 → </small>11</dd></div><div class="trace-change"><dt>clamp(input)</dt><dd><small>5 → </small>10</dd></div><div class="trace-change"><dt>want</dt><dd><small>5 → </small>10</dd></div></dl></div></div><div class="trace-controls" hidden><button type="button" data-back aria-label="Vorige stap">‹</button><div class="trace-steps"><button type="button" data-line="21" aria-label="Stap 1 · fmt.Println" title="Stap 1 · fmt.Println" aria-pressed="false">01</button><button type="button" data-line="21" aria-label="Stap 2 · fmt.Println" title="Stap 2 · fmt.Println" aria-pressed="false">02</button><button type="button" data-line="21" aria-label="Stap 3 · fmt.Println" title="Stap 3 · fmt.Println" aria-pressed="false">03</button></div><button type="button" data-forward aria-label="Volgende stap">›</button></div></div></div><details class="trace-output"><summary>Voorspel de uitvoer en controleer deze</summary><div class="trace-terminal"><b>stdout</b><pre dir="ltr" translate="no">-1 0 0
+5 5 5
+11 10 10</pre></div></details><details class="trace-run"><summary>Uitvoeren op je computer</summary><pre class="trace-command" dir="ltr" translate="no"><code>go run main.go</code></pre></details></section><section class="topic-card trace-card" id="file"><h2>Een bestand schrijven, terugzetten en lezen</h2><p>Schrijven verplaatst de bestandspositie naar het einde. Ga vóór het lezen terug naar het begin. Uitgestelde aanroepen sluiten en verwijderen het tijdelijke bestand bij het einde van main.</p><div class="trace-board"><div class="trace-source"><header><strong>Volledige broncode</strong><a href="/w3school/assets/examples/go/checks/file/main.go.txt" download="main.go" dir="ltr">↓ main.go</a></header><div class="source-scroll" tabindex="0" dir="ltr" role="region" aria-label="main.go"><div class="source-lines"><pre class="line-numbers" aria-hidden="true">1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33</pre><pre translate="no"><code class="language-go">package main
 
 import (
 	&quot;fmt&quot;
@@ -124,6 +215,6 @@ func main() {
 		return
 	}
 	fmt.Println(n, string(data))
-}</code></pre><b>Uitvoeren op je computer</b><pre dir="ltr" translate="no"><code>go run main.go</code></pre></div></details></section><nav class="paging"><a href="/w3school/nl/go/coordination/"><small>Vorige les</small>Wachten, vergrendelen en annuleren</a><a href="/w3school/nl/go/projects/"><small>Volgende les</small>Een kleine verwerkingsketen bouwen</a></nav></main><div class="course-ad-slot"></div></div>
+}</code></pre></div></div></div><div class="trace-display"><div aria-live="polite"><div class="trace-frame"><strong>Stap 1 / 3</strong><code class="trace-instruction" dir="ltr" translate="no">file.WriteString</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>file</dt><dd>moon</dd></div><div><dt>n</dt><dd>4</dd></div><div><dt>offset</dt><dd>4</dd></div></dl></div><div class="trace-frame"><strong>Stap 2 / 3</strong><code class="trace-instruction" dir="ltr" translate="no">file.Seek</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>file</dt><dd>moon</dd></div><div class="trace-change"><dt>offset</dt><dd><small>4 → </small>0</dd></div></dl></div><div class="trace-frame"><strong>Stap 3 / 3</strong><code class="trace-instruction" dir="ltr" translate="no">io.ReadAll</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>data</dt><dd>moon</dd></div><div class="trace-change"><dt>offset</dt><dd><small>0 → </small>4</dd></div></dl></div></div><div class="trace-controls" hidden><button type="button" data-back aria-label="Vorige stap">‹</button><div class="trace-steps"><button type="button" data-line="17" aria-label="Stap 1 · file.WriteString" title="Stap 1 · file.WriteString" aria-pressed="false">01</button><button type="button" data-line="22" aria-label="Stap 2 · file.Seek" title="Stap 2 · file.Seek" aria-pressed="false">02</button><button type="button" data-line="27" aria-label="Stap 3 · io.ReadAll" title="Stap 3 · io.ReadAll" aria-pressed="false">03</button></div><button type="button" data-forward aria-label="Volgende stap">›</button></div></div></div><details class="trace-output"><summary>Voorspel de uitvoer en controleer deze</summary><div class="trace-terminal"><b>stdout</b><pre dir="ltr" translate="no">4 moon</pre></div></details><details class="trace-run"><summary>Uitvoeren op je computer</summary><pre class="trace-command" dir="ltr" translate="no"><code>go run main.go</code></pre></details></section><nav class="paging"><a href="/w3school/nl/go/coordination/"><small>Vorige les</small>Wachten, vergrendelen en annuleren</a><a href="/w3school/nl/go/projects/"><small>Volgende les</small>Een kleine verwerkingsketen bouwen</a></nav></main><div class="course-ad-slot"></div></div>
 </div>
 </body></html>
