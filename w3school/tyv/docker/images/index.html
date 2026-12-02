@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="tyv" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="robots" content="noindex,follow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>Read an image name and its layers · Docker in pictures · WikiFig</title>
+<meta name="description" content="The short name expands to docker.io/library/nginx:stable-alpine. Docker Hub is the registry, library/nginx is the repository, and stable-alpine is the tag. Pull downloads missing layers. Run the second command to see the repository digest recorded locally.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/en/docker/images/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<link rel="stylesheet" href="/w3school/assets/diagram.css?v=32a5ac0252ad">
+<script defer src="/w3school/assets/diagram.js?v=1569f14a9fb1"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/tyv/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/tyv/docker/">Docker</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/tyv/docker/images/">Read an image name and its layers</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="Курстуң планы"><i class="sidebar-icon" aria-hidden="true"></i><span>Курстуң планы</span></summary><nav aria-label="Курстуң планы"><a class="lesson-link" href="/w3school/tyv/docker/"><span>Курстуң ниити көрүжү</span></a><section><h3>Кичээлдер I</h3><a class="lesson-link" href="/w3school/tyv/docker/first-run/"><span class="ordinal">01</span><span lang="en" dir="auto">Run your first container</span></a><a class="lesson-link" href="/w3school/tyv/docker/images/" aria-current="page"><span class="ordinal">02</span><span lang="en" dir="auto">Read an image name and its layers</span></a><div class="topic-links" role="group" aria-label="Бо эгениң темалары" lang="en" dir="auto"><a class="" href="#name">Trace the image name</a><a class="" href="#layers">Share files, isolate writes</a></div><a class="lesson-link" href="/w3school/tyv/docker/build/"><span class="ordinal">03</span><span lang="en" dir="auto">Build an image from a web page</span></a><a class="lesson-link" href="/w3school/tyv/docker/lifecycle/"><span class="ordinal">04</span><span lang="en" dir="auto">Stop, restart or replace a container</span></a></section><section><h3>Кичээлдер II</h3><a class="lesson-link" href="/w3school/tyv/docker/ports/"><span class="ordinal">05</span><span lang="en" dir="auto">Follow a request through two ports</span></a><a class="lesson-link" href="/w3school/tyv/docker/storage/"><span class="ordinal">06</span><span lang="en" dir="auto">Choose where a file lives</span></a><a class="lesson-link" href="/w3school/tyv/docker/config/"><span class="ordinal">07</span><span lang="en" dir="auto">Set values at run time</span></a></section><section><h3>Кичээлдер III</h3><a class="lesson-link" href="/w3school/tyv/docker/compose/"><span class="ordinal">08</span><span lang="en" dir="auto">Connect services by name</span></a><a class="lesson-link" href="/w3school/tyv/docker/diagnose/"><span class="ordinal">09</span><span lang="en" dir="auto">Locate a failed request</span></a><a class="lesson-link" href="/w3school/tyv/docker/web-lab/"><span class="ordinal">10</span><span lang="en" dir="auto">Lab: ship and update a tiny website</span></a></section></nav></details><main class="course-content"><div class="course-translation"><span lang="en">English</span> → <button type="button" hidden>тыва дыл</button> <a class="" href="https://translate.google.com/translate?sl=en&amp;tl=tyv&amp;u=https%3A%2F%2Fwikifig.github.io%2Fw3school%2Fen%2Fdocker%2Fimages%2F">тыва дыл · Google Translate</a></div><header class="lesson-head"><h1 lang="en" dir="auto">Read an image name and its layers</h1></header><nav class="diagram-steps" aria-label="Базым"><a href="#name"><small>01</small> <span lang="en" dir="auto">Trace the image name</span></a><a href="#layers"><small>02</small> <span lang="en" dir="auto">Share files, isolate writes</span></a></nav><section id="name" class="diagram-stage"><h2 lang="en" dir="auto">Trace the image name</h2><ol class="resource-flow" dir="ltr" translate="no"><li><span>docker.io</span></li><li><span>library/nginx</span></li><li class="flow-focus"><span>stable-alpine</span></li></ol><p lang="en" dir="auto">The short name expands to docker.io/library/nginx:stable-alpine. Docker Hub is the registry, library/nginx is the repository, and stable-alpine is the tag. Pull downloads missing layers. Run the second command to see the repository digest recorded locally.</p><pre dir="ltr" translate="no"><code><b>docker</b> pull nginx:stable-alpine
+<b>docker</b> image inspect nginx:stable-alpine --format &#x27;{{index .RepoDigests 0}}&#x27;</code></pre></section><section id="layers" class="diagram-stage"><h2 lang="en" dir="auto">Share files, isolate writes</h2><ol class="resource-flow" dir="ltr" translate="no"><li><span>nginx layers</span></li><li class="flow-focus"><span>container A · /tmp/wf-note</span><span>container B · /tmp</span></li></ol><p lang="en" dir="auto">Two containers created from one image share its read-only layers and each get a writable layer. The first command creates /tmp/wf-note, then removes the container. The second starts fresh and prints clean. A tag can move after a new release. For repeatable builds, record and use the repository@sha256 reference from the previous step.</p><pre dir="ltr" translate="no"><code><b>docker</b> run --rm nginx:stable-alpine sh -c &#x27;echo sky &gt; /tmp/wf-note&#x27;
+<b>docker</b> run --rm nginx:stable-alpine sh -c &#x27;test ! -e /tmp/wf-note &amp;&amp; echo clean&#x27;</code></pre></section><p class="reference"><a href="../web-lab/" lang="en" dir="auto">Lab: ship and update a tiny website →</a></p><p class="reference">Теманың үндезини · <a href="https://docs.docker.com/reference/cli/docker/image/pull/">Docker Docs</a></p><nav class="paging"><a href="/w3school/tyv/docker/first-run/"><small>Эрткен кичээл</small><span lang="en" dir="auto">Run your first container</span></a><a href="/w3school/tyv/docker/build/"><small>Дараазында кичээл</small><span lang="en" dir="auto">Build an image from a web page</span></a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

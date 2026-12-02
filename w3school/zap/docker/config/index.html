@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="zap" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="robots" content="noindex,follow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>Set values at run time · Docker in pictures · WikiFig</title>
+<meta name="description" content="-e adds a variable to the new container. printenv reads it and prints harbor. A second container gets its own environment. A static HTML file stays byte-for-byte the same unless an application reads that variable and renders it.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/en/docker/config/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<link rel="stylesheet" href="/w3school/assets/diagram.css?v=32a5ac0252ad">
+<script defer src="/w3school/assets/diagram.js?v=1569f14a9fb1"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/zap/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/zap/docker/">Docker</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/zap/docker/config/">Set values at run time</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="Bosqueju stiʼ cursu ca"><i class="sidebar-icon" aria-hidden="true"></i><span>Bosqueju stiʼ cursu ca</span></summary><nav aria-label="Bosqueju stiʼ cursu ca"><a class="lesson-link" href="/w3school/zap/docker/"><span>Resumen stiʼ cursu</span></a><section><h3>Lección I</h3><a class="lesson-link" href="/w3school/zap/docker/first-run/"><span class="ordinal">01</span><span lang="en" dir="auto">Run your first container</span></a><a class="lesson-link" href="/w3school/zap/docker/images/"><span class="ordinal">02</span><span lang="en" dir="auto">Read an image name and its layers</span></a><a class="lesson-link" href="/w3school/zap/docker/build/"><span class="ordinal">03</span><span lang="en" dir="auto">Build an image from a web page</span></a><a class="lesson-link" href="/w3school/zap/docker/lifecycle/"><span class="ordinal">04</span><span lang="en" dir="auto">Stop, restart or replace a container</span></a></section><section><h3>Lección II</h3><a class="lesson-link" href="/w3school/zap/docker/ports/"><span class="ordinal">05</span><span lang="en" dir="auto">Follow a request through two ports</span></a><a class="lesson-link" href="/w3school/zap/docker/storage/"><span class="ordinal">06</span><span lang="en" dir="auto">Choose where a file lives</span></a><a class="lesson-link" href="/w3school/zap/docker/config/" aria-current="page"><span class="ordinal">07</span><span lang="en" dir="auto">Set values at run time</span></a><div class="topic-links" role="group" aria-label="Tema ni zeeda lu capítulo riʼ ." lang="en" dir="auto"><a class="" href="#environment">Pass a value to one process</a><a class="" href="#interpolation">See what Compose substitutes</a></div></section><section><h3>Lección III</h3><a class="lesson-link" href="/w3school/zap/docker/compose/"><span class="ordinal">08</span><span lang="en" dir="auto">Connect services by name</span></a><a class="lesson-link" href="/w3school/zap/docker/diagnose/"><span class="ordinal">09</span><span lang="en" dir="auto">Locate a failed request</span></a><a class="lesson-link" href="/w3school/zap/docker/web-lab/"><span class="ordinal">10</span><span lang="en" dir="auto">Lab: ship and update a tiny website</span></a></section></nav></details><main class="course-content"><div class="course-translation"><span lang="en">English</span> → <button type="button" hidden>Zapotec</button> <a class="" href="https://translate.google.com/translate?sl=en&amp;tl=zap&amp;u=https%3A%2F%2Fwikifig.github.io%2Fw3school%2Fen%2Fdocker%2Fconfig%2F">Zapotec · Google Translate</a></div><header class="lesson-head"><h1 lang="en" dir="auto">Set values at run time</h1></header><nav class="diagram-steps" aria-label="Paso 1 ."><a href="#environment"><small>01</small> <span lang="en" dir="auto">Pass a value to one process</span></a><a href="#interpolation"><small>02</small> <span lang="en" dir="auto">See what Compose substitutes</span></a></nav><section id="environment" class="diagram-stage"><h2 lang="en" dir="auto">Pass a value to one process</h2><ol class="resource-flow" dir="ltr" translate="no"><li><span>-e SITE_NAME=harbor</span></li><li class="flow-focus"><span>printenv SITE_NAME</span></li><li><span>harbor</span></li></ol><p lang="en" dir="auto">-e adds a variable to the new container. printenv reads it and prints harbor. A second container gets its own environment. A static HTML file stays byte-for-byte the same unless an application reads that variable and renders it.</p><pre dir="ltr" translate="no"><code><b>docker</b> run --rm -e SITE_NAME=harbor nginx:stable-alpine printenv SITE_NAME</code></pre></section><section id="interpolation" class="diagram-stage"><h2 lang="en" dir="auto">See what Compose substitutes</h2><ol class="resource-flow" dir="ltr" translate="no"><li><span>WEB_PORT=8081</span></li><li class="flow-focus"><span>compose.yaml</span></li><li><span>127.0.0.1:8081 → :80</span></li></ol><p lang="en" dir="auto">In the lab directory run config with WEB_PORT set to 8081. Look for published: &quot;8081&quot; alongside target: 80. Compose substitutes the host value while reading compose.yaml. The nginx process still listens on 80. Without WEB_PORT, the lab defaults to 8080.</p><pre dir="ltr" translate="no"><code>WEB_PORT=8081 docker compose config</code></pre></section><p class="reference"><a href="../web-lab/" lang="en" dir="auto">Lab: ship and update a tiny website →</a></p><p class="reference">Referencia stiʼ tema · <a href="https://docs.docker.com/compose/how-tos/environment-variables/variable-interpolation/">Docker Docs</a></p><nav class="paging"><a href="/w3school/zap/docker/storage/"><small>Lección ni gudiʼdiʼ ca</small><span lang="en" dir="auto">Choose where a file lives</span></a><a href="/w3school/zap/docker/compose/"><small>Sti lección .</small><span lang="en" dir="auto">Connect services by name</span></a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

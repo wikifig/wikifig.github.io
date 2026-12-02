@@ -7,6 +7,7 @@ import json
 from pathlib import Path
 from string import Template
 from urllib.parse import urlencode
+from zipfile import ZipFile, ZipInfo, ZIP_DEFLATED
 
 import diagram_course
 import trace_course
@@ -271,6 +272,12 @@ def build():
     published = {course['id'] for course in courses}
     upcoming = [name for slug, name in planned.items() if slug not in published]
     for course in courses:
+        if 'labBundle' in course:
+            folder = ROOT / 'courses' / course['id'] / course['labBundle']
+            with ZipFile(folder.with_suffix('.zip'), 'w') as archive:
+                for name in course['labFiles']:
+                    entry = ZipInfo(f'{folder.name}/{name}')
+                    archive.writestr(entry, (folder / name).read_bytes(), compress_type=ZIP_DEFLATED)
         if course.get('format') == 'trace':
             trace_course.prepare_programs(course)
         elif course.get('format') != 'diagram':

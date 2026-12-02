@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="ja" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>図解で学ぶ Docker · WikiFig</title>
+<meta name="description" content="1 枚の Web ページをイメージにまとめ、ブラウザーからコンテナまでリクエストをたどります。コンテナを削除しても残るデータを確かめ、最後に Compose でサイトを起動します。">
+<link rel="canonical" href="https://wikifig.github.io/w3school/ja/docker/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<link rel="stylesheet" href="/w3school/assets/diagram.css?v=32a5ac0252ad">
+
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/ja/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/ja/docker/">Docker</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="コース概要"><i class="sidebar-icon" aria-hidden="true"></i><span>コース概要</span></summary><nav aria-label="コース概要"><a class="lesson-link" href="/w3school/ja/docker/" aria-current="page"><span>コース概要</span></a><section><h3>イメージからプロセスへ</h3><a class="lesson-link" href="/w3school/ja/docker/first-run/"><span class="ordinal">01</span><span>最初のコンテナを動かす</span></a><a class="lesson-link" href="/w3school/ja/docker/images/"><span class="ordinal">02</span><span>イメージ名と読み取り専用レイヤー</span></a><a class="lesson-link" href="/w3school/ja/docker/build/"><span class="ordinal">03</span><span>自分のページをイメージにする</span></a><a class="lesson-link" href="/w3school/ja/docker/lifecycle/"><span class="ordinal">04</span><span>停止・再起動・作り直し</span></a></section><section><h3>ネットワーク・保存先・設定</h3><a class="lesson-link" href="/w3school/ja/docker/ports/"><span class="ordinal">05</span><span>ブラウザーはどのポートに接続する？</span></a><a class="lesson-link" href="/w3school/ja/docker/storage/"><span class="ordinal">06</span><span>コンテナを消したらファイルはどこに残る？</span></a><a class="lesson-link" href="/w3school/ja/docker/config/"><span class="ordinal">07</span><span>設定はどこで適用される？</span></a></section><section><h3>サイトの運用と切り分け</h3><a class="lesson-link" href="/w3school/ja/docker/compose/"><span class="ordinal">08</span><span>サービス名で接続する</span></a><a class="lesson-link" href="/w3school/ja/docker/diagnose/"><span class="ordinal">09</span><span>ページが開けないときはどこを調べる？</span></a><a class="lesson-link" href="/w3school/ja/docker/web-lab/"><span class="ordinal">10</span><span>演習：サイトを起動して更新する</span></a></section></nav></details><main class="course-content"><div class="spread"><div><h1>図解で学ぶ Docker</h1><p class="lead">1 枚の Web ページをイメージにまとめ、ブラウザーからコンテナまでリクエストをたどります。コンテナを削除しても残るデータを確かめ、最後に Compose でサイトを起動します。</p><a class="cta" href="/w3school/ja/docker/first-run/">学習を開始する</a></div><ol class="resource-flow" dir="ltr" translate="no"><li><span>Dockerfile</span><span>index.html</span></li><li><span>image</span></li><li class="flow-focus"><span>web :80</span></li></ol></div><section class="atlas-index"><h2>コース概要</h2><section><h3><a class="" href="/w3school/ja/docker/first-run/">最初のコンテナを動かす</a></h3><div><a class="" href="/w3school/ja/docker/first-run/#engine">エンジンが応答するか確かめる</a><a class="" href="/w3school/ja/docker/first-run/#run">プロセスの終了を観察する</a></div></section><section><h3><a class="" href="/w3school/ja/docker/images/">イメージ名と読み取り専用レイヤー</a></h3><div><a class="" href="/w3school/ja/docker/images/#name">名前を分解する</a><a class="" href="/w3school/ja/docker/images/#layers">同じイメージでも書き込み先は別々</a></div></section><section><h3><a class="" href="/w3school/ja/docker/build/">自分のページをイメージにする</a></h3><div><a class="" href="/w3school/ja/docker/build/#recipe">2 行の Dockerfile を読む</a><a class="" href="/w3school/ja/docker/build/#context">末尾のドットは何を示す？</a><a class="" href="/w3school/ja/docker/build/#cache">どのステップをやり直す？</a></div></section><section><h3><a class="" href="/w3school/ja/docker/lifecycle/">停止・再起動・作り直し</a></h3><div><a class="" href="/w3school/ja/docker/lifecycle/#start">nginx をバックグラウンドで起動する</a><a class="" href="/w3school/ja/docker/lifecycle/#restart">再起動して目印を読む</a></div></section><section><h3><a class="" href="/w3school/ja/docker/ports/">ブラウザーはどのポートに接続する？</a></h3><div><a class="" href="/w3school/ja/docker/ports/#publish">ホストとコンテナのポートを結ぶ</a><a class="" href="/w3school/ja/docker/ports/#inspect">実際の割り当てを調べる</a></div></section><section><h3><a class="" href="/w3school/ja/docker/storage/">コンテナを消したらファイルはどこに残る？</a></h3><div><a class="" href="/w3school/ja/docker/storage/#volume">別のコンテナでボリュームを読む</a><a class="" href="/w3school/ja/docker/storage/#bind">ホストのファイルを編集する</a></div></section><section><h3><a class="" href="/w3school/ja/docker/config/">設定はどこで適用される？</a></h3><div><a class="" href="/w3school/ja/docker/config/#environment">プロセスに値を渡す</a><a class="" href="/w3school/ja/docker/config/#interpolation">Compose による値の置換を確かめる</a></div></section><section><h3><a class="" href="/w3school/ja/docker/compose/">サービス名で接続する</a></h3><div><a class="" href="/w3school/ja/docker/compose/#project">2 つのサービスの役割を読む</a><a class="" href="/w3school/ja/docker/compose/#dns">別のコンテナから web を呼ぶ</a></div></section><section><h3><a class="" href="/w3school/ja/docker/diagnose/">ページが開けないときはどこを調べる？</a></h3><div><a class="" href="/w3school/ja/docker/diagnose/#ports">状態とアドレスを照合する</a><a class="" href="/w3school/ja/docker/diagnose/#http">404 と接続拒否を切り分ける</a></div></section><section><h3><a class="" href="/w3school/ja/docker/web-lab/">演習：サイトを起動して更新する</a></h3><div><a class="" href="/w3school/ja/docker/web-lab/#unpack">プロジェクトを展開する</a><a class="" href="/w3school/ja/docker/web-lab/#serve">両方の経路から表示を確かめる</a><a class="" href="/w3school/ja/docker/web-lab/#update">更新を確認して片付ける</a></div></section></section><p class="reference">トピックの参照 · <a class="" href="https://docs.docker.com/get-started/">Docker Docs</a></p></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

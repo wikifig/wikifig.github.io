@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="mni-Mtei" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="robots" content="noindex,follow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>Stop, restart or replace a container · Docker in pictures · WikiFig</title>
+<meta name="description" content="Use the wikifig-web:1 image from the build lesson. -d returns the terminal while the main process keeps running. Write a marker in the container, stop it, and find it under Exited in docker ps -a.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/en/docker/lifecycle/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<link rel="stylesheet" href="/w3school/assets/diagram.css?v=32a5ac0252ad">
+<script defer src="/w3school/assets/diagram.js?v=1569f14a9fb1"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/mni-Mtei/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/mni-Mtei/docker/">Docker</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/mni-Mtei/docker/lifecycle/">Stop, restart or replace a container</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="ꯀꯣꯔꯁꯀꯤ ꯑꯥꯎꯠꯂꯥꯏꯟ꯫"><i class="sidebar-icon" aria-hidden="true"></i><span>ꯀꯣꯔꯁꯀꯤ ꯑꯥꯎꯠꯂꯥꯏꯟ꯫</span></summary><nav aria-label="ꯀꯣꯔꯁꯀꯤ ꯑꯥꯎꯠꯂꯥꯏꯟ꯫"><a class="lesson-link" href="/w3school/mni-Mtei/docker/"><span>ꯀꯣꯔꯁꯀꯤ ꯃꯇꯥꯡꯗꯥ ꯌꯦꯡꯁꯤꯅꯕꯥ꯫</span></a><section><h3>ꯂꯥꯏꯁꯣꯟ ꯂꯧꯕꯥ꯫ I</h3><a class="lesson-link" href="/w3school/mni-Mtei/docker/first-run/"><span class="ordinal">01</span><span lang="en" dir="auto">Run your first container</span></a><a class="lesson-link" href="/w3school/mni-Mtei/docker/images/"><span class="ordinal">02</span><span lang="en" dir="auto">Read an image name and its layers</span></a><a class="lesson-link" href="/w3school/mni-Mtei/docker/build/"><span class="ordinal">03</span><span lang="en" dir="auto">Build an image from a web page</span></a><a class="lesson-link" href="/w3school/mni-Mtei/docker/lifecycle/" aria-current="page"><span class="ordinal">04</span><span lang="en" dir="auto">Stop, restart or replace a container</span></a><div class="topic-links" role="group" aria-label="ꯀꯥꯈꯜ ꯑꯁꯤꯗꯥ ꯌꯥꯑꯣꯔꯤꯕꯥ ꯍꯤꯔꯃꯁꯤꯡ꯫" lang="en" dir="auto"><a class="" href="#start">Start nginx in the background</a><a class="" href="#restart">Read the marker again</a></div></section><section><h3>ꯂꯥꯏꯁꯣꯟ ꯂꯧꯕꯥ꯫ II</h3><a class="lesson-link" href="/w3school/mni-Mtei/docker/ports/"><span class="ordinal">05</span><span lang="en" dir="auto">Follow a request through two ports</span></a><a class="lesson-link" href="/w3school/mni-Mtei/docker/storage/"><span class="ordinal">06</span><span lang="en" dir="auto">Choose where a file lives</span></a><a class="lesson-link" href="/w3school/mni-Mtei/docker/config/"><span class="ordinal">07</span><span lang="en" dir="auto">Set values at run time</span></a></section><section><h3>ꯂꯥꯏꯁꯣꯟ ꯂꯧꯕꯥ꯫ III</h3><a class="lesson-link" href="/w3school/mni-Mtei/docker/compose/"><span class="ordinal">08</span><span lang="en" dir="auto">Connect services by name</span></a><a class="lesson-link" href="/w3school/mni-Mtei/docker/diagnose/"><span class="ordinal">09</span><span lang="en" dir="auto">Locate a failed request</span></a><a class="lesson-link" href="/w3school/mni-Mtei/docker/web-lab/"><span class="ordinal">10</span><span lang="en" dir="auto">Lab: ship and update a tiny website</span></a></section></nav></details><main class="course-content"><div class="course-translation"><span lang="en">English</span> → <button type="button" hidden>Meiteilon (Manipuri)</button> <a class="" href="https://translate.google.com/translate?sl=en&amp;tl=mni-Mtei&amp;u=https%3A%2F%2Fwikifig.github.io%2Fw3school%2Fen%2Fdocker%2Flifecycle%2F">Meiteilon (Manipuri) · Google Translate</a></div><header class="lesson-head"><h1 lang="en" dir="auto">Stop, restart or replace a container</h1></header><nav class="diagram-steps" aria-label="ꯈꯣꯡꯊꯥꯡ꯫"><a href="#start"><small>01</small> <span lang="en" dir="auto">Start nginx in the background</span></a><a href="#restart"><small>02</small> <span lang="en" dir="auto">Read the marker again</span></a></nav><section id="start" class="diagram-stage"><h2 lang="en" dir="auto">Start nginx in the background</h2><ol class="resource-flow" dir="ltr" translate="no"><li><span>wikifig-web:1</span></li><li><span>wf-life · running</span></li><li class="flow-focus"><span>wf-life · exited</span></li></ol><p lang="en" dir="auto">Use the wikifig-web:1 image from the build lesson. -d returns the terminal while the main process keeps running. Write a marker in the container, stop it, and find it under Exited in docker ps -a.</p><pre dir="ltr" translate="no"><code><b>docker</b> run -d --name wf-life wikifig-web:1
+<b>docker</b> exec wf-life sh -c &#x27;echo saved &gt; /tmp/note&#x27;
+<b>docker</b> stop wf-life
+<b>docker</b> ps -a --filter name=wf-life</code></pre></section><section id="restart" class="diagram-stage"><h2 lang="en" dir="auto">Read the marker again</h2><ol class="resource-flow" dir="ltr" translate="no"><li><span>wf-life · exited</span></li><li class="flow-focus"><span>wf-life · running</span></li><li><span>/tmp/note = saved</span></li></ol><p lang="en" dir="auto">start resumes the same container with its writable layer. cat prints saved. Removing the stopped container discards its writable layer and frees the name. You can still create a new container from the image.</p><pre dir="ltr" translate="no"><code><b>docker</b> start wf-life
+<b>docker</b> exec wf-life cat /tmp/note
+<b>docker</b> stop wf-life
+<b>docker</b> rm wf-life</code></pre></section><p class="reference"><a href="../web-lab/" lang="en" dir="auto">Lab: ship and update a tiny website →</a></p><p class="reference">ꯇꯣꯄꯤꯛ ꯔꯤꯐꯔꯦꯟꯁ ꯇꯧꯕꯥ꯫ · <a href="https://docs.docker.com/reference/cli/docker/container/run/">Docker Docs</a></p><nav class="paging"><a href="/w3school/mni-Mtei/docker/build/"><small>ꯃꯃꯥꯡꯒꯤ ꯂꯥꯏꯁꯣꯟ꯫</small><span lang="en" dir="auto">Build an image from a web page</span></a><a href="/w3school/mni-Mtei/docker/ports/"><small>ꯃꯊꯪꯒꯤ ꯂꯥꯏꯁꯣꯟ꯫</small><span lang="en" dir="auto">Follow a request through two ports</span></a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

@@ -19,3 +19,5 @@ C、C++ 和 Go 课程分别维护在 `w3school/courses/c/`、`cpp/` 和 `go/`。
 三门课程沿用全站语言选择。尚无站内译文时，页面显示英文讲解并提供目标语言的 Google 翻译入口。支持本机翻译的浏览器可直接翻译讲解，源码与状态图中的变量保留原文。
 
 课程目录按 `course.json` 的 `category` 分组，`symbol` 和 `terms` 分别设置图标文字与知识点。新增分类的名称放在 `w3school/catalog/subjects.json`。Kubernetes 课程使用 `diagram` 格式，每个步骤包含讲解、资源关系图和示例，实操清单位于 `w3school/courses/k8s/web.yaml`。
+
+Docker 课程的练习项目位于 `w3school/courses/docker/web-lab/`。站点构建时按课程清单中的 `labFiles` 生成下载包。解压后在该目录运行 `docker compose up -d --build --wait`，浏览器可访问 `http://127.0.0.1:8080/`；运行 `docker compose run --rm reader` 可从项目网络访问同一网页。

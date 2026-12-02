@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="ja" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>コンテナを消したらファイルはどこに残る？ · 図解で学ぶ Docker · WikiFig</title>
+<meta name="description" content="最初のコンテナは名前付きボリュームに sky と書いて終了します。次のコンテナは同じボリュームを読み取り専用でマウントし、sky を読み出せます。保存場所は Docker が管理します。演習が終わったら docker volume rm wf-docker-notes でこのデータを削除できます。">
+<link rel="canonical" href="https://wikifig.github.io/w3school/ja/docker/storage/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<link rel="stylesheet" href="/w3school/assets/diagram.css?v=32a5ac0252ad">
+<script defer src="/w3school/assets/diagram.js?v=1569f14a9fb1"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/ja/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/ja/docker/">Docker</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/ja/docker/storage/">コンテナを消したらファイルはどこに残る？</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="コース概要"><i class="sidebar-icon" aria-hidden="true"></i><span>コース概要</span></summary><nav aria-label="コース概要"><a class="lesson-link" href="/w3school/ja/docker/"><span>コース概要</span></a><section><h3>イメージからプロセスへ</h3><a class="lesson-link" href="/w3school/ja/docker/first-run/"><span class="ordinal">01</span><span>最初のコンテナを動かす</span></a><a class="lesson-link" href="/w3school/ja/docker/images/"><span class="ordinal">02</span><span>イメージ名と読み取り専用レイヤー</span></a><a class="lesson-link" href="/w3school/ja/docker/build/"><span class="ordinal">03</span><span>自分のページをイメージにする</span></a><a class="lesson-link" href="/w3school/ja/docker/lifecycle/"><span class="ordinal">04</span><span>停止・再起動・作り直し</span></a></section><section><h3>ネットワーク・保存先・設定</h3><a class="lesson-link" href="/w3school/ja/docker/ports/"><span class="ordinal">05</span><span>ブラウザーはどのポートに接続する？</span></a><a class="lesson-link" href="/w3school/ja/docker/storage/" aria-current="page"><span class="ordinal">06</span><span>コンテナを消したらファイルはどこに残る？</span></a><div class="topic-links" role="group" aria-label="この章のトピック"><a class="" href="#volume">別のコンテナでボリュームを読む</a><a class="" href="#bind">ホストのファイルを編集する</a></div><a class="lesson-link" href="/w3school/ja/docker/config/"><span class="ordinal">07</span><span>設定はどこで適用される？</span></a></section><section><h3>サイトの運用と切り分け</h3><a class="lesson-link" href="/w3school/ja/docker/compose/"><span class="ordinal">08</span><span>サービス名で接続する</span></a><a class="lesson-link" href="/w3school/ja/docker/diagnose/"><span class="ordinal">09</span><span>ページが開けないときはどこを調べる？</span></a><a class="lesson-link" href="/w3school/ja/docker/web-lab/"><span class="ordinal">10</span><span>演習：サイトを起動して更新する</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>コンテナを消したらファイルはどこに残る？</h1></header><nav class="diagram-steps" aria-label="ステップ"><a href="#volume"><small>01</small> <span>別のコンテナでボリュームを読む</span></a><a href="#bind"><small>02</small> <span>ホストのファイルを編集する</span></a></nav><section id="volume" class="diagram-stage"><h2>別のコンテナでボリュームを読む</h2><ol class="resource-flow" dir="ltr" translate="no"><li><span>container A · /data</span></li><li class="flow-focus"><span>wf-docker-notes</span></li><li><span>container B · /data</span></li></ol><p>最初のコンテナは名前付きボリュームに sky と書いて終了します。次のコンテナは同じボリュームを読み取り専用でマウントし、sky を読み出せます。保存場所は Docker が管理します。演習が終わったら docker volume rm wf-docker-notes でこのデータを削除できます。</p><pre dir="ltr" translate="no"><code><b>docker</b> volume create wf-docker-notes
+<b>docker</b> run --rm -v wf-docker-notes:/data nginx:stable-alpine sh -c &#x27;echo sky &gt; /data/note&#x27;
+<b>docker</b> run --rm -v wf-docker-notes:/data:ro nginx:stable-alpine cat /data/note</code></pre></section><section id="bind" class="diagram-stage"><h2>ホストのファイルを編集する</h2><ol class="resource-flow" dir="ltr" translate="no"><li><span>./site/index.html</span></li><li class="flow-focus"><span>bind · readonly</span></li><li><span>nginx :80</span></li></ol><p>web-lab からホストの site を nginx の公開ディレクトリにバインドマウントします。site/index.html を編集し、ブラウザーでポート 8080 のページを再読み込みします。マウント中はイメージに元からあった同じ場所のファイルが隠れます。readonly でもホスト側では編集できます。 確認後は docker stop wf-bind でポートを解放します。</p><pre dir="ltr" translate="no"><code><b>docker</b> run -d --rm --name wf-bind -p 127.0.0.1:8080:80 --mount &quot;type=bind,src=$PWD/site,dst=/usr/share/nginx/html,readonly&quot; nginx:stable-alpine
+<b>curl</b> http://127.0.0.1:8080/</code></pre></section><p class="reference"><a href="../web-lab/">演習：サイトを起動して更新する →</a></p><p class="reference">トピックの参照 · <a href="https://docs.docker.com/engine/storage/">Docker Docs</a></p><nav class="paging"><a href="/w3school/ja/docker/ports/"><small>前回のレッスン</small>ブラウザーはどのポートに接続する？</a><a href="/w3school/ja/docker/config/"><small>次のレッスン</small>設定はどこで適用される？</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

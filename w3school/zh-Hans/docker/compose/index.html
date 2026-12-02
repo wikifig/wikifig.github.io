@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="zh-Hans" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>两个服务怎样互相找到？ · Docker 图解教程 · WikiFig</title>
+<meta name="description" content="打开练习的 compose.yaml。web 构建网页并发布端口。reader 是 tools 配置组里的一次性客户端，普通 up 只启动 web。在练习目录执行命令，--wait 会等到 web 通过 HTTP 健康检查。">
+<link rel="canonical" href="https://wikifig.github.io/w3school/zh-Hans/docker/compose/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<link rel="stylesheet" href="/w3school/assets/diagram.css?v=32a5ac0252ad">
+<script defer src="/w3school/assets/diagram.js?v=1569f14a9fb1"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/zh-Hans/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/zh-Hans/docker/">Docker</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/zh-Hans/docker/compose/">两个服务怎样互相找到？</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="课程目录"><i class="sidebar-icon" aria-hidden="true"></i><span>课程目录</span></summary><nav aria-label="课程目录"><a class="lesson-link" href="/w3school/zh-Hans/docker/"><span>课程概览</span></a><section><h3>从镜像到进程</h3><a class="lesson-link" href="/w3school/zh-Hans/docker/first-run/"><span class="ordinal">01</span><span>谁让第一个容器跑起来？</span></a><a class="lesson-link" href="/w3school/zh-Hans/docker/images/"><span class="ordinal">02</span><span>镜像名、标签和只读层</span></a><a class="lesson-link" href="/w3school/zh-Hans/docker/build/"><span class="ordinal">03</span><span>怎样把自己的网页装进镜像？</span></a><a class="lesson-link" href="/w3school/zh-Hans/docker/lifecycle/"><span class="ordinal">04</span><span>停止、重启与替换容器</span></a></section><section><h3>连接、存储与配置</h3><a class="lesson-link" href="/w3school/zh-Hans/docker/ports/"><span class="ordinal">05</span><span>浏览器访问的是哪个端口？</span></a><a class="lesson-link" href="/w3school/zh-Hans/docker/storage/"><span class="ordinal">06</span><span>容器删了，文件还在吗？</span></a><a class="lesson-link" href="/w3school/zh-Hans/docker/config/"><span class="ordinal">07</span><span>配置在哪一层生效？</span></a></section><section><h3>运行与排查网站</h3><a class="lesson-link" href="/w3school/zh-Hans/docker/compose/" aria-current="page"><span class="ordinal">08</span><span>两个服务怎样互相找到？</span></a><div class="topic-links" role="group" aria-label="本章知识点"><a class="" href="#project">读懂项目中的两个服务</a><a class="" href="#dns">从另一个容器访问 web</a></div><a class="lesson-link" href="/w3school/zh-Hans/docker/diagnose/"><span class="ordinal">09</span><span>网页打不开，先查哪一段？</span></a><a class="lesson-link" href="/w3school/zh-Hans/docker/web-lab/"><span class="ordinal">10</span><span>实战：构建、访问并更新一个网站</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>两个服务怎样互相找到？</h1></header><nav class="diagram-steps" aria-label="步骤"><a href="#project"><small>01</small> <span>读懂项目中的两个服务</span></a><a href="#dns"><small>02</small> <span>从另一个容器访问 web</span></a></nav><section id="project" class="diagram-stage"><h2>读懂项目中的两个服务</h2><ol class="resource-flow" dir="ltr" translate="no"><li class="flow-focus"><span>compose.yaml</span></li><li><span>web · nginx</span><span>reader · tools</span></li><li><span>project network</span></li></ol><p>打开练习的 compose.yaml。web 构建网页并发布端口。reader 是 tools 配置组里的一次性客户端，普通 up 只启动 web。在练习目录执行命令，--wait 会等到 web 通过 HTTP 健康检查。</p><pre dir="ltr" translate="no"><code><b>docker compose</b> config --services
+<b>docker compose</b> up -d --build --wait
+<b>docker compose</b> ps</code></pre></section><section id="dns" class="diagram-stage"><h2>从另一个容器访问 web</h2><ol class="resource-flow" dir="ltr" translate="no"><li><span>reader · wget</span></li><li class="flow-focus"><span>DNS · web</span></li><li><span>web :80</span></li></ol><p>在项目网络中，Docker 把 web 解析到服务容器。reader 请求 http://web/ 的容器端口 80，并打印网页。在 reader 里，127.0.0.1 指向 reader 自己。宿主机的映射端口用于浏览器访问。</p><pre dir="ltr" translate="no"><code><b>docker compose</b> run --rm reader</code></pre></section><p class="reference"><a href="../web-lab/">实战：构建、访问并更新一个网站 →</a></p><p class="reference">选题参考 · <a href="https://docs.docker.com/compose/how-tos/networking/">Docker Docs</a></p><nav class="paging"><a href="/w3school/zh-Hans/docker/config/"><small>上一课</small>配置在哪一层生效？</a><a href="/w3school/zh-Hans/docker/diagnose/"><small>下一课</small>网页打不开，先查哪一段？</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

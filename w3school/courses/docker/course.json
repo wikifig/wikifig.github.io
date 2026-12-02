@@ -1,0 +1,724 @@
+{
+  "id": "docker",
+  "label": "Docker",
+  "format": "diagram",
+  "category": "cloud",
+  "symbol": "Dk",
+  "terms": [
+    "Dockerfile",
+    "image",
+    "volume",
+    "Compose"
+  ],
+  "title": [
+    "Docker in pictures",
+    "Docker 图解教程"
+  ],
+  "intro": [
+    "Package a web page as an image. Follow a request through a published port, keep a file across containers, and run the site with Compose.",
+    "把一个网页装进镜像，跟着请求穿过端口，观察容器删除后文件去了哪里，再用 Compose 运行整个网站。"
+  ],
+  "reference": "https://docs.docker.com/get-started/",
+  "referenceLabel": "Docker Docs",
+  "groups": [
+    "fundamentals",
+    "techniques",
+    "practice"
+  ],
+  "groupTitles": {
+    "fundamentals": [
+      "From image to process",
+      "从镜像到进程"
+    ],
+    "techniques": [
+      "Connect, store and configure",
+      "连接、存储与配置"
+    ],
+    "practice": [
+      "Run and diagnose a site",
+      "运行与排查网站"
+    ]
+  },
+  "cover": [
+    [
+      "Dockerfile",
+      "index.html"
+    ],
+    [
+      "image"
+    ],
+    [
+      "web :80"
+    ]
+  ],
+  "labBundle": "web-lab",
+  "lessons": [
+    {
+      "id": "first-run",
+      "title": [
+        "Run your first container",
+        "谁让第一个容器跑起来？"
+      ],
+      "group": "fundamentals",
+      "reference": "https://docs.docker.com/get-started/",
+      "topics": [
+        {
+          "id": "engine",
+          "title": [
+            "Find the engine",
+            "确认引擎已启动"
+          ],
+          "note": [
+            "Install and start Docker Desktop in Linux container mode, or install Docker Engine and the Compose plugin on Linux. In a terminal, docker version should print both Client and Server. If only the client responds, check the engine and the selected context. The labs use a local engine and a POSIX shell (macOS, Linux or WSL).",
+            "启动 Docker Desktop 并使用 Linux 容器，或在 Linux 上安装 Docker Engine 和 Compose 插件。终端执行 docker version 应看到 Client 和 Server 两段。只有 Client 时，检查引擎是否启动、当前 context 指向哪里。练习使用本机引擎和 macOS、Linux 或 WSL 的终端。"
+          ],
+          "columns": [
+            [
+              "Terminal"
+            ],
+            [
+              "Docker CLI"
+            ],
+            [
+              "Docker Engine"
+            ]
+          ],
+          "focus": 2,
+          "example": "docker version\ndocker context show\ndocker compose version"
+        },
+        {
+          "id": "run",
+          "title": [
+            "Watch a process finish",
+            "看一个进程启动并退出"
+          ],
+          "note": [
+            "On the first run Docker downloads the image if it is missing. The container runs nginx -v, prints the server version and exits. --rm removes that container when it exits. The downloaded image stays available for the next run.",
+            "本机缺少镜像时，Docker 会先下载。容器执行 nginx -v，打印版本号后退出。--rm 会在退出时移除这个容器，下载好的镜像留给下次使用。"
+          ],
+          "columns": [
+            [
+              "nginx:stable-alpine"
+            ],
+            [
+              "nginx -v"
+            ],
+            [
+              "nginx/x.y.z"
+            ]
+          ],
+          "focus": 1,
+          "example": "docker run --rm nginx:stable-alpine nginx -v"
+        }
+      ],
+      "practice": "web-lab"
+    },
+    {
+      "id": "images",
+      "title": [
+        "Read an image name and its layers",
+        "镜像名、标签和只读层"
+      ],
+      "group": "fundamentals",
+      "reference": "https://docs.docker.com/reference/cli/docker/image/pull/",
+      "topics": [
+        {
+          "id": "name",
+          "title": [
+            "Trace the image name",
+            "拆开镜像名"
+          ],
+          "note": [
+            "The short name expands to docker.io/library/nginx:stable-alpine. Docker Hub is the registry, library/nginx is the repository, and stable-alpine is the tag. Pull downloads missing layers. Run the second command to see the repository digest recorded locally.",
+            "短名称会展开为 docker.io/library/nginx:stable-alpine。docker.io 是镜像仓库服务，library/nginx 是镜像库，stable-alpine 是标签。pull 下载缺少的层。第二条命令显示刚拉取的镜像摘要。"
+          ],
+          "columns": [
+            [
+              "docker.io"
+            ],
+            [
+              "library/nginx"
+            ],
+            [
+              "stable-alpine"
+            ]
+          ],
+          "focus": 2,
+          "example": "docker pull nginx:stable-alpine\ndocker image inspect nginx:stable-alpine --format '{{index .RepoDigests 0}}'"
+        },
+        {
+          "id": "layers",
+          "title": [
+            "Share files, isolate writes",
+            "共享镜像，分别写入"
+          ],
+          "note": [
+            "Two containers created from one image share its read-only layers and each get a writable layer. The first command creates /tmp/wf-note, then removes the container. The second starts fresh and prints clean. A tag can move after a new release. For repeatable builds, record and use the repository@sha256 reference from the previous step.",
+            "同一镜像启动两个容器，各有自己的可写层。第一条命令写入 /tmp/wf-note 后移除容器。第二个容器里找不到它，输出 clean。标签可能随发布指向新内容。要固定构建版本，可把上一步得到的镜像库名@sha256 摘要用作镜像引用。"
+          ],
+          "columns": [
+            [
+              "nginx layers"
+            ],
+            [
+              "container A · /tmp/wf-note",
+              "container B · /tmp"
+            ]
+          ],
+          "focus": 1,
+          "example": "docker run --rm nginx:stable-alpine sh -c 'echo sky > /tmp/wf-note'\ndocker run --rm nginx:stable-alpine sh -c 'test ! -e /tmp/wf-note && echo clean'"
+        }
+      ],
+      "practice": "web-lab"
+    },
+    {
+      "id": "build",
+      "title": [
+        "Build an image from a web page",
+        "怎样把自己的网页装进镜像？"
+      ],
+      "group": "fundamentals",
+      "reference": "https://docs.docker.com/build/concepts/context/",
+      "topics": [
+        {
+          "id": "recipe",
+          "title": [
+            "Read the Dockerfile",
+            "读懂两行 Dockerfile"
+          ],
+          "note": [
+            "Download and extract the lab, then open web-lab/Dockerfile. FROM supplies nginx and its startup command. COPY places the contents of site/ in the directory nginx serves. When a new container starts, nginx can already read the copied page.",
+            "下载并解压练习包，打开 web-lab/Dockerfile。FROM 提供 nginx 和启动命令。COPY 把 site/ 的内容复制到 nginx 提供服务的目录。容器启动时，网页已经在镜像里。"
+          ],
+          "columns": [
+            [
+              "site/index.html",
+              "FROM nginx"
+            ],
+            [
+              "COPY site/"
+            ],
+            [
+              "/usr/share/nginx/html/index.html"
+            ]
+          ],
+          "focus": 1,
+          "example": "FROM nginx:stable-alpine\nCOPY site/ /usr/share/nginx/html/",
+          "download": "web-lab.zip"
+        },
+        {
+          "id": "context",
+          "title": [
+            "Set the build context",
+            "末尾的点代表什么？"
+          ],
+          "note": [
+            "Open a terminal in the extracted web-lab directory. The final dot makes this directory the build context. COPY resolves site/ from that root. The lab’s .dockerignore limits the file input to site/. The tag wikifig-web:1 names the result on your machine.",
+            "在解压后的 web-lab 目录打开终端。命令末尾的点把当前目录设为构建上下文，COPY 从这里找 site/。练习中的 .dockerignore 只放行 site/ 下的构建素材。-t 给本机生成的镜像起名 wikifig-web:1。"
+          ],
+          "columns": [
+            [
+              "web-lab/"
+            ],
+            [
+              ".dockerignore"
+            ],
+            [
+              "COPY site/"
+            ],
+            [
+              "wikifig-web:1"
+            ]
+          ],
+          "focus": 1,
+          "example": "docker build -t wikifig-web:1 .\ndocker image ls wikifig-web"
+        },
+        {
+          "id": "cache",
+          "title": [
+            "Predict what gets rebuilt",
+            "改一行网页，哪一步重做？"
+          ],
+          "note": [
+            "Build again with plain progress output and look for CACHED at COPY. Now change the heading in site/index.html and build once more. With the same base image, Docker can reuse the base layers and must redo COPY. Containers already running from the old image keep the old page.",
+            "再构建一次，在 COPY 的输出中找 CACHED。改动 site/index.html 的标题后再构建。基础镜像相同时，原有基础层可复用，COPY 会重新执行。已经从旧镜像启动的容器仍提供旧网页。"
+          ],
+          "columns": [
+            [
+              "same FROM"
+            ],
+            [
+              "changed index.html"
+            ],
+            [
+              "new COPY layer"
+            ]
+          ],
+          "focus": 2,
+          "example": "docker build --progress=plain -t wikifig-web:1 ."
+        }
+      ],
+      "practice": "web-lab"
+    },
+    {
+      "id": "lifecycle",
+      "title": [
+        "Stop, restart or replace a container",
+        "停止、重启与替换容器"
+      ],
+      "group": "fundamentals",
+      "reference": "https://docs.docker.com/reference/cli/docker/container/run/",
+      "topics": [
+        {
+          "id": "start",
+          "title": [
+            "Start nginx in the background",
+            "让 nginx 在后台运行"
+          ],
+          "note": [
+            "Use the wikifig-web:1 image from the build lesson. -d returns the terminal while the main process keeps running. Write a marker in the container, stop it, and find it under Exited in docker ps -a.",
+            "使用上一课构建的 wikifig-web:1。-d 让终端回到提示符，容器的主进程继续运行。向容器写入一个记号，停止容器，再在 docker ps -a 中查看 Exited 状态。"
+          ],
+          "columns": [
+            [
+              "wikifig-web:1"
+            ],
+            [
+              "wf-life · running"
+            ],
+            [
+              "wf-life · exited"
+            ]
+          ],
+          "focus": 2,
+          "example": "docker run -d --name wf-life wikifig-web:1\ndocker exec wf-life sh -c 'echo saved > /tmp/note'\ndocker stop wf-life\ndocker ps -a --filter name=wf-life"
+        },
+        {
+          "id": "restart",
+          "title": [
+            "Read the marker again",
+            "重启后，记号还在吗？"
+          ],
+          "note": [
+            "start resumes the same container with its writable layer. cat prints saved. Removing the stopped container discards its writable layer and frees the name. You can still create a new container from the image.",
+            "start 再次启动同一个容器，保留它的可写层，所以 cat 读出 saved。移除已停止的容器时，可写层一起删除，容器名可以再次使用。原镜像仍可用来创建新容器。"
+          ],
+          "columns": [
+            [
+              "wf-life · exited"
+            ],
+            [
+              "wf-life · running"
+            ],
+            [
+              "/tmp/note = saved"
+            ]
+          ],
+          "focus": 1,
+          "example": "docker start wf-life\ndocker exec wf-life cat /tmp/note\ndocker stop wf-life\ndocker rm wf-life"
+        }
+      ],
+      "practice": "web-lab"
+    },
+    {
+      "id": "ports",
+      "title": [
+        "Follow a request through two ports",
+        "浏览器访问的是哪个端口？"
+      ],
+      "group": "techniques",
+      "reference": "https://docs.docker.com/engine/network/port-publishing/",
+      "topics": [
+        {
+          "id": "publish",
+          "title": [
+            "Map a host port",
+            "连起宿主机和容器的端口"
+          ],
+          "note": [
+            "In -p 127.0.0.1:8080:80, 127.0.0.1 binds the local loopback address, 8080 is the host port and 80 is where nginx listens inside the container. Choose another host port below. Watch the browser URL and the -p argument change together while the container port stays at 80. EXPOSE alone does not publish a host port.",
+            "-p 127.0.0.1:8080:80 把端口绑定到本机回环地址。浏览器找宿主机的 8080，容器里的 nginx 监听 80。试着在下方换个宿主机端口：浏览器地址和命令里的 -p 会一起变，容器端口仍是 80。仅在 Dockerfile 写 EXPOSE 不会发布宿主机端口。"
+          ],
+          "columns": [
+            [
+              "browser"
+            ],
+            [
+              "127.0.0.1:8080"
+            ],
+            [
+              "nginx :80"
+            ]
+          ],
+          "focus": 1,
+          "example": "docker run -d --rm --name wf-port -p 127.0.0.1:8080:80 wikifig-web:1\ncurl -I http://127.0.0.1:8080/",
+          "portDemo": true
+        },
+        {
+          "id": "inspect",
+          "title": [
+            "Read the live mapping",
+            "查看实际映射"
+          ],
+          "note": [
+            "docker port reads the mapping on the running container. For the default example it prints 127.0.0.1:8080. HTTP 200 on the previous step confirms nginx answered. Stop wf-port to release the host port for the next exercise.",
+            "docker port 读取运行中容器的映射。按默认示例运行会看到 127.0.0.1:8080。上一步返回 HTTP 200 表示 nginx 已应答。停止 wf-port 后，这个端口可以交给后面的练习使用。"
+          ],
+          "columns": [
+            [
+              "wf-port :80/tcp"
+            ],
+            [
+              "127.0.0.1:8080"
+            ],
+            [
+              "HTTP 200"
+            ]
+          ],
+          "focus": 0,
+          "example": "docker port wf-port 80/tcp\ndocker stop wf-port"
+        }
+      ],
+      "practice": "web-lab"
+    },
+    {
+      "id": "storage",
+      "title": [
+        "Choose where a file lives",
+        "容器删了，文件还在吗？"
+      ],
+      "group": "techniques",
+      "reference": "https://docs.docker.com/engine/storage/",
+      "topics": [
+        {
+          "id": "volume",
+          "title": [
+            "Carry a file into a new container",
+            "用数据卷跨容器读取文件"
+          ],
+          "note": [
+            "The first container writes sky into a named volume and exits. The next one mounts that volume read-only and prints sky. Docker owns the volume’s location. Once you finish this exercise, docker volume rm wf-docker-notes deletes the lab data.",
+            "第一个容器把 sky 写入命名卷后退出。第二个容器把同一个卷挂为只读，仍能读出 sky。卷的位置由 Docker 管理。练习结束后，可用 docker volume rm wf-docker-notes 删除这份练习数据。"
+          ],
+          "columns": [
+            [
+              "container A · /data"
+            ],
+            [
+              "wf-docker-notes"
+            ],
+            [
+              "container B · /data"
+            ]
+          ],
+          "focus": 1,
+          "example": "docker volume create wf-docker-notes\ndocker run --rm -v wf-docker-notes:/data nginx:stable-alpine sh -c 'echo sky > /data/note'\ndocker run --rm -v wf-docker-notes:/data:ro nginx:stable-alpine cat /data/note"
+        },
+        {
+          "id": "bind",
+          "title": [
+            "Edit the host’s copy",
+            "不重建也能预览修改吗？"
+          ],
+          "note": [
+            "From web-lab, bind-mount your site directory over the directory nginx serves. Edit site/index.html and refresh the browser at port 8080. The mount hides the image’s original files for this container. readonly lets nginx read the files while you edit them on the host. When finished, run docker stop wf-bind to release the port.",
+            "在 web-lab 下，把本机 site 目录挂到 nginx 的网页目录上。修改 site/index.html，刷新浏览器的 8080 端口即可看见变化。挂载期间，镜像中该目录原有的文件被遮住。readonly 让容器只能读，本机编辑器仍可写。 预览结束后运行 docker stop wf-bind 释放端口。"
+          ],
+          "columns": [
+            [
+              "./site/index.html"
+            ],
+            [
+              "bind · readonly"
+            ],
+            [
+              "nginx :80"
+            ]
+          ],
+          "focus": 1,
+          "example": "docker run -d --rm --name wf-bind -p 127.0.0.1:8080:80 --mount \"type=bind,src=$PWD/site,dst=/usr/share/nginx/html,readonly\" nginx:stable-alpine\ncurl http://127.0.0.1:8080/"
+        }
+      ],
+      "practice": "web-lab"
+    },
+    {
+      "id": "config",
+      "title": [
+        "Set values at run time",
+        "配置在哪一层生效？"
+      ],
+      "group": "techniques",
+      "reference": "https://docs.docker.com/compose/how-tos/environment-variables/variable-interpolation/",
+      "topics": [
+        {
+          "id": "environment",
+          "title": [
+            "Pass a value to one process",
+            "把值交给容器进程"
+          ],
+          "note": [
+            "-e adds a variable to the new container. printenv reads it and prints harbor. A second container gets its own environment. A static HTML file stays byte-for-byte the same unless an application reads that variable and renders it.",
+            "-e 给新容器设置环境变量。printenv 读取 SITE_NAME，打印 harbor。下一个容器有自己的环境。静态 HTML 会按文件原样发送，只有程序读取变量并生成页面，文字才会跟着变化。"
+          ],
+          "columns": [
+            [
+              "-e SITE_NAME=harbor"
+            ],
+            [
+              "printenv SITE_NAME"
+            ],
+            [
+              "harbor"
+            ]
+          ],
+          "focus": 1,
+          "example": "docker run --rm -e SITE_NAME=harbor nginx:stable-alpine printenv SITE_NAME"
+        },
+        {
+          "id": "interpolation",
+          "title": [
+            "See what Compose substitutes",
+            "查看 Compose 替换后的值"
+          ],
+          "note": [
+            "In the lab directory run config with WEB_PORT set to 8081. Look for published: \"8081\" alongside target: 80. Compose substitutes the host value while reading compose.yaml. The nginx process still listens on 80. Without WEB_PORT, the lab defaults to 8080.",
+            "在练习目录里，把 WEB_PORT 设为 8081 后执行 config。输出里找 published 的 8081 和 target 的 80。Compose 读取 compose.yaml 时替换变量。容器里的 nginx 仍监听 80。省略 WEB_PORT 时，练习默认使用 8080。"
+          ],
+          "columns": [
+            [
+              "WEB_PORT=8081"
+            ],
+            [
+              "compose.yaml"
+            ],
+            [
+              "127.0.0.1:8081 → :80"
+            ]
+          ],
+          "focus": 1,
+          "example": "WEB_PORT=8081 docker compose config"
+        }
+      ],
+      "practice": "web-lab"
+    },
+    {
+      "id": "compose",
+      "title": [
+        "Connect services by name",
+        "两个服务怎样互相找到？"
+      ],
+      "group": "practice",
+      "reference": "https://docs.docker.com/compose/how-tos/networking/",
+      "topics": [
+        {
+          "id": "project",
+          "title": [
+            "Read the service map",
+            "读懂项目中的两个服务"
+          ],
+          "note": [
+            "Open compose.yaml in the lab. web builds the page and publishes a port. reader is a one-shot client in the tools profile, so a normal up starts only web. Run these commands in the lab directory. --wait returns when web passes its HTTP health check.",
+            "打开练习的 compose.yaml。web 构建网页并发布端口。reader 是 tools 配置组里的一次性客户端，普通 up 只启动 web。在练习目录执行命令，--wait 会等到 web 通过 HTTP 健康检查。"
+          ],
+          "columns": [
+            [
+              "compose.yaml"
+            ],
+            [
+              "web · nginx",
+              "reader · tools"
+            ],
+            [
+              "project network"
+            ]
+          ],
+          "focus": 0,
+          "example": "docker compose config --services\ndocker compose up -d --build --wait\ndocker compose ps"
+        },
+        {
+          "id": "dns",
+          "title": [
+            "Ask web from a second container",
+            "从另一个容器访问 web"
+          ],
+          "note": [
+            "On the project network Docker resolves web to the service container. The reader command fetches http://web/ at container port 80 and prints the page. Inside reader, 127.0.0.1 points back to reader itself. The host’s published port is only needed for the browser route.",
+            "在项目网络中，Docker 把 web 解析到服务容器。reader 请求 http://web/ 的容器端口 80，并打印网页。在 reader 里，127.0.0.1 指向 reader 自己。宿主机的映射端口用于浏览器访问。"
+          ],
+          "columns": [
+            [
+              "reader · wget"
+            ],
+            [
+              "DNS · web"
+            ],
+            [
+              "web :80"
+            ]
+          ],
+          "focus": 1,
+          "example": "docker compose run --rm reader"
+        }
+      ],
+      "practice": "web-lab"
+    },
+    {
+      "id": "diagnose",
+      "title": [
+        "Locate a failed request",
+        "网页打不开，先查哪一段？"
+      ],
+      "group": "practice",
+      "reference": "https://docs.docker.com/reference/cli/docker/compose/",
+      "topics": [
+        {
+          "id": "ports",
+          "title": [
+            "Check state and address",
+            "先查状态和地址"
+          ],
+          "note": [
+            "From the running Compose project, compare the published port with the URL in your browser. If up reported that the port was already allocated, choose a free host port and run up again. Use that port in your URL. Keep the same override for later up commands.",
+            "在已启动的 Compose 项目中，对照实际发布端口与浏览器地址。如果 up 报端口已被占用，选一个空闲的宿主机端口重新 up，并在浏览器使用新端口。以后再执行 up 时也使用同一个端口设置。"
+          ],
+          "columns": [
+            [
+              "browser URL"
+            ],
+            [
+              "docker compose port"
+            ],
+            [
+              "web :80"
+            ]
+          ],
+          "focus": 1,
+          "example": "docker compose ps -a\ndocker compose port web 80\n# Try another host port\nWEB_PORT=8081 docker compose up -d --wait"
+        },
+        {
+          "id": "http",
+          "title": [
+            "Distinguish a 404 from a refused connection",
+            "404 和连接失败分别查哪里？"
+          ],
+          "note": [
+            "An HTTP 404 means a server answered. Request /missing from inside web and look for the matching path and status in the nginx access log. Then list the document root to check the file name. If the host connection is refused but an internal request for / succeeds, revisit the host port and URL. Run docker compose down after the exercise.",
+            "HTTP 404 表示有服务器应答。在 web 内请求 /missing，再到 nginx 日志中对照路径与状态码，并列出网页目录检查文件名。如果容器内访问 / 成功，而宿主机连接被拒绝，就回头检查发布端口和浏览器地址。 练习结束后运行 docker compose down。"
+          ],
+          "columns": [
+            [
+              "GET /missing"
+            ],
+            [
+              "nginx · 404"
+            ],
+            [
+              "access log",
+              "document root"
+            ]
+          ],
+          "focus": 2,
+          "example": "docker compose exec web wget -S -O /dev/null http://127.0.0.1/missing\ndocker compose logs --tail=10 web\ndocker compose exec web ls /usr/share/nginx/html"
+        }
+      ],
+      "practice": "web-lab"
+    },
+    {
+      "id": "web-lab",
+      "title": [
+        "Lab: ship and update a tiny website",
+        "实战：构建、访问并更新一个网站"
+      ],
+      "group": "practice",
+      "reference": "https://docs.docker.com/reference/cli/docker/compose/up/",
+      "topics": [
+        {
+          "id": "unpack",
+          "title": [
+            "Open the project",
+            "打开完整项目"
+          ],
+          "note": [
+            "Download the archive and extract it into a fresh directory. In the terminal, enter web-lab. You should find Dockerfile, compose.yaml and site/index.html. Use a running local Docker engine and a recent Compose with up --wait support.",
+            "下载练习包，在一个空目录解压。终端进入 web-lab，可以找到 Dockerfile、compose.yaml 和 site/index.html。启动本机 Docker 引擎，并使用支持 up --wait 的 Compose 版本。"
+          ],
+          "columns": [
+            [
+              "web-lab.zip"
+            ],
+            [
+              "web-lab/"
+            ],
+            [
+              "Dockerfile",
+              "compose.yaml",
+              "site/index.html"
+            ]
+          ],
+          "focus": 1,
+          "example": "unzip web-lab.zip\ncd web-lab\ndocker compose version",
+          "download": "web-lab.zip",
+          "tools": {
+            "Docker Desktop": "https://docs.docker.com/desktop/",
+            "Docker Engine": "https://docs.docker.com/engine/install/"
+          }
+        },
+        {
+          "id": "serve",
+          "title": [
+            "Test both routes",
+            "从浏览器和容器各访问一次"
+          ],
+          "note": [
+            "After up returns, open http://127.0.0.1:8080/ in your browser. You should see “Hello from WikiFig”. Run reader and find that same heading in its HTML output. A browser reaches the published port; reader reaches the service by name. If 8080 is occupied, set WEB_PORT in a .env file in web-lab and use that port in the browser.",
+            "启动后，在浏览器打开 http://127.0.0.1:8080/，应看到 Hello from WikiFig。再运行 reader，在输出的 HTML 中找同一标题。浏览器经过宿主机端口，reader 走服务名。如果 8080 已被占用，可在 web-lab/.env 写入 WEB_PORT=8081，并改用该端口访问。"
+          ],
+          "columns": [
+            [
+              "browser :8080",
+              "reader → web:80"
+            ],
+            [
+              "nginx"
+            ],
+            [
+              "Hello from WikiFig"
+            ]
+          ],
+          "focus": 2,
+          "example": "docker compose up -d --build --wait\ndocker compose port web 80\ndocker compose run --rm reader"
+        },
+        {
+          "id": "update",
+          "title": [
+            "Prove the update, then clean up",
+            "验证更新并收尾"
+          ],
+          "note": [
+            "Change Hello from WikiFig inside the h1 in site/index.html to Hello again. Run the first command and refresh the browser. The new heading confirms Compose recreated web from your new image. After the check, down removes the project containers and network. Your local site files and built image remain.",
+            "把 site/index.html 的 h1 标题从 Hello from WikiFig 改为 Hello again。运行第一条命令，刷新浏览器，看到新标题就验证了新镜像已替换旧容器。检查后执行 down 移除项目容器和网络，本机网页文件与构建好的镜像仍保留。"
+          ],
+          "columns": [
+            [
+              "edit <h1>"
+            ],
+            [
+              "build + recreate"
+            ],
+            [
+              "Hello again"
+            ]
+          ],
+          "focus": 2,
+          "example": "docker compose up -d --build --wait\n# After checking the updated page\ndocker compose down"
+        }
+      ]
+    }
+  ],
+  "labFiles": [
+    "Dockerfile",
+    ".dockerignore",
+    "compose.yaml",
+    "site/index.html"
+  ]
+}

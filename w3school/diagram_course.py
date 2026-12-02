@@ -1,5 +1,6 @@
 """Render step-by-step resource diagrams, including a readable script-free view."""
 from html import escape
+import re
 
 
 def flow(columns, focus):
@@ -14,12 +15,13 @@ def flow(columns, focus):
 def example_code(example):
     lines = []
     for line in example.splitlines():
-        if line.startswith('kubectl '):
-            lines.append('<b>kubectl</b> ' + escape(line[8:]))
+        match = re.match(r'^(\s*)(kubectl|docker(?: compose)?|curl|cd|unzip|COPY|FROM|RUN|CMD|EXPOSE)\b', line)
+        if match:
+            lines.append(escape(match[1]) + '<b>' + escape(match[2]) + '</b>' + escape(line[match.end():]))
         else:
-            key, separator, value = line.partition(':')
-            if separator:
-                lines.append(f'<b>{escape(key)}</b>:{escape(value)}')
+            yaml_key = re.match(r'^(\s*(?:- )?[\w.-]+):(?=\s|$)', line)
+            if yaml_key:
+                lines.append(f'<b>{escape(yaml_key[1])}</b>:{escape(line[yaml_key.end():])}')
             else:
                 lines.append(escape(line))
     return '\n'.join(lines)
@@ -43,6 +45,17 @@ def lesson_body(course, lesson, text):
         note = escape(text[key + '.' + anchor + '.note'])
         tabs.append(f'<a href="#{anchor}"><small>{number:02}</small> <span{lang}>{heading}</span></a>')
         lab = replica_demo(text) if topic.get('replicaDemo') else ''
+        diagram = flow(topic['columns'], topic['focus'])
+        code = example_code(topic['example'])
+        if topic.get('portDemo'):
+            host = '127.0.0.1:<bdi data-host-port>8080</bdi>'
+            # Keep the selected port in sync in both the diagram and the copyable commands.
+            diagram = diagram.replace('127.0.0.1:8080', host)
+            code = code.replace('127.0.0.1:8080', host)
+            lab = ('<div class="replica-demo port-demo" hidden dir="ltr" translate="no">'
+                   '<label>127.0.0.1:<select><option>8080</option><option>8081</option><option>9000</option></select></label>'
+                   '<span aria-hidden="true">→</span><code>web:80</code>'
+                   '<output aria-live="polite"></output></div>')
         resources = ''
         if 'download' in topic:
             file = escape(topic['download'])
@@ -50,8 +63,8 @@ def lesson_body(course, lesson, text):
             resources = (f'<div class="lab-resources"><a class="cta" download href="/w3school/courses/{course["id"]}/{file}">↓ {file}</a>'
                          f'<span>{tools}</span></div>')
         panels.append(f'<section id="{anchor}" class="diagram-stage"><h2{lang}>{heading}</h2>'
-                      + flow(topic['columns'], topic['focus'])
-                      + f'<p{lang}>{note}</p>{lab}{resources}<pre dir="ltr" translate="no"><code>{example_code(topic["example"])}</code></pre></section>')
+                      + diagram
+                      + f'<p{lang}>{note}</p>{lab}{resources}<pre dir="ltr" translate="no"><code>{code}</code></pre></section>')
     practice = ''
     if 'practice' in lesson:
         slug = lesson['practice']

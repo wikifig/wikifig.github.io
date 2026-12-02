@@ -1,0 +1,17 @@
+services:
+  web:
+    build: .
+    ports:
+      - "127.0.0.1:${WEB_PORT:-8080}:80"
+    healthcheck:
+      test: ["CMD", "wget", "-q", "--spider", "http://127.0.0.1/"]
+      interval: 3s
+      timeout: 2s
+      retries: 10
+  reader:
+    image: nginx:stable-alpine
+    profiles: ["tools"]
+    depends_on:
+      web:
+        condition: service_healthy
+    entrypoint: ["wget", "-qO-", "http://web/"]

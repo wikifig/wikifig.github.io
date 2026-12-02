@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="zh-Hant" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>實戰：建置、訪問並更新一個網站 · Docker 圖解教程 · WikiFig</title>
+<meta name="description" content="下載練習包，在一個空目錄解壓。終端機進入 web-lab，可以找到 Dockerfile、compose.yaml 和 site/index.html。啟動本機 Docker 引擎，並使用支持 up --wait 的 Compose 版本。">
+<link rel="canonical" href="https://wikifig.github.io/w3school/zh-Hant/docker/web-lab/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<link rel="stylesheet" href="/w3school/assets/diagram.css?v=32a5ac0252ad">
+<script defer src="/w3school/assets/diagram.js?v=1569f14a9fb1"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/zh-Hant/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/zh-Hant/docker/">Docker</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/zh-Hant/docker/web-lab/">實戰：建置、訪問並更新一個網站</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="課程目錄"><i class="sidebar-icon" aria-hidden="true"></i><span>課程目錄</span></summary><nav aria-label="課程目錄"><a class="lesson-link" href="/w3school/zh-Hant/docker/"><span>課程概覽</span></a><section><h3>從映像檔到程序</h3><a class="lesson-link" href="/w3school/zh-Hant/docker/first-run/"><span class="ordinal">01</span><span>誰讓第一個容器跑起來？</span></a><a class="lesson-link" href="/w3school/zh-Hant/docker/images/"><span class="ordinal">02</span><span>映像檔名、標籤和唯讀層</span></a><a class="lesson-link" href="/w3school/zh-Hant/docker/build/"><span class="ordinal">03</span><span>怎樣把自己的網頁裝進映像檔？</span></a><a class="lesson-link" href="/w3school/zh-Hant/docker/lifecycle/"><span class="ordinal">04</span><span>停止、重啓與替換容器</span></a></section><section><h3>連接、存儲與配置</h3><a class="lesson-link" href="/w3school/zh-Hant/docker/ports/"><span class="ordinal">05</span><span>瀏覽器訪問的是哪個連接埠？</span></a><a class="lesson-link" href="/w3school/zh-Hant/docker/storage/"><span class="ordinal">06</span><span>容器刪了，檔案還在嗎？</span></a><a class="lesson-link" href="/w3school/zh-Hant/docker/config/"><span class="ordinal">07</span><span>配置在哪一層生效？</span></a></section><section><h3>運行與排查網站</h3><a class="lesson-link" href="/w3school/zh-Hant/docker/compose/"><span class="ordinal">08</span><span>兩個服務怎樣互相找到？</span></a><a class="lesson-link" href="/w3school/zh-Hant/docker/diagnose/"><span class="ordinal">09</span><span>網頁打不開，先查哪一段？</span></a><a class="lesson-link" href="/w3school/zh-Hant/docker/web-lab/" aria-current="page"><span class="ordinal">10</span><span>實戰：建置、訪問並更新一個網站</span></a><div class="topic-links" role="group" aria-label="本章知識點"><a class="" href="#unpack">打開完整項目</a><a class="" href="#serve">從瀏覽器和容器各訪問一次</a><a class="" href="#update">驗證更新並收尾</a></div></section></nav></details><main class="course-content"><header class="lesson-head"><h1>實戰：建置、訪問並更新一個網站</h1></header><nav class="diagram-steps" aria-label="步驟"><a href="#unpack"><small>01</small> <span>打開完整項目</span></a><a href="#serve"><small>02</small> <span>從瀏覽器和容器各訪問一次</span></a><a href="#update"><small>03</small> <span>驗證更新並收尾</span></a></nav><section id="unpack" class="diagram-stage"><h2>打開完整項目</h2><ol class="resource-flow" dir="ltr" translate="no"><li><span>web-lab.zip</span></li><li class="flow-focus"><span>web-lab/</span></li><li><span>Dockerfile</span><span>compose.yaml</span><span>site/index.html</span></li></ol><p>下載練習包，在一個空目錄解壓。終端機進入 web-lab，可以找到 Dockerfile、compose.yaml 和 site/index.html。啟動本機 Docker 引擎，並使用支持 up --wait 的 Compose 版本。</p><div class="lab-resources"><a class="cta" download href="/w3school/courses/docker/web-lab.zip">↓ web-lab.zip</a><span><a href="https://docs.docker.com/desktop/">Docker Desktop</a> · <a href="https://docs.docker.com/engine/install/">Docker Engine</a></span></div><pre dir="ltr" translate="no"><code><b>unzip</b> web-lab.zip
+<b>cd</b> web-lab
+<b>docker compose</b> version</code></pre></section><section id="serve" class="diagram-stage"><h2>從瀏覽器和容器各訪問一次</h2><ol class="resource-flow" dir="ltr" translate="no"><li><span>browser :8080</span><span>reader → web:80</span></li><li><span>nginx</span></li><li class="flow-focus"><span>Hello from WikiFig</span></li></ol><p>啟動後，在瀏覽器打開 http://127.0.0.1:8080/，應看到 Hello from WikiFig。再運行 reader，在輸出的 HTML 中找同一標題。瀏覽器經過主機連接埠，reader 走服務名。如果 8080 已被佔用，可在 web-lab/.env 寫入 WEB_PORT=8081，並改用該連接埠訪問。</p><pre dir="ltr" translate="no"><code><b>docker compose</b> up -d --build --wait
+<b>docker compose</b> port web 80
+<b>docker compose</b> run --rm reader</code></pre></section><section id="update" class="diagram-stage"><h2>驗證更新並收尾</h2><ol class="resource-flow" dir="ltr" translate="no"><li><span>edit &lt;h1&gt;</span></li><li><span>build + recreate</span></li><li class="flow-focus"><span>Hello again</span></li></ol><p>把 site/index.html 的 h1 標題從 Hello from WikiFig 改為 Hello again。運行第一條命令，刷新瀏覽器，看到新標題就驗證了新映像檔已替換舊容器。檢查後執行 down 移除項目容器和網路，本機網頁檔案與建置好的映像檔仍保留。</p><pre dir="ltr" translate="no"><code><b>docker compose</b> up -d --build --wait
+# After checking the updated page
+<b>docker compose</b> down</code></pre></section><p class="reference">選題參考 · <a href="https://docs.docker.com/reference/cli/docker/compose/up/">Docker Docs</a></p><nav class="paging"><a href="/w3school/zh-Hant/docker/diagnose/"><small>上一課</small>網頁打不開，先查哪一段？</a><a class="" href="/w3school/zh-Hant/docker/">課程概覽</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

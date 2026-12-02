@@ -17,7 +17,20 @@ document.querySelector('.diagram-steps').addEventListener('click', event => {
 window.addEventListener('hashchange', showStage);
 showStage();
 
-for (const demo of document.querySelectorAll('.replica-demo')) {
+for (const demo of document.querySelectorAll('.port-demo')) {
+  const port = demo.querySelector('select');
+  const output = demo.querySelector('output');
+  const labels = demo.closest('.diagram-stage').querySelectorAll('[data-host-port]');
+  const draw = () => {
+    for (const label of labels) label.textContent = port.value;
+    output.textContent = `http://127.0.0.1:${port.value}/`;
+  };
+  port.addEventListener('change', draw);
+  draw();
+  demo.hidden = false;
+}
+
+for (const demo of document.querySelectorAll('.replica-demo:not(.port-demo)')) {
   const target = demo.querySelector('select');
   const step = demo.querySelector('button');
   const output = demo.querySelector('output');

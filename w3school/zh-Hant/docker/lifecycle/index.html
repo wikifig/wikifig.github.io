@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="zh-Hant" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>停止、重啓與替換容器 · Docker 圖解教程 · WikiFig</title>
+<meta name="description" content="使用上一課建置的 wikifig-web:1。-d 讓終端機回到提示符，容器的主程序繼續運行。向容器寫入一個記號，停止容器，再在 docker ps -a 中查看 Exited 狀態。">
+<link rel="canonical" href="https://wikifig.github.io/w3school/zh-Hant/docker/lifecycle/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<link rel="stylesheet" href="/w3school/assets/diagram.css?v=32a5ac0252ad">
+<script defer src="/w3school/assets/diagram.js?v=1569f14a9fb1"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/zh-Hant/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/zh-Hant/docker/">Docker</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/zh-Hant/docker/lifecycle/">停止、重啓與替換容器</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="課程目錄"><i class="sidebar-icon" aria-hidden="true"></i><span>課程目錄</span></summary><nav aria-label="課程目錄"><a class="lesson-link" href="/w3school/zh-Hant/docker/"><span>課程概覽</span></a><section><h3>從映像檔到程序</h3><a class="lesson-link" href="/w3school/zh-Hant/docker/first-run/"><span class="ordinal">01</span><span>誰讓第一個容器跑起來？</span></a><a class="lesson-link" href="/w3school/zh-Hant/docker/images/"><span class="ordinal">02</span><span>映像檔名、標籤和唯讀層</span></a><a class="lesson-link" href="/w3school/zh-Hant/docker/build/"><span class="ordinal">03</span><span>怎樣把自己的網頁裝進映像檔？</span></a><a class="lesson-link" href="/w3school/zh-Hant/docker/lifecycle/" aria-current="page"><span class="ordinal">04</span><span>停止、重啓與替換容器</span></a><div class="topic-links" role="group" aria-label="本章知識點"><a class="" href="#start">讓 nginx 在後台運行</a><a class="" href="#restart">重啓後，記號還在嗎？</a></div></section><section><h3>連接、存儲與配置</h3><a class="lesson-link" href="/w3school/zh-Hant/docker/ports/"><span class="ordinal">05</span><span>瀏覽器訪問的是哪個連接埠？</span></a><a class="lesson-link" href="/w3school/zh-Hant/docker/storage/"><span class="ordinal">06</span><span>容器刪了，檔案還在嗎？</span></a><a class="lesson-link" href="/w3school/zh-Hant/docker/config/"><span class="ordinal">07</span><span>配置在哪一層生效？</span></a></section><section><h3>運行與排查網站</h3><a class="lesson-link" href="/w3school/zh-Hant/docker/compose/"><span class="ordinal">08</span><span>兩個服務怎樣互相找到？</span></a><a class="lesson-link" href="/w3school/zh-Hant/docker/diagnose/"><span class="ordinal">09</span><span>網頁打不開，先查哪一段？</span></a><a class="lesson-link" href="/w3school/zh-Hant/docker/web-lab/"><span class="ordinal">10</span><span>實戰：建置、訪問並更新一個網站</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>停止、重啓與替換容器</h1></header><nav class="diagram-steps" aria-label="步驟"><a href="#start"><small>01</small> <span>讓 nginx 在後台運行</span></a><a href="#restart"><small>02</small> <span>重啓後，記號還在嗎？</span></a></nav><section id="start" class="diagram-stage"><h2>讓 nginx 在後台運行</h2><ol class="resource-flow" dir="ltr" translate="no"><li><span>wikifig-web:1</span></li><li><span>wf-life · running</span></li><li class="flow-focus"><span>wf-life · exited</span></li></ol><p>使用上一課建置的 wikifig-web:1。-d 讓終端機回到提示符，容器的主程序繼續運行。向容器寫入一個記號，停止容器，再在 docker ps -a 中查看 Exited 狀態。</p><pre dir="ltr" translate="no"><code><b>docker</b> run -d --name wf-life wikifig-web:1
+<b>docker</b> exec wf-life sh -c &#x27;echo saved &gt; /tmp/note&#x27;
+<b>docker</b> stop wf-life
+<b>docker</b> ps -a --filter name=wf-life</code></pre></section><section id="restart" class="diagram-stage"><h2>重啓後，記號還在嗎？</h2><ol class="resource-flow" dir="ltr" translate="no"><li><span>wf-life · exited</span></li><li class="flow-focus"><span>wf-life · running</span></li><li><span>/tmp/note = saved</span></li></ol><p>start 再次啟動同一個容器，保留它的可寫層，所以 cat 讀出 saved。移除已停止的容器時，可寫層一起刪除，容器名可以再次使用。原映像檔仍可用來創建新容器。</p><pre dir="ltr" translate="no"><code><b>docker</b> start wf-life
+<b>docker</b> exec wf-life cat /tmp/note
+<b>docker</b> stop wf-life
+<b>docker</b> rm wf-life</code></pre></section><p class="reference"><a href="../web-lab/">實戰：建置、訪問並更新一個網站 →</a></p><p class="reference">選題參考 · <a href="https://docs.docker.com/reference/cli/docker/container/run/">Docker Docs</a></p><nav class="paging"><a href="/w3school/zh-Hant/docker/build/"><small>上一課</small>怎樣把自己的網頁裝進映像檔？</a><a href="/w3school/zh-Hant/docker/ports/"><small>下一課</small>瀏覽器訪問的是哪個連接埠？</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

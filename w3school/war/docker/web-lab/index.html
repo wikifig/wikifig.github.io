@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="war" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="robots" content="noindex,follow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>Lab: ship and update a tiny website · Docker in pictures · WikiFig</title>
+<meta name="description" content="Download the archive and extract it into a fresh directory. In the terminal, enter web-lab. You should find Dockerfile, compose.yaml and site/index.html. Use a running local Docker engine and a recent Compose with up --wait support.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/en/docker/web-lab/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<link rel="stylesheet" href="/w3school/assets/diagram.css?v=32a5ac0252ad">
+<script defer src="/w3school/assets/diagram.js?v=1569f14a9fb1"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/war/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/war/docker/">Docker</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/war/docker/web-lab/">Lab: ship and update a tiny website</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="Outlayna han kurso"><i class="sidebar-icon" aria-hidden="true"></i><span>Outlayna han kurso</span></summary><nav aria-label="Outlayna han kurso"><a class="lesson-link" href="/w3school/war/docker/"><span>Kabug-usan nga kurso</span></a><section><h3>Mga leksyon I</h3><a class="lesson-link" href="/w3school/war/docker/first-run/"><span class="ordinal">01</span><span lang="en" dir="auto">Run your first container</span></a><a class="lesson-link" href="/w3school/war/docker/images/"><span class="ordinal">02</span><span lang="en" dir="auto">Read an image name and its layers</span></a><a class="lesson-link" href="/w3school/war/docker/build/"><span class="ordinal">03</span><span lang="en" dir="auto">Build an image from a web page</span></a><a class="lesson-link" href="/w3school/war/docker/lifecycle/"><span class="ordinal">04</span><span lang="en" dir="auto">Stop, restart or replace a container</span></a></section><section><h3>Mga leksyon II</h3><a class="lesson-link" href="/w3school/war/docker/ports/"><span class="ordinal">05</span><span lang="en" dir="auto">Follow a request through two ports</span></a><a class="lesson-link" href="/w3school/war/docker/storage/"><span class="ordinal">06</span><span lang="en" dir="auto">Choose where a file lives</span></a><a class="lesson-link" href="/w3school/war/docker/config/"><span class="ordinal">07</span><span lang="en" dir="auto">Set values at run time</span></a></section><section><h3>Mga leksyon III</h3><a class="lesson-link" href="/w3school/war/docker/compose/"><span class="ordinal">08</span><span lang="en" dir="auto">Connect services by name</span></a><a class="lesson-link" href="/w3school/war/docker/diagnose/"><span class="ordinal">09</span><span lang="en" dir="auto">Locate a failed request</span></a><a class="lesson-link" href="/w3school/war/docker/web-lab/" aria-current="page"><span class="ordinal">10</span><span lang="en" dir="auto">Lab: ship and update a tiny website</span></a><div class="topic-links" role="group" aria-label="Mga topiko hini nga kapitulo ." lang="en" dir="auto"><a class="" href="#unpack">Open the project</a><a class="" href="#serve">Test both routes</a><a class="" href="#update">Prove the update, then clean up</a></div></section></nav></details><main class="course-content"><div class="course-translation"><span lang="en">English</span> → <button type="button" hidden>Winaray</button> <a class="" href="https://translate.google.com/translate?sl=en&amp;tl=war&amp;u=https%3A%2F%2Fwikifig.github.io%2Fw3school%2Fen%2Fdocker%2Fweb-lab%2F">Winaray · Google Translate</a></div><header class="lesson-head"><h1 lang="en" dir="auto">Lab: ship and update a tiny website</h1></header><nav class="diagram-steps" aria-label="Lakang"><a href="#unpack"><small>01</small> <span lang="en" dir="auto">Open the project</span></a><a href="#serve"><small>02</small> <span lang="en" dir="auto">Test both routes</span></a><a href="#update"><small>03</small> <span lang="en" dir="auto">Prove the update, then clean up</span></a></nav><section id="unpack" class="diagram-stage"><h2 lang="en" dir="auto">Open the project</h2><ol class="resource-flow" dir="ltr" translate="no"><li><span>web-lab.zip</span></li><li class="flow-focus"><span>web-lab/</span></li><li><span>Dockerfile</span><span>compose.yaml</span><span>site/index.html</span></li></ol><p lang="en" dir="auto">Download the archive and extract it into a fresh directory. In the terminal, enter web-lab. You should find Dockerfile, compose.yaml and site/index.html. Use a running local Docker engine and a recent Compose with up --wait support.</p><div class="lab-resources"><a class="cta" download href="/w3school/courses/docker/web-lab.zip">↓ web-lab.zip</a><span><a href="https://docs.docker.com/desktop/">Docker Desktop</a> · <a href="https://docs.docker.com/engine/install/">Docker Engine</a></span></div><pre dir="ltr" translate="no"><code><b>unzip</b> web-lab.zip
+<b>cd</b> web-lab
+<b>docker compose</b> version</code></pre></section><section id="serve" class="diagram-stage"><h2 lang="en" dir="auto">Test both routes</h2><ol class="resource-flow" dir="ltr" translate="no"><li><span>browser :8080</span><span>reader → web:80</span></li><li><span>nginx</span></li><li class="flow-focus"><span>Hello from WikiFig</span></li></ol><p lang="en" dir="auto">After up returns, open http://127.0.0.1:8080/ in your browser. You should see “Hello from WikiFig”. Run reader and find that same heading in its HTML output. A browser reaches the published port; reader reaches the service by name. If 8080 is occupied, set WEB_PORT in a .env file in web-lab and use that port in the browser.</p><pre dir="ltr" translate="no"><code><b>docker compose</b> up -d --build --wait
+<b>docker compose</b> port web 80
+<b>docker compose</b> run --rm reader</code></pre></section><section id="update" class="diagram-stage"><h2 lang="en" dir="auto">Prove the update, then clean up</h2><ol class="resource-flow" dir="ltr" translate="no"><li><span>edit &lt;h1&gt;</span></li><li><span>build + recreate</span></li><li class="flow-focus"><span>Hello again</span></li></ol><p lang="en" dir="auto">Change Hello from WikiFig inside the h1 in site/index.html to Hello again. Run the first command and refresh the browser. The new heading confirms Compose recreated web from your new image. After the check, down removes the project containers and network. Your local site files and built image remain.</p><pre dir="ltr" translate="no"><code><b>docker compose</b> up -d --build --wait
+# After checking the updated page
+<b>docker compose</b> down</code></pre></section><p class="reference">Reperensya han topiko · <a href="https://docs.docker.com/reference/cli/docker/compose/up/">Docker Docs</a></p><nav class="paging"><a href="/w3school/war/docker/diagnose/"><small>Nauna nga leksyon .</small><span lang="en" dir="auto">Locate a failed request</span></a><a class="" href="/w3school/war/docker/">Kabug-usan nga kurso</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="es" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>¿Qué archivos sobreviven al contenedor? · Docker paso a paso · WikiFig</title>
+<meta name="description" content="El primer contenedor escribe sky en un volumen con nombre y termina. El segundo monta el mismo volumen en modo de solo lectura y recupera sky. Docker gestiona la ubicación del volumen. Cuando termines, puedes borrar esos datos de práctica con docker volume rm wf-docker-notes.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/es/docker/storage/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<link rel="stylesheet" href="/w3school/assets/diagram.css?v=32a5ac0252ad">
+<script defer src="/w3school/assets/diagram.js?v=1569f14a9fb1"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/es/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/es/docker/">Docker</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/es/docker/storage/">¿Qué archivos sobreviven al contenedor?</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="Esquema del curso"><i class="sidebar-icon" aria-hidden="true"></i><span>Esquema del curso</span></summary><nav aria-label="Esquema del curso"><a class="lesson-link" href="/w3school/es/docker/"><span>Resumen del curso</span></a><section><h3>De la imagen al proceso</h3><a class="lesson-link" href="/w3school/es/docker/first-run/"><span class="ordinal">01</span><span>Pon en marcha tu primer contenedor</span></a><a class="lesson-link" href="/w3school/es/docker/images/"><span class="ordinal">02</span><span>El nombre y las capas de una imagen</span></a><a class="lesson-link" href="/w3school/es/docker/build/"><span class="ordinal">03</span><span>Construye una imagen con tu página</span></a><a class="lesson-link" href="/w3school/es/docker/lifecycle/"><span class="ordinal">04</span><span>Detén, reinicia o sustituye un contenedor</span></a></section><section><h3>Red, almacenamiento y configuración</h3><a class="lesson-link" href="/w3school/es/docker/ports/"><span class="ordinal">05</span><span>Sigue una petición a través de dos puertos</span></a><a class="lesson-link" href="/w3school/es/docker/storage/" aria-current="page"><span class="ordinal">06</span><span>¿Qué archivos sobreviven al contenedor?</span></a><div class="topic-links" role="group" aria-label="Temas de este capítulo"><a class="" href="#volume">Lee un volumen desde otro contenedor</a><a class="" href="#bind">Edita la copia del equipo</a></div><a class="lesson-link" href="/w3school/es/docker/config/"><span class="ordinal">07</span><span>¿Dónde se aplica la configuración?</span></a></section><section><h3>Ejecución y diagnóstico</h3><a class="lesson-link" href="/w3school/es/docker/compose/"><span class="ordinal">08</span><span>Conecta dos servicios por su nombre</span></a><a class="lesson-link" href="/w3school/es/docker/diagnose/"><span class="ordinal">09</span><span>Localiza el punto donde falla una petición</span></a><a class="lesson-link" href="/w3school/es/docker/web-lab/"><span class="ordinal">10</span><span>Práctica: construye y actualiza un sitio web</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>¿Qué archivos sobreviven al contenedor?</h1></header><nav class="diagram-steps" aria-label="paso"><a href="#volume"><small>01</small> <span>Lee un volumen desde otro contenedor</span></a><a href="#bind"><small>02</small> <span>Edita la copia del equipo</span></a></nav><section id="volume" class="diagram-stage"><h2>Lee un volumen desde otro contenedor</h2><ol class="resource-flow" dir="ltr" translate="no"><li><span>container A · /data</span></li><li class="flow-focus"><span>wf-docker-notes</span></li><li><span>container B · /data</span></li></ol><p>El primer contenedor escribe sky en un volumen con nombre y termina. El segundo monta el mismo volumen en modo de solo lectura y recupera sky. Docker gestiona la ubicación del volumen. Cuando termines, puedes borrar esos datos de práctica con docker volume rm wf-docker-notes.</p><pre dir="ltr" translate="no"><code><b>docker</b> volume create wf-docker-notes
+<b>docker</b> run --rm -v wf-docker-notes:/data nginx:stable-alpine sh -c &#x27;echo sky &gt; /data/note&#x27;
+<b>docker</b> run --rm -v wf-docker-notes:/data:ro nginx:stable-alpine cat /data/note</code></pre></section><section id="bind" class="diagram-stage"><h2>Edita la copia del equipo</h2><ol class="resource-flow" dir="ltr" translate="no"><li><span>./site/index.html</span></li><li class="flow-focus"><span>bind · readonly</span></li><li><span>nginx :80</span></li></ol><p>Desde web-lab, monta tu directorio site sobre el directorio que sirve nginx. Edita site/index.html y actualiza el navegador en el puerto 8080. Mientras dure el montaje, los archivos de la imagen en esa ruta quedan ocultos. readonly permite que nginx lea mientras tú editas en el equipo. Al terminar, ejecuta docker stop wf-bind para liberar el puerto.</p><pre dir="ltr" translate="no"><code><b>docker</b> run -d --rm --name wf-bind -p 127.0.0.1:8080:80 --mount &quot;type=bind,src=$PWD/site,dst=/usr/share/nginx/html,readonly&quot; nginx:stable-alpine
+<b>curl</b> http://127.0.0.1:8080/</code></pre></section><p class="reference"><a href="../web-lab/">Práctica: construye y actualiza un sitio web →</a></p><p class="reference">Referencia del tema · <a href="https://docs.docker.com/engine/storage/">Docker Docs</a></p><nav class="paging"><a href="/w3school/es/docker/ports/"><small>Lección anterior</small>Sigue una petición a través de dos puertos</a><a href="/w3school/es/docker/config/"><small>Próxima lección</small>¿Dónde se aplica la configuración?</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

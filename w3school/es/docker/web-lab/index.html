@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="es" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>Práctica: construye y actualiza un sitio web · Docker paso a paso · WikiFig</title>
+<meta name="description" content="Descarga el archivo y extráelo en un directorio vacío. Entra en web-lab. Encontrarás Dockerfile, compose.yaml y site/index.html. Usa un motor Docker local en marcha y una versión de Compose compatible con up --wait.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/es/docker/web-lab/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<link rel="stylesheet" href="/w3school/assets/diagram.css?v=32a5ac0252ad">
+<script defer src="/w3school/assets/diagram.js?v=1569f14a9fb1"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/es/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/es/docker/">Docker</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/es/docker/web-lab/">Práctica: construye y actualiza un sitio web</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="Esquema del curso"><i class="sidebar-icon" aria-hidden="true"></i><span>Esquema del curso</span></summary><nav aria-label="Esquema del curso"><a class="lesson-link" href="/w3school/es/docker/"><span>Resumen del curso</span></a><section><h3>De la imagen al proceso</h3><a class="lesson-link" href="/w3school/es/docker/first-run/"><span class="ordinal">01</span><span>Pon en marcha tu primer contenedor</span></a><a class="lesson-link" href="/w3school/es/docker/images/"><span class="ordinal">02</span><span>El nombre y las capas de una imagen</span></a><a class="lesson-link" href="/w3school/es/docker/build/"><span class="ordinal">03</span><span>Construye una imagen con tu página</span></a><a class="lesson-link" href="/w3school/es/docker/lifecycle/"><span class="ordinal">04</span><span>Detén, reinicia o sustituye un contenedor</span></a></section><section><h3>Red, almacenamiento y configuración</h3><a class="lesson-link" href="/w3school/es/docker/ports/"><span class="ordinal">05</span><span>Sigue una petición a través de dos puertos</span></a><a class="lesson-link" href="/w3school/es/docker/storage/"><span class="ordinal">06</span><span>¿Qué archivos sobreviven al contenedor?</span></a><a class="lesson-link" href="/w3school/es/docker/config/"><span class="ordinal">07</span><span>¿Dónde se aplica la configuración?</span></a></section><section><h3>Ejecución y diagnóstico</h3><a class="lesson-link" href="/w3school/es/docker/compose/"><span class="ordinal">08</span><span>Conecta dos servicios por su nombre</span></a><a class="lesson-link" href="/w3school/es/docker/diagnose/"><span class="ordinal">09</span><span>Localiza el punto donde falla una petición</span></a><a class="lesson-link" href="/w3school/es/docker/web-lab/" aria-current="page"><span class="ordinal">10</span><span>Práctica: construye y actualiza un sitio web</span></a><div class="topic-links" role="group" aria-label="Temas de este capítulo"><a class="" href="#unpack">Abre el proyecto completo</a><a class="" href="#serve">Comprueba las dos rutas</a><a class="" href="#update">Verifica el cambio y cierra el proyecto</a></div></section></nav></details><main class="course-content"><header class="lesson-head"><h1>Práctica: construye y actualiza un sitio web</h1></header><nav class="diagram-steps" aria-label="paso"><a href="#unpack"><small>01</small> <span>Abre el proyecto completo</span></a><a href="#serve"><small>02</small> <span>Comprueba las dos rutas</span></a><a href="#update"><small>03</small> <span>Verifica el cambio y cierra el proyecto</span></a></nav><section id="unpack" class="diagram-stage"><h2>Abre el proyecto completo</h2><ol class="resource-flow" dir="ltr" translate="no"><li><span>web-lab.zip</span></li><li class="flow-focus"><span>web-lab/</span></li><li><span>Dockerfile</span><span>compose.yaml</span><span>site/index.html</span></li></ol><p>Descarga el archivo y extráelo en un directorio vacío. Entra en web-lab. Encontrarás Dockerfile, compose.yaml y site/index.html. Usa un motor Docker local en marcha y una versión de Compose compatible con up --wait.</p><div class="lab-resources"><a class="cta" download href="/w3school/courses/docker/web-lab.zip">↓ web-lab.zip</a><span><a href="https://docs.docker.com/desktop/">Docker Desktop</a> · <a href="https://docs.docker.com/engine/install/">Docker Engine</a></span></div><pre dir="ltr" translate="no"><code><b>unzip</b> web-lab.zip
+<b>cd</b> web-lab
+<b>docker compose</b> version</code></pre></section><section id="serve" class="diagram-stage"><h2>Comprueba las dos rutas</h2><ol class="resource-flow" dir="ltr" translate="no"><li><span>browser :8080</span><span>reader → web:80</span></li><li><span>nginx</span></li><li class="flow-focus"><span>Hello from WikiFig</span></li></ol><p>Abre http://127.0.0.1:8080/ tras iniciar web. El navegador debe mostrar Hello from WikiFig. Ejecuta reader y busca el mismo título en su HTML. Si el 8080 está ocupado, escribe WEB_PORT=8081 en web-lab/.env y abre ese puerto en el navegador.</p><pre dir="ltr" translate="no"><code><b>docker compose</b> up -d --build --wait
+<b>docker compose</b> port web 80
+<b>docker compose</b> run --rm reader</code></pre></section><section id="update" class="diagram-stage"><h2>Verifica el cambio y cierra el proyecto</h2><ol class="resource-flow" dir="ltr" translate="no"><li><span>edit &lt;h1&gt;</span></li><li><span>build + recreate</span></li><li class="flow-focus"><span>Hello again</span></li></ol><p>Cambia Hello from WikiFig por Hello again en el h1 de site/index.html. Ejecuta la primera orden y actualiza el navegador. El nuevo título confirma que Compose sustituyó el contenedor por otro de la nueva imagen. Tras comprobarlo, down elimina los contenedores y la red del proyecto. Los archivos locales y la imagen construida se conservan.</p><pre dir="ltr" translate="no"><code><b>docker compose</b> up -d --build --wait
+# After checking the updated page
+<b>docker compose</b> down</code></pre></section><p class="reference">Referencia del tema · <a href="https://docs.docker.com/reference/cli/docker/compose/up/">Docker Docs</a></p><nav class="paging"><a href="/w3school/es/docker/diagnose/"><small>Lección anterior</small>Localiza el punto donde falla una petición</a><a class="" href="/w3school/es/docker/">Resumen del curso</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

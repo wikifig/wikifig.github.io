@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="wo" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="robots" content="noindex,follow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>Locate a failed request · Docker in pictures · WikiFig</title>
+<meta name="description" content="From the running Compose project, compare the published port with the URL in your browser. If up reported that the port was already allocated, choose a free host port and run up again. Use that port in your URL. Keep the same override for later up commands.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/en/docker/diagnose/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<link rel="stylesheet" href="/w3school/assets/diagram.css?v=32a5ac0252ad">
+<script defer src="/w3school/assets/diagram.js?v=1569f14a9fb1"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/wo/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/wo/docker/">Docker</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/wo/docker/diagnose/">Locate a failed request</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="Xeetu njàng mi"><i class="sidebar-icon" aria-hidden="true"></i><span>Xeetu njàng mi</span></summary><nav aria-label="Xeetu njàng mi"><a class="lesson-link" href="/w3school/wo/docker/"><span>Xeetu njàng mi</span></a><section><h3>Njàngale I</h3><a class="lesson-link" href="/w3school/wo/docker/first-run/"><span class="ordinal">01</span><span lang="en" dir="auto">Run your first container</span></a><a class="lesson-link" href="/w3school/wo/docker/images/"><span class="ordinal">02</span><span lang="en" dir="auto">Read an image name and its layers</span></a><a class="lesson-link" href="/w3school/wo/docker/build/"><span class="ordinal">03</span><span lang="en" dir="auto">Build an image from a web page</span></a><a class="lesson-link" href="/w3school/wo/docker/lifecycle/"><span class="ordinal">04</span><span lang="en" dir="auto">Stop, restart or replace a container</span></a></section><section><h3>Njàngale II</h3><a class="lesson-link" href="/w3school/wo/docker/ports/"><span class="ordinal">05</span><span lang="en" dir="auto">Follow a request through two ports</span></a><a class="lesson-link" href="/w3school/wo/docker/storage/"><span class="ordinal">06</span><span lang="en" dir="auto">Choose where a file lives</span></a><a class="lesson-link" href="/w3school/wo/docker/config/"><span class="ordinal">07</span><span lang="en" dir="auto">Set values at run time</span></a></section><section><h3>Njàngale III</h3><a class="lesson-link" href="/w3school/wo/docker/compose/"><span class="ordinal">08</span><span lang="en" dir="auto">Connect services by name</span></a><a class="lesson-link" href="/w3school/wo/docker/diagnose/" aria-current="page"><span class="ordinal">09</span><span lang="en" dir="auto">Locate a failed request</span></a><div class="topic-links" role="group" aria-label="Topic yi ci chapitre bii" lang="en" dir="auto"><a class="" href="#ports">Check state and address</a><a class="" href="#http">Distinguish a 404 from a refused connection</a></div><a class="lesson-link" href="/w3school/wo/docker/web-lab/"><span class="ordinal">10</span><span lang="en" dir="auto">Lab: ship and update a tiny website</span></a></section></nav></details><main class="course-content"><div class="course-translation"><span lang="en">English</span> → <button type="button" hidden>Wolof</button> <a class="" href="https://translate.google.com/translate?sl=en&amp;tl=wo&amp;u=https%3A%2F%2Fwikifig.github.io%2Fw3school%2Fen%2Fdocker%2Fdiagnose%2F">Wolof · Google Translate</a></div><header class="lesson-head"><h1 lang="en" dir="auto">Locate a failed request</h1></header><nav class="diagram-steps" aria-label="Jéego"><a href="#ports"><small>01</small> <span lang="en" dir="auto">Check state and address</span></a><a href="#http"><small>02</small> <span lang="en" dir="auto">Distinguish a 404 from a refused connection</span></a></nav><section id="ports" class="diagram-stage"><h2 lang="en" dir="auto">Check state and address</h2><ol class="resource-flow" dir="ltr" translate="no"><li><span>browser URL</span></li><li class="flow-focus"><span>docker compose port</span></li><li><span>web :80</span></li></ol><p lang="en" dir="auto">From the running Compose project, compare the published port with the URL in your browser. If up reported that the port was already allocated, choose a free host port and run up again. Use that port in your URL. Keep the same override for later up commands.</p><pre dir="ltr" translate="no"><code><b>docker compose</b> ps -a
+<b>docker compose</b> port web 80
+# Try another host port
+WEB_PORT=8081 docker compose up -d --wait</code></pre></section><section id="http" class="diagram-stage"><h2 lang="en" dir="auto">Distinguish a 404 from a refused connection</h2><ol class="resource-flow" dir="ltr" translate="no"><li><span>GET /missing</span></li><li><span>nginx · 404</span></li><li class="flow-focus"><span>access log</span><span>document root</span></li></ol><p lang="en" dir="auto">An HTTP 404 means a server answered. Request /missing from inside web and look for the matching path and status in the nginx access log. Then list the document root to check the file name. If the host connection is refused but an internal request for / succeeds, revisit the host port and URL. Run docker compose down after the exercise.</p><pre dir="ltr" translate="no"><code><b>docker compose</b> exec web wget -S -O /dev/null http://127.0.0.1/missing
+<b>docker compose</b> logs --tail=10 web
+<b>docker compose</b> exec web ls /usr/share/nginx/html</code></pre></section><p class="reference"><a href="../web-lab/" lang="en" dir="auto">Lab: ship and update a tiny website →</a></p><p class="reference">Royuwaay topic · <a href="https://docs.docker.com/reference/cli/docker/compose/">Docker Docs</a></p><nav class="paging"><a href="/w3school/wo/docker/compose/"><small>Lesson bi weesu</small><span lang="en" dir="auto">Connect services by name</span></a><a href="/w3school/wo/docker/web-lab/"><small>Yenn njàngale</small><span lang="en" dir="auto">Lab: ship and update a tiny website</span></a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

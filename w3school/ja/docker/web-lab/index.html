@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="ja" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>演習：サイトを起動して更新する · 図解で学ぶ Docker · WikiFig</title>
+<meta name="description" content="ダウンロードしたファイルを空のディレクトリに展開し、ターミナルで web-lab に移動します。Dockerfile、compose.yaml、site/index.html が入っています。ローカルの Docker エンジンを起動し、up --wait に対応する Compose を使います。">
+<link rel="canonical" href="https://wikifig.github.io/w3school/ja/docker/web-lab/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<link rel="stylesheet" href="/w3school/assets/diagram.css?v=32a5ac0252ad">
+<script defer src="/w3school/assets/diagram.js?v=1569f14a9fb1"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/ja/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/ja/docker/">Docker</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/ja/docker/web-lab/">演習：サイトを起動して更新する</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="コース概要"><i class="sidebar-icon" aria-hidden="true"></i><span>コース概要</span></summary><nav aria-label="コース概要"><a class="lesson-link" href="/w3school/ja/docker/"><span>コース概要</span></a><section><h3>イメージからプロセスへ</h3><a class="lesson-link" href="/w3school/ja/docker/first-run/"><span class="ordinal">01</span><span>最初のコンテナを動かす</span></a><a class="lesson-link" href="/w3school/ja/docker/images/"><span class="ordinal">02</span><span>イメージ名と読み取り専用レイヤー</span></a><a class="lesson-link" href="/w3school/ja/docker/build/"><span class="ordinal">03</span><span>自分のページをイメージにする</span></a><a class="lesson-link" href="/w3school/ja/docker/lifecycle/"><span class="ordinal">04</span><span>停止・再起動・作り直し</span></a></section><section><h3>ネットワーク・保存先・設定</h3><a class="lesson-link" href="/w3school/ja/docker/ports/"><span class="ordinal">05</span><span>ブラウザーはどのポートに接続する？</span></a><a class="lesson-link" href="/w3school/ja/docker/storage/"><span class="ordinal">06</span><span>コンテナを消したらファイルはどこに残る？</span></a><a class="lesson-link" href="/w3school/ja/docker/config/"><span class="ordinal">07</span><span>設定はどこで適用される？</span></a></section><section><h3>サイトの運用と切り分け</h3><a class="lesson-link" href="/w3school/ja/docker/compose/"><span class="ordinal">08</span><span>サービス名で接続する</span></a><a class="lesson-link" href="/w3school/ja/docker/diagnose/"><span class="ordinal">09</span><span>ページが開けないときはどこを調べる？</span></a><a class="lesson-link" href="/w3school/ja/docker/web-lab/" aria-current="page"><span class="ordinal">10</span><span>演習：サイトを起動して更新する</span></a><div class="topic-links" role="group" aria-label="この章のトピック"><a class="" href="#unpack">プロジェクトを展開する</a><a class="" href="#serve">両方の経路から表示を確かめる</a><a class="" href="#update">更新を確認して片付ける</a></div></section></nav></details><main class="course-content"><header class="lesson-head"><h1>演習：サイトを起動して更新する</h1></header><nav class="diagram-steps" aria-label="ステップ"><a href="#unpack"><small>01</small> <span>プロジェクトを展開する</span></a><a href="#serve"><small>02</small> <span>両方の経路から表示を確かめる</span></a><a href="#update"><small>03</small> <span>更新を確認して片付ける</span></a></nav><section id="unpack" class="diagram-stage"><h2>プロジェクトを展開する</h2><ol class="resource-flow" dir="ltr" translate="no"><li><span>web-lab.zip</span></li><li class="flow-focus"><span>web-lab/</span></li><li><span>Dockerfile</span><span>compose.yaml</span><span>site/index.html</span></li></ol><p>ダウンロードしたファイルを空のディレクトリに展開し、ターミナルで web-lab に移動します。Dockerfile、compose.yaml、site/index.html が入っています。ローカルの Docker エンジンを起動し、up --wait に対応する Compose を使います。</p><div class="lab-resources"><a class="cta" download href="/w3school/courses/docker/web-lab.zip">↓ web-lab.zip</a><span><a href="https://docs.docker.com/desktop/">Docker Desktop</a> · <a href="https://docs.docker.com/engine/install/">Docker Engine</a></span></div><pre dir="ltr" translate="no"><code><b>unzip</b> web-lab.zip
+<b>cd</b> web-lab
+<b>docker compose</b> version</code></pre></section><section id="serve" class="diagram-stage"><h2>両方の経路から表示を確かめる</h2><ol class="resource-flow" dir="ltr" translate="no"><li><span>browser :8080</span><span>reader → web:80</span></li><li><span>nginx</span></li><li class="flow-focus"><span>Hello from WikiFig</span></li></ol><p>起動後にブラウザーで http://127.0.0.1:8080/ を開くと Hello from WikiFig と表示されます。reader を実行し、出力の HTML に同じ見出しを探します。8080 が使用中なら web-lab/.env に WEB_PORT=8081 と書き、ブラウザーでもそのポートを開きます。</p><pre dir="ltr" translate="no"><code><b>docker compose</b> up -d --build --wait
+<b>docker compose</b> port web 80
+<b>docker compose</b> run --rm reader</code></pre></section><section id="update" class="diagram-stage"><h2>更新を確認して片付ける</h2><ol class="resource-flow" dir="ltr" translate="no"><li><span>edit &lt;h1&gt;</span></li><li><span>build + recreate</span></li><li class="flow-focus"><span>Hello again</span></li></ol><p>site/index.html の h1 を Hello from WikiFig から Hello again に書き換えます。最初のコマンドを実行してブラウザーを再読み込みし、新しいイメージの見出しを確認します。その後 down でプロジェクトのコンテナとネットワークを削除します。ホストのファイルとビルド済みイメージは残ります。</p><pre dir="ltr" translate="no"><code><b>docker compose</b> up -d --build --wait
+# After checking the updated page
+<b>docker compose</b> down</code></pre></section><p class="reference">トピックの参照 · <a href="https://docs.docker.com/reference/cli/docker/compose/up/">Docker Docs</a></p><nav class="paging"><a href="/w3school/ja/docker/diagnose/"><small>前回のレッスン</small>ページが開けないときはどこを調べる？</a><a class="" href="/w3school/ja/docker/">コース概要</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

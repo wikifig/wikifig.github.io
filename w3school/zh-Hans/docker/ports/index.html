@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="zh-Hans" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>浏览器访问的是哪个端口？ · Docker 图解教程 · WikiFig</title>
+<meta name="description" content="-p 127.0.0.1:8080:80 把端口绑定到本机回环地址。浏览器找宿主机的 8080，容器里的 nginx 监听 80。试着在下方换个宿主机端口：浏览器地址和命令里的 -p 会一起变，容器端口仍是 80。仅在 Dockerfile 写 EXPOSE 不会发布宿主机端口。">
+<link rel="canonical" href="https://wikifig.github.io/w3school/zh-Hans/docker/ports/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<link rel="stylesheet" href="/w3school/assets/diagram.css?v=32a5ac0252ad">
+<script defer src="/w3school/assets/diagram.js?v=1569f14a9fb1"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/zh-Hans/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/zh-Hans/docker/">Docker</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/zh-Hans/docker/ports/">浏览器访问的是哪个端口？</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="课程目录"><i class="sidebar-icon" aria-hidden="true"></i><span>课程目录</span></summary><nav aria-label="课程目录"><a class="lesson-link" href="/w3school/zh-Hans/docker/"><span>课程概览</span></a><section><h3>从镜像到进程</h3><a class="lesson-link" href="/w3school/zh-Hans/docker/first-run/"><span class="ordinal">01</span><span>谁让第一个容器跑起来？</span></a><a class="lesson-link" href="/w3school/zh-Hans/docker/images/"><span class="ordinal">02</span><span>镜像名、标签和只读层</span></a><a class="lesson-link" href="/w3school/zh-Hans/docker/build/"><span class="ordinal">03</span><span>怎样把自己的网页装进镜像？</span></a><a class="lesson-link" href="/w3school/zh-Hans/docker/lifecycle/"><span class="ordinal">04</span><span>停止、重启与替换容器</span></a></section><section><h3>连接、存储与配置</h3><a class="lesson-link" href="/w3school/zh-Hans/docker/ports/" aria-current="page"><span class="ordinal">05</span><span>浏览器访问的是哪个端口？</span></a><div class="topic-links" role="group" aria-label="本章知识点"><a class="" href="#publish">连起宿主机和容器的端口</a><a class="" href="#inspect">查看实际映射</a></div><a class="lesson-link" href="/w3school/zh-Hans/docker/storage/"><span class="ordinal">06</span><span>容器删了，文件还在吗？</span></a><a class="lesson-link" href="/w3school/zh-Hans/docker/config/"><span class="ordinal">07</span><span>配置在哪一层生效？</span></a></section><section><h3>运行与排查网站</h3><a class="lesson-link" href="/w3school/zh-Hans/docker/compose/"><span class="ordinal">08</span><span>两个服务怎样互相找到？</span></a><a class="lesson-link" href="/w3school/zh-Hans/docker/diagnose/"><span class="ordinal">09</span><span>网页打不开，先查哪一段？</span></a><a class="lesson-link" href="/w3school/zh-Hans/docker/web-lab/"><span class="ordinal">10</span><span>实战：构建、访问并更新一个网站</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>浏览器访问的是哪个端口？</h1></header><nav class="diagram-steps" aria-label="步骤"><a href="#publish"><small>01</small> <span>连起宿主机和容器的端口</span></a><a href="#inspect"><small>02</small> <span>查看实际映射</span></a></nav><section id="publish" class="diagram-stage"><h2>连起宿主机和容器的端口</h2><ol class="resource-flow" dir="ltr" translate="no"><li><span>browser</span></li><li class="flow-focus"><span>127.0.0.1:<bdi data-host-port>8080</bdi></span></li><li><span>nginx :80</span></li></ol><p>-p 127.0.0.1:8080:80 把端口绑定到本机回环地址。浏览器找宿主机的 8080，容器里的 nginx 监听 80。试着在下方换个宿主机端口：浏览器地址和命令里的 -p 会一起变，容器端口仍是 80。仅在 Dockerfile 写 EXPOSE 不会发布宿主机端口。</p><div class="replica-demo port-demo" hidden dir="ltr" translate="no"><label>127.0.0.1:<select><option>8080</option><option>8081</option><option>9000</option></select></label><span aria-hidden="true">→</span><code>web:80</code><output aria-live="polite"></output></div><pre dir="ltr" translate="no"><code><b>docker</b> run -d --rm --name wf-port -p 127.0.0.1:<bdi data-host-port>8080</bdi>:80 wikifig-web:1
+<b>curl</b> -I http://127.0.0.1:<bdi data-host-port>8080</bdi>/</code></pre></section><section id="inspect" class="diagram-stage"><h2>查看实际映射</h2><ol class="resource-flow" dir="ltr" translate="no"><li class="flow-focus"><span>wf-port :80/tcp</span></li><li><span>127.0.0.1:8080</span></li><li><span>HTTP 200</span></li></ol><p>docker port 读取运行中容器的映射。按默认示例运行会看到 127.0.0.1:8080。上一步返回 HTTP 200 表示 nginx 已应答。停止 wf-port 后，这个端口可以交给后面的练习使用。</p><pre dir="ltr" translate="no"><code><b>docker</b> port wf-port 80/tcp
+<b>docker</b> stop wf-port</code></pre></section><p class="reference"><a href="../web-lab/">实战：构建、访问并更新一个网站 →</a></p><p class="reference">选题参考 · <a href="https://docs.docker.com/engine/network/port-publishing/">Docker Docs</a></p><nav class="paging"><a href="/w3school/zh-Hans/docker/lifecycle/"><small>上一课</small>停止、重启与替换容器</a><a href="/w3school/zh-Hans/docker/storage/"><small>下一课</small>容器删了，文件还在吗？</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

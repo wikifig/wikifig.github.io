@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="ce" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="robots" content="noindex,follow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>Run your first container · Docker in pictures · WikiFig</title>
+<meta name="description" content="Install and start Docker Desktop in Linux container mode, or install Docker Engine and the Compose plugin on Linux. In a terminal, docker version should print both Client and Server. If only the client responds, check the engine and the selected context. The labs use a local engine and a POSIX shell (macOS, Linux or WSL).">
+<link rel="canonical" href="https://wikifig.github.io/w3school/en/docker/first-run/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<link rel="stylesheet" href="/w3school/assets/diagram.css?v=32a5ac0252ad">
+<script defer src="/w3school/assets/diagram.js?v=1569f14a9fb1"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/ce/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/ce/docker/">Docker</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/ce/docker/first-run/">Run your first container</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="Курсийн план ."><i class="sidebar-icon" aria-hidden="true"></i><span>Курсийн план .</span></summary><nav aria-label="Курсийн план ."><a class="lesson-link" href="/w3school/ce/docker/"><span>Курсийн юкъара мах хадор .</span></a><section><h3>Урокаш . I</h3><a class="lesson-link" href="/w3school/ce/docker/first-run/" aria-current="page"><span class="ordinal">01</span><span lang="en" dir="auto">Run your first container</span></a><div class="topic-links" role="group" aria-label="ХӀокху декъехь теманаш ." lang="en" dir="auto"><a class="" href="#engine">Find the engine</a><a class="" href="#run">Watch a process finish</a></div><a class="lesson-link" href="/w3school/ce/docker/images/"><span class="ordinal">02</span><span lang="en" dir="auto">Read an image name and its layers</span></a><a class="lesson-link" href="/w3school/ce/docker/build/"><span class="ordinal">03</span><span lang="en" dir="auto">Build an image from a web page</span></a><a class="lesson-link" href="/w3school/ce/docker/lifecycle/"><span class="ordinal">04</span><span lang="en" dir="auto">Stop, restart or replace a container</span></a></section><section><h3>Урокаш . II</h3><a class="lesson-link" href="/w3school/ce/docker/ports/"><span class="ordinal">05</span><span lang="en" dir="auto">Follow a request through two ports</span></a><a class="lesson-link" href="/w3school/ce/docker/storage/"><span class="ordinal">06</span><span lang="en" dir="auto">Choose where a file lives</span></a><a class="lesson-link" href="/w3school/ce/docker/config/"><span class="ordinal">07</span><span lang="en" dir="auto">Set values at run time</span></a></section><section><h3>Урокаш . III</h3><a class="lesson-link" href="/w3school/ce/docker/compose/"><span class="ordinal">08</span><span lang="en" dir="auto">Connect services by name</span></a><a class="lesson-link" href="/w3school/ce/docker/diagnose/"><span class="ordinal">09</span><span lang="en" dir="auto">Locate a failed request</span></a><a class="lesson-link" href="/w3school/ce/docker/web-lab/"><span class="ordinal">10</span><span lang="en" dir="auto">Lab: ship and update a tiny website</span></a></section></nav></details><main class="course-content"><div class="course-translation"><span lang="en">English</span> → <button type="button" hidden>нохчийн</button> <a class="" href="https://translate.google.com/translate?sl=en&amp;tl=ce&amp;u=https%3A%2F%2Fwikifig.github.io%2Fw3school%2Fen%2Fdocker%2Ffirst-run%2F">нохчийн · Google Translate</a></div><header class="lesson-head"><h1 lang="en" dir="auto">Run your first container</h1></header><nav class="diagram-steps" aria-label="ГӀулч"><a href="#engine"><small>01</small> <span lang="en" dir="auto">Find the engine</span></a><a href="#run"><small>02</small> <span lang="en" dir="auto">Watch a process finish</span></a></nav><section id="engine" class="diagram-stage"><h2 lang="en" dir="auto">Find the engine</h2><ol class="resource-flow" dir="ltr" translate="no"><li><span>Terminal</span></li><li><span>Docker CLI</span></li><li class="flow-focus"><span>Docker Engine</span></li></ol><p lang="en" dir="auto">Install and start Docker Desktop in Linux container mode, or install Docker Engine and the Compose plugin on Linux. In a terminal, docker version should print both Client and Server. If only the client responds, check the engine and the selected context. The labs use a local engine and a POSIX shell (macOS, Linux or WSL).</p><pre dir="ltr" translate="no"><code><b>docker</b> version
+<b>docker</b> context show
+<b>docker compose</b> version</code></pre></section><section id="run" class="diagram-stage"><h2 lang="en" dir="auto">Watch a process finish</h2><ol class="resource-flow" dir="ltr" translate="no"><li><span>nginx:stable-alpine</span></li><li class="flow-focus"><span>nginx -v</span></li><li><span>nginx/x.y.z</span></li></ol><p lang="en" dir="auto">On the first run Docker downloads the image if it is missing. The container runs nginx -v, prints the server version and exits. --rm removes that container when it exits. The downloaded image stays available for the next run.</p><pre dir="ltr" translate="no"><code><b>docker</b> run --rm nginx:stable-alpine nginx -v</code></pre></section><p class="reference"><a href="../web-lab/" lang="en" dir="auto">Lab: ship and update a tiny website →</a></p><p class="reference">Теман хьажор · <a href="https://docs.docker.com/get-started/">Docker Docs</a></p><nav class="paging"><a class="" href="/w3school/ce/docker/">Курсийн юкъара мах хадор .</a><a href="/w3school/ce/docker/images/"><small>РогӀера урок .</small><span lang="en" dir="auto">Read an image name and its layers</span></a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>

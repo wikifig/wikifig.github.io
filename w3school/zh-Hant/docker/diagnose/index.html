@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="zh-Hant" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>網頁打不開，先查哪一段？ · Docker 圖解教程 · WikiFig</title>
+<meta name="description" content="在已啟動的 Compose 項目中，對照實際發佈連接埠與瀏覽器地址。如果 up 報連接埠已被佔用，選一個空閒的主機連接埠重新 up，並在瀏覽器使用新連接埠。以後再執行 up 時也使用同一個連接埠設置。">
+<link rel="canonical" href="https://wikifig.github.io/w3school/zh-Hant/docker/diagnose/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<link rel="stylesheet" href="/w3school/assets/diagram.css?v=32a5ac0252ad">
+<script defer src="/w3school/assets/diagram.js?v=1569f14a9fb1"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/zh-Hant/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/zh-Hant/docker/">Docker</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/zh-Hant/docker/diagnose/">網頁打不開，先查哪一段？</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="課程目錄"><i class="sidebar-icon" aria-hidden="true"></i><span>課程目錄</span></summary><nav aria-label="課程目錄"><a class="lesson-link" href="/w3school/zh-Hant/docker/"><span>課程概覽</span></a><section><h3>從映像檔到程序</h3><a class="lesson-link" href="/w3school/zh-Hant/docker/first-run/"><span class="ordinal">01</span><span>誰讓第一個容器跑起來？</span></a><a class="lesson-link" href="/w3school/zh-Hant/docker/images/"><span class="ordinal">02</span><span>映像檔名、標籤和唯讀層</span></a><a class="lesson-link" href="/w3school/zh-Hant/docker/build/"><span class="ordinal">03</span><span>怎樣把自己的網頁裝進映像檔？</span></a><a class="lesson-link" href="/w3school/zh-Hant/docker/lifecycle/"><span class="ordinal">04</span><span>停止、重啓與替換容器</span></a></section><section><h3>連接、存儲與配置</h3><a class="lesson-link" href="/w3school/zh-Hant/docker/ports/"><span class="ordinal">05</span><span>瀏覽器訪問的是哪個連接埠？</span></a><a class="lesson-link" href="/w3school/zh-Hant/docker/storage/"><span class="ordinal">06</span><span>容器刪了，檔案還在嗎？</span></a><a class="lesson-link" href="/w3school/zh-Hant/docker/config/"><span class="ordinal">07</span><span>配置在哪一層生效？</span></a></section><section><h3>運行與排查網站</h3><a class="lesson-link" href="/w3school/zh-Hant/docker/compose/"><span class="ordinal">08</span><span>兩個服務怎樣互相找到？</span></a><a class="lesson-link" href="/w3school/zh-Hant/docker/diagnose/" aria-current="page"><span class="ordinal">09</span><span>網頁打不開，先查哪一段？</span></a><div class="topic-links" role="group" aria-label="本章知識點"><a class="" href="#ports">先查狀態和地址</a><a class="" href="#http">404 和連接失敗分別查哪裡？</a></div><a class="lesson-link" href="/w3school/zh-Hant/docker/web-lab/"><span class="ordinal">10</span><span>實戰：建置、訪問並更新一個網站</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>網頁打不開，先查哪一段？</h1></header><nav class="diagram-steps" aria-label="步驟"><a href="#ports"><small>01</small> <span>先查狀態和地址</span></a><a href="#http"><small>02</small> <span>404 和連接失敗分別查哪裡？</span></a></nav><section id="ports" class="diagram-stage"><h2>先查狀態和地址</h2><ol class="resource-flow" dir="ltr" translate="no"><li><span>browser URL</span></li><li class="flow-focus"><span>docker compose port</span></li><li><span>web :80</span></li></ol><p>在已啟動的 Compose 項目中，對照實際發佈連接埠與瀏覽器地址。如果 up 報連接埠已被佔用，選一個空閒的主機連接埠重新 up，並在瀏覽器使用新連接埠。以後再執行 up 時也使用同一個連接埠設置。</p><pre dir="ltr" translate="no"><code><b>docker compose</b> ps -a
+<b>docker compose</b> port web 80
+# Try another host port
+WEB_PORT=8081 docker compose up -d --wait</code></pre></section><section id="http" class="diagram-stage"><h2>404 和連接失敗分別查哪裡？</h2><ol class="resource-flow" dir="ltr" translate="no"><li><span>GET /missing</span></li><li><span>nginx · 404</span></li><li class="flow-focus"><span>access log</span><span>document root</span></li></ol><p>HTTP 404 表示有伺服器應答。在 web 內請求 /missing，再到 nginx 紀錄中對照路徑與狀態碼，並列出網頁目錄檢查檔案名。如果容器內訪問 / 成功，而主機連接被拒絕，就回頭檢查發佈連接埠和瀏覽器地址。 練習結束後運行 docker compose down。</p><pre dir="ltr" translate="no"><code><b>docker compose</b> exec web wget -S -O /dev/null http://127.0.0.1/missing
+<b>docker compose</b> logs --tail=10 web
+<b>docker compose</b> exec web ls /usr/share/nginx/html</code></pre></section><p class="reference"><a href="../web-lab/">實戰：建置、訪問並更新一個網站 →</a></p><p class="reference">選題參考 · <a href="https://docs.docker.com/reference/cli/docker/compose/">Docker Docs</a></p><nav class="paging"><a href="/w3school/zh-Hant/docker/compose/"><small>上一課</small>兩個服務怎樣互相找到？</a><a href="/w3school/zh-Hant/docker/web-lab/"><small>下一課</small>實戰：建置、訪問並更新一個網站</a></nav></main><div class="course-ad-slot"></div></div>
+</div>
+</body></html>
