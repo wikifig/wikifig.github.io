@@ -27,3 +27,5 @@ Docker 课程的练习项目位于 `w3school/courses/docker/web-lab/`。站点�
 游戏厅入口为 `/games/`。每款游戏使用独立目录 `games/<游戏名>/`，将入口保存为 `index.html`，图片、音频和脚本随游戏一起发布。新增游戏后，在 `games/index.html` 添加入口并补齐 `games/locale.js` 的目录文案。执行 `python3 w3school/build.py` 会将游戏子目录的入口加入站点地图。引入开源游戏时，核对代码和素材的许可，保留相应的许可证及署名。
 
 《魔塔》入口为 `/games/magic-tower/`。楼层布局、战斗数值和道具在 `games/magic-tower/engine.js`。修改关卡后，运行 `node --test tests/magic-tower*.test.mjs`，从新存档逐层验证三色门、商店、五个守卫和最终结局。
+
+《坦克大战》入口为 `/games/tank-battle/`。35 张地图每轮重复，下一轮提升敌军速度与增援强度。每次过关后，本机保存下一关的起点和分数。修改关卡或碰撞规则后，运行 `node --test tests/tank-battle.test.mjs`。

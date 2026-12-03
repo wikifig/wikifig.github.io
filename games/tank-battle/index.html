@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="zh-Hans">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+    <meta name="theme-color" content="#142522" />
+    <title>坦克大战 · 35 关基地守卫战 | WikiFig 游戏厅</title>
+    <meta
+      name="description"
+      content="驾驶像素坦克守住基地，挑战 35 张地图，通关后进入更强的下一轮。支持双指触控、键盘、街机音效和关卡续玩。"
+    />
+    <link rel="canonical" href="https://wikifig.github.io/games/tank-battle/" />
+    <link rel="icon" href="/shared/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="./style.css" />
+    <script type="module" src="./app.js"></script>
+  </head>
+  <body>
+    <header>
+      <nav>
+        <a class="brand" href="/"><i aria-hidden="true"></i>WikiFig</a><span>/</span
+        ><a href="/games/">游戏厅</a>
+      </nav>
+      <button id="sound" type="button" aria-pressed="true">音效开启</button>
+    </header>
+    <main>
+      <div class="title">
+        <div>
+          <h1>坦克大战</h1>
+          <p>守住旗帜，清除本关敌军。</p>
+        </div>
+        <button id="pause" type="button" disabled>暂停 <kbd>P</kbd></button>
+      </div>
+      <div class="layout">
+        <section class="field" aria-label="战场">
+          <div class="bar">
+            <span><b id="level">01</b> / 35</span>
+            <h2 id="map-name">砖厂 · 前哨</h2>
+            <span id="cycle">第 1 轮</span>
+          </div>
+          <div class="screen">
+            <canvas
+              id="battle"
+              width="240"
+              height="240"
+              tabindex="0"
+              aria-label="坦克战场，方向键或 WASD 移动，空格或 J 开火"
+              >浏览器需要支持 Canvas。</canvas
+            >
+            <p id="boost" hidden></p>
+            <p id="notice" hidden></p>
+            <div id="overlay">
+              <div class="overlay-card">
+                <p id="overline">第 1 轮 · 第 1 关</p>
+                <h2 id="overlay-title">准备出发</h2>
+                <p id="overlay-note">金色战车是你。保护下方基地，清除上方来敌。</p>
+                <button class="primary" id="action" type="button">开始游戏</button>
+              </div>
+            </div>
+          </div>
+          <div class="meter">
+            <span>本关击破</span><progress id="wave" value="0" max="6"></progress
+            ><b id="defeated">0 / 6</b>
+          </div>
+        </section>
+        <aside>
+          <section class="panel stats">
+            <h2>战况</h2>
+            <div class="numbers">
+              <div><small>当前分数</small><strong id="score">000000</strong></div>
+              <div><small>最高分</small><b id="best">000000</b></div>
+            </div>
+            <div class="readout">
+              <span>战车</span><b id="lives">× 3</b><span>基地耐久</span><b id="health">3 / 3</b>
+            </div>
+          </section>
+          <section class="controls panel">
+            <div class="control-title">
+              <h2>操控台</h2>
+              <button id="help" type="button">玩法</button>
+            </div>
+            <div class="keys">
+              <div class="pad" aria-label="移动">
+                <button data-dir="0" aria-label="向上">▲</button
+                ><button data-dir="3" aria-label="向左">◀</button
+                ><button data-dir="2" aria-label="向下">▼</button
+                ><button data-dir="1" aria-label="向右">▶</button>
+              </div>
+              <button type="button" id="fire">开火</button>
+            </div>
+            <p class="key-help">方向键 / WASD 移动，空格 / J 连发。</p>
+          </section>
+          <section class="panel records">
+            <h2>关卡记录</h2>
+            <p id="checkpoint">通关后自动保存下一关起点。</p>
+            <button type="button" id="restart">从第一关重开</button>
+          </section>
+        </aside>
+      </div>
+      <noscript>请启用 JavaScript 后开始游戏。</noscript>
+    </main>
+    <dialog id="dialog">
+      <h2 id="dialog-title">玩法</h2>
+      <div id="dialog-body"></div>
+      <div class="dialog-buttons">
+        <button id="confirm" hidden>确认重开</button><button class="primary" id="close">返回</button>
+      </div>
+    </dialog>
+    <p id="announce" role="status" class="visually-hidden"></p>
+  </body>
+</html>
