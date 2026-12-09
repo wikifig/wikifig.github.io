@@ -9,6 +9,7 @@
 <meta name="description" content="Descarga el archivo y extráelo en un directorio vacío. Entra en web-lab. Encontrarás Dockerfile, compose.yaml y site/index.html. Usa un motor Docker local en marcha y una versión de Compose compatible con up --wait.">
 <link rel="canonical" href="https://wikifig.github.io/w3school/es/docker/web-lab/">
 <link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/site-info.css">
 <link rel="stylesheet" href="/shared/i18n/picker.css">
 <script type="module" src="/w3school/assets/navigation.js"></script>
 <link rel="stylesheet" href="/w3school/assets/diagram.css?v=32a5ac0252ad">
@@ -41,5 +42,6 @@
 <b>docker compose</b> run --rm reader</code></pre></section><section id="update" class="diagram-stage"><h2>Verifica el cambio y cierra el proyecto</h2><ol class="resource-flow" dir="ltr" translate="no"><li><span>edit &lt;h1&gt;</span></li><li><span>build + recreate</span></li><li class="flow-focus"><span>Hello again</span></li></ol><p>Cambia Hello from WikiFig por Hello again en el h1 de site/index.html. Ejecuta la primera orden y actualiza el navegador. El nuevo título confirma que Compose sustituyó el contenedor por otro de la nueva imagen. Tras comprobarlo, down elimina los contenedores y la red del proyecto. Los archivos locales y la imagen construida se conservan.</p><pre dir="ltr" translate="no"><code><b>docker compose</b> up -d --build --wait
 # After checking the updated page
 <b>docker compose</b> down</code></pre></section><p class="reference">Referencia del tema · <a href="https://docs.docker.com/reference/cli/docker/compose/up/">Docker Docs</a></p><nav class="paging"><a href="/w3school/es/docker/diagnose/"><small>Lección anterior</small>Localiza el punto donde falla una petición</a><a class="" href="/w3school/es/docker/">Resumen del curso</a></nav></main><div class="course-ad-slot"></div></div>
+<footer class="site-footer" lang="en" dir="ltr"><a href="/about/">About WikiFig</a><a href="/privacy/">Privacy policy</a></footer>
 </div>
 </body></html>

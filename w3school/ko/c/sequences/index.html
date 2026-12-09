@@ -9,6 +9,7 @@
 <meta name="description" content="인덱스 0이 첫 원소입니다. 여기서는 변수가 배열형이므로 배열 전체 크기를 원소 하나의 크기로 나누면 원소 수가 나옵니다.">
 <link rel="canonical" href="https://wikifig.github.io/w3school/ko/c/sequences/">
 <link rel="stylesheet" href="/w3school/assets/course.css?v=0ba47d328d96">
+<link rel="stylesheet" href="/shared/site-info.css">
 <link rel="stylesheet" href="/shared/i18n/picker.css">
 <script type="module" src="/w3school/assets/navigation.js"></script>
 <link rel="stylesheet" href="/w3school/assets/trace.css?v=18785afce94c">
@@ -86,5 +87,6 @@ int main(void) {
     printf(&quot;%s %zu %zu\n&quot;, name, before, sizeof name);
     return 0;
 }</code></pre></div></div></div><div class="trace-display"><div aria-live="polite"><div class="trace-frame"><strong>단계 1 / 3</strong><code class="trace-instruction" dir="ltr" translate="no">name[]</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>name</dt><dd><span class="trace-array"><b>&#x27;S&#x27;</b><b>&#x27;k&#x27;</b><b>&#x27;y&#x27;</b><b>0</b></span></dd></div></dl></div><div class="trace-frame"><strong>단계 2 / 3</strong><code class="trace-instruction" dir="ltr" translate="no">before =</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>strlen(name)</dt><dd>3</dd></div><div><dt>sizeof name</dt><dd>4</dd></div></dl></div><div class="trace-frame"><strong>단계 3 / 3</strong><code class="trace-instruction" dir="ltr" translate="no">name[1] =</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>name</dt><dd><span class="trace-array"><b>&#x27;S&#x27;</b><b>0</b><b>&#x27;y&#x27;</b><b>0</b></span></dd></div><div><dt>%s</dt><dd>S</dd></div></dl></div></div><div class="trace-controls" hidden><button type="button" data-back aria-label="이전 단계">‹</button><div class="trace-steps"><button type="button" data-line="5" aria-label="단계 1 · name[]" title="단계 1 · name[]" aria-pressed="false">01</button><button type="button" data-line="6" aria-label="단계 2 · before =" title="단계 2 · before =" aria-pressed="false">02</button><button type="button" data-line="7" aria-label="단계 3 · name[1] =" title="단계 3 · name[1] =" aria-pressed="false">03</button></div><button type="button" data-forward aria-label="다음 단계">›</button></div></div></div><details class="trace-output"><summary>출력을 예상하고 확인하기</summary><div class="trace-terminal"><b>stdout</b><pre dir="ltr" translate="no">S 3 4</pre></div></details><details class="trace-run"><summary>내 컴퓨터에서 실행</summary><pre class="trace-command" dir="ltr" translate="no"><code>cc -std=c17 main.c -o main &amp;&amp; ./main</code></pre></details></section><nav class="paging"><a href="/w3school/ko/c/decisions/"><small>이전 수업</small>조건 분기와 반복문</a><a href="/w3school/ko/c/functions/"><small>다음 수업</small>함수와 변수의 수명</a></nav></main><div class="course-ad-slot"></div></div>
+<footer class="site-footer" lang="en" dir="ltr"><a href="/about/">About WikiFig</a><a href="/privacy/">Privacy policy</a></footer>
 </div>
 </body></html>

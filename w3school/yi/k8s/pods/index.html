@@ -10,6 +10,7 @@
 <meta name="description" content="A Pod is the scheduling unit. Its containers run on the same node and share a Pod IP and network ports. Two containers in one Pod can use localhost to talk to each other.">
 <link rel="canonical" href="https://wikifig.github.io/w3school/en/k8s/pods/">
 <link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/site-info.css">
 <link rel="stylesheet" href="/shared/i18n/picker.css">
 <script type="module" src="/w3school/assets/navigation.js"></script>
 <link rel="stylesheet" href="/w3school/assets/diagram.css?v=32a5ac0252ad">
@@ -39,5 +40,6 @@
 <b>  containers</b>:
 <b>    - name</b>: web
 <b>      image</b>: nginx:stable-alpine</code></pre></section><section id="replace" class="diagram-stage"><h2 lang="en" dir="auto">Replace a Pod</h2><ol class="resource-flow" dir="ltr" translate="no"><li><span>Pod A · UID 01</span></li><li><span>ReplicaSet</span></li><li class="flow-focus"><span>Pod B · UID 02</span></li></ol><p lang="en" dir="auto">A restarted container can stay inside the same Pod. When a Deployment replaces the Pod itself, the new Pod gets its own UID and may get a different IP.</p><pre dir="ltr" translate="no"><code><b>kubectl</b> -n wikifig-lab get pods -l app=web -o wide</code></pre></section><p class="reference">טעמע רעפֿערענץ · <a href="https://kubernetes.io/docs/concepts/workloads/pods/">Kubernetes Docs</a></p><nav class="paging"><a href="/w3school/yi/k8s/cluster/"><small>פריערדיקע לעקציע</small><span lang="en" dir="auto">Who runs a container?</span></a><a href="/w3school/yi/k8s/deployment/"><small>ווייַטער לעקציע</small><span lang="en" dir="auto">Keep two replicas running</span></a></nav></main><div class="course-ad-slot"></div></div>
+<footer class="site-footer" lang="en" dir="ltr"><a href="/about/">About WikiFig</a><a href="/privacy/">Privacy policy</a></footer>
 </div>
 </body></html>

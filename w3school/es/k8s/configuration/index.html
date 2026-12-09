@@ -9,6 +9,7 @@
 <meta name="description" content="El ConfigMap contiene index.html. Al montarlo como directorio, la clave se convierte en un archivo dentro del directorio de nginx. Las dos réplicas pueden leerlo.">
 <link rel="canonical" href="https://wikifig.github.io/w3school/es/k8s/configuration/">
 <link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/site-info.css">
 <link rel="stylesheet" href="/shared/i18n/picker.css">
 <script type="module" src="/w3school/assets/navigation.js"></script>
 <link rel="stylesheet" href="/w3school/assets/diagram.css?v=32a5ac0252ad">
@@ -38,5 +39,6 @@
 <b>  - name</b>: page
 <b>    configMap</b>:
 <b>      name</b>: web-page</code></pre></section><section id="update" class="diagram-stage"><h2>Leer un valor actualizado</h2><ol class="resource-flow" dir="ltr" translate="no"><li><span>ConfigMap v2</span></li><li class="flow-focus"><span>volume → index.html</span><span>env → restart</span></li></ol><p>Un directorio montado desde un ConfigMap recibe los cambios con cierto retraso. Las variables de entorno se fijan al iniciar el contenedor. Para datos sensibles, usa un Secret y limita el acceso. Base64 por sí solo no protege los datos.</p><pre dir="ltr" translate="no"><code><b>kubectl</b> -n wikifig-lab get configmap web-page -o yaml</code></pre></section><p class="reference">Referencia del tema · <a href="https://kubernetes.io/docs/concepts/configuration/configmap/">Kubernetes Docs</a></p><nav class="paging"><a href="/w3school/es/k8s/service/"><small>Lección anterior</small>Una dirección estable para los Pods</a><a href="/w3school/es/k8s/resources/"><small>Próxima lección</small>¿Cabe el Pod en el nodo?</a></nav></main><div class="course-ad-slot"></div></div>
+<footer class="site-footer" lang="en" dir="ltr"><a href="/about/">About WikiFig</a><a href="/privacy/">Privacy policy</a></footer>
 </div>
 </body></html>

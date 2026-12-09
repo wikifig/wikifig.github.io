@@ -9,6 +9,7 @@
 <meta name="description" content="El Deployment define la plantilla del Pod y el número de réplicas. Su ReplicaSet crea Pods con la etiqueta app=web de la plantilla.">
 <link rel="canonical" href="https://wikifig.github.io/w3school/es/k8s/deployment/">
 <link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/site-info.css">
 <link rel="stylesheet" href="/shared/i18n/picker.css">
 <script type="module" src="/w3school/assets/navigation.js"></script>
 <link rel="stylesheet" href="/w3school/assets/diagram.css?v=32a5ac0252ad">
@@ -38,5 +39,6 @@
 <b>selector</b>:
 <b>  matchLabels</b>:
 <b>    app</b>: web</code></pre></section><section id="reconcile" class="diagram-stage"><h2>Recuperar una réplica</h2><ol class="resource-flow" dir="ltr" translate="no"><li><span>replicas = 2</span></li><li><span>A ✓</span><span>B ×</span></li><li class="flow-focus"><span>A ✓</span><span>C …</span></li></ol><p>Si desaparece el Pod B, queda un Pod de los dos deseados. El ReplicaSet crea el Pod C. El nuevo Pod aún debe superar la comprobación de disponibilidad para recibir tráfico.</p><div class="replica-demo" hidden><label><code>spec.replicas</code> <select dir="ltr"><option>1</option><option selected>2</option><option>3</option><option>4</option></select></label><button type="button">Paso siguiente</button><output dir="ltr" aria-live="polite"></output></div><pre dir="ltr" translate="no"><code><b>kubectl</b> -n wikifig-lab get deployment,rs,pods</code></pre></section><p class="reference">Referencia del tema · <a href="https://kubernetes.io/docs/concepts/workloads/controllers/deployment/">Kubernetes Docs</a></p><nav class="paging"><a href="/w3school/es/k8s/pods/"><small>Lección anterior</small>¿Qué comparten los contenedores de un Pod?</a><a href="/w3school/es/k8s/service/"><small>Próxima lección</small>Una dirección estable para los Pods</a></nav></main><div class="course-ad-slot"></div></div>
+<footer class="site-footer" lang="en" dir="ltr"><a href="/about/">About WikiFig</a><a href="/privacy/">Privacy policy</a></footer>
 </div>
 </body></html>

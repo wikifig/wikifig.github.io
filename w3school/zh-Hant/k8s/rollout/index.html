@@ -9,6 +9,7 @@
 <meta name="description" content="從兩個副本擴到三個時，Pod 模板保持一致，當前 ReplicaSet 新建一個 Pod。觀察 READY 列即可看到三個副本何時全部就緒。">
 <link rel="canonical" href="https://wikifig.github.io/w3school/zh-Hant/k8s/rollout/">
 <link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/site-info.css">
 <link rel="stylesheet" href="/shared/i18n/picker.css">
 <script type="module" src="/w3school/assets/navigation.js"></script>
 <link rel="stylesheet" href="/w3school/assets/diagram.css?v=32a5ac0252ad">
@@ -38,5 +39,6 @@
 <b>kubectl</b> -n wikifig-lab get deployment web -w</code></pre></section><section id="revision" class="diagram-stage"><h2>更新模板</h2><ol class="resource-flow" dir="ltr" translate="no"><li><span>Deployment</span></li><li class="flow-focus"><span>ReplicaSet v1 ↓</span><span>ReplicaSet v2 ↑</span></li><li><span>v2 ✓</span></li></ol><p>修改映像檔會改變 Pod 模板。滾動更新會增加新 ReplicaSet 的副本，逐步縮小舊 ReplicaSet。rollout status 用來等待這次發佈完成。</p><pre dir="ltr" translate="no"><code><b>kubectl</b> -n wikifig-lab set image deployment/web web=nginx:alpine
 <b>kubectl</b> -n wikifig-lab rollout status deployment/web</code></pre></section><section id="undo" class="diagram-stage"><h2>回到上一版本</h2><ol class="resource-flow" dir="ltr" translate="no"><li><span>revision 2</span></li><li class="flow-focus"><span>rollout undo</span></li><li><span>template v1</span></li></ol><p>新映像檔有問題時，undo 可從發佈歷史恢復上一版 Pod 模板。卷中的數據和 ConfigMap 內容各自獨立管理。</p><pre dir="ltr" translate="no"><code><b>kubectl</b> -n wikifig-lab rollout history deployment/web
 <b>kubectl</b> -n wikifig-lab rollout undo deployment/web</code></pre></section><p class="reference">選題參考 · <a href="https://kubernetes.io/docs/concepts/workloads/controllers/deployment/">Kubernetes Docs</a></p><nav class="paging"><a href="/w3school/zh-Hant/k8s/storage/"><small>上一課</small>Pod 換了，數據還在嗎？</a><a href="/w3school/zh-Hant/k8s/diagnostics/"><small>下一課</small>從現象定位故障</a></nav></main><div class="course-ad-slot"></div></div>
+<footer class="site-footer" lang="zh-Hant"><a href="/about/#zh">關於 WikiFig</a><a href="/privacy/#zh">隱私政策</a></footer>
 </div>
 </body></html>

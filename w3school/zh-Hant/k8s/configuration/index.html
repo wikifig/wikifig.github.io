@@ -9,6 +9,7 @@
 <meta name="description" content="把 index.html 存入 ConfigMap，再將它掛載到 nginx 的網頁目錄。這個鍵就成了文件，兩個副本都能讀到同一份網頁。">
 <link rel="canonical" href="https://wikifig.github.io/w3school/zh-Hant/k8s/configuration/">
 <link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/site-info.css">
 <link rel="stylesheet" href="/shared/i18n/picker.css">
 <script type="module" src="/w3school/assets/navigation.js"></script>
 <link rel="stylesheet" href="/w3school/assets/diagram.css?v=32a5ac0252ad">
@@ -38,5 +39,6 @@
 <b>  - name</b>: page
 <b>    configMap</b>:
 <b>      name</b>: web-page</code></pre></section><section id="update" class="diagram-stage"><h2>讀取變化的值</h2><ol class="resource-flow" dir="ltr" translate="no"><li><span>ConfigMap v2</span></li><li class="flow-focus"><span>volume → index.html</span><span>env → restart</span></li></ol><p>掛載目錄中的配置會在一段延遲後更新。環境變量在容器啓動時確定。敏感值應放入 Secret 並限制讀取權限，單靠 base64 編碼不能保護數據。</p><pre dir="ltr" translate="no"><code><b>kubectl</b> -n wikifig-lab get configmap web-page -o yaml</code></pre></section><p class="reference">選題參考 · <a href="https://kubernetes.io/docs/concepts/configuration/configmap/">Kubernetes Docs</a></p><nav class="paging"><a href="/w3school/zh-Hant/k8s/service/"><small>上一課</small>用穩定地址訪問一組 Pod</a><a href="/w3school/zh-Hant/k8s/resources/"><small>下一課</small>節點還能放下這個 Pod 嗎？</a></nav></main><div class="course-ad-slot"></div></div>
+<footer class="site-footer" lang="zh-Hant"><a href="/about/#zh">關於 WikiFig</a><a href="/privacy/#zh">隱私政策</a></footer>
 </div>
 </body></html>

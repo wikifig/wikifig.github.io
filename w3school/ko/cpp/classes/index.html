@@ -9,6 +9,7 @@
 <meta name="description" content="생성자가 각 카운터를 초기화합니다. left의 tick을 호출하면 left의 값만 바뀝니다.">
 <link rel="canonical" href="https://wikifig.github.io/w3school/ko/cpp/classes/">
 <link rel="stylesheet" href="/w3school/assets/course.css?v=0ba47d328d96">
+<link rel="stylesheet" href="/shared/site-info.css">
 <link rel="stylesheet" href="/shared/i18n/picker.css">
 <script type="module" src="/w3school/assets/navigation.js"></script>
 <link rel="stylesheet" href="/w3school/assets/trace.css?v=18785afce94c">
@@ -128,5 +129,6 @@ int main() {
     Step end = a + b;
     std::cout &lt;&lt; end.x &lt;&lt; &#x27; &#x27; &lt;&lt; end.y &lt;&lt; &#x27;\n&#x27;;
 }</code></pre></div></div></div><div class="trace-display"><div aria-live="polite"><div class="trace-frame"><strong>단계 1 / 3</strong><code class="trace-instruction" dir="ltr" translate="no">Step a</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>a.x</dt><dd>2</dd></div><div><dt>a.y</dt><dd>1</dd></div></dl></div><div class="trace-frame"><strong>단계 2 / 3</strong><code class="trace-instruction" dir="ltr" translate="no">Step b{</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>b.x</dt><dd>−1</dd></div><div><dt>b.y</dt><dd>3</dd></div></dl></div><div class="trace-frame"><strong>단계 3 / 3</strong><code class="trace-instruction" dir="ltr" translate="no">return {left.x</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>x</dt><dd>2 + (−1) = 1</dd></div><div><dt>y</dt><dd>1 + 3 = 4</dd></div></dl></div></div><div class="trace-controls" hidden><button type="button" data-back aria-label="이전 단계">‹</button><div class="trace-steps"><button type="button" data-line="10" aria-label="단계 1 · Step a" title="단계 1 · Step a" aria-pressed="false">01</button><button type="button" data-line="11" aria-label="단계 2 · Step b{" title="단계 2 · Step b{" aria-pressed="false">02</button><button type="button" data-line="6" aria-label="단계 3 · return {left.x" title="단계 3 · return {left.x" aria-pressed="false">03</button></div><button type="button" data-forward aria-label="다음 단계">›</button></div></div></div><details class="trace-output"><summary>출력을 예상하고 확인하기</summary><div class="trace-terminal"><b>stdout</b><pre dir="ltr" translate="no">1 4</pre></div></details><details class="trace-run"><summary>내 컴퓨터에서 실행</summary><pre class="trace-command" dir="ltr" translate="no"><code>c++ -std=c++17 main.cpp -o main &amp;&amp; ./main</code></pre></details></section><nav class="paging"><a href="/w3school/ko/cpp/collections/"><small>이전 수업</small>용도에 맞는 컨테이너 고르기</a><a href="/w3school/ko/cpp/polymorphism/"><small>다음 수업</small>상속과 동적 디스패치</a></nav></main><div class="course-ad-slot"></div></div>
+<footer class="site-footer" lang="en" dir="ltr"><a href="/about/">About WikiFig</a><a href="/privacy/">Privacy policy</a></footer>
 </div>
 </body></html>

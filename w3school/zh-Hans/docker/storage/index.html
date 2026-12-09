@@ -9,6 +9,7 @@
 <meta name="description" content="第一个容器把 sky 写入命名卷后退出。第二个容器把同一个卷挂为只读，仍能读出 sky。卷的位置由 Docker 管理。练习结束后，可用 docker volume rm wf-docker-notes 删除这份练习数据。">
 <link rel="canonical" href="https://wikifig.github.io/w3school/zh-Hans/docker/storage/">
 <link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/site-info.css">
 <link rel="stylesheet" href="/shared/i18n/picker.css">
 <script type="module" src="/w3school/assets/navigation.js"></script>
 <link rel="stylesheet" href="/w3school/assets/diagram.css?v=32a5ac0252ad">
@@ -38,5 +39,6 @@
 <b>docker</b> run --rm -v wf-docker-notes:/data nginx:stable-alpine sh -c &#x27;echo sky &gt; /data/note&#x27;
 <b>docker</b> run --rm -v wf-docker-notes:/data:ro nginx:stable-alpine cat /data/note</code></pre></section><section id="bind" class="diagram-stage"><h2>不重建也能预览修改吗？</h2><ol class="resource-flow" dir="ltr" translate="no"><li><span>./site/index.html</span></li><li class="flow-focus"><span>bind · readonly</span></li><li><span>nginx :80</span></li></ol><p>在 web-lab 下，把本机 site 目录挂到 nginx 的网页目录上。修改 site/index.html，刷新浏览器的 8080 端口即可看见变化。挂载期间，镜像中该目录原有的文件被遮住。readonly 让容器只能读，本机编辑器仍可写。 预览结束后运行 docker stop wf-bind 释放端口。</p><pre dir="ltr" translate="no"><code><b>docker</b> run -d --rm --name wf-bind -p 127.0.0.1:8080:80 --mount &quot;type=bind,src=$PWD/site,dst=/usr/share/nginx/html,readonly&quot; nginx:stable-alpine
 <b>curl</b> http://127.0.0.1:8080/</code></pre></section><p class="reference"><a href="../web-lab/">实战：构建、访问并更新一个网站 →</a></p><p class="reference">选题参考 · <a href="https://docs.docker.com/engine/storage/">Docker Docs</a></p><nav class="paging"><a href="/w3school/zh-Hans/docker/ports/"><small>上一课</small>浏览器访问的是哪个端口？</a><a href="/w3school/zh-Hans/docker/config/"><small>下一课</small>配置在哪一层生效？</a></nav></main><div class="course-ad-slot"></div></div>
+<footer class="site-footer" lang="zh-Hans"><a href="/about/#zh">关于 WikiFig</a><a href="/privacy/#zh">隐私政策</a></footer>
 </div>
 </body></html>

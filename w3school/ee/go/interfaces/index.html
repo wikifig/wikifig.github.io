@@ -10,6 +10,7 @@
 <meta name="description" content="A value receiver reads a copy. A pointer receiver can change the original struct, even when the call is written on the variable itself.">
 <link rel="canonical" href="https://wikifig.github.io/w3school/en/go/interfaces/">
 <link rel="stylesheet" href="/w3school/assets/course.css?v=0ba47d328d96">
+<link rel="stylesheet" href="/shared/site-info.css">
 <link rel="stylesheet" href="/shared/i18n/picker.css">
 <script type="module" src="/w3school/assets/navigation.js"></script>
 <link rel="stylesheet" href="/w3school/assets/trace.css?v=18785afce94c">
@@ -134,5 +135,6 @@ func main() {
 	fmt.Println(n, ok)
 }</code></pre></div></div></div><div class="trace-display"><div aria-live="polite"><div class="trace-frame"><strong>Afɔɖeɖe 1 / 3</strong><code class="trace-instruction" dir="ltr" translate="no">var value</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>value</dt><dd>string(&quot;sky&quot;)</dd></div></dl></div><div class="trace-frame"><strong>Afɔɖeɖe 2 / 3</strong><code class="trace-instruction" dir="ltr" translate="no">s, ok :=</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>s</dt><dd>sky</dd></div><div><dt>ok</dt><dd>true</dd></div></dl></div><div class="trace-frame"><strong>Afɔɖeɖe 3 / 3</strong><code class="trace-instruction" dir="ltr" translate="no">n, ok :=</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>n</dt><dd>0</dd></div><div class="trace-change"><dt>ok</dt><dd><small>true → </small>false</dd></div></dl></div></div><div class="trace-controls" hidden><button type="button" data-back aria-label="Afɔɖeɖe −1">‹</button><div class="trace-steps"><button type="button" data-line="8" aria-label="Afɔɖeɖe 1 · var value" title="Afɔɖeɖe 1 · var value" aria-pressed="false">01</button><button type="button" data-line="9" aria-label="Afɔɖeɖe 2 · s, ok :=" title="Afɔɖeɖe 2 · s, ok :=" aria-pressed="false">02</button><button type="button" data-line="11" aria-label="Afɔɖeɖe 3 · n, ok :=" title="Afɔɖeɖe 3 · n, ok :=" aria-pressed="false">03</button></div><button type="button" data-forward aria-label="Afɔɖeɖe +1">›</button></div></div></div><details class="trace-output"><summary>Fia emetsonua</summary><div class="trace-terminal"><b>stdout</b><pre dir="ltr" translate="no">sky true
 0 false</pre></div></details><details class="trace-run"><summary>Fia emetsonua</summary><pre class="trace-command" dir="ltr" translate="no"><code>go run main.go</code></pre></details></section><nav class="paging"><a href="/w3school/ee/go/records/"><small>Nusɔsrɔ̃ si do ŋgɔ</small><span lang="en" dir="auto">Maps, structs and pointers</span></a><a href="/w3school/ee/go/errors/"><small>Nusɔsrɔ̃ si kplɔe ɖo</small><span lang="en" dir="auto">Errors and deferred work</span></a></nav></main><div class="course-ad-slot"></div></div>
+<footer class="site-footer" lang="en" dir="ltr"><a href="/about/">About WikiFig</a><a href="/privacy/">Privacy policy</a></footer>
 </div>
 </body></html>

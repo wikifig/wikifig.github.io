@@ -9,6 +9,7 @@
 <meta name="description" content="El planificador descuenta las solicitudes existentes de la capacidad asignable del nodo. Si quedan 400m de CPU, cabe una petición de 250m siempre que también se cumplan las demás condiciones.">
 <link rel="canonical" href="https://wikifig.github.io/w3school/es/k8s/resources/">
 <link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/site-info.css">
 <link rel="stylesheet" href="/shared/i18n/picker.css">
 <script type="module" src="/w3school/assets/navigation.js"></script>
 <link rel="stylesheet" href="/w3school/assets/diagram.css?v=32a5ac0252ad">
@@ -38,5 +39,6 @@
 <b>  requests</b>:
 <b>    cpu</b>: 250m
 <b>    memory</b>: 64Mi</code></pre></section><section id="limits" class="diagram-stage"><h2>Alcanzar un límite</h2><ol class="resource-flow" dir="ltr" translate="no"><li><span>container</span></li><li class="flow-focus"><span>CPU → throttling</span><span>memory → OOMKilled</span></li></ol><p>Un límite de CPU puede ralentizar el trabajo. Superar el límite de memoria puede provocar una terminación por OOM. Revisa la causa de la última terminación si el contenedor se reinicia repetidamente.</p><pre dir="ltr" translate="no"><code><b>kubectl</b> -n wikifig-lab describe pods -l app=web</code></pre></section><p class="reference">Referencia del tema · <a href="https://kubernetes.io/docs/concepts/configuration/manage-resources-containers/">Kubernetes Docs</a></p><nav class="paging"><a href="/w3school/es/k8s/configuration/"><small>Lección anterior</small>Separar la configuración de la imagen</a><a href="/w3school/es/k8s/health/"><small>Próxima lección</small>¿Cuándo puede recibir tráfico un Pod?</a></nav></main><div class="course-ad-slot"></div></div>
+<footer class="site-footer" lang="en" dir="ltr"><a href="/about/">About WikiFig</a><a href="/privacy/">Privacy policy</a></footer>
 </div>
 </body></html>

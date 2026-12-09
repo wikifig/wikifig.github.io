@@ -10,6 +10,7 @@
 <meta name="description" content="From the running Compose project, compare the published port with the URL in your browser. If up reported that the port was already allocated, choose a free host port and run up again. Use that port in your URL. Keep the same override for later up commands.">
 <link rel="canonical" href="https://wikifig.github.io/w3school/en/docker/diagnose/">
 <link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/site-info.css">
 <link rel="stylesheet" href="/shared/i18n/picker.css">
 <script type="module" src="/w3school/assets/navigation.js"></script>
 <link rel="stylesheet" href="/w3school/assets/diagram.css?v=32a5ac0252ad">
@@ -41,5 +42,6 @@
 WEB_PORT=8081 docker compose up -d --wait</code></pre></section><section id="http" class="diagram-stage"><h2 lang="en" dir="auto">Distinguish a 404 from a refused connection</h2><ol class="resource-flow" dir="ltr" translate="no"><li><span>GET /missing</span></li><li><span>nginx · 404</span></li><li class="flow-focus"><span>access log</span><span>document root</span></li></ol><p lang="en" dir="auto">An HTTP 404 means a server answered. Request /missing from inside web and look for the matching path and status in the nginx access log. Then list the document root to check the file name. If the host connection is refused but an internal request for / succeeds, revisit the host port and URL. Run docker compose down after the exercise.</p><pre dir="ltr" translate="no"><code><b>docker compose</b> exec web wget -S -O /dev/null http://127.0.0.1/missing
 <b>docker compose</b> logs --tail=10 web
 <b>docker compose</b> exec web ls /usr/share/nginx/html</code></pre></section><p class="reference"><a href="../web-lab/" lang="en" dir="auto">Lab: ship and update a tiny website →</a></p><p class="reference">התייחסות לנושא · <a href="https://docs.docker.com/reference/cli/docker/compose/">Docker Docs</a></p><nav class="paging"><a href="/w3school/he/docker/compose/"><small>שיעור קודם</small><span lang="en" dir="auto">Connect services by name</span></a><a href="/w3school/he/docker/web-lab/"><small>השיעור הבא</small><span lang="en" dir="auto">Lab: ship and update a tiny website</span></a></nav></main><div class="course-ad-slot"></div></div>
+<footer class="site-footer" lang="en" dir="ltr"><a href="/about/">About WikiFig</a><a href="/privacy/">Privacy policy</a></footer>
 </div>
 </body></html>

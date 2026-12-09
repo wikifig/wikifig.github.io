@@ -15,7 +15,7 @@ function applyHome(strings) {
   displayHeading(strings.heading);
   document.querySelector('.intro p').textContent = strings.intro;
   document.title = 'WikiFig · ' + strings.encyclopedia;
-  document.querySelector('meta[name="description"]').content = strings.encyclopedia + ' · ' + strings.earth;
+  document.querySelector('meta[name="description"]').content = strings.intro;
   const canvas = document.querySelector('canvas');
   canvas.setAttribute('aria-label', strings.earth);
   const button = document.querySelector('.controls button');

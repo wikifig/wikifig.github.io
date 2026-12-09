@@ -9,6 +9,7 @@
 <meta name="description" content="把源碼保存為 main.go，執行 go run main.go。命令編譯程序並從 main 開始運行，Println 向終端寫一行。">
 <link rel="canonical" href="https://wikifig.github.io/w3school/zh-Hant/go/first-program/">
 <link rel="stylesheet" href="/w3school/assets/course.css?v=0ba47d328d96">
+<link rel="stylesheet" href="/shared/site-info.css">
 <link rel="stylesheet" href="/shared/i18n/picker.css">
 <script type="module" src="/w3school/assets/navigation.js"></script>
 <link rel="stylesheet" href="/w3school/assets/trace.css?v=18785afce94c">
@@ -78,5 +79,6 @@ func main() {
 	trimmed := strings.TrimSpace(raw)
 	fmt.Println(strings.ToUpper(trimmed))
 }</code></pre></div></div></div><div class="trace-display"><div aria-live="polite"><div class="trace-frame"><strong>步驟 1 / 3</strong><code class="trace-instruction" dir="ltr" translate="no">raw :=</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>raw</dt><dd>&quot; moon &quot;</dd></div></dl></div><div class="trace-frame"><strong>步驟 2 / 3</strong><code class="trace-instruction" dir="ltr" translate="no">trimmed :=</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>trimmed</dt><dd>moon</dd></div></dl></div><div class="trace-frame"><strong>步驟 3 / 3</strong><code class="trace-instruction" dir="ltr" translate="no">fmt.Println</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>strings.ToUpper(trimmed)</dt><dd>MOON</dd></div><div class="trace-stream"><dt>stdout</dt><dd><pre>MOON</pre></dd></div></dl></div></div><div class="trace-controls" hidden><button type="button" data-back aria-label="上一步">‹</button><div class="trace-steps"><button type="button" data-line="9" aria-label="步驟 1 · raw :=" title="步驟 1 · raw :=" aria-pressed="false">01</button><button type="button" data-line="10" aria-label="步驟 2 · trimmed :=" title="步驟 2 · trimmed :=" aria-pressed="false">02</button><button type="button" data-line="11" aria-label="步驟 3 · fmt.Println" title="步驟 3 · fmt.Println" aria-pressed="false">03</button></div><button type="button" data-forward aria-label="下一步">›</button></div></div></div><details class="trace-output"><summary>預測輸出，再查看結果</summary><div class="trace-terminal"><b>stdout</b><pre dir="ltr" translate="no">MOON</pre></div></details><details class="trace-run"><summary>在本機運行</summary><pre class="trace-command" dir="ltr" translate="no"><code>go run main.go</code></pre></details></section><nav class="paging"><a class="" href="/w3school/zh-Hant/go/">課程概覽</a><a href="/w3school/zh-Hant/go/values/"><small>下一課</small>變量、類型與文字</a></nav></main><div class="course-ad-slot"></div></div>
+<footer class="site-footer" lang="zh-Hant"><a href="/about/#zh">關於 WikiFig</a><a href="/privacy/#zh">隱私政策</a></footer>
 </div>
 </body></html>

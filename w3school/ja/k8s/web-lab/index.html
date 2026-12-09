@@ -9,6 +9,7 @@
 <meta name="description" content="kubectl を設定したローカルの練習用クラスタを使います。web.yaml をダウンロードし、現在のコンテキストを確認して適用します。名前空間、ConfigMap、Deployment、Service が作られます。">
 <link rel="canonical" href="https://wikifig.github.io/w3school/ja/k8s/web-lab/">
 <link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/site-info.css">
 <link rel="stylesheet" href="/shared/i18n/picker.css">
 <script type="module" src="/w3school/assets/navigation.js"></script>
 <link rel="stylesheet" href="/w3school/assets/diagram.css?v=32a5ac0252ad">
@@ -41,5 +42,6 @@
 <b>kubectl</b> -n wikifig-lab rollout status deployment/web
 <b>kubectl</b> -n wikifig-lab get deployment web</code></pre></section><section id="clean-up" class="diagram-stage"><h2>練習環境を片付ける</h2><ol class="resource-flow" dir="ltr" translate="no"><li><span>web.yaml</span></li><li class="flow-focus"><span>Namespace wikifig-lab</span></li><li><span>Deployment ×</span><span>Service ×</span><span>ConfigMap ×</span></li></ol><p>wikifig-lab がこの練習専用の場合だけ実行します。マニフェストを削除すると、名前空間 wikifig-lab とその中のすべてのリソースが削除されます。先に現在のコンテキストを確認します。</p><pre dir="ltr" translate="no"><code><b>kubectl</b> config current-context
 <b>kubectl</b> delete -f web.yaml</code></pre></section><p class="reference">トピックの参照 · <a href="https://kubernetes.io/docs/tutorials/kubernetes-basics/">Kubernetes Docs</a></p><nav class="paging"><a href="/w3school/ja/k8s/diagnostics/"><small>前回のレッスン</small>障害箇所を絞り込む</a><a class="" href="/w3school/ja/k8s/">コース概要</a></nav></main><div class="course-ad-slot"></div></div>
+<footer class="site-footer" lang="en" dir="ltr"><a href="/about/">About WikiFig</a><a href="/privacy/">Privacy policy</a></footer>
 </div>
 </body></html>

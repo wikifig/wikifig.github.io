@@ -52,6 +52,13 @@ def lesson_assets(script_name):
                 f'<script defer src="{asset_url(script_name)}"></script>')
     return f'<script defer src="/w3school/assets/{script_name}"></script>' if script_name else ''
 
+def site_footer(tag):
+    if tag == 'zh-Hans':
+        return '<footer class="site-footer" lang="zh-Hans"><a href="/about/#zh">关于 WikiFig</a><a href="/privacy/#zh">隐私政策</a></footer>'
+    if tag == 'zh-Hant':
+        return '<footer class="site-footer" lang="zh-Hant"><a href="/about/#zh">關於 WikiFig</a><a href="/privacy/#zh">隱私政策</a></footer>'
+    return '<footer class="site-footer" lang="en" dir="ltr"><a href="/about/">About WikiFig</a><a href="/privacy/">Privacy policy</a></footer>'
+
 def page(tag, route, title, description, crumbs, body, script_name=None, entry_suffix=None, fallback=False, stylesheet=None):
     parts = tag.split('-')
     rtl = any(part in RTL_SCRIPTS for part in parts) or parts[0] in RTL_LANGUAGES
@@ -61,7 +68,7 @@ def page(tag, route, title, description, crumbs, body, script_name=None, entry_s
     course_css = asset_url('course.css') if script_name == 'trace.js' else '/w3school/assets/course.css'
     write(route, PAGE.substitute(course_css=course_css, adsense_meta=meta, language=tag, direction='rtl' if rtl else 'ltr',
         title=escape(title), description=escape(description), route=canonical, breadcrumbs=nav,
-        picker=PICKER, body=body, body_attrs='' if entry_suffix is None else f' data-entry="{escape(entry_suffix)}"', script=((f'<link rel="stylesheet" href="{asset_url(stylesheet)}">\n' if stylesheet else '') + lesson_assets(script_name))))
+        picker=PICKER, footer=site_footer(tag), body=body, body_attrs='' if entry_suffix is None else f' data-entry="{escape(entry_suffix)}"', script=((f'<link rel="stylesheet" href="{asset_url(stylesheet)}">\n' if stylesheet else '') + lesson_assets(script_name))))
 
 def overview(course, t, base):
     lessons = course['lessons']
@@ -220,7 +227,7 @@ def translation_link(route, tag, name):
 def course_entry(course):
     suffix = course['id'] + '/'
     target = '/w3school/en/' + suffix
-    write('/w3school/' + suffix, f'''<!doctype html><html lang="en"><head><meta charset="utf-8">{ADSENSE_META}<meta name="viewport" content="width=device-width,initial-scale=1"><title>{escape(course['label'])} · WikiFig</title><link rel="stylesheet" href="/w3school/assets/course.css"><script type="module" src="/w3school/assets/navigation.js"></script></head><body data-entry="{suffix}"><main class="shell"><h1>W3School</h1><p>{link(target, course["label"], "cta")}</p></main></body></html>''')
+    write('/w3school/' + suffix, f'''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{escape(course['label'])} · WikiFig</title><link rel="stylesheet" href="/w3school/assets/course.css"><link rel="stylesheet" href="/shared/site-info.css"><script type="module" src="/w3school/assets/navigation.js"></script></head><body data-entry="{suffix}"><main class="shell"><h1>W3School</h1><p>{link(target, course["label"], "cta")}</p></main>{site_footer("en")}</body></html>''')
 
 XML = '<?xml version="1.0" encoding="UTF-8"?>\n'
 SITEMAP_NS = 'http://www.sitemaps.org/schemas/sitemap/0.9'
@@ -237,7 +244,7 @@ def write_sitemaps(tags, urls):
     (ROOT/'sitemap.xml').write_text(urlset(url_entry(path) for path in urls))
     game_root = ROOT.parent / 'games'
     game_paths = [f'/games/{page.parent.name}/' for page in sorted(game_root.glob('*/index.html'))]
-    home_paths = ['/', '/w3school/', '/games/', *game_paths]
+    home_paths = ['/', '/about/', '/privacy/', '/w3school/', '/games/', *game_paths]
     (ROOT.parent/'sitemap-home.xml').write_text(urlset(url_entry(path) for path in home_paths))
     maps = ['/sitemap-home.xml']
     localized = {tag: [] for tag in tags}

@@ -9,6 +9,7 @@
 <meta name="description" content="索引 0 係第一格。呢度個物件仍然係陣列，總大小除以一個元素嘅大小，就係元素數目。">
 <link rel="canonical" href="https://wikifig.github.io/w3school/yue/c/sequences/">
 <link rel="stylesheet" href="/w3school/assets/course.css?v=0ba47d328d96">
+<link rel="stylesheet" href="/shared/site-info.css">
 <link rel="stylesheet" href="/shared/i18n/picker.css">
 <script type="module" src="/w3school/assets/navigation.js"></script>
 <link rel="stylesheet" href="/w3school/assets/trace.css?v=18785afce94c">
@@ -86,5 +87,6 @@ int main(void) {
     printf(&quot;%s %zu %zu\n&quot;, name, before, sizeof name);
     return 0;
 }</code></pre></div></div></div><div class="trace-display"><div aria-live="polite"><div class="trace-frame"><strong>步驟 1 / 3</strong><code class="trace-instruction" dir="ltr" translate="no">name[]</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>name</dt><dd><span class="trace-array"><b>&#x27;S&#x27;</b><b>&#x27;k&#x27;</b><b>&#x27;y&#x27;</b><b>0</b></span></dd></div></dl></div><div class="trace-frame"><strong>步驟 2 / 3</strong><code class="trace-instruction" dir="ltr" translate="no">before =</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>strlen(name)</dt><dd>3</dd></div><div><dt>sizeof name</dt><dd>4</dd></div></dl></div><div class="trace-frame"><strong>步驟 3 / 3</strong><code class="trace-instruction" dir="ltr" translate="no">name[1] =</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>name</dt><dd><span class="trace-array"><b>&#x27;S&#x27;</b><b>0</b><b>&#x27;y&#x27;</b><b>0</b></span></dd></div><div><dt>%s</dt><dd>S</dd></div></dl></div></div><div class="trace-controls" hidden><button type="button" data-back aria-label="上一步">‹</button><div class="trace-steps"><button type="button" data-line="5" aria-label="步驟 1 · name[]" title="步驟 1 · name[]" aria-pressed="false">01</button><button type="button" data-line="6" aria-label="步驟 2 · before =" title="步驟 2 · before =" aria-pressed="false">02</button><button type="button" data-line="7" aria-label="步驟 3 · name[1] =" title="步驟 3 · name[1] =" aria-pressed="false">03</button></div><button type="button" data-forward aria-label="下一步">›</button></div></div></div><details class="trace-output"><summary>估下會輸出乜，再睇結果</summary><div class="trace-terminal"><b>stdout</b><pre dir="ltr" translate="no">S 3 4</pre></div></details><details class="trace-run"><summary>喺自己部電腦執行</summary><pre class="trace-command" dir="ltr" translate="no"><code>cc -std=c17 main.c -o main &amp;&amp; ./main</code></pre></details></section><nav class="paging"><a href="/w3school/yue/c/decisions/"><small>上一堂課</small>分支同迴圈</a><a href="/w3school/yue/c/functions/"><small>下一堂課</small>函式同變數嘅生命週期</a></nav></main><div class="course-ad-slot"></div></div>
+<footer class="site-footer" lang="en" dir="ltr"><a href="/about/">About WikiFig</a><a href="/privacy/">Privacy policy</a></footer>
 </div>
 </body></html>

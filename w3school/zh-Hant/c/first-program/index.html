@@ -9,6 +9,7 @@
 <meta name="description" content="把代碼保存為 main.c，用頁面上的命令編譯並運行。程序從 main 開始，每次調用 puts 輸出一行。">
 <link rel="canonical" href="https://wikifig.github.io/w3school/zh-Hant/c/first-program/">
 <link rel="stylesheet" href="/w3school/assets/course.css?v=0ba47d328d96">
+<link rel="stylesheet" href="/shared/site-info.css">
 <link rel="stylesheet" href="/shared/i18n/picker.css">
 <script type="module" src="/w3school/assets/navigation.js"></script>
 <link rel="stylesheet" href="/w3school/assets/trace.css?v=18785afce94c">
@@ -86,5 +87,6 @@ int main(void) {
     printf(&quot;%d\n&quot;, seats + 1);
     return 0;
 }</code></pre></div></div></div><div class="trace-display"><div aria-live="polite"><div class="trace-frame"><strong>步驟 1 / 3</strong><code class="trace-instruction" dir="ltr" translate="no">seats = 0</code><dl class="trace-cells" dir="ltr" translate="no"><div class="trace-stream"><dt>stdin</dt><dd><pre>7</pre></dd></div><div><dt>seats</dt><dd>0</dd></div></dl></div><div class="trace-frame"><strong>步驟 2 / 3</strong><code class="trace-instruction" dir="ltr" translate="no">scanf</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>matched</dt><dd>1</dd></div><div class="trace-change"><dt>seats</dt><dd><small>0 → </small>7</dd></div></dl></div><div class="trace-frame"><strong>步驟 3 / 3</strong><code class="trace-instruction" dir="ltr" translate="no">printf</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>seats + 1</dt><dd>8</dd></div><div class="trace-stream"><dt>stdout</dt><dd><pre>8</pre></dd></div></dl></div></div><div class="trace-controls" hidden><button type="button" data-back aria-label="上一步">‹</button><div class="trace-steps"><button type="button" data-line="4" aria-label="步驟 1 · seats = 0" title="步驟 1 · seats = 0" aria-pressed="false">01</button><button type="button" data-line="5" aria-label="步驟 2 · scanf" title="步驟 2 · scanf" aria-pressed="false">02</button><button type="button" data-line="10" aria-label="步驟 3 · printf" title="步驟 3 · printf" aria-pressed="false">03</button></div><button type="button" data-forward aria-label="下一步">›</button></div></div></div><details class="trace-output"><summary>預測輸出，再查看結果</summary><div class="trace-terminal"><b>stdout</b><pre dir="ltr" translate="no">8</pre></div></details><details class="trace-run"><summary>在本機運行</summary><pre class="trace-command" dir="ltr" translate="no"><code>cc -std=c17 main.c -o main &amp;&amp; ./main</code></pre></details></section><nav class="paging"><a class="" href="/w3school/zh-Hant/c/">課程概覽</a><a href="/w3school/zh-Hant/c/values/"><small>下一課</small>數值、類型與運算符</a></nav></main><div class="course-ad-slot"></div></div>
+<footer class="site-footer" lang="zh-Hant"><a href="/about/#zh">關於 WikiFig</a><a href="/privacy/#zh">隱私政策</a></footer>
 </div>
 </body></html>

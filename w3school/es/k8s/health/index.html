@@ -9,6 +9,7 @@
 <meta name="description" content="La sonda HTTP del ejemplo consulta /. Si falla la sonda de disponibilidad, el contenedor puede seguir ejecutándose, pero el Service deja de enviarle tráfico normal. Una comprobación válida permite que vuelva a recibirlo.">
 <link rel="canonical" href="https://wikifig.github.io/w3school/es/k8s/health/">
 <link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/site-info.css">
 <link rel="stylesheet" href="/shared/i18n/picker.css">
 <script type="module" src="/w3school/assets/navigation.js"></script>
 <link rel="stylesheet" href="/w3school/assets/diagram.css?v=32a5ac0252ad">
@@ -38,5 +39,6 @@
 <b>  httpGet</b>:
 <b>    path</b>: /
 <b>    port</b>: http</code></pre></section><section id="restart" class="diagram-stage"><h2>Reiniciar un contenedor bloqueado</h2><ol class="resource-flow" dir="ltr" translate="no"><li><span>startup ✓</span></li><li class="flow-focus"><span>readiness → traffic</span><span>liveness → restart</span></li></ol><p>Tras suficientes fallos de la sonda de actividad, el kubelet actúa según la política de reinicio. Si existe una sonda de arranque, las otras sondas esperan a que tenga éxito.</p><pre dir="ltr" translate="no"><code><b>kubectl</b> -n wikifig-lab get pods -w</code></pre></section><p class="reference">Referencia del tema · <a href="https://kubernetes.io/docs/concepts/workloads/pods/probes/">Kubernetes Docs</a></p><nav class="paging"><a href="/w3school/es/k8s/resources/"><small>Lección anterior</small>¿Cabe el Pod en el nodo?</a><a href="/w3school/es/k8s/storage/"><small>Próxima lección</small>¿Qué datos sobreviven al reemplazar un Pod?</a></nav></main><div class="course-ad-slot"></div></div>
+<footer class="site-footer" lang="en" dir="ltr"><a href="/about/">About WikiFig</a><a href="/privacy/">Privacy policy</a></footer>
 </div>
 </body></html>

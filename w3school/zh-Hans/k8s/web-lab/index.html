@@ -9,6 +9,7 @@
 <meta name="description" content="准备好本地练习集群和已配置的 kubectl，下载本节的 web.yaml。先确认当前上下文指向练习集群，再应用清单，一次创建命名空间、ConfigMap、Deployment 和 Service。">
 <link rel="canonical" href="https://wikifig.github.io/w3school/zh-Hans/k8s/web-lab/">
 <link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/site-info.css">
 <link rel="stylesheet" href="/shared/i18n/picker.css">
 <script type="module" src="/w3school/assets/navigation.js"></script>
 <link rel="stylesheet" href="/w3school/assets/diagram.css?v=32a5ac0252ad">
@@ -41,5 +42,6 @@
 <b>kubectl</b> -n wikifig-lab rollout status deployment/web
 <b>kubectl</b> -n wikifig-lab get deployment web</code></pre></section><section id="clean-up" class="diagram-stage"><h2>清理练习环境</h2><ol class="resource-flow" dir="ltr" translate="no"><li><span>web.yaml</span></li><li class="flow-focus"><span>Namespace wikifig-lab</span></li><li><span>Deployment ×</span><span>Service ×</span><span>ConfigMap ×</span></li></ol><p>仅在 wikifig-lab 专用于本次练习时执行。删除这份清单也会删除整个 wikifig-lab 命名空间及其中所有资源。先确认当前上下文。</p><pre dir="ltr" translate="no"><code><b>kubectl</b> config current-context
 <b>kubectl</b> delete -f web.yaml</code></pre></section><p class="reference">选题参考 · <a href="https://kubernetes.io/docs/tutorials/kubernetes-basics/">Kubernetes Docs</a></p><nav class="paging"><a href="/w3school/zh-Hans/k8s/diagnostics/"><small>上一课</small>从现象定位故障</a><a class="" href="/w3school/zh-Hans/k8s/">课程概览</a></nav></main><div class="course-ad-slot"></div></div>
+<footer class="site-footer" lang="zh-Hans"><a href="/about/#zh">关于 WikiFig</a><a href="/privacy/#zh">隐私政策</a></footer>
 </div>
 </body></html>

@@ -10,6 +10,7 @@
 <meta name="description" content="Register both tasks before launch. Each worker writes its own slot and calls Done; after Wait returns, main can read both slots in index order.">
 <link rel="canonical" href="https://wikifig.github.io/w3school/en/go/coordination/">
 <link rel="stylesheet" href="/w3school/assets/course.css?v=0ba47d328d96">
+<link rel="stylesheet" href="/shared/site-info.css">
 <link rel="stylesheet" href="/shared/i18n/picker.css">
 <script type="module" src="/w3school/assets/navigation.js"></script>
 <link rel="stylesheet" href="/w3school/assets/trace.css?v=18785afce94c">
@@ -148,5 +149,6 @@ func main() {
 	fmt.Println(ctx.Err())
 }</code></pre></div></div></div><div class="trace-display"><div aria-live="polite"><div class="trace-frame"><strong>Thenge 1 / 3</strong><code class="trace-instruction" dir="ltr" translate="no">fmt.Println(ctx.Err())</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>ctx.Err()</dt><dd>nil</dd></div></dl></div><div class="trace-frame"><strong>Thenge 2 / 3</strong><code class="trace-instruction" dir="ltr" translate="no">cancel()</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>ctx.Done()</dt><dd>closed</dd></div></dl></div><div class="trace-frame"><strong>Thenge 3 / 3</strong><code class="trace-instruction" dir="ltr" translate="no">&lt;-ctx.Done()</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>ctx.Err()</dt><dd>context.Canceled</dd></div></dl></div></div><div class="trace-controls" hidden><button type="button" data-back aria-label="Thenge −1">‹</button><div class="trace-steps"><button type="button" data-line="10" aria-label="Thenge 1 · fmt.Println(ctx.Err())" title="Thenge 1 · fmt.Println(ctx.Err())" aria-pressed="false">01</button><button type="button" data-line="11" aria-label="Thenge 2 · cancel()" title="Thenge 2 · cancel()" aria-pressed="false">02</button><button type="button" data-line="12" aria-label="Thenge 3 · &lt;-ctx.Done()" title="Thenge 3 · &lt;-ctx.Done()" aria-pressed="false">03</button></div><button type="button" data-forward aria-label="Thenge +1">›</button></div></div></div><details class="trace-output"><summary>Nyuth adwogi</summary><div class="trace-terminal"><b>stdout</b><pre dir="ltr" translate="no">&lt;nil&gt;
 context canceled</pre></div></details><details class="trace-run"><summary>Nyuth adwogi</summary><pre class="trace-command" dir="ltr" translate="no"><code>go run main.go</code></pre></details></section><nav class="paging"><a href="/w3school/alz/go/channels/"><small>Ponji mukadho</small><span lang="en" dir="auto">Goroutines and channels</span></a><a href="/w3school/alz/go/checks/"><small>Ponji mukende</small><span lang="en" dir="auto">Input, decoding and tests</span></a></nav></main><div class="course-ad-slot"></div></div>
+<footer class="site-footer" lang="en" dir="ltr"><a href="/about/">About WikiFig</a><a href="/privacy/">Privacy policy</a></footer>
 </div>
 </body></html>

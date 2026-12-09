@@ -9,6 +9,7 @@
 <meta name="description" content="調度器用節點可分配資源減去已有請求量。若剩餘 400m CPU，申請 250m 的 Pod 在 CPU 上放得下，還要滿足內存等條件。">
 <link rel="canonical" href="https://wikifig.github.io/w3school/zh-Hant/k8s/resources/">
 <link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/site-info.css">
 <link rel="stylesheet" href="/shared/i18n/picker.css">
 <script type="module" src="/w3school/assets/navigation.js"></script>
 <link rel="stylesheet" href="/w3school/assets/diagram.css?v=32a5ac0252ad">
@@ -38,5 +39,6 @@
 <b>  requests</b>:
 <b>    cpu</b>: 250m
 <b>    memory</b>: 64Mi</code></pre></section><section id="limits" class="diagram-stage"><h2>觸及上限</h2><ol class="resource-flow" dir="ltr" translate="no"><li><span>container</span></li><li class="flow-focus"><span>CPU → throttling</span><span>memory → OOMKilled</span></li></ol><p>觸及 CPU 上限時執行速度可能被限制。內存超限可能觸發 OOM 終止。容器反復重啓時，可查看上次終止原因。</p><pre dir="ltr" translate="no"><code><b>kubectl</b> -n wikifig-lab describe pods -l app=web</code></pre></section><p class="reference">選題參考 · <a href="https://kubernetes.io/docs/concepts/configuration/manage-resources-containers/">Kubernetes Docs</a></p><nav class="paging"><a href="/w3school/zh-Hant/k8s/configuration/"><small>上一課</small>把配置從映像檔中分離</a><a href="/w3school/zh-Hant/k8s/health/"><small>下一課</small>甚麼時候可以接收流量？</a></nav></main><div class="course-ad-slot"></div></div>
+<footer class="site-footer" lang="zh-Hant"><a href="/about/#zh">關於 WikiFig</a><a href="/privacy/#zh">隱私政策</a></footer>
 </div>
 </body></html>

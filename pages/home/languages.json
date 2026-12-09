@@ -622,7 +622,7 @@
   "en": {
     "name": "English",
     "heading": "Hello, World!",
-    "intro": "Welcome to WikiFig. Start with a planet in motion.",
+    "intro": "Follow the rotating Earth through day and night, explore code with interactive diagrams, or play a game in your browser.",
     "encyclopedia": "Visual encyclopedia",
     "pause": "Pause",
     "play": "Play",
@@ -2472,7 +2472,7 @@
   "zh-Hans": {
     "name": "简体中文",
     "heading": "你好，世界！",
-    "intro": "欢迎来到 WikiFig，从一颗旋转的地球开始。",
+    "intro": "观察地球自转时的昼夜交替，跟着交互图解学习编程，或到游戏厅挑战一个关卡。",
     "encyclopedia": "图解百科",
     "pause": "暂停",
     "play": "播放",
@@ -2482,7 +2482,7 @@
   "zh-Hant": {
     "name": "繁體中文",
     "heading": "你好，世界！",
-    "intro": "歡迎來到 WikiFig，從一顆旋轉的地球開始。",
+    "intro": "觀察地球自轉時的晝夜交替，跟著互動圖解學習程式設計，或到遊戲廳挑戰一個關卡。",
     "encyclopedia": "圖解百科",
     "pause": "暫停",
     "play": "播放",

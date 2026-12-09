@@ -39,3 +39,7 @@ button.paused .icon { width: 0; height: 0; border: solid transparent; border-wid
 .course-entry { display: inline-flex; align-items: center; gap: .75rem; margin-top: 1.4rem; border-bottom: 1px solid #aa8661; padding: .4rem 0; color: #ffc77f; text-decoration: none; }
 
 .project-links { display: flex; flex-wrap: wrap; column-gap: 1.5rem; }
+
+figure figcaption { color: #cfdae0; max-width: 60ch; line-height: 1.55; font-size: .92rem; }
+.earth-note-zh, html:lang(zh) .earth-note { display: none; }
+html:lang(zh) .earth-note-zh { display: inline; }

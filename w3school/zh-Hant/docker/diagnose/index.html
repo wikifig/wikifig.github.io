@@ -9,6 +9,7 @@
 <meta name="description" content="在已啟動的 Compose 項目中，對照實際發佈連接埠與瀏覽器地址。如果 up 報連接埠已被佔用，選一個空閒的主機連接埠重新 up，並在瀏覽器使用新連接埠。以後再執行 up 時也使用同一個連接埠設置。">
 <link rel="canonical" href="https://wikifig.github.io/w3school/zh-Hant/docker/diagnose/">
 <link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/site-info.css">
 <link rel="stylesheet" href="/shared/i18n/picker.css">
 <script type="module" src="/w3school/assets/navigation.js"></script>
 <link rel="stylesheet" href="/w3school/assets/diagram.css?v=32a5ac0252ad">
@@ -40,5 +41,6 @@
 WEB_PORT=8081 docker compose up -d --wait</code></pre></section><section id="http" class="diagram-stage"><h2>404 和連接失敗分別查哪裡？</h2><ol class="resource-flow" dir="ltr" translate="no"><li><span>GET /missing</span></li><li><span>nginx · 404</span></li><li class="flow-focus"><span>access log</span><span>document root</span></li></ol><p>HTTP 404 表示有伺服器應答。在 web 內請求 /missing，再到 nginx 紀錄中對照路徑與狀態碼，並列出網頁目錄檢查檔案名。如果容器內訪問 / 成功，而主機連接被拒絕，就回頭檢查發佈連接埠和瀏覽器地址。 練習結束後運行 docker compose down。</p><pre dir="ltr" translate="no"><code><b>docker compose</b> exec web wget -S -O /dev/null http://127.0.0.1/missing
 <b>docker compose</b> logs --tail=10 web
 <b>docker compose</b> exec web ls /usr/share/nginx/html</code></pre></section><p class="reference"><a href="../web-lab/">實戰：建置、訪問並更新一個網站 →</a></p><p class="reference">選題參考 · <a href="https://docs.docker.com/reference/cli/docker/compose/">Docker Docs</a></p><nav class="paging"><a href="/w3school/zh-Hant/docker/compose/"><small>上一課</small>兩個服務怎樣互相找到？</a><a href="/w3school/zh-Hant/docker/web-lab/"><small>下一課</small>實戰：建置、訪問並更新一個網站</a></nav></main><div class="course-ad-slot"></div></div>
+<footer class="site-footer" lang="zh-Hant"><a href="/about/#zh">關於 WikiFig</a><a href="/privacy/#zh">隱私政策</a></footer>
 </div>
 </body></html>
