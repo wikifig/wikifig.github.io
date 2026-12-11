@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="zh-Hans" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>层叠与选择器优先级 · CSS 图解教程 · WikiFig</title>
+<meta name="description" content="两条规则都选中这个标题。在这张样式表里，类选择器的优先级更高，所以标题是青绿色。把第二条的 h3 改成 .title，两条规则优先级相同，写在后面的棕色就会生效。">
+<link rel="canonical" href="https://wikifig.github.io/w3school/zh-Hans/css/cascade/">
+<link rel="stylesheet" href="/w3school/assets/course.css">
+<link rel="stylesheet" href="/shared/site-info.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<link rel="stylesheet" href="/w3school/assets/diagram.css?v=32a5ac0252ad">
+<script defer src="/w3school/assets/atlas.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/zh-Hans/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/zh-Hans/css/">CSS</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/zh-Hans/css/cascade/">层叠与选择器优先级</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="课程目录"><i class="sidebar-icon" aria-hidden="true"></i><span>课程目录</span></summary><nav aria-label="课程目录"><a class="lesson-link" href="/w3school/zh-Hans/css/"><span>课程概览</span></a><section><h3>选择元素与计算尺寸</h3><a class="lesson-link" href="/w3school/zh-Hans/css/selectors/"><span class="ordinal">01</span><span>用选择器找到元素</span></a><a class="lesson-link" href="/w3school/zh-Hans/css/cascade/" aria-current="page"><span class="ordinal">02</span><span>层叠与选择器优先级</span></a><div class="topic-links" role="group" aria-label="本章知识点"><a class="" href="#winner">预测标题的颜色</a></div><a class="lesson-link" href="/w3school/zh-Hans/css/box-model/"><span class="ordinal">03</span><span>盒模型与实际宽度</span></a></section><section><h3>排列页面元素</h3><a class="lesson-link" href="/w3school/zh-Hans/css/flexbox/"><span class="ordinal">04</span><span>Flexbox 单轴布局</span></a><a class="lesson-link" href="/w3school/zh-Hans/css/grid/"><span class="ordinal">05</span><span>Grid 网格与列宽</span></a></section><section><h3>搭建课程目录</h3><a class="lesson-link" href="/w3school/zh-Hans/css/responsive-shelf/"><span class="ordinal">06</span><span>实作：响应式课程目录</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>层叠与选择器优先级</h1></header><section class="topic-card" id="winner">
+  <h2>预测标题的颜色</h2>
+  <ol class="resource-flow" dir="ltr" translate="no"><li><span>.title (0,1,0)</span></li><li><span>h3 (0,0,1)</span></li><li class="flow-focus"><span>#146c64</span></li></ol><p>两条规则都选中这个标题。在这张样式表里，类选择器的优先级更高，所以标题是青绿色。把第二条的 h3 改成 .title，两条规则优先级相同，写在后面的棕色就会生效。</p>
+  <div class="topic-example">
+    <div class="topic-source"><h3>HTML + CSS</h3><pre dir="ltr"><code>&lt;style&gt;
+  .title { color: #146c64; }
+  h3 { color: #934600; }
+&lt;/style&gt;
+&lt;h3 class=&quot;title&quot;&gt;CSS&lt;/h3&gt;</code></pre><div class="topic-editor" hidden data-edit="编辑 HTML" data-run="查看效果" data-retry="再试一次"><textarea aria-label="编辑 HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>编辑 HTML</button><button type="button" data-reset-topic>重置</button></div></div>
+    <div class="topic-result"><h3>浏览器预览</h3><iframe title="预测标题的颜色 · 浏览器预览" src="/w3school/assets/demos/css/cascade/winner.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+  </div>
+</section>
+<p class="reference">选题参考 · <a class="" href="https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_cascade/Specificity">MDN Web Docs</a></p><nav class="paging"><a href="/w3school/zh-Hans/css/selectors/"><small>上一课</small>用选择器找到元素</a><a href="/w3school/zh-Hans/css/box-model/"><small>下一课</small>盒模型与实际宽度</a></nav></main><div class="course-ad-slot"></div></div>
+<footer class="site-footer" lang="zh-Hans"><a href="/about/#zh">关于 WikiFig</a><a href="/privacy/#zh">隐私政策</a></footer>
+</div>
+</body></html>

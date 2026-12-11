@@ -80,6 +80,11 @@ function prepareEarth(size) {
     }
   }
   shadeCtx.putImageData(lighting, 0, 0);
+  shade.addEventListener('contextrestored', () => {
+    shadeCtx.putImageData(lighting, 0, 0);
+    chart();
+  });
+  surface.addEventListener('contextrestored', chart);
   return function drawEarth(rotation) {
     const width = texture.width;
     const offset = (width - Math.round(rotation / tau * width) % width) % width;
@@ -97,6 +102,8 @@ function prepareEarth(size) {
 }
 
 function chart() {
+  // Context restoration resets the transform even if the canvas size stays the same.
+  ctx.setTransform(canvas.width / 640, 0, 0, canvas.height / 540, 0, 0);
   ctx.clearRect(0, 0, 640, 540);
   // Fixed star positions keep the field still as the globe turns.
   for (let i = 1; i <= 74; i++) {
@@ -173,7 +180,6 @@ function resize() {
   const width = Math.max(1, Math.round(canvas.clientWidth * Math.min(devicePixelRatio, 2)));
   canvas.width = width;
   canvas.height = Math.round(width * 540 / 640);
-  ctx.setTransform(width / 640, 0, 0, canvas.height / 540, 0, 0);
   if (texture) earth = prepareEarth(Math.min(720, Math.ceil(width * radius * 2 / 640)));
   chart();
 }
@@ -195,6 +201,7 @@ button.hidden = false;
 button.addEventListener('click', () => { playing = !playing; refresh(); });
 motion.addEventListener('change', () => { playing = !motion.matches; refresh(); });
 document.addEventListener('visibilitychange', refresh);
+canvas.addEventListener('contextrestored', chart);
 window.addEventListener('resize', resize);
 resize();
 refresh();

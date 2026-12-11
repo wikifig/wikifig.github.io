@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; media-src 'self'; worker-src blob:; form-action 'none'; base-uri 'none'">
+<title>Switch from one column to two</title>
+<link rel="stylesheet" href="/w3school/assets/topic-demo.css">
+</head>
+<body>
+<!-- wikifig-example -->
+<style>
+  .shelf { display: grid; gap: 8px; }
+  .shelf b { padding: 8px; background: #d6ebe2; }
+  @media (min-width: 320px) {
+    .shelf { grid-template-columns: repeat(2, 1fr); }
+  }
+</style>
+<div class="shelf">
+  <b>HTML</b><b>CSS</b><b>JavaScript</b>
+</div>
+<!-- /wikifig-example -->
+<script>
+document.addEventListener('submit', event => {
+  const form = event.target;
+  if (form.method === 'dialog') return;
+  event.preventDefault();
+  let output = form.querySelector('output');
+  if (!output) {
+    output = document.createElement('output');
+    form.append(output);
+  }
+  output.value = '✓ ' + new URLSearchParams(new FormData(form)).toString();
+});
+</script>
+</body></html>

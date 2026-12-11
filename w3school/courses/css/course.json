@@ -1,0 +1,272 @@
+{
+  "id": "css",
+  "label": "CSS",
+  "format": "diagram",
+  "editable": true,
+  "category": "web",
+  "symbol": "CSS",
+  "terms": [
+    "Box Model",
+    "Flexbox",
+    "Grid"
+  ],
+  "title": [
+    "CSS in pictures",
+    "CSS 图解教程"
+  ],
+  "intro": [
+    "Style a course card, measure its box, and arrange a whole shelf with Flexbox and Grid. Edit each example and compare the browser preview.",
+    "从一张课程卡片开始，给标题配色、计算卡片宽度，再用 Flexbox 和 Grid 排出整个课程目录。每个示例都能修改并预览。"
+  ],
+  "reference": "https://developer.mozilla.org/en-US/docs/Web/CSS",
+  "referenceLabel": "MDN Web Docs",
+  "groups": [
+    "fundamentals",
+    "techniques",
+    "practice"
+  ],
+  "groupTitles": {
+    "fundamentals": [
+      "Select and size",
+      "选择元素与计算尺寸"
+    ],
+    "techniques": [
+      "Arrange a page",
+      "排列页面元素"
+    ],
+    "practice": [
+      "Build a course shelf",
+      "搭建课程目录"
+    ]
+  },
+  "cover": [
+    [
+      ".card"
+    ],
+    [
+      "padding",
+      "gap"
+    ],
+    [
+      "Grid"
+    ]
+  ],
+  "lessons": [
+    {
+      "id": "selectors",
+      "title": [
+        "Match elements with selectors",
+        "用选择器找到元素"
+      ],
+      "group": "fundamentals",
+      "reference": "https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_selectors",
+      "topics": [
+        {
+          "id": "match",
+          "title": [
+            "Highlight one course",
+            "给一门课程加标记"
+          ],
+          "note": [
+            "Both paragraphs match p. Only the paragraph carrying the current class matches .current. Move the class to CSS and run the example again.",
+            "两个段落都匹配 p，只有带 current 类的段落匹配 .current。把 class 移到 CSS 那一行，运行后观察底色移到了哪里。"
+          ],
+          "columns": [
+            [
+              "p × 2"
+            ],
+            [
+              ".current"
+            ],
+            [
+              "HTML"
+            ]
+          ],
+          "focus": 2,
+          "code": "<style>\n  p { padding: 4px 8px; }\n  .current { background: #ffe2a8; }\n</style>\n<p class=\"current\">HTML</p>\n<p>CSS</p>",
+          "syntax": "HTML + CSS"
+        }
+      ]
+    },
+    {
+      "id": "cascade",
+      "title": [
+        "Resolve competing declarations",
+        "层叠与选择器优先级"
+      ],
+      "group": "fundamentals",
+      "reference": "https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_cascade/Specificity",
+      "topics": [
+        {
+          "id": "winner",
+          "title": [
+            "Predict the title color",
+            "预测标题的颜色"
+          ],
+          "note": [
+            "Both rules target this title. In this stylesheet the class selector has higher specificity, so the title is teal. Change h3 to .title in the second rule. With equal specificity the later color wins.",
+            "两条规则都选中这个标题。在这张样式表里，类选择器的优先级更高，所以标题是青绿色。把第二条的 h3 改成 .title，两条规则优先级相同，写在后面的棕色就会生效。"
+          ],
+          "columns": [
+            [
+              ".title (0,1,0)"
+            ],
+            [
+              "h3 (0,0,1)"
+            ],
+            [
+              "#146c64"
+            ]
+          ],
+          "focus": 2,
+          "code": "<style>\n  .title { color: #146c64; }\n  h3 { color: #934600; }\n</style>\n<h3 class=\"title\">CSS</h3>",
+          "syntax": "HTML + CSS"
+        }
+      ]
+    },
+    {
+      "id": "box-model",
+      "title": [
+        "Measure the box model",
+        "盒模型与实际宽度"
+      ],
+      "group": "fundamentals",
+      "reference": "https://developer.mozilla.org/en-US/docs/Web/CSS/box-sizing",
+      "topics": [
+        {
+          "id": "measure",
+          "title": [
+            "Compare two 120px boxes",
+            "比较两个标为 120px 的盒子"
+          ],
+          "note": [
+            "The first box is 120 + 2 × 10 + 2 × 2 = 144px wide. The second includes padding and borders within 120px. Change padding to 20px and predict which outer edge moves.",
+            "第一个盒子的外宽为 120 + 2 × 10 + 2 × 2，共 144px。第二个盒子的 120px 已经包含内边距和边框。把 padding 改为 20px，先猜哪条右边线会移动，再运行。"
+          ],
+          "columns": [
+            [
+              "120px"
+            ],
+            [
+              "2 × (10px + 2px)"
+            ],
+            [
+              "144px / 120px"
+            ]
+          ],
+          "focus": 2,
+          "code": "<style>\n  .box { width: 120px; padding: 10px; border: 2px solid teal; }\n  .content { box-sizing: content-box; }\n  .border { box-sizing: border-box; }\n</style>\n<div class=\"box content\">content-box</div>\n<div class=\"box border\">border-box</div>",
+          "syntax": "HTML + CSS"
+        }
+      ]
+    },
+    {
+      "id": "flexbox",
+      "title": [
+        "Distribute space with Flexbox",
+        "Flexbox 单轴布局"
+      ],
+      "group": "techniques",
+      "reference": "https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_flexible_box_layout",
+      "topics": [
+        {
+          "id": "alignment",
+          "title": [
+            "Move a pair of items",
+            "移动一组标签"
+          ],
+          "note": [
+            "The dashed border marks the flex container. Center packs the two items together. Replace center with space-between to move them to opposite ends while keeping their order.",
+            "虚线标出了弹性容器的范围。center 让两个标签聚在中间。把 center 换成 space-between，观察标签如何保持原有顺序并分别靠向两端。"
+          ],
+          "columns": [
+            [
+              "display: flex"
+            ],
+            [
+              "justify-content"
+            ],
+            [
+              "A · B"
+            ]
+          ],
+          "focus": 2,
+          "code": "<style>\n  .bar { display: flex; justify-content: center; gap: 8px;\n         border: 1px dashed teal; padding: 8px; }\n  .bar b { background: #d6ebe2; padding: 4px 8px; }\n</style>\n<div class=\"bar\"><b>A</b><b>B</b></div>",
+          "syntax": "HTML + CSS"
+        }
+      ]
+    },
+    {
+      "id": "grid",
+      "title": [
+        "Place cards on a grid",
+        "Grid 网格与列宽"
+      ],
+      "group": "techniques",
+      "reference": "https://developer.mozilla.org/en-US/docs/Web/CSS/grid-template-columns",
+      "topics": [
+        {
+          "id": "tracks",
+          "title": [
+            "Split the remaining space",
+            "按比例分配剩余宽度"
+          ],
+          "note": [
+            "Grid subtracts the gap before distributing space to the two columns. With these short labels, 2fr takes twice the width of 1fr. Swap the fractions and compare both rows.",
+            "网格先扣除列间距，再分配可用宽度。这里的标签很短，2fr 列的宽度是 1fr 列的两倍。交换两个值，观察两行卡片的分界线如何一起移动。"
+          ],
+          "columns": [
+            [
+              "1fr + 2fr"
+            ],
+            [
+              "gap: 8px"
+            ],
+            [
+              "A | BB"
+            ]
+          ],
+          "focus": 2,
+          "code": "<style>\n  .grid { display: grid; grid-template-columns: 1fr 2fr; gap: 8px; }\n  .grid b { padding: 6px; background: #d6ebe2; }\n</style>\n<div class=\"grid\">\n  <b>A</b><b>B</b><b>C</b><b>D</b>\n</div>",
+          "syntax": "HTML + CSS"
+        }
+      ]
+    },
+    {
+      "id": "responsive-shelf",
+      "title": [
+        "Build a responsive course shelf",
+        "实作：响应式课程目录"
+      ],
+      "group": "practice",
+      "reference": "https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_media_queries/Using_media_queries",
+      "topics": [
+        {
+          "id": "breakpoint",
+          "title": [
+            "Switch from one column to two",
+            "让目录从一列切换到两列"
+          ],
+          "note": [
+            "This shelf starts with one column. At a preview width of 320px the media query enables two. Try thresholds of 1px and 2000px to test both layouts in the same window, then add a fourth card.",
+            "课程目录默认显示一列，预览窗口宽度达到 320px 时改为两列。分别把阈值改成 1px 和 2000px，在同一窗口验证两种布局，再添加第四张卡片，观察它排在哪一行。"
+          ],
+          "columns": [
+            [
+              "320px"
+            ],
+            [
+              "@media (min-width)"
+            ],
+            [
+              "1fr 1fr"
+            ]
+          ],
+          "focus": 2,
+          "code": "<style>\n  .shelf { display: grid; gap: 8px; }\n  .shelf b { padding: 8px; background: #d6ebe2; }\n  @media (min-width: 320px) {\n    .shelf { grid-template-columns: repeat(2, 1fr); }\n  }\n</style>\n<div class=\"shelf\">\n  <b>HTML</b><b>CSS</b><b>JavaScript</b>\n</div>",
+          "syntax": "HTML + CSS"
+        }
+      ]
+    }
+  ]
+}

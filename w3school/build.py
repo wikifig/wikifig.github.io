@@ -146,23 +146,30 @@ def atlas_page(course, num, t, base):
                       f'<textarea aria-label="{escape(t["edit"])}" dir="ltr" spellcheck="false" hidden></textarea>'
                       f'<button type="button" data-edit-topic>{escape(t["edit"])}</button>'
                       f'<button type="button" data-reset-topic>{escape(t["reset"])}</button></div>')
-        cards.append(TOPIC.substitute(editor=editor, anchor=anchor, title=escape(t[label]), note=escape(t[label+'.note']),
+        diagram = diagram_course.flow(topic['columns'], topic['focus']) if 'columns' in topic else ''
+        cards.append(TOPIC.substitute(diagram=diagram, editor=editor, anchor=anchor, title=escape(t[label]), note=escape(t[label+'.note']),
             code=escape(topic['code']), code_label=escape(topic.get('syntax', t['code'])),
             reference=link(topic['reference'], 'W3Schools · ' + t[label], 'topic-reference') if 'reference' in topic else '',
             result_label=escape(t['atlasDiagram'] if 'demo' in topic else t['preview']),
             url=f'/w3school/assets/demos/{course["id"]}/{key}/{anchor}.html'))
     paging = lesson_paging(course['lessons'], num, t, base)
-    return (f'<header class="lesson-head"><h1>{escape(t[key])}</h1></header>{"".join(cards)}'
+    reference = ''
+    if course.get('editable'):
+        reference = f'<p class="reference">{escape(t["source"])} · {link(lesson["reference"], course["referenceLabel"])}</p>'
+    lang = ' lang="en" dir="ltr"' if t.get('_english') else ''
+    article = f'<article{lang}>{"".join(cards)}</article>' if lang else ''.join(cards)
+    return (f'<header class="lesson-head"><h1{lang}>{escape(t[key])}</h1></header>{article}{reference}'
             f'<nav class="paging">{paging}</nav>')
 
 def prepare_atlas(course):
     folder = ROOT/'courses'/course['id']
-    english = load(folder/'locales/en.json')
+    english = trace_course.source_text(course, 0) if course.get('editable') else load(folder/'locales/en.json')
     for lesson in course['lessons']:
-        if not lesson.get('atlas'):
-            continue
         key = lesson['id']
-        lesson['topics'] = load(folder/'atlas'/f'{key}.json')['topics']
+        if lesson.get('atlas'):
+            lesson['topics'] = load(folder/'atlas'/f'{key}.json')['topics']
+        elif not course.get('editable'):
+            continue
         dest = ROOT/'assets/demos'/course['id']/key
         dest.mkdir(parents=True, exist_ok=True)
         for topic in lesson['topics']:
@@ -290,7 +297,7 @@ def build():
                     archive.writestr(entry, (folder / name).read_bytes(), compress_type=ZIP_DEFLATED)
         if course.get('format') == 'trace':
             trace_course.prepare_programs(course)
-        elif course.get('format') != 'diagram':
+        elif course.get('format') != 'diagram' or course.get('editable'):
             prepare_atlas(course)
         course_entry(course)
     for tag in tags:
@@ -326,7 +333,10 @@ def build():
                 key = lesson['id']
                 route = base + key + '/'
                 atlas = 'topics' in lesson
-                if trace or diagram:
+                if course.get('editable'):
+                    content = atlas_page(course, num, t, base)
+                    script = 'atlas.js'
+                elif trace or diagram:
                     paging = lesson_paging(course['lessons'], num, t, base)
                     renderer = diagram_course if diagram else trace_course
                     content = renderer.lesson_body(course, lesson, t) + f'<nav class="paging">{paging}</nav>'

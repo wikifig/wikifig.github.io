@@ -1,0 +1,307 @@
+{
+  "id": "javascript",
+  "label": "JavaScript",
+  "format": "diagram",
+  "editable": true,
+  "category": "web",
+  "symbol": "JS",
+  "terms": [
+    "DOM",
+    "events",
+    "Promise"
+  ],
+  "title": [
+    "JavaScript in pictures",
+    "JavaScript 图解教程"
+  ],
+  "intro": [
+    "Learn JavaScript (JS) by tracing values from an input to the page. Change a decision, watch an event update the DOM, and build a live course filter.",
+    "跟着输入值学习 JavaScript（JS）：从条件判断和数组开始，观察点击事件如何更新 DOM，再做一个输入时就能筛选课程的搜索框。"
+  ],
+  "reference": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide",
+  "referenceLabel": "MDN Web Docs",
+  "groups": [
+    "fundamentals",
+    "techniques",
+    "practice"
+  ],
+  "groupTitles": {
+    "fundamentals": [
+      "Values and decisions",
+      "值与判断"
+    ],
+    "techniques": [
+      "Respond to changes",
+      "响应页面变化"
+    ],
+    "practice": [
+      "Build a course filter",
+      "制作课程筛选器"
+    ]
+  },
+  "cover": [
+    [
+      "input"
+    ],
+    [
+      "filter()"
+    ],
+    [
+      "DOM"
+    ]
+  ],
+  "lessons": [
+    {
+      "id": "values",
+      "title": [
+        "Read numbers from an input",
+        "输入值、字符串与数字"
+      ],
+      "group": "fundamentals",
+      "reference": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number",
+      "topics": [
+        {
+          "id": "convert",
+          "title": [
+            "Add one to a quantity",
+            "让数量加一"
+          ],
+          "note": [
+            "An input’s value is a string. With 2 in the field, adding 1 produces “21” before conversion and 3 after conversion. Type 10 to compare the two results.",
+            "输入框的 value 是字符串。输入 2 时，直接加 1 会拼成 21，先转为数字再加 1 会得到 3。输入 10，对照两行结果。"
+          ],
+          "columns": [
+            [
+              "\"2\""
+            ],
+            [
+              "Number(\"2\")"
+            ],
+            [
+              "2 + 1 = 3"
+            ]
+          ],
+          "focus": 2,
+          "code": "<label>n <input type=\"number\" value=\"2\"></label>\n<pre></pre>\n<script>\n  const field = document.querySelector('input');\n  const result = document.querySelector('pre');\n  function draw() {\n    const n = field.value;\n    result.textContent = (n + 1) + '\\n' + (Number(n) + 1);\n  }\n  field.addEventListener('input', draw);\n  draw();\n</script>",
+          "syntax": "HTML + JavaScript"
+        }
+      ]
+    },
+    {
+      "id": "conditions",
+      "title": [
+        "Choose a branch",
+        "条件判断与边界值"
+      ],
+      "group": "fundamentals",
+      "reference": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Control_flow_and_error_handling",
+      "topics": [
+        {
+          "id": "threshold",
+          "title": [
+            "Test the boundary",
+            "试出分数的边界"
+          ],
+          "note": [
+            "Drag the slider through 59, 60 and 61. The >= comparison includes 60. Change it to > and check which of those three scores changes its label.",
+            "把滑块依次拖到 59、60 和 61。>= 把 60 算在达标一侧。换成 > 再运行，检查这三个值中哪一个的结果发生了变化。"
+          ],
+          "columns": [
+            [
+              "60"
+            ],
+            [
+              "60 >= 60"
+            ],
+            [
+              "PASS"
+            ]
+          ],
+          "focus": 2,
+          "code": "<label>Score <input type=\"range\" min=\"55\" max=\"65\" value=\"60\"></label>\n<output></output>\n<script>\n  const field = document.querySelector('input');\n  const result = document.querySelector('output');\n  function grade() {\n    const score = Number(field.value);\n    result.value = score + (score >= 60 ? ' PASS' : ' RETRY');\n  }\n  field.addEventListener('input', grade);\n  grade();\n</script>",
+          "syntax": "HTML + JavaScript"
+        }
+      ]
+    },
+    {
+      "id": "functions",
+      "title": [
+        "Pass values into a function",
+        "函数的参数与返回值"
+      ],
+      "group": "fundamentals",
+      "reference": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Functions",
+      "topics": [
+        {
+          "id": "return-value",
+          "title": [
+            "Reuse a price calculation",
+            "用同一函数计算两笔小计"
+          ],
+          "note": [
+            "Each call supplies a different quantity. The function returns its subtotal to the caller. Change the second quantity from 4 to 5 and predict which output changes.",
+            "两次调用传入不同的数量，函数把小计返回给调用处。把第二次调用的数量从 4 改成 5，先预测哪一个结果会变，再运行。"
+          ],
+          "columns": [
+            [
+              "subtotal(3, 4)"
+            ],
+            [
+              "3 × 4"
+            ],
+            [
+              "12"
+            ]
+          ],
+          "focus": 2,
+          "code": "<output></output>\n<script>\n  function subtotal(price, quantity) {\n    return price * quantity;\n  }\n  document.querySelector('output').value =\n    [subtotal(3, 2), subtotal(3, 4)].join(' / ');\n</script>",
+          "syntax": "HTML + JavaScript"
+        }
+      ]
+    },
+    {
+      "id": "arrays",
+      "title": [
+        "Filter an array",
+        "用数组筛选数据"
+      ],
+      "group": "fundamentals",
+      "reference": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/filter",
+      "topics": [
+        {
+          "id": "predicate",
+          "title": [
+            "Keep matching values",
+            "保留符合条件的元素"
+          ],
+          "note": [
+            "filter tests each score and creates a new array of matches. The original still contains all three. Raise the threshold to 80 and compare the two lines.",
+            "filter 逐项检查分数，把符合条件的值放入新数组。原数组仍有三项。把阈值提高到 80，对照运行结果的两行数字。"
+          ],
+          "columns": [
+            [
+              "[45, 60, 82]"
+            ],
+            [
+              "score >= 60"
+            ],
+            [
+              "[60, 82]"
+            ]
+          ],
+          "focus": 2,
+          "code": "<pre></pre>\n<script>\n  const scores = [45, 60, 82];\n  const passed = scores.filter(score => score >= 60);\n  document.querySelector('pre').textContent =\n    scores.join(', ') + '\\n' + passed.join(', ');\n</script>",
+          "syntax": "HTML + JavaScript"
+        }
+      ]
+    },
+    {
+      "id": "dom-events",
+      "title": [
+        "Update the DOM on a click",
+        "DOM 与点击事件"
+      ],
+      "group": "techniques",
+      "reference": "https://developer.mozilla.org/en-US/docs/Web/API/EventTarget/addEventListener",
+      "topics": [
+        {
+          "id": "counter",
+          "title": [
+            "Trace a click to the screen",
+            "跟踪一次点击"
+          ],
+          "note": [
+            "The listener runs once per click. It changes the stored count, then writes that count into the output element. Click twice, then change the increment to 2 and run again.",
+            "每点击一次按钮，监听函数就执行一次。它先修改 count，再把新值写进页面上的 output。点击两次，然后把增量改为 2，重新运行并比较。"
+          ],
+          "columns": [
+            [
+              "click"
+            ],
+            [
+              "count += 1"
+            ],
+            [
+              "output.value"
+            ]
+          ],
+          "focus": 2,
+          "code": "<button>+1</button> <output>0</output>\n<script>\n  let count = 0;\n  const button = document.querySelector('button');\n  const result = document.querySelector('output');\n  button.addEventListener('click', () => {\n    count += 1;\n    result.value = count;\n  });\n</script>",
+          "syntax": "HTML + JavaScript"
+        }
+      ]
+    },
+    {
+      "id": "async",
+      "title": [
+        "Wait for a promise",
+        "Promise 与异步更新"
+      ],
+      "group": "techniques",
+      "reference": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/async_function",
+      "topics": [
+        {
+          "id": "wait",
+          "title": [
+            "Observe a pending result",
+            "观察等待中的结果"
+          ],
+          "note": [
+            "Click Run. The listener displays Pending, pauses at await, then displays Ready after the timer resolves the promise. Increase 600 to 2000 to make the pause easier to see.",
+            "点击 Run，页面先显示 Pending。监听函数在 await 处暂停，定时器兑现 Promise 后才显示 Ready。把 600 改成 2000，让两次更新之间的间隔更容易观察。"
+          ],
+          "columns": [
+            [
+              "click"
+            ],
+            [
+              "await"
+            ],
+            [
+              "Ready"
+            ]
+          ],
+          "focus": 2,
+          "code": "<button>Run</button> <output>Idle</output>\n<script>\n  const button = document.querySelector('button');\n  const result = document.querySelector('output');\n  button.addEventListener('click', async () => {\n    button.disabled = true;\n    result.value = 'Pending';\n    await new Promise(resolve => setTimeout(resolve, 600));\n    result.value = 'Ready';\n    button.disabled = false;\n  });\n</script>",
+          "syntax": "HTML + JavaScript"
+        }
+      ]
+    },
+    {
+      "id": "course-filter",
+      "title": [
+        "Build a live course filter",
+        "实作：输入时筛选课程"
+      ],
+      "group": "practice",
+      "reference": "https://developer.mozilla.org/en-US/docs/Web/API/Element/input_event",
+      "topics": [
+        {
+          "id": "search",
+          "title": [
+            "Connect input, data and output",
+            "把输入框、数组和结果连起来"
+          ],
+          "note": [
+            "Type s to match CSS and JavaScript. Case is ignored because both the query and the names are converted to lowercase. Try a query with no matches, then clear the field to restore all three courses.",
+            "输入 s，结果中会留下 CSS 和 JavaScript。查询词与课程名都转成了小写，所以输入大写 S 也会得到相同结果。试一个没有匹配的词，再清空输入框，观察三门课重新出现。"
+          ],
+          "columns": [
+            [
+              "input: S"
+            ],
+            [
+              "filter + includes"
+            ],
+            [
+              "CSS · JavaScript"
+            ]
+          ],
+          "focus": 2,
+          "code": "<label>Search <input type=\"search\"></label>\n<p><output></output></p>\n<script>\n  const names = ['HTML', 'CSS', 'JavaScript'];\n  const field = document.querySelector('input');\n  const result = document.querySelector('output');\n  function render() {\n    const query = field.value.trim().toLowerCase();\n    const matches = names.filter(name =>\n      name.toLowerCase().includes(query));\n    result.value = matches.join(' · ') || '0';\n  }\n  field.addEventListener('input', render);\n  render();\n</script>",
+          "syntax": "HTML + JavaScript"
+        }
+      ]
+    }
+  ]
+}
