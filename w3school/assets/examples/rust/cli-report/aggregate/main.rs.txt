@@ -1,0 +1,40 @@
+use std::{collections::BTreeMap, io::{self, BufRead}, process::ExitCode};
+
+fn totals(input: impl BufRead) -> Result<BTreeMap<String, i64>, String> {
+    let mut sums = BTreeMap::new();
+    for (index, line) in input.lines().enumerate() {
+        let line_no = index + 1;
+        let row = line.map_err(|e| format!("line {line_no}: {e}"))?;
+        let (name, raw) = row.split_once(',')
+            .ok_or_else(|| format!("line {line_no}: missing comma"))?;
+        let station = name.trim();
+        if station.is_empty() { return Err(format!("line {line_no}: empty station")); }
+        let n = raw.trim().parse::<i64>()
+            .map_err(|_| format!("line {line_no}: invalid reading"))?;
+        let entry = sums.entry(station.to_owned()).or_insert(0_i64);
+        *entry = entry.checked_add(n)
+            .ok_or_else(|| format!("line {line_no}: total overflow"))?;
+    }
+    Ok(sums)
+}
+fn main() -> ExitCode {
+    match totals(io::stdin().lock()) {
+        Ok(sums) => {
+            for (name, total) in sums { println!("{name} {total}"); }
+            ExitCode::SUCCESS
+        }
+        Err(message) => { eprintln!("{message}"); ExitCode::FAILURE }
+    }
+}
+#[cfg(test)]
+mod tests {
+    use super::*;
+    #[test]
+    fn merge() { assert_eq!(totals(&b"A,3\nA,4"[..]).unwrap()["A"], 7); }
+    #[test]
+    fn empty() { assert!(totals(&b""[..]).unwrap().is_empty()); }
+    #[test]
+    fn bad_row() {
+        assert_eq!(totals(&b"A,1\nB,x"[..]).unwrap_err(), "line 2: invalid reading");
+    }
+}

@@ -1,0 +1,13 @@
+struct Draft(String);
+struct Published(String);
+impl Draft {
+    fn publish(self) -> Published { Published(self.0) }
+}
+impl Published {
+    fn title(&self) -> &str { &self.0 }
+}
+fn main() {
+    let draft = Draft("Sky".into());
+    let article = draft.publish();
+    println!("{}", article.title());
+}

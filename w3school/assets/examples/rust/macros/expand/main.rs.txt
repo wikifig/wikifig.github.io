@@ -1,0 +1,8 @@
+macro_rules! readings {
+    ($($item:expr),* $(,)?) => { [$($item),*] };
+}
+fn main() {
+    let data = readings![2 + 1, 5,];
+    let sum: i32 = data.iter().sum();
+    println!("{data:?} = {sum}");
+}

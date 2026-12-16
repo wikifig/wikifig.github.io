@@ -5,7 +5,7 @@ from html import escape
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
-SUFFIXES = {'c': 'c', 'cpp': 'cpp', 'go': 'go'}
+SUFFIXES = {'c': 'c', 'cpp': 'cpp', 'go': 'go', 'rust': 'rs'}
 
 
 def source_text(course, index):
@@ -54,9 +54,11 @@ def cover(course):
     labels = {
         'c': ('int n = 4;', 'int *p = &n;', '*p = 7;'),
         'cpp': ('auto a = std::make_unique<int>(4);', 'auto b = std::move(a);', '*b = 7;'),
+        'rust': ('let a = String::from("sky");', 'let b = a;', 'let view = b.as_str();'),
         'go': ('ch := make(chan int, 1)', 'ch <- 4', 'n := <-ch'),
     }
-    values = {'c': ('n = 4', 'p → n', 'n = 7'), 'cpp': ('a → 4', 'b → 4', 'b → 7'), 'go': ('[  ]', '[ 4 ]', 'n = 4')}
+    values = {'c': ('n = 4', 'p → n', 'n = 7'), 'cpp': ('a → 4', 'b → 4', 'b → 7'), 'go': ('[  ]', '[ 4 ]', 'n = 4'),
+              'rust': ('a → sky', 'b → sky', 'view: &str → sky')}
     rows = ''.join(f'<li><code>{escape(line)}</code><b>{escape(value)}</b></li>'
                    for line, value in zip(labels[course['id']], values[course['id']]))
     return f'<div class="program-cover" dir="ltr"><p>{escape(course["standard"])}</p><ol>{rows}</ol></div>'

@@ -1,0 +1,7 @@
+struct Node { value: i32, next: Option<Box<Node>> }
+fn main() {
+    let tail = Node { value: 4, next: None };
+    let head = Node { value: 3, next: Some(Box::new(tail)) };
+    let next = head.next.as_deref().unwrap();
+    println!("{}", head.value + next.value);
+}

@@ -1,0 +1,1724 @@
+{
+  "category": "code",
+  "symbol": "Rs",
+  "terms": [
+    "ownership",
+    "trait",
+    "async/await"
+  ],
+  "id": "rust",
+  "label": "Rust",
+  "format": "trace",
+  "grammar": "vendor/prism/prism-rust.min.js",
+  "standard": "Rust 2024",
+  "reference": "https://doc.rust-lang.org/book/",
+  "referenceLabel": "The Rust Programming Language",
+  "run": "rustc --edition=2024 main.rs -o example\n./example",
+  "title": [
+    "Rust in pictures",
+    "Rust 图解教程"
+  ],
+  "intro": [
+    "Trace who owns a value, how a trait chooses an implementation, and when a suspended task can run again. Finish with a tested command-line report that reads records from stdin.",
+    "跟踪一块内存的所有者、一次 trait 方法调用和一个挂起的异步任务。最后写一个从标准输入汇总记录的命令行工具，并用测试验证错误行号。"
+  ],
+  "groups": [
+    "fundamentals",
+    "techniques",
+    "practice"
+  ],
+  "groupTitles": {
+    "fundamentals": [
+      "Write and model data",
+      "基础语法与数据建模"
+    ],
+    "techniques": [
+      "Ownership and abstraction",
+      "所有权与类型抽象"
+    ],
+    "practice": [
+      "Concurrency and engineering",
+      "并发、异步与工程实践"
+    ]
+  },
+  "lessons": [
+    {
+      "id": "cargo",
+      "group": "fundamentals",
+      "title": [
+        "Compile a crate with Cargo",
+        "用 Cargo 创建和运行项目"
+      ],
+      "topics": [
+        {
+          "id": "entry",
+          "title": [
+            "From source to a binary",
+            "从源码到可执行文件"
+          ],
+          "note": [
+            "Install a Rust toolchain with edition 2024 support. Run cargo new skylog, replace skylog/src/main.rs with this example, then run cargo check and cargo run inside skylog. check type-checks the crate; run builds and starts the binary. Try changing the format argument.",
+            "准备支持 2024 edition 的 Rust 工具链。执行 cargo new skylog，用本例替换 skylog/src/main.rs，在 skylog 目录执行 cargo check 检查类型，再用 cargo run 构建并启动程序。把格式参数 3 改为 4，对照终端结果。"
+          ],
+          "code": "fn main() {\n    let samples = 3;\n    println!(\"samples={samples}\");\n}\n",
+          "output": "samples=3",
+          "states": [
+            {
+              "at": "let samples",
+              "cells": [
+                [
+                  "samples",
+                  3
+                ]
+              ]
+            },
+            {
+              "at": "println!",
+              "cells": [
+                [
+                  "stdout",
+                  "samples=3"
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "values",
+      "group": "fundamentals",
+      "title": [
+        "Types, bindings and functions",
+        "类型、绑定与函数返回值"
+      ],
+      "topics": [
+        {
+          "id": "convert",
+          "title": [
+            "Turn a text field into a number",
+            "把文本字段变为数值"
+          ],
+          "note": [
+            "Shadowing lets a new binding have a different type. The type argument to parse selects i32; the last expression in double is its return value. Add a semicolon after value * 2 and inspect the type error.",
+            "同名的新绑定可以有不同的类型。parse 的类型参数指定 i32，double 函数末尾的表达式给出返回值。试着在 value * 2 后加分号，观察返回类型的编译错误。"
+          ],
+          "code": "fn double(value: i32) -> i32 {\n    value * 2\n}\nfn main() {\n    let value = \"12\";\n    let value = value.parse::<i32>().expect(\"numeric literal\");\n    println!(\"{}\", double(value));\n}\n",
+          "output": "24",
+          "states": [
+            {
+              "at": "let value = \"12\"",
+              "cells": [
+                [
+                  "value: &str",
+                  "\"12\""
+                ]
+              ]
+            },
+            {
+              "at": "let value = value.parse",
+              "cells": [
+                [
+                  "value: i32",
+                  12
+                ]
+              ]
+            },
+            {
+              "at": "value * 2",
+              "cells": [
+                [
+                  "return",
+                  24
+                ]
+              ]
+            },
+            {
+              "at": "println!",
+              "cells": [
+                [
+                  "stdout",
+                  "24"
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "loops",
+      "group": "fundamentals",
+      "title": [
+        "Arrays, branches and loops",
+        "数组、分支与循环"
+      ],
+      "topics": [
+        {
+          "id": "sum",
+          "title": [
+            "Skip a missing reading",
+            "跳过一次缺测"
+          ],
+          "note": [
+            "Iterate over a fixed-size array. continue skips the negative sentinel before it reaches the accumulator. Change -1 to 1 and predict both counters.",
+            "遍历定长数组，负数表示缺测。continue 跳过本轮，计数和总和都不会更新。把 -1 改为 1，再预测两个累加器的值。"
+          ],
+          "code": "fn main() {\n    let mut total = 0;\n    let mut count = 0;\n    for n in [4, -1, 6] {\n        if n < 0 { continue; }\n        total += n;\n        count += 1;\n    }\n    println!(\"{count} {total}\");\n}\n",
+          "output": "2 10",
+          "states": [
+            {
+              "at": "count += 1",
+              "cells": [
+                [
+                  "n",
+                  4
+                ],
+                [
+                  "total",
+                  4
+                ],
+                [
+                  "count",
+                  1
+                ]
+              ]
+            },
+            {
+              "at": "continue;",
+              "cells": [
+                [
+                  "n",
+                  -1
+                ],
+                [
+                  "total",
+                  4
+                ],
+                [
+                  "count",
+                  1
+                ]
+              ]
+            },
+            {
+              "at": "count += 1",
+              "cells": [
+                [
+                  "n",
+                  6
+                ],
+                [
+                  "total",
+                  10
+                ],
+                [
+                  "count",
+                  2
+                ]
+              ]
+            },
+            {
+              "at": "println!",
+              "cells": [
+                [
+                  "stdout",
+                  "2 10"
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "data-models",
+      "group": "fundamentals",
+      "title": [
+        "Structs, enums and pattern matching",
+        "结构体、枚举与模式匹配"
+      ],
+      "topics": [
+        {
+          "id": "event",
+          "title": [
+            "Encode missing data as a variant",
+            "用枚举表示缺测"
+          ],
+          "note": [
+            "Each variant carries only the data it needs. Destructuring moves the reading into a local pattern. Add a third variant and the compiler points to the match that needs a new arm.",
+            "Value 携带读数，Missing 无需数值字段。match 直接拆开嵌套的结构体。加一个新的枚举变体，编译器会指出哪个 match 缺少分支。"
+          ],
+          "code": "struct Reading { value: i32 }\nenum Event { Value(Reading), Missing }\nfn score(event: Event) -> i32 {\n    match event {\n        Event::Value(Reading { value }) => value,\n        Event::Missing => 0,\n    }\n}\nfn main() {\n    let a = score(Event::Value(Reading { value: 7 }));\n    let b = score(Event::Missing);\n    println!(\"{a} {b}\");\n}\n",
+          "output": "7 0",
+          "states": [
+            {
+              "at": "Event::Value(Reading { value })",
+              "cells": [
+                [
+                  "value",
+                  7
+                ]
+              ]
+            },
+            {
+              "at": "Event::Missing =>",
+              "cells": [
+                [
+                  "return",
+                  0
+                ]
+              ]
+            },
+            {
+              "at": "println!",
+              "cells": [
+                [
+                  "stdout",
+                  "7 0"
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "collections",
+      "group": "fundamentals",
+      "title": [
+        "Vectors, maps and entries",
+        "Vec、映射与分组计数"
+      ],
+      "topics": [
+        {
+          "id": "entry-api",
+          "title": [
+            "Count keys in output order",
+            "按键排序输出计数"
+          ],
+          "note": [
+            "A Vec holds the incoming station codes. entry inserts zero only for a new key and returns a mutable reference to its count. BTreeMap iteration follows key order even though B arrives first.",
+            "Vec 保存站点到达顺序。entry 在键首次出现时插入 0，再返回计数的可变引用。B 先到，遍历 BTreeMap 时仍按键顺序先输出 A。"
+          ],
+          "code": "use std::collections::BTreeMap;\nfn main() {\n    let mut stations = vec![\"B\", \"A\"];\n    stations.push(\"B\");\n    let mut counts = BTreeMap::new();\n    for name in stations {\n        *counts.entry(name).or_insert(0) += 1;\n    }\n    for (name, n) in counts { println!(\"{name} {n}\"); }\n}\n",
+          "output": "A 1\nB 2",
+          "states": [
+            {
+              "at": "stations.push",
+              "cells": [
+                [
+                  "stations",
+                  "[B A B]"
+                ]
+              ]
+            },
+            {
+              "at": "*counts.entry",
+              "cells": [
+                [
+                  "name",
+                  "B"
+                ],
+                [
+                  "counts",
+                  "{B: 1}"
+                ]
+              ]
+            },
+            {
+              "at": "*counts.entry",
+              "cells": [
+                [
+                  "name",
+                  "A"
+                ],
+                [
+                  "counts",
+                  "{A: 1, B: 1}"
+                ]
+              ]
+            },
+            {
+              "at": "*counts.entry",
+              "cells": [
+                [
+                  "name",
+                  "B"
+                ],
+                [
+                  "counts",
+                  "{A: 1, B: 2}"
+                ]
+              ]
+            },
+            {
+              "at": "for (name, n)",
+              "cells": [
+                [
+                  "stdout",
+                  "A 1 ↵ B 2"
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ownership",
+      "group": "techniques",
+      "title": [
+        "Move, Copy and Clone",
+        "移动、Copy 与 Clone"
+      ],
+      "topics": [
+        {
+          "id": "move",
+          "title": [
+            "Follow the owner of a heap buffer",
+            "跟踪堆缓冲区的所有者"
+          ],
+          "note": [
+            "Moving a String transfers its buffer to b. Inserting a use of a after the move gives E0382. clone then copies the text into an independent allocation; appending to b leaves the copy alone. In contrast, assigning an i32 copies the number.",
+            "把 String 赋给 b，缓冲区也交给 b。此后尝试打印 a 会得到 E0382。clone 另行复制文本，所以向 b 追加字符时副本仍是原值。可以把 String 换成 i32，对比 Copy 后旧绑定是否可用。"
+          ],
+          "code": "fn main() {\n    let a = String::from(\"sky\");\n    let mut b = a;\n    let copy = b.clone();\n    b.push('!');\n    println!(\"{b} {copy}\");\n}\n",
+          "output": "sky! sky",
+          "states": [
+            {
+              "at": "let a",
+              "cells": [
+                [
+                  "owner",
+                  "a"
+                ],
+                [
+                  "text",
+                  "sky"
+                ]
+              ]
+            },
+            {
+              "at": "let mut b",
+              "cells": [
+                [
+                  "owner",
+                  "b"
+                ],
+                [
+                  "a",
+                  "moved"
+                ]
+              ]
+            },
+            {
+              "at": "let copy",
+              "cells": [
+                [
+                  "b",
+                  "sky"
+                ],
+                [
+                  "copy",
+                  "sky"
+                ]
+              ]
+            },
+            {
+              "at": "b.push",
+              "cells": [
+                [
+                  "b",
+                  "sky!"
+                ],
+                [
+                  "copy",
+                  "sky"
+                ]
+              ]
+            },
+            {
+              "at": "println!",
+              "cells": [
+                [
+                  "stdout",
+                  "sky! sky"
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "borrowing",
+      "group": "techniques",
+      "title": [
+        "Shared and exclusive borrows",
+        "共享借用、可变借用与切片"
+      ],
+      "topics": [
+        {
+          "id": "split",
+          "title": [
+            "Prove two ranges are disjoint",
+            "把独占借用拆成两个不重叠的区间"
+          ],
+          "note": [
+            "before holds a copy of the first integer, so reading it later requires no borrow of the array. The split returns exclusive slices for disjoint ranges. Move the split from index 1 to 2 and predict which element gets ten.",
+            "before 保存第一个整数的副本，后续打印它无需再借用数组。split_at_mut 返回覆盖不同区间的两个可变切片，可以同时写入。把切分点从 1 改到 2，预测哪个元素会加 10。"
+          ],
+          "code": "fn main() {\n    let mut data = [2, 4, 6];\n    let before = data[0];\n    let (left, right) = data.split_at_mut(1);\n    left[0] += 1;\n    right[0] += 10;\n    println!(\"{before} -> {data:?}\");\n}\n",
+          "output": "2 -> [3, 14, 6]",
+          "states": [
+            {
+              "at": "let before",
+              "cells": [
+                [
+                  "before",
+                  2
+                ]
+              ]
+            },
+            {
+              "at": "let (left",
+              "cells": [
+                [
+                  "left",
+                  "[2]"
+                ],
+                [
+                  "right",
+                  "[4 6]"
+                ]
+              ]
+            },
+            {
+              "at": "left[0] +=",
+              "cells": [
+                [
+                  "left",
+                  "[3]"
+                ]
+              ]
+            },
+            {
+              "at": "right[0] +=",
+              "cells": [
+                [
+                  "right",
+                  "[14 6]"
+                ]
+              ]
+            },
+            {
+              "at": "println!",
+              "cells": [
+                [
+                  "stdout",
+                  "2 -> [3, 14, 6]"
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "strings",
+      "group": "techniques",
+      "title": [
+        "UTF-8, bytes and string slices",
+        "UTF-8、字节与字符串切片"
+      ],
+      "topics": [
+        {
+          "id": "boundary",
+          "title": [
+            "Find a valid slice boundary",
+            "确定合法的切片边界"
+          ],
+          "note": [
+            "len counts bytes; chars yields Unicode scalar values. In this string é spans two bytes. get returns None for a range ending in the middle of it. Try replacing é with an ASCII e.",
+            "len 统计字节数，chars 遍历 Unicode 标量值。é 在这个字符串中占两个字节。切在它中间时 get 返回 None。把 é 换成 ASCII 字符 e，观察两个范围各自返回什么。"
+          ],
+          "code": "fn main() {\n    let text = \"éa\";\n    let first = text.get(..1);\n    let second = text.get(..2);\n    println!(\"{} {} {first:?} {second:?}\", text.len(), text.chars().count());\n}\n",
+          "output": "3 2 None Some(\"é\")",
+          "states": [
+            {
+              "at": "let text",
+              "cells": [
+                [
+                  "bytes",
+                  "[C3 A9 61]"
+                ]
+              ]
+            },
+            {
+              "at": "let first",
+              "cells": [
+                [
+                  "first",
+                  "None"
+                ]
+              ]
+            },
+            {
+              "at": "let second",
+              "cells": [
+                [
+                  "second",
+                  "Some(\"é\")"
+                ]
+              ]
+            },
+            {
+              "at": "println!",
+              "cells": [
+                [
+                  "stdout",
+                  "3 2 None Some(\"é\")"
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lifetimes",
+      "group": "techniques",
+      "title": [
+        "Lifetimes in a public signature",
+        "函数签名中的生命周期"
+      ],
+      "topics": [
+        {
+          "id": "borrowed-field",
+          "title": [
+            "Separate the lifetimes of two inputs",
+            "分开两个输入的生命周期"
+          ],
+          "note": [
+            "The result borrows from line. The separator is consulted during the call and can be dropped right afterwards. Giving both inputs the same lifetime as the result would prevent this caller from using name outside the inner scope.",
+            "返回值借用自 line。分隔符只在调用期间使用，内层作用域结束就能释放。试着把 separator 也标成同一个生命周期，观察为什么外层打印 name 会被编译器拒绝。"
+          ],
+          "code": "fn field<'a>(line: &'a str, separator: &str) -> &'a str {\n    line.split(separator).next().unwrap_or(\"\")\n}\nfn main() {\n    let line = String::from(\"north:7\");\n    let name = {\n        let separator = String::from(\":\");\n        field(&line, &separator)\n    };\n    println!(\"{name}\");\n}\n",
+          "output": "north",
+          "states": [
+            {
+              "at": "let line",
+              "cells": [
+                [
+                  "line",
+                  "north:7"
+                ]
+              ]
+            },
+            {
+              "at": "field(&line",
+              "cells": [
+                [
+                  "separator",
+                  ":"
+                ]
+              ]
+            },
+            {
+              "at": "line.split",
+              "cells": [
+                [
+                  "result",
+                  "→ line[..5]"
+                ]
+              ]
+            },
+            {
+              "at": "println!",
+              "cells": [
+                [
+                  "separator",
+                  "dropped"
+                ],
+                [
+                  "stdout",
+                  "north"
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "results",
+      "group": "techniques",
+      "title": [
+        "Option, Result and the ? operator",
+        "Option、Result 与错误传播"
+      ],
+      "topics": [
+        {
+          "id": "validate",
+          "title": [
+            "Distinguish empty input from bad digits",
+            "区分字段缺失和数字格式错误"
+          ],
+          "note": [
+            "next returns an Option. ok_or turns absence into an error; ? exits the function on Err. map_err gives invalid numbers a separate label. Predict the result for whitespace alone.",
+            "next 返回 Option，ok_or 把缺失字段转成错误。遇到 Err 时，? 让函数提前返回。map_err 单独标出数字解析失败。试着传入全为空格的字符串。"
+          ],
+          "code": "fn first(line: &str) -> Result<u32, &'static str> {\n    let word = line.split_whitespace().next().ok_or(\"missing\")?;\n    word.parse().map_err(|_| \"digits\")\n}\nfn main() {\n    for row in [\"9\", \"\", \"bad\"] {\n        println!(\"{:?}\", first(row));\n    }\n}\n",
+          "output": "Ok(9)\nErr(\"missing\")\nErr(\"digits\")",
+          "states": [
+            {
+              "at": "let word",
+              "cells": [
+                [
+                  "line",
+                  "9"
+                ],
+                [
+                  "word",
+                  "9"
+                ]
+              ]
+            },
+            {
+              "at": "word.parse",
+              "cells": [
+                [
+                  "result",
+                  "Ok(9)"
+                ]
+              ]
+            },
+            {
+              "at": "ok_or(\"missing\")?",
+              "cells": [
+                [
+                  "line",
+                  "\"\""
+                ],
+                [
+                  "result",
+                  "Err(\"missing\")"
+                ]
+              ]
+            },
+            {
+              "at": "map_err",
+              "cells": [
+                [
+                  "line",
+                  "bad"
+                ],
+                [
+                  "result",
+                  "Err(\"digits\")"
+                ]
+              ]
+            },
+            {
+              "at": "println!",
+              "cells": [
+                [
+                  "stdout",
+                  "Ok(9) ↵ Err(\"missing\") ↵ Err(\"digits\")"
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "generics",
+      "group": "techniques",
+      "title": [
+        "Generic algorithms and trait bounds",
+        "泛型算法与 trait 约束"
+      ],
+      "topics": [
+        {
+          "id": "maximum",
+          "title": [
+            "Return a reference without cloning",
+            "借出最大值，避免克隆"
+          ],
+          "note": [
+            "T: Ord supplies a total ordering, while Option covers the empty slice. Returning &T lets this algorithm work with owned Strings without copying their bytes. Try the same function with an empty integer slice.",
+            "T: Ord 提供全序关系，Option 表达切片为空。返回 &T 让这个函数也能比较 String，无需复制其缓冲区。试着传入一个空的整数切片。"
+          ],
+          "code": "fn largest<T: Ord>(items: &[T]) -> Option<&T> {\n    items.iter().max()\n}\nfn main() {\n    let names = [String::from(\"east\"), String::from(\"west\")];\n    let winner = largest(&names).unwrap();\n    println!(\"{winner} {:?}\", largest::<i32>(&[]));\n}\n",
+          "output": "west None",
+          "states": [
+            {
+              "at": "let names",
+              "cells": [
+                [
+                  "names",
+                  "[east west]"
+                ]
+              ]
+            },
+            {
+              "at": "items.iter().max()",
+              "cells": [
+                [
+                  "T",
+                  "String"
+                ],
+                [
+                  "return",
+                  "→ names[1]"
+                ]
+              ]
+            },
+            {
+              "at": "largest::<i32>",
+              "cells": [
+                [
+                  "T",
+                  "i32"
+                ],
+                [
+                  "return",
+                  "None"
+                ]
+              ]
+            },
+            {
+              "at": "println!",
+              "cells": [
+                [
+                  "stdout",
+                  "west None"
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "traits",
+      "group": "techniques",
+      "title": [
+        "Trait objects and dynamic dispatch",
+        "trait 对象与动态分派"
+      ],
+      "topics": [
+        {
+          "id": "dispatch",
+          "title": [
+            "Choose an implementation at runtime",
+            "在运行时选择实现"
+          ],
+          "note": [
+            "Both references have the type &dyn Scale, but their targets implement apply differently. At the call site the trait object selects the method for its concrete type. Compare this mixed collection with a slice of one generic T.",
+            "两个引用的类型都是 &dyn Scale，各自指向的具体类型实现了不同的 apply。循环在同一处调用，根据对象选择实现。对比上一课的泛型切片，思考为何这里能放入两种类型。"
+          ],
+          "code": "trait Scale { fn apply(&self, n: i32) -> i32; }\nstruct Double;\nstruct Offset(i32);\nimpl Scale for Double {\n    fn apply(&self, n: i32) -> i32 { n * 2 }\n}\nimpl Scale for Offset {\n    fn apply(&self, n: i32) -> i32 { n + self.0 }\n}\nfn main() {\n    let steps: [&dyn Scale; 2] = [&Double, &Offset(3)];\n    for step in steps { println!(\"{}\", step.apply(4)); }\n}\n",
+          "output": "8\n7",
+          "states": [
+            {
+              "at": "let steps",
+              "cells": [
+                [
+                  "objects",
+                  "[Double Offset(3)]"
+                ]
+              ]
+            },
+            {
+              "at": "n * 2",
+              "cells": [
+                [
+                  "self",
+                  "Double"
+                ],
+                [
+                  "return",
+                  8
+                ]
+              ]
+            },
+            {
+              "at": "n + self.0",
+              "cells": [
+                [
+                  "self",
+                  "Offset(3)"
+                ],
+                [
+                  "return",
+                  7
+                ]
+              ]
+            },
+            {
+              "at": "for step in steps",
+              "cells": [
+                [
+                  "stdout",
+                  "8 ↵ 7"
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "iterators",
+      "group": "techniques",
+      "title": [
+        "Closures and lazy iterators",
+        "闭包捕获与惰性迭代"
+      ],
+      "topics": [
+        {
+          "id": "consume",
+          "title": [
+            "Watch the consumer stop early",
+            "观察消费者何时停止取值"
+          ],
+          "note": [
+            "filter captures limit by reference. inspect counts items as they pass; building the chain does no work. next stops at the first even number above the limit, so 8 never reaches inspect. Try collecting the rest.",
+            "filter 的闭包借用 limit。创建迭代器时 inspect 还未执行。next 找到第一个超过阈值的偶数便停止，8 没有被读取。试着把 next 换成 collect，比较访问次数。"
+          ],
+          "code": "fn main() {\n    let limit = 3;\n    let mut seen = 0;\n    let mut matches = [1, 3, 6, 8].into_iter()\n        .inspect(|_| seen += 1)\n        .filter(|n| *n > limit && n % 2 == 0);\n    let first = matches.next();\n    println!(\"{first:?} {seen}\");\n}\n",
+          "output": "Some(6) 3",
+          "states": [
+            {
+              "at": "let mut matches",
+              "cells": [
+                [
+                  "seen",
+                  0
+                ]
+              ]
+            },
+            {
+              "at": "seen += 1",
+              "cells": [
+                [
+                  "item",
+                  1
+                ],
+                [
+                  "seen",
+                  1
+                ]
+              ]
+            },
+            {
+              "at": "seen += 1",
+              "cells": [
+                [
+                  "item",
+                  3
+                ],
+                [
+                  "seen",
+                  2
+                ]
+              ]
+            },
+            {
+              "at": "let first = matches.next()",
+              "cells": [
+                [
+                  "item",
+                  6
+                ],
+                [
+                  "seen",
+                  3
+                ],
+                [
+                  "first",
+                  "Some(6)"
+                ]
+              ]
+            },
+            {
+              "at": "println!",
+              "cells": [
+                [
+                  "stdout",
+                  "Some(6) 3"
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "smart-pointers",
+      "group": "techniques",
+      "title": [
+        "Box, Rc and Weak",
+        "Box、Rc 与 Weak"
+      ],
+      "topics": [
+        {
+          "id": "recursive",
+          "title": [
+            "Give recursive data a fixed-size link",
+            "用固定大小的指针连接递归类型"
+          ],
+          "note": [
+            "Each link owns its successor through Box. Without indirection the compiler could not decide the size of Node. Dereference the borrowed links with as_deref to sum both nodes without taking either one apart.",
+            "每个节点通过 Box 独占下一个节点。有了间接层，编译器才能确定 Node 本身的大小。as_deref 借用下个节点，求和后整条链仍归 head 所有。"
+          ],
+          "code": "struct Node { value: i32, next: Option<Box<Node>> }\nfn main() {\n    let tail = Node { value: 4, next: None };\n    let head = Node { value: 3, next: Some(Box::new(tail)) };\n    let next = head.next.as_deref().unwrap();\n    println!(\"{}\", head.value + next.value);\n}\n",
+          "output": "7",
+          "states": [
+            {
+              "at": "let tail",
+              "cells": [
+                [
+                  "tail.value",
+                  4
+                ]
+              ]
+            },
+            {
+              "at": "let head",
+              "cells": [
+                [
+                  "head.next",
+                  "→ Node(4)"
+                ]
+              ]
+            },
+            {
+              "at": "let next",
+              "cells": [
+                [
+                  "next",
+                  "&Node(4)"
+                ]
+              ]
+            },
+            {
+              "at": "println!",
+              "cells": [
+                [
+                  "stdout",
+                  "7"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "weak",
+          "title": [
+            "Observe without keeping a value alive",
+            "观察值而不延长其生命"
+          ],
+          "note": [
+            "Cloning Rc increments the strong count, whereas downgrade creates a Weak observer. After both owners are dropped, upgrade returns None. Weak back-links can keep a graph from forming an ownership cycle.",
+            "Rc::clone 增加强引用计数，downgrade 创建 Weak 观察者。两个所有者都释放后，upgrade 返回 None。树的子节点可以用 Weak 指回父节点，避免强引用成环。"
+          ],
+          "code": "use std::rc::Rc;\nfn main() {\n    let a = Rc::new(String::from(\"station\"));\n    let watcher = Rc::downgrade(&a);\n    let b = Rc::clone(&a);\n    println!(\"{}\", Rc::strong_count(&a));\n    drop(a);\n    drop(b);\n    println!(\"{}\", watcher.upgrade().is_some());\n}\n",
+          "output": "2\nfalse",
+          "states": [
+            {
+              "at": "let watcher",
+              "cells": [
+                [
+                  "strong",
+                  1
+                ],
+                [
+                  "weak",
+                  1
+                ]
+              ]
+            },
+            {
+              "at": "let b",
+              "cells": [
+                [
+                  "strong",
+                  2
+                ]
+              ]
+            },
+            {
+              "at": "drop(a)",
+              "cells": [
+                [
+                  "strong",
+                  1
+                ]
+              ]
+            },
+            {
+              "at": "drop(b)",
+              "cells": [
+                [
+                  "strong",
+                  0
+                ],
+                [
+                  "value",
+                  "dropped"
+                ]
+              ]
+            },
+            {
+              "at": "watcher.upgrade()",
+              "cells": [
+                [
+                  "stdout",
+                  "2 ↵ false"
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "interior-mutability",
+      "group": "techniques",
+      "title": [
+        "Runtime borrow checking with RefCell",
+        "RefCell 与运行时借用检查"
+      ],
+      "topics": [
+        {
+          "id": "guard",
+          "title": [
+            "Release a guard before writing",
+            "写入前先释放读守卫"
+          ],
+          "note": [
+            "RefCell checks borrowing at runtime. try_borrow_mut reports a conflict while a shared guard exists. Drop the guard and the write succeeds. borrow_mut would panic on the same conflict.",
+            "RefCell 在运行时检查借用。读守卫存活时，try_borrow_mut 会返回冲突；drop 释放守卫后可以写入。若换成 borrow_mut，发生同一冲突时程序会 panic。"
+          ],
+          "code": "use std::cell::RefCell;\nfn main() {\n    let value = RefCell::new(4);\n    let reader = value.borrow();\n    println!(\"{}\", value.try_borrow_mut().is_err());\n    drop(reader);\n    *value.borrow_mut() += 2;\n    println!(\"{}\", value.borrow());\n}\n",
+          "output": "true\n6",
+          "states": [
+            {
+              "at": "let reader",
+              "cells": [
+                [
+                  "readers",
+                  1
+                ],
+                [
+                  "value",
+                  4
+                ]
+              ]
+            },
+            {
+              "at": "try_borrow_mut",
+              "cells": [
+                [
+                  "write",
+                  "conflict"
+                ]
+              ]
+            },
+            {
+              "at": "drop(reader)",
+              "cells": [
+                [
+                  "readers",
+                  0
+                ]
+              ]
+            },
+            {
+              "at": "*value.borrow_mut()",
+              "cells": [
+                [
+                  "value",
+                  6
+                ]
+              ]
+            },
+            {
+              "at": "println!(\"{}\", value.borrow())",
+              "cells": [
+                [
+                  "stdout",
+                  "true ↵ 6"
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "threads",
+      "group": "practice",
+      "title": [
+        "Scoped threads and Send / Sync",
+        "作用域线程与 Send、Sync"
+      ],
+      "topics": [
+        {
+          "id": "scoped",
+          "title": [
+            "Borrow input across a thread boundary",
+            "跨线程借用同一份输入"
+          ],
+          "note": [
+            "Scoped threads finish before scope returns, so workers can borrow disjoint slices of the local array. join retrieves each subtotal. Send allows transfer across threads; Sync allows shared references to cross that boundary. Replace the slice with a reference to a RefCell to explore the restriction.",
+            "scope 返回之前，线程都会结束，因此两个任务能借用局部数组的切片。join 取回各自的小计。Send 表示可跨线程转移，Sync 表示共享引用可跨线程传递。试着让任务捕获 RefCell 的共享引用，观察编译器提示。"
+          ],
+          "code": "use std::thread;\nfn main() {\n    let data = [2, 4, 6, 8];\n    let (left, right) = data.split_at(2);\n    let sum = thread::scope(|s| {\n        let a = s.spawn(|| left.iter().sum::<i32>());\n        let b = s.spawn(|| right.iter().sum::<i32>());\n        a.join().unwrap() + b.join().unwrap()\n    });\n    println!(\"{sum}\");\n}\n",
+          "output": "20",
+          "states": [
+            {
+              "at": "let (left",
+              "cells": [
+                [
+                  "left",
+                  "[2 4]"
+                ],
+                [
+                  "right",
+                  "[6 8]"
+                ]
+              ]
+            },
+            {
+              "at": "let a = s.spawn",
+              "cells": [
+                [
+                  "a",
+                  "task(left)"
+                ]
+              ]
+            },
+            {
+              "at": "let b = s.spawn",
+              "cells": [
+                [
+                  "b",
+                  "task(right)"
+                ]
+              ]
+            },
+            {
+              "at": "a.join().unwrap() +",
+              "cells": [
+                [
+                  "left sum",
+                  6
+                ],
+                [
+                  "right sum",
+                  14
+                ]
+              ]
+            },
+            {
+              "at": "println!",
+              "cells": [
+                [
+                  "stdout",
+                  "20"
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "channels",
+      "group": "practice",
+      "title": [
+        "Channels and end of stream",
+        "消息通道与流结束"
+      ],
+      "topics": [
+        {
+          "id": "close",
+          "title": [
+            "Use sender lifetime to end a receiver loop",
+            "用发送端的生命周期结束接收循环"
+          ],
+          "note": [
+            "The move closure owns the only sender. Sending each String transfers it to the receiver. Once that closure ends and the queued messages are drained, iteration finishes. Keeping a sender clone alive in main would leave the receiver waiting.",
+            "move 闭包拿走唯一的发送端。每次 send 都把 String 的所有权交给接收端。闭包结束且队列读空后，接收迭代结束。如果 main 还保留一个发送端副本，循环就会继续等待。"
+          ],
+          "code": "use std::{sync::mpsc, thread};\nfn main() {\n    let (tx, rx) = mpsc::channel();\n    let worker = thread::spawn(move || {\n        for name in [\"east\", \"west\"] {\n            tx.send(String::from(name)).unwrap();\n        }\n    });\n    let names: Vec<_> = rx.into_iter().collect();\n    worker.join().unwrap();\n    println!(\"{}\", names.join(\",\"));\n}\n",
+          "output": "east,west",
+          "states": [
+            {
+              "at": "let (tx, rx)",
+              "cells": [
+                [
+                  "senders",
+                  1
+                ]
+              ]
+            },
+            {
+              "at": "tx.send",
+              "cells": [
+                [
+                  "message",
+                  "east"
+                ]
+              ]
+            },
+            {
+              "at": "tx.send",
+              "cells": [
+                [
+                  "message",
+                  "west"
+                ]
+              ]
+            },
+            {
+              "at": "worker.join()",
+              "cells": [
+                [
+                  "names",
+                  "[east west]"
+                ],
+                [
+                  "senders",
+                  0
+                ]
+              ]
+            },
+            {
+              "at": "println!",
+              "cells": [
+                [
+                  "stdout",
+                  "east,west"
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "shared-state",
+      "group": "practice",
+      "title": [
+        "Share a counter with Arc and Mutex",
+        "Arc、Mutex 与锁的作用域"
+      ],
+      "topics": [
+        {
+          "id": "guard",
+          "title": [
+            "Keep the critical section small",
+            "只在更新计数时持锁"
+          ],
+          "note": [
+            "Arc shares ownership; Mutex serializes access to the integer. The temporary lock guard drops at the semicolon. Either worker may finish first, but after both joins the total is fixed. Holding the lock while joining a worker that needs it would prevent progress.",
+            "Arc 共享所有权，Mutex 让两个线程依次更新整数。临时锁守卫在语句末释放。线程结束顺序可以不同，两个 join 都返回后总数固定。若主线程持锁等待也要取锁的工作线程，双方就无法继续。"
+          ],
+          "code": "use std::{sync::{Arc, Mutex}, thread};\nfn main() {\n    let count = Arc::new(Mutex::new(0));\n    let mut jobs = Vec::new();\n    for delta in [2, 3] {\n        let shared = Arc::clone(&count);\n        jobs.push(thread::spawn(move || {\n            *shared.lock().unwrap() += delta;\n        }));\n    }\n    for job in jobs { job.join().unwrap(); }\n    println!(\"{}\", *count.lock().unwrap());\n}\n",
+          "output": "5",
+          "states": [
+            {
+              "at": "let count",
+              "cells": [
+                [
+                  "total",
+                  0
+                ]
+              ]
+            },
+            {
+              "at": "Arc::clone",
+              "cells": [
+                [
+                  "shared",
+                  "→ same mutex"
+                ]
+              ]
+            },
+            {
+              "at": "for job in jobs",
+              "cells": [
+                [
+                  "completed",
+                  2
+                ],
+                [
+                  "total",
+                  5
+                ]
+              ]
+            },
+            {
+              "at": "println!",
+              "cells": [
+                [
+                  "stdout",
+                  "5"
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "async-await",
+      "group": "practice",
+      "title": [
+        "Poll, wake and resume an async task",
+        "Future、唤醒与 async/await"
+      ],
+      "topics": [
+        {
+          "id": "wake",
+          "title": [
+            "Trace one suspension and one wakeup",
+            "跟踪一次挂起与唤醒"
+          ],
+          "note": [
+            "This single-task driver parks the current thread on Pending. The waker leaves an unpark token even if it fires before park. The first poll requests another turn, the second produces 7, then execution continues after await. Production runtimes schedule many tasks and integrate I/O.",
+            "这个单任务执行器在 Pending 时停放当前线程。即使 wake 发生在 park 之前，unpark 也会留下一个可用令牌。第一次轮询请求再调度，第二次返回 7，await 后的加法才执行。通用运行时还需调度多个任务并接入 I/O。"
+          ],
+          "code": "use std::{future::{poll_fn, Future}, pin::pin, sync::Arc,\n          task::{Context, Poll, Wake, Waker}, thread};\n\nstruct Notify(thread::Thread);\nimpl Wake for Notify {\n    fn wake(self: Arc<Self>) { self.0.unpark(); }\n}\nfn run<F: Future>(future: F) -> F::Output {\n    let waker = Waker::from(Arc::new(Notify(thread::current())));\n    let mut cx = Context::from_waker(&waker);\n    let mut task = pin!(future);\n    loop {\n        match task.as_mut().poll(&mut cx) {\n            Poll::Ready(value) => return value,\n            Poll::Pending => thread::park(),\n        }\n    }\n}\nfn main() {\n    let result = run(async {\n        let mut first = true;\n        let n = poll_fn(|cx| {\n            if first {\n                first = false;\n                cx.waker().wake_by_ref();\n                Poll::Pending\n            } else {\n                Poll::Ready(7)\n            }\n        }).await;\n        n + 1\n    });\n    println!(\"{result}\");\n}\n",
+          "output": "8",
+          "states": [
+            {
+              "at": "let mut task",
+              "cells": [
+                [
+                  "task",
+                  "pinned"
+                ]
+              ]
+            },
+            {
+              "at": "cx.waker().wake_by_ref()",
+              "cells": [
+                [
+                  "first",
+                  "false"
+                ],
+                [
+                  "wake token",
+                  1
+                ]
+              ]
+            },
+            {
+              "at": "Poll::Pending => thread::park()",
+              "cells": [
+                [
+                  "wake token",
+                  0
+                ],
+                [
+                  "task",
+                  "poll again"
+                ]
+              ]
+            },
+            {
+              "at": "Poll::Ready(7)",
+              "cells": [
+                [
+                  "n",
+                  7
+                ]
+              ]
+            },
+            {
+              "at": "n + 1",
+              "cells": [
+                [
+                  "result",
+                  8
+                ]
+              ]
+            },
+            {
+              "at": "println!",
+              "cells": [
+                [
+                  "stdout",
+                  "8"
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "modules-tests",
+      "group": "practice",
+      "title": [
+        "Module boundaries and Cargo tests",
+        "模块边界与 Cargo 单元测试"
+      ],
+      "topics": [
+        {
+          "id": "library",
+          "title": [
+            "Exercise an API from a test module",
+            "从测试模块验证公开接口"
+          ],
+          "note": [
+            "Create a binary with cargo new limits and replace src/main.rs with this file. cargo run prints the example. cargo test runs both boundary cases. The nested test module reaches its parent via super. Remove pub from accepts to see the boundary enforced in main.",
+            "用 cargo new limits 创建项目，把示例存入 src/main.rs。cargo run 打印示例值，cargo test 运行两个边界用例。测试模块用 super 访问父模块。删去 accepts 的 pub，观察 main 跨模块调用时的编译错误。"
+          ],
+          "code": "mod limit {\n    pub fn accepts(n: u8) -> bool { n <= 10 }\n\n    #[cfg(test)]\n    mod tests {\n        use super::accepts;\n        #[test]\n        fn at_limit() { assert!(accepts(10)); }\n        #[test]\n        fn above_limit() { assert!(!accepts(11)); }\n    }\n}\nfn main() {\n    let allowed = limit::accepts(10);\n    println!(\"{allowed}\");\n}\n",
+          "output": "true",
+          "states": [
+            {
+              "at": "let allowed",
+              "cells": [
+                [
+                  "argument",
+                  10
+                ]
+              ]
+            },
+            {
+              "at": "n <= 10",
+              "cells": [
+                [
+                  "return",
+                  "true"
+                ]
+              ]
+            },
+            {
+              "at": "println!",
+              "cells": [
+                [
+                  "stdout",
+                  "true"
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "macros",
+      "group": "practice",
+      "title": [
+        "Declarative macros and repetition",
+        "声明式宏与重复匹配"
+      ],
+      "topics": [
+        {
+          "id": "expand",
+          "title": [
+            "Expand a list of expressions",
+            "把一组表达式展开为数组元素"
+          ],
+          "note": [
+            "macro_rules matches zero or more comma-separated expressions and permits a trailing comma. Expansion inserts each expression once into an array; the compiler infers the element type. Add 2 * 4 as a third item and predict the sum.",
+            "macro_rules 匹配零个或多个由逗号分隔的表达式，并允许末尾逗号。展开时每个表达式在数组里出现一次，元素类型由编译器推断。加入第三项 2 * 4，再预测总和。"
+          ],
+          "code": "macro_rules! readings {\n    ($($item:expr),* $(,)?) => { [$($item),*] };\n}\nfn main() {\n    let data = readings![2 + 1, 5,];\n    let sum: i32 = data.iter().sum();\n    println!(\"{data:?} = {sum}\");\n}\n",
+          "output": "[3, 5] = 8",
+          "states": [
+            {
+              "at": "readings![2 + 1, 5,]",
+              "cells": [
+                [
+                  "expansion",
+                  "[2 + 1, 5]"
+                ]
+              ]
+            },
+            {
+              "at": "let sum",
+              "cells": [
+                [
+                  "data",
+                  "[3 5]"
+                ],
+                [
+                  "sum",
+                  8
+                ]
+              ]
+            },
+            {
+              "at": "println!",
+              "cells": [
+                [
+                  "stdout",
+                  "[3, 5] = 8"
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "typed-states",
+      "group": "practice",
+      "title": [
+        "Encode valid transitions in types",
+        "用类型限制状态转换"
+      ],
+      "topics": [
+        {
+          "id": "publish",
+          "title": [
+            "Make invalid calls fail to compile",
+            "让非法操作在编译期失败"
+          ],
+          "note": [
+            "publish consumes a Draft and moves its String into a Published value. Only the Published implementation exposes title. Try calling title before publishing or publishing twice: each misuse fails for a different reason.",
+            "publish 消耗 Draft，把 String 移进 Published。只有 Published 实现了 title。分别尝试在发布前读标题、把同一草稿发布两次，观察“没有这个方法”和“值已移动”两种错误。"
+          ],
+          "code": "struct Draft(String);\nstruct Published(String);\nimpl Draft {\n    fn publish(self) -> Published { Published(self.0) }\n}\nimpl Published {\n    fn title(&self) -> &str { &self.0 }\n}\nfn main() {\n    let draft = Draft(\"Sky\".into());\n    let article = draft.publish();\n    println!(\"{}\", article.title());\n}\n",
+          "output": "Sky",
+          "states": [
+            {
+              "at": "let draft",
+              "cells": [
+                [
+                  "owner",
+                  "Draft"
+                ]
+              ]
+            },
+            {
+              "at": "Published(self.0)",
+              "cells": [
+                [
+                  "owner",
+                  "Published"
+                ],
+                [
+                  "draft",
+                  "moved"
+                ]
+              ]
+            },
+            {
+              "at": "article.title()",
+              "cells": [
+                [
+                  "view",
+                  "&str"
+                ]
+              ]
+            },
+            {
+              "at": "println!",
+              "cells": [
+                [
+                  "stdout",
+                  "Sky"
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cli-report",
+      "group": "practice",
+      "title": [
+        "Capstone: a streaming station report",
+        "综合实作：逐行汇总站点读数"
+      ],
+      "topics": [
+        {
+          "id": "aggregate",
+          "title": [
+            "Read a stream, group values and report bad lines",
+            "解析输入、分组求和并定位坏行"
+          ],
+          "note": [
+            "Pipe the three sample lines into this program or type them and send EOF. BufRead processes one line at a time; the map retains one total per station. BTreeMap orders the output. Try a missing comma or a nonnumeric value on line 2: the program reports its line number on stderr and returns a failure status. cargo test exercises totals, empty input and malformed data.",
+            "从管道传入示例的三行数据，也可手动输入后发送 EOF。BufRead 逐行读取，映射只保存各站点的小计，BTreeMap 按站点名排序输出。把第二行改成缺少逗号或数字无效的记录，程序会在 stderr 标记行号，并以失败状态退出。cargo test 可验证汇总、空输入与坏数据。"
+          ],
+          "code": "use std::{collections::BTreeMap, io::{self, BufRead}, process::ExitCode};\n\nfn totals(input: impl BufRead) -> Result<BTreeMap<String, i64>, String> {\n    let mut sums = BTreeMap::new();\n    for (index, line) in input.lines().enumerate() {\n        let line_no = index + 1;\n        let row = line.map_err(|e| format!(\"line {line_no}: {e}\"))?;\n        let (name, raw) = row.split_once(',')\n            .ok_or_else(|| format!(\"line {line_no}: missing comma\"))?;\n        let station = name.trim();\n        if station.is_empty() { return Err(format!(\"line {line_no}: empty station\")); }\n        let n = raw.trim().parse::<i64>()\n            .map_err(|_| format!(\"line {line_no}: invalid reading\"))?;\n        let entry = sums.entry(station.to_owned()).or_insert(0_i64);\n        *entry = entry.checked_add(n)\n            .ok_or_else(|| format!(\"line {line_no}: total overflow\"))?;\n    }\n    Ok(sums)\n}\nfn main() -> ExitCode {\n    match totals(io::stdin().lock()) {\n        Ok(sums) => {\n            for (name, total) in sums { println!(\"{name} {total}\"); }\n            ExitCode::SUCCESS\n        }\n        Err(message) => { eprintln!(\"{message}\"); ExitCode::FAILURE }\n    }\n}\n#[cfg(test)]\nmod tests {\n    use super::*;\n    #[test]\n    fn merge() { assert_eq!(totals(&b\"A,3\\nA,4\"[..]).unwrap()[\"A\"], 7); }\n    #[test]\n    fn empty() { assert!(totals(&b\"\"[..]).unwrap().is_empty()); }\n    #[test]\n    fn bad_row() {\n        assert_eq!(totals(&b\"A,1\\nB,x\"[..]).unwrap_err(), \"line 2: invalid reading\");\n    }\n}\n",
+          "output": "east 7\nwest 3",
+          "states": [
+            {
+              "at": "match totals",
+              "cells": [
+                [
+                  "stdin",
+                  "west,3 ↵ east,5 ↵ east,2"
+                ]
+              ]
+            },
+            {
+              "at": "*entry = entry.checked_add",
+              "cells": [
+                [
+                  "line_no",
+                  1
+                ],
+                [
+                  "sums",
+                  "{west: 3}"
+                ]
+              ]
+            },
+            {
+              "at": "*entry = entry.checked_add",
+              "cells": [
+                [
+                  "line_no",
+                  2
+                ],
+                [
+                  "sums",
+                  "{east: 5, west: 3}"
+                ]
+              ]
+            },
+            {
+              "at": "*entry = entry.checked_add",
+              "cells": [
+                [
+                  "line_no",
+                  3
+                ],
+                [
+                  "sums",
+                  "{east: 7, west: 3}"
+                ]
+              ]
+            },
+            {
+              "at": "for (name, total)",
+              "cells": [
+                [
+                  "stdout",
+                  "east 7 ↵ west 3"
+                ]
+              ]
+            }
+          ],
+          "stdin": "west,3\neast,5\neast,2\n"
+        }
+      ]
+    }
+  ]
+}

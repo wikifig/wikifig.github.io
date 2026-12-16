@@ -1,0 +1,8 @@
+fn double(value: i32) -> i32 {
+    value * 2
+}
+fn main() {
+    let value = "12";
+    let value = value.parse::<i32>().expect("numeric literal");
+    println!("{}", double(value));
+}

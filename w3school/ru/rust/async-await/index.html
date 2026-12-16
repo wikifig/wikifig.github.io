@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="ru" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="robots" content="noindex,follow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>Poll, wake and resume an async task · Rust in pictures · WikiFig</title>
+<meta name="description" content="This single-task driver parks the current thread on Pending. The waker leaves an unpark token even if it fires before park. The first poll requests another turn, the second produces 7, then execution continues after await. Production runtimes schedule many tasks and integrate I/O.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/en/rust/async-await/">
+<link rel="stylesheet" href="/w3school/assets/course.css?v=0ba47d328d96">
+<link rel="stylesheet" href="/shared/site-info.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<link rel="stylesheet" href="/w3school/assets/trace.css?v=18785afce94c">
+<script defer data-manual src="/w3school/assets/vendor/prism/prism.min.js?v=2d73ef0d6ed4"></script>
+<script defer src="/w3school/assets/vendor/prism/prism-rust.min.js?v=8ca261bb9643"></script>
+<script defer src="/w3school/assets/trace.js?v=f05a47fea124"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/ru/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/ru/rust/">Rust</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/ru/rust/async-await/">Poll, wake and resume an async task</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="План курса"><i class="sidebar-icon" aria-hidden="true"></i><span>План курса</span></summary><nav aria-label="План курса"><a class="lesson-link" href="/w3school/ru/rust/"><span>Обзор курса</span></a><section><h3>Первые шаги</h3><a class="lesson-link" href="/w3school/ru/rust/cargo/"><span class="ordinal">01</span><span lang="en" dir="auto">Compile a crate with Cargo</span></a><a class="lesson-link" href="/w3school/ru/rust/values/"><span class="ordinal">02</span><span lang="en" dir="auto">Types, bindings and functions</span></a><a class="lesson-link" href="/w3school/ru/rust/loops/"><span class="ordinal">03</span><span lang="en" dir="auto">Arrays, branches and loops</span></a><a class="lesson-link" href="/w3school/ru/rust/data-models/"><span class="ordinal">04</span><span lang="en" dir="auto">Structs, enums and pattern matching</span></a><a class="lesson-link" href="/w3school/ru/rust/collections/"><span class="ordinal">05</span><span lang="en" dir="auto">Vectors, maps and entries</span></a></section><section><h3>Приёмы программирования</h3><a class="lesson-link" href="/w3school/ru/rust/ownership/"><span class="ordinal">06</span><span lang="en" dir="auto">Move, Copy and Clone</span></a><a class="lesson-link" href="/w3school/ru/rust/borrowing/"><span class="ordinal">07</span><span lang="en" dir="auto">Shared and exclusive borrows</span></a><a class="lesson-link" href="/w3school/ru/rust/strings/"><span class="ordinal">08</span><span lang="en" dir="auto">UTF-8, bytes and string slices</span></a><a class="lesson-link" href="/w3school/ru/rust/lifetimes/"><span class="ordinal">09</span><span lang="en" dir="auto">Lifetimes in a public signature</span></a><a class="lesson-link" href="/w3school/ru/rust/results/"><span class="ordinal">10</span><span lang="en" dir="auto">Option, Result and the ? operator</span></a><a class="lesson-link" href="/w3school/ru/rust/generics/"><span class="ordinal">11</span><span lang="en" dir="auto">Generic algorithms and trait bounds</span></a><a class="lesson-link" href="/w3school/ru/rust/traits/"><span class="ordinal">12</span><span lang="en" dir="auto">Trait objects and dynamic dispatch</span></a><a class="lesson-link" href="/w3school/ru/rust/iterators/"><span class="ordinal">13</span><span lang="en" dir="auto">Closures and lazy iterators</span></a><a class="lesson-link" href="/w3school/ru/rust/smart-pointers/"><span class="ordinal">14</span><span lang="en" dir="auto">Box, Rc and Weak</span></a><a class="lesson-link" href="/w3school/ru/rust/interior-mutability/"><span class="ordinal">15</span><span lang="en" dir="auto">Runtime borrow checking with RefCell</span></a></section><section><h3>Проекты и практика</h3><a class="lesson-link" href="/w3school/ru/rust/threads/"><span class="ordinal">16</span><span lang="en" dir="auto">Scoped threads and Send / Sync</span></a><a class="lesson-link" href="/w3school/ru/rust/channels/"><span class="ordinal">17</span><span lang="en" dir="auto">Channels and end of stream</span></a><a class="lesson-link" href="/w3school/ru/rust/shared-state/"><span class="ordinal">18</span><span lang="en" dir="auto">Share a counter with Arc and Mutex</span></a><a class="lesson-link" href="/w3school/ru/rust/async-await/" aria-current="page"><span class="ordinal">19</span><span lang="en" dir="auto">Poll, wake and resume an async task</span></a><div class="topic-links" role="group" aria-label="Темы в этой главе" lang="en" dir="auto"><a class="" href="#wake">Trace one suspension and one wakeup</a></div><a class="lesson-link" href="/w3school/ru/rust/modules-tests/"><span class="ordinal">20</span><span lang="en" dir="auto">Module boundaries and Cargo tests</span></a><a class="lesson-link" href="/w3school/ru/rust/macros/"><span class="ordinal">21</span><span lang="en" dir="auto">Declarative macros and repetition</span></a><a class="lesson-link" href="/w3school/ru/rust/typed-states/"><span class="ordinal">22</span><span lang="en" dir="auto">Encode valid transitions in types</span></a><a class="lesson-link" href="/w3school/ru/rust/cli-report/"><span class="ordinal">23</span><span lang="en" dir="auto">Capstone: a streaming station report</span></a></section></nav></details><main class="course-content"><div class="course-translation"><span lang="en">English</span> → <button type="button" hidden>русский</button> <a class="" href="https://translate.google.com/translate?sl=en&amp;tl=ru&amp;u=https%3A%2F%2Fwikifig.github.io%2Fw3school%2Fen%2Frust%2Fasync-await%2F">русский · Google Translate</a></div><header class="lesson-head"><h1 lang="en" dir="auto">Poll, wake and resume an async task</h1></header><section class="topic-card trace-card" id="wake"><h2 lang="en" dir="auto">Trace one suspension and one wakeup</h2><p lang="en" dir="auto">This single-task driver parks the current thread on Pending. The waker leaves an unpark token even if it fires before park. The first poll requests another turn, the second produces 7, then execution continues after await. Production runtimes schedule many tasks and integrate I/O.</p><div class="trace-board"><div class="trace-source"><header><strong>Полный исходный код</strong><a href="/w3school/assets/examples/rust/async-await/wake/main.rs.txt" download="main.rs" dir="ltr">↓ main.rs</a></header><div class="source-scroll" tabindex="0" dir="ltr" role="region" aria-label="main.rs"><div class="source-lines"><pre class="line-numbers" aria-hidden="true">1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34</pre><pre translate="no"><code class="language-rust">use std::{future::{poll_fn, Future}, pin::pin, sync::Arc,
+          task::{Context, Poll, Wake, Waker}, thread};
+
+struct Notify(thread::Thread);
+impl Wake for Notify {
+    fn wake(self: Arc&lt;Self&gt;) { self.0.unpark(); }
+}
+fn run&lt;F: Future&gt;(future: F) -&gt; F::Output {
+    let waker = Waker::from(Arc::new(Notify(thread::current())));
+    let mut cx = Context::from_waker(&amp;waker);
+    let mut task = pin!(future);
+    loop {
+        match task.as_mut().poll(&amp;mut cx) {
+            Poll::Ready(value) =&gt; return value,
+            Poll::Pending =&gt; thread::park(),
+        }
+    }
+}
+fn main() {
+    let result = run(async {
+        let mut first = true;
+        let n = poll_fn(|cx| {
+            if first {
+                first = false;
+                cx.waker().wake_by_ref();
+                Poll::Pending
+            } else {
+                Poll::Ready(7)
+            }
+        }).await;
+        n + 1
+    });
+    println!(&quot;{result}&quot;);
+}</code></pre></div></div></div><div class="trace-display"><div aria-live="polite"><div class="trace-frame"><strong>Шаг 1 / 6</strong><code class="trace-instruction" dir="ltr" translate="no">let mut task</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>task</dt><dd>pinned</dd></div></dl></div><div class="trace-frame"><strong>Шаг 2 / 6</strong><code class="trace-instruction" dir="ltr" translate="no">cx.waker().wake_by_ref()</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>first</dt><dd>false</dd></div><div><dt>wake token</dt><dd>1</dd></div></dl></div><div class="trace-frame"><strong>Шаг 3 / 6</strong><code class="trace-instruction" dir="ltr" translate="no">Poll::Pending =&gt; thread::park()</code><dl class="trace-cells" dir="ltr" translate="no"><div class="trace-change"><dt>wake token</dt><dd><small>1 → </small>0</dd></div><div><dt>task</dt><dd>poll again</dd></div></dl></div><div class="trace-frame"><strong>Шаг 4 / 6</strong><code class="trace-instruction" dir="ltr" translate="no">Poll::Ready(7)</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>n</dt><dd>7</dd></div></dl></div><div class="trace-frame"><strong>Шаг 5 / 6</strong><code class="trace-instruction" dir="ltr" translate="no">n + 1</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>result</dt><dd>8</dd></div></dl></div><div class="trace-frame"><strong>Шаг 6 / 6</strong><code class="trace-instruction" dir="ltr" translate="no">println!</code><dl class="trace-cells" dir="ltr" translate="no"><div class="trace-stream"><dt>stdout</dt><dd><pre>8</pre></dd></div></dl></div></div><div class="trace-controls" hidden><button type="button" data-back aria-label="Предыдущий шаг">‹</button><div class="trace-steps"><button type="button" data-line="11" aria-label="Шаг 1 · let mut task" title="Шаг 1 · let mut task" aria-pressed="false">01</button><button type="button" data-line="25" aria-label="Шаг 2 · cx.waker().wake_by_ref()" title="Шаг 2 · cx.waker().wake_by_ref()" aria-pressed="false">02</button><button type="button" data-line="15" aria-label="Шаг 3 · Poll::Pending =&gt; thread::park()" title="Шаг 3 · Poll::Pending =&gt; thread::park()" aria-pressed="false">03</button><button type="button" data-line="28" aria-label="Шаг 4 · Poll::Ready(7)" title="Шаг 4 · Poll::Ready(7)" aria-pressed="false">04</button><button type="button" data-line="31" aria-label="Шаг 5 · n + 1" title="Шаг 5 · n + 1" aria-pressed="false">05</button><button type="button" data-line="33" aria-label="Шаг 6 · println!" title="Шаг 6 · println!" aria-pressed="false">06</button></div><button type="button" data-forward aria-label="Следующий шаг">›</button></div></div></div><details class="trace-output"><summary>Предскажите вывод и проверьте</summary><div class="trace-terminal"><b>stdout</b><pre dir="ltr" translate="no">8</pre></div></details><details class="trace-run"><summary>Запуск на компьютере</summary><pre class="trace-command" dir="ltr" translate="no"><code>rustc --edition=2024 main.rs -o example
+./example</code></pre></details></section><nav class="paging"><a href="/w3school/ru/rust/shared-state/"><small>Предыдущий урок</small><span lang="en" dir="auto">Share a counter with Arc and Mutex</span></a><a href="/w3school/ru/rust/modules-tests/"><small>Следующий урок</small><span lang="en" dir="auto">Module boundaries and Cargo tests</span></a></nav></main><div class="course-ad-slot"></div></div>
+<footer class="site-footer" lang="en" dir="ltr"><a href="/about/">About WikiFig</a><a href="/privacy/">Privacy policy</a></footer>
+</div>
+</body></html>

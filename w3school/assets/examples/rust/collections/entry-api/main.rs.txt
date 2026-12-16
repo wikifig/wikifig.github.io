@@ -1,0 +1,10 @@
+use std::collections::BTreeMap;
+fn main() {
+    let mut stations = vec!["B", "A"];
+    stations.push("B");
+    let mut counts = BTreeMap::new();
+    for name in stations {
+        *counts.entry(name).or_insert(0) += 1;
+    }
+    for (name, n) in counts { println!("{name} {n}"); }
+}

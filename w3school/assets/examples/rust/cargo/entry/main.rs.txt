@@ -1,0 +1,4 @@
+fn main() {
+    let samples = 3;
+    println!("samples={samples}");
+}

@@ -1,0 +1,13 @@
+use std::{sync::{Arc, Mutex}, thread};
+fn main() {
+    let count = Arc::new(Mutex::new(0));
+    let mut jobs = Vec::new();
+    for delta in [2, 3] {
+        let shared = Arc::clone(&count);
+        jobs.push(thread::spawn(move || {
+            *shared.lock().unwrap() += delta;
+        }));
+    }
+    for job in jobs { job.join().unwrap(); }
+    println!("{}", *count.lock().unwrap());
+}

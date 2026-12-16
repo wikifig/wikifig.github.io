@@ -1,0 +1,11 @@
+fn field<'a>(line: &'a str, separator: &str) -> &'a str {
+    line.split(separator).next().unwrap_or("")
+}
+fn main() {
+    let line = String::from("north:7");
+    let name = {
+        let separator = String::from(":");
+        field(&line, &separator)
+    };
+    println!("{name}");
+}

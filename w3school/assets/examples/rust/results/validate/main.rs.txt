@@ -1,0 +1,9 @@
+fn first(line: &str) -> Result<u32, &'static str> {
+    let word = line.split_whitespace().next().ok_or("missing")?;
+    word.parse().map_err(|_| "digits")
+}
+fn main() {
+    for row in ["9", "", "bad"] {
+        println!("{:?}", first(row));
+    }
+}

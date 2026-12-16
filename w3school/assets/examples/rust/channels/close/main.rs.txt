@@ -1,0 +1,12 @@
+use std::{sync::mpsc, thread};
+fn main() {
+    let (tx, rx) = mpsc::channel();
+    let worker = thread::spawn(move || {
+        for name in ["east", "west"] {
+            tx.send(String::from(name)).unwrap();
+        }
+    });
+    let names: Vec<_> = rx.into_iter().collect();
+    worker.join().unwrap();
+    println!("{}", names.join(","));
+}

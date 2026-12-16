@@ -1,0 +1,11 @@
+use std::thread;
+fn main() {
+    let data = [2, 4, 6, 8];
+    let (left, right) = data.split_at(2);
+    let sum = thread::scope(|s| {
+        let a = s.spawn(|| left.iter().sum::<i32>());
+        let b = s.spawn(|| right.iter().sum::<i32>());
+        a.join().unwrap() + b.join().unwrap()
+    });
+    println!("{sum}");
+}

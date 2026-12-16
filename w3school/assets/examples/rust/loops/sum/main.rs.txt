@@ -1,0 +1,10 @@
+fn main() {
+    let mut total = 0;
+    let mut count = 0;
+    for n in [4, -1, 6] {
+        if n < 0 { continue; }
+        total += n;
+        count += 1;
+    }
+    println!("{count} {total}");
+}

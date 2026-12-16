@@ -1,0 +1,8 @@
+fn largest<T: Ord>(items: &[T]) -> Option<&T> {
+    items.iter().max()
+}
+fn main() {
+    let names = [String::from("east"), String::from("west")];
+    let winner = largest(&names).unwrap();
+    println!("{winner} {:?}", largest::<i32>(&[]));
+}

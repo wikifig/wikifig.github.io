@@ -1,0 +1,13 @@
+trait Scale { fn apply(&self, n: i32) -> i32; }
+struct Double;
+struct Offset(i32);
+impl Scale for Double {
+    fn apply(&self, n: i32) -> i32 { n * 2 }
+}
+impl Scale for Offset {
+    fn apply(&self, n: i32) -> i32 { n + self.0 }
+}
+fn main() {
+    let steps: [&dyn Scale; 2] = [&Double, &Offset(3)];
+    for step in steps { println!("{}", step.apply(4)); }
+}

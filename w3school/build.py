@@ -43,13 +43,14 @@ def asset_url(name):
     revision = hashlib.sha256((ROOT / 'assets' / name).read_bytes()).hexdigest()[:12]
     return f'/w3school/assets/{name}?v={revision}'
 
-def lesson_assets(script_name):
+def lesson_assets(script_name, grammar):
     if script_name in ('catalog.js', 'diagram.js'):
         return f'<script defer src="{asset_url(script_name)}"></script>'
     if script_name == 'trace.js':
+        extra = f'<script defer src="{asset_url(grammar)}"></script>\n' if grammar else ''
         return (f'<link rel="stylesheet" href="{asset_url("trace.css")}">\n'
                 f'<script defer data-manual src="{asset_url("vendor/prism/prism.min.js")}"></script>\n'
-                f'<script defer src="{asset_url(script_name)}"></script>')
+                f'{extra}<script defer src="{asset_url(script_name)}"></script>')
     return f'<script defer src="/w3school/assets/{script_name}"></script>' if script_name else ''
 
 def site_footer(tag):
@@ -59,7 +60,7 @@ def site_footer(tag):
         return '<footer class="site-footer" lang="zh-Hant"><a href="/about/#zh">關於 WikiFig</a><a href="/privacy/#zh">隱私政策</a></footer>'
     return '<footer class="site-footer" lang="en" dir="ltr"><a href="/about/">About WikiFig</a><a href="/privacy/">Privacy policy</a></footer>'
 
-def page(tag, route, title, description, crumbs, body, script_name=None, entry_suffix=None, fallback=False, stylesheet=None):
+def page(tag, route, title, description, crumbs, body, script_name=None, entry_suffix=None, fallback=False, stylesheet=None, grammar=None):
     parts = tag.split('-')
     rtl = any(part in RTL_SCRIPTS for part in parts) or parts[0] in RTL_LANGUAGES
     nav = ' <span aria-hidden="true">/</span> '.join(link(url, label) for url, label in crumbs)
@@ -68,7 +69,7 @@ def page(tag, route, title, description, crumbs, body, script_name=None, entry_s
     course_css = asset_url('course.css') if script_name == 'trace.js' else '/w3school/assets/course.css'
     write(route, PAGE.substitute(course_css=course_css, adsense_meta=meta, language=tag, direction='rtl' if rtl else 'ltr',
         title=escape(title), description=escape(description), route=canonical, breadcrumbs=nav,
-        picker=PICKER, footer=site_footer(tag), body=body, body_attrs='' if entry_suffix is None else f' data-entry="{escape(entry_suffix)}"', script=((f'<link rel="stylesheet" href="{asset_url(stylesheet)}">\n' if stylesheet else '') + lesson_assets(script_name))))
+        picker=PICKER, footer=site_footer(tag), body=body, body_attrs='' if entry_suffix is None else f' data-entry="{escape(entry_suffix)}"', script=((f'<link rel="stylesheet" href="{asset_url(stylesheet)}">\n' if stylesheet else '') + lesson_assets(script_name, grammar))))
 
 def overview(course, t, base):
     lessons = course['lessons']
@@ -352,7 +353,8 @@ def build():
                 body = course_layout(course, t, base, content, active=key)
                 first = lesson['topics'][0]['id'] if atlas else '1'
                 page(tag, route, t[key] + ' · ' + t['title'], t[key+'.'+first+'.note'],
-                     course_crumbs + [(route,t[key])], body, script_name=script, fallback=fallback, stylesheet='diagram.css' if diagram else None)
+                     course_crumbs + [(route,t[key])], body, script_name=script, fallback=fallback, stylesheet='diagram.css' if diagram else None,
+                     grammar=course.get('grammar'))
                 if not fallback:
                     urls.append(route)
         copy = catalog_text[tag]

@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="zh-Hans" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>用 Cargo 创建和运行项目 · Rust 图解教程 · WikiFig</title>
+<meta name="description" content="准备支持 2024 edition 的 Rust 工具链。执行 cargo new skylog，用本例替换 skylog/src/main.rs，在 skylog 目录执行 cargo check 检查类型，再用 cargo run 构建并启动程序。把格式参数 3 改为 4，对照终端结果。">
+<link rel="canonical" href="https://wikifig.github.io/w3school/zh-Hans/rust/cargo/">
+<link rel="stylesheet" href="/w3school/assets/course.css?v=0ba47d328d96">
+<link rel="stylesheet" href="/shared/site-info.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<link rel="stylesheet" href="/w3school/assets/trace.css?v=18785afce94c">
+<script defer data-manual src="/w3school/assets/vendor/prism/prism.min.js?v=2d73ef0d6ed4"></script>
+<script defer src="/w3school/assets/vendor/prism/prism-rust.min.js?v=8ca261bb9643"></script>
+<script defer src="/w3school/assets/trace.js?v=f05a47fea124"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/zh-Hans/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/zh-Hans/rust/">Rust</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/zh-Hans/rust/cargo/">用 Cargo 创建和运行项目</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="课程目录"><i class="sidebar-icon" aria-hidden="true"></i><span>课程目录</span></summary><nav aria-label="课程目录"><a class="lesson-link" href="/w3school/zh-Hans/rust/"><span>课程概览</span></a><section><h3>基础语法与数据建模</h3><a class="lesson-link" href="/w3school/zh-Hans/rust/cargo/" aria-current="page"><span class="ordinal">01</span><span>用 Cargo 创建和运行项目</span></a><div class="topic-links" role="group" aria-label="本章知识点"><a class="" href="#entry">从源码到可执行文件</a></div><a class="lesson-link" href="/w3school/zh-Hans/rust/values/"><span class="ordinal">02</span><span>类型、绑定与函数返回值</span></a><a class="lesson-link" href="/w3school/zh-Hans/rust/loops/"><span class="ordinal">03</span><span>数组、分支与循环</span></a><a class="lesson-link" href="/w3school/zh-Hans/rust/data-models/"><span class="ordinal">04</span><span>结构体、枚举与模式匹配</span></a><a class="lesson-link" href="/w3school/zh-Hans/rust/collections/"><span class="ordinal">05</span><span>Vec、映射与分组计数</span></a></section><section><h3>所有权与类型抽象</h3><a class="lesson-link" href="/w3school/zh-Hans/rust/ownership/"><span class="ordinal">06</span><span>移动、Copy 与 Clone</span></a><a class="lesson-link" href="/w3school/zh-Hans/rust/borrowing/"><span class="ordinal">07</span><span>共享借用、可变借用与切片</span></a><a class="lesson-link" href="/w3school/zh-Hans/rust/strings/"><span class="ordinal">08</span><span>UTF-8、字节与字符串切片</span></a><a class="lesson-link" href="/w3school/zh-Hans/rust/lifetimes/"><span class="ordinal">09</span><span>函数签名中的生命周期</span></a><a class="lesson-link" href="/w3school/zh-Hans/rust/results/"><span class="ordinal">10</span><span>Option、Result 与错误传播</span></a><a class="lesson-link" href="/w3school/zh-Hans/rust/generics/"><span class="ordinal">11</span><span>泛型算法与 trait 约束</span></a><a class="lesson-link" href="/w3school/zh-Hans/rust/traits/"><span class="ordinal">12</span><span>trait 对象与动态分派</span></a><a class="lesson-link" href="/w3school/zh-Hans/rust/iterators/"><span class="ordinal">13</span><span>闭包捕获与惰性迭代</span></a><a class="lesson-link" href="/w3school/zh-Hans/rust/smart-pointers/"><span class="ordinal">14</span><span>Box、Rc 与 Weak</span></a><a class="lesson-link" href="/w3school/zh-Hans/rust/interior-mutability/"><span class="ordinal">15</span><span>RefCell 与运行时借用检查</span></a></section><section><h3>并发、异步与工程实践</h3><a class="lesson-link" href="/w3school/zh-Hans/rust/threads/"><span class="ordinal">16</span><span>作用域线程与 Send、Sync</span></a><a class="lesson-link" href="/w3school/zh-Hans/rust/channels/"><span class="ordinal">17</span><span>消息通道与流结束</span></a><a class="lesson-link" href="/w3school/zh-Hans/rust/shared-state/"><span class="ordinal">18</span><span>Arc、Mutex 与锁的作用域</span></a><a class="lesson-link" href="/w3school/zh-Hans/rust/async-await/"><span class="ordinal">19</span><span>Future、唤醒与 async/await</span></a><a class="lesson-link" href="/w3school/zh-Hans/rust/modules-tests/"><span class="ordinal">20</span><span>模块边界与 Cargo 单元测试</span></a><a class="lesson-link" href="/w3school/zh-Hans/rust/macros/"><span class="ordinal">21</span><span>声明式宏与重复匹配</span></a><a class="lesson-link" href="/w3school/zh-Hans/rust/typed-states/"><span class="ordinal">22</span><span>用类型限制状态转换</span></a><a class="lesson-link" href="/w3school/zh-Hans/rust/cli-report/"><span class="ordinal">23</span><span>综合实作：逐行汇总站点读数</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>用 Cargo 创建和运行项目</h1></header><section class="topic-card trace-card" id="entry"><h2>从源码到可执行文件</h2><p>准备支持 2024 edition 的 Rust 工具链。执行 cargo new skylog，用本例替换 skylog/src/main.rs，在 skylog 目录执行 cargo check 检查类型，再用 cargo run 构建并启动程序。把格式参数 3 改为 4，对照终端结果。</p><div class="trace-board"><div class="trace-source"><header><strong>完整源码</strong><a href="/w3school/assets/examples/rust/cargo/entry/main.rs.txt" download="main.rs" dir="ltr">↓ main.rs</a></header><div class="source-scroll" tabindex="0" dir="ltr" role="region" aria-label="main.rs"><div class="source-lines"><pre class="line-numbers" aria-hidden="true">1
+2
+3
+4</pre><pre translate="no"><code class="language-rust">fn main() {
+    let samples = 3;
+    println!(&quot;samples={samples}&quot;);
+}</code></pre></div></div></div><div class="trace-display"><div aria-live="polite"><div class="trace-frame"><strong>步骤 1 / 2</strong><code class="trace-instruction" dir="ltr" translate="no">let samples</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>samples</dt><dd>3</dd></div></dl></div><div class="trace-frame"><strong>步骤 2 / 2</strong><code class="trace-instruction" dir="ltr" translate="no">println!</code><dl class="trace-cells" dir="ltr" translate="no"><div class="trace-stream"><dt>stdout</dt><dd><pre>samples=3</pre></dd></div></dl></div></div><div class="trace-controls" hidden><button type="button" data-back aria-label="上一步">‹</button><div class="trace-steps"><button type="button" data-line="2" aria-label="步骤 1 · let samples" title="步骤 1 · let samples" aria-pressed="false">01</button><button type="button" data-line="3" aria-label="步骤 2 · println!" title="步骤 2 · println!" aria-pressed="false">02</button></div><button type="button" data-forward aria-label="下一步">›</button></div></div></div><details class="trace-output"><summary>预测输出，再查看结果</summary><div class="trace-terminal"><b>stdout</b><pre dir="ltr" translate="no">samples=3</pre></div></details><details class="trace-run"><summary>在本机运行</summary><pre class="trace-command" dir="ltr" translate="no"><code>rustc --edition=2024 main.rs -o example
+./example</code></pre></details></section><nav class="paging"><a class="" href="/w3school/zh-Hans/rust/">课程概览</a><a href="/w3school/zh-Hans/rust/values/"><small>下一课</small>类型、绑定与函数返回值</a></nav></main><div class="course-ad-slot"></div></div>
+<footer class="site-footer" lang="zh-Hans"><a href="/about/#zh">关于 WikiFig</a><a href="/privacy/#zh">隐私政策</a></footer>
+</div>
+</body></html>

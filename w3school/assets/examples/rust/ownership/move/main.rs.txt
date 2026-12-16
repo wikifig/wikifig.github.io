@@ -1,0 +1,7 @@
+fn main() {
+    let a = String::from("sky");
+    let mut b = a;
+    let copy = b.clone();
+    b.push('!');
+    println!("{b} {copy}");
+}

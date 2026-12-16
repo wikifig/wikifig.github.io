@@ -1,0 +1,10 @@
+use std::rc::Rc;
+fn main() {
+    let a = Rc::new(String::from("station"));
+    let watcher = Rc::downgrade(&a);
+    let b = Rc::clone(&a);
+    println!("{}", Rc::strong_count(&a));
+    drop(a);
+    drop(b);
+    println!("{}", watcher.upgrade().is_some());
+}

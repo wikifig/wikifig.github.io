@@ -1,0 +1,9 @@
+use std::cell::RefCell;
+fn main() {
+    let value = RefCell::new(4);
+    let reader = value.borrow();
+    println!("{}", value.try_borrow_mut().is_err());
+    drop(reader);
+    *value.borrow_mut() += 2;
+    println!("{}", value.borrow());
+}

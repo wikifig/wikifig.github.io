@@ -1,0 +1,16 @@
+mod limit {
+    pub fn accepts(n: u8) -> bool { n <= 10 }
+
+    #[cfg(test)]
+    mod tests {
+        use super::accepts;
+        #[test]
+        fn at_limit() { assert!(accepts(10)); }
+        #[test]
+        fn above_limit() { assert!(!accepts(11)); }
+    }
+}
+fn main() {
+    let allowed = limit::accepts(10);
+    println!("{allowed}");
+}

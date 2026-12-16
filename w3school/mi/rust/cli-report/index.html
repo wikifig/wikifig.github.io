@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="mi" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="robots" content="noindex,follow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>Capstone: a streaming station report · Rust in pictures · WikiFig</title>
+<meta name="description" content="Pipe the three sample lines into this program or type them and send EOF. BufRead processes one line at a time; the map retains one total per station. BTreeMap orders the output. Try a missing comma or a nonnumeric value on line 2: the program reports its line number on stderr and returns a failure status. cargo test exercises totals, empty input and malformed data.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/en/rust/cli-report/">
+<link rel="stylesheet" href="/w3school/assets/course.css?v=0ba47d328d96">
+<link rel="stylesheet" href="/shared/site-info.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<link rel="stylesheet" href="/w3school/assets/trace.css?v=18785afce94c">
+<script defer data-manual src="/w3school/assets/vendor/prism/prism.min.js?v=2d73ef0d6ed4"></script>
+<script defer src="/w3school/assets/vendor/prism/prism-rust.min.js?v=8ca261bb9643"></script>
+<script defer src="/w3school/assets/trace.js?v=f05a47fea124"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/mi/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/mi/rust/">Rust</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/mi/rust/cli-report/">Capstone: a streaming station report</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="Whakahuahua akoranga"><i class="sidebar-icon" aria-hidden="true"></i><span>Whakahuahua akoranga</span></summary><nav aria-label="Whakahuahua akoranga"><a class="lesson-link" href="/w3school/mi/rust/"><span>Tirohanga akoranga</span></a><section><h3>Akoranga I</h3><a class="lesson-link" href="/w3school/mi/rust/cargo/"><span class="ordinal">01</span><span lang="en" dir="auto">Compile a crate with Cargo</span></a><a class="lesson-link" href="/w3school/mi/rust/values/"><span class="ordinal">02</span><span lang="en" dir="auto">Types, bindings and functions</span></a><a class="lesson-link" href="/w3school/mi/rust/loops/"><span class="ordinal">03</span><span lang="en" dir="auto">Arrays, branches and loops</span></a><a class="lesson-link" href="/w3school/mi/rust/data-models/"><span class="ordinal">04</span><span lang="en" dir="auto">Structs, enums and pattern matching</span></a><a class="lesson-link" href="/w3school/mi/rust/collections/"><span class="ordinal">05</span><span lang="en" dir="auto">Vectors, maps and entries</span></a></section><section><h3>Akoranga II</h3><a class="lesson-link" href="/w3school/mi/rust/ownership/"><span class="ordinal">06</span><span lang="en" dir="auto">Move, Copy and Clone</span></a><a class="lesson-link" href="/w3school/mi/rust/borrowing/"><span class="ordinal">07</span><span lang="en" dir="auto">Shared and exclusive borrows</span></a><a class="lesson-link" href="/w3school/mi/rust/strings/"><span class="ordinal">08</span><span lang="en" dir="auto">UTF-8, bytes and string slices</span></a><a class="lesson-link" href="/w3school/mi/rust/lifetimes/"><span class="ordinal">09</span><span lang="en" dir="auto">Lifetimes in a public signature</span></a><a class="lesson-link" href="/w3school/mi/rust/results/"><span class="ordinal">10</span><span lang="en" dir="auto">Option, Result and the ? operator</span></a><a class="lesson-link" href="/w3school/mi/rust/generics/"><span class="ordinal">11</span><span lang="en" dir="auto">Generic algorithms and trait bounds</span></a><a class="lesson-link" href="/w3school/mi/rust/traits/"><span class="ordinal">12</span><span lang="en" dir="auto">Trait objects and dynamic dispatch</span></a><a class="lesson-link" href="/w3school/mi/rust/iterators/"><span class="ordinal">13</span><span lang="en" dir="auto">Closures and lazy iterators</span></a><a class="lesson-link" href="/w3school/mi/rust/smart-pointers/"><span class="ordinal">14</span><span lang="en" dir="auto">Box, Rc and Weak</span></a><a class="lesson-link" href="/w3school/mi/rust/interior-mutability/"><span class="ordinal">15</span><span lang="en" dir="auto">Runtime borrow checking with RefCell</span></a></section><section><h3>Akoranga III</h3><a class="lesson-link" href="/w3school/mi/rust/threads/"><span class="ordinal">16</span><span lang="en" dir="auto">Scoped threads and Send / Sync</span></a><a class="lesson-link" href="/w3school/mi/rust/channels/"><span class="ordinal">17</span><span lang="en" dir="auto">Channels and end of stream</span></a><a class="lesson-link" href="/w3school/mi/rust/shared-state/"><span class="ordinal">18</span><span lang="en" dir="auto">Share a counter with Arc and Mutex</span></a><a class="lesson-link" href="/w3school/mi/rust/async-await/"><span class="ordinal">19</span><span lang="en" dir="auto">Poll, wake and resume an async task</span></a><a class="lesson-link" href="/w3school/mi/rust/modules-tests/"><span class="ordinal">20</span><span lang="en" dir="auto">Module boundaries and Cargo tests</span></a><a class="lesson-link" href="/w3school/mi/rust/macros/"><span class="ordinal">21</span><span lang="en" dir="auto">Declarative macros and repetition</span></a><a class="lesson-link" href="/w3school/mi/rust/typed-states/"><span class="ordinal">22</span><span lang="en" dir="auto">Encode valid transitions in types</span></a><a class="lesson-link" href="/w3school/mi/rust/cli-report/" aria-current="page"><span class="ordinal">23</span><span lang="en" dir="auto">Capstone: a streaming station report</span></a><div class="topic-links" role="group" aria-label="Nga kaupapa o tenei upoko" lang="en" dir="auto"><a class="" href="#aggregate">Read a stream, group values and report bad lines</a></div></section></nav></details><main class="course-content"><div class="course-translation"><span lang="en">English</span> → <button type="button" hidden>Māori</button> <a class="" href="https://translate.google.com/translate?sl=en&amp;tl=mi&amp;u=https%3A%2F%2Fwikifig.github.io%2Fw3school%2Fen%2Frust%2Fcli-report%2F">Māori · Google Translate</a></div><header class="lesson-head"><h1 lang="en" dir="auto">Capstone: a streaming station report</h1></header><section class="topic-card trace-card" id="aggregate"><h2 lang="en" dir="auto">Read a stream, group values and report bad lines</h2><p lang="en" dir="auto">Pipe the three sample lines into this program or type them and send EOF. BufRead processes one line at a time; the map retains one total per station. BTreeMap orders the output. Try a missing comma or a nonnumeric value on line 2: the program reports its line number on stderr and returns a failure status. cargo test exercises totals, empty input and malformed data.</p><div class="trace-terminal"><b>stdin</b><pre dir="ltr" translate="no">west,3
+east,5
+east,2</pre></div><div class="trace-board"><div class="trace-source"><header><strong>puna Rust</strong><a href="/w3school/assets/examples/rust/cli-report/aggregate/main.rs.txt" download="main.rs" dir="ltr">↓ main.rs</a></header><div class="source-scroll" tabindex="0" dir="ltr" role="region" aria-label="main.rs"><div class="source-lines"><pre class="line-numbers" aria-hidden="true">1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
+35
+36
+37
+38
+39
+40</pre><pre translate="no"><code class="language-rust">use std::{collections::BTreeMap, io::{self, BufRead}, process::ExitCode};
+
+fn totals(input: impl BufRead) -&gt; Result&lt;BTreeMap&lt;String, i64&gt;, String&gt; {
+    let mut sums = BTreeMap::new();
+    for (index, line) in input.lines().enumerate() {
+        let line_no = index + 1;
+        let row = line.map_err(|e| format!(&quot;line {line_no}: {e}&quot;))?;
+        let (name, raw) = row.split_once(&#x27;,&#x27;)
+            .ok_or_else(|| format!(&quot;line {line_no}: missing comma&quot;))?;
+        let station = name.trim();
+        if station.is_empty() { return Err(format!(&quot;line {line_no}: empty station&quot;)); }
+        let n = raw.trim().parse::&lt;i64&gt;()
+            .map_err(|_| format!(&quot;line {line_no}: invalid reading&quot;))?;
+        let entry = sums.entry(station.to_owned()).or_insert(0_i64);
+        *entry = entry.checked_add(n)
+            .ok_or_else(|| format!(&quot;line {line_no}: total overflow&quot;))?;
+    }
+    Ok(sums)
+}
+fn main() -&gt; ExitCode {
+    match totals(io::stdin().lock()) {
+        Ok(sums) =&gt; {
+            for (name, total) in sums { println!(&quot;{name} {total}&quot;); }
+            ExitCode::SUCCESS
+        }
+        Err(message) =&gt; { eprintln!(&quot;{message}&quot;); ExitCode::FAILURE }
+    }
+}
+#[cfg(test)]
+mod tests {
+    use super::*;
+    #[test]
+    fn merge() { assert_eq!(totals(&amp;b&quot;A,3\nA,4&quot;[..]).unwrap()[&quot;A&quot;], 7); }
+    #[test]
+    fn empty() { assert!(totals(&amp;b&quot;&quot;[..]).unwrap().is_empty()); }
+    #[test]
+    fn bad_row() {
+        assert_eq!(totals(&amp;b&quot;A,1\nB,x&quot;[..]).unwrap_err(), &quot;line 2: invalid reading&quot;);
+    }
+}</code></pre></div></div></div><div class="trace-display"><div aria-live="polite"><div class="trace-frame"><strong>Hipanga 1 / 5</strong><code class="trace-instruction" dir="ltr" translate="no">match totals</code><dl class="trace-cells" dir="ltr" translate="no"><div class="trace-stream"><dt>stdin</dt><dd><pre>west,3
+east,5
+east,2</pre></dd></div></dl></div><div class="trace-frame"><strong>Hipanga 2 / 5</strong><code class="trace-instruction" dir="ltr" translate="no">*entry = entry.checked_add</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>line_no</dt><dd>1</dd></div><div><dt>sums</dt><dd>{west: 3}</dd></div></dl></div><div class="trace-frame"><strong>Hipanga 3 / 5</strong><code class="trace-instruction" dir="ltr" translate="no">*entry = entry.checked_add</code><dl class="trace-cells" dir="ltr" translate="no"><div class="trace-change"><dt>line_no</dt><dd><small>1 → </small>2</dd></div><div class="trace-change"><dt>sums</dt><dd><small>{west: 3} → </small>{east: 5, west: 3}</dd></div></dl></div><div class="trace-frame"><strong>Hipanga 4 / 5</strong><code class="trace-instruction" dir="ltr" translate="no">*entry = entry.checked_add</code><dl class="trace-cells" dir="ltr" translate="no"><div class="trace-change"><dt>line_no</dt><dd><small>2 → </small>3</dd></div><div class="trace-change"><dt>sums</dt><dd><small>{east: 5, west: 3} → </small>{east: 7, west: 3}</dd></div></dl></div><div class="trace-frame"><strong>Hipanga 5 / 5</strong><code class="trace-instruction" dir="ltr" translate="no">for (name, total)</code><dl class="trace-cells" dir="ltr" translate="no"><div class="trace-stream"><dt>stdout</dt><dd><pre>east 7
+west 3</pre></dd></div></dl></div></div><div class="trace-controls" hidden><button type="button" data-back aria-label="Hipanga −1">‹</button><div class="trace-steps"><button type="button" data-line="21" aria-label="Hipanga 1 · match totals" title="Hipanga 1 · match totals" aria-pressed="false">01</button><button type="button" data-line="15" aria-label="Hipanga 2 · *entry = entry.checked_add" title="Hipanga 2 · *entry = entry.checked_add" aria-pressed="false">02</button><button type="button" data-line="15" aria-label="Hipanga 3 · *entry = entry.checked_add" title="Hipanga 3 · *entry = entry.checked_add" aria-pressed="false">03</button><button type="button" data-line="15" aria-label="Hipanga 4 · *entry = entry.checked_add" title="Hipanga 4 · *entry = entry.checked_add" aria-pressed="false">04</button><button type="button" data-line="23" aria-label="Hipanga 5 · for (name, total)" title="Hipanga 5 · for (name, total)" aria-pressed="false">05</button></div><button type="button" data-forward aria-label="Hipanga +1">›</button></div></div></div><details class="trace-output"><summary>Whakaatu hua</summary><div class="trace-terminal"><b>stdout</b><pre dir="ltr" translate="no">east 7
+west 3</pre></div></details><details class="trace-run"><summary>Whakaatu hua</summary><pre class="trace-command" dir="ltr" translate="no"><code>rustc --edition=2024 main.rs -o example
+./example</code></pre></details></section><nav class="paging"><a href="/w3school/mi/rust/typed-states/"><small>Akoranga o mua</small><span lang="en" dir="auto">Encode valid transitions in types</span></a><a class="" href="/w3school/mi/rust/">Tirohanga akoranga</a></nav></main><div class="course-ad-slot"></div></div>
+<footer class="site-footer" lang="en" dir="ltr"><a href="/about/">About WikiFig</a><a href="/privacy/">Privacy policy</a></footer>
+</div>
+</body></html>

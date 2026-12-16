@@ -1,0 +1,13 @@
+struct Reading { value: i32 }
+enum Event { Value(Reading), Missing }
+fn score(event: Event) -> i32 {
+    match event {
+        Event::Value(Reading { value }) => value,
+        Event::Missing => 0,
+    }
+}
+fn main() {
+    let a = score(Event::Value(Reading { value: 7 }));
+    let b = score(Event::Missing);
+    println!("{a} {b}");
+}

@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="nus" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="google-adsense-account" content="ca-pub-7821784469210490">
+<meta name="robots" content="noindex,follow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<title>Generic algorithms and trait bounds · Rust in pictures · WikiFig</title>
+<meta name="description" content="T: Ord supplies a total ordering, while Option covers the empty slice. Returning &amp;T lets this algorithm work with owned Strings without copying their bytes. Try the same function with an empty integer slice.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/en/rust/generics/">
+<link rel="stylesheet" href="/w3school/assets/course.css?v=0ba47d328d96">
+<link rel="stylesheet" href="/shared/site-info.css">
+<link rel="stylesheet" href="/shared/i18n/picker.css">
+<script type="module" src="/w3school/assets/navigation.js"></script>
+<link rel="stylesheet" href="/w3school/assets/trace.css?v=18785afce94c">
+<script defer data-manual src="/w3school/assets/vendor/prism/prism.min.js?v=2d73ef0d6ed4"></script>
+<script defer src="/w3school/assets/vendor/prism/prism-rust.min.js?v=8ca261bb9643"></script>
+<script defer src="/w3school/assets/trace.js?v=f05a47fea124"></script>
+</head>
+<body>
+<div class="shell">
+<header class="site-head">
+<a class="brand" href="/" lang="en" dir="ltr"><i class="mark" aria-hidden="true"></i>WikiFig</a>
+<div class="language-picker" hidden>
+          <button type="button" class="language-trigger" aria-expanded="false" aria-controls="languages-panel">
+            <span class="globe-icon" aria-hidden="true"></span><bdi class="current-language"></bdi><i class="chevron" aria-hidden="true"></i>
+          </button>
+          <div id="languages-panel" hidden>
+            <div class="search-field">
+              <i class="search-icon" aria-hidden="true"></i>
+              <input type="search" id="language-search" dir="auto" autocomplete="off" spellcheck="false">
+              <output id="language-count" for="language-search" aria-live="polite"></output>
+            </div>
+            <ul class="language-list"></ul>
+          </div>
+        </div>
+
+</header>
+<nav class="crumbs"><a class="" href="/w3school/nus/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/nus/rust/">Rust</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/nus/rust/generics/">Generic algorithms and trait bounds</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="Kä ŋi̱i̱cdɛ"><i class="sidebar-icon" aria-hidden="true"></i><span>Kä ŋi̱i̱cdɛ</span></summary><nav aria-label="Kä ŋi̱i̱cdɛ"><a class="lesson-link" href="/w3school/nus/rust/"><span>Guäc ŋi̱i̱cä</span></a><section><h3>Ŋi̱i̱cni̱ I</h3><a class="lesson-link" href="/w3school/nus/rust/cargo/"><span class="ordinal">01</span><span lang="en" dir="auto">Compile a crate with Cargo</span></a><a class="lesson-link" href="/w3school/nus/rust/values/"><span class="ordinal">02</span><span lang="en" dir="auto">Types, bindings and functions</span></a><a class="lesson-link" href="/w3school/nus/rust/loops/"><span class="ordinal">03</span><span lang="en" dir="auto">Arrays, branches and loops</span></a><a class="lesson-link" href="/w3school/nus/rust/data-models/"><span class="ordinal">04</span><span lang="en" dir="auto">Structs, enums and pattern matching</span></a><a class="lesson-link" href="/w3school/nus/rust/collections/"><span class="ordinal">05</span><span lang="en" dir="auto">Vectors, maps and entries</span></a></section><section><h3>Ŋi̱i̱cni̱ II</h3><a class="lesson-link" href="/w3school/nus/rust/ownership/"><span class="ordinal">06</span><span lang="en" dir="auto">Move, Copy and Clone</span></a><a class="lesson-link" href="/w3school/nus/rust/borrowing/"><span class="ordinal">07</span><span lang="en" dir="auto">Shared and exclusive borrows</span></a><a class="lesson-link" href="/w3school/nus/rust/strings/"><span class="ordinal">08</span><span lang="en" dir="auto">UTF-8, bytes and string slices</span></a><a class="lesson-link" href="/w3school/nus/rust/lifetimes/"><span class="ordinal">09</span><span lang="en" dir="auto">Lifetimes in a public signature</span></a><a class="lesson-link" href="/w3school/nus/rust/results/"><span class="ordinal">10</span><span lang="en" dir="auto">Option, Result and the ? operator</span></a><a class="lesson-link" href="/w3school/nus/rust/generics/" aria-current="page"><span class="ordinal">11</span><span lang="en" dir="auto">Generic algorithms and trait bounds</span></a><div class="topic-links" role="group" aria-label="Ci̱o̱o̱k tin te rɛy cio̱tdä ɛmɛ" lang="en" dir="auto"><a class="" href="#maximum">Return a reference without cloning</a></div><a class="lesson-link" href="/w3school/nus/rust/traits/"><span class="ordinal">12</span><span lang="en" dir="auto">Trait objects and dynamic dispatch</span></a><a class="lesson-link" href="/w3school/nus/rust/iterators/"><span class="ordinal">13</span><span lang="en" dir="auto">Closures and lazy iterators</span></a><a class="lesson-link" href="/w3school/nus/rust/smart-pointers/"><span class="ordinal">14</span><span lang="en" dir="auto">Box, Rc and Weak</span></a><a class="lesson-link" href="/w3school/nus/rust/interior-mutability/"><span class="ordinal">15</span><span lang="en" dir="auto">Runtime borrow checking with RefCell</span></a></section><section><h3>Ŋi̱i̱cni̱ III</h3><a class="lesson-link" href="/w3school/nus/rust/threads/"><span class="ordinal">16</span><span lang="en" dir="auto">Scoped threads and Send / Sync</span></a><a class="lesson-link" href="/w3school/nus/rust/channels/"><span class="ordinal">17</span><span lang="en" dir="auto">Channels and end of stream</span></a><a class="lesson-link" href="/w3school/nus/rust/shared-state/"><span class="ordinal">18</span><span lang="en" dir="auto">Share a counter with Arc and Mutex</span></a><a class="lesson-link" href="/w3school/nus/rust/async-await/"><span class="ordinal">19</span><span lang="en" dir="auto">Poll, wake and resume an async task</span></a><a class="lesson-link" href="/w3school/nus/rust/modules-tests/"><span class="ordinal">20</span><span lang="en" dir="auto">Module boundaries and Cargo tests</span></a><a class="lesson-link" href="/w3school/nus/rust/macros/"><span class="ordinal">21</span><span lang="en" dir="auto">Declarative macros and repetition</span></a><a class="lesson-link" href="/w3school/nus/rust/typed-states/"><span class="ordinal">22</span><span lang="en" dir="auto">Encode valid transitions in types</span></a><a class="lesson-link" href="/w3school/nus/rust/cli-report/"><span class="ordinal">23</span><span lang="en" dir="auto">Capstone: a streaming station report</span></a></section></nav></details><main class="course-content"><div class="course-translation"><span lang="en">English</span> → <button type="button" hidden>Thok Naath</button> <a class="" href="https://translate.google.com/translate?sl=en&amp;tl=nus&amp;u=https%3A%2F%2Fwikifig.github.io%2Fw3school%2Fen%2Frust%2Fgenerics%2F">Thok Naath · Google Translate</a></div><header class="lesson-head"><h1 lang="en" dir="auto">Generic algorithms and trait bounds</h1></header><section class="topic-card trace-card" id="maximum"><h2 lang="en" dir="auto">Return a reference without cloning</h2><p lang="en" dir="auto">T: Ord supplies a total ordering, while Option covers the empty slice. Returning &amp;T lets this algorithm work with owned Strings without copying their bytes. Try the same function with an empty integer slice.</p><div class="trace-board"><div class="trace-source"><header><strong>Rust gua̱a̱th in tuɔɔkɛ thi̱n</strong><a href="/w3school/assets/examples/rust/generics/maximum/main.rs.txt" download="main.rs" dir="ltr">↓ main.rs</a></header><div class="source-scroll" tabindex="0" dir="ltr" role="region" aria-label="main.rs"><div class="source-lines"><pre class="line-numbers" aria-hidden="true">1
+2
+3
+4
+5
+6
+7
+8</pre><pre translate="no"><code class="language-rust">fn largest&lt;T: Ord&gt;(items: &amp;[T]) -&gt; Option&lt;&amp;T&gt; {
+    items.iter().max()
+}
+fn main() {
+    let names = [String::from(&quot;east&quot;), String::from(&quot;west&quot;)];
+    let winner = largest(&amp;names).unwrap();
+    println!(&quot;{winner} {:?}&quot;, largest::&lt;i32&gt;(&amp;[]));
+}</code></pre></div></div></div><div class="trace-display"><div aria-live="polite"><div class="trace-frame"><strong>Ka̱a̱th 1 / 4</strong><code class="trace-instruction" dir="ltr" translate="no">let names</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>names</dt><dd><span class="trace-array"><b>east</b><b>west</b></span></dd></div></dl></div><div class="trace-frame"><strong>Ka̱a̱th 2 / 4</strong><code class="trace-instruction" dir="ltr" translate="no">items.iter().max()</code><dl class="trace-cells" dir="ltr" translate="no"><div><dt>T</dt><dd>String</dd></div><div><dt>return</dt><dd><span class="trace-pointer">→ <b>names[1]</b></span></dd></div></dl></div><div class="trace-frame"><strong>Ka̱a̱th 3 / 4</strong><code class="trace-instruction" dir="ltr" translate="no">largest::&lt;i32&gt;</code><dl class="trace-cells" dir="ltr" translate="no"><div class="trace-change"><dt>T</dt><dd><small>String → </small>i32</dd></div><div class="trace-change"><dt>return</dt><dd><small>→ names[1] → </small>None</dd></div></dl></div><div class="trace-frame"><strong>Ka̱a̱th 4 / 4</strong><code class="trace-instruction" dir="ltr" translate="no">println!</code><dl class="trace-cells" dir="ltr" translate="no"><div class="trace-stream"><dt>stdout</dt><dd><pre>west None</pre></dd></div></dl></div></div><div class="trace-controls" hidden><button type="button" data-back aria-label="Ka̱a̱th −1">‹</button><div class="trace-steps"><button type="button" data-line="5" aria-label="Ka̱a̱th 1 · let names" title="Ka̱a̱th 1 · let names" aria-pressed="false">01</button><button type="button" data-line="2" aria-label="Ka̱a̱th 2 · items.iter().max()" title="Ka̱a̱th 2 · items.iter().max()" aria-pressed="false">02</button><button type="button" data-line="7" aria-label="Ka̱a̱th 3 · largest::&lt;i32&gt;" title="Ka̱a̱th 3 · largest::&lt;i32&gt;" aria-pressed="false">03</button><button type="button" data-line="7" aria-label="Ka̱a̱th 4 · println!" title="Ka̱a̱th 4 · println!" aria-pressed="false">04</button></div><button type="button" data-forward aria-label="Ka̱a̱th +1">›</button></div></div></div><details class="trace-output"><summary>Nyuɔ̱th min ci̱ ben raar</summary><div class="trace-terminal"><b>stdout</b><pre dir="ltr" translate="no">west None</pre></div></details><details class="trace-run"><summary>Nyuɔ̱th min ci̱ ben raar</summary><pre class="trace-command" dir="ltr" translate="no"><code>rustc --edition=2024 main.rs -o example
+./example</code></pre></details></section><nav class="paging"><a href="/w3school/nus/rust/results/"><small>Ŋi̱i̱c ëë nhiam</small><span lang="en" dir="auto">Option, Result and the ? operator</span></a><a href="/w3school/nus/rust/traits/"><small>Ŋi̱i̱c in dɔ̱ŋ</small><span lang="en" dir="auto">Trait objects and dynamic dispatch</span></a></nav></main><div class="course-ad-slot"></div></div>
+<footer class="site-footer" lang="en" dir="ltr"><a href="/about/">About WikiFig</a><a href="/privacy/">Privacy policy</a></footer>
+</div>
+</body></html>

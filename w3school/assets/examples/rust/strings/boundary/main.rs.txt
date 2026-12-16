@@ -1,0 +1,6 @@
+fn main() {
+    let text = "éa";
+    let first = text.get(..1);
+    let second = text.get(..2);
+    println!("{} {} {first:?} {second:?}", text.len(), text.chars().count());
+}

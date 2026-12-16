@@ -1,0 +1,8 @@
+fn main() {
+    let mut data = [2, 4, 6];
+    let before = data[0];
+    let (left, right) = data.split_at_mut(1);
+    left[0] += 1;
+    right[0] += 10;
+    println!("{before} -> {data:?}");
+}

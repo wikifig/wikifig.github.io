@@ -5,6 +5,8 @@ from pathlib import Path
 import subprocess
 from tempfile import TemporaryDirectory
 
+from trace_course import SUFFIXES
+
 COURSES = Path(__file__).resolve().parent / 'courses'
 GO_ENV = dict(os.environ, GOWORK='off')
 
@@ -13,14 +15,14 @@ def check():
     with TemporaryDirectory(prefix='wikifig-programs-') as folder:
         workspace = Path(folder)
         jobs = []
-        for slug in ('c', 'cpp', 'go'):
+        for slug in SUFFIXES:
             course = json.loads((COURSES / slug / 'course.json').read_text())
             for lesson in course['lessons']:
                 for topic in lesson['topics']:
                     key = f'{slug}/{lesson["id"]}/{topic["id"]}'
                     directory = workspace / key
                     directory.mkdir(parents=True)
-                    source = directory / ('main.' + slug)
+                    source = directory / ('main.' + SUFFIXES[slug])
                     source.write_text(topic['code'].rstrip() + '\n')
                     if any(not state['at'] or state['at'] not in topic['code'] for state in topic['states']):
                         raise ValueError(f'{key}: trace refers to missing source text')
@@ -32,6 +34,8 @@ def check():
         for slug, key, directory, filename, topic in jobs:
             if slug == 'go':
                 compile_cmd = ['go', 'build', '-mod=readonly', '-o', 'example', filename]
+            elif slug == 'rust':
+                compile_cmd = ['rustc', '--edition=2024', '-Dwarnings', filename, '-o', 'example']
             else:
                 compiler, standard = ('cc', 'c17') if slug == 'c' else ('c++', 'c++17')
                 compile_cmd = [compiler, '-std=' + standard, '-Wall', '-Wextra', '-Werror', '-pedantic',
