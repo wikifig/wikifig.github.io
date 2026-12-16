@@ -3,12 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="google-adsense-account" content="ca-pub-7821784469210490">
-<meta name="robots" content="noindex,follow">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#f5f4ed">
-<title>Wait for a promise · JavaScript in pictures · WikiFig</title>
-<meta name="description" content="Click Run. The listener displays Pending, pauses at await, then displays Ready after the timer resolves the promise. Increase 600 to 2000 to make the pause easier to see.">
-<link rel="canonical" href="https://wikifig.github.io/w3school/en/javascript/async/">
+<title>약속을 기다려라 · 그림으로 배우는 JavaScript · WikiFig</title>
+<meta name="description" content="실행을 클릭합니다. 리스너는 Pending를 표시하고 await에서 일시 중지한 다음 타이머가 Promise를 해결한 후 Ready를 표시합니다. 일시 정지를 더 쉽게 보려면 600을 2000으로 늘리십시오.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/ko/javascript/async/">
 <link rel="stylesheet" href="/w3school/assets/course.css">
 <link rel="stylesheet" href="/shared/site-info.css">
 <link rel="stylesheet" href="/shared/i18n/picker.css">
@@ -35,10 +34,10 @@
         </div>
 
 </header>
-<nav class="crumbs"><a class="" href="/w3school/ko/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/ko/javascript/">JavaScript</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/ko/javascript/async/">Wait for a promise</a></nav>
-<div class="course-layout"><details class="course-sidebar" open><summary title="코스개요"><i class="sidebar-icon" aria-hidden="true"></i><span>코스개요</span></summary><nav aria-label="코스개요"><a class="lesson-link" href="/w3school/ko/javascript/"><span>코스 개요</span></a><section><h3>시작하기</h3><a class="lesson-link" href="/w3school/ko/javascript/values/"><span class="ordinal">01</span><span lang="en" dir="auto">Read numbers from an input</span></a><a class="lesson-link" href="/w3school/ko/javascript/conditions/"><span class="ordinal">02</span><span lang="en" dir="auto">Choose a branch</span></a><a class="lesson-link" href="/w3school/ko/javascript/functions/"><span class="ordinal">03</span><span lang="en" dir="auto">Pass values into a function</span></a><a class="lesson-link" href="/w3school/ko/javascript/arrays/"><span class="ordinal">04</span><span lang="en" dir="auto">Filter an array</span></a></section><section><h3>언어 활용</h3><a class="lesson-link" href="/w3school/ko/javascript/dom-events/"><span class="ordinal">05</span><span lang="en" dir="auto">Update the DOM on a click</span></a><a class="lesson-link" href="/w3school/ko/javascript/async/" aria-current="page"><span class="ordinal">06</span><span lang="en" dir="auto">Wait for a promise</span></a><div class="topic-links" role="group" aria-label="이 장의 주제" lang="en" dir="auto"><a class="" href="#wait">Observe a pending result</a></div></section><section><h3>프로젝트와 연습</h3><a class="lesson-link" href="/w3school/ko/javascript/course-filter/"><span class="ordinal">07</span><span lang="en" dir="auto">Build a live course filter</span></a></section></nav></details><main class="course-content"><div class="course-translation"><span lang="en">English</span> → <button type="button" hidden>한국어</button> <a class="" href="https://translate.google.com/translate?sl=en&amp;tl=ko&amp;u=https%3A%2F%2Fwikifig.github.io%2Fw3school%2Fen%2Fjavascript%2Fasync%2F">한국어 · Google Translate</a></div><header class="lesson-head"><h1 lang="en" dir="ltr">Wait for a promise</h1></header><article lang="en" dir="ltr"><section class="topic-card" id="wait">
-  <h2>Observe a pending result</h2>
-  <ol class="resource-flow" dir="ltr" translate="no"><li><span>click</span></li><li><span>await</span></li><li class="flow-focus"><span>Ready</span></li></ol><p>Click Run. The listener displays Pending, pauses at await, then displays Ready after the timer resolves the promise. Increase 600 to 2000 to make the pause easier to see.</p>
+<nav class="crumbs"><a class="" href="/w3school/ko/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/ko/javascript/">JavaScript</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/ko/javascript/async/">약속을 기다려라</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="코스개요"><i class="sidebar-icon" aria-hidden="true"></i><span>코스개요</span></summary><nav aria-label="코스개요"><a class="lesson-link" href="/w3school/ko/javascript/"><span>코스 개요</span></a><section><h3>가치와 결정</h3><a class="lesson-link" href="/w3school/ko/javascript/values/"><span class="ordinal">01</span><span>입력에서 숫자 읽기</span></a><a class="lesson-link" href="/w3school/ko/javascript/conditions/"><span class="ordinal">02</span><span>지점을 선택하세요</span></a><a class="lesson-link" href="/w3school/ko/javascript/functions/"><span class="ordinal">03</span><span>함수에 값 전달</span></a><a class="lesson-link" href="/w3school/ko/javascript/arrays/"><span class="ordinal">04</span><span>배열 필터링</span></a></section><section><h3>변경 사항에 응답</h3><a class="lesson-link" href="/w3school/ko/javascript/dom-events/"><span class="ordinal">05</span><span>클릭으로 DOM 업데이트</span></a><a class="lesson-link" href="/w3school/ko/javascript/async/" aria-current="page"><span class="ordinal">06</span><span>약속을 기다려라</span></a><div class="topic-links" role="group" aria-label="이 장의 주제"><a class="" href="#wait">대기 중인 결과 관찰</a></div></section><section><h3>코스 필터 구축</h3><a class="lesson-link" href="/w3school/ko/javascript/course-filter/"><span class="ordinal">07</span><span>실시간 코스 필터 구축</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>약속을 기다려라</h1></header><section class="topic-card" id="wait">
+  <h2>대기 중인 결과 관찰</h2>
+  <ol class="resource-flow" dir="ltr" translate="no"><li><span>click</span></li><li><span>await</span></li><li class="flow-focus"><span>Ready</span></li></ol><p>실행을 클릭합니다. 리스너는 Pending를 표시하고 await에서 일시 중지한 다음 타이머가 Promise를 해결한 후 Ready를 표시합니다. 일시 정지를 더 쉽게 보려면 600을 2000으로 늘리십시오.</p>
   <div class="topic-example">
     <div class="topic-source"><h3>HTML + JavaScript</h3><pre dir="ltr"><code>&lt;button&gt;Run&lt;/button&gt; &lt;output&gt;Idle&lt;/output&gt;
 &lt;script&gt;
@@ -52,10 +51,10 @@
     button.disabled = false;
   });
 &lt;/script&gt;</code></pre><div class="topic-editor" hidden data-edit="HTML 편집" data-run="결과 표시" data-retry="다시 시도하세요"><textarea aria-label="HTML 편집" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTML 편집</button><button type="button" data-reset-topic>재설정</button></div></div>
-    <div class="topic-result"><h3>브라우저 미리보기</h3><iframe title="Observe a pending result · 브라우저 미리보기" src="/w3school/assets/demos/javascript/async/wait.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+    <div class="topic-result"><h3>브라우저 미리보기</h3><iframe title="대기 중인 결과 관찰 · 브라우저 미리보기" src="/w3school/assets/demos/javascript/async/wait.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
   </div>
 </section>
-</article><p class="reference">주제 참조 · <a class="" href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/async_function">MDN Web Docs</a></p><nav class="paging"><a href="/w3school/ko/javascript/dom-events/"><small>이전 수업</small><span lang="en" dir="auto">Update the DOM on a click</span></a><a href="/w3school/ko/javascript/course-filter/"><small>다음 수업</small><span lang="en" dir="auto">Build a live course filter</span></a></nav></main><div class="course-ad-slot"></div></div>
+<p class="reference">주제 참조 · <a class="" href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/async_function">MDN Web Docs</a></p><nav class="paging"><a href="/w3school/ko/javascript/dom-events/"><small>이전 수업</small>클릭으로 DOM 업데이트</a><a href="/w3school/ko/javascript/course-filter/"><small>다음 수업</small>실시간 코스 필터 구축</a></nav></main><div class="course-ad-slot"></div></div>
 <footer class="site-footer" lang="en" dir="ltr"><a href="/about/">About WikiFig</a><a href="/privacy/">Privacy policy</a></footer>
 </div>
 </body></html>

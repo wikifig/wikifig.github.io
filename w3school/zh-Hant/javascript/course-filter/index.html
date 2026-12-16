@@ -3,12 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="google-adsense-account" content="ca-pub-7821784469210490">
-<meta name="robots" content="noindex,follow">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#f5f4ed">
-<title>Build a live course filter · JavaScript in pictures · WikiFig</title>
-<meta name="description" content="Type s to match CSS and JavaScript. Case is ignored because both the query and the names are converted to lowercase. Try a query with no matches, then clear the field to restore all three courses.">
-<link rel="canonical" href="https://wikifig.github.io/w3school/en/javascript/course-filter/">
+<title>實作：輸入時篩選課程 · JavaScript 圖解教程 · WikiFig</title>
+<meta name="description" content="輸入 s，結果中會留下 CSS 和 JavaScript。查詢詞與課程名都轉成了小寫，所以輸入大寫 S 也會得到相同結果。試一個沒有匹配的詞，再清空輸入框，觀察三門課重新出現。">
+<link rel="canonical" href="https://wikifig.github.io/w3school/zh-Hant/javascript/course-filter/">
 <link rel="stylesheet" href="/w3school/assets/course.css">
 <link rel="stylesheet" href="/shared/site-info.css">
 <link rel="stylesheet" href="/shared/i18n/picker.css">
@@ -35,10 +34,10 @@
         </div>
 
 </header>
-<nav class="crumbs"><a class="" href="/w3school/zh-Hant/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/zh-Hant/javascript/">JavaScript</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/zh-Hant/javascript/course-filter/">Build a live course filter</a></nav>
-<div class="course-layout"><details class="course-sidebar" open><summary title="課程目錄"><i class="sidebar-icon" aria-hidden="true"></i><span>課程目錄</span></summary><nav aria-label="課程目錄"><a class="lesson-link" href="/w3school/zh-Hant/javascript/"><span>課程概覽</span></a><section><h3>基礎入門</h3><a class="lesson-link" href="/w3school/zh-Hant/javascript/values/"><span class="ordinal">01</span><span lang="en" dir="auto">Read numbers from an input</span></a><a class="lesson-link" href="/w3school/zh-Hant/javascript/conditions/"><span class="ordinal">02</span><span lang="en" dir="auto">Choose a branch</span></a><a class="lesson-link" href="/w3school/zh-Hant/javascript/functions/"><span class="ordinal">03</span><span lang="en" dir="auto">Pass values into a function</span></a><a class="lesson-link" href="/w3school/zh-Hant/javascript/arrays/"><span class="ordinal">04</span><span lang="en" dir="auto">Filter an array</span></a></section><section><h3>進階用法</h3><a class="lesson-link" href="/w3school/zh-Hant/javascript/dom-events/"><span class="ordinal">05</span><span lang="en" dir="auto">Update the DOM on a click</span></a><a class="lesson-link" href="/w3school/zh-Hant/javascript/async/"><span class="ordinal">06</span><span lang="en" dir="auto">Wait for a promise</span></a></section><section><h3>項目與練習</h3><a class="lesson-link" href="/w3school/zh-Hant/javascript/course-filter/" aria-current="page"><span class="ordinal">07</span><span lang="en" dir="auto">Build a live course filter</span></a><div class="topic-links" role="group" aria-label="本章知識點" lang="en" dir="auto"><a class="" href="#search">Connect input, data and output</a></div></section></nav></details><main class="course-content"><div class="course-translation"><span lang="en">English</span> → <button type="button" hidden>繁體中文</button> <a class="" href="https://translate.google.com/translate?sl=en&amp;tl=zh-Hant&amp;u=https%3A%2F%2Fwikifig.github.io%2Fw3school%2Fen%2Fjavascript%2Fcourse-filter%2F">繁體中文 · Google Translate</a></div><header class="lesson-head"><h1 lang="en" dir="ltr">Build a live course filter</h1></header><article lang="en" dir="ltr"><section class="topic-card" id="search">
-  <h2>Connect input, data and output</h2>
-  <ol class="resource-flow" dir="ltr" translate="no"><li><span>input: S</span></li><li><span>filter + includes</span></li><li class="flow-focus"><span>CSS · JavaScript</span></li></ol><p>Type s to match CSS and JavaScript. Case is ignored because both the query and the names are converted to lowercase. Try a query with no matches, then clear the field to restore all three courses.</p>
+<nav class="crumbs"><a class="" href="/w3school/zh-Hant/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/zh-Hant/javascript/">JavaScript</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/zh-Hant/javascript/course-filter/">實作：輸入時篩選課程</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="課程目錄"><i class="sidebar-icon" aria-hidden="true"></i><span>課程目錄</span></summary><nav aria-label="課程目錄"><a class="lesson-link" href="/w3school/zh-Hant/javascript/"><span>課程概覽</span></a><section><h3>值與判斷</h3><a class="lesson-link" href="/w3school/zh-Hant/javascript/values/"><span class="ordinal">01</span><span>輸入值、字符串與數字</span></a><a class="lesson-link" href="/w3school/zh-Hant/javascript/conditions/"><span class="ordinal">02</span><span>條件判斷與邊界值</span></a><a class="lesson-link" href="/w3school/zh-Hant/javascript/functions/"><span class="ordinal">03</span><span>函數的參數與返回值</span></a><a class="lesson-link" href="/w3school/zh-Hant/javascript/arrays/"><span class="ordinal">04</span><span>用數組篩選數據</span></a></section><section><h3>響應頁面變化</h3><a class="lesson-link" href="/w3school/zh-Hant/javascript/dom-events/"><span class="ordinal">05</span><span>DOM 與點擊事件</span></a><a class="lesson-link" href="/w3school/zh-Hant/javascript/async/"><span class="ordinal">06</span><span>Promise 與異步更新</span></a></section><section><h3>製作課程篩選器</h3><a class="lesson-link" href="/w3school/zh-Hant/javascript/course-filter/" aria-current="page"><span class="ordinal">07</span><span>實作：輸入時篩選課程</span></a><div class="topic-links" role="group" aria-label="本章知識點"><a class="" href="#search">把輸入框、數組和結果連起來</a></div></section></nav></details><main class="course-content"><header class="lesson-head"><h1>實作：輸入時篩選課程</h1></header><section class="topic-card" id="search">
+  <h2>把輸入框、數組和結果連起來</h2>
+  <ol class="resource-flow" dir="ltr" translate="no"><li><span>input: S</span></li><li><span>filter + includes</span></li><li class="flow-focus"><span>CSS · JavaScript</span></li></ol><p>輸入 s，結果中會留下 CSS 和 JavaScript。查詢詞與課程名都轉成了小寫，所以輸入大寫 S 也會得到相同結果。試一個沒有匹配的詞，再清空輸入框，觀察三門課重新出現。</p>
   <div class="topic-example">
     <div class="topic-source"><h3>HTML + JavaScript</h3><pre dir="ltr"><code>&lt;label&gt;Search &lt;input type=&quot;search&quot;&gt;&lt;/label&gt;
 &lt;p&gt;&lt;output&gt;&lt;/output&gt;&lt;/p&gt;
@@ -55,10 +54,10 @@
   field.addEventListener(&#x27;input&#x27;, render);
   render();
 &lt;/script&gt;</code></pre><div class="topic-editor" hidden data-edit="編輯 HTML" data-run="查看效果" data-retry="再試一次"><textarea aria-label="編輯 HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>編輯 HTML</button><button type="button" data-reset-topic>重置</button></div></div>
-    <div class="topic-result"><h3>瀏覽器預覽</h3><iframe title="Connect input, data and output · 瀏覽器預覽" src="/w3school/assets/demos/javascript/course-filter/search.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+    <div class="topic-result"><h3>瀏覽器預覽</h3><iframe title="把輸入框、數組和結果連起來 · 瀏覽器預覽" src="/w3school/assets/demos/javascript/course-filter/search.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
   </div>
 </section>
-</article><p class="reference">選題參考 · <a class="" href="https://developer.mozilla.org/en-US/docs/Web/API/Element/input_event">MDN Web Docs</a></p><nav class="paging"><a href="/w3school/zh-Hant/javascript/async/"><small>上一課</small><span lang="en" dir="auto">Wait for a promise</span></a><a class="" href="/w3school/zh-Hant/javascript/">課程概覽</a></nav></main><div class="course-ad-slot"></div></div>
+<p class="reference">選題參考 · <a class="" href="https://developer.mozilla.org/en-US/docs/Web/API/Element/input_event">MDN Web Docs</a></p><nav class="paging"><a href="/w3school/zh-Hant/javascript/async/"><small>上一課</small>Promise 與異步更新</a><a class="" href="/w3school/zh-Hant/javascript/">課程概覽</a></nav></main><div class="course-ad-slot"></div></div>
 <footer class="site-footer" lang="zh-Hant"><a href="/about/#zh">關於 WikiFig</a><a href="/privacy/#zh">隱私政策</a></footer>
 </div>
 </body></html>

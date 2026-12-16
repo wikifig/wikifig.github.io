@@ -3,12 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="google-adsense-account" content="ca-pub-7821784469210490">
-<meta name="robots" content="noindex,follow">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#f5f4ed">
-<title>Measure the box model · CSS in pictures · WikiFig</title>
-<meta name="description" content="The first box is 120 + 2 × 10 + 2 × 2 = 144px wide. The second includes padding and borders within 120px. Change padding to 20px and predict which outer edge moves.">
-<link rel="canonical" href="https://wikifig.github.io/w3school/en/css/box-model/">
+<title>ວັດແທກຮູບແບບກ່ອງ · CSS ໃນຮູບ · WikiFig</title>
+<meta name="description" content="ກ່ອງທໍາອິດແມ່ນ 120 + 2 × 10 + 2 × 2 = 144px ກວ້າງ. ອັນທີສອງປະກອບມີ padding ແລະຂອບພາຍໃນ 120px. ປ່ຽນ padding ເປັນ 20px ແລະຄາດຄະເນວ່າຂອບນອກຍ້າຍອອກ.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/lo/css/box-model/">
 <link rel="stylesheet" href="/w3school/assets/course.css">
 <link rel="stylesheet" href="/shared/site-info.css">
 <link rel="stylesheet" href="/shared/i18n/picker.css">
@@ -35,10 +34,10 @@
         </div>
 
 </header>
-<nav class="crumbs"><a class="" href="/w3school/lo/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/lo/css/">CSS</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/lo/css/box-model/">Measure the box model</a></nav>
-<div class="course-layout"><details class="course-sidebar" open><summary title="ໂຄງຮ່າງຫຼັກສູດ"><i class="sidebar-icon" aria-hidden="true"></i><span>ໂຄງຮ່າງຫຼັກສູດ</span></summary><nav aria-label="ໂຄງຮ່າງຫຼັກສູດ"><a class="lesson-link" href="/w3school/lo/css/"><span>ພາບລວມຂອງຫຼັກສູດ</span></a><section><h3>ບົດຮຽນ I</h3><a class="lesson-link" href="/w3school/lo/css/selectors/"><span class="ordinal">01</span><span lang="en" dir="auto">Match elements with selectors</span></a><a class="lesson-link" href="/w3school/lo/css/cascade/"><span class="ordinal">02</span><span lang="en" dir="auto">Resolve competing declarations</span></a><a class="lesson-link" href="/w3school/lo/css/box-model/" aria-current="page"><span class="ordinal">03</span><span lang="en" dir="auto">Measure the box model</span></a><div class="topic-links" role="group" aria-label="ຫົວຂໍ້ໃນບົດນີ້" lang="en" dir="auto"><a class="" href="#measure">Compare two 120px boxes</a></div></section><section><h3>ບົດຮຽນ II</h3><a class="lesson-link" href="/w3school/lo/css/flexbox/"><span class="ordinal">04</span><span lang="en" dir="auto">Distribute space with Flexbox</span></a><a class="lesson-link" href="/w3school/lo/css/grid/"><span class="ordinal">05</span><span lang="en" dir="auto">Place cards on a grid</span></a></section><section><h3>ບົດຮຽນ III</h3><a class="lesson-link" href="/w3school/lo/css/responsive-shelf/"><span class="ordinal">06</span><span lang="en" dir="auto">Build a responsive course shelf</span></a></section></nav></details><main class="course-content"><div class="course-translation"><span lang="en">English</span> → <button type="button" hidden>ລາວ</button> <a class="" href="https://translate.google.com/translate?sl=en&amp;tl=lo&amp;u=https%3A%2F%2Fwikifig.github.io%2Fw3school%2Fen%2Fcss%2Fbox-model%2F">ລາວ · Google Translate</a></div><header class="lesson-head"><h1 lang="en" dir="ltr">Measure the box model</h1></header><article lang="en" dir="ltr"><section class="topic-card" id="measure">
-  <h2>Compare two 120px boxes</h2>
-  <ol class="resource-flow" dir="ltr" translate="no"><li><span>120px</span></li><li><span>2 × (10px + 2px)</span></li><li class="flow-focus"><span>144px / 120px</span></li></ol><p>The first box is 120 + 2 × 10 + 2 × 2 = 144px wide. The second includes padding and borders within 120px. Change padding to 20px and predict which outer edge moves.</p>
+<nav class="crumbs"><a class="" href="/w3school/lo/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/lo/css/">CSS</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/lo/css/box-model/">ວັດແທກຮູບແບບກ່ອງ</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="ໂຄງຮ່າງຫຼັກສູດ"><i class="sidebar-icon" aria-hidden="true"></i><span>ໂຄງຮ່າງຫຼັກສູດ</span></summary><nav aria-label="ໂຄງຮ່າງຫຼັກສູດ"><a class="lesson-link" href="/w3school/lo/css/"><span>ພາບລວມຂອງຫຼັກສູດ</span></a><section><h3>ເລືອກ​ແລະ​ຂະ​ຫນາດ​</h3><a class="lesson-link" href="/w3school/lo/css/selectors/"><span class="ordinal">01</span><span>ຈັບຄູ່ອົງປະກອບກັບຕົວເລືອກ</span></a><a class="lesson-link" href="/w3school/lo/css/cascade/"><span class="ordinal">02</span><span>ແກ້ໄຂການປະກາດການແຂ່ງຂັນ</span></a><a class="lesson-link" href="/w3school/lo/css/box-model/" aria-current="page"><span class="ordinal">03</span><span>ວັດແທກຮູບແບບກ່ອງ</span></a><div class="topic-links" role="group" aria-label="ຫົວຂໍ້ໃນບົດນີ້"><a class="" href="#measure">ປຽບທຽບສອງກ່ອງ 120px</a></div></section><section><h3>ຈັດໜ້າ</h3><a class="lesson-link" href="/w3school/lo/css/flexbox/"><span class="ordinal">04</span><span>ແຈກຢາຍພື້ນທີ່ດ້ວຍ Flexbox</span></a><a class="lesson-link" href="/w3school/lo/css/grid/"><span class="ordinal">05</span><span>ວາງບັດໃສ່ຕາຂ່າຍ</span></a></section><section><h3>ສ້າງຊັ້ນວາງຂອງຫຼັກສູດ</h3><a class="lesson-link" href="/w3school/lo/css/responsive-shelf/"><span class="ordinal">06</span><span>ສ້າງຊັ້ນວາງຫຼັກສູດທີ່ຕອບສະໜອງ</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>ວັດແທກຮູບແບບກ່ອງ</h1></header><section class="topic-card" id="measure">
+  <h2>ປຽບທຽບສອງກ່ອງ 120px</h2>
+  <ol class="resource-flow" dir="ltr" translate="no"><li><span>120px</span></li><li><span>2 × (10px + 2px)</span></li><li class="flow-focus"><span>144px / 120px</span></li></ol><p>ກ່ອງທໍາອິດແມ່ນ 120 + 2 × 10 + 2 × 2 = 144px ກວ້າງ. ອັນທີສອງປະກອບມີ padding ແລະຂອບພາຍໃນ 120px. ປ່ຽນ padding ເປັນ 20px ແລະຄາດຄະເນວ່າຂອບນອກຍ້າຍອອກ.</p>
   <div class="topic-example">
     <div class="topic-source"><h3>HTML + CSS</h3><pre dir="ltr"><code>&lt;style&gt;
   .box { width: 120px; padding: 10px; border: 2px solid teal; }
@@ -47,10 +46,10 @@
 &lt;/style&gt;
 &lt;div class=&quot;box content&quot;&gt;content-box&lt;/div&gt;
 &lt;div class=&quot;box border&quot;&gt;border-box&lt;/div&gt;</code></pre><div class="topic-editor" hidden data-edit="ແກ້ໄຂ HTML" data-run="ສະແດງຜົນ" data-retry="ລອງອີກຄັ້ງ"><textarea aria-label="ແກ້ໄຂ HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>ແກ້ໄຂ HTML</button><button type="button" data-reset-topic>ຣີເຊັດ</button></div></div>
-    <div class="topic-result"><h3>ຕົວຢ່າງຂອງຕົວທ່ອງເວັບ</h3><iframe title="Compare two 120px boxes · ຕົວຢ່າງຂອງຕົວທ່ອງເວັບ" src="/w3school/assets/demos/css/box-model/measure.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+    <div class="topic-result"><h3>ຕົວຢ່າງຂອງຕົວທ່ອງເວັບ</h3><iframe title="ປຽບທຽບສອງກ່ອງ 120px · ຕົວຢ່າງຂອງຕົວທ່ອງເວັບ" src="/w3school/assets/demos/css/box-model/measure.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
   </div>
 </section>
-</article><p class="reference">ກະ​ສານ​ອ້າງ​ອີງ​ຫົວ​ຂໍ້​ · <a class="" href="https://developer.mozilla.org/en-US/docs/Web/CSS/box-sizing">MDN Web Docs</a></p><nav class="paging"><a href="/w3school/lo/css/cascade/"><small>ບົດຮຽນທີ່ຜ່ານມາ</small><span lang="en" dir="auto">Resolve competing declarations</span></a><a href="/w3school/lo/css/flexbox/"><small>ບົດຮຽນຕໍ່ໄປ</small><span lang="en" dir="auto">Distribute space with Flexbox</span></a></nav></main><div class="course-ad-slot"></div></div>
+<p class="reference">ກະ​ສານ​ອ້າງ​ອີງ​ຫົວ​ຂໍ້​ · <a class="" href="https://developer.mozilla.org/en-US/docs/Web/CSS/box-sizing">MDN Web Docs</a></p><nav class="paging"><a href="/w3school/lo/css/cascade/"><small>ບົດຮຽນທີ່ຜ່ານມາ</small>ແກ້ໄຂການປະກາດການແຂ່ງຂັນ</a><a href="/w3school/lo/css/flexbox/"><small>ບົດຮຽນຕໍ່ໄປ</small>ແຈກຢາຍພື້ນທີ່ດ້ວຍ Flexbox</a></nav></main><div class="course-ad-slot"></div></div>
 <footer class="site-footer" lang="en" dir="ltr"><a href="/about/">About WikiFig</a><a href="/privacy/">Privacy policy</a></footer>
 </div>
 </body></html>

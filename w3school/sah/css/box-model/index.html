@@ -3,12 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="google-adsense-account" content="ca-pub-7821784469210490">
-<meta name="robots" content="noindex,follow">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#f5f4ed">
-<title>Measure the box model · CSS in pictures · WikiFig</title>
-<meta name="description" content="The first box is 120 + 2 × 10 + 2 × 2 = 144px wide. The second includes padding and borders within 120px. Change padding to 20px and predict which outer edge moves.">
-<link rel="canonical" href="https://wikifig.github.io/w3school/en/css/box-model/">
+<title>Кутуйах моделын кээмэйдээ · CSS хаартыскаларга · WikiFig</title>
+<meta name="description" content="Бастакы дьааһык 120 + 2 × 10 + 2 × 2 = 144px кэтиттээх. Иккис 120px иһигэр толоруу уонна кыраныыссалары киллэрэр. Паддингы 20px-ка уларыт уонна ханнык тас кытыы хамсыырын сабаҕалаа.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/sah/css/box-model/">
 <link rel="stylesheet" href="/w3school/assets/course.css">
 <link rel="stylesheet" href="/shared/site-info.css">
 <link rel="stylesheet" href="/shared/i18n/picker.css">
@@ -35,10 +34,10 @@
         </div>
 
 </header>
-<nav class="crumbs"><a class="" href="/w3school/sah/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/sah/css/">CSS</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/sah/css/box-model/">Measure the box model</a></nav>
-<div class="course-layout"><details class="course-sidebar" open><summary title="Куурус былаана"><i class="sidebar-icon" aria-hidden="true"></i><span>Куурус былаана</span></summary><nav aria-label="Куурус былаана"><a class="lesson-link" href="/w3school/sah/css/"><span>Куурус ырытыыта</span></a><section><h3>Уруоктар I</h3><a class="lesson-link" href="/w3school/sah/css/selectors/"><span class="ordinal">01</span><span lang="en" dir="auto">Match elements with selectors</span></a><a class="lesson-link" href="/w3school/sah/css/cascade/"><span class="ordinal">02</span><span lang="en" dir="auto">Resolve competing declarations</span></a><a class="lesson-link" href="/w3school/sah/css/box-model/" aria-current="page"><span class="ordinal">03</span><span lang="en" dir="auto">Measure the box model</span></a><div class="topic-links" role="group" aria-label="Бу чааска тиэмэлэр" lang="en" dir="auto"><a class="" href="#measure">Compare two 120px boxes</a></div></section><section><h3>Уруоктар II</h3><a class="lesson-link" href="/w3school/sah/css/flexbox/"><span class="ordinal">04</span><span lang="en" dir="auto">Distribute space with Flexbox</span></a><a class="lesson-link" href="/w3school/sah/css/grid/"><span class="ordinal">05</span><span lang="en" dir="auto">Place cards on a grid</span></a></section><section><h3>Уруоктар III</h3><a class="lesson-link" href="/w3school/sah/css/responsive-shelf/"><span class="ordinal">06</span><span lang="en" dir="auto">Build a responsive course shelf</span></a></section></nav></details><main class="course-content"><div class="course-translation"><span lang="en">English</span> → <button type="button" hidden>саха тыла</button> <a class="" href="https://translate.google.com/translate?sl=en&amp;tl=sah&amp;u=https%3A%2F%2Fwikifig.github.io%2Fw3school%2Fen%2Fcss%2Fbox-model%2F">саха тыла · Google Translate</a></div><header class="lesson-head"><h1 lang="en" dir="ltr">Measure the box model</h1></header><article lang="en" dir="ltr"><section class="topic-card" id="measure">
-  <h2>Compare two 120px boxes</h2>
-  <ol class="resource-flow" dir="ltr" translate="no"><li><span>120px</span></li><li><span>2 × (10px + 2px)</span></li><li class="flow-focus"><span>144px / 120px</span></li></ol><p>The first box is 120 + 2 × 10 + 2 × 2 = 144px wide. The second includes padding and borders within 120px. Change padding to 20px and predict which outer edge moves.</p>
+<nav class="crumbs"><a class="" href="/w3school/sah/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/sah/css/">CSS</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/sah/css/box-model/">Кутуйах моделын кээмэйдээ</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="Куурус былаана"><i class="sidebar-icon" aria-hidden="true"></i><span>Куурус былаана</span></summary><nav aria-label="Куурус былаана"><a class="lesson-link" href="/w3school/sah/css/"><span>Куурус ырытыыта</span></a><section><h3>Талыҥ уонна кээмэйиҥ</h3><a class="lesson-link" href="/w3school/sah/css/selectors/"><span class="ordinal">01</span><span>Элеменнары селектордары кытта сөп түбэһиннэр</span></a><a class="lesson-link" href="/w3school/sah/css/cascade/"><span class="ordinal">02</span><span>Күрэстэһэр декларациялары быһаар</span></a><a class="lesson-link" href="/w3school/sah/css/box-model/" aria-current="page"><span class="ordinal">03</span><span>Кутуйах моделын кээмэйдээ</span></a><div class="topic-links" role="group" aria-label="Бу чааска тиэмэлэр"><a class="" href="#measure">Икки 120px дьааһыгы тэҥнээн көрүҥ</a></div></section><section><h3>Страницаны тэрий</h3><a class="lesson-link" href="/w3school/sah/css/flexbox/"><span class="ordinal">04</span><span>Flexbox көмөтүнэн миэстэни тарҕатыҥ</span></a><a class="lesson-link" href="/w3school/sah/css/grid/"><span class="ordinal">05</span><span>Хаартыскалары сеткаҕа туруор</span></a></section><section><h3>Куурус полкатын оҥор</h3><a class="lesson-link" href="/w3school/sah/css/responsive-shelf/"><span class="ordinal">06</span><span>Эппиэттиир куурус полкатын оҥор</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>Кутуйах моделын кээмэйдээ</h1></header><section class="topic-card" id="measure">
+  <h2>Икки 120px дьааһыгы тэҥнээн көрүҥ</h2>
+  <ol class="resource-flow" dir="ltr" translate="no"><li><span>120px</span></li><li><span>2 × (10px + 2px)</span></li><li class="flow-focus"><span>144px / 120px</span></li></ol><p>Бастакы дьааһык 120 + 2 × 10 + 2 × 2 = 144px кэтиттээх. Иккис 120px иһигэр толоруу уонна кыраныыссалары киллэрэр. Паддингы 20px-ка уларыт уонна ханнык тас кытыы хамсыырын сабаҕалаа.</p>
   <div class="topic-example">
     <div class="topic-source"><h3>HTML + CSS</h3><pre dir="ltr"><code>&lt;style&gt;
   .box { width: 120px; padding: 10px; border: 2px solid teal; }
@@ -47,10 +46,10 @@
 &lt;/style&gt;
 &lt;div class=&quot;box content&quot;&gt;content-box&lt;/div&gt;
 &lt;div class=&quot;box border&quot;&gt;border-box&lt;/div&gt;</code></pre><div class="topic-editor" hidden data-edit="HTML-ы уларытыы" data-run="Түмүгү көрдөр" data-retry="Эмиэ сатаан көр"><textarea aria-label="HTML-ы уларытыы" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTML-ы уларытыы</button><button type="button" data-reset-topic>Сброс</button></div></div>
-    <div class="topic-result"><h3>Браузер көрүүтэ</h3><iframe title="Compare two 120px boxes · Браузер көрүүтэ" src="/w3school/assets/demos/css/box-model/measure.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+    <div class="topic-result"><h3>Браузер көрүүтэ</h3><iframe title="Икки 120px дьааһыгы тэҥнээн көрүҥ · Браузер көрүүтэ" src="/w3school/assets/demos/css/box-model/measure.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
   </div>
 </section>
-</article><p class="reference">Тиэмэ ыйыыта · <a class="" href="https://developer.mozilla.org/en-US/docs/Web/CSS/box-sizing">MDN Web Docs</a></p><nav class="paging"><a href="/w3school/sah/css/cascade/"><small>Урукку уруок</small><span lang="en" dir="auto">Resolve competing declarations</span></a><a href="/w3school/sah/css/flexbox/"><small>Кэлэр уруок</small><span lang="en" dir="auto">Distribute space with Flexbox</span></a></nav></main><div class="course-ad-slot"></div></div>
+<p class="reference">Тиэмэ ыйыыта · <a class="" href="https://developer.mozilla.org/en-US/docs/Web/CSS/box-sizing">MDN Web Docs</a></p><nav class="paging"><a href="/w3school/sah/css/cascade/"><small>Урукку уруок</small>Күрэстэһэр декларациялары быһаар</a><a href="/w3school/sah/css/flexbox/"><small>Кэлэр уруок</small>Flexbox көмөтүнэн миэстэни тарҕатыҥ</a></nav></main><div class="course-ad-slot"></div></div>
 <footer class="site-footer" lang="en" dir="ltr"><a href="/about/">About WikiFig</a><a href="/privacy/">Privacy policy</a></footer>
 </div>
 </body></html>

@@ -3,12 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="google-adsense-account" content="ca-pub-7821784469210490">
-<meta name="robots" content="noindex,follow">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#f5f4ed">
-<title>Distribute space with Flexbox · CSS in pictures · WikiFig</title>
-<meta name="description" content="The dashed border marks the flex container. Center packs the two items together. Replace center with space-between to move them to opposite ends while keeping their order.">
-<link rel="canonical" href="https://wikifig.github.io/w3school/en/css/flexbox/">
+<title>ចែកចាយទំហំជាមួយ Flexbox · CSS នៅក្នុងរូបភាព · WikiFig</title>
+<meta name="description" content="ស៊ុម​សញ្ញា​ដាច់​ៗ​សម្គាល់​កុងតឺន័រ​បត់។ កណ្តាលខ្ចប់វត្ថុទាំងពីរជាមួយគ្នា។ ជំនួសមជ្ឈមណ្ឌលដោយ space-between ដើម្បីផ្លាស់ទីពួកវាទៅចុងទល់មុខខណៈពេលដែលរក្សាការបញ្ជាទិញរបស់ពួកគេ។">
+<link rel="canonical" href="https://wikifig.github.io/w3school/km/css/flexbox/">
 <link rel="stylesheet" href="/w3school/assets/course.css">
 <link rel="stylesheet" href="/shared/site-info.css">
 <link rel="stylesheet" href="/shared/i18n/picker.css">
@@ -35,10 +34,10 @@
         </div>
 
 </header>
-<nav class="crumbs"><a class="" href="/w3school/km/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/km/css/">CSS</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/km/css/flexbox/">Distribute space with Flexbox</a></nav>
-<div class="course-layout"><details class="course-sidebar" open><summary title="គ្រោងនៃវគ្គសិក្សា"><i class="sidebar-icon" aria-hidden="true"></i><span>គ្រោងនៃវគ្គសិក្សា</span></summary><nav aria-label="គ្រោងនៃវគ្គសិក្សា"><a class="lesson-link" href="/w3school/km/css/"><span>ទិដ្ឋភាពទូទៅនៃវគ្គសិក្សា</span></a><section><h3>មេរៀន I</h3><a class="lesson-link" href="/w3school/km/css/selectors/"><span class="ordinal">01</span><span lang="en" dir="auto">Match elements with selectors</span></a><a class="lesson-link" href="/w3school/km/css/cascade/"><span class="ordinal">02</span><span lang="en" dir="auto">Resolve competing declarations</span></a><a class="lesson-link" href="/w3school/km/css/box-model/"><span class="ordinal">03</span><span lang="en" dir="auto">Measure the box model</span></a></section><section><h3>មេរៀន II</h3><a class="lesson-link" href="/w3school/km/css/flexbox/" aria-current="page"><span class="ordinal">04</span><span lang="en" dir="auto">Distribute space with Flexbox</span></a><div class="topic-links" role="group" aria-label="ប្រធានបទនៅក្នុងជំពូកនេះ។" lang="en" dir="auto"><a class="" href="#alignment">Move a pair of items</a></div><a class="lesson-link" href="/w3school/km/css/grid/"><span class="ordinal">05</span><span lang="en" dir="auto">Place cards on a grid</span></a></section><section><h3>មេរៀន III</h3><a class="lesson-link" href="/w3school/km/css/responsive-shelf/"><span class="ordinal">06</span><span lang="en" dir="auto">Build a responsive course shelf</span></a></section></nav></details><main class="course-content"><div class="course-translation"><span lang="en">English</span> → <button type="button" hidden>ភាសាខ្មែរ</button> <a class="" href="https://translate.google.com/translate?sl=en&amp;tl=km&amp;u=https%3A%2F%2Fwikifig.github.io%2Fw3school%2Fen%2Fcss%2Fflexbox%2F">ភាសាខ្មែរ · Google Translate</a></div><header class="lesson-head"><h1 lang="en" dir="ltr">Distribute space with Flexbox</h1></header><article lang="en" dir="ltr"><section class="topic-card" id="alignment">
-  <h2>Move a pair of items</h2>
-  <ol class="resource-flow" dir="ltr" translate="no"><li><span>display: flex</span></li><li><span>justify-content</span></li><li class="flow-focus"><span>A · B</span></li></ol><p>The dashed border marks the flex container. Center packs the two items together. Replace center with space-between to move them to opposite ends while keeping their order.</p>
+<nav class="crumbs"><a class="" href="/w3school/km/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/km/css/">CSS</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/km/css/flexbox/">ចែកចាយទំហំជាមួយ Flexbox</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="គ្រោងនៃវគ្គសិក្សា"><i class="sidebar-icon" aria-hidden="true"></i><span>គ្រោងនៃវគ្គសិក្សា</span></summary><nav aria-label="គ្រោងនៃវគ្គសិក្សា"><a class="lesson-link" href="/w3school/km/css/"><span>ទិដ្ឋភាពទូទៅនៃវគ្គសិក្សា</span></a><section><h3>ជ្រើសរើសនិងទំហំ</h3><a class="lesson-link" href="/w3school/km/css/selectors/"><span class="ordinal">01</span><span>ផ្គូផ្គងធាតុជាមួយឧបករណ៍ជ្រើសរើស</span></a><a class="lesson-link" href="/w3school/km/css/cascade/"><span class="ordinal">02</span><span>ដោះស្រាយសេចក្តីប្រកាសប្រកួតប្រជែង</span></a><a class="lesson-link" href="/w3school/km/css/box-model/"><span class="ordinal">03</span><span>វាស់គំរូប្រអប់</span></a></section><section><h3>រៀបចំទំព័រ</h3><a class="lesson-link" href="/w3school/km/css/flexbox/" aria-current="page"><span class="ordinal">04</span><span>ចែកចាយទំហំជាមួយ Flexbox</span></a><div class="topic-links" role="group" aria-label="ប្រធានបទនៅក្នុងជំពូកនេះ។"><a class="" href="#alignment">ផ្លាស់ទីធាតុមួយគូ</a></div><a class="lesson-link" href="/w3school/km/css/grid/"><span class="ordinal">05</span><span>ដាក់កាតនៅលើក្រឡាចត្រង្គ</span></a></section><section><h3>សាងសង់ធ្នើវគ្គសិក្សា</h3><a class="lesson-link" href="/w3school/km/css/responsive-shelf/"><span class="ordinal">06</span><span>បង្កើតធ្នើវគ្គសិក្សាដែលឆ្លើយតប</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>ចែកចាយទំហំជាមួយ Flexbox</h1></header><section class="topic-card" id="alignment">
+  <h2>ផ្លាស់ទីធាតុមួយគូ</h2>
+  <ol class="resource-flow" dir="ltr" translate="no"><li><span>display: flex</span></li><li><span>justify-content</span></li><li class="flow-focus"><span>A · B</span></li></ol><p>ស៊ុម​សញ្ញា​ដាច់​ៗ​សម្គាល់​កុងតឺន័រ​បត់។ កណ្តាលខ្ចប់វត្ថុទាំងពីរជាមួយគ្នា។ ជំនួសមជ្ឈមណ្ឌលដោយ space-between ដើម្បីផ្លាស់ទីពួកវាទៅចុងទល់មុខខណៈពេលដែលរក្សាការបញ្ជាទិញរបស់ពួកគេ។</p>
   <div class="topic-example">
     <div class="topic-source"><h3>HTML + CSS</h3><pre dir="ltr"><code>&lt;style&gt;
   .bar { display: flex; justify-content: center; gap: 8px;
@@ -46,10 +45,10 @@
   .bar b { background: #d6ebe2; padding: 4px 8px; }
 &lt;/style&gt;
 &lt;div class=&quot;bar&quot;&gt;&lt;b&gt;A&lt;/b&gt;&lt;b&gt;B&lt;/b&gt;&lt;/div&gt;</code></pre><div class="topic-editor" hidden data-edit="កែសម្រួល HTML" data-run="បង្ហាញលទ្ធផល" data-retry="ព្យាយាមម្តងទៀត"><textarea aria-label="កែសម្រួល HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>កែសម្រួល HTML</button><button type="button" data-reset-topic>កំណត់ឡើងវិញ</button></div></div>
-    <div class="topic-result"><h3>ការមើលកម្មវិធីរុករកជាមុន</h3><iframe title="Move a pair of items · ការមើលកម្មវិធីរុករកជាមុន" src="/w3school/assets/demos/css/flexbox/alignment.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+    <div class="topic-result"><h3>ការមើលកម្មវិធីរុករកជាមុន</h3><iframe title="ផ្លាស់ទីធាតុមួយគូ · ការមើលកម្មវិធីរុករកជាមុន" src="/w3school/assets/demos/css/flexbox/alignment.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
   </div>
 </section>
-</article><p class="reference">ឯកសារយោងប្រធានបទ · <a class="" href="https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_flexible_box_layout">MDN Web Docs</a></p><nav class="paging"><a href="/w3school/km/css/box-model/"><small>មេរៀនមុន។</small><span lang="en" dir="auto">Measure the box model</span></a><a href="/w3school/km/css/grid/"><small>មេរៀនបន្ទាប់</small><span lang="en" dir="auto">Place cards on a grid</span></a></nav></main><div class="course-ad-slot"></div></div>
+<p class="reference">ឯកសារយោងប្រធានបទ · <a class="" href="https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_flexible_box_layout">MDN Web Docs</a></p><nav class="paging"><a href="/w3school/km/css/box-model/"><small>មេរៀនមុន។</small>វាស់គំរូប្រអប់</a><a href="/w3school/km/css/grid/"><small>មេរៀនបន្ទាប់</small>ដាក់កាតនៅលើក្រឡាចត្រង្គ</a></nav></main><div class="course-ad-slot"></div></div>
 <footer class="site-footer" lang="en" dir="ltr"><a href="/about/">About WikiFig</a><a href="/privacy/">Privacy policy</a></footer>
 </div>
 </body></html>

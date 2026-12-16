@@ -3,12 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="google-adsense-account" content="ca-pub-7821784469210490">
-<meta name="robots" content="noindex,follow">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#f5f4ed">
-<title>Read numbers from an input · JavaScript in pictures · WikiFig</title>
-<meta name="description" content="An input’s value is a string. With 2 in the field, adding 1 produces “21” before conversion and 3 after conversion. Type 10 to compare the two results.">
-<link rel="canonical" href="https://wikifig.github.io/w3school/en/javascript/values/">
+<title>Przeczytaj liczby z wejścio · JavaScript na ôbrazach · WikiFig</title>
+<meta name="description" content="Wert wejścio je stringym. Z 2 w polu, przidowanie 1 dowo “21” przed kōnwersyjōm i 3 po kōnwersyji. Typ 10, coby porōwnać ôba wyniki.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/szl/javascript/values/">
 <link rel="stylesheet" href="/w3school/assets/course.css">
 <link rel="stylesheet" href="/shared/site-info.css">
 <link rel="stylesheet" href="/shared/i18n/picker.css">
@@ -35,10 +34,10 @@
         </div>
 
 </header>
-<nav class="crumbs"><a class="" href="/w3school/szl/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/szl/javascript/">JavaScript</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/szl/javascript/values/">Read numbers from an input</a></nav>
-<div class="course-layout"><details class="course-sidebar" open><summary title="Zarys kursu"><i class="sidebar-icon" aria-hidden="true"></i><span>Zarys kursu</span></summary><nav aria-label="Zarys kursu"><a class="lesson-link" href="/w3school/szl/javascript/"><span>Przeglōnd kursu</span></a><section><h3>Lekcyje I</h3><a class="lesson-link" href="/w3school/szl/javascript/values/" aria-current="page"><span class="ordinal">01</span><span lang="en" dir="auto">Read numbers from an input</span></a><div class="topic-links" role="group" aria-label="Tymaty w tym rozdziale" lang="en" dir="auto"><a class="" href="#convert">Add one to a quantity</a></div><a class="lesson-link" href="/w3school/szl/javascript/conditions/"><span class="ordinal">02</span><span lang="en" dir="auto">Choose a branch</span></a><a class="lesson-link" href="/w3school/szl/javascript/functions/"><span class="ordinal">03</span><span lang="en" dir="auto">Pass values into a function</span></a><a class="lesson-link" href="/w3school/szl/javascript/arrays/"><span class="ordinal">04</span><span lang="en" dir="auto">Filter an array</span></a></section><section><h3>Lekcyje II</h3><a class="lesson-link" href="/w3school/szl/javascript/dom-events/"><span class="ordinal">05</span><span lang="en" dir="auto">Update the DOM on a click</span></a><a class="lesson-link" href="/w3school/szl/javascript/async/"><span class="ordinal">06</span><span lang="en" dir="auto">Wait for a promise</span></a></section><section><h3>Lekcyje III</h3><a class="lesson-link" href="/w3school/szl/javascript/course-filter/"><span class="ordinal">07</span><span lang="en" dir="auto">Build a live course filter</span></a></section></nav></details><main class="course-content"><div class="course-translation"><span lang="en">English</span> → <button type="button" hidden>ślůnski</button> <a class="" href="https://translate.google.com/translate?sl=en&amp;tl=szl&amp;u=https%3A%2F%2Fwikifig.github.io%2Fw3school%2Fen%2Fjavascript%2Fvalues%2F">ślůnski · Google Translate</a></div><header class="lesson-head"><h1 lang="en" dir="ltr">Read numbers from an input</h1></header><article lang="en" dir="ltr"><section class="topic-card" id="convert">
-  <h2>Add one to a quantity</h2>
-  <ol class="resource-flow" dir="ltr" translate="no"><li><span>&quot;2&quot;</span></li><li><span>Number(&quot;2&quot;)</span></li><li class="flow-focus"><span>2 + 1 = 3</span></li></ol><p>An input’s value is a string. With 2 in the field, adding 1 produces “21” before conversion and 3 after conversion. Type 10 to compare the two results.</p>
+<nav class="crumbs"><a class="" href="/w3school/szl/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/szl/javascript/">JavaScript</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/szl/javascript/values/">Przeczytaj liczby z wejścio</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="Zarys kursu"><i class="sidebar-icon" aria-hidden="true"></i><span>Zarys kursu</span></summary><nav aria-label="Zarys kursu"><a class="lesson-link" href="/w3school/szl/javascript/"><span>Przeglōnd kursu</span></a><section><h3>Werty i decyzyje</h3><a class="lesson-link" href="/w3school/szl/javascript/values/" aria-current="page"><span class="ordinal">01</span><span>Przeczytaj liczby z wejścio</span></a><div class="topic-links" role="group" aria-label="Tymaty w tym rozdziale"><a class="" href="#convert">Przidej jedyn do wielości</a></div><a class="lesson-link" href="/w3school/szl/javascript/conditions/"><span class="ordinal">02</span><span>Ôbiyraj gałōńź</span></a><a class="lesson-link" href="/w3school/szl/javascript/functions/"><span class="ordinal">03</span><span>Przekozuj werty do funkcyje</span></a><a class="lesson-link" href="/w3school/szl/javascript/arrays/"><span class="ordinal">04</span><span>Filtruj tabula</span></a></section><section><h3>Ryagować na zmiany</h3><a class="lesson-link" href="/w3school/szl/javascript/dom-events/"><span class="ordinal">05</span><span>Aktualizuj DOM bez jedno klikniyńcie</span></a><a class="lesson-link" href="/w3school/szl/javascript/async/"><span class="ordinal">06</span><span>Czekaj na ôbiecynie</span></a></section><section><h3>Zbudować filtr kursōw</h3><a class="lesson-link" href="/w3school/szl/javascript/course-filter/"><span class="ordinal">07</span><span>Zbuduj filtr kursōw na żywo</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>Przeczytaj liczby z wejścio</h1></header><section class="topic-card" id="convert">
+  <h2>Przidej jedyn do wielości</h2>
+  <ol class="resource-flow" dir="ltr" translate="no"><li><span>&quot;2&quot;</span></li><li><span>Number(&quot;2&quot;)</span></li><li class="flow-focus"><span>2 + 1 = 3</span></li></ol><p>Wert wejścio je stringym. Z 2 w polu, przidowanie 1 dowo “21” przed kōnwersyjōm i 3 po kōnwersyji. Typ 10, coby porōwnać ôba wyniki.</p>
   <div class="topic-example">
     <div class="topic-source"><h3>HTML + JavaScript</h3><pre dir="ltr"><code>&lt;label&gt;n &lt;input type=&quot;number&quot; value=&quot;2&quot;&gt;&lt;/label&gt;
 &lt;pre&gt;&lt;/pre&gt;
@@ -52,10 +51,10 @@
   field.addEventListener(&#x27;input&#x27;, draw);
   draw();
 &lt;/script&gt;</code></pre><div class="topic-editor" hidden data-edit="Edytuj HTML" data-run="Pokaż wynik" data-retry="Sprōbuj jeszcze raz"><textarea aria-label="Edytuj HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Edytuj HTML</button><button type="button" data-reset-topic>Reset</button></div></div>
-    <div class="topic-result"><h3>Przeglōnd przeglōncznika</h3><iframe title="Add one to a quantity · Przeglōnd przeglōncznika" src="/w3school/assets/demos/javascript/values/convert.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+    <div class="topic-result"><h3>Przeglōnd przeglōncznika</h3><iframe title="Przidej jedyn do wielości · Przeglōnd przeglōncznika" src="/w3school/assets/demos/javascript/values/convert.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
   </div>
 </section>
-</article><p class="reference">Ôdniesiynie do tymatu · <a class="" href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number">MDN Web Docs</a></p><nav class="paging"><a class="" href="/w3school/szl/javascript/">Przeglōnd kursu</a><a href="/w3school/szl/javascript/conditions/"><small>Dalszo lekcyjo</small><span lang="en" dir="auto">Choose a branch</span></a></nav></main><div class="course-ad-slot"></div></div>
+<p class="reference">Ôdniesiynie do tymatu · <a class="" href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number">MDN Web Docs</a></p><nav class="paging"><a class="" href="/w3school/szl/javascript/">Przeglōnd kursu</a><a href="/w3school/szl/javascript/conditions/"><small>Dalszo lekcyjo</small>Ôbiyraj gałōńź</a></nav></main><div class="course-ad-slot"></div></div>
 <footer class="site-footer" lang="en" dir="ltr"><a href="/about/">About WikiFig</a><a href="/privacy/">Privacy policy</a></footer>
 </div>
 </body></html>

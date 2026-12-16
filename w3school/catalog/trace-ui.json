@@ -238,5 +238,2265 @@
     "localRun": "在本機運行",
     "backStep": "上一步",
     "nextStep": "下一步"
+  },
+  "aa": {
+    "fundamentals": "Qimmisiyya",
+    "techniques": "Af abinal",
+    "practice": "Cugayso kee gabbatu",
+    "predict": "Xaloot fayramisaay, tokkeek qaddos tet",
+    "fullSource": "Inkih yan raceenah mudenta",
+    "localRun": "isi kompiiteril arda",
+    "backStep": "Taturte maaqatta",
+    "nextStep": "Ciggilta maaqatta"
+  },
+  "ab": {
+    "fundamentals": "Алагара",
+    "techniques": "Абызшәа апрактикаҿы",
+    "practice": "Апроектқәеи аԥышәеи",
+    "predict": "Аҭыҵра заа иҳәа, нас иаарттәуп",
+    "fullSource": "Ахыҵхырҭатә код зегьы",
+    "localRun": "Шәкомпиутер аҿы аус аура",
+    "backStep": "Иаԥхьанеиуа ашьаҿа",
+    "nextStep": "Анаҩстәи ашьаҿа"
+  },
+  "ace": {
+    "fundamentals": "Meumula",
+    "techniques": "Bahasa lam praktek .",
+    "practice": "Proyek ngon praktek .",
+    "predict": "Prediksi output, lheuh nyan peugah",
+    "fullSource": "Kode sumber lengkap",
+    "localRun": "Jalankan bak komputer droeneuh .",
+    "backStep": "Langkah seugolom jih",
+    "nextStep": "Langkah selanjut jih"
+  },
+  "ach": {
+    "fundamentals": "Cako",
+    "techniques": "leb ma ki tiyo kwede",
+    "practice": "Yub ki tic",
+    "predict": "Byek gin ma obi time, ki dong i nyute",
+    "fullSource": "Coc ma ki coyo ni weny",
+    "localRun": "Tii ki komputa ni",
+    "backStep": "Tyelo tyelo mukato",
+    "nextStep": "Tyelo tyelo ma lubo"
+  },
+  "af": {
+    "fundamentals": "Aan die gang",
+    "techniques": "Taal in die praktyk",
+    "practice": "Projekte en praktyk",
+    "predict": "Voorspel die uitset en openbaar dit dan",
+    "fullSource": "Volledige bronkode",
+    "localRun": "Begin op jou rekenaar",
+    "backStep": "Vorige stap",
+    "nextStep": "Volgende stap"
+  },
+  "ak": {
+    "fundamentals": "Sɛnea wofi ase",
+    "techniques": "Kasa a wɔde di dwuma",
+    "practice": "Nnwuma ne nneyɛe",
+    "predict": "Hyɛ nea ebefi mu aba ho nkɔm, afei da no adi",
+    "fullSource": "Fibea koodu a edi mũ",
+    "localRun": "Tu mmirika wɔ wo kɔmputa so",
+    "backStep": "Anamɔn a atwam",
+    "nextStep": "Anamɔn a edi hɔ"
+  },
+  "alz": {
+    "fundamentals": "Caku",
+    "techniques": "Dho i tic",
+    "practice": "Yub man timo",
+    "predict": "Paru adwogi, man i nyuthe",
+    "fullSource": "Code mi source ma pong",
+    "localRun": "Ti ku kompyuta peri",
+    "backStep": "Thenge mukadho",
+    "nextStep": "Tyelo mange"
+  },
+  "am": {
+    "fundamentals": "እንደ መጀመር",
+    "techniques": "ቋንቋ በተግባር",
+    "practice": "ፕሮጀክቶች እና ልምምድ",
+    "predict": "ውጽኢቱውን ተንብዩ፡ ገለ ውጽኢቱ ድማ ይግለጽ",
+    "fullSource": "ሙሉ ምንጭ ኮድ",
+    "localRun": "በኮምፒተርዎ ላይ ያሂዱ",
+    "backStep": "ቀዳሚ እርምጃ",
+    "nextStep": "ቀጣዩ ደረጃ"
+  },
+  "as": {
+    "fundamentals": "আৰম্ভণি কৰা",
+    "techniques": "কাৰ্যক্ষেত্ৰত ভাষা",
+    "practice": "প্ৰকল্প আৰু অনুশীলন",
+    "predict": "আউটপুটৰ ভৱিষ্যদ্বাণী কৰক, তাৰ পিছত প্ৰকাশ কৰক",
+    "fullSource": "সম্পূৰ্ণ উৎস ক'ড",
+    "localRun": "আপোনাৰ কমপিউটাৰত চলাওক",
+    "backStep": "পূৰ্বৰ পদক্ষেপ",
+    "nextStep": "পৰৱৰ্তী পদক্ষেপ"
+  },
+  "av": {
+    "fundamentals": "Байбихьизе",
+    "techniques": "Практикаялда мацӀ .",
+    "practice": "Проектал ва практика .",
+    "predict": "Результат цебеккунго лъазабе, хадуб гьеб загьир гьабе",
+    "fullSource": "ТӀубараб кьучӀалъул код",
+    "localRun": "Дурго компьютералда хӀалтӀизе .",
+    "backStep": "Цебесеб гали",
+    "nextStep": "Хадусеб гали"
+  },
+  "awa": {
+    "fundamentals": "शुरुआत करब",
+    "techniques": "भाषा व्यवहार मा",
+    "practice": "परियोजना अऊर अभ्यास",
+    "predict": "आउटपुट के भविष्यवाणी करा, फिर ओका प्रकट करा",
+    "fullSource": "पूरा स्रोत कोड",
+    "localRun": "अपने कंप्यूटर पर चलावा",
+    "backStep": "पिछला चरण",
+    "nextStep": "अगला कदम"
+  },
+  "ay": {
+    "fundamentals": "Qalltañataki",
+    "techniques": "Aruxa lurawi taypinkiwa",
+    "practice": "Proyectos ukat prácticas ukanaka",
+    "predict": "Kunjamsa mistuni uk yatiyañamawa, ukatsti uñachtʼayañamawa",
+    "fullSource": "Phuqata phuqhata",
+    "localRun": "Computadoraman irnaqañamawa",
+    "backStep": "Nayra lurawi",
+    "nextStep": "Jutïr amtäwi"
+  },
+  "az": {
+    "fundamentals": "Başlanır",
+    "techniques": "Praktikada dil",
+    "practice": "Layihələr və təcrübə",
+    "predict": "Nəticəni proqnozlaşdırın, sonra onu ortaya qoyun",
+    "fullSource": "Tam mənbə kodu",
+    "localRun": "Kompüterinizdə işləyin",
+    "backStep": "Əvvəlki addım",
+    "nextStep": "Növbəti addım"
+  },
+  "ba": {
+    "fundamentals": "Эште башлау",
+    "techniques": "Тел практикала .",
+    "practice": "Проекттар һәм практика .",
+    "predict": "Һөҙөмтәне күҙаллау, унан һуң уны асыу",
+    "fullSource": "Тулы сығанаҡ коды",
+    "localRun": "Һеҙҙең компьютерҙа эшләй",
+    "backStep": "Алдағы аҙым",
+    "nextStep": "Киләһе аҙым"
+  },
+  "bal": {
+    "fundamentals": "شروع کنغ ایں",
+    "techniques": "زبان عملی تھا .",
+    "practice": "منصوبہ ءُ عمل",
+    "predict": "آؤٹ پٹ ءِ پیش گوئی کن اِت، پدا ایشی ءَ پدر کن اِت",
+    "fullSource": "سرجمیں سورس کوڈ",
+    "localRun": "وتی کمپیوٹر سرا چلائین",
+    "backStep": "پیشی گام",
+    "nextStep": "دیمتر ئے گام"
+  },
+  "ban": {
+    "fundamentals": "Ngawitin",
+    "techniques": "Basa ring praktek",
+    "practice": "Proyek miwah praktik",
+    "predict": "Narka pikolihnyané, raris ungkapang",
+    "fullSource": "Kode sumber jangkep",
+    "localRun": "Jalanang ring komputer Sametoné",
+    "backStep": "Langkah sadurungnyané",
+    "nextStep": "Langkah selanturnyané"
+  },
+  "bbc": {
+    "fundamentals": "Mamungka",
+    "techniques": "Bahasa di praktek .",
+    "practice": "Proyek dohot praktek .",
+    "predict": "Prediksi ma hasilna, dung i paboa ma i .",
+    "fullSource": "Kode sumber lengkap .",
+    "localRun": "Mardalan ma di komputermu .",
+    "backStep": "Langkah sebelumna",
+    "nextStep": "Langkah selanjutna"
+  },
+  "bci": {
+    "fundamentals": "Be bo i bo",
+    "techniques": "Aniɛn nga be fa di junman’n .",
+    "practice": "Projets nin pratique",
+    "predict": "Dumua kan like ng’ɔ́ fíte’n i ndɛ, kpɛkun yi i nglo",
+    "fullSource": "Kode source n'gba",
+    "localRun": "Amun di junman amun ɔrdinatɛli’n su .",
+    "backStep": "Etape ng'ɔ sinnin lɛ'n",
+    "nextStep": "I sin'lɛ"
+  },
+  "be": {
+    "fundamentals": "Пачатак працы",
+    "techniques": "Мова на практыцы",
+    "practice": "Праекты і практыка",
+    "predict": "Прагназуйце выхад, а потым пакажыце яго",
+    "fullSource": "Поўны зыходны код",
+    "localRun": "Запусціце на сваім кампутары",
+    "backStep": "Папярэдні крок",
+    "nextStep": "Наступны крок"
+  },
+  "bem": {
+    "fundamentals": "Ukutendeka",
+    "techniques": "Ululimi mu kucita",
+    "practice": "Amaprojekiti ne mibombele",
+    "predict": "Sobela ifyafumamo, lyena ufisokolole",
+    "fullSource": "Intuntuko yonse",
+    "localRun": "Bomfyeni pali kompyuta yenu",
+    "backStep": "Intampulo iyapita",
+    "nextStep": "Intampulo iyakonkapo"
+  },
+  "ber": {
+    "fundamentals": "ⴰⴷ ⵜⴻⴱⴷⵓⴹ",
+    "techniques": "ⵜⵓⵜⵍⴰⵢⵜ ⴷⴻⴳ ⵓⵅⴻⴷⴷⵉⵎ",
+    "practice": "ⵉⵙⴻⵏⴼⴰⵔⴻⵏ ⴷ ⵓⵙⴻⵍⵎⴻⴷ",
+    "predict": "ⵉⵏⵉⴷ ⴰⴳⵎⵓⴹ, ⵙⵙⵉⵏ ⴰⴽⵉⵏ ⵙⴽⴻⵏⵉⵜⵉⴷ",
+    "fullSource": "ⴰⴽⴰⵔⴰⵎ ⵏ ⵓⵖⴱⴰⵍⵓ ⴰⴽⴽ",
+    "localRun": "ⵔⵓⵃ ⴷⴻⴳ ⵓⵙⴻⵍⴽⵉⵎⵉⴽ",
+    "backStep": "ⴰⵙⵓⵔⵉⴼ ⵉⵄⴻⴷⴷⴰⵏ",
+    "nextStep": "ⴰⵙⵓⵔⵉⴼ ⵉ ⴷⵉⵜⴻⴷⴷⵓⵏ"
+  },
+  "ber-Latn": {
+    "fundamentals": "Ad tebduḍ",
+    "techniques": "Tutlayt deg uselmed",
+    "practice": "Isenfaren d uselmed",
+    "predict": "Ɣer-d agmuḍ, ssin akin sbeggen-it-id",
+    "fullSource": "Akaram n uɣbalu akk",
+    "localRun": "Ruḥ deg uselkim-ik",
+    "backStep": "Asurif iɛeddan",
+    "nextStep": "Asurif id iteddun"
+  },
+  "bew": {
+    "fundamentals": "Mulai",
+    "techniques": "Bahasa dalam praktek",
+    "practice": "Proyek dan praktek",
+    "predict": "Prediksi hasilnya, trus ungkapin",
+    "fullSource": "Kode sumber lengkap",
+    "localRun": "Jalanin di komputer lu",
+    "backStep": "Langkah sebelumnye",
+    "nextStep": "Langkah selanjutnye"
+  },
+  "bg": {
+    "fundamentals": "Първи стъпки",
+    "techniques": "Езикът на практика",
+    "practice": "Проекти и практика",
+    "predict": "Прогнозирайте резултата, след което го разкрийте",
+    "fullSource": "Пълен изходен код",
+    "localRun": "Стартирайте на вашия компютър",
+    "backStep": "Предишна стъпка",
+    "nextStep": "Следваща стъпка"
+  },
+  "bho": {
+    "fundamentals": "शुरुआत हो रहल बा",
+    "techniques": "व्यवहार में भाषा के बारे में बतावल गइल बा",
+    "practice": "परियोजना आ अभ्यास के बारे में बतावल गइल बा",
+    "predict": "आउटपुट के भविष्यवाणी करीं, फेर ओकरा के उजागर करीं",
+    "fullSource": "पूरा स्रोत कोड बा",
+    "localRun": "अपना कंप्यूटर पर चलाईं",
+    "backStep": "पिछला कदम के बा",
+    "nextStep": "अगिला कदम के बा"
+  },
+  "bik": {
+    "fundamentals": "Pagpoon",
+    "techniques": "Tataramon sa praktis",
+    "practice": "Mga proyekto asin praktis",
+    "predict": "Hulaan an resulta, dangan ihayag ini",
+    "fullSource": "Buong pinagkukuanan na kodigo",
+    "localRun": "Padalaganon sa saimong kompyuter",
+    "backStep": "Naenot na lakdang",
+    "nextStep": "Sunod na lakdang"
+  },
+  "bm": {
+    "fundamentals": "Ka daminɛ",
+    "techniques": "Kanko waleyali la",
+    "practice": "Porozɛw ni waleyaw",
+    "predict": "Aw bɛ bɔli fɔ ka kɔrɔ, o kɔ, aw k’o jira",
+    "fullSource": "Source code dafalen",
+    "localRun": "Boli kɛ i ka ɔridinatɛri kan",
+    "backStep": "Taabolo tɛmɛnen",
+    "nextStep": "Taabolo nata"
+  },
+  "bm-Nkoo": {
+    "fundamentals": "ߊߥߵ ߓߋ߫ ߞߊ ߘߊߡߌߣߍ",
+    "techniques": "ߞߊ߲ ߓߟߏߦߊߟߌ",
+    "practice": "ߔߙߏߖߍߥߵ ߊ߬ߣߌ߫ ߞߍߗߜ߭ߏߥߵ",
+    "predict": "ߞߐߝߟߌ ߟߊߝߐ߫߸ ߞߊ߬ ߓߊ߲߫ ߞߵߊ߬ ߟߊ߲ߞߣߍߡߊ߫",
+    "fullSource": "ߓߐߛߎ߲߫ ߘߏߝߙߍߕߍ ߘߝߊߣߍ߲",
+    "localRun": "ߓߊ߯ߙߊ߫ ߌ ߟߊ߫ ߕߟߋ߬ߓߊ߮ ߟߊ߫",
+    "backStep": "ߛߋ߲߬ߕߊ߫ ߕߊ߬ߡߌ߲߬ߣߍ߲",
+    "nextStep": "ߛߋ߲߬ߕߊ߬ ߣߊ߬ߕߐ"
+  },
+  "bn": {
+    "fundamentals": "শুরু হচ্ছে",
+    "techniques": "অনুশীলনে ভাষা",
+    "practice": "প্রকল্প এবং অনুশীলন",
+    "predict": "আউটপুট পূর্বাভাস, তারপর এটি প্রকাশ",
+    "fullSource": "সম্পূর্ণ উৎস কোড",
+    "localRun": "আপনার কম্পিউটারে চালান",
+    "backStep": "পূর্ববর্তী ধাপ",
+    "nextStep": "পরবর্তী ধাপ"
+  },
+  "bo": {
+    "fundamentals": "འགོ་འཛུགས་བྱེད་བཞིན་པ།",
+    "techniques": "ལག་ལེན་ཁྲོད་སྐད་ཡིག།",
+    "practice": "ལས་གཞི་དང་ལག་ལེན།",
+    "predict": "ཐོན་འབྲས་སྔོན་དཔག་བྱས་རྗེས་གསལ་སྟོན་བྱས།",
+    "fullSource": "ཐོན་ཁུངས་ཆ་ཚང་།",
+    "localRun": "གློག་ཀླད་ནང་གཡོག་རྒྱུ།",
+    "backStep": "གོམ་པ་སྔོན་མ།",
+    "nextStep": "གོམ་པ་རྗེས་མ།"
+  },
+  "br": {
+    "fundamentals": "O kregiñ",
+    "techniques": "Yezh e pleustr |",
+    "practice": "Raktresoù ha pleustradegoù",
+    "predict": "Rakwelet an disoc'h, ha diskuliañ anezhañ",
+    "fullSource": "Kod orin klok",
+    "localRun": "Lakaat da vont en-dro war hoc'h urzhiataer",
+    "backStep": "Pazenn a-raok",
+    "nextStep": "Pazenn da heul"
+  },
+  "bs": {
+    "fundamentals": "Početak",
+    "techniques": "Jezik u praksi",
+    "practice": "Projekti i praksa",
+    "predict": "Predvidite rezultat, a zatim ga otkrijte",
+    "fullSource": "Potpuni izvorni kod",
+    "localRun": "Pokrenite na svom računaru",
+    "backStep": "Prethodni korak",
+    "nextStep": "Sledeći korak"
+  },
+  "bts": {
+    "fundamentals": "Mamungkah",
+    "techniques": "Bahasa ibagas praktek",
+    "practice": "Proyek pakon praktek",
+    "predict": "Prediksihon ma hasilni, dob ai ungkapkon ma ai",
+    "fullSource": "Kode sumber lengkap",
+    "localRun": "Mardalan bani komputer nassiam",
+    "backStep": "Langkah sebelumni",
+    "nextStep": "Langkah selanjutni"
+  },
+  "btx": {
+    "fundamentals": "Mulai mulai .",
+    "techniques": "Bahasa ibas praktekna .",
+    "practice": "Proyek ras praktek .",
+    "predict": "Prediksilah hasilna, kenca si e ungkapkenlah .",
+    "fullSource": "Kode sumber si lengkap .",
+    "localRun": "Jalankenlah i bas komputerndu .",
+    "backStep": "Langkah sebelumna",
+    "nextStep": "Langkah selanjutna"
+  },
+  "bua": {
+    "fundamentals": "Эхилжэ байна",
+    "techniques": "Хэлэ бодото дээрээ",
+    "practice": "Түсэлнүүд ба практика",
+    "predict": "Гаралтые уридшалан хэлээд, удаань элирүүлхэ",
+    "fullSource": "Бүтэн эхинэй код",
+    "localRun": "Компьютер дээрээ хүдэлгэхэ",
+    "backStep": "Урдахи алхам",
+    "nextStep": "Удаадахи алхам"
+  },
+  "ca": {
+    "fundamentals": "Per començar",
+    "techniques": "La llengua a la pràctica",
+    "practice": "Projectes i pràctica",
+    "predict": "Prediu la sortida i després revela-la",
+    "fullSource": "Codi font complet",
+    "localRun": "Executeu al vostre ordinador",
+    "backStep": "Pas anterior",
+    "nextStep": "Següent pas"
+  },
+  "ce": {
+    "fundamentals": "ДӀадолош .",
+    "techniques": "Мотт практикехь .",
+    "practice": "Проекташ а, практика а .",
+    "predict": "Прогноз ян, тӀаккха иза гучудаккха",
+    "fullSource": "Юьззина хьостан код .",
+    "localRun": "Хьайн компьютер тӀехь лела .",
+    "backStep": "Хьалха гӀулч .",
+    "nextStep": "РогӀера гӀулч"
+  },
+  "ceb": {
+    "fundamentals": "Pagsugod",
+    "techniques": "Pinulongan sa praktis",
+    "practice": "Mga proyekto ug praktis",
+    "predict": "Tagna ang output, dayon ipadayag kini",
+    "fullSource": "Bug-os nga source code",
+    "localRun": "Pagdagan sa imong kompyuter",
+    "backStep": "Nauna nga lakang",
+    "nextStep": "Sunod nga lakang"
+  },
+  "cgg": {
+    "fundamentals": "Okutandika",
+    "techniques": "Orurimi omu bikorwa",
+    "practice": "Purojekiti n'enkora",
+    "predict": "Teebereza ekiraarugyemu, reero okyorekye",
+    "fullSource": "Koodi y'entandikwa yoona",
+    "localRun": "Yiruka aha kompyuta yaawe",
+    "backStep": "Eidaara eryahingwireho",
+    "nextStep": "Eidara erindi"
+  },
+  "ch": {
+    "fundamentals": "Para u tutuhon",
+    "techniques": "Fino' CHamoru",
+    "practice": "Prohektos yan praktis",
+    "predict": "Predikta i ineppe, pues na'tungo'",
+    "fullSource": "Todu i fuetsan-ñiha",
+    "localRun": "Na'lålagu gi i kompiuta-mu",
+    "backStep": "I fine'nina na pas",
+    "nextStep": "I sigiente na pas"
+  },
+  "chk": {
+    "fundamentals": "Poputa .",
+    "techniques": "Fos non foffor .",
+    "practice": "Prokram me praktis .",
+    "predict": "Kopwe oesini ewe mwirimwir, iwe, kopwe pwäratä .",
+    "fullSource": "Unusen ewe koten popun .",
+    "localRun": "Run won noum we kampiuter .",
+    "backStep": "Ewe step me mwan",
+    "nextStep": "Ewe step mwirin"
+  },
+  "chm": {
+    "fundamentals": "Тӱҥалтыш",
+    "techniques": "Йылме практикыште",
+    "practice": "Проект ден практикым",
+    "predict": "Лектышым ончылгоч палемдыза, вара тудым почын пуыза",
+    "fullSource": "Тӱрыс тӱҥалтыш код",
+    "localRun": "Компьютерыште пашам ыштыза",
+    "backStep": "Ончычсо ошкыл",
+    "nextStep": "Вес ошкыл"
+  },
+  "ckb": {
+    "fundamentals": "دەستپێکردن",
+    "techniques": "زمان لە پراکتیکدا",
+    "practice": "پڕۆژە و پراکتیک",
+    "predict": "پێشبینی دەرئەنجامەکە بکە، پاشان ئاشکرای بکە",
+    "fullSource": "کۆدی سەرچاوەی تەواو",
+    "localRun": "لەسەر کۆمپیوتەرەکەت کاربکە",
+    "backStep": "هەنگاوی پێشوو",
+    "nextStep": "هەنگاوی داهاتوو"
+  },
+  "cnh": {
+    "fundamentals": "Hramthawknak",
+    "techniques": "Holh hman ning",
+    "practice": "Project le tuahsernak",
+    "predict": "A chuak dingmi kha chimchung law, cun phuan",
+    "fullSource": "A hrampi code tling",
+    "localRun": "Na computer ah hman",
+    "backStep": "A hlan step",
+    "nextStep": "A hnu bik kehlan"
+  },
+  "co": {
+    "fundamentals": "Accuminciari",
+    "techniques": "Lingua in pratica",
+    "practice": "Prughjetti è pratiche",
+    "predict": "Prevede l'output, poi rivela",
+    "fullSource": "Codice surghjente cumpletu",
+    "localRun": "Run nant'à u vostru urdinatore",
+    "backStep": "Passu precedente",
+    "nextStep": "U prossimu passu"
+  },
+  "crh": {
+    "fundamentals": "Башламакъ .",
+    "techniques": "Тиль амелиятта .",
+    "practice": "Проектлер ве амелият .",
+    "predict": "Чыкъышны тахмин этинъиз, сонъра оны ачыкъла- нъыз .",
+    "fullSource": "Толу менба коду .",
+    "localRun": "Компьютерде чалышынъыз .",
+    "backStep": "Эвельки адым .",
+    "nextStep": "Невбеттеки адым ."
+  },
+  "crh-Latn": {
+    "fundamentals": "Başlamaq",
+    "techniques": "Til ameliyatta",
+    "practice": "Proyektler ve ameliyat",
+    "predict": "Çıqışnı tahmin etiñiz, soñra onı açıqla- ñız",
+    "fullSource": "Tolu menba kodu",
+    "localRun": "Kompyüteriñizde çalışıñız",
+    "backStep": "Keçken adım",
+    "nextStep": "Nevbetteki adım"
+  },
+  "crs": {
+    "fundamentals": "pe komanse",
+    "techniques": "Langaz an pratik",
+    "practice": "bann proze ek pratik",
+    "predict": "predir rezilta, apre revel li",
+    "fullSource": "kod sours konplet",
+    "localRun": "fer marse lo ou konpiter",
+    "backStep": "letap presedan",
+    "nextStep": "prosen letap"
+  },
+  "cs": {
+    "fundamentals": "Začínáme",
+    "techniques": "Jazyk v praxi",
+    "practice": "Projekty a praxe",
+    "predict": "Předpovězte výstup a poté jej odhalte",
+    "fullSource": "Úplný zdrojový kód",
+    "localRun": "Spusťte na počítači",
+    "backStep": "Předchozí krok",
+    "nextStep": "Další krok"
+  },
+  "cv": {
+    "fundamentals": "Пуҫласа яни",
+    "techniques": "Чӗлхе практикӑра",
+    "practice": "Проектсем тата практика",
+    "predict": "Тухӑҫа малтанах пӗлтерӗр, унтан ӑна уҫса парӑр",
+    "fullSource": "Тулли ҫӑлкуҫ кодӗ",
+    "localRun": "Компьютерпа ӗҫлеттерӗр",
+    "backStep": "Малтанхи утӑм",
+    "nextStep": "Тепӗр утӑм"
+  },
+  "cy": {
+    "fundamentals": "Dechrau arni",
+    "techniques": "Iaith ar waith",
+    "practice": "Prosiectau ac ymarfer",
+    "predict": "Rhagfynegwch yr allbwn, yna datgelwch ef",
+    "fullSource": "Cod ffynhonnell llawn",
+    "localRun": "Rhedeg ar eich cyfrifiadur",
+    "backStep": "Cam blaenorol",
+    "nextStep": "Cam nesaf"
+  },
+  "da": {
+    "fundamentals": "Kom godt i gang",
+    "techniques": "Sprog i praksis",
+    "practice": "Projekter og praksis",
+    "predict": "Forudsige outputtet, og afslør det derefter",
+    "fullSource": "Fuld kildekode",
+    "localRun": "Kør på din computer",
+    "backStep": "Forrige trin",
+    "nextStep": "Næste skridt"
+  },
+  "din": {
+    "fundamentals": "Ba jɔɔk",
+    "techniques": "Thoŋ në luɔi",
+    "practice": "Kä loi keek ku kä ye keek looi",
+    "predict": "Thɔ̈ɔ̈ŋë kë bï bɛ̈n bei, ku nyuɔɔthë yeen",
+    "fullSource": "Code de jɔ̈k ëbɛ̈n",
+    "localRun": "Run në kompiöta du yic",
+    "backStep": "Kueer thɛɛr",
+    "nextStep": "Kë dɛ̈t bɔ̈"
+  },
+  "doi": {
+    "fundamentals": "शुरू कर देना",
+    "techniques": "व्यवहार च भाशा",
+    "practice": "परियोजनाएं ते अभ्यास",
+    "predict": "आउटपुट दा भविष्यवाणी करो, फिर उसदा खुलासा करो",
+    "fullSource": "पूरा स्रोत कोड",
+    "localRun": "अपने कंप्यूटर पर चलाओ",
+    "backStep": "पिछले कदम",
+    "nextStep": "अगला कदम"
+  },
+  "dov": {
+    "fundamentals": "Kutalika",
+    "techniques": "Mwaambo mukuchita",
+    "practice": "Mapulojekiti akuchita",
+    "predict": "Yeeyela ziyoozwa, mpawo uziyubunune",
+    "fullSource": "kkoodi yoonse",
+    "localRun": "Chita aakkompyuta yako",
+    "backStep": "Ntaamu yakainda",
+    "nextStep": "Ntaamu itobela"
+  },
+  "dv": {
+    "fundamentals": "ފަށަނީ",
+    "techniques": "އަމަލީ ގޮތުން ބަސް",
+    "practice": "ޕްރޮޖެކްޓްތަކާއި ޕްރެކްޓިސް",
+    "predict": "އައުޓްޕުޓް ލަފާކޮށް، ދެން އެކަން ހާމަކޮށްލާށެވެ",
+    "fullSource": "ފުރިހަމަ ސޯސް ކޯޑެވެ",
+    "localRun": "ކޮމްޕިއުޓަރުގައި ހިންގާށެވެ",
+    "backStep": "ކުރީގެ ފިޔަވަޅެވެ",
+    "nextStep": "ދެން އޮތް ފިޔަވަޅެވެ"
+  },
+  "dyu": {
+    "fundamentals": "Ka baara daminɛ",
+    "techniques": "Kan min be kɛ waleyali la .",
+    "practice": "Porozew ani baarakɛcogo",
+    "predict": "A bɔli fɔ ka kɔn, ka sɔrɔ k'a yira",
+    "fullSource": "Kod bɔyɔrɔ dafanin",
+    "localRun": "A boli i ka ɔridinatɛri kan .",
+    "backStep": "Tagamasiɲɛ tɛmɛnin",
+    "nextStep": "Tagamasiɲɛ nata"
+  },
+  "dz": {
+    "fundamentals": "འགོ་བཙུགས་དོ།",
+    "techniques": "ལག་ལེན་ནང་སྐད་ཡིག།",
+    "practice": "ལས་གཞི་དང་ལག་ལེན།",
+    "predict": "ཐོན་འབྲས་འདི་སྔོན་དཔག་འབད་ཞིནམ་ལས་ གསལ་སྟོན་འབད།",
+    "fullSource": "འབྱུང་ཁུངས་ཨང་རྟགས་ཆ་ཚང་།",
+    "localRun": "ཁྱོད་རའི་གློག་རིག་གུ་གཡོག་བཀོལ།",
+    "backStep": "གོམ་པ་ཧེ་མམ།",
+    "nextStep": "གོམ་པ་ཤུལ་མམ།"
+  },
+  "ee": {
+    "fundamentals": "Gɔmedzedze",
+    "techniques": "Gbegbɔgblɔ le nuwɔna me",
+    "practice": "Dɔwɔwɔwo kple nuwɔna",
+    "predict": "Gblɔ nusi ado tso eme ɖi, emegbe nàɖee afia",
+    "fullSource": "Dzɔtsoƒe ƒe kɔpi bliboa",
+    "localRun": "Ƒu du le wò kɔmpiuta dzi",
+    "backStep": "Afɔɖeɖe si míewɔ va yi",
+    "nextStep": "Afɔɖeɖe si kplɔe ɖo"
+  },
+  "el": {
+    "fundamentals": "Ξεκινώντας",
+    "techniques": "Η γλώσσα στην πράξη",
+    "practice": "Έργα και πρακτική",
+    "predict": "Προβλέψτε την έξοδο και μετά αποκαλύψτε την",
+    "fullSource": "Πλήρης πηγαίος κώδικας",
+    "localRun": "Εκτελέστε στον υπολογιστή σας",
+    "backStep": "Προηγούμενο βήμα",
+    "nextStep": "Επόμενο βήμα"
+  },
+  "eo": {
+    "fundamentals": "Komencante",
+    "techniques": "Lingvo en praktiko",
+    "practice": "Projektoj kaj praktiko",
+    "predict": "Antaŭdiru la eliron, poste malkaŝu ĝin",
+    "fullSource": "Plena fontkodo",
+    "localRun": "Kuru sur via komputilo",
+    "backStep": "Antaŭa paŝo",
+    "nextStep": "Sekva paŝo"
+  },
+  "et": {
+    "fundamentals": "Alustamine",
+    "techniques": "Keel praktikas",
+    "practice": "Projektid ja praktika",
+    "predict": "Ennustage väljund, seejärel paljastage see",
+    "fullSource": "Täielik lähtekood",
+    "localRun": "Käivitage arvutis",
+    "backStep": "Eelmine samm",
+    "nextStep": "Järgmine samm"
+  },
+  "eu": {
+    "fundamentals": "Hasteko",
+    "techniques": "Hizkuntza praktikan",
+    "practice": "Proiektuak eta praktika",
+    "predict": "Iragar ezazu irteera, gero agerian",
+    "fullSource": "Iturburu-kode osoa",
+    "localRun": "Exekutatu zure ordenagailuan",
+    "backStep": "Aurreko urratsa",
+    "nextStep": "Hurrengo urratsa"
+  },
+  "ff": {
+    "fundamentals": "Fuɗɗaade",
+    "techniques": "Ɗemngal e nder golle",
+    "practice": "Eɓɓooje e golle",
+    "predict": "Tesko yaltoore ndee, caggal ɗuum feeñnin ɗum",
+    "fullSource": "Kod iwdi timmuɗo",
+    "localRun": "Doggo e ordinateer maa",
+    "backStep": "Ɗatal ɓennungal",
+    "nextStep": "Laawol gadanol"
+  },
+  "fi": {
+    "fundamentals": "Aloittaminen",
+    "techniques": "Kieli käytännössä",
+    "practice": "Projekteja ja harjoituksia",
+    "predict": "Ennusta tulos ja paljasta se sitten",
+    "fullSource": "Täysi lähdekoodi",
+    "localRun": "Suorita tietokoneellasi",
+    "backStep": "Edellinen vaihe",
+    "nextStep": "Seuraava askel"
+  },
+  "fil": {
+    "fundamentals": "Pagsisimula",
+    "techniques": "Wika sa pagsasanay",
+    "practice": "Mga proyekto at pagsasanay",
+    "predict": "Hulaan ang output, pagkatapos ay ihayag ito",
+    "fullSource": "Buong source code",
+    "localRun": "Patakbuhin sa iyong computer",
+    "backStep": "Nakaraang hakbang",
+    "nextStep": "Susunod na hakbang"
+  },
+  "fj": {
+    "fundamentals": "Tekivu",
+    "techniques": "Vosa ena kena vakatovotovotaki .",
+    "practice": "Cakacaka kei na kena vakayacori",
+    "predict": "Tukuna na kena itinitini, qai vakaraitaka",
+    "fullSource": "Na ivurevure taucoko",
+    "localRun": "Cici ena nomu kompiuta .",
+    "backStep": "Kalawa e liu",
+    "nextStep": "Na ikalawa e tarava"
+  },
+  "fo": {
+    "fundamentals": "Kom í gongd",
+    "techniques": "Mál í verki .",
+    "practice": "Verkætlanir og venjing",
+    "predict": "Spá framleiðsluna, og avdúka tað síðani",
+    "fullSource": "Fulla keldukotu",
+    "localRun": "Koyr á telduni",
+    "backStep": "Fyrra stig",
+    "nextStep": "Næsta stig"
+  },
+  "fon": {
+    "fundamentals": "Bǐbɛ̌mɛ",
+    "techniques": "Gbè ɖò nǔwiwa mɛ .",
+    "practice": "Azɔ̌ lɛ kpo nǔwiwa lɛ kpo",
+    "predict": "Ðɔ nǔ e na tɔ́n sín mɛ é ɖ’ayǐ, enɛ gudo hǔn, ɖè xlɛ́ .",
+    "fullSource": "Kodu jɔtɛn ɔ bi",
+    "localRun": "Mi nɔ w'azɔ̌ ɖò ɔdinatɛ́ɛ mitɔn jí .",
+    "backStep": "Afɔ e jɛ nukɔn é",
+    "nextStep": "Afɔ e bɔ d’ewu é"
+  },
+  "fur": {
+    "fundamentals": "Par scomençâ",
+    "techniques": "Il lengaç in pratiche",
+    "practice": "Progjets e pratichis",
+    "predict": "Predî il risultât, daspò palesâlu",
+    "fullSource": "Codiç sorzint complet",
+    "localRun": "Eseguî sul to ordenadôr",
+    "backStep": "Pas precedent",
+    "nextStep": "Pas sucessîf"
+  },
+  "fy": {
+    "fundamentals": "Te begjinnen",
+    "techniques": "Taal yn de praktyk",
+    "practice": "Projekten en praktyk",
+    "predict": "Foarsizze de útfier, dan iepenbierje it",
+    "fullSource": "Folsleine boarne koade",
+    "localRun": "Run op jo kompjûter",
+    "backStep": "Foarige stap",
+    "nextStep": "Folgjende stap"
+  },
+  "ga": {
+    "fundamentals": "Ag tosnú",
+    "techniques": "Teanga i bhfeidhm",
+    "practice": "Tionscadail agus cleachtas",
+    "predict": "Déan an t-aschur a thuar, ansin nocht é",
+    "fullSource": "Cód foinse iomlán",
+    "localRun": "Rith ar do ríomhaire",
+    "backStep": "An chéim roimhe seo",
+    "nextStep": "An chéad chéim eile"
+  },
+  "gaa": {
+    "fundamentals": "Shishijee",
+    "techniques": "Wiemɔ ni akɛtsuɔ nii",
+    "practice": "Nitsumɔi kɛ nifeemɔi",
+    "predict": "Tsɔɔmɔ nɔ ni baaba lɛ, no sɛɛ lɛ ojie lɛ kpo",
+    "fullSource": "Kod jɛɛhe muu lɛ fɛɛ",
+    "localRun": "Foo yɛ okɔmpiuta lɛ nɔ",
+    "backStep": "Nɔ ni tsɔ hiɛ",
+    "nextStep": "Nɔ ni nyiɛ sɛɛ"
+  },
+  "gd": {
+    "fundamentals": "A 'tòiseachadh",
+    "techniques": "Cànain ann an cleachdadh",
+    "practice": "Pròiseactan agus cleachdaidhean",
+    "predict": "Dèan ro-innse air an toradh, an uairsin nochd e",
+    "fullSource": "Còd stòr iomlan",
+    "localRun": "Ruith air a 'choimpiutair agad",
+    "backStep": "Ceum roimhe",
+    "nextStep": "An ath cheum"
+  },
+  "gl": {
+    "fundamentals": "Comezando",
+    "techniques": "Lingua na práctica",
+    "practice": "Proxectos e práctica",
+    "predict": "Predí a saída e despois revélaa",
+    "fullSource": "Código fonte completo",
+    "localRun": "Executar no teu ordenador",
+    "backStep": "Paso anterior",
+    "nextStep": "Seguinte paso"
+  },
+  "gn": {
+    "fundamentals": "Oñepyrũvo",
+    "techniques": "Ñe’ẽ jepokuaahápe",
+    "practice": "Proyecto ha jepokuaa rehegua",
+    "predict": "Emombe’u mba’épa osê, upéi eikuaauka",
+    "fullSource": "Código fuente completo",
+    "localRun": "Emomba’apo nde komputadórape",
+    "backStep": "Paso ohasava’ekue",
+    "nextStep": "Ambue mba’e ojejapóva"
+  },
+  "gom": {
+    "fundamentals": "सुरवात करप",
+    "techniques": "वेव्हारांत भास",
+    "practice": "प्रकल्प आनी सराव",
+    "predict": "उत्पादनाचो अदमास काडचो, मागीर तो उक्तो करचो",
+    "fullSource": "पुराय स्रोत कोड",
+    "localRun": "तुमच्या संगणकाचेर चालीक लावचें",
+    "backStep": "आदलें पावल",
+    "nextStep": "फुडलें पावल"
+  },
+  "gu": {
+    "fundamentals": "શરૂ કરી રહ્યા છીએ",
+    "techniques": "વ્યવહારમાં ભાષા",
+    "practice": "પ્રોજેક્ટ્સ અને પ્રેક્ટિસ",
+    "predict": "આઉટપુટની આગાહી કરો, પછી તેને જાહેર કરો",
+    "fullSource": "સંપૂર્ણ સ્ત્રોત કોડ",
+    "localRun": "તમારા કમ્પ્યુટર પર ચલાવો",
+    "backStep": "પાછલું પગલું",
+    "nextStep": "આગળનું પગલું"
+  },
+  "gv": {
+    "fundamentals": "Goaill toshiaght",
+    "techniques": "Caghlaa ayns obbyr",
+    "practice": "Projektyn as cleaysh",
+    "predict": "Towse y toshiaght, as soilshee eh",
+    "fullSource": "Cood fondagh iommey",
+    "localRun": "Reih er dty chompiutyr",
+    "backStep": "Step roish",
+    "nextStep": "Step eisht"
+  },
+  "ha": {
+    "fundamentals": "Farawa",
+    "techniques": "Harshe a aikace",
+    "practice": "Ayyuka da aiki",
+    "predict": "Yi tsinkaya abin fitarwa, sannan bayyana shi",
+    "fullSource": "Cikakken lambar tushe",
+    "localRun": "Gudu a kan kwamfutarka",
+    "backStep": "Matakin da ya gabata",
+    "nextStep": "Mataki na gaba"
+  },
+  "haw": {
+    "fundamentals": "E hoʻomaka ana",
+    "techniques": "ʻŌlelo ma ka hana",
+    "practice": "Nā papahana a me ka hoʻomaʻamaʻa",
+    "predict": "E wānana i ka hopena, a laila e hōʻike",
+    "fullSource": "Kumu kumu piha",
+    "localRun": "Holo ma kāu kamepiula",
+    "backStep": "ʻanuʻu mua",
+    "nextStep": "Kaʻina aʻe"
+  },
+  "he": {
+    "fundamentals": "מתחילים",
+    "techniques": "שפה בפועל",
+    "practice": "פרויקטים ותרגול",
+    "predict": "חזה את הפלט ואז חשף אותו",
+    "fullSource": "קוד מקור מלא",
+    "localRun": "הפעל במחשב שלך",
+    "backStep": "שלב קודם",
+    "nextStep": "השלב הבא"
+  },
+  "hil": {
+    "fundamentals": "Nagasugod",
+    "techniques": "Lenguahe sa pagpraktis",
+    "practice": "Mga proyekto kag praktis",
+    "predict": "Tagnaa ang output, dayon ipahayag ini",
+    "fullSource": "Bug-os nga source code",
+    "localRun": "Padalagana sa imo kompyuter",
+    "backStep": "Nauna nga tikang",
+    "nextStep": "Masunod nga tikang"
+  },
+  "hmn": {
+    "fundamentals": "pib",
+    "techniques": "Lus hauv kev xyaum",
+    "practice": "Tej yaam num thiab kev xyaum",
+    "predict": "Kwv yees cov zis, ces nthuav tawm nws",
+    "fullSource": "Tag nrho qhov chaws",
+    "localRun": "Khiav ntawm koj lub computer",
+    "backStep": "Cov kauj ruam dhau los",
+    "nextStep": "Kauj ruam tom ntej"
+  },
+  "hr": {
+    "fundamentals": "Početak rada",
+    "techniques": "Jezik u praksi",
+    "practice": "Projekti i praksa",
+    "predict": "Predvidite rezultat, a zatim ga otkrijte",
+    "fullSource": "Puni izvorni kod",
+    "localRun": "Pokreni na računalu",
+    "backStep": "Prethodni korak",
+    "nextStep": "Sljedeći korak"
+  },
+  "hrx": {
+    "fundamentals": "Fer aan fange",
+    "techniques": "Xprooch in te praksis .",
+    "practice": "Projëkte un praktike .",
+    "predict": "Vorhäßer ti auslëyung, tan ëntxlist tas .",
+    "fullSource": "Volle Quelkode",
+    "localRun": "Run uf tayn komputer .",
+    "backStep": "Vorherige xrit",
+    "nextStep": "Neekste xrit"
+  },
+  "ht": {
+    "fundamentals": "Kòmanse",
+    "techniques": "Lang nan pratik",
+    "practice": "Pwojè ak pratik",
+    "predict": "Predi pwodiksyon an, Lè sa a, revele li",
+    "fullSource": "Kòd sous konplè",
+    "localRun": "Kouri sou òdinatè w lan",
+    "backStep": "Etap anvan",
+    "nextStep": "Pwochen etap la"
+  },
+  "hu": {
+    "fundamentals": "Kezdő lépések",
+    "techniques": "Nyelv a gyakorlatban",
+    "practice": "Projektek és gyakorlat",
+    "predict": "Jósold meg a kimenetet, majd fedd fel",
+    "fullSource": "Teljes forráskód",
+    "localRun": "Futtassa a számítógépén",
+    "backStep": "Előző lépés",
+    "nextStep": "Következő lépés"
+  },
+  "hy": {
+    "fundamentals": "Սկսում ենք",
+    "techniques": "Լեզուն գործնականում",
+    "practice": "Նախագծեր և պրակտիկա",
+    "predict": "Կանխատեսեք արդյունքը, ապա բացահայտեք այն",
+    "fullSource": "Ամբողջական կոդ",
+    "localRun": "Գործարկեք ձեր համակարգչով",
+    "backStep": "Նախորդ քայլը",
+    "nextStep": "Հաջորդ քայլը"
+  },
+  "iba": {
+    "fundamentals": "Berengkah",
+    "techniques": "Jaku dalam pengawa .",
+    "practice": "Projek enggau pengawa .",
+    "predict": "Nyangka pemansut, udah nya mantaika iya .",
+    "fullSource": "Kod sumber penuh",
+    "localRun": "Jalai ba komputer nuan .",
+    "backStep": "Langkah sebedau tu",
+    "nextStep": "Langkah ti nangkanka nya"
+  },
+  "ig": {
+    "fundamentals": "Na-amalite",
+    "techniques": "Asụsụ na omume",
+    "practice": "Projects na omume",
+    "predict": "Buru amụma ihe nrụpụta, wee kpughee ya",
+    "fullSource": "Koodu isi mmalite zuru oke",
+    "localRun": "Gbaa na kọmputa gị",
+    "backStep": "Nzọụkwụ gara aga",
+    "nextStep": "Nzọụkwụ ọzọ"
+  },
+  "ilo": {
+    "fundamentals": "Panangrugi",
+    "techniques": "Lenguahe iti praktis",
+    "practice": "Proyekto ken praktis",
+    "predict": "Ipadto ti iruar, sa ipalgak dayta",
+    "fullSource": "Naan-anay a taudan a kodigo",
+    "localRun": "Agtaray iti kompiuteryo",
+    "backStep": "Dati nga addang",
+    "nextStep": "Sumaruno nga addang"
+  },
+  "is": {
+    "fundamentals": "Að byrja",
+    "techniques": "Tungumál í reynd",
+    "practice": "Verkefni og æfing",
+    "predict": "Spáðu fyrir um úttakið og sýndu það síðan",
+    "fullSource": "Fullur frumkóði",
+    "localRun": "Keyra á tölvunni þinni",
+    "backStep": "Fyrra skref",
+    "nextStep": "Næsta skref"
+  },
+  "iu": {
+    "fundamentals": "ᐱᒋᐊᕐᓂᖅ",
+    "techniques": "ᐅᖃᐅᓯᖅ ᐊᑐᖅᑕᐅᔪᖅ",
+    "practice": "ᐱᓕᕆᐊᒃᓴᑦ ᐊᒻᒪ ᐊᑐᖅᑕᐅᕙᒃᑐᑦ",
+    "predict": "ᓇᓚᐅᑦᑖᕐᓗᒍ ᓴᖅᑭᓐᓂᐊᖅᑐᖅ, ᓴᖅᑭᑎᓪᓗᒍᓗ",
+    "fullSource": "ᐃᓗᐃᒃᑲᖅ ᓇᕿᑦᑕᒐᖅ",
+    "localRun": "ᐊᐅᓚᑦᑎᓗᑎᑦ ᖃᕆᑕᐅᔭᕐᓄᑦ",
+    "backStep": "ᓯᕗᓪᓕᐅᓚᐅᖅᑐᖅ",
+    "nextStep": "ᑭᖑᓪᓕᕐᒥ"
+  },
+  "iu-Latn": {
+    "fundamentals": "Pigiarniq",
+    "techniques": "Uqausiq atuqtauvaktuq",
+    "practice": "Piliriaksat amma atuqtauvaktut",
+    "predict": "Nalauttaarlugu saqqittuq, taimali saqqitillugu",
+    "fullSource": "Iluikkaq nakinngaarmangaaq nalunaikkutaq",
+    "localRun": "Aulatillugu qaritaujarnut",
+    "backStep": "Sivulliulauqtuq",
+    "nextStep": "Kingullirmi"
+  },
+  "jam": {
+    "fundamentals": "Getting started",
+    "techniques": "Langwij inna practice",
+    "practice": "Projects an practice",
+    "predict": "Predict di output, den reveal it",
+    "fullSource": "Full source code",
+    "localRun": "Run pan yuh computer",
+    "backStep": "Previous step",
+    "nextStep": "Next step"
+  },
+  "jv": {
+    "fundamentals": "Miwiti",
+    "techniques": "Basa ing laku",
+    "practice": "Proyek lan laku",
+    "predict": "Prediksi output, banjur mbukak",
+    "fullSource": "Kode sumber lengkap",
+    "localRun": "Mbukak ing komputer",
+    "backStep": "Langkah sadurunge",
+    "nextStep": "Langkah sabanjure"
+  },
+  "ka": {
+    "fundamentals": "დაწყება",
+    "techniques": "ენა პრაქტიკაში",
+    "practice": "პროექტები და პრაქტიკა",
+    "predict": "გამოთვალეთ გამოსავალი, შემდეგ გამოავლინეთ იგი",
+    "fullSource": "სრული წყარო კოდი",
+    "localRun": "გაუშვით თქვენს კომპიუტერზე",
+    "backStep": "წინა ნაბიჯი",
+    "nextStep": "შემდეგი ნაბიჯი"
+  },
+  "kac": {
+    "fundamentals": "Shawng hpang ai",
+    "techniques": "Ga hpe tatut hta jai lang ai",
+    "practice": "Project ni hte tatut galaw ai lam",
+    "predict": "Hpaw pru wa na hpe tau hkrau tsun nna, dai hpang hpaw dan u",
+    "fullSource": "Hkum tsup ai source code",
+    "localRun": "Computer kaw galaw u .",
+    "backStep": "Shawng na lahkam",
+    "nextStep": "Hpang na lahkam"
+  },
+  "kek": {
+    "fundamentals": "Xtikib’ankil",
+    "techniques": "Li aatinob’aal sa’ li b’aanuhom .",
+    "practice": "Proyectos ut b’aanuhom .",
+    "predict": "Ye chi rub’elal li k’a’ru taa’elq, toja’ naq taak’utb’esi .",
+    "fullSource": "Tz’aqal li k’uub’anb’il na’leb’",
+    "localRun": "Xk’anjelankil sa’ laa computadora .",
+    "backStep": "Xb’eenil b’e",
+    "nextStep": "Li jun chik b’e"
+  },
+  "kg": {
+    "fundamentals": "Kuyantika",
+    "techniques": "Ndinga na bisalu",
+    "practice": "Bisalu mpi bisalu",
+    "predict": "Bikula mambu yina ta basika, na nima monisa yo",
+    "fullSource": "Kode ya kisina ya mvimba",
+    "localRun": "Sala na ordinatere na nge",
+    "backStep": "Kitini ya ntete",
+    "nextStep": "Kitini ya ke landa"
+  },
+  "kha": {
+    "fundamentals": "Ka jingsdang",
+    "techniques": "Ka ktien ha ka jingtreikam .",
+    "practice": "Ki projek bad ki jingtreikam",
+    "predict": "Khmih lypa ia ka jingmih, nangta pynpaw ia ka",
+    "fullSource": "Ka tynrai ba pura",
+    "localRun": "Run ha ka kompiwtor jong ngi .",
+    "backStep": "Ka step ba mynshuwa",
+    "nextStep": "Ka sienjam kaba bud"
+  },
+  "kk": {
+    "fundamentals": "Бастау",
+    "techniques": "Практикадағы тіл",
+    "practice": "Жобалар және тәжірибе",
+    "predict": "Шығаруды болжаңыз, содан кейін оны ашыңыз",
+    "fullSource": "Толық бастапқы код",
+    "localRun": "Компьютерде іске қосыңыз",
+    "backStep": "Алдыңғы қадам",
+    "nextStep": "Келесі қадам"
+  },
+  "kl": {
+    "fundamentals": "Aallartitsineq",
+    "techniques": "Oqaatsit praktikkimi",
+    "practice": "Projektit aamma praksis",
+    "predict": "Output-i siulittuutigiuk, taava saqqummiukkit",
+    "fullSource": "Tamakkiisumik sourcekode",
+    "localRun": "Computerimi ingerlagit",
+    "backStep": "Siusinnerusukkut step",
+    "nextStep": "Tulliani iliuuseq"
+  },
+  "km": {
+    "fundamentals": "ការចាប់ផ្តើម",
+    "techniques": "ភាសាក្នុងការអនុវត្ត",
+    "practice": "គម្រោង និងការអនុវត្ត",
+    "predict": "ទស្សន៍ទាយលទ្ធផល បន្ទាប់មកបង្ហាញវា។",
+    "fullSource": "កូដប្រភពពេញលេញ",
+    "localRun": "ដំណើរការលើកុំព្យូទ័ររបស់អ្នក។",
+    "backStep": "ជំហានមុន។",
+    "nextStep": "ជំហានបន្ទាប់"
+  },
+  "kn": {
+    "fundamentals": "ಪ್ರಾರಂಭಿಸಲಾಗುತ್ತಿದೆ",
+    "techniques": "ಆಚರಣೆಯಲ್ಲಿರುವ ಭಾಷೆ",
+    "practice": "ಯೋಜನೆಗಳು ಮತ್ತು ಅಭ್ಯಾಸ",
+    "predict": "ಔಟ್ಪುಟ್ ಅನ್ನು ಊಹಿಸಿ, ನಂತರ ಅದನ್ನು ಬಹಿರಂಗಪಡಿಸಿ",
+    "fullSource": "ಪೂರ್ಣ ಮೂಲ ಕೋಡ್",
+    "localRun": "ನಿಮ್ಮ ಕಂಪ್ಯೂಟರ್‌ನಲ್ಲಿ ರನ್ ಮಾಡಿ",
+    "backStep": "ಹಿಂದಿನ ಹಂತ",
+    "nextStep": "ಮುಂದಿನ ಹಂತ"
+  },
+  "kr": {
+    "fundamentals": "Badiyatə",
+    "techniques": "Təlam kəndolan",
+    "practice": "Cidawa-a kuru cida-a",
+    "predict": "Luwodǝ zanne, daji fǝlene",
+    "fullSource": "Lamba furtube sammaso",
+    "localRun": "Komfutalan cidane",
+    "backStep": "Katab ngawoye",
+    "nextStep": "Katab fuwube"
+  },
+  "kri": {
+    "fundamentals": "Fɔ bigin",
+    "techniques": "Langwej we de na prɔsis",
+    "practice": "Projek ɛn prɛktis",
+    "predict": "Prɛdikt wetin go kɔmɔt, dɔn sho am",
+    "fullSource": "Ful sɔs kɔd",
+    "localRun": "Rɔn na yu kɔmpyuta",
+    "backStep": "Step we yu bin dɔn du bifo dis tɛm",
+    "nextStep": "Di nɛks tin we yu fɔ du"
+  },
+  "ktu": {
+    "fundamentals": "Kuyantika",
+    "techniques": "Ndinga na bisalu .",
+    "practice": "Bisalu mpi bisalu",
+    "predict": "Bikula mambu yina ta basika, na nima monisa yo",
+    "fullSource": "Kode ya kisina ya mvimba",
+    "localRun": "Kusala na ordinatere na nge",
+    "backStep": "Kitambi ya ntete",
+    "nextStep": "Kitambi ya ke landa"
+  },
+  "ku": {
+    "fundamentals": "Destpêkirin",
+    "techniques": "Ziman di pratîkê de",
+    "practice": "Proje û pratîk",
+    "predict": "Hilberê pêşbînî bikin, paşê wê eşkere bikin",
+    "fullSource": "Koda çavkaniyê ya tevahî",
+    "localRun": "Li ser komputera xwe bixebitin",
+    "backStep": "Pêngava berê",
+    "nextStep": "Pêngava paşîn"
+  },
+  "kv": {
+    "fundamentals": "Заводитчыны .",
+    "techniques": "Кыв практика вылын .",
+    "practice": "Проектъяс да практика .",
+    "predict": "Прогнозируйтны выход, сэсся восьтыны сійӧс .",
+    "fullSource": "Став юрсиктса код .",
+    "localRun": "Компьютер вылын уджавны .",
+    "backStep": "Воддза воськов .",
+    "nextStep": "Мӧд воськов ."
+  },
+  "ky": {
+    "fundamentals": "Баштоо",
+    "techniques": "Практикадагы тил",
+    "practice": "Долбоорлор жана практика",
+    "predict": "Чыгууну болжолдоп, анан ачыкка чыгар",
+    "fullSource": "Толук булак коду",
+    "localRun": "Компьютериңизде иштетиңиз",
+    "backStep": "Мурунку кадам",
+    "nextStep": "Кийинки кадам"
+  },
+  "la": {
+    "fundamentals": "Incipere",
+    "techniques": "Lingua in usu",
+    "practice": "Incepta et praxis",
+    "predict": "Praedicunt output, deinde revelare",
+    "fullSource": "Plena source code",
+    "localRun": "Curre in computatrum tuum",
+    "backStep": "Prior gradus",
+    "nextStep": "Proximum gradum"
+  },
+  "lb": {
+    "fundamentals": "Ugefaangen",
+    "techniques": "Sprooch an der Praxis",
+    "practice": "Projeten a Praxis",
+    "predict": "Prognostizéiert d'Ausgab, verroden se dann",
+    "fullSource": "Voll Quellcode",
+    "localRun": "Run op Ärem Computer",
+    "backStep": "Virdrun Schrëtt",
+    "nextStep": "Nächste Schrëtt"
+  },
+  "lg": {
+    "fundamentals": "Okutandika",
+    "techniques": "Olulimi mu nkola",
+    "practice": "Pulojekiti n’enkola",
+    "predict": "Lagula ebinaavaamu, olwo obibikkule",
+    "fullSource": "Ensonda mu bujjuvu",
+    "localRun": "Kola ku kompyuta yo",
+    "backStep": "Omutendera ogwasooka",
+    "nextStep": "Omutendera oguddako"
+  },
+  "li": {
+    "fundamentals": "Aan ‘t begin",
+    "techniques": "Taol in de praktiek",
+    "practice": "Projecte en praktijk",
+    "predict": "Voorspel de oetvoer en laot ‘m dan onthulle",
+    "fullSource": "Volledige broncode",
+    "localRun": "Laat op eur computer",
+    "backStep": "Vorige stap",
+    "nextStep": "Volgende stap"
+  },
+  "lij": {
+    "fundamentals": "Pe comensâ",
+    "techniques": "Lenguaggio inta prattica",
+    "practice": "Progetti e prattica",
+    "predict": "Prevedde l'output, e dapeu revelâlo",
+    "fullSource": "Còdiçe de vivagna completo",
+    "localRun": "Exeguî in sciô seu computer",
+    "backStep": "Passo preçedente",
+    "nextStep": "Passo apreuvo"
+  },
+  "lmo": {
+    "fundamentals": "Cominciar",
+    "techniques": "Lingua in pratica",
+    "practice": "Pruget e pratich",
+    "predict": "Preveder l’output, e dopu rivelal",
+    "fullSource": "Codes surgent cumplet",
+    "localRun": "Esegui sül urdinaduur",
+    "backStep": "Pass precedent",
+    "nextStep": "Pass sucesif"
+  },
+  "ln": {
+    "fundamentals": "Kobanda kobanda",
+    "techniques": "Monoko na misala",
+    "practice": "Ba projets na ba pratiques",
+    "predict": "Sakola makambo oyo ekobima, na nsima bimisa yango",
+    "fullSource": "Code source mobimba",
+    "localRun": "Tambolá na ordinatɛrɛ na yo",
+    "backStep": "Etape ya liboso",
+    "nextStep": "Likambo oyo elandi"
+  },
+  "lo": {
+    "fundamentals": "ການເລີ່ມຕົ້ນ",
+    "techniques": "ພາສາໃນການປະຕິບັດ",
+    "practice": "ໂຄງການແລະການປະຕິບັດ",
+    "predict": "ຄາດຄະເນຜົນຜະລິດ, ຫຼັງຈາກນັ້ນເປີດເຜີຍມັນ",
+    "fullSource": "ລະຫັດແຫຼ່ງເຕັມ",
+    "localRun": "ດໍາເນີນການໃນຄອມພິວເຕີຂອງທ່ານ",
+    "backStep": "ຂັ້ນຕອນທີ່ຜ່ານມາ",
+    "nextStep": "ຂັ້ນຕອນຕໍ່ໄປ"
+  },
+  "lt": {
+    "fundamentals": "Darbo pradžia",
+    "techniques": "Kalba praktikoje",
+    "practice": "Projektai ir praktika",
+    "predict": "Numatykite rezultatą, tada atskleiskite jį",
+    "fullSource": "Visas šaltinio kodas",
+    "localRun": "Paleiskite savo kompiuteryje",
+    "backStep": "Ankstesnis žingsnis",
+    "nextStep": "Kitas žingsnis"
+  },
+  "ltg": {
+    "fundamentals": "Suokt dorbu .",
+    "techniques": "Volūda praksē .",
+    "practice": "Projekti i prakse .",
+    "predict": "Prognozej izvadi, tod atkluoj tū .",
+    "fullSource": "Pylns olūta kods .",
+    "localRun": "100 doc#1163 palaist sovā datorā .",
+    "backStep": "Īprīkšejais sūļs .",
+    "nextStep": "Nuokušais sūļs ."
+  },
+  "lua": {
+    "fundamentals": "Kutuadija",
+    "techniques": "Luaku mu dienza",
+    "practice": "Midimu ne mishindu ya kuenza",
+    "predict": "Ela meji a tshipeta, pashishe umuleje",
+    "fullSource": "Code wa source mujima",
+    "localRun": "Enza pa ordinatere webe",
+    "backStep": "Tshitupa tshia kumpala",
+    "nextStep": "Tshitupa tshidi tshilonda"
+  },
+  "luo": {
+    "fundamentals": "Chako",
+    "techniques": "Dhok ma itiyogo",
+    "practice": "Projekte kod yore mag timo gikmoko",
+    "predict": "Par duoko, kae to ipare",
+    "fullSource": "Kod ma opong'",
+    "localRun": "Ti kod kompyuta mari",
+    "backStep": "Okang' mokalo",
+    "nextStep": "Okang' maluwo"
+  },
+  "lus": {
+    "fundamentals": "A bul tanna tur",
+    "techniques": "Ṭawng hman danah",
+    "practice": "Project leh practice hrang hrang",
+    "predict": "Output chu predict la, chutah chuan pholang rawh",
+    "fullSource": "Source code kimchang tak a awm",
+    "localRun": "I computer ah run rawh",
+    "backStep": "Step hmasa ber",
+    "nextStep": "A dawt leh tur chu"
+  },
+  "lv": {
+    "fundamentals": "Darba sākšana",
+    "techniques": "Valoda praksē",
+    "practice": "Projekti un prakse",
+    "predict": "Paredziet rezultātu, pēc tam atklājiet to",
+    "fullSource": "Pilns pirmkods",
+    "localRun": "Palaist datorā",
+    "backStep": "Iepriekšējais solis",
+    "nextStep": "Nākamais solis"
+  },
+  "mad": {
+    "fundamentals": "molaè",
+    "techniques": "Bhâsa è dâlem praktek",
+    "practice": "Proyek bân praktek",
+    "predict": "Ramalkan hasèlna, terros jhârbâ'aghi",
+    "fullSource": "Kode sumber lengkap",
+    "localRun": "Jalanaghi è komputer",
+    "backStep": "Langkah sabellunna",
+    "nextStep": "Langkah salanjhângnga"
+  },
+  "mai": {
+    "fundamentals": "शुरू करब",
+    "techniques": "व्यवहार मे भाषा",
+    "practice": "परियोजना एवं अभ्यास",
+    "predict": "आउटपुट के भविष्यवाणी करू, फेर ओकरा उजागर करू",
+    "fullSource": "पूर्ण स्रोत कोड",
+    "localRun": "अपन कंप्यूटर पर चलाउ",
+    "backStep": "पिछला चरण",
+    "nextStep": "अगिला कदम"
+  },
+  "mak": {
+    "fundamentals": "Appakkaramula",
+    "techniques": "Bahasa ri praktekna",
+    "practice": "Proyek siagang praktek",
+    "predict": "Prediksi wassele, nampa nu pa'piitteang",
+    "fullSource": "Kode sumber lengkap",
+    "localRun": "Jari ri komputernu",
+    "backStep": "Langkah riolo",
+    "nextStep": "Langkah ribokoangna"
+  },
+  "mam": {
+    "fundamentals": "N-xi tzyet",
+    "techniques": "Yol toj b´inchb´en",
+    "practice": "Proyectos ex b´inchb´en",
+    "predict": "Q´manxa t-xilen t-xel, exttzen q´manxa",
+    "fullSource": "Tkyaqil t-xilen t-xe´chil",
+    "localRun": "B´inchama toj t-computadora",
+    "backStep": "tnejel t-xilen",
+    "nextStep": "juntl t-xilen"
+  },
+  "mfe": {
+    "fundamentals": "Koumanse",
+    "techniques": "Langaz an pratik",
+    "practice": "Bann proze ek pratik",
+    "predict": "Predir rezilta, apre devwal li",
+    "fullSource": "Kod sours konple",
+    "localRun": "Fer marse lor ou ordinater",
+    "backStep": "Letap avan",
+    "nextStep": "Prosin letap"
+  },
+  "mg": {
+    "fundamentals": "Hanomboka",
+    "techniques": "Fiteny amin'ny fampiharana",
+    "practice": "Tetikasa sy fanao",
+    "predict": "Maminavina ny vokatra, dia asehoy izany",
+    "fullSource": "Kaody loharano feno",
+    "localRun": "Mihazakazaka amin'ny solosainao",
+    "backStep": "Dingana teo aloha",
+    "nextStep": "Dingana manaraka"
+  },
+  "mh": {
+    "fundamentals": "Jinoin",
+    "techniques": "Kajin ilo jerbal",
+    "practice": "Jerbal ko im jerbal ko",
+    "predict": "Kōtmene kin ta eo enaj walok, innem kwaloke",
+    "fullSource": "Source code eo eobrak",
+    "localRun": "Etal ilo kamputōr eo am",
+    "backStep": "Step eo mokta",
+    "nextStep": "Bun̄tōn eo tok juon"
+  },
+  "mi": {
+    "fundamentals": "Te timatanga",
+    "techniques": "Te reo mahi",
+    "practice": "Nga kaupapa me nga mahi",
+    "predict": "Matapaetia te putanga, katahi ka whakaatu",
+    "fullSource": "Waehere puna katoa",
+    "localRun": "Whakahaere i runga i to rorohiko",
+    "backStep": "Te taahiraa o mua",
+    "nextStep": "Te taahiraa o muri"
+  },
+  "min": {
+    "fundamentals": "Mamulai",
+    "techniques": "Bahaso dalam praktek .",
+    "practice": "Proyek jo praktek",
+    "predict": "Prediksi kaluanyo, sudah tu ungkapkan",
+    "fullSource": "Kode sumber langkok",
+    "localRun": "Jalankan di komputer Sanak",
+    "backStep": "Langkah sabalunnyo",
+    "nextStep": "Langkah salanjuiknyo"
+  },
+  "mk": {
+    "fundamentals": "Започнување",
+    "techniques": "Јазикот во пракса",
+    "practice": "Проекти и пракса",
+    "predict": "Предвидете го излезот, а потоа откријте го",
+    "fullSource": "Целосен изворен код",
+    "localRun": "Стартувај на вашиот компјутер",
+    "backStep": "Претходен чекор",
+    "nextStep": "Следен чекор"
+  },
+  "ml": {
+    "fundamentals": "ആമുഖം",
+    "techniques": "പ്രയോഗത്തിലുള്ള ഭാഷ",
+    "practice": "പദ്ധതികളും പരിശീലനവും",
+    "predict": "ഔട്ട്പുട്ട് പ്രവചിക്കുക, തുടർന്ന് അത് വെളിപ്പെടുത്തുക",
+    "fullSource": "മുഴുവൻ സോഴ്സ് കോഡ്",
+    "localRun": "നിങ്ങളുടെ കമ്പ്യൂട്ടറിൽ പ്രവർത്തിപ്പിക്കുക",
+    "backStep": "മുൻ ഘട്ടം",
+    "nextStep": "അടുത്ത ഘട്ടം"
+  },
+  "mn": {
+    "fundamentals": "Эхлэх",
+    "techniques": "Практик дахь хэл",
+    "practice": "Төсөл ба практик",
+    "predict": "Гаралтыг урьдчилан таамаглаж, дараа нь илчил",
+    "fullSource": "Бүрэн эх код",
+    "localRun": "Компьютер дээрээ ажиллуул",
+    "backStep": "Өмнөх алхам",
+    "nextStep": "Дараагийн алхам"
+  },
+  "mni-Mtei": {
+    "fundamentals": "ꯍꯧꯗꯣꯀꯄꯥ꯫",
+    "techniques": "ꯆꯠꯅꯕꯤꯗꯥ ꯂꯣꯜ꯫",
+    "practice": "ꯄ꯭ꯔꯣꯖꯦꯛꯇꯁꯤꯡ ꯑꯃꯁꯨꯡ ꯄ꯭ꯔꯦꯛꯇꯤꯁꯁꯤꯡ꯫",
+    "predict": "ꯑꯥꯎꯇꯄꯨꯠ ꯑꯗꯨ ꯂꯥꯎꯊꯣꯀꯎ, ꯃꯗꯨꯒꯤ ꯃꯇꯨꯡꯗꯥ ꯃꯗꯨ ꯐꯣꯡꯗꯣꯀꯎ꯫",
+    "fullSource": "ꯃꯄꯨꯡ ꯐꯥꯕꯥ ꯁꯣꯔꯁ ꯀꯣꯗ꯫",
+    "localRun": "ꯅꯍꯥꯛꯀꯤ ꯀꯝꯞꯌꯨꯇꯔꯗꯥ ꯆꯠꯂꯨ꯫",
+    "backStep": "ꯃꯃꯥꯡꯒꯤ ꯈꯣꯡꯊꯥꯡ꯫",
+    "nextStep": "ꯃꯊꯪꯒꯤ ꯈꯣꯡꯊꯥꯡ꯫"
+  },
+  "mr": {
+    "fundamentals": "सुरू करणे",
+    "techniques": "व्यवहारात भाषा",
+    "practice": "प्रकल्प आणि सराव",
+    "predict": "आउटपुटचा अंदाज लावा, नंतर ते उघड करा",
+    "fullSource": "संपूर्ण स्त्रोत कोड",
+    "localRun": "तुमच्या संगणकावर चालवा",
+    "backStep": "मागील पायरी",
+    "nextStep": "पुढची पायरी"
+  },
+  "ms": {
+    "fundamentals": "Bermula",
+    "techniques": "Bahasa dalam amalan",
+    "practice": "Projek dan latihan",
+    "predict": "Ramalkan output, kemudian dedahkannya",
+    "fullSource": "Kod sumber penuh",
+    "localRun": "Jalankan pada komputer anda",
+    "backStep": "Langkah sebelumnya",
+    "nextStep": "Langkah seterusnya"
+  },
+  "ms-Arab": {
+    "fundamentals": "برمولا",
+    "techniques": "بهاس دالم عملن",
+    "practice": "ڤروجيك دان عملن",
+    "predict": "رامالكن حاصيل، كمودين جلسكنڽ",
+    "fullSource": "كود سومبر ڤنوه",
+    "localRun": "جالنكن د كومڤوتر اندا",
+    "backStep": "لڠكه سبلومڽ",
+    "nextStep": "لڠكه ستروسڽ"
+  },
+  "mt": {
+    "fundamentals": "Nibdew",
+    "techniques": "Lingwa fil-prattika",
+    "practice": "Proġetti u prattika",
+    "predict": "Tbassar l-output, imbagħad żvelaha",
+    "fullSource": "Kodiċi tas-sors sħiħ",
+    "localRun": "Mexxi fuq il-kompjuter tiegħek",
+    "backStep": "Pass preċedenti",
+    "nextStep": "Il-pass li jmiss"
+  },
+  "mwr": {
+    "fundamentals": "सरू कर रया हां",
+    "techniques": "भाषा व्यवहार रै मांय",
+    "practice": "परियोजनावां अर अभ्यास",
+    "predict": "आउटपुट री भविष्यवाणी करो, फेर उणनै प्रकट करो",
+    "fullSource": "पूरो सोर्स कोड",
+    "localRun": "आपरै कंप्यूटर माथै चलाओ",
+    "backStep": "पैलो चरण",
+    "nextStep": "आगलो कदम"
+  },
+  "my": {
+    "fundamentals": "စတင်အသုံးပြုခြင်း",
+    "techniques": "လက်တွေ့တွင် ဘာသာစကား",
+    "practice": "ပရောဂျက်များနှင့် အလေ့အကျင့်များ",
+    "predict": "အထွက်ကို ခန့်မှန်းပြီး ထုတ်ပြပါ။",
+    "fullSource": "အရင်းအမြစ်ကုဒ်အပြည့်အစုံ",
+    "localRun": "သင့်ကွန်ပြူတာတွင် Run ပါ။",
+    "backStep": "ယခင်ခြေလှမ်း",
+    "nextStep": "နောက်တစ်ဆင့်"
+  },
+  "ndc-ZW": {
+    "fundamentals": "Kutanga .",
+    "techniques": "Mutauro mukudzidzira .",
+    "practice": "Mapurojekiti uye kudzidzira .",
+    "predict": "Fungidzira zvichabuda, uye wozviratidza",
+    "fullSource": "Kodhi yakazara yekutanga .",
+    "localRun": "Run pakombiyuta yako .",
+    "backStep": "Nhanho yakapfuura",
+    "nextStep": "Chikamu chinotevera"
+  },
+  "ne": {
+    "fundamentals": "सुरु गर्दै",
+    "techniques": "व्यवहारमा भाषा",
+    "practice": "परियोजना र अभ्यास",
+    "predict": "आउटपुट भविष्यवाणी गर्नुहोस्, त्यसपछि यसलाई प्रकट गर्नुहोस्",
+    "fullSource": "पूर्ण स्रोत कोड",
+    "localRun": "आफ्नो कम्प्युटरमा चलाउनुहोस्",
+    "backStep": "अघिल्लो चरण",
+    "nextStep": "अर्को चरण"
+  },
+  "new": {
+    "fundamentals": "सुरु यानाच्वना",
+    "techniques": "व्यवहारय् भाय्",
+    "practice": "परियोजना व अभ्यास",
+    "predict": "लिच्वःया अनुमान या, अले थुकियात पितब्यु ।",
+    "fullSource": "पूवंगु स्रोत कोड",
+    "localRun": "छंगु कम्प्यूटरय् न्ह्याकि ।",
+    "backStep": "न्हापायागु पलाः",
+    "nextStep": "मेगु पलाः"
+  },
+  "nhe": {
+    "fundamentals": "Kemaj peua",
+    "techniques": "Tlajtoli ipan tekitl",
+    "practice": "Proyectos uan tlamachtili",
+    "predict": "Xikijto tlen kisas, teipa xijnexti",
+    "fullSource": "Nochi tlajtoli",
+    "localRun": "Xijchiua ipan mocomputadora",
+    "backStep": "Tlen panok",
+    "nextStep": "Seyok tlamantli"
+  },
+  "no": {
+    "fundamentals": "Komme i gang",
+    "techniques": "Språk i praksis",
+    "practice": "Prosjekter og praksis",
+    "predict": "Forutsi resultatet, og avslør det",
+    "fullSource": "Full kildekode",
+    "localRun": "Kjør på datamaskinen",
+    "backStep": "Forrige trinn",
+    "nextStep": "Neste trinn"
+  },
+  "nr": {
+    "fundamentals": "Ukuthoma",
+    "techniques": "Ilimi elisebenzako",
+    "practice": "Amaphrojekthi nokuzijayeza",
+    "predict": "Bikezela umphumela, bese uyawuveza",
+    "fullSource": "Ikhodi yomthombo epheleleko",
+    "localRun": "Gijimisa kukhomphyutha yakho",
+    "backStep": "Igadango langaphambilini",
+    "nextStep": "Igadango elilandelako"
+  },
+  "nso": {
+    "fundamentals": "Go thoma",
+    "techniques": "Polelo mo tirišong",
+    "practice": "Diprotšeke le go itlwaetša",
+    "predict": "Bolela e sa le pele ka ditšweletšwa, ke moka o e utolle",
+    "fullSource": "Khoutu ya mohlodi ka botlalo",
+    "localRun": "Matha khomphutheng ya gago",
+    "backStep": "Mogato wa peleng",
+    "nextStep": "Mogato o latelago"
+  },
+  "nus": {
+    "fundamentals": "Kä tukdɛ",
+    "techniques": "Thok rɛy läätdä",
+    "practice": "Pöröjɛkni̱ kɛnɛ lät",
+    "predict": "La̱tdɛ min bi̱ ben raar, kɛ kɔrɛ nyuthɛ jɛ",
+    "fullSource": "Kɔd thɔ̱rth kɛɛliw",
+    "localRun": "Run kä kɔmpio̱tɛr",
+    "backStep": "Ka̱a̱th ëë nhiam",
+    "nextStep": "Ka̱a̱th in dɔ̱ŋ"
+  },
+  "ny": {
+    "fundamentals": "Kuyambapo",
+    "techniques": "Chilankhulo pochita",
+    "practice": "Ntchito ndi machitidwe",
+    "predict": "Loserani zomwe zatuluka, kenako ziululeni",
+    "fullSource": "Nambala yochokera kwathunthu",
+    "localRun": "Kuthamanga pa kompyuta",
+    "backStep": "Sitepe yam'mbuyo",
+    "nextStep": "Gawo lotsatira"
+  },
+  "oc": {
+    "fundamentals": "Començant",
+    "techniques": "Lenga en practica",
+    "practice": "Projèctes e practica",
+    "predict": "Predire la sortida, puèi la revelar",
+    "fullSource": "Còde font complet",
+    "localRun": "Executar sus vòstre ordenador",
+    "backStep": "Etapa precedenta",
+    "nextStep": "Pas seguent"
+  },
+  "om": {
+    "fundamentals": "Jalqabuu",
+    "techniques": "Afaan qabatamaan",
+    "practice": "Pirojektootaa fi shaakala",
+    "predict": "Bu’aa isaa tilmaami, sana booda mul’isi",
+    "fullSource": "Koodii madda guutuu",
+    "localRun": "Kompitara keessan irratti hojjedhaa",
+    "backStep": "Tarkaanfii duraa",
+    "nextStep": "Tarkaanfii itti aanu"
+  },
+  "or": {
+    "fundamentals": "ଆରମ୍ଭ କରିବା",
+    "techniques": "ଅଭ୍ୟାସରେ ଭାଷା |",
+    "practice": "ପ୍ରକଳ୍ପ ଏବଂ ଅଭ୍ୟାସ |",
+    "predict": "ଆଉଟପୁଟ୍ ପୂର୍ବାନୁମାନ କର, ତାପରେ ଏହାକୁ ପ୍ରକାଶ କର |",
+    "fullSource": "ପୂର୍ଣ୍ଣ ଉତ୍ସ କୋଡ୍ |",
+    "localRun": "ଆପଣଙ୍କ କମ୍ପ୍ୟୁଟରରେ ଚଲାନ୍ତୁ |",
+    "backStep": "ପୂର୍ବ ପଦକ୍ଷେପ",
+    "nextStep": "ପରବର୍ତ୍ତୀ ପଦକ୍ଷେପ"
+  },
+  "os": {
+    "fundamentals": "Райдайæн",
+    "techniques": "Æвзаг практикæйы",
+    "practice": "Проекттæ æмæ практикæ",
+    "predict": "Рагацау зæгъут рауагъд, стæй йæ раргом кæнут",
+    "fullSource": "Æххæст равзæрæн код",
+    "localRun": "Дæ компьютерыл æххæст кæн",
+    "backStep": "Раздæры къахдзæф",
+    "nextStep": "Иннæ къахдзæф"
+  },
+  "pa": {
+    "fundamentals": "ਸ਼ੁਰੂ ਕਰਨਾ",
+    "techniques": "ਅਭਿਆਸ ਵਿੱਚ ਭਾਸ਼ਾ",
+    "practice": "ਪ੍ਰੋਜੈਕਟ ਅਤੇ ਅਭਿਆਸ",
+    "predict": "ਆਉਟਪੁੱਟ ਦੀ ਭਵਿੱਖਬਾਣੀ ਕਰੋ, ਫਿਰ ਇਸਨੂੰ ਪ੍ਰਗਟ ਕਰੋ",
+    "fullSource": "ਪੂਰਾ ਸਰੋਤ ਕੋਡ",
+    "localRun": "ਆਪਣੇ ਕੰਪਿਊਟਰ 'ਤੇ ਚਲਾਓ",
+    "backStep": "ਪਿਛਲਾ ਕਦਮ",
+    "nextStep": "ਅਗਲਾ ਕਦਮ"
+  },
+  "pa-Arab": {
+    "fundamentals": "شروع کرنا",
+    "techniques": "عمل وچ زبان",
+    "practice": "منصوبے تے مشق",
+    "predict": "آؤٹ پٹ دی پیشن گوئی کرو، فیر اینوں ظاہر کرو",
+    "fullSource": "مکمل سورس کوڈ",
+    "localRun": "اپنے کمپیوٹر تے چلاؤ",
+    "backStep": "پچھلا مرحلہ",
+    "nextStep": "اگلا مرحلہ"
+  },
+  "pag": {
+    "fundamentals": "Mangigapo",
+    "techniques": "Say lenguahe ed panagpraktis",
+    "practice": "Saray proyekto tan kagagawa",
+    "predict": "Ipasakbay so pansumpalan, insan iparungtal itan",
+    "fullSource": "Kompleton source code",
+    "localRun": "I-run ed computer mo",
+    "backStep": "Say akaunan kundang",
+    "nextStep": "Ontumbok ya kundang"
+  },
+  "pam": {
+    "fundamentals": "Magumpisa na",
+    "techniques": "Amanu keng pamagpraktis",
+    "practice": "Proyektu at praktis",
+    "predict": "hulaan me ing output, kaybat ibulalag me",
+    "fullSource": "ganap a source code",
+    "localRun": "I-run me keng computer mu",
+    "backStep": "minunang lakbang",
+    "nextStep": "tutuking lakbang"
+  },
+  "pap": {
+    "fundamentals": "Kuminsá",
+    "techniques": "Idioma den práktika",
+    "practice": "Proyektonan i práktika",
+    "predict": "Pronostiká e resultado, despues revelá esaki",
+    "fullSource": "Kódigo di fuente kompletu",
+    "localRun": "Kore riba bo kòmpiuter",
+    "backStep": "Paso anterior",
+    "nextStep": "Siguiente paso"
+  },
+  "ps": {
+    "fundamentals": "پیل کول",
+    "techniques": "په عمل کې ژبه",
+    "practice": "پروژې او تمرین",
+    "predict": "د محصول وړاندوینه وکړئ، بیا یې ښکاره کړئ",
+    "fullSource": "د بشپړ سرچینې کوډ",
+    "localRun": "په خپل کمپیوټر کې چلول",
+    "backStep": "مخکینی ګام",
+    "nextStep": "بل ګام"
+  },
+  "qu": {
+    "fundamentals": "Qallarinapaq",
+    "techniques": "Ruwaypi simi",
+    "practice": "Proyectokuna hinaspa ruway",
+    "predict": "Ima lluqsinanmanta willay, chaymantataq riqsichiy",
+    "fullSource": "Huk hunt'asqa pukyuta",
+    "localRun": "Computadoraykipi purichiy",
+    "backStep": "Ñawpaq llamk’ay",
+    "nextStep": "Qatiqnin ruway"
+  },
+  "rn": {
+    "fundamentals": "Gutangura",
+    "techniques": "Ururimi mu bikorwa",
+    "practice": "Imigambi n'ibikorwa",
+    "predict": "Tegekanya igisubizo, hanyuma ubihishure",
+    "fullSource": "Kode yuzuye y'inkomoko",
+    "localRun": "Gukoresha mudasobwa yawe",
+    "backStep": "Intambwe iheruka",
+    "nextStep": "Intambwe ikurikira"
+  },
+  "ro": {
+    "fundamentals": "Noțiuni de bază",
+    "techniques": "Limba în practică",
+    "practice": "Proiecte și practică",
+    "predict": "Preziceți rezultatul, apoi dezvăluiți-l",
+    "fullSource": "Cod sursă complet",
+    "localRun": "Rulați pe computer",
+    "backStep": "Pasul anterior",
+    "nextStep": "Următorul pas"
+  },
+  "rom": {
+    "fundamentals": "Te kezdis",
+    "techniques": "I ćhib anθ-i praktika",
+    "practice": "Projektura thaj praktika",
+    "predict": "Prediktisar o rezultato, palal kodoja sikav les",
+    "fullSource": "Sasto źanglimasko kodo",
+    "localRun": "Keren buti pe tumaro kompjuteri",
+    "backStep": "Angluno paso",
+    "nextStep": "O aver paso"
+  },
+  "rw": {
+    "fundamentals": "Gutangira",
+    "techniques": "Ururimi mubikorwa",
+    "practice": "Imishinga n'imyitozo",
+    "predict": "Vuga ibisohoka, hanyuma ubihishure",
+    "fullSource": "Kode yuzuye",
+    "localRun": "Koresha kuri mudasobwa yawe",
+    "backStep": "Intambwe ibanza",
+    "nextStep": "Intambwe ikurikira"
+  },
+  "sa": {
+    "fundamentals": "आरम्भः",
+    "techniques": "व्यवहारे भाषा",
+    "practice": "परियोजना तथा अभ्यास",
+    "predict": "उत्पादनस्य पूर्वानुमानं कुर्वन्तु, ततः तत् प्रकाशयन्तु",
+    "fullSource": "पूर्ण स्रोतसङ्केतः",
+    "localRun": "स्वसङ्गणके चालयन्तु",
+    "backStep": "पूर्वपदम्",
+    "nextStep": "अग्रिमः सोपानः"
+  },
+  "sah": {
+    "fundamentals": "Саҕалыыр",
+    "techniques": "Тыл олоххо",
+    "practice": "Бырайыактар ​​уонна практика",
+    "predict": "Түмүгү сабаҕалаан баран, арый",
+    "fullSource": "Толору ис хоһоонноох код",
+    "localRun": "Көмпүүтэргэр ыыт",
+    "backStep": "Урукку хардыы",
+    "nextStep": "Салгыы хардыы"
+  },
+  "sat": {
+    "fundamentals": "ᱮᱦᱚᱵᱚᱜ ᱠᱟᱱᱟ",
+    "techniques": "ᱯᱨᱮᱠᱴᱤᱥ ᱨᱮ ᱯᱟᱹᱨᱥᱤ",
+    "practice": "ᱯᱨᱚᱡᱮᱠᱴ ᱠᱚ ᱟᱨ ᱦᱮᱣᱟ",
+    "predict": "ᱟᱩᱴᱯᱩᱴ ᱟᱜᱟᱢ ᱢᱮ, ᱚᱱᱟ ᱛᱟᱭᱚᱢ ᱥᱚᱫᱚᱨ ᱢᱮ",
+    "fullSource": "ᱯᱩᱨᱟᱹ ᱥᱚᱨᱥ ᱠᱚᱰ",
+    "localRun": "ᱟᱢᱟᱜ ᱠᱚᱢᱯᱭᱩᱴᱟᱨ ᱨᱮ ᱪᱟᱹᱞᱩᱭ ᱢᱮ",
+    "backStep": "ᱞᱟᱦᱟ ᱨᱮᱱᱟᱜ ᱫᱷᱟᱯ",
+    "nextStep": "ᱫᱚᱥᱟᱨ ᱫᱷᱟᱯ"
+  },
+  "sat-Latn": {
+    "fundamentals": "Etọhọb huyuk’ kana",
+    "techniques": "Practice re pạrsi",
+    "practice": "Projekt ar kạmi",
+    "predict": "Output ko bhage sodor me, ona tayom sodor me",
+    "fullSource": "Purạ sạriaḱ ko̠d",
+    "localRun": "Computer re calao me",
+    "backStep": "Laha reak’ kạmi",
+    "nextStep": "Tayom paṭ"
+  },
+  "scn": {
+    "fundamentals": "Pi cuminciari",
+    "techniques": "Lingua 'n pratica",
+    "practice": "Pruggetti e pratica",
+    "predict": "Privìdiri l'output, poi rivilàrilu",
+    "fullSource": "Còdici surgenti cumpletu",
+    "localRun": "Esegui supra lu computer",
+    "backStep": "Passu pricidenti",
+    "nextStep": "Passu appressu"
+  },
+  "sd": {
+    "fundamentals": "شروع ٿيڻ",
+    "techniques": "عملي ۾ ٻولي",
+    "practice": "منصوبا ۽ مشق",
+    "predict": "پيداوار جي اڳڪٿي ڪريو، پوء ان کي ظاهر ڪريو",
+    "fullSource": "مڪمل ماخذ ڪوڊ",
+    "localRun": "توهان جي ڪمپيوٽر تي هلائي",
+    "backStep": "پويون قدم",
+    "nextStep": "اڳيون قدم"
+  },
+  "se": {
+    "fundamentals": "Álggahit",
+    "techniques": "Giella geavadis",
+    "practice": "Prošeavttat ja hárjehallan",
+    "predict": "Einnostit bohtosa, ja de almmustahttit dan",
+    "fullSource": "Olles gáldokoda",
+    "localRun": "Doaimma dihtoriin",
+    "backStep": "Ovddit lávki",
+    "nextStep": "Boahtte lávki"
+  },
+  "sg": {
+    "fundamentals": "Ti to nda ni .",
+    "techniques": "Ayanga ti kodoro na yâ ti sarango ye .",
+    "practice": "A-projet na a-pratique .",
+    "predict": "Fa kozoni ye so ayeke si, na pekoni fa ni .",
+    "fullSource": "Kode ti lingu ni kue .",
+    "localRun": "Sara kua na ordinateur ti mo .",
+    "backStep": "Kozo etape ni",
+    "nextStep": "Na pekoni"
+  },
+  "shn": {
+    "fundamentals": "လွင်ႈတႄႇႁဵတ်း",
+    "techniques": "ၽႃႇသႃႇၵႂၢမ်းလၢတ်ႈ ၼႂ်းၵၢၼ်ၽိုၵ်းၽွၼ်ႉ",
+    "practice": "ၶူင်းၵၢၼ်လႄႈ ၵၢၼ်ၽိုၵ်းၽွၼ်ႉ",
+    "predict": "လၢမ်းၶၢတ်ႈ ၶေႃႈဢွၵ်ႇ ယဝ်ႉၵေႃႈ ပိုတ်ႇၼႄ",
+    "fullSource": "ၶူတ်ႉၶေႃႈမုၼ်းတဵမ်ထူၼ်ႈ",
+    "localRun": "ႁဵတ်းၵၢၼ်ၼႂ်းၶွမ်းၸဝ်ႈၵဝ်ႇ",
+    "backStep": "ၶၵ်ႉတွၼ်ႈဢၼ်ပူၼ်ႉမႃး",
+    "nextStep": "ၶၵ်ႉတွၼ်ႈထႅင်ႈ"
+  },
+  "si": {
+    "fundamentals": "ඇරඹේ",
+    "techniques": "ප්රායෝගිකව භාෂාව",
+    "practice": "ව්යාපෘති සහ පුහුණුවීම්",
+    "predict": "ප්‍රතිදානය පුරෝකථනය කරන්න, පසුව එය හෙළි කරන්න",
+    "fullSource": "සම්පූර්ණ මූල කේතය",
+    "localRun": "ඔබේ පරිගණකය මත ධාවනය කරන්න",
+    "backStep": "පෙර පියවර",
+    "nextStep": "ඊළඟ පියවර"
+  },
+  "sk": {
+    "fundamentals": "Začíname",
+    "techniques": "Jazyk v praxi",
+    "practice": "Projekty a prax",
+    "predict": "Predpovedajte výstup a potom ho odhaľte",
+    "fullSource": "Úplný zdrojový kód",
+    "localRun": "Spustite na počítači",
+    "backStep": "Predchádzajúci krok",
+    "nextStep": "Ďalší krok"
+  },
+  "sl": {
+    "fundamentals": "Začetek",
+    "techniques": "Jezik v praksi",
+    "practice": "Projekti in praksa",
+    "predict": "Predvidite rezultat, nato ga razkrijte",
+    "fullSource": "Celotna izvorna koda",
+    "localRun": "Zaženite v računalniku",
+    "backStep": "Prejšnji korak",
+    "nextStep": "Naslednji korak"
+  },
+  "sm": {
+    "fundamentals": "Amataina",
+    "techniques": "Gagana fa'atino",
+    "practice": "Poloketi ma faʻataʻitaʻiga",
+    "predict": "Va'ai le mea na tupu, ona fa'aalia lea",
+    "fullSource": "Fa'ailoga puna atoa",
+    "localRun": "Tamomoe i lau komepiuta",
+    "backStep": "Laasaga muamua",
+    "nextStep": "Laasaga e sosoo ai"
+  },
+  "sn": {
+    "fundamentals": "Kutanga",
+    "techniques": "Mutauro mukuita",
+    "practice": "Mapurojekiti uye maitiro",
+    "predict": "Kufanotaura zvinobuda, wozozvizivisa",
+    "fullSource": "Full source code",
+    "localRun": "Mhanya pakombuta yako",
+    "backStep": "Nhanho yapfuura",
+    "nextStep": "Nhanho inotevera"
+  },
+  "so": {
+    "fundamentals": "Bilaabidda",
+    "techniques": "Luuqad ahaan",
+    "practice": "Mashaariicda iyo ku dhaqanka",
+    "predict": "Saadaali wax soo saarka, dabadeed muuji",
+    "fullSource": "Koodhka isha oo buuxa",
+    "localRun": "Ku socodsii kombayutarkaga",
+    "backStep": "Talaabadii hore",
+    "nextStep": "Talaabada xigta"
+  },
+  "sq": {
+    "fundamentals": "Duke filluar",
+    "techniques": "Gjuha në praktikë",
+    "practice": "Projektet dhe praktika",
+    "predict": "Parashikoni rezultatin, pastaj zbulojeni atë",
+    "fullSource": "Kodi i plotë burimor",
+    "localRun": "Ekzekutoni në kompjuterin tuaj",
+    "backStep": "Hapi i mëparshëm",
+    "nextStep": "Hapi tjetër"
+  },
+  "sr": {
+    "fundamentals": "Почетак рада",
+    "techniques": "Језик у пракси",
+    "practice": "Пројекти и пракса",
+    "predict": "Предвидите резултат, а затим га откријте",
+    "fullSource": "Потпуни изворни код",
+    "localRun": "Покрените на свом рачунару",
+    "backStep": "Претходни корак",
+    "nextStep": "Следећи корак"
+  },
+  "sr-Latn": {
+    "fundamentals": "Početak rada",
+    "techniques": "Jezik u praksi",
+    "practice": "Projekti i praksa",
+    "predict": "Predvidite rezultat, a zatim ga otkrijte",
+    "fullSource": "Potpuni izvorni kod",
+    "localRun": "Pokrenite na svom računaru",
+    "backStep": "Prethodni korak",
+    "nextStep": "Sledeći korak"
+  },
+  "ss": {
+    "fundamentals": "Kucala",
+    "techniques": "Lulwimi lolusetjentiswako",
+    "practice": "Emaphrojekthi kanye nekusebenta",
+    "predict": "Biketela umphumela, bese uyawuveta",
+    "fullSource": "Ikhodi yemtfombo lephelele",
+    "localRun": "Gijima kukhompyutha yakho",
+    "backStep": "Sinyatselo lesengcile",
+    "nextStep": "Sinyatselo lesilandzelako"
+  },
+  "st": {
+    "fundamentals": "Rea qala",
+    "techniques": "Puo ka tshebetso",
+    "practice": "Merero le tloaelo",
+    "predict": "Hlalosa sephetho, ebe u se senola",
+    "fullSource": "Khoutu ea mohloli o felletseng",
+    "localRun": "Matha khomphuteng ya hao",
+    "backStep": "Mohato o fetileng",
+    "nextStep": "Mohato o latelang"
+  },
+  "su": {
+    "fundamentals": "Ngamimitian",
+    "techniques": "Basa dina prakna",
+    "practice": "Proyék sareng prakték",
+    "predict": "Prediksi kaluaran, teras terangkeun",
+    "fullSource": "Kode sumber pinuh",
+    "localRun": "Jalankeun dina komputer Anjeun",
+    "backStep": "Léngkah saméméhna",
+    "nextStep": "Lengkah saterusna"
+  },
+  "sus": {
+    "fundamentals": "A fOlO fe",
+    "techniques": "Xui raba fe",
+    "practice": "Projet nun pratique",
+    "predict": "Wo xa a fala a fama minide, na xanbi wo xa a masen",
+    "fullSource": "Source code birin",
+    "localRun": "Wo xa ordinatEr raba",
+    "backStep": "Fe singe",
+    "nextStep": "Naxan fama"
+  },
+  "sv": {
+    "fundamentals": "Komma igång",
+    "techniques": "Språk i praktiken",
+    "practice": "Projekt och praktik",
+    "predict": "Förutsäg resultatet och avslöja det sedan",
+    "fullSource": "Fullständig källkod",
+    "localRun": "Kör på din dator",
+    "backStep": "Föregående steg",
+    "nextStep": "Nästa steg"
+  },
+  "sw": {
+    "fundamentals": "Kuanza",
+    "techniques": "Lugha katika mazoezi",
+    "practice": "Miradi na mazoezi",
+    "predict": "Tabiri matokeo, kisha yafichue",
+    "fullSource": "Msimbo kamili wa chanzo",
+    "localRun": "Endesha kwenye kompyuta yako",
+    "backStep": "Hatua ya awali",
+    "nextStep": "Hatua inayofuata"
+  },
+  "szl": {
+    "fundamentals": "Zaczynanie",
+    "techniques": "Jynzyk w praktyce",
+    "practice": "Projekty i praktyka",
+    "predict": "Przewiduj wynik, a potym go ujawnij",
+    "fullSource": "Połny kod zdrzōdłowy",
+    "localRun": "Ruchom na swojim kōmputrze",
+    "backStep": "Piyrwyjszy krok",
+    "nextStep": "Dalszy krok"
+  },
+  "ta": {
+    "fundamentals": "தொடங்குதல்",
+    "techniques": "நடைமுறையில் உள்ள மொழி",
+    "practice": "திட்டங்கள் மற்றும் நடைமுறை",
+    "predict": "வெளியீட்டைக் கணித்து, பின்னர் அதை வெளிப்படுத்தவும்",
+    "fullSource": "முழு மூல குறியீடு",
+    "localRun": "உங்கள் கணினியில் இயக்கவும்",
+    "backStep": "முந்தைய படி",
+    "nextStep": "அடுத்த படி"
+  },
+  "tcy": {
+    "fundamentals": "ಸುರು ಮಲ್ಪುನಗ",
+    "techniques": "ಭಾಷೆದ ಆಚರಣೆಡ್",
+    "practice": "ಯೋಜನೆಲು ಬೊಕ್ಕ ಅಭ್ಯಾಸೊಲು",
+    "predict": "ಔಟ್ಪುಟ್ ನ್ ಮುನ್ಸೂಚನೆ ಮಲ್ಪುಲೆ, ಬೊಕ್ಕ ಅವೆನ್ ತೆರಿಪಾಲೆ",
+    "fullSource": "ಪೂರ್ತಿ ಮೂಲ ಸಂಕೇತ",
+    "localRun": "ನಿಕ್ಲೆನ ಕಂಪ್ಯೂಟರ್ ಡ್ ರನ್ ಮಲ್ಪುಲೆ",
+    "backStep": "ದುಂಬುದ ಹೆಜ್ಜೆ",
+    "nextStep": "ದುಂಬುದ ಹೆಜ್ಜೆ"
+  },
+  "te": {
+    "fundamentals": "ప్రారంభించడం",
+    "techniques": "ఆచరణలో భాష",
+    "practice": "ప్రాజెక్ట్‌లు మరియు అభ్యాసం",
+    "predict": "అవుట్‌పుట్‌ను అంచనా వేయండి, ఆపై దాన్ని బహిర్గతం చేయండి",
+    "fullSource": "పూర్తి సోర్స్ కోడ్",
+    "localRun": "మీ కంప్యూటర్‌లో రన్ చేయండి",
+    "backStep": "మునుపటి దశ",
+    "nextStep": "తదుపరి దశ"
+  },
+  "tet": {
+    "fundamentals": "Hahú",
+    "techniques": "Lian iha prátika",
+    "practice": "Projetu no prátika sira",
+    "predict": "Prevee rezultadu, hafoin revela ida-ne'e",
+    "fullSource": "Kódigu fonte kompletu",
+    "localRun": "Hala'o iha ita-boot nia komputadór",
+    "backStep": "Etapa anteriór",
+    "nextStep": "Etapa tuirmai"
+  },
+  "tg": {
+    "fundamentals": "Сар кардани кор",
+    "techniques": "Забон дар амал",
+    "practice": "Лоиҳаҳо ва амалия",
+    "predict": "Натиҷаро пешгӯӣ кунед, сипас онро ошкор кунед",
+    "fullSource": "Рамзи пурраи манбаъ",
+    "localRun": "Дар компютери худ кор кунед",
+    "backStep": "Қадами қаблӣ",
+    "nextStep": "Қадами навбатӣ"
+  },
+  "th": {
+    "fundamentals": "เริ่มต้นใช้งาน",
+    "techniques": "ภาษาในทางปฏิบัติ",
+    "practice": "โครงการและการปฏิบัติ",
+    "predict": "ทำนายผลลัพธ์แล้วเปิดเผยออกมา",
+    "fullSource": "รหัสที่มาเต็ม",
+    "localRun": "ทำงานบนคอมพิวเตอร์ของคุณ",
+    "backStep": "ขั้นตอนก่อนหน้า",
+    "nextStep": "ขั้นตอนต่อไป"
+  },
+  "ti": {
+    "fundamentals": "ምጅማር",
+    "techniques": "ቋንቋ ብተግባር",
+    "practice": "ፕሮጀክትታትን ልምምድን",
+    "predict": "ነቲ ውጽኢት ግምት ግበሮ፡ ድሕሪኡ ግለጾ",
+    "fullSource": "ምሉእ ምንጪ ኮድ",
+    "localRun": "ኣብ ኮምፒተርካ ንሰርሕ",
+    "backStep": "ዝሓለፈ ስጉምቲ",
+    "nextStep": "ዝቕጽል ስጉምቲ"
+  },
+  "tiv": {
+    "fundamentals": "U hiin tom",
+    "techniques": "Ijô i ken tom .",
+    "practice": "U eren tom man u eren tom",
+    "predict": "Tsengaôron kwagh u una due ker la, maa pase un .",
+    "fullSource": "Kode u source cii",
+    "localRun": "Run sha kômputa wou .",
+    "backStep": "Kwagh u a kar la",
+    "nextStep": "Kwagh u dondon"
+  },
+  "tk": {
+    "fundamentals": "Başlamak",
+    "techniques": "Iş ýüzünde dil",
+    "practice": "Taslamalar we amaly",
+    "predict": "Çykyşy çaklaň, soňra açyň",
+    "fullSource": "Doly çeşme kody",
+    "localRun": "Kompýuteriňizde işlediň",
+    "backStep": "Öňki ädim",
+    "nextStep": "Indiki ädim"
+  },
+  "tn": {
+    "fundamentals": "Go simolola",
+    "techniques": "Puo mo tirisong",
+    "practice": "Diporojeke le tiro",
+    "predict": "Bonela pele dipholo, o bo o di senola",
+    "fullSource": "Khoutu ya motswedi e e feletseng",
+    "localRun": "Dira mo khomphuteng ya gago",
+    "backStep": "Kgato e e fetileng",
+    "nextStep": "Kgato e e latelang"
+  },
+  "to": {
+    "fundamentals": "Ko e kamata",
+    "techniques": "Ko e lea 'i he ngaue .",
+    "practice": "Ngaahi poloseki mo e ngaue .",
+    "predict": "Fakafuofuaʻi ʻa e meʻa ʻe hokó, pea fakahā ia .",
+    "fullSource": "Kouti ma'u'anga fakamatala kakato",
+    "localRun": "Lele 'i ho'o komipiuta .",
+    "backStep": "Sitepu kimu'a",
+    "nextStep": "Sitepu hokó"
+  },
+  "tpi": {
+    "fundamentals": "Stat",
+    "techniques": "Tok ples long praktis",
+    "practice": "Ol projek na praktis",
+    "predict": "Toksave long autput, na bihain tokaut long en",
+    "fullSource": "Ful sos kod",
+    "localRun": "Ranim long kompyuta bilong yu",
+    "backStep": "Pastaim step",
+    "nextStep": "Neks step"
+  },
+  "trp": {
+    "fundamentals": "chengnani",
+    "techniques": "Practice o kokthai",
+    "practice": "Samung tei samung",
+    "predict": "Output no sa di, aboni ulo phunuk di",
+    "fullSource": "Puila tubumani code",
+    "localRun": "Nini computer o chalai di",
+    "backStep": "swkangni step",
+    "nextStep": "Tei kaisa step"
+  },
+  "ts": {
+    "fundamentals": "Ku sungula",
+    "techniques": "Ririmi hi ku tirhisa",
+    "practice": "Tiphurojeke na ku titoloveta",
+    "predict": "Vulavula hi vuhumelerisi, kutani u byi paluxa",
+    "fullSource": "Khodi ya xihlovo leyi heleleke",
+    "localRun": "Tirhisa eka khompyuta ya wena",
+    "backStep": "Goza leri hundzeke",
+    "nextStep": "Goza leri landzelaka"
+  },
+  "tt": {
+    "fundamentals": "Башлау",
+    "techniques": "Практикада тел",
+    "practice": "Проектлар һәм практика",
+    "predict": "Чыгышны алдан әйтегез, аннары ачыгыз",
+    "fullSource": "Тулы чыганак коды",
+    "localRun": "Компьютерыгызда эшләгез",
+    "backStep": "Алдагы адым",
+    "nextStep": "Киләсе адым"
+  },
+  "tum": {
+    "fundamentals": "Kuyamba",
+    "techniques": "Chiyowoyero mu nchito",
+    "practice": "Mapulojekiti na vyakuchitika",
+    "predict": "Wonani ivyo vizamufumamo, ndipo vivumburenge",
+    "fullSource": "Khodi yose ya source",
+    "localRun": "Kuchimbira pa kompyuta yinu",
+    "backStep": "Sitepe yakumanyuma",
+    "nextStep": "Chinthu chakulondezgapo"
+  },
+  "ty": {
+    "fundamentals": "Te haamataraa",
+    "techniques": "Te reo i roto i te ohipa",
+    "practice": "Te mau opuaraa e te mau ohipa",
+    "predict": "A tohu i te faahopearaa, e i muri iho a faaite i te reira",
+    "fullSource": "Waehere puna katoa",
+    "localRun": "A faaohipa i ni'a i to outou roro uira",
+    "backStep": "Taahiraa na mua ' tu",
+    "nextStep": "Taahiraa i muri iho"
+  },
+  "tyv": {
+    "fundamentals": "Эгелээшкин",
+    "techniques": "Дыл практиказында",
+    "practice": "Төлевилелдер болгаш практика",
+    "predict": "Түңнелди баш бурунгаар чугаалааш, ооң соонда ону ажыдыңар",
+    "fullSource": "Долу үндезин код",
+    "localRun": "Компьютериңерге ажылдадыр",
+    "backStep": "Эрткен базым",
+    "nextStep": "Дараазында базым"
+  },
+  "udm": {
+    "fundamentals": "Кутскон",
+    "techniques": "Кыл практикаын",
+    "practice": "Проектъёс но практика",
+    "predict": "Выходэз чаклалэ, собере сое усьтэ",
+    "fullSource": "Тулыс исходник",
+    "localRun": "Компьютерады ужаны",
+    "backStep": "Азьвыл вамыш",
+    "nextStep": "Вуоно вамыш"
+  },
+  "ug": {
+    "fundamentals": "باشلاش",
+    "techniques": "ئەمەلىيەتتە تىل",
+    "practice": "تۈر ۋە ئەمەلىيەت",
+    "predict": "چىقىرىشنى ئالدىن پەرەز قىلىڭ ، ئاندىن ئاشكارلاڭ",
+    "fullSource": "تولۇق مەنبە كودى",
+    "localRun": "كومپيۇتېرىڭىزدا ئىجرا قىلىڭ",
+    "backStep": "ئالدىنقى قەدەم",
+    "nextStep": "كېيىنكى قەدەم"
+  },
+  "ur": {
+    "fundamentals": "شروع کرنا",
+    "techniques": "عملی زبان",
+    "practice": "پروجیکٹس اور پریکٹس",
+    "predict": "آؤٹ پٹ کی پیشن گوئی کریں، پھر اسے ظاہر کریں۔",
+    "fullSource": "مکمل سورس کوڈ",
+    "localRun": "اپنے کمپیوٹر پر چلائیں۔",
+    "backStep": "پچھلا مرحلہ",
+    "nextStep": "اگلا مرحلہ"
+  },
+  "uz": {
+    "fundamentals": "Ishni boshlash",
+    "techniques": "Amalda til",
+    "practice": "Loyihalar va amaliyot",
+    "predict": "Chiqishni bashorat qiling, keyin uni oshkor qiling",
+    "fullSource": "To'liq manba kodi",
+    "localRun": "Kompyuteringizda ishga tushiring",
+    "backStep": "Oldingi qadam",
+    "nextStep": "Keyingi qadam"
+  },
+  "ve": {
+    "fundamentals": "U thoma",
+    "techniques": "Luambo kha u shuma .",
+    "practice": "Phurojeke na maitele",
+    "predict": "Humbulani zwibveledzwa, ni kone u zwi dzumbulula",
+    "fullSource": "Khoudu ya tshisima yo fhelelaho",
+    "localRun": "Run kha khomphyutha yanu",
+    "backStep": "Ḽiga ḽo fhiraho",
+    "nextStep": "Ḽiga ḽi tevhelaho"
+  },
+  "vec": {
+    "fundamentals": "Scominsiando",
+    "techniques": "Lingua in pratica .",
+    "practice": "Progetti e pratica",
+    "predict": "Prevedi el risultato, dopo rivełalo",
+    "fullSource": "Codice sorgente conpleto",
+    "localRun": "Eseguire sul computer",
+    "backStep": "Paso precedente",
+    "nextStep": "Paso dopo"
+  },
+  "war": {
+    "fundamentals": "Pagtikang",
+    "techniques": "Pinulongan ha praktis .",
+    "practice": "Mga proyekto ngan praktis .",
+    "predict": "Tagna an resulta, katapos ipahayag ito .",
+    "fullSource": "Bug-os nga gintikangan nga kodigo",
+    "localRun": "Pagdalagan ha imo kompyuter .",
+    "backStep": "Nauna nga pitad",
+    "nextStep": "Sunod nga pitad"
+  },
+  "wo": {
+    "fundamentals": "Tambali",
+    "techniques": "Làkk wi ñuy jëfandikoo",
+    "practice": "Projet ak jëf",
+    "predict": "Xalaatal lingay génne, nga wane ko",
+    "fullSource": "Kodu source bu mat",
+    "localRun": "Dox ci sa ordinatër",
+    "backStep": "Jéego bi njëkk",
+    "nextStep": "Bi ci topp"
+  },
+  "xh": {
+    "fundamentals": "Ndiyaqalisa",
+    "techniques": "Ulwimi olusebenzayo",
+    "practice": "Iiprojekthi kunye nokusebenza",
+    "predict": "Qikelela imveliso, uze uyityhile",
+    "fullSource": "Ikhowudi yomthombo ogcweleyo",
+    "localRun": "Qalisa kwikhompyuter yakho",
+    "backStep": "Inyathelo langaphambili",
+    "nextStep": "Inyathelo elilandelayo"
+  },
+  "yi": {
+    "fundamentals": "געטינג סטאַרטעד",
+    "techniques": "שפּראַך אין פיר",
+    "practice": "פּראַדזשעקס און פיר",
+    "predict": "פאָרויסזאָגן די רעזולטאַט, דעמאָלט אַנטדעקן עס",
+    "fullSource": "גאַנץ מקור קאָד",
+    "localRun": "לויפן אויף דיין קאָמפּיוטער",
+    "backStep": "פֿריִערדיקע שריט",
+    "nextStep": "ווייַטער שריט"
+  },
+  "yo": {
+    "fundamentals": "Bibẹrẹ",
+    "techniques": "Ede ni iṣe",
+    "practice": "Ise agbese ati iwa",
+    "predict": "Sọtẹlẹ abajade, lẹhinna ṣafihan rẹ",
+    "fullSource": "Ni kikun orisun koodu",
+    "localRun": "Ṣiṣe lori kọmputa rẹ",
+    "backStep": "Igbesẹ iṣaaju",
+    "nextStep": "Igbesẹ t’okan"
+  },
+  "yua": {
+    "fundamentals": "Táan u káajal",
+    "techniques": "T'aan ti' u meyaj",
+    "practice": "Proyectos yéetel práctica",
+    "predict": "Predecir le resultado, ts'o'okole' revelar tu",
+    "fullSource": "Código fuente k'iini'",
+    "localRun": "Ejecutar ti' u computadora",
+    "backStep": "Paso anterior",
+    "nextStep": "Uláak' paso"
+  },
+  "zap": {
+    "fundamentals": "Guzulú .",
+    "techniques": "Lenguaje en práctica .",
+    "practice": "Proyectu ne práctica .",
+    "predict": "Biʼniʼ predecir xi zaree, despué bisihuinni ni .",
+    "fullSource": "Código fuente completu",
+    "localRun": "Biʼniʼ ejecutar ni lu computadora stiluʼ .",
+    "backStep": "Paso anterior",
+    "nextStep": "Sti cosa ni naquiiñeʼ gúniluʼ"
+  },
+  "zu": {
+    "fundamentals": "Ukuqalisa",
+    "techniques": "Ulimi ekusebenzeni",
+    "practice": "Amaphrojekthi nokuzijwayeza",
+    "predict": "Qagela okukhiphayo, bese ukuveza",
+    "fullSource": "Ikhodi yomthombo ogcwele",
+    "localRun": "Qalisa kukhompuyutha yakho",
+    "backStep": "Isinyathelo sangaphambilini",
+    "nextStep": "Isinyathelo esilandelayo"
   }
 }

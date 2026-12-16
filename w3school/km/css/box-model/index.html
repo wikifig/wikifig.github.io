@@ -3,12 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="google-adsense-account" content="ca-pub-7821784469210490">
-<meta name="robots" content="noindex,follow">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#f5f4ed">
-<title>Measure the box model · CSS in pictures · WikiFig</title>
-<meta name="description" content="The first box is 120 + 2 × 10 + 2 × 2 = 144px wide. The second includes padding and borders within 120px. Change padding to 20px and predict which outer edge moves.">
-<link rel="canonical" href="https://wikifig.github.io/w3school/en/css/box-model/">
+<title>វាស់គំរូប្រអប់ · CSS នៅក្នុងរូបភាព · WikiFig</title>
+<meta name="description" content="ប្រអប់ទីមួយគឺ 120 + 2 × 10 + 2 × 2 = ទទឹង 144px ។ ទីពីរ​រួម​បញ្ចូល​ទាំង​ទ្រនាប់ និង​ស៊ុម​ក្នុង​រង្វង់ 120px ។ ផ្លាស់ប្តូរទ្រនាប់ទៅ 20px ហើយព្យាករណ៍ថាតើគែមខាងក្រៅណាមួយផ្លាស់ទី។">
+<link rel="canonical" href="https://wikifig.github.io/w3school/km/css/box-model/">
 <link rel="stylesheet" href="/w3school/assets/course.css">
 <link rel="stylesheet" href="/shared/site-info.css">
 <link rel="stylesheet" href="/shared/i18n/picker.css">
@@ -35,10 +34,10 @@
         </div>
 
 </header>
-<nav class="crumbs"><a class="" href="/w3school/km/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/km/css/">CSS</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/km/css/box-model/">Measure the box model</a></nav>
-<div class="course-layout"><details class="course-sidebar" open><summary title="គ្រោងនៃវគ្គសិក្សា"><i class="sidebar-icon" aria-hidden="true"></i><span>គ្រោងនៃវគ្គសិក្សា</span></summary><nav aria-label="គ្រោងនៃវគ្គសិក្សា"><a class="lesson-link" href="/w3school/km/css/"><span>ទិដ្ឋភាពទូទៅនៃវគ្គសិក្សា</span></a><section><h3>មេរៀន I</h3><a class="lesson-link" href="/w3school/km/css/selectors/"><span class="ordinal">01</span><span lang="en" dir="auto">Match elements with selectors</span></a><a class="lesson-link" href="/w3school/km/css/cascade/"><span class="ordinal">02</span><span lang="en" dir="auto">Resolve competing declarations</span></a><a class="lesson-link" href="/w3school/km/css/box-model/" aria-current="page"><span class="ordinal">03</span><span lang="en" dir="auto">Measure the box model</span></a><div class="topic-links" role="group" aria-label="ប្រធានបទនៅក្នុងជំពូកនេះ។" lang="en" dir="auto"><a class="" href="#measure">Compare two 120px boxes</a></div></section><section><h3>មេរៀន II</h3><a class="lesson-link" href="/w3school/km/css/flexbox/"><span class="ordinal">04</span><span lang="en" dir="auto">Distribute space with Flexbox</span></a><a class="lesson-link" href="/w3school/km/css/grid/"><span class="ordinal">05</span><span lang="en" dir="auto">Place cards on a grid</span></a></section><section><h3>មេរៀន III</h3><a class="lesson-link" href="/w3school/km/css/responsive-shelf/"><span class="ordinal">06</span><span lang="en" dir="auto">Build a responsive course shelf</span></a></section></nav></details><main class="course-content"><div class="course-translation"><span lang="en">English</span> → <button type="button" hidden>ភាសាខ្មែរ</button> <a class="" href="https://translate.google.com/translate?sl=en&amp;tl=km&amp;u=https%3A%2F%2Fwikifig.github.io%2Fw3school%2Fen%2Fcss%2Fbox-model%2F">ភាសាខ្មែរ · Google Translate</a></div><header class="lesson-head"><h1 lang="en" dir="ltr">Measure the box model</h1></header><article lang="en" dir="ltr"><section class="topic-card" id="measure">
-  <h2>Compare two 120px boxes</h2>
-  <ol class="resource-flow" dir="ltr" translate="no"><li><span>120px</span></li><li><span>2 × (10px + 2px)</span></li><li class="flow-focus"><span>144px / 120px</span></li></ol><p>The first box is 120 + 2 × 10 + 2 × 2 = 144px wide. The second includes padding and borders within 120px. Change padding to 20px and predict which outer edge moves.</p>
+<nav class="crumbs"><a class="" href="/w3school/km/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/km/css/">CSS</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/km/css/box-model/">វាស់គំរូប្រអប់</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="គ្រោងនៃវគ្គសិក្សា"><i class="sidebar-icon" aria-hidden="true"></i><span>គ្រោងនៃវគ្គសិក្សា</span></summary><nav aria-label="គ្រោងនៃវគ្គសិក្សា"><a class="lesson-link" href="/w3school/km/css/"><span>ទិដ្ឋភាពទូទៅនៃវគ្គសិក្សា</span></a><section><h3>ជ្រើសរើសនិងទំហំ</h3><a class="lesson-link" href="/w3school/km/css/selectors/"><span class="ordinal">01</span><span>ផ្គូផ្គងធាតុជាមួយឧបករណ៍ជ្រើសរើស</span></a><a class="lesson-link" href="/w3school/km/css/cascade/"><span class="ordinal">02</span><span>ដោះស្រាយសេចក្តីប្រកាសប្រកួតប្រជែង</span></a><a class="lesson-link" href="/w3school/km/css/box-model/" aria-current="page"><span class="ordinal">03</span><span>វាស់គំរូប្រអប់</span></a><div class="topic-links" role="group" aria-label="ប្រធានបទនៅក្នុងជំពូកនេះ។"><a class="" href="#measure">ប្រៀបធៀបប្រអប់ 120px ពីរ</a></div></section><section><h3>រៀបចំទំព័រ</h3><a class="lesson-link" href="/w3school/km/css/flexbox/"><span class="ordinal">04</span><span>ចែកចាយទំហំជាមួយ Flexbox</span></a><a class="lesson-link" href="/w3school/km/css/grid/"><span class="ordinal">05</span><span>ដាក់កាតនៅលើក្រឡាចត្រង្គ</span></a></section><section><h3>សាងសង់ធ្នើវគ្គសិក្សា</h3><a class="lesson-link" href="/w3school/km/css/responsive-shelf/"><span class="ordinal">06</span><span>បង្កើតធ្នើវគ្គសិក្សាដែលឆ្លើយតប</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>វាស់គំរូប្រអប់</h1></header><section class="topic-card" id="measure">
+  <h2>ប្រៀបធៀបប្រអប់ 120px ពីរ</h2>
+  <ol class="resource-flow" dir="ltr" translate="no"><li><span>120px</span></li><li><span>2 × (10px + 2px)</span></li><li class="flow-focus"><span>144px / 120px</span></li></ol><p>ប្រអប់ទីមួយគឺ 120 + 2 × 10 + 2 × 2 = ទទឹង 144px ។ ទីពីរ​រួម​បញ្ចូល​ទាំង​ទ្រនាប់ និង​ស៊ុម​ក្នុង​រង្វង់ 120px ។ ផ្លាស់ប្តូរទ្រនាប់ទៅ 20px ហើយព្យាករណ៍ថាតើគែមខាងក្រៅណាមួយផ្លាស់ទី។</p>
   <div class="topic-example">
     <div class="topic-source"><h3>HTML + CSS</h3><pre dir="ltr"><code>&lt;style&gt;
   .box { width: 120px; padding: 10px; border: 2px solid teal; }
@@ -47,10 +46,10 @@
 &lt;/style&gt;
 &lt;div class=&quot;box content&quot;&gt;content-box&lt;/div&gt;
 &lt;div class=&quot;box border&quot;&gt;border-box&lt;/div&gt;</code></pre><div class="topic-editor" hidden data-edit="កែសម្រួល HTML" data-run="បង្ហាញលទ្ធផល" data-retry="ព្យាយាមម្តងទៀត"><textarea aria-label="កែសម្រួល HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>កែសម្រួល HTML</button><button type="button" data-reset-topic>កំណត់ឡើងវិញ</button></div></div>
-    <div class="topic-result"><h3>ការមើលកម្មវិធីរុករកជាមុន</h3><iframe title="Compare two 120px boxes · ការមើលកម្មវិធីរុករកជាមុន" src="/w3school/assets/demos/css/box-model/measure.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+    <div class="topic-result"><h3>ការមើលកម្មវិធីរុករកជាមុន</h3><iframe title="ប្រៀបធៀបប្រអប់ 120px ពីរ · ការមើលកម្មវិធីរុករកជាមុន" src="/w3school/assets/demos/css/box-model/measure.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
   </div>
 </section>
-</article><p class="reference">ឯកសារយោងប្រធានបទ · <a class="" href="https://developer.mozilla.org/en-US/docs/Web/CSS/box-sizing">MDN Web Docs</a></p><nav class="paging"><a href="/w3school/km/css/cascade/"><small>មេរៀនមុន។</small><span lang="en" dir="auto">Resolve competing declarations</span></a><a href="/w3school/km/css/flexbox/"><small>មេរៀនបន្ទាប់</small><span lang="en" dir="auto">Distribute space with Flexbox</span></a></nav></main><div class="course-ad-slot"></div></div>
+<p class="reference">ឯកសារយោងប្រធានបទ · <a class="" href="https://developer.mozilla.org/en-US/docs/Web/CSS/box-sizing">MDN Web Docs</a></p><nav class="paging"><a href="/w3school/km/css/cascade/"><small>មេរៀនមុន។</small>ដោះស្រាយសេចក្តីប្រកាសប្រកួតប្រជែង</a><a href="/w3school/km/css/flexbox/"><small>មេរៀនបន្ទាប់</small>ចែកចាយទំហំជាមួយ Flexbox</a></nav></main><div class="course-ad-slot"></div></div>
 <footer class="site-footer" lang="en" dir="ltr"><a href="/about/">About WikiFig</a><a href="/privacy/">Privacy policy</a></footer>
 </div>
 </body></html>

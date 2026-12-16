@@ -291,7 +291,7 @@
   "field-reference.keys": "Tastatur Ofkiirzungen a Kontrollen",
   "field-reference.keys.note": "Tab bewegt de Fokus no vir, Shift an Tab réckelen et zréck, a Space aktivéiert e fokusséierte Knäppchen. Probéiert de Pair vu Knäppercher.",
   "field-reference.doctype": "Doctype a Browser Modus",
-  "field-reference.doctype.note": "The short HTML doctype selects standards mode for a normal HTML document. D'DOM bericht dëst als CSS1Compat.",
+  "field-reference.doctype.note": "Normal HTML benotzt Standard Modus no deklaréiert doctype am Ufank vum Dokument, déi aus document.compatMode gelies ginn.",
   "field-reference.color-names": "Genannt Faarwen",
   "field-reference.color-names.note": "All Faarfnumm ass op e fixen RGB-Wäert gezeechent. Vergläicht dräi markéiert Swatches.",
   "mini-projects": "Aacht visuell Projeten",

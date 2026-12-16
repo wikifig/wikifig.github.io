@@ -3,12 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="google-adsense-account" content="ca-pub-7821784469210490">
-<meta name="robots" content="noindex,follow">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#f5f4ed">
-<title>Update the DOM on a click · JavaScript in pictures · WikiFig</title>
-<meta name="description" content="The listener runs once per click. It changes the stored count, then writes that count into the output element. Click twice, then change the increment to 2 and run again.">
-<link rel="canonical" href="https://wikifig.github.io/w3school/en/javascript/dom-events/">
+<title>DOM 與點擊事件 · JavaScript 圖解教程 · WikiFig</title>
+<meta name="description" content="每點擊一次按鈕，監聽函數就執行一次。它先修改 count，再把新值寫進頁面上的 output。點擊兩次，然後把增量改為 2，重新運行並比較。">
+<link rel="canonical" href="https://wikifig.github.io/w3school/zh-Hant/javascript/dom-events/">
 <link rel="stylesheet" href="/w3school/assets/course.css">
 <link rel="stylesheet" href="/shared/site-info.css">
 <link rel="stylesheet" href="/shared/i18n/picker.css">
@@ -35,10 +34,10 @@
         </div>
 
 </header>
-<nav class="crumbs"><a class="" href="/w3school/zh-Hant/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/zh-Hant/javascript/">JavaScript</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/zh-Hant/javascript/dom-events/">Update the DOM on a click</a></nav>
-<div class="course-layout"><details class="course-sidebar" open><summary title="課程目錄"><i class="sidebar-icon" aria-hidden="true"></i><span>課程目錄</span></summary><nav aria-label="課程目錄"><a class="lesson-link" href="/w3school/zh-Hant/javascript/"><span>課程概覽</span></a><section><h3>基礎入門</h3><a class="lesson-link" href="/w3school/zh-Hant/javascript/values/"><span class="ordinal">01</span><span lang="en" dir="auto">Read numbers from an input</span></a><a class="lesson-link" href="/w3school/zh-Hant/javascript/conditions/"><span class="ordinal">02</span><span lang="en" dir="auto">Choose a branch</span></a><a class="lesson-link" href="/w3school/zh-Hant/javascript/functions/"><span class="ordinal">03</span><span lang="en" dir="auto">Pass values into a function</span></a><a class="lesson-link" href="/w3school/zh-Hant/javascript/arrays/"><span class="ordinal">04</span><span lang="en" dir="auto">Filter an array</span></a></section><section><h3>進階用法</h3><a class="lesson-link" href="/w3school/zh-Hant/javascript/dom-events/" aria-current="page"><span class="ordinal">05</span><span lang="en" dir="auto">Update the DOM on a click</span></a><div class="topic-links" role="group" aria-label="本章知識點" lang="en" dir="auto"><a class="" href="#counter">Trace a click to the screen</a></div><a class="lesson-link" href="/w3school/zh-Hant/javascript/async/"><span class="ordinal">06</span><span lang="en" dir="auto">Wait for a promise</span></a></section><section><h3>項目與練習</h3><a class="lesson-link" href="/w3school/zh-Hant/javascript/course-filter/"><span class="ordinal">07</span><span lang="en" dir="auto">Build a live course filter</span></a></section></nav></details><main class="course-content"><div class="course-translation"><span lang="en">English</span> → <button type="button" hidden>繁體中文</button> <a class="" href="https://translate.google.com/translate?sl=en&amp;tl=zh-Hant&amp;u=https%3A%2F%2Fwikifig.github.io%2Fw3school%2Fen%2Fjavascript%2Fdom-events%2F">繁體中文 · Google Translate</a></div><header class="lesson-head"><h1 lang="en" dir="ltr">Update the DOM on a click</h1></header><article lang="en" dir="ltr"><section class="topic-card" id="counter">
-  <h2>Trace a click to the screen</h2>
-  <ol class="resource-flow" dir="ltr" translate="no"><li><span>click</span></li><li><span>count += 1</span></li><li class="flow-focus"><span>output.value</span></li></ol><p>The listener runs once per click. It changes the stored count, then writes that count into the output element. Click twice, then change the increment to 2 and run again.</p>
+<nav class="crumbs"><a class="" href="/w3school/zh-Hant/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/zh-Hant/javascript/">JavaScript</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/zh-Hant/javascript/dom-events/">DOM 與點擊事件</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="課程目錄"><i class="sidebar-icon" aria-hidden="true"></i><span>課程目錄</span></summary><nav aria-label="課程目錄"><a class="lesson-link" href="/w3school/zh-Hant/javascript/"><span>課程概覽</span></a><section><h3>值與判斷</h3><a class="lesson-link" href="/w3school/zh-Hant/javascript/values/"><span class="ordinal">01</span><span>輸入值、字符串與數字</span></a><a class="lesson-link" href="/w3school/zh-Hant/javascript/conditions/"><span class="ordinal">02</span><span>條件判斷與邊界值</span></a><a class="lesson-link" href="/w3school/zh-Hant/javascript/functions/"><span class="ordinal">03</span><span>函數的參數與返回值</span></a><a class="lesson-link" href="/w3school/zh-Hant/javascript/arrays/"><span class="ordinal">04</span><span>用數組篩選數據</span></a></section><section><h3>響應頁面變化</h3><a class="lesson-link" href="/w3school/zh-Hant/javascript/dom-events/" aria-current="page"><span class="ordinal">05</span><span>DOM 與點擊事件</span></a><div class="topic-links" role="group" aria-label="本章知識點"><a class="" href="#counter">跟蹤一次點擊</a></div><a class="lesson-link" href="/w3school/zh-Hant/javascript/async/"><span class="ordinal">06</span><span>Promise 與異步更新</span></a></section><section><h3>製作課程篩選器</h3><a class="lesson-link" href="/w3school/zh-Hant/javascript/course-filter/"><span class="ordinal">07</span><span>實作：輸入時篩選課程</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>DOM 與點擊事件</h1></header><section class="topic-card" id="counter">
+  <h2>跟蹤一次點擊</h2>
+  <ol class="resource-flow" dir="ltr" translate="no"><li><span>click</span></li><li><span>count += 1</span></li><li class="flow-focus"><span>output.value</span></li></ol><p>每點擊一次按鈕，監聽函數就執行一次。它先修改 count，再把新值寫進頁面上的 output。點擊兩次，然後把增量改為 2，重新運行並比較。</p>
   <div class="topic-example">
     <div class="topic-source"><h3>HTML + JavaScript</h3><pre dir="ltr"><code>&lt;button&gt;+1&lt;/button&gt; &lt;output&gt;0&lt;/output&gt;
 &lt;script&gt;
@@ -50,10 +49,10 @@
     result.value = count;
   });
 &lt;/script&gt;</code></pre><div class="topic-editor" hidden data-edit="編輯 HTML" data-run="查看效果" data-retry="再試一次"><textarea aria-label="編輯 HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>編輯 HTML</button><button type="button" data-reset-topic>重置</button></div></div>
-    <div class="topic-result"><h3>瀏覽器預覽</h3><iframe title="Trace a click to the screen · 瀏覽器預覽" src="/w3school/assets/demos/javascript/dom-events/counter.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+    <div class="topic-result"><h3>瀏覽器預覽</h3><iframe title="跟蹤一次點擊 · 瀏覽器預覽" src="/w3school/assets/demos/javascript/dom-events/counter.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
   </div>
 </section>
-</article><p class="reference">選題參考 · <a class="" href="https://developer.mozilla.org/en-US/docs/Web/API/EventTarget/addEventListener">MDN Web Docs</a></p><nav class="paging"><a href="/w3school/zh-Hant/javascript/arrays/"><small>上一課</small><span lang="en" dir="auto">Filter an array</span></a><a href="/w3school/zh-Hant/javascript/async/"><small>下一課</small><span lang="en" dir="auto">Wait for a promise</span></a></nav></main><div class="course-ad-slot"></div></div>
+<p class="reference">選題參考 · <a class="" href="https://developer.mozilla.org/en-US/docs/Web/API/EventTarget/addEventListener">MDN Web Docs</a></p><nav class="paging"><a href="/w3school/zh-Hant/javascript/arrays/"><small>上一課</small>用數組篩選數據</a><a href="/w3school/zh-Hant/javascript/async/"><small>下一課</small>Promise 與異步更新</a></nav></main><div class="course-ad-slot"></div></div>
 <footer class="site-footer" lang="zh-Hant"><a href="/about/#zh">關於 WikiFig</a><a href="/privacy/#zh">隱私政策</a></footer>
 </div>
 </body></html>

@@ -165,7 +165,7 @@
   "paths.urls": "URL e codificaçion perçentuale",
   "paths.urls.note": "A codificaçion perçentuale a representa di byte inte un URL. Un spaçio inte sto segmento de percorso o vëgne %20.",
   "paths.frame": "Unna pagina drento de unna pagina .",
-  "paths.frame.note": "O confin de feua o l'appartëgne a-o quaddro. The heading inside belongs to a separate document.",
+  "paths.frame.note": "A casella de feua a l'appartëgne a-a pagina corrente, e o titolo drento da casella o l'appartëgne à un atro documento. titolo o descrive a finalitæ de sta casella.",
   "paths.head": "Titolo, favicon e metadæti",
   "paths.head.note": "L'icoña e o titolo compariscian in sciâ scheda do browser. Unna descriçion a ressumme a pagina pe di atri strumenti.",
   "paths.embed-video": "Incorporâ un lettô de YouTube",

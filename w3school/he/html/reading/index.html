@@ -6,7 +6,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#f5f4ed">
 <title>טקסט, ציטוטים ודמויות · HTML בתמונות · WikiFig</title>
-<meta name="description" content="Compare ordinary text with the same spaces and line break inside pre.">
+<meta name="description" content="השווה טקסט רגיל עם אותם רווחים ומעבר שורות בתוך pre.">
 <link rel="canonical" href="https://wikifig.github.io/w3school/he/html/reading/">
 <link rel="stylesheet" href="/w3school/assets/course.css">
 <link rel="stylesheet" href="/shared/site-info.css">
@@ -36,7 +36,7 @@
 <nav class="crumbs"><a class="" href="/w3school/he/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/he/html/">HTML</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/he/html/reading/">טקסט, ציטוטים ודמויות</a></nav>
 <div class="course-layout"><details class="course-sidebar" open><summary title="מתווה הקורס"><i class="sidebar-icon" aria-hidden="true"></i><span>מתווה הקורס</span></summary><nav aria-label="מתווה הקורס"><a class="lesson-link" href="/w3school/he/html/"><span>סקירת הקורס</span></a><section><h3>מבנה וטקסט</h3><a class="lesson-link" href="/w3school/he/html/first-page/"><span class="ordinal">01</span><span>איפה מתחיל דף?</span></a><a class="lesson-link" href="/w3school/he/html/dom-tree/"><span class="ordinal">02</span><span>איך תגים הופכים לעץ?</span></a><a class="lesson-link" href="/w3school/he/html/text/"><span class="ordinal">03</span><span>תן למילים היררכיה</span></a><a class="lesson-link" href="/w3school/he/html/lists/"><span class="ordinal">04</span><span>מתי הסדר משנה?</span></a></section><section><h3>קישורים ונתונים</h3><a class="lesson-link" href="/w3school/he/html/links/"><span class="ordinal">05</span><span>איך קישור מוצא את היעד שלו?</span></a><a class="lesson-link" href="/w3school/he/html/images/"><span class="ordinal">06</span><span>מה קורה אם חסרה תמונה?</span></a><a class="lesson-link" href="/w3school/he/html/tables/"><span class="ordinal">07</span><span>קרא טבלה לפי שורה ועמודה</span></a><a class="lesson-link" href="/w3school/he/html/styles/"><span class="ordinal">08</span><span>אילו אלמנטים חולקים סגנון?</span></a></section><section><h3>פריסה ואינטראקציה</h3><a class="lesson-link" href="/w3school/he/html/landmarks/"><span class="ordinal">09</span><span>תן לדף מפה</span></a><a class="lesson-link" href="/w3school/he/html/forms/"><span class="ordinal">10</span><span>חבר תווית לשדה</span></a><a class="lesson-link" href="/w3school/he/html/details/"><span class="ordinal">11</span><span>חשוף תצפית נסתרת</span></a><a class="lesson-link" href="/w3school/he/html/field-guide/"><span class="ordinal">12</span><span>בנה מדריך שטח משלך</span></a></section><section><h3>פרקים מאוירים</h3><a class="lesson-link" href="/w3school/he/html/markup/"><span class="ordinal">13</span><span>קבצים, אלמנטים ותכונות</span></a><a class="lesson-link" href="/w3school/he/html/reading/" aria-current="page"><span class="ordinal">14</span><span>טקסט, ציטוטים ודמויות</span></a><div class="topic-links" role="group" aria-label="נושאים בפרק זה"><a class="" href="#paragraphs">פסקאות, הפסקות וטקסט מעוצב מראש</a><a class="" href="#format">משמעות ועיצוב</a><a class="" href="#quotes">ציטוטים קצרים וארוכים</a><a class="" href="#computer-code">קלט, קוד ופלט</a><a class="" href="#entities">ישויות וסמלים</a><a class="" href="#utf8">קידוד ואימוג&#x27;י</a></div><a class="lesson-link" href="/w3school/he/html/type-and-color/"><span class="ordinal">15</span><span>סוג קריאה וערבוב צבעים</span></a><a class="lesson-link" href="/w3school/he/html/paint/"><span class="ordinal">16</span><span>צבע ו-CSS</span></a><a class="lesson-link" href="/w3school/he/html/paths/"><span class="ordinal">17</span><span>קישורים, נתיבים ודפים משובצים</span></a><a class="lesson-link" href="/w3school/he/html/image-tools/"><span class="ordinal">18</span><span>תמונות ומקורות רספונסיביים</span></a><a class="lesson-link" href="/w3school/he/html/table-lab/"><span class="ordinal">19</span><span>אנטומיה של שולחן</span></a><a class="lesson-link" href="/w3school/he/html/page-layout/"><span class="ordinal">20</span><span>פריסה ועיצוב רספונסיבי</span></a><a class="lesson-link" href="/w3school/he/html/form-controls/"><span class="ordinal">21</span><span>בחירת פקד טופס</span></a><a class="lesson-link" href="/w3school/he/html/input-reference/"><span class="ordinal">22</span><span>סוגי קלט ופרטי הגשה</span></a><a class="lesson-link" href="/w3school/he/html/dialogs/"><span class="ordinal">23</span><span>כפתורים, דיאלוגים ומיקוד</span></a><a class="lesson-link" href="/w3school/he/html/vector-media/"><span class="ordinal">24</span><span>גרפיקה, וידאו וסאונד</span></a><a class="lesson-link" href="/w3school/he/html/inclusive/"><span class="ordinal">25</span><span>נגישות על ידי אינטראקציה</span></a><a class="lesson-link" href="/w3school/he/html/browser-apis/"><span class="ordinal">26</span><span>ממשקי API של דפדפן בתמונות</span></a><a class="lesson-link" href="/w3school/he/html/publishing/"><span class="ordinal">27</span><span>ביצועים וגילוי</span></a></section><section><h3>פרויקטים והתייחסות</h3><a class="lesson-link" href="/w3school/he/html/mini-projects/"><span class="ordinal">28</span><span>שמונה פרויקטים ויזואליים</span></a><a class="lesson-link" href="/w3school/he/html/field-reference/"><span class="ordinal">29</span><span>הפניה ל-HTML ויזואלית</span></a><a class="lesson-link" href="/w3school/he/html/reference-map/"><span class="ordinal">30</span><span>משאלה להתייחסות</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>טקסט, ציטוטים ודמויות</h1></header><section class="topic-card" id="paragraphs">
   <h2>פסקאות, הפסקות וטקסט מעוצב מראש</h2>
-  <p>Compare ordinary text with the same spaces and line break inside pre.</p>
+  <p>השווה טקסט רגיל עם אותם רווחים ומעבר שורות בתוך pre.</p>
   <div class="topic-example">
     <div class="topic-source"><h3>מקור HTML</h3><pre dir="ltr"><code>&lt;p&gt;A    B
 C    D&lt;/p&gt;
@@ -47,7 +47,7 @@ C    D&lt;/pre&gt;</code></pre><div class="topic-editor" hidden data-edit="ער�
 </section>
 <section class="topic-card" id="format">
   <h2>משמעות ועיצוב</h2>
-  <p>The subscript sits below the baseline and the exponent above it. חזק ועם משדרים חשיבות ודגש.</p>
+  <p>המנויים יורדים מתחת לקו הבסיס והכתבים העיליים עולים. חזק פירושו חשוב, em פירושו הדגשה, וסימון מסמן קטעים רלוונטיים.</p>
   <div class="topic-example">
     <div class="topic-source"><h3>מקור HTML</h3><pre dir="ltr"><code>&lt;p&gt;H&lt;sub&gt;2&lt;/sub&gt;O · 2&lt;sup&gt;3&lt;/sup&gt;&lt;/p&gt;
 &lt;strong&gt;Alert&lt;/strong&gt; &lt;em&gt;now&lt;/em&gt; &lt;mark&gt;12:30&lt;/mark&gt;
@@ -66,7 +66,7 @@ C    D&lt;/pre&gt;</code></pre><div class="topic-editor" hidden data-edit="ער�
 </section>
 <section class="topic-card" id="computer-code">
   <h2>קלט, קוד ופלט</h2>
-  <p>A key, a program fragment and a result have different roles even if their typefaces look alike.</p>
+  <p>למפתח, קטע תוכנית ותוצאה יש תפקידים שונים גם אם הגופנים שלהם נראים דומים.</p>
   <div class="topic-example">
     <div class="topic-source"><h3>מקור HTML</h3><pre dir="ltr"><code>&lt;kbd&gt;Enter&lt;/kbd&gt; → &lt;code&gt;2 + 3&lt;/code&gt; → &lt;samp&gt;5&lt;/samp&gt;</code></pre><div class="topic-editor" hidden data-edit="ערוך HTML" data-run="הצג תוצאה" data-retry="נסה שוב"><textarea aria-label="ערוך HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>ערוך HTML</button><button type="button" data-reset-topic>אפס</button></div></div>
     <div class="topic-result"><h3>תצוגה מקדימה של הדפדפן</h3><iframe title="קלט, קוד ופלט · תצוגה מקדימה של הדפדפן" src="/w3school/assets/demos/html/reading/computer-code.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
@@ -74,7 +74,7 @@ C    D&lt;/pre&gt;</code></pre><div class="topic-editor" hidden data-edit="ער�
 </section>
 <section class="topic-card" id="entities">
   <h2>ישויות וסמלים</h2>
-  <p>סימן &quot;פחות מ-Escape&quot; מוצג כטקסט. A numeric reference and a literal star display the same character.</p>
+  <p>בריחה פחות מאשר סימנים נראים מילוליים. הפניות לתווים מספריים וכוכביות שהוזנו ישירות מופיעות כאותו תו.</p>
   <div class="topic-example">
     <div class="topic-source"><h3>מקור HTML</h3><pre dir="ltr"><code>&lt;p&gt;&amp;lt;h1&amp;gt; · &amp;amp; · &amp;copy;&lt;/p&gt;
 &lt;p&gt;&amp;#9733; = ★&lt;/p&gt;</code></pre><div class="topic-editor" hidden data-edit="ערוך HTML" data-run="הצג תוצאה" data-retry="נסה שוב"><textarea aria-label="ערוך HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>ערוך HTML</button><button type="button" data-reset-topic>אפס</button></div></div>
@@ -83,7 +83,7 @@ C    D&lt;/pre&gt;</code></pre><div class="topic-editor" hidden data-edit="ער�
 </section>
 <section class="topic-card" id="utf8">
   <h2>קידוד ואימוג&#x27;י</h2>
-  <p>UTF-8 represents a character with one or more bytes. הירח משתמש בארבעה בתים.</p>
+  <p>UTF-8 מייצג תו בבייט אחד או יותר. אמוטיקון הירח הזה תופס ארבעה בתים.</p>
   <div class="topic-example">
     <div class="topic-source"><h3>מקור HTML</h3><pre dir="ltr"><code>&lt;meta charset=&quot;utf-8&quot;&gt;
 &lt;p&gt;🌙&lt;/p&gt;</code></pre></div>

@@ -3,12 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="google-adsense-account" content="ca-pub-7821784469210490">
-<meta name="robots" content="noindex,follow">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#f5f4ed">
-<title>Pass values into a function · JavaScript in pictures · WikiFig</title>
-<meta name="description" content="Each call supplies a different quantity. The function returns its subtotal to the caller. Change the second quantity from 4 to 5 and predict which output changes.">
-<link rel="canonical" href="https://wikifig.github.io/w3school/en/javascript/functions/">
+<title>ફંક્શનમાં મૂલ્યો પાસ કરો · ચિત્રોમાં JavaScript · WikiFig</title>
+<meta name="description" content="દરેક કોલ એક અલગ જથ્થો પૂરો પાડે છે. ફંક્શન કોલરને તેનો પેટાટોટલ પરત કરે છે. બીજા જથ્થાને 4 થી 5 સુધી બદલો અને આગાહી કરો કે કયા આઉટપુટમાં ફેરફાર થાય છે.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/gu/javascript/functions/">
 <link rel="stylesheet" href="/w3school/assets/course.css">
 <link rel="stylesheet" href="/shared/site-info.css">
 <link rel="stylesheet" href="/shared/i18n/picker.css">
@@ -35,10 +34,10 @@
         </div>
 
 </header>
-<nav class="crumbs"><a class="" href="/w3school/gu/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/gu/javascript/">JavaScript</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/gu/javascript/functions/">Pass values into a function</a></nav>
-<div class="course-layout"><details class="course-sidebar" open><summary title="અભ્યાસક્રમની રૂપરેખા"><i class="sidebar-icon" aria-hidden="true"></i><span>અભ્યાસક્રમની રૂપરેખા</span></summary><nav aria-label="અભ્યાસક્રમની રૂપરેખા"><a class="lesson-link" href="/w3school/gu/javascript/"><span>અભ્યાસક્રમની ઝાંખી</span></a><section><h3>પાઠ I</h3><a class="lesson-link" href="/w3school/gu/javascript/values/"><span class="ordinal">01</span><span lang="en" dir="auto">Read numbers from an input</span></a><a class="lesson-link" href="/w3school/gu/javascript/conditions/"><span class="ordinal">02</span><span lang="en" dir="auto">Choose a branch</span></a><a class="lesson-link" href="/w3school/gu/javascript/functions/" aria-current="page"><span class="ordinal">03</span><span lang="en" dir="auto">Pass values into a function</span></a><div class="topic-links" role="group" aria-label="આ પ્રકરણમાં વિષયો" lang="en" dir="auto"><a class="" href="#return-value">Reuse a price calculation</a></div><a class="lesson-link" href="/w3school/gu/javascript/arrays/"><span class="ordinal">04</span><span lang="en" dir="auto">Filter an array</span></a></section><section><h3>પાઠ II</h3><a class="lesson-link" href="/w3school/gu/javascript/dom-events/"><span class="ordinal">05</span><span lang="en" dir="auto">Update the DOM on a click</span></a><a class="lesson-link" href="/w3school/gu/javascript/async/"><span class="ordinal">06</span><span lang="en" dir="auto">Wait for a promise</span></a></section><section><h3>પાઠ III</h3><a class="lesson-link" href="/w3school/gu/javascript/course-filter/"><span class="ordinal">07</span><span lang="en" dir="auto">Build a live course filter</span></a></section></nav></details><main class="course-content"><div class="course-translation"><span lang="en">English</span> → <button type="button" hidden>ગુજરાતી</button> <a class="" href="https://translate.google.com/translate?sl=en&amp;tl=gu&amp;u=https%3A%2F%2Fwikifig.github.io%2Fw3school%2Fen%2Fjavascript%2Ffunctions%2F">ગુજરાતી · Google Translate</a></div><header class="lesson-head"><h1 lang="en" dir="ltr">Pass values into a function</h1></header><article lang="en" dir="ltr"><section class="topic-card" id="return-value">
-  <h2>Reuse a price calculation</h2>
-  <ol class="resource-flow" dir="ltr" translate="no"><li><span>subtotal(3, 4)</span></li><li><span>3 × 4</span></li><li class="flow-focus"><span>12</span></li></ol><p>Each call supplies a different quantity. The function returns its subtotal to the caller. Change the second quantity from 4 to 5 and predict which output changes.</p>
+<nav class="crumbs"><a class="" href="/w3school/gu/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/gu/javascript/">JavaScript</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/gu/javascript/functions/">ફંક્શનમાં મૂલ્યો પાસ કરો</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="અભ્યાસક્રમની રૂપરેખા"><i class="sidebar-icon" aria-hidden="true"></i><span>અભ્યાસક્રમની રૂપરેખા</span></summary><nav aria-label="અભ્યાસક્રમની રૂપરેખા"><a class="lesson-link" href="/w3school/gu/javascript/"><span>અભ્યાસક્રમની ઝાંખી</span></a><section><h3>મૂલ્યો અને નિર્ણયો</h3><a class="lesson-link" href="/w3school/gu/javascript/values/"><span class="ordinal">01</span><span>ઇનપુટમાંથી નંબરો વાંચો</span></a><a class="lesson-link" href="/w3school/gu/javascript/conditions/"><span class="ordinal">02</span><span>એક શાખા પસંદ કરો</span></a><a class="lesson-link" href="/w3school/gu/javascript/functions/" aria-current="page"><span class="ordinal">03</span><span>ફંક્શનમાં મૂલ્યો પાસ કરો</span></a><div class="topic-links" role="group" aria-label="આ પ્રકરણમાં વિષયો"><a class="" href="#return-value">કિંમતની ગણતરીનો ફરીથી ઉપયોગ કરો</a></div><a class="lesson-link" href="/w3school/gu/javascript/arrays/"><span class="ordinal">04</span><span>એરેને ફિલ્ટર કરો</span></a></section><section><h3>ફેરફારોનો પ્રતિસાદ આપો</h3><a class="lesson-link" href="/w3school/gu/javascript/dom-events/"><span class="ordinal">05</span><span>એક ક્લિક પર DOM અપડેટ કરો</span></a><a class="lesson-link" href="/w3school/gu/javascript/async/"><span class="ordinal">06</span><span>વચન માટે રાહ જુઓ</span></a></section><section><h3>કોર્સ ફિલ્ટર બનાવો</h3><a class="lesson-link" href="/w3school/gu/javascript/course-filter/"><span class="ordinal">07</span><span>લાઇવ કોર્સ ફિલ્ટર બનાવો</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>ફંક્શનમાં મૂલ્યો પાસ કરો</h1></header><section class="topic-card" id="return-value">
+  <h2>કિંમતની ગણતરીનો ફરીથી ઉપયોગ કરો</h2>
+  <ol class="resource-flow" dir="ltr" translate="no"><li><span>subtotal(3, 4)</span></li><li><span>3 × 4</span></li><li class="flow-focus"><span>12</span></li></ol><p>દરેક કોલ એક અલગ જથ્થો પૂરો પાડે છે. ફંક્શન કોલરને તેનો પેટાટોટલ પરત કરે છે. બીજા જથ્થાને 4 થી 5 સુધી બદલો અને આગાહી કરો કે કયા આઉટપુટમાં ફેરફાર થાય છે.</p>
   <div class="topic-example">
     <div class="topic-source"><h3>HTML + JavaScript</h3><pre dir="ltr"><code>&lt;output&gt;&lt;/output&gt;
 &lt;script&gt;
@@ -48,10 +47,10 @@
   document.querySelector(&#x27;output&#x27;).value =
     [subtotal(3, 2), subtotal(3, 4)].join(&#x27; / &#x27;);
 &lt;/script&gt;</code></pre><div class="topic-editor" hidden data-edit="HTML સંપાદિત કરો" data-run="પરિણામ બતાવો" data-retry="ફરી પ્રયાસ કરો"><textarea aria-label="HTML સંપાદિત કરો" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTML સંપાદિત કરો</button><button type="button" data-reset-topic>રીસેટ કરો</button></div></div>
-    <div class="topic-result"><h3>બ્રાઉઝર પૂર્વાવલોકન</h3><iframe title="Reuse a price calculation · બ્રાઉઝર પૂર્વાવલોકન" src="/w3school/assets/demos/javascript/functions/return-value.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+    <div class="topic-result"><h3>બ્રાઉઝર પૂર્વાવલોકન</h3><iframe title="કિંમતની ગણતરીનો ફરીથી ઉપયોગ કરો · બ્રાઉઝર પૂર્વાવલોકન" src="/w3school/assets/demos/javascript/functions/return-value.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
   </div>
 </section>
-</article><p class="reference">વિષય સંદર્ભ · <a class="" href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Functions">MDN Web Docs</a></p><nav class="paging"><a href="/w3school/gu/javascript/conditions/"><small>પાછલો પાઠ</small><span lang="en" dir="auto">Choose a branch</span></a><a href="/w3school/gu/javascript/arrays/"><small>આગામી પાઠ</small><span lang="en" dir="auto">Filter an array</span></a></nav></main><div class="course-ad-slot"></div></div>
+<p class="reference">વિષય સંદર્ભ · <a class="" href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Functions">MDN Web Docs</a></p><nav class="paging"><a href="/w3school/gu/javascript/conditions/"><small>પાછલો પાઠ</small>એક શાખા પસંદ કરો</a><a href="/w3school/gu/javascript/arrays/"><small>આગામી પાઠ</small>એરેને ફિલ્ટર કરો</a></nav></main><div class="course-ad-slot"></div></div>
 <footer class="site-footer" lang="en" dir="ltr"><a href="/about/">About WikiFig</a><a href="/privacy/">Privacy policy</a></footer>
 </div>
 </body></html>

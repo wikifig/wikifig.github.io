@@ -3,12 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="google-adsense-account" content="ca-pub-7821784469210490">
-<meta name="robots" content="noindex,follow">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#f5f4ed">
-<title>Filter an array · JavaScript in pictures · WikiFig</title>
-<meta name="description" content="filter tests each score and creates a new array of matches. The original still contains all three. Raise the threshold to 80 and compare the two lines.">
-<link rel="canonical" href="https://wikifig.github.io/w3school/en/javascript/arrays/">
+<title>Parzûnek array · JavaScript di wêneyan de · WikiFig</title>
+<meta name="description" content="Parzûna her xalê diceribîne û rêzek nû ya maçan diafirîne. Orîjînal hîn jî her sêyan dihewîne. Bavê 80 bilind bikin û du rêzan bidin ber hev.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/ku/javascript/arrays/">
 <link rel="stylesheet" href="/w3school/assets/course.css">
 <link rel="stylesheet" href="/shared/site-info.css">
 <link rel="stylesheet" href="/shared/i18n/picker.css">
@@ -35,10 +34,10 @@
         </div>
 
 </header>
-<nav class="crumbs"><a class="" href="/w3school/ku/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/ku/javascript/">JavaScript</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/ku/javascript/arrays/">Filter an array</a></nav>
-<div class="course-layout"><details class="course-sidebar" open><summary title="Bernameya dersê"><i class="sidebar-icon" aria-hidden="true"></i><span>Bernameya dersê</span></summary><nav aria-label="Bernameya dersê"><a class="lesson-link" href="/w3school/ku/javascript/"><span>Kursa giştî</span></a><section><h3>Lessons I</h3><a class="lesson-link" href="/w3school/ku/javascript/values/"><span class="ordinal">01</span><span lang="en" dir="auto">Read numbers from an input</span></a><a class="lesson-link" href="/w3school/ku/javascript/conditions/"><span class="ordinal">02</span><span lang="en" dir="auto">Choose a branch</span></a><a class="lesson-link" href="/w3school/ku/javascript/functions/"><span class="ordinal">03</span><span lang="en" dir="auto">Pass values into a function</span></a><a class="lesson-link" href="/w3school/ku/javascript/arrays/" aria-current="page"><span class="ordinal">04</span><span lang="en" dir="auto">Filter an array</span></a><div class="topic-links" role="group" aria-label="Mijarên di vê beşê de" lang="en" dir="auto"><a class="" href="#predicate">Keep matching values</a></div></section><section><h3>Lessons II</h3><a class="lesson-link" href="/w3school/ku/javascript/dom-events/"><span class="ordinal">05</span><span lang="en" dir="auto">Update the DOM on a click</span></a><a class="lesson-link" href="/w3school/ku/javascript/async/"><span class="ordinal">06</span><span lang="en" dir="auto">Wait for a promise</span></a></section><section><h3>Lessons III</h3><a class="lesson-link" href="/w3school/ku/javascript/course-filter/"><span class="ordinal">07</span><span lang="en" dir="auto">Build a live course filter</span></a></section></nav></details><main class="course-content"><div class="course-translation"><span lang="en">English</span> → <button type="button" hidden>Kurdish (Kurmanji)</button> <a class="" href="https://translate.google.com/translate?sl=en&amp;tl=ku&amp;u=https%3A%2F%2Fwikifig.github.io%2Fw3school%2Fen%2Fjavascript%2Farrays%2F">Kurdish (Kurmanji) · Google Translate</a></div><header class="lesson-head"><h1 lang="en" dir="ltr">Filter an array</h1></header><article lang="en" dir="ltr"><section class="topic-card" id="predicate">
-  <h2>Keep matching values</h2>
-  <ol class="resource-flow" dir="ltr" translate="no"><li><span>[45, 60, 82]</span></li><li><span>score &gt;= 60</span></li><li class="flow-focus"><span>[60, 82]</span></li></ol><p>filter tests each score and creates a new array of matches. The original still contains all three. Raise the threshold to 80 and compare the two lines.</p>
+<nav class="crumbs"><a class="" href="/w3school/ku/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/ku/javascript/">JavaScript</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/ku/javascript/arrays/">Parzûnek array</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="Bernameya dersê"><i class="sidebar-icon" aria-hidden="true"></i><span>Bernameya dersê</span></summary><nav aria-label="Bernameya dersê"><a class="lesson-link" href="/w3school/ku/javascript/"><span>Kursa giştî</span></a><section><h3>Nirx û biryar</h3><a class="lesson-link" href="/w3school/ku/javascript/values/"><span class="ordinal">01</span><span>Hejmarên ji têketinê bixwînin</span></a><a class="lesson-link" href="/w3school/ku/javascript/conditions/"><span class="ordinal">02</span><span>Şaxek hilbijêre</span></a><a class="lesson-link" href="/w3school/ku/javascript/functions/"><span class="ordinal">03</span><span>Nirxên nav fonksiyonek derbas bikin</span></a><a class="lesson-link" href="/w3school/ku/javascript/arrays/" aria-current="page"><span class="ordinal">04</span><span>Parzûnek array</span></a><div class="topic-links" role="group" aria-label="Mijarên di vê beşê de"><a class="" href="#predicate">Nirxên hevberdanê biparêzin</a></div></section><section><h3>Bersiva guhertinan bidin</h3><a class="lesson-link" href="/w3school/ku/javascript/dom-events/"><span class="ordinal">05</span><span>DOM li ser klîkek nûve bikin</span></a><a class="lesson-link" href="/w3school/ku/javascript/async/"><span class="ordinal">06</span><span>Li benda sozekê bin</span></a></section><section><h3>Parzûnek qursê ava bikin</h3><a class="lesson-link" href="/w3school/ku/javascript/course-filter/"><span class="ordinal">07</span><span>Parzûnek qursa zindî ava bikin</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>Parzûnek array</h1></header><section class="topic-card" id="predicate">
+  <h2>Nirxên hevberdanê biparêzin</h2>
+  <ol class="resource-flow" dir="ltr" translate="no"><li><span>[45, 60, 82]</span></li><li><span>score &gt;= 60</span></li><li class="flow-focus"><span>[60, 82]</span></li></ol><p>Parzûna her xalê diceribîne û rêzek nû ya maçan diafirîne. Orîjînal hîn jî her sêyan dihewîne. Bavê 80 bilind bikin û du rêzan bidin ber hev.</p>
   <div class="topic-example">
     <div class="topic-source"><h3>HTML + JavaScript</h3><pre dir="ltr"><code>&lt;pre&gt;&lt;/pre&gt;
 &lt;script&gt;
@@ -47,10 +46,10 @@
   document.querySelector(&#x27;pre&#x27;).textContent =
     scores.join(&#x27;, &#x27;) + &#x27;\n&#x27; + passed.join(&#x27;, &#x27;);
 &lt;/script&gt;</code></pre><div class="topic-editor" hidden data-edit="HTML biguherîne" data-run="Encamê nîşan bide" data-retry="Dîsa biceribîne"><textarea aria-label="HTML biguherîne" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTML biguherîne</button><button type="button" data-reset-topic>Reset</button></div></div>
-    <div class="topic-result"><h3>Pêşdîtina gerokê</h3><iframe title="Keep matching values · Pêşdîtina gerokê" src="/w3school/assets/demos/javascript/arrays/predicate.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+    <div class="topic-result"><h3>Pêşdîtina gerokê</h3><iframe title="Nirxên hevberdanê biparêzin · Pêşdîtina gerokê" src="/w3school/assets/demos/javascript/arrays/predicate.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
   </div>
 </section>
-</article><p class="reference">Mijar referansa · <a class="" href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/filter">MDN Web Docs</a></p><nav class="paging"><a href="/w3school/ku/javascript/functions/"><small>Dersa berê</small><span lang="en" dir="auto">Pass values into a function</span></a><a href="/w3school/ku/javascript/dom-events/"><small>Dersa paşîn</small><span lang="en" dir="auto">Update the DOM on a click</span></a></nav></main><div class="course-ad-slot"></div></div>
+<p class="reference">Mijar referansa · <a class="" href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/filter">MDN Web Docs</a></p><nav class="paging"><a href="/w3school/ku/javascript/functions/"><small>Dersa berê</small>Nirxên nav fonksiyonek derbas bikin</a><a href="/w3school/ku/javascript/dom-events/"><small>Dersa paşîn</small>DOM li ser klîkek nûve bikin</a></nav></main><div class="course-ad-slot"></div></div>
 <footer class="site-footer" lang="en" dir="ltr"><a href="/about/">About WikiFig</a><a href="/privacy/">Privacy policy</a></footer>
 </div>
 </body></html>

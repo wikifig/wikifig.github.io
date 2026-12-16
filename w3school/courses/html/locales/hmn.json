@@ -218,7 +218,7 @@
   "form-controls.validation.note": "Xa tus nqi khoob thiab tom qab ntawd tus nqi sab nraum qhov txwv. Browser validation nres ob qho tib si.",
   "form-controls.attributes": "Kho tau, nyeem nkaus xwb thiab xiam oob qhab",
   "form-controls.attributes.note": "Tsuas yog thawj daim teb tuaj yeem hloov kho. Ib daim teb tsuas yog xa tuaj; ib qho chaw tsis taus raug tshem tawm.",
-  "form-controls.submission": "Action, method and form overrides",
+  "form-controls.submission": "Xa chaw nyob, txoj kev thiab khawm override",
   "form-controls.submission.note": "Action xaiv qhov chaw. Lub pob xa tuaj yeem hla tus txheej txheem daim ntawv thiab lo lus uas peb tsuas yog xa ib qho.",
   "form-controls.button": "Khawm hom",
   "form-controls.button.note": "Ntaus hauv daim teb, ces rov pib dua. Ib lub pob ntawm hom khawm tsis muaj qhov ua tiav ua tiav.",

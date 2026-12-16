@@ -3,12 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="google-adsense-account" content="ca-pub-7821784469210490">
-<meta name="robots" content="noindex,follow">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#f5f4ed">
-<title>Update the DOM on a click · JavaScript in pictures · WikiFig</title>
-<meta name="description" content="The listener runs once per click. It changes the stored count, then writes that count into the output element. Click twice, then change the increment to 2 and run again.">
-<link rel="canonical" href="https://wikifig.github.io/w3school/en/javascript/dom-events/">
+<title>એક ક્લિક પર DOM અપડેટ કરો · ચિત્રોમાં JavaScript · WikiFig</title>
+<meta name="description" content="સાંભળનાર ક્લિક દીઠ એકવાર ચાલે છે. તે સંગ્રહિત ગણતરીને બદલે છે, પછી તે ગણતરીને આઉટપુટ તત્વમાં લખે છે. બે વાર ક્લિક કરો, પછી ઇન્ક્રીમેન્ટને 2 માં બદલો અને ફરીથી ચલાવો.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/gu/javascript/dom-events/">
 <link rel="stylesheet" href="/w3school/assets/course.css">
 <link rel="stylesheet" href="/shared/site-info.css">
 <link rel="stylesheet" href="/shared/i18n/picker.css">
@@ -35,10 +34,10 @@
         </div>
 
 </header>
-<nav class="crumbs"><a class="" href="/w3school/gu/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/gu/javascript/">JavaScript</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/gu/javascript/dom-events/">Update the DOM on a click</a></nav>
-<div class="course-layout"><details class="course-sidebar" open><summary title="અભ્યાસક્રમની રૂપરેખા"><i class="sidebar-icon" aria-hidden="true"></i><span>અભ્યાસક્રમની રૂપરેખા</span></summary><nav aria-label="અભ્યાસક્રમની રૂપરેખા"><a class="lesson-link" href="/w3school/gu/javascript/"><span>અભ્યાસક્રમની ઝાંખી</span></a><section><h3>પાઠ I</h3><a class="lesson-link" href="/w3school/gu/javascript/values/"><span class="ordinal">01</span><span lang="en" dir="auto">Read numbers from an input</span></a><a class="lesson-link" href="/w3school/gu/javascript/conditions/"><span class="ordinal">02</span><span lang="en" dir="auto">Choose a branch</span></a><a class="lesson-link" href="/w3school/gu/javascript/functions/"><span class="ordinal">03</span><span lang="en" dir="auto">Pass values into a function</span></a><a class="lesson-link" href="/w3school/gu/javascript/arrays/"><span class="ordinal">04</span><span lang="en" dir="auto">Filter an array</span></a></section><section><h3>પાઠ II</h3><a class="lesson-link" href="/w3school/gu/javascript/dom-events/" aria-current="page"><span class="ordinal">05</span><span lang="en" dir="auto">Update the DOM on a click</span></a><div class="topic-links" role="group" aria-label="આ પ્રકરણમાં વિષયો" lang="en" dir="auto"><a class="" href="#counter">Trace a click to the screen</a></div><a class="lesson-link" href="/w3school/gu/javascript/async/"><span class="ordinal">06</span><span lang="en" dir="auto">Wait for a promise</span></a></section><section><h3>પાઠ III</h3><a class="lesson-link" href="/w3school/gu/javascript/course-filter/"><span class="ordinal">07</span><span lang="en" dir="auto">Build a live course filter</span></a></section></nav></details><main class="course-content"><div class="course-translation"><span lang="en">English</span> → <button type="button" hidden>ગુજરાતી</button> <a class="" href="https://translate.google.com/translate?sl=en&amp;tl=gu&amp;u=https%3A%2F%2Fwikifig.github.io%2Fw3school%2Fen%2Fjavascript%2Fdom-events%2F">ગુજરાતી · Google Translate</a></div><header class="lesson-head"><h1 lang="en" dir="ltr">Update the DOM on a click</h1></header><article lang="en" dir="ltr"><section class="topic-card" id="counter">
-  <h2>Trace a click to the screen</h2>
-  <ol class="resource-flow" dir="ltr" translate="no"><li><span>click</span></li><li><span>count += 1</span></li><li class="flow-focus"><span>output.value</span></li></ol><p>The listener runs once per click. It changes the stored count, then writes that count into the output element. Click twice, then change the increment to 2 and run again.</p>
+<nav class="crumbs"><a class="" href="/w3school/gu/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/gu/javascript/">JavaScript</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/gu/javascript/dom-events/">એક ક્લિક પર DOM અપડેટ કરો</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="અભ્યાસક્રમની રૂપરેખા"><i class="sidebar-icon" aria-hidden="true"></i><span>અભ્યાસક્રમની રૂપરેખા</span></summary><nav aria-label="અભ્યાસક્રમની રૂપરેખા"><a class="lesson-link" href="/w3school/gu/javascript/"><span>અભ્યાસક્રમની ઝાંખી</span></a><section><h3>મૂલ્યો અને નિર્ણયો</h3><a class="lesson-link" href="/w3school/gu/javascript/values/"><span class="ordinal">01</span><span>ઇનપુટમાંથી નંબરો વાંચો</span></a><a class="lesson-link" href="/w3school/gu/javascript/conditions/"><span class="ordinal">02</span><span>એક શાખા પસંદ કરો</span></a><a class="lesson-link" href="/w3school/gu/javascript/functions/"><span class="ordinal">03</span><span>ફંક્શનમાં મૂલ્યો પાસ કરો</span></a><a class="lesson-link" href="/w3school/gu/javascript/arrays/"><span class="ordinal">04</span><span>એરેને ફિલ્ટર કરો</span></a></section><section><h3>ફેરફારોનો પ્રતિસાદ આપો</h3><a class="lesson-link" href="/w3school/gu/javascript/dom-events/" aria-current="page"><span class="ordinal">05</span><span>એક ક્લિક પર DOM અપડેટ કરો</span></a><div class="topic-links" role="group" aria-label="આ પ્રકરણમાં વિષયો"><a class="" href="#counter">સ્ક્રીન પર એક ક્લિક ટ્રેસ કરો</a></div><a class="lesson-link" href="/w3school/gu/javascript/async/"><span class="ordinal">06</span><span>વચન માટે રાહ જુઓ</span></a></section><section><h3>કોર્સ ફિલ્ટર બનાવો</h3><a class="lesson-link" href="/w3school/gu/javascript/course-filter/"><span class="ordinal">07</span><span>લાઇવ કોર્સ ફિલ્ટર બનાવો</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>એક ક્લિક પર DOM અપડેટ કરો</h1></header><section class="topic-card" id="counter">
+  <h2>સ્ક્રીન પર એક ક્લિક ટ્રેસ કરો</h2>
+  <ol class="resource-flow" dir="ltr" translate="no"><li><span>click</span></li><li><span>count += 1</span></li><li class="flow-focus"><span>output.value</span></li></ol><p>સાંભળનાર ક્લિક દીઠ એકવાર ચાલે છે. તે સંગ્રહિત ગણતરીને બદલે છે, પછી તે ગણતરીને આઉટપુટ તત્વમાં લખે છે. બે વાર ક્લિક કરો, પછી ઇન્ક્રીમેન્ટને 2 માં બદલો અને ફરીથી ચલાવો.</p>
   <div class="topic-example">
     <div class="topic-source"><h3>HTML + JavaScript</h3><pre dir="ltr"><code>&lt;button&gt;+1&lt;/button&gt; &lt;output&gt;0&lt;/output&gt;
 &lt;script&gt;
@@ -50,10 +49,10 @@
     result.value = count;
   });
 &lt;/script&gt;</code></pre><div class="topic-editor" hidden data-edit="HTML સંપાદિત કરો" data-run="પરિણામ બતાવો" data-retry="ફરી પ્રયાસ કરો"><textarea aria-label="HTML સંપાદિત કરો" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTML સંપાદિત કરો</button><button type="button" data-reset-topic>રીસેટ કરો</button></div></div>
-    <div class="topic-result"><h3>બ્રાઉઝર પૂર્વાવલોકન</h3><iframe title="Trace a click to the screen · બ્રાઉઝર પૂર્વાવલોકન" src="/w3school/assets/demos/javascript/dom-events/counter.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+    <div class="topic-result"><h3>બ્રાઉઝર પૂર્વાવલોકન</h3><iframe title="સ્ક્રીન પર એક ક્લિક ટ્રેસ કરો · બ્રાઉઝર પૂર્વાવલોકન" src="/w3school/assets/demos/javascript/dom-events/counter.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
   </div>
 </section>
-</article><p class="reference">વિષય સંદર્ભ · <a class="" href="https://developer.mozilla.org/en-US/docs/Web/API/EventTarget/addEventListener">MDN Web Docs</a></p><nav class="paging"><a href="/w3school/gu/javascript/arrays/"><small>પાછલો પાઠ</small><span lang="en" dir="auto">Filter an array</span></a><a href="/w3school/gu/javascript/async/"><small>આગામી પાઠ</small><span lang="en" dir="auto">Wait for a promise</span></a></nav></main><div class="course-ad-slot"></div></div>
+<p class="reference">વિષય સંદર્ભ · <a class="" href="https://developer.mozilla.org/en-US/docs/Web/API/EventTarget/addEventListener">MDN Web Docs</a></p><nav class="paging"><a href="/w3school/gu/javascript/arrays/"><small>પાછલો પાઠ</small>એરેને ફિલ્ટર કરો</a><a href="/w3school/gu/javascript/async/"><small>આગામી પાઠ</small>વચન માટે રાહ જુઓ</a></nav></main><div class="course-ad-slot"></div></div>
 <footer class="site-footer" lang="en" dir="ltr"><a href="/about/">About WikiFig</a><a href="/privacy/">Privacy policy</a></footer>
 </div>
 </body></html>

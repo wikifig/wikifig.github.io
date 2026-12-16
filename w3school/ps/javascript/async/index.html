@@ -3,12 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="google-adsense-account" content="ca-pub-7821784469210490">
-<meta name="robots" content="noindex,follow">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#f5f4ed">
-<title>Wait for a promise · JavaScript in pictures · WikiFig</title>
-<meta name="description" content="Click Run. The listener displays Pending, pauses at await, then displays Ready after the timer resolves the promise. Increase 600 to 2000 to make the pause easier to see.">
-<link rel="canonical" href="https://wikifig.github.io/w3school/en/javascript/async/">
+<title>د یوې وعدې لپاره انتظار وکړئ · په انځورونو کې JavaScript · WikiFig</title>
+<meta name="description" content="په چلولو کلیک وکړئ. اوریدونکی Pending ښکاره کوي، په await کې وقفه کوي، بیا Ready ښکاره کوي وروسته له دې چې ټایمر ژمنه حل کړي. له 600 څخه تر 2000 پورې زیات کړئ ترڅو وقفه د لیدلو لپاره اسانه کړي.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/ps/javascript/async/">
 <link rel="stylesheet" href="/w3school/assets/course.css">
 <link rel="stylesheet" href="/shared/site-info.css">
 <link rel="stylesheet" href="/shared/i18n/picker.css">
@@ -35,10 +34,10 @@
         </div>
 
 </header>
-<nav class="crumbs"><a class="" href="/w3school/ps/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/ps/javascript/">JavaScript</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/ps/javascript/async/">Wait for a promise</a></nav>
-<div class="course-layout"><details class="course-sidebar" open><summary title="د کورس بڼه"><i class="sidebar-icon" aria-hidden="true"></i><span>د کورس بڼه</span></summary><nav aria-label="د کورس بڼه"><a class="lesson-link" href="/w3school/ps/javascript/"><span>د کورس عمومي کتنه</span></a><section><h3>درسونه I</h3><a class="lesson-link" href="/w3school/ps/javascript/values/"><span class="ordinal">01</span><span lang="en" dir="auto">Read numbers from an input</span></a><a class="lesson-link" href="/w3school/ps/javascript/conditions/"><span class="ordinal">02</span><span lang="en" dir="auto">Choose a branch</span></a><a class="lesson-link" href="/w3school/ps/javascript/functions/"><span class="ordinal">03</span><span lang="en" dir="auto">Pass values into a function</span></a><a class="lesson-link" href="/w3school/ps/javascript/arrays/"><span class="ordinal">04</span><span lang="en" dir="auto">Filter an array</span></a></section><section><h3>درسونه II</h3><a class="lesson-link" href="/w3school/ps/javascript/dom-events/"><span class="ordinal">05</span><span lang="en" dir="auto">Update the DOM on a click</span></a><a class="lesson-link" href="/w3school/ps/javascript/async/" aria-current="page"><span class="ordinal">06</span><span lang="en" dir="auto">Wait for a promise</span></a><div class="topic-links" role="group" aria-label="په دې څپرکي کې موضوعات" lang="en" dir="auto"><a class="" href="#wait">Observe a pending result</a></div></section><section><h3>درسونه III</h3><a class="lesson-link" href="/w3school/ps/javascript/course-filter/"><span class="ordinal">07</span><span lang="en" dir="auto">Build a live course filter</span></a></section></nav></details><main class="course-content"><div class="course-translation"><span lang="en">English</span> → <button type="button" hidden>پښتو</button> <a class="" href="https://translate.google.com/translate?sl=en&amp;tl=ps&amp;u=https%3A%2F%2Fwikifig.github.io%2Fw3school%2Fen%2Fjavascript%2Fasync%2F">پښتو · Google Translate</a></div><header class="lesson-head"><h1 lang="en" dir="ltr">Wait for a promise</h1></header><article lang="en" dir="ltr"><section class="topic-card" id="wait">
-  <h2>Observe a pending result</h2>
-  <ol class="resource-flow" dir="ltr" translate="no"><li><span>click</span></li><li><span>await</span></li><li class="flow-focus"><span>Ready</span></li></ol><p>Click Run. The listener displays Pending, pauses at await, then displays Ready after the timer resolves the promise. Increase 600 to 2000 to make the pause easier to see.</p>
+<nav class="crumbs"><a class="" href="/w3school/ps/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/ps/javascript/">JavaScript</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/ps/javascript/async/">د یوې وعدې لپاره انتظار وکړئ</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="د کورس بڼه"><i class="sidebar-icon" aria-hidden="true"></i><span>د کورس بڼه</span></summary><nav aria-label="د کورس بڼه"><a class="lesson-link" href="/w3school/ps/javascript/"><span>د کورس عمومي کتنه</span></a><section><h3>ارزښتونه او پریکړې</h3><a class="lesson-link" href="/w3school/ps/javascript/values/"><span class="ordinal">01</span><span>شمیرې د ان پټ څخه ولولئ</span></a><a class="lesson-link" href="/w3school/ps/javascript/conditions/"><span class="ordinal">02</span><span>یوه څانګه غوره کړئ</span></a><a class="lesson-link" href="/w3school/ps/javascript/functions/"><span class="ordinal">03</span><span>ارزښتونه په فنکشن کې انتقال کړئ</span></a><a class="lesson-link" href="/w3school/ps/javascript/arrays/"><span class="ordinal">04</span><span>یو صف فلټر کړئ</span></a></section><section><h3>بدلونونو ته ځواب ووایی</h3><a class="lesson-link" href="/w3school/ps/javascript/dom-events/"><span class="ordinal">05</span><span>په یو کلیک کې DOM تازه کړئ</span></a><a class="lesson-link" href="/w3school/ps/javascript/async/" aria-current="page"><span class="ordinal">06</span><span>د یوې وعدې لپاره انتظار وکړئ</span></a><div class="topic-links" role="group" aria-label="په دې څپرکي کې موضوعات"><a class="" href="#wait">یوه پاتې پایله وګورئ</a></div></section><section><h3>د کورس فلټر جوړ کړئ</h3><a class="lesson-link" href="/w3school/ps/javascript/course-filter/"><span class="ordinal">07</span><span>د ژوندی کورس فلټر جوړ کړئ</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>د یوې وعدې لپاره انتظار وکړئ</h1></header><section class="topic-card" id="wait">
+  <h2>یوه پاتې پایله وګورئ</h2>
+  <ol class="resource-flow" dir="ltr" translate="no"><li><span>click</span></li><li><span>await</span></li><li class="flow-focus"><span>Ready</span></li></ol><p>په چلولو کلیک وکړئ. اوریدونکی Pending ښکاره کوي، په await کې وقفه کوي، بیا Ready ښکاره کوي وروسته له دې چې ټایمر ژمنه حل کړي. له 600 څخه تر 2000 پورې زیات کړئ ترڅو وقفه د لیدلو لپاره اسانه کړي.</p>
   <div class="topic-example">
     <div class="topic-source"><h3>HTML + JavaScript</h3><pre dir="ltr"><code>&lt;button&gt;Run&lt;/button&gt; &lt;output&gt;Idle&lt;/output&gt;
 &lt;script&gt;
@@ -52,10 +51,10 @@
     button.disabled = false;
   });
 &lt;/script&gt;</code></pre><div class="topic-editor" hidden data-edit="HTML ترمیم کړئ" data-run="پایله ښکاره کړئ" data-retry="بیا هڅه وکړئ"><textarea aria-label="HTML ترمیم کړئ" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTML ترمیم کړئ</button><button type="button" data-reset-topic>بیا تنظیم کړئ</button></div></div>
-    <div class="topic-result"><h3>د براوزر مخکتنه</h3><iframe title="Observe a pending result · د براوزر مخکتنه" src="/w3school/assets/demos/javascript/async/wait.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+    <div class="topic-result"><h3>د براوزر مخکتنه</h3><iframe title="یوه پاتې پایله وګورئ · د براوزر مخکتنه" src="/w3school/assets/demos/javascript/async/wait.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
   </div>
 </section>
-</article><p class="reference">د موضوع حواله · <a class="" href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/async_function">MDN Web Docs</a></p><nav class="paging"><a href="/w3school/ps/javascript/dom-events/"><small>مخکینی درس</small><span lang="en" dir="auto">Update the DOM on a click</span></a><a href="/w3school/ps/javascript/course-filter/"><small>راتلونکی درس</small><span lang="en" dir="auto">Build a live course filter</span></a></nav></main><div class="course-ad-slot"></div></div>
+<p class="reference">د موضوع حواله · <a class="" href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/async_function">MDN Web Docs</a></p><nav class="paging"><a href="/w3school/ps/javascript/dom-events/"><small>مخکینی درس</small>په یو کلیک کې DOM تازه کړئ</a><a href="/w3school/ps/javascript/course-filter/"><small>راتلونکی درس</small>د ژوندی کورس فلټر جوړ کړئ</a></nav></main><div class="course-ad-slot"></div></div>
 <footer class="site-footer" lang="en" dir="ltr"><a href="/about/">About WikiFig</a><a href="/privacy/">Privacy policy</a></footer>
 </div>
 </body></html>

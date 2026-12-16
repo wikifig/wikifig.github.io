@@ -282,7 +282,7 @@
   "field-reference": "Visual HTML reference",
   "field-reference.tags": "Tsvaga chinhu nebasa rayo",
   "field-reference.tags.note": "Tevedzera basa rechidimbu chemukati kune icho chinhu: musoro, ndima, chinongedzo kana bhatani.",
-  "field-reference.global": "Global versus element attributes",
+  "field-reference.global": "Global zvivakwa uye element-zvakananga zvivakwa",
   "field-reference.global.note": "Id, kirasi kana zita rinogona kubatanidzwa kune akawanda emhando mhando. Iyo datetime hunhu inopa nguva kukosha-inoverengwa nemuchina.",
   "field-reference.listeners": "Zviitiko mhando",
   "field-reference.listeners.note": "Baya bhatani kana kunyora mubhokisi. Izvo zvinobuda zvinorekodha chiitiko chichangobva kuitika.",

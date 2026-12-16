@@ -282,7 +282,7 @@
   "field-reference": "Visual HTML reference",
   "field-reference.tags": "Pukot juon men kōn jerbal eo an",
   "field-reference.tags.note": "Lor jerbal eo an juon mõttan in men ko ñan element eo an: juon heading, juon paragraph, juon link ak juon button.",
-  "field-reference.global": "Global versus element attributes",
+  "field-reference.global": "Men ko ibelakin lal im men ko rejenolok jen element ko",
   "field-reference.global.note": "Juon id, kilaaj ak taitōl emaron in kobalok ñan elōn kain men ko. Datetime attribute ej lelok ien juon joñan eo emaron riiti jen machine.",
   "field-reference.listeners": "Kain men ko rej walok",
   "field-reference.listeners.note": "Klik ilo bōtōktōk eo ak taip ilo box eo. Output eo ej kwalok kin ta men eo ear walok.",

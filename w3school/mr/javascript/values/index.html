@@ -3,12 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="google-adsense-account" content="ca-pub-7821784469210490">
-<meta name="robots" content="noindex,follow">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#f5f4ed">
-<title>Read numbers from an input · JavaScript in pictures · WikiFig</title>
-<meta name="description" content="An input’s value is a string. With 2 in the field, adding 1 produces “21” before conversion and 3 after conversion. Type 10 to compare the two results.">
-<link rel="canonical" href="https://wikifig.github.io/w3school/en/javascript/values/">
+<title>इनपुटवरून संख्या वाचा · चित्रांमध्ये JavaScript · WikiFig</title>
+<meta name="description" content="इनपुटचे मूल्य एक स्ट्रिंग आहे. फील्डमध्ये 2 सह, 1 जोडल्याने रूपांतरणापूर्वी &quot;21&quot; आणि रूपांतरणानंतर 3 तयार होतात. दोन परिणामांची तुलना करण्यासाठी 10 टाइप करा.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/mr/javascript/values/">
 <link rel="stylesheet" href="/w3school/assets/course.css">
 <link rel="stylesheet" href="/shared/site-info.css">
 <link rel="stylesheet" href="/shared/i18n/picker.css">
@@ -35,10 +34,10 @@
         </div>
 
 </header>
-<nav class="crumbs"><a class="" href="/w3school/mr/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/mr/javascript/">JavaScript</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/mr/javascript/values/">Read numbers from an input</a></nav>
-<div class="course-layout"><details class="course-sidebar" open><summary title="अभ्यासक्रमाची रूपरेषा"><i class="sidebar-icon" aria-hidden="true"></i><span>अभ्यासक्रमाची रूपरेषा</span></summary><nav aria-label="अभ्यासक्रमाची रूपरेषा"><a class="lesson-link" href="/w3school/mr/javascript/"><span>अभ्यासक्रम विहंगावलोकन</span></a><section><h3>धडे I</h3><a class="lesson-link" href="/w3school/mr/javascript/values/" aria-current="page"><span class="ordinal">01</span><span lang="en" dir="auto">Read numbers from an input</span></a><div class="topic-links" role="group" aria-label="या प्रकरणातील विषय" lang="en" dir="auto"><a class="" href="#convert">Add one to a quantity</a></div><a class="lesson-link" href="/w3school/mr/javascript/conditions/"><span class="ordinal">02</span><span lang="en" dir="auto">Choose a branch</span></a><a class="lesson-link" href="/w3school/mr/javascript/functions/"><span class="ordinal">03</span><span lang="en" dir="auto">Pass values into a function</span></a><a class="lesson-link" href="/w3school/mr/javascript/arrays/"><span class="ordinal">04</span><span lang="en" dir="auto">Filter an array</span></a></section><section><h3>धडे II</h3><a class="lesson-link" href="/w3school/mr/javascript/dom-events/"><span class="ordinal">05</span><span lang="en" dir="auto">Update the DOM on a click</span></a><a class="lesson-link" href="/w3school/mr/javascript/async/"><span class="ordinal">06</span><span lang="en" dir="auto">Wait for a promise</span></a></section><section><h3>धडे III</h3><a class="lesson-link" href="/w3school/mr/javascript/course-filter/"><span class="ordinal">07</span><span lang="en" dir="auto">Build a live course filter</span></a></section></nav></details><main class="course-content"><div class="course-translation"><span lang="en">English</span> → <button type="button" hidden>मराठी</button> <a class="" href="https://translate.google.com/translate?sl=en&amp;tl=mr&amp;u=https%3A%2F%2Fwikifig.github.io%2Fw3school%2Fen%2Fjavascript%2Fvalues%2F">मराठी · Google Translate</a></div><header class="lesson-head"><h1 lang="en" dir="ltr">Read numbers from an input</h1></header><article lang="en" dir="ltr"><section class="topic-card" id="convert">
-  <h2>Add one to a quantity</h2>
-  <ol class="resource-flow" dir="ltr" translate="no"><li><span>&quot;2&quot;</span></li><li><span>Number(&quot;2&quot;)</span></li><li class="flow-focus"><span>2 + 1 = 3</span></li></ol><p>An input’s value is a string. With 2 in the field, adding 1 produces “21” before conversion and 3 after conversion. Type 10 to compare the two results.</p>
+<nav class="crumbs"><a class="" href="/w3school/mr/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/mr/javascript/">JavaScript</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/mr/javascript/values/">इनपुटवरून संख्या वाचा</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="अभ्यासक्रमाची रूपरेषा"><i class="sidebar-icon" aria-hidden="true"></i><span>अभ्यासक्रमाची रूपरेषा</span></summary><nav aria-label="अभ्यासक्रमाची रूपरेषा"><a class="lesson-link" href="/w3school/mr/javascript/"><span>अभ्यासक्रम विहंगावलोकन</span></a><section><h3>मूल्ये आणि निर्णय</h3><a class="lesson-link" href="/w3school/mr/javascript/values/" aria-current="page"><span class="ordinal">01</span><span>इनपुटवरून संख्या वाचा</span></a><div class="topic-links" role="group" aria-label="या प्रकरणातील विषय"><a class="" href="#convert">एका प्रमाणात एक जोडा</a></div><a class="lesson-link" href="/w3school/mr/javascript/conditions/"><span class="ordinal">02</span><span>एक शाखा निवडा</span></a><a class="lesson-link" href="/w3school/mr/javascript/functions/"><span class="ordinal">03</span><span>फंक्शनमध्ये मूल्ये पास करा</span></a><a class="lesson-link" href="/w3school/mr/javascript/arrays/"><span class="ordinal">04</span><span>ॲरे फिल्टर करा</span></a></section><section><h3>बदलांना प्रतिसाद द्या</h3><a class="lesson-link" href="/w3school/mr/javascript/dom-events/"><span class="ordinal">05</span><span>एका क्लिकवर DOM अपडेट करा</span></a><a class="lesson-link" href="/w3school/mr/javascript/async/"><span class="ordinal">06</span><span>वचनाची वाट पहा</span></a></section><section><h3>कोर्स फिल्टर तयार करा</h3><a class="lesson-link" href="/w3school/mr/javascript/course-filter/"><span class="ordinal">07</span><span>थेट कोर्स फिल्टर तयार करा</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>इनपुटवरून संख्या वाचा</h1></header><section class="topic-card" id="convert">
+  <h2>एका प्रमाणात एक जोडा</h2>
+  <ol class="resource-flow" dir="ltr" translate="no"><li><span>&quot;2&quot;</span></li><li><span>Number(&quot;2&quot;)</span></li><li class="flow-focus"><span>2 + 1 = 3</span></li></ol><p>इनपुटचे मूल्य एक स्ट्रिंग आहे. फील्डमध्ये 2 सह, 1 जोडल्याने रूपांतरणापूर्वी &quot;21&quot; आणि रूपांतरणानंतर 3 तयार होतात. दोन परिणामांची तुलना करण्यासाठी 10 टाइप करा.</p>
   <div class="topic-example">
     <div class="topic-source"><h3>HTML + JavaScript</h3><pre dir="ltr"><code>&lt;label&gt;n &lt;input type=&quot;number&quot; value=&quot;2&quot;&gt;&lt;/label&gt;
 &lt;pre&gt;&lt;/pre&gt;
@@ -52,10 +51,10 @@
   field.addEventListener(&#x27;input&#x27;, draw);
   draw();
 &lt;/script&gt;</code></pre><div class="topic-editor" hidden data-edit="HTML संपादित करा" data-run="परिणाम दर्शवा" data-retry="पुन्हा प्रयत्न करा"><textarea aria-label="HTML संपादित करा" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTML संपादित करा</button><button type="button" data-reset-topic>रीसेट करा</button></div></div>
-    <div class="topic-result"><h3>ब्राउझर पूर्वावलोकन</h3><iframe title="Add one to a quantity · ब्राउझर पूर्वावलोकन" src="/w3school/assets/demos/javascript/values/convert.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+    <div class="topic-result"><h3>ब्राउझर पूर्वावलोकन</h3><iframe title="एका प्रमाणात एक जोडा · ब्राउझर पूर्वावलोकन" src="/w3school/assets/demos/javascript/values/convert.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
   </div>
 </section>
-</article><p class="reference">विषय संदर्भ · <a class="" href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number">MDN Web Docs</a></p><nav class="paging"><a class="" href="/w3school/mr/javascript/">अभ्यासक्रम विहंगावलोकन</a><a href="/w3school/mr/javascript/conditions/"><small>पुढील धडा</small><span lang="en" dir="auto">Choose a branch</span></a></nav></main><div class="course-ad-slot"></div></div>
+<p class="reference">विषय संदर्भ · <a class="" href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number">MDN Web Docs</a></p><nav class="paging"><a class="" href="/w3school/mr/javascript/">अभ्यासक्रम विहंगावलोकन</a><a href="/w3school/mr/javascript/conditions/"><small>पुढील धडा</small>एक शाखा निवडा</a></nav></main><div class="course-ad-slot"></div></div>
 <footer class="site-footer" lang="en" dir="ltr"><a href="/about/">About WikiFig</a><a href="/privacy/">Privacy policy</a></footer>
 </div>
 </body></html>

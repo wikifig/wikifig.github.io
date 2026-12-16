@@ -3,12 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="google-adsense-account" content="ca-pub-7821784469210490">
-<meta name="robots" content="noindex,follow">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#f5f4ed">
-<title>Measure the box model · CSS in pictures · WikiFig</title>
-<meta name="description" content="The first box is 120 + 2 × 10 + 2 × 2 = 144px wide. The second includes padding and borders within 120px. Change padding to 20px and predict which outer edge moves.">
-<link rel="canonical" href="https://wikifig.github.io/w3school/en/css/box-model/">
+<title>बॉक्स मॉडेल मोजा · चित्रांमध्ये CSS · WikiFig</title>
+<meta name="description" content="पहिला बॉक्स 120 + 2 × 10 + 2 × 2 = 144px रुंद आहे. दुसऱ्यामध्ये 120px मधील पॅडिंग आणि सीमा समाविष्ट आहेत. पॅडिंग 20px वर बदला आणि कोणता बाह्य किनारा हलतो याचा अंदाज लावा.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/mr/css/box-model/">
 <link rel="stylesheet" href="/w3school/assets/course.css">
 <link rel="stylesheet" href="/shared/site-info.css">
 <link rel="stylesheet" href="/shared/i18n/picker.css">
@@ -35,10 +34,10 @@
         </div>
 
 </header>
-<nav class="crumbs"><a class="" href="/w3school/mr/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/mr/css/">CSS</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/mr/css/box-model/">Measure the box model</a></nav>
-<div class="course-layout"><details class="course-sidebar" open><summary title="अभ्यासक्रमाची रूपरेषा"><i class="sidebar-icon" aria-hidden="true"></i><span>अभ्यासक्रमाची रूपरेषा</span></summary><nav aria-label="अभ्यासक्रमाची रूपरेषा"><a class="lesson-link" href="/w3school/mr/css/"><span>अभ्यासक्रम विहंगावलोकन</span></a><section><h3>धडे I</h3><a class="lesson-link" href="/w3school/mr/css/selectors/"><span class="ordinal">01</span><span lang="en" dir="auto">Match elements with selectors</span></a><a class="lesson-link" href="/w3school/mr/css/cascade/"><span class="ordinal">02</span><span lang="en" dir="auto">Resolve competing declarations</span></a><a class="lesson-link" href="/w3school/mr/css/box-model/" aria-current="page"><span class="ordinal">03</span><span lang="en" dir="auto">Measure the box model</span></a><div class="topic-links" role="group" aria-label="या प्रकरणातील विषय" lang="en" dir="auto"><a class="" href="#measure">Compare two 120px boxes</a></div></section><section><h3>धडे II</h3><a class="lesson-link" href="/w3school/mr/css/flexbox/"><span class="ordinal">04</span><span lang="en" dir="auto">Distribute space with Flexbox</span></a><a class="lesson-link" href="/w3school/mr/css/grid/"><span class="ordinal">05</span><span lang="en" dir="auto">Place cards on a grid</span></a></section><section><h3>धडे III</h3><a class="lesson-link" href="/w3school/mr/css/responsive-shelf/"><span class="ordinal">06</span><span lang="en" dir="auto">Build a responsive course shelf</span></a></section></nav></details><main class="course-content"><div class="course-translation"><span lang="en">English</span> → <button type="button" hidden>मराठी</button> <a class="" href="https://translate.google.com/translate?sl=en&amp;tl=mr&amp;u=https%3A%2F%2Fwikifig.github.io%2Fw3school%2Fen%2Fcss%2Fbox-model%2F">मराठी · Google Translate</a></div><header class="lesson-head"><h1 lang="en" dir="ltr">Measure the box model</h1></header><article lang="en" dir="ltr"><section class="topic-card" id="measure">
-  <h2>Compare two 120px boxes</h2>
-  <ol class="resource-flow" dir="ltr" translate="no"><li><span>120px</span></li><li><span>2 × (10px + 2px)</span></li><li class="flow-focus"><span>144px / 120px</span></li></ol><p>The first box is 120 + 2 × 10 + 2 × 2 = 144px wide. The second includes padding and borders within 120px. Change padding to 20px and predict which outer edge moves.</p>
+<nav class="crumbs"><a class="" href="/w3school/mr/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/mr/css/">CSS</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/mr/css/box-model/">बॉक्स मॉडेल मोजा</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="अभ्यासक्रमाची रूपरेषा"><i class="sidebar-icon" aria-hidden="true"></i><span>अभ्यासक्रमाची रूपरेषा</span></summary><nav aria-label="अभ्यासक्रमाची रूपरेषा"><a class="lesson-link" href="/w3school/mr/css/"><span>अभ्यासक्रम विहंगावलोकन</span></a><section><h3>निवडा आणि आकार</h3><a class="lesson-link" href="/w3school/mr/css/selectors/"><span class="ordinal">01</span><span>निवडकांसह घटक जुळवा</span></a><a class="lesson-link" href="/w3school/mr/css/cascade/"><span class="ordinal">02</span><span>प्रतिस्पर्धी घोषणांचे निराकरण करा</span></a><a class="lesson-link" href="/w3school/mr/css/box-model/" aria-current="page"><span class="ordinal">03</span><span>बॉक्स मॉडेल मोजा</span></a><div class="topic-links" role="group" aria-label="या प्रकरणातील विषय"><a class="" href="#measure">दोन 120px बॉक्सची तुलना करा</a></div></section><section><h3>एक पान व्यवस्थित करा</h3><a class="lesson-link" href="/w3school/mr/css/flexbox/"><span class="ordinal">04</span><span>Flexbox सह जागा वितरित करा</span></a><a class="lesson-link" href="/w3school/mr/css/grid/"><span class="ordinal">05</span><span>ग्रिडवर कार्डे ठेवा</span></a></section><section><h3>कोर्स शेल्फ तयार करा</h3><a class="lesson-link" href="/w3school/mr/css/responsive-shelf/"><span class="ordinal">06</span><span>एक प्रतिसादात्मक कोर्स शेल्फ तयार करा</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>बॉक्स मॉडेल मोजा</h1></header><section class="topic-card" id="measure">
+  <h2>दोन 120px बॉक्सची तुलना करा</h2>
+  <ol class="resource-flow" dir="ltr" translate="no"><li><span>120px</span></li><li><span>2 × (10px + 2px)</span></li><li class="flow-focus"><span>144px / 120px</span></li></ol><p>पहिला बॉक्स 120 + 2 × 10 + 2 × 2 = 144px रुंद आहे. दुसऱ्यामध्ये 120px मधील पॅडिंग आणि सीमा समाविष्ट आहेत. पॅडिंग 20px वर बदला आणि कोणता बाह्य किनारा हलतो याचा अंदाज लावा.</p>
   <div class="topic-example">
     <div class="topic-source"><h3>HTML + CSS</h3><pre dir="ltr"><code>&lt;style&gt;
   .box { width: 120px; padding: 10px; border: 2px solid teal; }
@@ -47,10 +46,10 @@
 &lt;/style&gt;
 &lt;div class=&quot;box content&quot;&gt;content-box&lt;/div&gt;
 &lt;div class=&quot;box border&quot;&gt;border-box&lt;/div&gt;</code></pre><div class="topic-editor" hidden data-edit="HTML संपादित करा" data-run="परिणाम दर्शवा" data-retry="पुन्हा प्रयत्न करा"><textarea aria-label="HTML संपादित करा" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>HTML संपादित करा</button><button type="button" data-reset-topic>रीसेट करा</button></div></div>
-    <div class="topic-result"><h3>ब्राउझर पूर्वावलोकन</h3><iframe title="Compare two 120px boxes · ब्राउझर पूर्वावलोकन" src="/w3school/assets/demos/css/box-model/measure.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+    <div class="topic-result"><h3>ब्राउझर पूर्वावलोकन</h3><iframe title="दोन 120px बॉक्सची तुलना करा · ब्राउझर पूर्वावलोकन" src="/w3school/assets/demos/css/box-model/measure.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
   </div>
 </section>
-</article><p class="reference">विषय संदर्भ · <a class="" href="https://developer.mozilla.org/en-US/docs/Web/CSS/box-sizing">MDN Web Docs</a></p><nav class="paging"><a href="/w3school/mr/css/cascade/"><small>मागील धडा</small><span lang="en" dir="auto">Resolve competing declarations</span></a><a href="/w3school/mr/css/flexbox/"><small>पुढील धडा</small><span lang="en" dir="auto">Distribute space with Flexbox</span></a></nav></main><div class="course-ad-slot"></div></div>
+<p class="reference">विषय संदर्भ · <a class="" href="https://developer.mozilla.org/en-US/docs/Web/CSS/box-sizing">MDN Web Docs</a></p><nav class="paging"><a href="/w3school/mr/css/cascade/"><small>मागील धडा</small>प्रतिस्पर्धी घोषणांचे निराकरण करा</a><a href="/w3school/mr/css/flexbox/"><small>पुढील धडा</small>Flexbox सह जागा वितरित करा</a></nav></main><div class="course-ad-slot"></div></div>
 <footer class="site-footer" lang="en" dir="ltr"><a href="/about/">About WikiFig</a><a href="/privacy/">Privacy policy</a></footer>
 </div>
 </body></html>

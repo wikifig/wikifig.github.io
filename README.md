@@ -14,9 +14,9 @@ HTML 课程顺序、入门实验与测验在 `w3school/courses/html/course.json`
 
 项目主页 `/w3school/` 读取 `w3school/courses/*/course.json` 生成课程卡片，课时数由清单计算。规划中的课程只在 `w3school/catalog/planned.json` 登记名称；同名课程发布后，构建会自动把它从规划区移到可学习的课程列表。总览文案在 `w3school/catalog/languages.json`，与各门课程的正文分别维护。
 
-C、C++、Go 和 Rust 课程分别维护在 `w3school/courses/c/`、`cpp/`、`go/` 和 `rust/`。各自的 `course.json` 保存中英文讲解、可运行的完整程序、样例输入输出和逐步状态。每一步的 `at` 对应源码中的表达式，`cells` 记录该步完成时的值。其他静态译文在同目录的 `locales/`。运行同一条构建命令即可更新课程页及可下载源码。安装 C17、C++17 编译器、Go 1.21 或更高版本以及支持 2024 edition 的 Rust 工具链后，可执行 `python3 w3school/check_programs.py` 逐例核对输出。
+C、C++、Go 和 Rust 课程分别维护在 `w3school/courses/c/`、`cpp/`、`go/` 和 `rust/`。各自的 `course.json` 保存中英文讲解、可运行的完整程序、样例输入输出和逐步状态。每一步的 `at` 对应源码中的表达式，`cells` 记录该步完成时的值。其他语言的静态译文在同目录的 `locales/`，包括课程简介、章节标题和逐步讲解。运行同一条构建命令即可更新课程页及可下载源码。安装 C17、C++17 编译器、Go 1.21 或更高版本以及支持 2024 edition 的 Rust 工具链后，可执行 `python3 w3school/check_programs.py` 逐例核对输出。
 
-这四门课程沿用全站语言选择。尚无站内译文时，页面显示英文讲解并提供目标语言的 Google 翻译入口。支持本机翻译的浏览器可直接翻译讲解，源码与状态图中的变量保留原文。
+目录中的九门课程均提供语言菜单中 250 个语言选项的静态正文。新增译文主要使用机器翻译；示例源码、命令和程序输出沿用原文。语言菜单可以在同一课时内切换版本。
 
 课程目录按 `course.json` 的 `category` 分组，`symbol` 和 `terms` 分别设置图标文字与知识点。新增分类的名称放在 `w3school/catalog/subjects.json`。Kubernetes 课程使用 `diagram` 格式，每个步骤包含讲解、资源关系图和示例，实操清单位于 `w3school/courses/k8s/web.yaml`。
 

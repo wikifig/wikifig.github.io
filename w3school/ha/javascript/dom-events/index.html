@@ -3,12 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="google-adsense-account" content="ca-pub-7821784469210490">
-<meta name="robots" content="noindex,follow">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#f5f4ed">
-<title>Update the DOM on a click · JavaScript in pictures · WikiFig</title>
-<meta name="description" content="The listener runs once per click. It changes the stored count, then writes that count into the output element. Click twice, then change the increment to 2 and run again.">
-<link rel="canonical" href="https://wikifig.github.io/w3school/en/javascript/dom-events/">
+<title>Sabunta DOM akan dannawa · JavaScript a cikin hotuna · WikiFig</title>
+<meta name="description" content="Mai sauraro yana gudu sau ɗaya a kowane danna. Yana canza kididdigar da aka adana, sannan ya rubuta wannan ƙirga cikin abin da ake fitarwa. Danna sau biyu, sannan canza haɓaka zuwa 2 kuma sake gudu.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/ha/javascript/dom-events/">
 <link rel="stylesheet" href="/w3school/assets/course.css">
 <link rel="stylesheet" href="/shared/site-info.css">
 <link rel="stylesheet" href="/shared/i18n/picker.css">
@@ -35,10 +34,10 @@
         </div>
 
 </header>
-<nav class="crumbs"><a class="" href="/w3school/ha/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/ha/javascript/">JavaScript</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/ha/javascript/dom-events/">Update the DOM on a click</a></nav>
-<div class="course-layout"><details class="course-sidebar" open><summary title="Shawarar darasi"><i class="sidebar-icon" aria-hidden="true"></i><span>Shawarar darasi</span></summary><nav aria-label="Shawarar darasi"><a class="lesson-link" href="/w3school/ha/javascript/"><span>Bayanin darasi</span></a><section><h3>Darussa I</h3><a class="lesson-link" href="/w3school/ha/javascript/values/"><span class="ordinal">01</span><span lang="en" dir="auto">Read numbers from an input</span></a><a class="lesson-link" href="/w3school/ha/javascript/conditions/"><span class="ordinal">02</span><span lang="en" dir="auto">Choose a branch</span></a><a class="lesson-link" href="/w3school/ha/javascript/functions/"><span class="ordinal">03</span><span lang="en" dir="auto">Pass values into a function</span></a><a class="lesson-link" href="/w3school/ha/javascript/arrays/"><span class="ordinal">04</span><span lang="en" dir="auto">Filter an array</span></a></section><section><h3>Darussa II</h3><a class="lesson-link" href="/w3school/ha/javascript/dom-events/" aria-current="page"><span class="ordinal">05</span><span lang="en" dir="auto">Update the DOM on a click</span></a><div class="topic-links" role="group" aria-label="Abubuwan da ke cikin wannan babin" lang="en" dir="auto"><a class="" href="#counter">Trace a click to the screen</a></div><a class="lesson-link" href="/w3school/ha/javascript/async/"><span class="ordinal">06</span><span lang="en" dir="auto">Wait for a promise</span></a></section><section><h3>Darussa III</h3><a class="lesson-link" href="/w3school/ha/javascript/course-filter/"><span class="ordinal">07</span><span lang="en" dir="auto">Build a live course filter</span></a></section></nav></details><main class="course-content"><div class="course-translation"><span lang="en">English</span> → <button type="button" hidden>Hausa</button> <a class="" href="https://translate.google.com/translate?sl=en&amp;tl=ha&amp;u=https%3A%2F%2Fwikifig.github.io%2Fw3school%2Fen%2Fjavascript%2Fdom-events%2F">Hausa · Google Translate</a></div><header class="lesson-head"><h1 lang="en" dir="ltr">Update the DOM on a click</h1></header><article lang="en" dir="ltr"><section class="topic-card" id="counter">
-  <h2>Trace a click to the screen</h2>
-  <ol class="resource-flow" dir="ltr" translate="no"><li><span>click</span></li><li><span>count += 1</span></li><li class="flow-focus"><span>output.value</span></li></ol><p>The listener runs once per click. It changes the stored count, then writes that count into the output element. Click twice, then change the increment to 2 and run again.</p>
+<nav class="crumbs"><a class="" href="/w3school/ha/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/ha/javascript/">JavaScript</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/ha/javascript/dom-events/">Sabunta DOM akan dannawa</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="Shawarar darasi"><i class="sidebar-icon" aria-hidden="true"></i><span>Shawarar darasi</span></summary><nav aria-label="Shawarar darasi"><a class="lesson-link" href="/w3school/ha/javascript/"><span>Bayanin darasi</span></a><section><h3>Dabi&#x27;u da yanke shawara</h3><a class="lesson-link" href="/w3school/ha/javascript/values/"><span class="ordinal">01</span><span>Karanta lambobi daga shigarwa</span></a><a class="lesson-link" href="/w3school/ha/javascript/conditions/"><span class="ordinal">02</span><span>Zabi reshe</span></a><a class="lesson-link" href="/w3school/ha/javascript/functions/"><span class="ordinal">03</span><span>Sanya ƙima cikin aiki</span></a><a class="lesson-link" href="/w3school/ha/javascript/arrays/"><span class="ordinal">04</span><span>Tace tsaraba</span></a></section><section><h3>Amsa ga canje-canje</h3><a class="lesson-link" href="/w3school/ha/javascript/dom-events/" aria-current="page"><span class="ordinal">05</span><span>Sabunta DOM akan dannawa</span></a><div class="topic-links" role="group" aria-label="Abubuwan da ke cikin wannan babin"><a class="" href="#counter">Bincika danna kan allo</a></div><a class="lesson-link" href="/w3school/ha/javascript/async/"><span class="ordinal">06</span><span>Jira alkawari</span></a></section><section><h3>Gina kwas tace</h3><a class="lesson-link" href="/w3school/ha/javascript/course-filter/"><span class="ordinal">07</span><span>Gina matattarar kwas mai rai</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>Sabunta DOM akan dannawa</h1></header><section class="topic-card" id="counter">
+  <h2>Bincika danna kan allo</h2>
+  <ol class="resource-flow" dir="ltr" translate="no"><li><span>click</span></li><li><span>count += 1</span></li><li class="flow-focus"><span>output.value</span></li></ol><p>Mai sauraro yana gudu sau ɗaya a kowane danna. Yana canza kididdigar da aka adana, sannan ya rubuta wannan ƙirga cikin abin da ake fitarwa. Danna sau biyu, sannan canza haɓaka zuwa 2 kuma sake gudu.</p>
   <div class="topic-example">
     <div class="topic-source"><h3>HTML + JavaScript</h3><pre dir="ltr"><code>&lt;button&gt;+1&lt;/button&gt; &lt;output&gt;0&lt;/output&gt;
 &lt;script&gt;
@@ -50,10 +49,10 @@
     result.value = count;
   });
 &lt;/script&gt;</code></pre><div class="topic-editor" hidden data-edit="Gyara HTML" data-run="Nuna sakamako" data-retry="A sake gwadawa"><textarea aria-label="Gyara HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Gyara HTML</button><button type="button" data-reset-topic>Sake saiti</button></div></div>
-    <div class="topic-result"><h3>Binciken mai lilo</h3><iframe title="Trace a click to the screen · Binciken mai lilo" src="/w3school/assets/demos/javascript/dom-events/counter.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+    <div class="topic-result"><h3>Binciken mai lilo</h3><iframe title="Bincika danna kan allo · Binciken mai lilo" src="/w3school/assets/demos/javascript/dom-events/counter.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
   </div>
 </section>
-</article><p class="reference">Maganar magana · <a class="" href="https://developer.mozilla.org/en-US/docs/Web/API/EventTarget/addEventListener">MDN Web Docs</a></p><nav class="paging"><a href="/w3school/ha/javascript/arrays/"><small>Darasi na baya</small><span lang="en" dir="auto">Filter an array</span></a><a href="/w3school/ha/javascript/async/"><small>Darasi na gaba</small><span lang="en" dir="auto">Wait for a promise</span></a></nav></main><div class="course-ad-slot"></div></div>
+<p class="reference">Maganar magana · <a class="" href="https://developer.mozilla.org/en-US/docs/Web/API/EventTarget/addEventListener">MDN Web Docs</a></p><nav class="paging"><a href="/w3school/ha/javascript/arrays/"><small>Darasi na baya</small>Tace tsaraba</a><a href="/w3school/ha/javascript/async/"><small>Darasi na gaba</small>Jira alkawari</a></nav></main><div class="course-ad-slot"></div></div>
 <footer class="site-footer" lang="en" dir="ltr"><a href="/about/">About WikiFig</a><a href="/privacy/">Privacy policy</a></footer>
 </div>
 </body></html>

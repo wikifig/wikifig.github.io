@@ -3,12 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="google-adsense-account" content="ca-pub-7821784469210490">
-<meta name="robots" content="noindex,follow">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#f5f4ed">
-<title>Read numbers from an input · JavaScript in pictures · WikiFig</title>
-<meta name="description" content="An input’s value is a string. With 2 in the field, adding 1 produces “21” before conversion and 3 after conversion. Type 10 to compare the two results.">
-<link rel="canonical" href="https://wikifig.github.io/w3school/en/javascript/values/">
+<title>Läs siffror från en ingång · JavaScript i bilder · WikiFig</title>
+<meta name="description" content="En ingångs värde är en sträng. Med 2 i fältet ger en tillägg av 1 &quot;21&quot; före konvertering och 3 efter konvertering. Skriv 10 för att jämföra de två resultaten.">
+<link rel="canonical" href="https://wikifig.github.io/w3school/sv/javascript/values/">
 <link rel="stylesheet" href="/w3school/assets/course.css">
 <link rel="stylesheet" href="/shared/site-info.css">
 <link rel="stylesheet" href="/shared/i18n/picker.css">
@@ -35,10 +34,10 @@
         </div>
 
 </header>
-<nav class="crumbs"><a class="" href="/w3school/sv/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/sv/javascript/">JavaScript</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/sv/javascript/values/">Read numbers from an input</a></nav>
-<div class="course-layout"><details class="course-sidebar" open><summary title="Kursöversikt"><i class="sidebar-icon" aria-hidden="true"></i><span>Kursöversikt</span></summary><nav aria-label="Kursöversikt"><a class="lesson-link" href="/w3school/sv/javascript/"><span>Kursöversikt</span></a><section><h3>Lektioner I</h3><a class="lesson-link" href="/w3school/sv/javascript/values/" aria-current="page"><span class="ordinal">01</span><span lang="en" dir="auto">Read numbers from an input</span></a><div class="topic-links" role="group" aria-label="Ämnen i detta kapitel" lang="en" dir="auto"><a class="" href="#convert">Add one to a quantity</a></div><a class="lesson-link" href="/w3school/sv/javascript/conditions/"><span class="ordinal">02</span><span lang="en" dir="auto">Choose a branch</span></a><a class="lesson-link" href="/w3school/sv/javascript/functions/"><span class="ordinal">03</span><span lang="en" dir="auto">Pass values into a function</span></a><a class="lesson-link" href="/w3school/sv/javascript/arrays/"><span class="ordinal">04</span><span lang="en" dir="auto">Filter an array</span></a></section><section><h3>Lektioner II</h3><a class="lesson-link" href="/w3school/sv/javascript/dom-events/"><span class="ordinal">05</span><span lang="en" dir="auto">Update the DOM on a click</span></a><a class="lesson-link" href="/w3school/sv/javascript/async/"><span class="ordinal">06</span><span lang="en" dir="auto">Wait for a promise</span></a></section><section><h3>Lektioner III</h3><a class="lesson-link" href="/w3school/sv/javascript/course-filter/"><span class="ordinal">07</span><span lang="en" dir="auto">Build a live course filter</span></a></section></nav></details><main class="course-content"><div class="course-translation"><span lang="en">English</span> → <button type="button" hidden>svenska</button> <a class="" href="https://translate.google.com/translate?sl=en&amp;tl=sv&amp;u=https%3A%2F%2Fwikifig.github.io%2Fw3school%2Fen%2Fjavascript%2Fvalues%2F">svenska · Google Translate</a></div><header class="lesson-head"><h1 lang="en" dir="ltr">Read numbers from an input</h1></header><article lang="en" dir="ltr"><section class="topic-card" id="convert">
-  <h2>Add one to a quantity</h2>
-  <ol class="resource-flow" dir="ltr" translate="no"><li><span>&quot;2&quot;</span></li><li><span>Number(&quot;2&quot;)</span></li><li class="flow-focus"><span>2 + 1 = 3</span></li></ol><p>An input’s value is a string. With 2 in the field, adding 1 produces “21” before conversion and 3 after conversion. Type 10 to compare the two results.</p>
+<nav class="crumbs"><a class="" href="/w3school/sv/">W3School</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/sv/javascript/">JavaScript</a> <span aria-hidden="true">/</span> <a class="" href="/w3school/sv/javascript/values/">Läs siffror från en ingång</a></nav>
+<div class="course-layout"><details class="course-sidebar" open><summary title="Kursöversikt"><i class="sidebar-icon" aria-hidden="true"></i><span>Kursöversikt</span></summary><nav aria-label="Kursöversikt"><a class="lesson-link" href="/w3school/sv/javascript/"><span>Kursöversikt</span></a><section><h3>Värderingar och beslut</h3><a class="lesson-link" href="/w3school/sv/javascript/values/" aria-current="page"><span class="ordinal">01</span><span>Läs siffror från en ingång</span></a><div class="topic-links" role="group" aria-label="Ämnen i detta kapitel"><a class="" href="#convert">Lägg till en till en mängd</a></div><a class="lesson-link" href="/w3school/sv/javascript/conditions/"><span class="ordinal">02</span><span>Välj en gren</span></a><a class="lesson-link" href="/w3school/sv/javascript/functions/"><span class="ordinal">03</span><span>Skicka värden till en funktion</span></a><a class="lesson-link" href="/w3school/sv/javascript/arrays/"><span class="ordinal">04</span><span>Filtrera en array</span></a></section><section><h3>Svara på ändringar</h3><a class="lesson-link" href="/w3school/sv/javascript/dom-events/"><span class="ordinal">05</span><span>Uppdatera DOM med ett klick</span></a><a class="lesson-link" href="/w3school/sv/javascript/async/"><span class="ordinal">06</span><span>Vänta på ett löfte</span></a></section><section><h3>Bygg ett kursfilter</h3><a class="lesson-link" href="/w3school/sv/javascript/course-filter/"><span class="ordinal">07</span><span>Bygg ett livekursfilter</span></a></section></nav></details><main class="course-content"><header class="lesson-head"><h1>Läs siffror från en ingång</h1></header><section class="topic-card" id="convert">
+  <h2>Lägg till en till en mängd</h2>
+  <ol class="resource-flow" dir="ltr" translate="no"><li><span>&quot;2&quot;</span></li><li><span>Number(&quot;2&quot;)</span></li><li class="flow-focus"><span>2 + 1 = 3</span></li></ol><p>En ingångs värde är en sträng. Med 2 i fältet ger en tillägg av 1 &quot;21&quot; före konvertering och 3 efter konvertering. Skriv 10 för att jämföra de två resultaten.</p>
   <div class="topic-example">
     <div class="topic-source"><h3>HTML + JavaScript</h3><pre dir="ltr"><code>&lt;label&gt;n &lt;input type=&quot;number&quot; value=&quot;2&quot;&gt;&lt;/label&gt;
 &lt;pre&gt;&lt;/pre&gt;
@@ -52,10 +51,10 @@
   field.addEventListener(&#x27;input&#x27;, draw);
   draw();
 &lt;/script&gt;</code></pre><div class="topic-editor" hidden data-edit="Redigera HTML" data-run="Visa resultat" data-retry="Försök igen"><textarea aria-label="Redigera HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Redigera HTML</button><button type="button" data-reset-topic>Återställ</button></div></div>
-    <div class="topic-result"><h3>Förhandsvisning av webbläsare</h3><iframe title="Add one to a quantity · Förhandsvisning av webbläsare" src="/w3school/assets/demos/javascript/values/convert.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+    <div class="topic-result"><h3>Förhandsvisning av webbläsare</h3><iframe title="Lägg till en till en mängd · Förhandsvisning av webbläsare" src="/w3school/assets/demos/javascript/values/convert.html" sandbox="allow-scripts allow-forms" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
   </div>
 </section>
-</article><p class="reference">Ämnesreferens · <a class="" href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number">MDN Web Docs</a></p><nav class="paging"><a class="" href="/w3school/sv/javascript/">Kursöversikt</a><a href="/w3school/sv/javascript/conditions/"><small>Nästa lektion</small><span lang="en" dir="auto">Choose a branch</span></a></nav></main><div class="course-ad-slot"></div></div>
+<p class="reference">Ämnesreferens · <a class="" href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number">MDN Web Docs</a></p><nav class="paging"><a class="" href="/w3school/sv/javascript/">Kursöversikt</a><a href="/w3school/sv/javascript/conditions/"><small>Nästa lektion</small>Välj en gren</a></nav></main><div class="course-ad-slot"></div></div>
 <footer class="site-footer" lang="en" dir="ltr"><a href="/about/">About WikiFig</a><a href="/privacy/">Privacy policy</a></footer>
 </div>
 </body></html>

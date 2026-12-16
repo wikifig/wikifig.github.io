@@ -145,5 +145,1608 @@
     "cloud": "雲端基礎設施",
     "search": "搜尋課程或知識點",
     "empty": "找不到相符的課程"
+  },
+  "aa": {
+    "web": "Qarok qari dadal",
+    "code": "Taddiirâ afitte",
+    "cloud": "Qammurreera rakiibô daddos",
+    "search": "Baritto akkek ammuntitte gorrisa",
+    "empty": "ittat axawah tan korsitte matan"
+  },
+  "ab": {
+    "web": "Ауеб аҿиара",
+    "code": "Апрограммаркратә бызшәақәа",
+    "cloud": "Аԥсҭҳәа аинфраструктура",
+    "search": "Акурсқәа ма атемақәа рыԥшаара",
+    "empty": "Еиқәшәо ​​акурсқәа ыҟам"
+  },
+  "ace": {
+    "web": "Peukeumbangan web",
+    "code": "Bahasa pemrograman",
+    "cloud": "Infrastruktur awan",
+    "search": "Neumita kursus atawa topik .",
+    "empty": "Hana kursus nyang cocok"
+  },
+  "ach": {
+    "web": "Yub me web",
+    "code": "leb me coc",
+    "cloud": "Jami ma ki tiyo kwede i Cloud",
+    "search": "Yeny pwony onyo wi lok",
+    "empty": "Pe tye kwan ma rwate"
+  },
+  "af": {
+    "web": "Web ontwikkeling",
+    "code": "Programmeringstale",
+    "cloud": "Wolk infrastruktuur",
+    "search": "Soek kursusse of onderwerpe",
+    "empty": "Geen bypassende kursusse nie"
+  },
+  "ak": {
+    "web": "Wɛbsaet nkɔso",
+    "code": "Programming kasa ahorow",
+    "cloud": "Cloud infrastructure",
+    "search": "Hwehwɛ adesua anaa nsɛmti ahorow mu",
+    "empty": "Adesua ahorow a ɛne ne ho hyia biara nni hɔ"
+  },
+  "alz": {
+    "web": "Yubu web",
+    "code": "dhok mi goyo program",
+    "cloud": "Jam tic mi Cloud",
+    "search": "Sayu ponji nyo wi lembe",
+    "empty": "Ponji ma rom epe"
+  },
+  "am": {
+    "web": "የድር ልማት",
+    "code": "ፕሮግራሚንግ ቋንቋዎች",
+    "cloud": "የደመና መሠረተ ልማት",
+    "search": "ኮርሶችን ወይም ርዕሶችን ይፈልጉ",
+    "empty": "ምንም ተዛማጅ ኮርሶች የሉም"
+  },
+  "as": {
+    "web": "ৱেব ডেভেলপমেন্ট",
+    "code": "প্ৰগ্ৰেমিং ভাষা",
+    "cloud": "ক্লাউড আন্তঃগাঁথনি",
+    "search": "পাঠ্যক্ৰম বা বিষয় সন্ধান কৰক",
+    "empty": "কোনো মিল থকা পাঠ্যক্ৰম নাই"
+  },
+  "av": {
+    "web": "Веб-цебетӀей",
+    "code": "Программированиеялъул мацӀал .",
+    "cloud": "НакӀкӀил инфраструктура",
+    "search": "Курсал яги темаби ралагьизе .",
+    "empty": "Данде кколел курсал гьечӀо"
+  },
+  "awa": {
+    "web": "वेब विकास",
+    "code": "प्रोग्रामिंग भाषा",
+    "cloud": "क्लाउड इंफ्रास्ट्रक्चर",
+    "search": "पाठ्यक्रम या विषयन का खोजौ",
+    "empty": "कौनो मिलान पाठ्यक्रम नाहीं"
+  },
+  "ay": {
+    "web": "Web ukan lurawipa",
+    "code": "Programación uka arunaka",
+    "cloud": "Infraestructura de cloud ukax mä jach’a uñacht’äwiwa",
+    "search": "Cursos jan ukax temas ukanakat thaqhaña",
+    "empty": "Janiw kuna cursos ukanakamp chikancht’asiñas utjkiti"
+  },
+  "az": {
+    "web": "Veb inkişafı",
+    "code": "Proqramlaşdırma dilləri",
+    "cloud": "Bulud infrastrukturu",
+    "search": "Kursları və ya mövzuları axtarın",
+    "empty": "Uyğun kurslar yoxdur"
+  },
+  "ba": {
+    "web": "Веб-үҫеш",
+    "code": "Программалау телдәре",
+    "cloud": "Болот инфраструктураһы",
+    "search": "Эҙләү курстары йәки темалар .",
+    "empty": "Тап килгән курстар юҡ"
+  },
+  "bal": {
+    "web": "ویب ءِ دیمروی .",
+    "code": "زبانانی پروگرامنگ",
+    "cloud": "کلاؤڈ انفراسٹرکچر",
+    "search": "کورسز یا سرھالانی شوھاز ءَ بکن اِت",
+    "empty": "ہچ وڑیں ہمگرنچیں کورس نیستیں"
+  },
+  "ban": {
+    "web": "Panglimbak wéb",
+    "code": "Basa pemrograman",
+    "cloud": "Infrastruktur awan",
+    "search": "Sliksik kursus utawi topik",
+    "empty": "Nénten wénten kursus sané cocok"
+  },
+  "bbc": {
+    "web": "Pengembangan web .",
+    "code": "Bahasa pemrograman .",
+    "cloud": "Infrastruktur awan .",
+    "search": "Lului ma kursus manang topik .",
+    "empty": "Ndang adong kursus na cocok ."
+  },
+  "bci": {
+    "web": "Wɛbsaiti’n i yilɛ",
+    "code": "Aniɛn nga be fa klɛ programɛ’n",
+    "cloud": "Nzue'n i nun ninnge'm",
+    "search": "Kunndɛ like suanlɛ annzɛ ndɛ akpasua mun",
+    "empty": "Cours nga be nin i be kɔ likawlɛ’n be nunman lɛ"
+  },
+  "be": {
+    "web": "Вэб-распрацоўка",
+    "code": "Мовы праграмавання",
+    "cloud": "Воблачная інфраструктура",
+    "search": "Пошук курсаў або тэм",
+    "empty": "Няма адпаведных курсаў"
+  },
+  "bem": {
+    "web": "Ukupanga webu",
+    "code": "Ifitundu fyakupanga",
+    "cloud": "Imipangile ya makumbi",
+    "search": "Fwayeni amasambililo nangula imitwe",
+    "empty": "Tapali amasambililo ayapalana"
+  },
+  "ber": {
+    "web": "ⴰⵙⵏⴻⵔⵏⵉ ⵏ ⵡⴻⴱ",
+    "code": "ⵜⵓⵜⵍⴰⵢⵉⵏ ⵏ ⵓⵙⴻⵖⵣⴰⵏ",
+    "cloud": "ⵜⵓⵚⴽⵉⵡⵜ ⵏ ⵓⵙⴻⵢⵢⴻⵔ",
+    "search": "ⵏⴰⴷⵉ ⵖⴻⴼ ⵜⴻⵎⵙⵉⵔⵉⵏ ⵏⴻⵖ ⵖⴻⴼ ⵢⵉⵙⴻⵏⵜⴰⵍ",
+    "empty": "ⵓⵍⴰⵛ ⵜⵉⵎⵙⵉⵔⵉⵏ ⵢⴻⵜⵜⴻⵎⵛⴰⴱⵉⵏ"
+  },
+  "ber-Latn": {
+    "web": "Asnerni n web",
+    "code": "Tutlayin n wahil",
+    "cloud": "Tadamsa n useyyer",
+    "search": "Nadi ɣef temsirin neɣ ɣef yisental",
+    "empty": "Ulac timsirin yettemcabin"
+  },
+  "bew": {
+    "web": "Pengembangan web",
+    "code": "Bahasa pemrograman",
+    "cloud": "Infrastruktur awan",
+    "search": "Cari mata kuliah atau topik",
+    "empty": "Kagak ada mata kuliah yang cocok"
+  },
+  "bg": {
+    "web": "Уеб разработка",
+    "code": "Езици за програмиране",
+    "cloud": "Облачна инфраструктура",
+    "search": "Търсете курсове или теми",
+    "empty": "Няма съответстващи курсове"
+  },
+  "bho": {
+    "web": "वेब विकास के बारे में बतावल गइल बा",
+    "code": "प्रोग्रामिंग भाषा के बारे में बतावल गइल बा",
+    "cloud": "क्लाउड इंफ्रास्ट्रक्चर के बारे में बतावल गइल बा",
+    "search": "कोर्स भा विषय के खोज करीं",
+    "empty": "कवनो मिलान कोर्स ना होखे"
+  },
+  "bik": {
+    "web": "Paggibo nin web",
+    "code": "Mga tataramon sa pagprograma",
+    "cloud": "Imprastraktura sa panganuron",
+    "search": "Maghanap nin mga kurso o topiko",
+    "empty": "Mayo nin magkaparehong kurso"
+  },
+  "bm": {
+    "web": "Web yiriwali",
+    "code": "Porogaramu kanw",
+    "cloud": "Sankaba infɔrɔmasiko",
+    "search": "Kalansenw walima barokunw ɲini",
+    "empty": "Kuransi minnu bɛ bɛn ɲɔgɔn ma, olu tɛ yen"
+  },
+  "bm-Nkoo": {
+    "web": "ߓߟߐߟߐߞߐߜߍ ߟߊߥߙߎߞߌ",
+    "code": "ߔߙߏߜ߭ߙߊߡߎ ߞߊ߲ߥߵ",
+    "cloud": "ߓߘߌߞߊ ߖߎ߬ߓߌߟߊ",
+    "search": "ߥߟߊ߬ߘߊ ߟߎ߬ ߥߟߊ߫ ߘߊߞߎ߲ ߠߎ߬ ߢߌߣߌ߲߫",
+    "empty": "ߥߟߊ߬ߘߊ߬ ߓߍ߲߬ߣߍ߲߬ ߕߴߦߋ߲߬"
+  },
+  "bn": {
+    "web": "ওয়েব ডেভেলপমেন্ট",
+    "code": "প্রোগ্রামিং ভাষা",
+    "cloud": "মেঘ পরিকাঠামো",
+    "search": "কোর্স বা বিষয় অনুসন্ধান করুন",
+    "empty": "কোন ম্যাচিং কোর্স"
+  },
+  "bo": {
+    "web": "དྲ་རྒྱའི་འཕེལ་རྒྱས།",
+    "code": "ལས་རིམ་སྒྲིག་པའི་སྐད་ཡིག",
+    "cloud": "སྤྲིན་རྨང་གཞིའི་སྒྲིག་བཀོད།",
+    "search": "སློབ་ཚན་སམ་བརྗོད་གཞི་འཚོལ་བ།",
+    "empty": "མཐུན་པའི་སློབ་ཚན་མེད།"
+  },
+  "br": {
+    "web": "Diorren ar Genrouedad",
+    "code": "Yezhoù programmiñ |",
+    "cloud": "Diazezadur ar c'hoad",
+    "search": "Klask kentelioù pe danvezioù",
+    "empty": "Stummadur ebet a glot"
+  },
+  "bs": {
+    "web": "Web development",
+    "code": "Programski jezici",
+    "cloud": "Cloud infrastruktura",
+    "search": "Pretražite kurseve ili teme",
+    "empty": "Nema odgovarajućih kurseva"
+  },
+  "bts": {
+    "web": "Pengembangan web",
+    "code": "Bahasa pemrograman",
+    "cloud": "Infrastruktur awan",
+    "search": "Pindahi ma kursus atap topik",
+    "empty": "Lang dong kursus na sosok"
+  },
+  "btx": {
+    "web": "Pengembangan web .",
+    "code": "Bahasa pemrograman .",
+    "cloud": "Infrastruktur si lit i bas awan .",
+    "search": "Ndarami kursus ntah pe topik .",
+    "empty": "La lit kursus si cocok ."
+  },
+  "bua": {
+    "web": "Веб хүгжөөлгэ",
+    "code": "Программировалгын хэлэнүүд",
+    "cloud": "Үүлэнэй инфраструктура",
+    "search": "Хэшээлнүүдые гү, али сэдэбүүдые бэдэрхэ",
+    "empty": "Таараһан курснууд үгы"
+  },
+  "ca": {
+    "web": "Desenvolupament web",
+    "code": "Llenguatges de programació",
+    "cloud": "Infraestructura al núvol",
+    "search": "Cerca cursos o temes",
+    "empty": "No hi ha cursos coincidents"
+  },
+  "ce": {
+    "web": "Веб-сайт кхиоран .",
+    "code": "Программированин меттанаш .",
+    "cloud": "Мархийн инфраструктура .",
+    "search": "Курсаш я теманаш леха .",
+    "empty": "Цхьа а нийса догӀу курсаш яц"
+  },
+  "ceb": {
+    "web": "Pag-uswag sa web",
+    "code": "Mga pinulongan sa pagprograma",
+    "cloud": "Imprastraktura sa panganod",
+    "search": "Pangitag kurso o mga topiko",
+    "empty": "Walay katugbang nga mga kurso"
+  },
+  "cgg": {
+    "web": "Okutunguura weebu",
+    "code": "Endimi z'okukora puroguraamu",
+    "cloud": "Ebyombeko by'ebicu",
+    "search": "Ronda emishomo nari emitwe",
+    "empty": "Tihariho emishomo erikushushana"
+  },
+  "ch": {
+    "web": "I fina'tinas i web",
+    "code": "Fino' CHamoru",
+    "cloud": "Infråstrukturan i cloud",
+    "search": "Li'e' i klas siha pat i asunto siha",
+    "empty": "Ti parehu i klas siha"
+  },
+  "chk": {
+    "web": "Forata ewe web",
+    "code": "Ekkewe fosun prokram .",
+    "cloud": "Ekkewe pisekin angang",
+    "search": "Kopwe kutta ekkewe course are ekkewe itelap .",
+    "empty": "Ese wor ekkewe kous mi fiti ."
+  },
+  "chm": {
+    "web": "Веб-вияҥмаш",
+    "code": "Программлымаш йылме-влак",
+    "cloud": "Пыл инфраструктур",
+    "search": "Курс але теме-влакым кычалза",
+    "empty": "Келшыше курс уке"
+  },
+  "ckb": {
+    "web": "پەرەپێدانی وێب",
+    "code": "زمانەکانی بەرنامەسازی",
+    "cloud": "ژێرخانی هەور",
+    "search": "گەڕان بەدوای کۆرس یان بابەتەکاندا",
+    "empty": "هیچ کۆرسێکی هاوتا نییە"
+  },
+  "cnh": {
+    "web": "Web sernak",
+    "code": "Programming holh",
+    "cloud": "Cloud infrastructure",
+    "search": "Cawnnak asiloah a konglam pawl kha kawl",
+    "empty": "Aa tlakmi cawnnak a um lo"
+  },
+  "co": {
+    "web": "Sviluppu web",
+    "code": "Linguaggi di prugrammazione",
+    "cloud": "Infrastruttura cloud",
+    "search": "Cerca corsi o temi",
+    "empty": "Nisun corsi currispondenti"
+  },
+  "crh": {
+    "web": "Веб-инкишаф этмек .",
+    "code": "Программалаштырув тиллери .",
+    "cloud": "Булутлы инфраструктура .",
+    "search": "Курслар я да мевзуларны къыдырынъыз .",
+    "empty": "Келишкен курслар ёкъ ."
+  },
+  "crh-Latn": {
+    "web": "Veb-inkişaf",
+    "code": "Programmalaştıruv tilleri",
+    "cloud": "Bulutlı infrastruktura",
+    "search": "Kurslar ya da mevzularnı qıdırıñız",
+    "empty": "Kelişken kurslar yoq"
+  },
+  "crs": {
+    "web": "Devlopman web",
+    "code": "bann langaz progranmasyon",
+    "cloud": "lenfrastriktir cloud",
+    "search": "rod bann kour ou topik",
+    "empty": "napa bann kour ki koresponn"
+  },
+  "cs": {
+    "web": "Vývoj webu",
+    "code": "Programovací jazyky",
+    "cloud": "Cloudová infrastruktura",
+    "search": "Hledejte kurzy nebo témata",
+    "empty": "Žádné odpovídající kurzy"
+  },
+  "cv": {
+    "web": "Веб аталанӑвӗ",
+    "code": "Программировани чӗлхисем",
+    "cloud": "Пӗлӗт инфратытӑмӗ",
+    "search": "Курссем е темӑсем шырӑр",
+    "empty": "Пӗр-пӗринпе килӗшсе тӑракан курссем ҫук"
+  },
+  "cy": {
+    "web": "Datblygu gwe",
+    "code": "Ieithoedd rhaglennu",
+    "cloud": "Seilwaith cwmwl",
+    "search": "Chwiliwch am gyrsiau neu bynciau",
+    "empty": "Dim cyrsiau cyfatebol"
+  },
+  "da": {
+    "web": "Webudvikling",
+    "code": "Programmeringssprog",
+    "cloud": "Cloud infrastruktur",
+    "search": "Søg efter kurser eller emner",
+    "empty": "Ingen matchende kurser"
+  },
+  "din": {
+    "web": "Yïŋ de wɛbthait",
+    "code": "Thook ke ajuɛɛr",
+    "cloud": "Käke yïknhial de Cloud",
+    "search": "Kɔɔr kä kuen wɛ̈lɛ̈/ka wël",
+    "empty": "Acïn kuɛ̈n thöŋ"
+  },
+  "doi": {
+    "web": "वेब विकास",
+    "code": "प्रोग्रामिंग भाषाएं गी",
+    "cloud": "क्लाउड इंफ्रास्ट्रक्चर",
+    "search": "कोर्स जां विषयें दी खोज करो",
+    "empty": "कोई मिलान कोर्स नहीं"
+  },
+  "dov": {
+    "web": "Kupanga webbusaiti",
+    "code": "Milaka yakubamba mapulogilamu",
+    "cloud": "Zyakubelesya mumakumbi",
+    "search": "Yanduula ziiyo naakuti mitwe yamakani",
+    "empty": "Taakwe ziiyo zyeelene"
+  },
+  "dv": {
+    "web": "ވެބް ޑިވެލޮޕްމަންޓް",
+    "code": "ޕްރޮގްރާމިންގ ލޭންގުއޭޖްސް",
+    "cloud": "ކްލައުޑް އިންފްރާސްޓްރަކްޗަރ",
+    "search": "ކޯސްތައް ނުވަތަ މައުޟޫޢުތައް ހޯދުން",
+    "empty": "މެޗިން ކޯސްތަކެއް ނެތެވެ"
+  },
+  "dyu": {
+    "web": "Wɛb yiriwali",
+    "code": "Porogaramu kanw",
+    "cloud": "Sankaba baarakɛminɛnw",
+    "search": "Kalanw wala barokunw ɲinini kɛ",
+    "empty": "Kalan minw be bɛn ɲɔgɔn ma"
+  },
+  "dz": {
+    "web": "ཝེབ་གོང་འཕེལ།",
+    "code": "ལས་རིམ་བཟོ་ནིའི་སྐད་ཡིག་ཚུ།",
+    "cloud": "ཀླད་ཀོར་གྱི་རྨང་གཞིའི་སྒྲིག་བཀོད།",
+    "search": "སློབ་ཚན་ཡང་ན་དོན་ཚན་འཚོལ་ཞིབ།",
+    "empty": "མཐུན་སྒྲིག་སློབ་ཚན་མེད།"
+  },
+  "ee": {
+    "web": "Nyatakakadzraɖoƒe ƒe ŋgɔyiyi",
+    "code": "Dɔwɔɖoɖowo ƒe gbegbɔgblɔwo",
+    "cloud": "Alilikpo me xɔtuɖoɖowo",
+    "search": "Di nusɔsrɔ̃ alo nyatiwo",
+    "empty": "Nusɔsrɔ̃ siwo sɔ kple wo nɔewo aɖeke meli o"
+  },
+  "el": {
+    "web": "Ανάπτυξη Ιστού",
+    "code": "Γλώσσες προγραμματισμού",
+    "cloud": "Cloud υποδομή",
+    "search": "Αναζήτηση μαθημάτων ή θεμάτων",
+    "empty": "Δεν ταιριάζουν μαθήματα"
+  },
+  "eo": {
+    "web": "TTT-disvolviĝo",
+    "code": "Programlingvoj",
+    "cloud": "Nuba infrastrukturo",
+    "search": "Serĉu kursojn aŭ temojn",
+    "empty": "Neniuj kongruaj kursoj"
+  },
+  "et": {
+    "web": "Veebiarendus",
+    "code": "Programmeerimiskeeled",
+    "cloud": "Pilve infrastruktuur",
+    "search": "Otsige kursusi või teemasid",
+    "empty": "Sobivaid kursusi pole"
+  },
+  "eu": {
+    "web": "Web garapena",
+    "code": "Programazio-lengoaiak",
+    "cloud": "Hodeiko azpiegitura",
+    "search": "Bilatu ikastaroak edo gaiak",
+    "empty": "Ez dago bat datorren ikastarorik"
+  },
+  "fa-AF": {
+    "web": "توسعه وب",
+    "code": "زبان های برنامه نویسی",
+    "cloud": "زیربنای ابری",
+    "search": "کورس ها یا موضوعات را جستجو کنید",
+    "empty": "کورس های مطابقت ندارد"
+  },
+  "ff": {
+    "web": "Ƴellitaare web",
+    "code": "Ɗemɗe porogaraamuuji",
+    "cloud": "Infrastructure ruulde",
+    "search": "Yiylo kursuuji walla toɓɓe",
+    "empty": "Alaa kursuuji nannduɗi"
+  },
+  "fi": {
+    "web": "Web-kehitys",
+    "code": "Ohjelmointikielet",
+    "cloud": "Pilviinfrastruktuuri",
+    "search": "Hae kursseja tai aiheita",
+    "empty": "Ei vastaavia kursseja"
+  },
+  "fil": {
+    "web": "Pagbuo ng web",
+    "code": "Mga wika sa programming",
+    "cloud": "Imprastraktura ng ulap",
+    "search": "Maghanap ng mga kurso o paksa",
+    "empty": "Walang tugmang kurso"
+  },
+  "fj": {
+    "web": "Vakatorocaketaki ni itukutuku",
+    "code": "Vosa ni parokaramu",
+    "cloud": "Na veiqaravi ni o",
+    "search": "Vakasaqara na vuli se ulutaga .",
+    "empty": "Sega na vuli veiganiti"
+  },
+  "fo": {
+    "web": "Vevmenning",
+    "code": "Forritanarmál",
+    "cloud": "Skýggjandi undirstøðukervi",
+    "search": "Leita eftir skeiðum ella evnum",
+    "empty": "Eingi samsvarandi skeið"
+  },
+  "fon": {
+    "web": "Wɛb jijlaɖó",
+    "code": "Gbè e è nɔ zán dó bló tuto nú nǔ lɛ é",
+    "cloud": "Akpɔ́kpɔ́ sín nǔɖogbɛ lɛ",
+    "search": "Ba wemaxɔmɛ lɛ alǒ xota lɛ .",
+    "empty": "Azɔmɛ ɖebu sɔgbe ǎ ."
+  },
+  "fr-CA": {
+    "web": "Développement Web",
+    "code": "Langages de programmation",
+    "cloud": "Infrastructure infonuagique",
+    "search": "Rechercher des cours ou des sujets",
+    "empty": "Aucun cours correspondant"
+  },
+  "fur": {
+    "web": "Svilup dal Web",
+    "code": "Lengaçs di programmazion",
+    "cloud": "Infrastruture cloud",
+    "search": "Cirî cors o argoments",
+    "empty": "Nissun cors corispondent"
+  },
+  "fy": {
+    "web": "Web ûntwikkeling",
+    "code": "Programmearring talen",
+    "cloud": "Wolke ynfrastruktuer",
+    "search": "Sykje kursussen of ûnderwerpen",
+    "empty": "Gjin oerienkommende kursussen"
+  },
+  "ga": {
+    "web": "Forbairt gréasáin",
+    "code": "Teangacha ríomhchlárúcháin",
+    "cloud": "Bonneagar scamall",
+    "search": "Cuardaigh cúrsaí nó topaicí",
+    "empty": "Gan aon chúrsaí meaitseála"
+  },
+  "gaa": {
+    "web": "Wɛb shweremɔ",
+    "code": "Wiemɔi ni akɛfeɔ kɔmpiuta",
+    "cloud": "Atatu mli nibii ahe gbɛjianɔtoo",
+    "search": "Taomɔ nikasemɔi loo saji otii",
+    "empty": "Nikasemɔi ni kɛ amɛhe kpãa gbee bɛ"
+  },
+  "gd": {
+    "web": "Leasachadh lìn",
+    "code": "Cànanan prògramachaidh",
+    "cloud": "Bun-structar Cloud",
+    "search": "Rannsaich cùrsaichean no cuspairean",
+    "empty": "Gun chùrsaichean co-chosmhail"
+  },
+  "gl": {
+    "web": "Desenvolvemento web",
+    "code": "Linguaxes de programación",
+    "cloud": "Infraestrutura na nube",
+    "search": "Busca cursos ou temas",
+    "empty": "Non hai cursos coincidentes"
+  },
+  "gn": {
+    "web": "Web ñemoheñói",
+    "code": "Ñe’ẽ programación rehegua",
+    "cloud": "Infraestructura arai rehegua",
+    "search": "Eheka umi curso térã tema",
+    "empty": "Ndaipóri curso ojoajúva"
+  },
+  "gom": {
+    "web": "वेब विकास",
+    "code": "प्रोग्रामिंग भासो",
+    "cloud": "मेघ मुळावी बांदावळ",
+    "search": "अभ्यासक्रम वा विशय सोदचे",
+    "empty": "जुळपी अभ्यासक्रम नात"
+  },
+  "gu": {
+    "web": "વેબ વિકાસ",
+    "code": "પ્રોગ્રામિંગ ભાષાઓ",
+    "cloud": "ક્લાઉડ ઇન્ફ્રાસ્ટ્રક્ચર",
+    "search": "અભ્યાસક્રમો અથવા વિષયો શોધો",
+    "empty": "કોઈ મેળ ખાતા અભ્યાસક્રમો નથી"
+  },
+  "gv": {
+    "web": "Foraghey yn web",
+    "code": "Caghyn programmey",
+    "cloud": "Bun-strughtoor cloud",
+    "search": "Clasht rish coorseyn ny currymyn",
+    "empty": "Cha nel coorseyn co-chosney"
+  },
+  "ha": {
+    "web": "Ci gaban yanar gizo",
+    "code": "Harsunan shirye-shirye",
+    "cloud": "Cloud kayayyakin more rayuwa",
+    "search": "Bincika darussa ko batutuwa",
+    "empty": "Babu kwasa-kwasan da suka dace"
+  },
+  "haw": {
+    "web": "Hoʻomohala pūnaewele",
+    "code": "Nā ʻōlelo papahana",
+    "cloud": "ʻOihana ao",
+    "search": "Huli i nā papa a i ʻole nā ​​kumuhana",
+    "empty": "ʻAʻohe papa pili"
+  },
+  "he": {
+    "web": "פיתוח אתרים",
+    "code": "שפות תכנות",
+    "cloud": "תשתית ענן",
+    "search": "חפש קורסים או נושאים",
+    "empty": "אין קורסים תואמים"
+  },
+  "hil": {
+    "web": "Pagpauswag sang web",
+    "code": "Mga lenguahe sa pagprograma",
+    "cloud": "Imprastraktura sa panganod",
+    "search": "Pangitaa ang mga kurso ukon mga topiko",
+    "empty": "Wala sing nagakaigo nga mga kurso"
+  },
+  "hmn": {
+    "web": "Kev txhim kho lub vev xaib",
+    "code": "Programming lus",
+    "cloud": "Huab infrastructure",
+    "search": "Nrhiav cov chav kawm lossis cov ncauj lus",
+    "empty": "Tsis muaj cov chav kawm zoo sib xws"
+  },
+  "hr": {
+    "web": "Web razvoj",
+    "code": "Programski jezici",
+    "cloud": "Cloud infrastruktura",
+    "search": "Pretražite tečajeve ili teme",
+    "empty": "Nema odgovarajućih tečajeva"
+  },
+  "hrx": {
+    "web": "Web-entwicklung",
+    "code": "Prokramatsioon xprooche",
+    "cloud": "Wolke infrastruktur",
+    "search": "Suuch kurse orer theeme .",
+    "empty": "Keen kepast kurse"
+  },
+  "ht": {
+    "web": "Devlopman entènèt",
+    "code": "Lang pwogramasyon",
+    "cloud": "Enfrastrikti nwaj",
+    "search": "Chèche kou oswa sijè",
+    "empty": "Pa gen kou matche"
+  },
+  "hu": {
+    "web": "Webfejlesztés",
+    "code": "Programozási nyelvek",
+    "cloud": "Felhő infrastruktúra",
+    "search": "Kurzusok vagy témák keresése",
+    "empty": "Nincsenek megfelelő tanfolyamok"
+  },
+  "hy": {
+    "web": "Վեբ մշակում",
+    "code": "Ծրագրավորման լեզուներ",
+    "cloud": "Ամպային ենթակառուցվածք",
+    "search": "Որոնեք դասընթացներ կամ թեմաներ",
+    "empty": "Համապատասխան դասընթացներ չկան"
+  },
+  "iba": {
+    "web": "Pemansang web",
+    "code": "Jaku pengatur pengawa",
+    "cloud": "Infrastruktur awan",
+    "search": "Ngiga kus tauka topik .",
+    "empty": "Nadai kus ti setipak"
+  },
+  "ig": {
+    "web": "Mmepe webụ",
+    "code": "Asụsụ mmemme",
+    "cloud": "Akụrụngwa igwe ojii",
+    "search": "Chọọ nkuzi ma ọ bụ isiokwu",
+    "empty": "Enweghị nkuzi dakọtara"
+  },
+  "ilo": {
+    "web": "Panagrang-ay ti web",
+    "code": "Dagiti pagsasao ti panagprograma",
+    "cloud": "Imprastruktura ti ulep",
+    "search": "Agbirok kadagiti kurso wenno topiko",
+    "empty": "Awan dagiti agpapada a kurso"
+  },
+  "is": {
+    "web": "Vefþróun",
+    "code": "Forritunarmál",
+    "cloud": "Skýjainnviðir",
+    "search": "Leitaðu að námskeiðum eða efni",
+    "empty": "Engin samsvörun námskeið"
+  },
+  "iu": {
+    "web": "ᖃᕆᑕᐅᔭᒃᑯᑦ ᐱᕙᓪᓕᐊᑎᑦᑎᓂᖅ",
+    "code": "ᖃᕆᑕᐅᔭᕐᓄᑦ ᐅᖃᐅᓯᕐᓄᑦ",
+    "cloud": "ᖃᕆᑕᐅᔭᒃᑯᑦ ᐱᖁᑎᕐᔪᐊᑦ",
+    "search": "ᕿᓂᕐᓗᑎᑦ ᐃᓕᓐᓂᐊᒐᒃᓴᓂᒃ ᐅᕝᕙᓘᓐᓃᑦ ᐅᖃᐅᓯᒃᓴᓂᒃ",
+    "empty": "ᐊᔾᔨᒌᒃᑐᓂᒃ ᐃᓕᓐᓂᐊᕈᑎᒃᓴᓂᒃ ᐱᑕᖃᙱᓚᖅ"
+  },
+  "iu-Latn": {
+    "web": "Qaritaujakkut pivalliatittiniq",
+    "code": "Qaritaujalirinirmut uqausirnut",
+    "cloud": "Qaritaujakkut piqutirjuat",
+    "search": "Qinirlutit ilinniarutiksanik uvvaluunniit uqausiksanik",
+    "empty": "Ajjigiiktunik ilinniarutiksanik pitaqanngilaq"
+  },
+  "jam": {
+    "web": "Web development",
+    "code": "Programming languages",
+    "cloud": "Cloud infrastructure",
+    "search": "Search courses or topics",
+    "empty": "No matching courses"
+  },
+  "jv": {
+    "web": "Pangembangan web",
+    "code": "Basa pemrograman",
+    "cloud": "Infrastruktur awan",
+    "search": "Telusuri kursus utawa topik",
+    "empty": "Ora ana kursus sing cocog"
+  },
+  "ka": {
+    "web": "ვებ განვითარება",
+    "code": "პროგრამირების ენები",
+    "cloud": "ღრუბლოვანი ინფრასტრუქტურა",
+    "search": "მოძებნეთ კურსები ან თემები",
+    "empty": "შესაბამისი კურსები არ არის"
+  },
+  "kac": {
+    "web": "Web galaw ai",
+    "code": "Program galaw ai ga ni",
+    "cloud": "Sumsing lamu npawt nhpang gawgap ai lam",
+    "search": "Course (sh) ga baw ni hpe tam u",
+    "empty": "Htap htuk ai sharin hpawng ni n nga ai"
+  },
+  "kek": {
+    "web": "Xyiib’ankil li ulul ch’iich’",
+    "code": "Eb’ li aatinob’aal re programación",
+    "cloud": "Li k’uub’anb’il na’leb’ re li choxa",
+    "search": "Sik’eb’ li tzolok malaj li na’leb’ .",
+    "empty": "Maak’a’ li tzolok li naxk’am rib’ ."
+  },
+  "kg": {
+    "web": "Kutunga Web",
+    "code": "Ndinga ya programe",
+    "cloud": "Bisadilu ya matuti",
+    "search": "Sosa malongi to masolo",
+    "empty": "Malongi ya ke wakana ve"
+  },
+  "kha": {
+    "web": "Ka jingpynwandur ia ka Web",
+    "code": "Ki ktien prokram",
+    "cloud": "Ka jingtei jong ka cloud",
+    "search": "Ka jingwad ia ki jinghikai ne ki phang .",
+    "empty": "Ym don ki jinghikai kiba iadei"
+  },
+  "kk": {
+    "web": "Веб әзірлеу",
+    "code": "Бағдарламалау тілдері",
+    "cloud": "Бұлтты инфрақұрылым",
+    "search": "Курстарды немесе тақырыптарды іздеңіз",
+    "empty": "Сәйкес курстар жоқ"
+  },
+  "kl": {
+    "web": "Web-imik ineriartortitsineq",
+    "code": "Programmerinermi oqaatsit",
+    "cloud": "Cloud-imik infrastrukturi",
+    "search": "Ilinniartitsissutit imaluunniit sammisat ujarlugit",
+    "empty": "Kursinik naleqquttunik peqanngilaq"
+  },
+  "km": {
+    "web": "ការអភិវឌ្ឍន៍គេហទំព័រ",
+    "code": "ភាសាសរសេរកម្មវិធី",
+    "cloud": "ហេដ្ឋារចនាសម្ព័ន្ធពពក",
+    "search": "ស្វែងរកវគ្គសិក្សា ឬប្រធានបទ",
+    "empty": "មិនមានវគ្គសិក្សាដែលត្រូវគ្នា។"
+  },
+  "kn": {
+    "web": "ವೆಬ್ ಅಭಿವೃದ್ಧಿ",
+    "code": "ಪ್ರೋಗ್ರಾಮಿಂಗ್ ಭಾಷೆಗಳು",
+    "cloud": "ಮೇಘ ಮೂಲಸೌಕರ್ಯ",
+    "search": "ಕೋರ್ಸ್‌ಗಳು ಅಥವಾ ವಿಷಯಗಳನ್ನು ಹುಡುಕಿ",
+    "empty": "ಯಾವುದೇ ಹೊಂದಾಣಿಕೆಯ ಕೋರ್ಸ್‌ಗಳಿಲ್ಲ"
+  },
+  "kr": {
+    "web": "Web tando",
+    "code": "Təlamma fasaltəye",
+    "cloud": "Gardo cloudbe",
+    "search": "Darasəwa au maudua kulasne",
+    "empty": "Darasəwa samunnam ba"
+  },
+  "kri": {
+    "web": "Wɛb divɛlɔpmɛnt",
+    "code": "Progrɛm langwej dɛn",
+    "cloud": "Klaud infrastukchɔ",
+    "search": "Sɔch kɔs ɔ tɔpik dɛn",
+    "empty": "No kɔs we de mach nɔ de"
+  },
+  "ktu": {
+    "web": "Kusala web",
+    "code": "Ndinga ya kusala baprograme",
+    "cloud": "Bima ya matuti",
+    "search": "Sosa malongi to masolo .",
+    "empty": "Ata malongi mosi ve ya ke wakana"
+  },
+  "ku": {
+    "web": "Pêşveçûna Webê",
+    "code": "Zimanên bernamekirinê",
+    "cloud": "binesaziya Cloud",
+    "search": "Li qurs an mijaran bigerin",
+    "empty": "Kursên lihevhatî tune"
+  },
+  "kv": {
+    "web": "Веб-сайтӧ лӧсьӧдӧм .",
+    "code": "Программирование кывъяс .",
+    "cloud": "Кӧч инфраструктура .",
+    "search": "Корсьны курсъяс либӧ темаяс .",
+    "empty": "Некутшӧм ӧткодь курсъяс абуӧсь ."
+  },
+  "ky": {
+    "web": "Вебди иштеп чыгуу",
+    "code": "Программалоо тилдери",
+    "cloud": "Булут инфраструктурасы",
+    "search": "Курстарды же темаларды издөө",
+    "empty": "Дал келген курстар жок"
+  },
+  "la": {
+    "web": "Interreti progressionis",
+    "code": "Programmatio linguarum",
+    "cloud": "Nubes infrastructure",
+    "search": "Quaerere cursus vel thema",
+    "empty": "Nulla matching courses"
+  },
+  "lb": {
+    "web": "Web Entwécklung",
+    "code": "Programméiere Sproochen",
+    "cloud": "Cloud Infrastruktur",
+    "search": "Sich Coursen oder Themen",
+    "empty": "Keng passende Coursen"
+  },
+  "lg": {
+    "web": "Okukulaakulanya omukutu gwa yintaneeti",
+    "code": "Ennimi z’okukola pulogulaamu",
+    "cloud": "Ebikozesebwa mu bire",
+    "search": "Noonya emisomo oba emitwe",
+    "empty": "Tewali misomo gikwatagana"
+  },
+  "li": {
+    "web": "Webontwikkeling",
+    "code": "Programmeertaole",
+    "cloud": "Cloud-infrastructuur",
+    "search": "Zoek cursusse of oonderwerpe",
+    "empty": "Gein bijpassende cursussen"
+  },
+  "lij": {
+    "web": "Sviluppo web",
+    "code": "Lenguaggi de programmaçion",
+    "cloud": "Infrastruttua de nuvie",
+    "search": "Çerca di corsci ò di argomenti",
+    "empty": "Nisciun corso correspondente"
+  },
+  "lmo": {
+    "web": "Svilupp web",
+    "code": "Linguagg de prugramaziun",
+    "cloud": "Infrastrütura cloud",
+    "search": "Cerca cors o argument",
+    "empty": "Nissun curs curispundent"
+  },
+  "ln": {
+    "web": "Développement ya web",
+    "code": "Ba langues ya programmation",
+    "cloud": "Infrastructure ya mapata",
+    "search": "Luká mateya to mitó ya makambo",
+    "empty": "Ba cours oyo ekokani te"
+  },
+  "lo": {
+    "web": "ການພັດທະນາເວັບ",
+    "code": "ພາສາການຂຽນໂປຣແກຣມ",
+    "cloud": "ພື້ນຖານໂຄງລ່າງຄລາວ",
+    "search": "ຊອກຫາວິຊາ ຫຼືຫົວຂໍ້ຕ່າງໆ",
+    "empty": "ບໍ່ມີຫຼັກສູດທີ່ກົງກັນ"
+  },
+  "lt": {
+    "web": "Interneto kūrimas",
+    "code": "Programavimo kalbos",
+    "cloud": "Debesų infrastruktūra",
+    "search": "Ieškokite kursų ar temų",
+    "empty": "Nėra atitinkamų kursų"
+  },
+  "ltg": {
+    "web": "Škārsteikla izstruode .",
+    "code": "Programiešonys volūdys .",
+    "cloud": "Muokūņu infrastruktura .",
+    "search": "100 doc#1281 Meklēt kursus voi temys .",
+    "empty": "Nav atbylstūšu kursu ."
+  },
+  "lua": {
+    "web": "Dilongolola dia lutanda lua Internet",
+    "code": "Miakulu ya difunda",
+    "cloud": "Tshibambalu tshia matutu",
+    "search": "Keba malongesha anyi biena-bualu",
+    "empty": "Kakuena malongesha adi apetangana to"
+  },
+  "luo": {
+    "web": "Dongruok mar mbui",
+    "code": "Dhok mag keto program",
+    "cloud": "Gedo mag cloud",
+    "search": "Many kos kata thuolo",
+    "empty": "Onge kos machalre"
+  },
+  "lus": {
+    "web": "Web siam chhuah a ni",
+    "code": "Programming tawng hrang hrang",
+    "cloud": "Cloud infrastructure hmanga siam a ni",
+    "search": "Course emaw topic emaw zawng rawh",
+    "empty": "Course matching a awm lo"
+  },
+  "lv": {
+    "web": "Web izstrāde",
+    "code": "Programmēšanas valodas",
+    "cloud": "Mākoņu infrastruktūra",
+    "search": "Meklēt kursus vai tēmas",
+    "empty": "Nav atbilstošu kursu"
+  },
+  "mad": {
+    "web": "Pengembangan web",
+    "code": "Bhâsa pemrograman",
+    "cloud": "Infrastruktur ondhem",
+    "search": "Nyarèh mata kuliah otabâ topik",
+    "empty": "Tadha' kursus sè cocok"
+  },
+  "mai": {
+    "web": "वेब विकास",
+    "code": "प्रोग्रामिंग भाषाएँ",
+    "cloud": "क्लाउड इंफ्रास्ट्रक्चर",
+    "search": "कोर्स या विषय खोजें",
+    "empty": "कोनो मिलान कोर्स नहि"
+  },
+  "mak": {
+    "web": "Pambangunang web",
+    "code": "Bahasa pemrograman",
+    "cloud": "Infrastruktur awan",
+    "search": "Pa'pilajarang kursus iareka topik",
+    "empty": "Tena kursus cocok"
+  },
+  "mam": {
+    "web": "b´inchb´en web",
+    "code": "yol te b´inchb´il programa",
+    "cloud": "Infraestructura te muj",
+    "search": "Jyon kyi´j xnaq´tzb´il ex kyi´j xnaq´tzb´il",
+    "empty": "Myia jun xnaq´tzb´il t-xilen"
+  },
+  "mfe": {
+    "web": "Devlopman web",
+    "code": "Bann langaz programmasion",
+    "cloud": "Infrastriktir cloud",
+    "search": "Rod bann kour ouswa bann size",
+    "empty": "Pena bann kour ki koresponn"
+  },
+  "mg": {
+    "web": "Fampandrosoana tranonkala",
+    "code": "Fiteny fandaharana",
+    "cloud": "Fotodrafitrasa rahona",
+    "search": "Mitadiava taranja na lohahevitra",
+    "empty": "Tsy misy taranja mifanandrify"
+  },
+  "mh": {
+    "web": "Kōmman web",
+    "code": "Kajin in kōmman būrookraam",
+    "cloud": "Cloud infrastructure",
+    "search": "Pukot kūr ko ak unin kōnono ko",
+    "empty": "Ejelok kilaaj ko rej einlok wōt juon"
+  },
+  "mi": {
+    "web": "Te whanaketanga paetukutuku",
+    "code": "Nga reo hootaka",
+    "cloud": "hanganga kapua",
+    "search": "Rapu akoranga, kaupapa ranei",
+    "empty": "Karekau he akoranga taurite"
+  },
+  "min": {
+    "web": "Pangembangan web",
+    "code": "Bahaso pamrograman",
+    "cloud": "Infrastruktur awan",
+    "search": "Carilah kursus atau topik",
+    "empty": "Indak ado kursus nan cocok"
+  },
+  "mk": {
+    "web": "Веб развој",
+    "code": "Програмски јазици",
+    "cloud": "Облак инфраструктура",
+    "search": "Пребарувајте курсеви или теми",
+    "empty": "Нема соодветни курсеви"
+  },
+  "ml": {
+    "web": "വെബ് വികസനം",
+    "code": "പ്രോഗ്രാമിംഗ് ഭാഷകൾ",
+    "cloud": "ക്ലൗഡ് ഇൻഫ്രാസ്ട്രക്ചർ",
+    "search": "കോഴ്സുകൾ അല്ലെങ്കിൽ വിഷയങ്ങൾ തിരയുക",
+    "empty": "പൊരുത്തപ്പെടുന്ന കോഴ്സുകളൊന്നുമില്ല"
+  },
+  "mn": {
+    "web": "Вэб хөгжүүлэлт",
+    "code": "Програмчлалын хэлүүд",
+    "cloud": "Үүлний дэд бүтэц",
+    "search": "Курс эсвэл сэдвийг хайх",
+    "empty": "Тохирох курс байхгүй"
+  },
+  "mni-Mtei": {
+    "web": "ꯋꯦꯕ ꯗꯤꯕꯦꯂꯄꯃꯦꯟꯇ꯫",
+    "code": "ꯄ꯭ꯔꯣꯒ꯭ꯔꯥꯃꯤꯡ ꯂꯣꯂꯁꯤꯡ꯫",
+    "cloud": "ꯀ꯭ꯂꯥꯎꯗ ꯏꯅꯐ꯭ꯔꯥꯁ꯭ꯠꯔꯀꯆꯔ꯫",
+    "search": "ꯀꯣꯔꯁꯁꯤꯡ ꯅꯠꯠꯔꯒꯥ ꯍꯤꯔꯃꯁꯤꯡ ꯊꯤꯌꯨ꯫",
+    "empty": "ꯃꯦꯆꯤꯡ ꯀꯣꯔꯁ ꯑꯃꯠꯇꯥ ꯂꯩꯇꯦ꯫"
+  },
+  "mr": {
+    "web": "वेब विकास",
+    "code": "प्रोग्रामिंग भाषा",
+    "cloud": "क्लाउड इन्फ्रास्ट्रक्चर",
+    "search": "अभ्यासक्रम किंवा विषय शोधा",
+    "empty": "कोणतेही जुळणारे अभ्यासक्रम नाहीत"
+  },
+  "ms": {
+    "web": "Pembangunan web",
+    "code": "Bahasa pengaturcaraan",
+    "cloud": "Infrastruktur awan",
+    "search": "Cari kursus atau topik",
+    "empty": "Tiada kursus yang sepadan"
+  },
+  "ms-Arab": {
+    "web": "ڤمباڠونن ويب",
+    "code": "بهاس ڤڠاتورچاراان",
+    "cloud": "اينفراستروكتور اون",
+    "search": "چاري كورسوس اتاو تاجوق",
+    "empty": "تياد كورسوس يڠ سسواي"
+  },
+  "mt": {
+    "web": "Żvilupp tal-web",
+    "code": "Lingwi tal-ipprogrammar",
+    "cloud": "Infrastruttura tal-cloud",
+    "search": "Fittex korsijiet jew suġġetti",
+    "empty": "Ebda korsijiet li jaqblu"
+  },
+  "mwr": {
+    "web": "वेब विकास",
+    "code": "प्रोग्रामिंग भाषावां",
+    "cloud": "क्लाउड बुनियादी ढांचा",
+    "search": "पाठ्यक्रम या विषय री खोज करो",
+    "empty": "कोई मिलान कोर्स कोनी"
+  },
+  "my": {
+    "web": "ဝဘ်ဖွံ့ဖြိုးတိုးတက်မှု",
+    "code": "ပရိုဂရမ်းမင်းဘာသာစကားများ",
+    "cloud": "တိမ်တိုက်အခြေခံအဆောက်အအုံ",
+    "search": "သင်တန်းများ သို့မဟုတ် အကြောင်းအရာများကို ရှာဖွေပါ။",
+    "empty": "ကိုက်ညီသောသင်တန်းများမရှိပါ။"
+  },
+  "ndc-ZW": {
+    "web": "Kugadzirwa kwewebhu",
+    "code": "Mitauro yekugadzira purogiramu",
+    "cloud": "Zvivakwa zvegore",
+    "search": "Tsvaga zvidzidzo kana nyaya .",
+    "empty": "Hapana zvidzidzo zvinoenderana ."
+  },
+  "ne": {
+    "web": "वेब विकास",
+    "code": "प्रोग्रामिङ भाषाहरू",
+    "cloud": "क्लाउड पूर्वाधार",
+    "search": "पाठ्यक्रम वा विषयहरू खोज्नुहोस्",
+    "empty": "कुनै मिल्दो पाठ्यक्रमहरू छैनन्"
+  },
+  "new": {
+    "web": "वेभ विकास",
+    "code": "प्रोग्रामिंग भाय्",
+    "cloud": "क्लाउड पूर्वाधार",
+    "search": "पाठ्यक्रम बाय् बिषय मालास्व ।",
+    "empty": "ज्वःलाःगु पाठ्यक्रम मदु ।"
+  },
+  "nhe": {
+    "web": "Tlachijchiuali tlen web",
+    "code": "Tlajtoli tlen tlajtoli",
+    "cloud": "Infraestructura tlen mixtli",
+    "search": "Xijtemo tlamachtili o tlamachtili",
+    "empty": "Ax onka tlamachtili tlen sanse"
+  },
+  "no": {
+    "web": "Webutvikling",
+    "code": "Programmeringsspråk",
+    "cloud": "Skyinfrastruktur",
+    "search": "Søk etter kurs eller emner",
+    "empty": "Ingen matchende kurs"
+  },
+  "nr": {
+    "web": "Ukuthuthukiswa kwewebhu",
+    "code": "Iilwimi zokuhlela",
+    "cloud": "Umthangalasiseko wefu",
+    "search": "Setjha iimfundo nofana iinhloko",
+    "empty": "Akukho zifundo ezifanako"
+  },
+  "nso": {
+    "web": "Tlhabollo ya wepe",
+    "code": "Maleme a go rulaganya mananeo",
+    "cloud": "Mananeokgoparara a leru",
+    "search": "Nyaka dithuto goba dihlogo",
+    "empty": "Ga go na dithuto tše di swanago"
+  },
+  "nus": {
+    "web": "Wɛb debelömɛn",
+    "code": "Prögi̱ra̱miŋ thukni̱",
+    "cloud": "Klaud inpra̱thti̱ra̱kciɛr",
+    "search": "Gör ŋi̱i̱cni̱ kiɛ ci̱o̱k",
+    "empty": "/Thiɛlɛ ŋi̱i̱cni̱ ti̱ cäät"
+  },
+  "ny": {
+    "web": "Kukula kwa intaneti",
+    "code": "Zilankhulo zopanga mapulogalamu",
+    "cloud": "Mitambo yamtambo",
+    "search": "Sakani maphunziro kapena mitu",
+    "empty": "Palibe maphunziro ofanana"
+  },
+  "oc": {
+    "web": "Desvolopament web",
+    "code": "Lengas de programacion",
+    "cloud": "Infrastructura de nívol",
+    "search": "Cercar de corses o de subjèctes",
+    "empty": "Pas de cors correspondent"
+  },
+  "om": {
+    "web": "Misooma weebsaayitii",
+    "code": "Afaanota sagantaa qopheessuu",
+    "cloud": "Bu’uuraalee misoomaa duumessaa",
+    "search": "Koorsii ykn mata dureewwan barbaadi",
+    "empty": "Koorsii walsimsiisu hin jiru"
+  },
+  "or": {
+    "web": "ୱେବ୍ ବିକାଶ",
+    "code": "ପ୍ରୋଗ୍ରାମିଂ ଭାଷା |",
+    "cloud": "କ୍ଲାଉଡ୍ ଭିତ୍ତିଭୂମି |",
+    "search": "ପାଠ୍ୟକ୍ରମ କିମ୍ବା ବିଷୟ ଖୋଜ |",
+    "empty": "କ match ଣସି ମେଳକ ପାଠ୍ୟକ୍ରମ ନାହିଁ |"
+  },
+  "os": {
+    "web": "Веб-размæцыд",
+    "code": "Программæйы æвзæгтæ",
+    "cloud": "Мигъон инфраструктурæ",
+    "search": "Агур курсытæ кæнæ темæтæ",
+    "empty": "Нæй æмхуызон курсытæ"
+  },
+  "pa": {
+    "web": "ਵੈੱਬ ਵਿਕਾਸ",
+    "code": "ਪ੍ਰੋਗਰਾਮਿੰਗ ਭਾਸ਼ਾਵਾਂ",
+    "cloud": "ਕਲਾਉਡ ਬੁਨਿਆਦੀ ਢਾਂਚਾ",
+    "search": "ਕੋਰਸ ਜਾਂ ਵਿਸ਼ਿਆਂ ਦੀ ਖੋਜ ਕਰੋ",
+    "empty": "ਕੋਈ ਮੇਲ ਖਾਂਦਾ ਕੋਰਸ ਨਹੀਂ"
+  },
+  "pa-Arab": {
+    "web": "ویب ڈویلپمنٹ",
+    "code": "پروگرامنگ بولیاں",
+    "cloud": "کلاؤڈ انفراسٹرکچر",
+    "search": "کورسز یا موضوعات تلاش کرو",
+    "empty": "کوئی مماثل کورس نئیں"
+  },
+  "pag": {
+    "web": "Say panagpaalagey na web",
+    "code": "Saray lenguahe ed panagprograma",
+    "cloud": "Imprastraktura na lurem",
+    "search": "Mananap na kurso o topic",
+    "empty": "Anggapoy mipara iran kurso"
+  },
+  "pam": {
+    "web": "Web development",
+    "code": "Programming languages",
+    "cloud": "Imprastraktura ning ulap",
+    "search": "Manintun kang kursu o paksa",
+    "empty": "alang makatuglung a kursu"
+  },
+  "pap": {
+    "web": "Desaroyo di wèp",
+    "code": "Idiomanan di programashon",
+    "cloud": "Infrastruktura di nubia",
+    "search": "Buska kurso òf tópikonan",
+    "empty": "No tin kursonan ku ta kuadra"
+  },
+  "ps": {
+    "web": "د ویب پراختیا",
+    "code": "د پروګرام کولو ژبې",
+    "cloud": "د بادل زیربنا",
+    "search": "د کورسونو او موضوعاتو لټون وکړئ",
+    "empty": "د سمون کورسونه نشته"
+  },
+  "pt-PT": {
+    "web": "Desenvolvimento web",
+    "code": "Linguagens de programação",
+    "cloud": "Infraestrutura em nuvem",
+    "search": "Pesquise cursos ou temas",
+    "empty": "Nenhum curso correspondente"
+  },
+  "qu": {
+    "web": "Web nisqa wiñachiy",
+    "code": "Programación nisqa simikuna",
+    "cloud": "Puyu infraestructura nisqa",
+    "search": "Cursokunata otaq temakunata maskhay",
+    "empty": "Mana tupaq kursukuna"
+  },
+  "rn": {
+    "web": "Guteza imbere urubuga",
+    "code": "Indimi zo gukora porogarama",
+    "cloud": "Ibikorwa remezo vy'igicu",
+    "search": "Gushaka amashure canke ingingo",
+    "empty": "Nta vyigwa bihuye"
+  },
+  "ro": {
+    "web": "Dezvoltare web",
+    "code": "Limbaje de programare",
+    "cloud": "Infrastructura cloud",
+    "search": "Căutați cursuri sau subiecte",
+    "empty": "Nu există cursuri potrivite"
+  },
+  "rom": {
+    "web": "Web barjaripe",
+    "code": "Programirime ćhiba",
+    "cloud": "Infrastruktura e nuverenqi",
+    "search": "Roden kursura vaj teme",
+    "empty": "Naj kursura save malaven pes"
+  },
+  "rw": {
+    "web": "Gutezimbere Urubuga",
+    "code": "Indimi",
+    "cloud": "Ibikorwa remezo",
+    "search": "Shakisha amasomo cyangwa ingingo",
+    "empty": "Nta masomo ahuye"
+  },
+  "sa": {
+    "web": "जालविकासः",
+    "code": "प्रोग्रामिंग भाषाएँ",
+    "cloud": "मेघमूलसंरचना",
+    "search": "पाठ्यक्रमान् विषयान् वा अन्वेष्टुम्",
+    "empty": "न मेलनं पाठ्यक्रमाः"
+  },
+  "sah": {
+    "web": "Веб-сайт оҥоруу",
+    "code": "Программирование тыллар",
+    "cloud": "Былыт инфраструктурата",
+    "search": "Куурустары эбэтэр тиэмэлэри көрдөө",
+    "empty": "Сөп түбэһэр куурус суох"
+  },
+  "sat": {
+    "web": "ᱣᱮᱵᱽ ᱩᱛᱱᱟᱹᱣ",
+    "code": "ᱯᱨᱚᱜᱨᱟᱢᱤᱝ ᱯᱟᱹᱨᱥᱤ ᱠᱚ",
+    "cloud": "ᱨᱤᱢᱤᱞ ᱤᱱᱯᱷᱨᱟᱥᱴᱨᱟᱠᱪᱟᱨ",
+    "search": "ᱯᱟᱲᱦᱟᱣ ᱥᱮ ᱥᱟᱛᱟᱢ ᱠᱚ ᱥᱮᱸᱫᱽᱨᱟᱭ ᱢᱮ",
+    "empty": "ᱪᱮᱫ ᱢᱮᱪᱤᱝ ᱠᱚᱨᱥ ᱵᱟᱹᱱᱩᱜᱼᱟ"
+  },
+  "sat-Latn": {
+    "web": "Web udgạu",
+    "code": "Progrọm pạrsi ko",
+    "cloud": "Merom ạri-cạli",
+    "search": "Ko̠ro̠s se̠ bisoy ko̠ kho̠jo̠ḱa",
+    "empty": "Jaha͂n joṛaoḱan kursi do baṅ"
+  },
+  "scn": {
+    "web": "Sviluppu web",
+    "code": "Linguaggi di prugrammazzioni",
+    "cloud": "Nfrastruttura cloud",
+    "search": "Cerca corsi o temi",
+    "empty": "Nuddu corsu abbinatu"
+  },
+  "sd": {
+    "web": "ويب ڊولپمينٽ",
+    "code": "پروگرامنگ ٻوليون",
+    "cloud": "ڪلائوڊ انفراسٽرڪچر",
+    "search": "ڳولا ڪورس يا موضوع",
+    "empty": "ڪو ملندڙ ڪورس"
+  },
+  "se": {
+    "web": "Web-ovddideapmi",
+    "code": "Prográmmerengielat",
+    "cloud": "Cloud-infrastruktuvra",
+    "search": "Ohcat oahpuid dahje fáttáid",
+    "empty": "Eai heivehuvvon kurssat"
+  },
+  "sg": {
+    "web": "Developpement ti Web",
+    "code": "Ayanga ti kodoro ti programming .",
+    "cloud": "A leke a-infrastructure ti nuage",
+    "search": "Gi a-étude wala atënë .",
+    "empty": "A-cours so alingbi na ni ayeke dä pëpe ."
+  },
+  "shn": {
+    "web": "ၵၢၼ်ၶူင်သၢင်ႈဝႅပ်ႉသၢႆႉ",
+    "code": "ၽႃႇသႃႇပရူဝ်ႇၵရႅမ်ႇ",
+    "cloud": "ၵၢၼ်ၵေႃႇသၢင်ႈ Cloud",
+    "search": "ၶူၼ်ႉႁႃ ပၢင်သွၼ် ဢမ်ႇၼၼ် ႁူဝ်ၶေႃႈ",
+    "empty": "ဢမ်ႇမီးၶူဝ်းၶွင်ဢၼ်ထုၵ်ႇမႅၼ်ႈၵၼ်"
+  },
+  "si": {
+    "web": "වෙබ් සංවර්ධනය",
+    "code": "ක්‍රමලේඛන භාෂා",
+    "cloud": "වලාකුළු යටිතල පහසුකම්",
+    "search": "පාඨමාලා හෝ මාතෘකා සොයන්න",
+    "empty": "ගැළපෙන පාඨමාලා නැත"
+  },
+  "sk": {
+    "web": "Vývoj webu",
+    "code": "Programovacie jazyky",
+    "cloud": "Cloudová infraštruktúra",
+    "search": "Vyhľadajte kurzy alebo témy",
+    "empty": "Žiadne zodpovedajúce kurzy"
+  },
+  "sl": {
+    "web": "Spletni razvoj",
+    "code": "Programski jeziki",
+    "cloud": "Oblačna infrastruktura",
+    "search": "Poiščite tečaje ali teme",
+    "empty": "Ni ustreznih tečajev"
+  },
+  "sm": {
+    "web": "Atinae i luga ole laiga",
+    "code": "Gagana fa'apolokalame",
+    "cloud": "Aseta ao",
+    "search": "Su'e vasega po'o mataupu",
+    "empty": "Leai ni kosi tutusa"
+  },
+  "sn": {
+    "web": "Web development",
+    "code": "Programming languages",
+    "cloud": "Cloud infrastructure",
+    "search": "Tsvaga makosi kana misoro",
+    "empty": "Hapana makosi anoenderana"
+  },
+  "so": {
+    "web": "Horumarinta shabakada",
+    "code": "Luuqadaha barnaamijka",
+    "cloud": "Kaabayaasha daruuraha",
+    "search": "Raadi koorsooyin ama mowduucyo",
+    "empty": "Ma jiraan koorsooyin u dhigma"
+  },
+  "sq": {
+    "web": "Zhvillimi i uebit",
+    "code": "Gjuhët e programimit",
+    "cloud": "Infrastruktura në renë kompjuterike",
+    "search": "Kërkoni kurse ose tema",
+    "empty": "Nuk ka kurse që përputhen"
+  },
+  "sr": {
+    "web": "Веб девелопмент",
+    "code": "Програмски језици",
+    "cloud": "Цлоуд инфраструктура",
+    "search": "Претражите курсеве или теме",
+    "empty": "Нема одговарајућих курсева"
+  },
+  "sr-Latn": {
+    "web": "Veb development",
+    "code": "Programski jezici",
+    "cloud": "Cloud infrastruktura",
+    "search": "Pretražite kurseve ili teme",
+    "empty": "Nema odgovarajućih kurseva"
+  },
+  "ss": {
+    "web": "Kutfutfukiswa kwewebhu",
+    "code": "Tilwimi tekuhlela",
+    "cloud": "Sakhiwonchanti semafu",
+    "search": "Sesha tifundvo nobe tihloko",
+    "empty": "Kute tifundvo letihambisanako"
+  },
+  "st": {
+    "web": "Ntlafatso ea webo",
+    "code": "Lipuo tsa mananeo",
+    "cloud": "Maruo a maru",
+    "search": "Batla lithuto kapa lihlooho",
+    "empty": "Ha ho lithupelo tse nyallanang"
+  },
+  "su": {
+    "web": "Pangwangunan wéb",
+    "code": "Basa pamrograman",
+    "cloud": "Infrastruktur awan",
+    "search": "Milarian kursus atanapi topik",
+    "empty": "Taya kursus cocog"
+  },
+  "sus": {
+    "web": "Web yare masigE",
+    "code": "Programming xui",
+    "cloud": "Cloud infrastructure",
+    "search": "SariyE fenfe xa na mu topics",
+    "empty": "SariyE yo mu na"
+  },
+  "sv": {
+    "web": "Webbutveckling",
+    "code": "Programmeringsspråk",
+    "cloud": "Molninfrastruktur",
+    "search": "Sök efter kurser eller ämnen",
+    "empty": "Inga matchande kurser"
+  },
+  "sw": {
+    "web": "Maendeleo ya wavuti",
+    "code": "Lugha za programu",
+    "cloud": "Miundombinu ya wingu",
+    "search": "Tafuta kozi au mada",
+    "empty": "Hakuna kozi zinazolingana"
+  },
+  "szl": {
+    "web": "Rozrost netu",
+    "code": "Jynzyki programowanio",
+    "cloud": "Infrastruktura chmur",
+    "search": "Szukaj kursōw abo tymatōw",
+    "empty": "Brak sztimujōncych kursōw"
+  },
+  "ta": {
+    "web": "வலை வளர்ச்சி",
+    "code": "நிரலாக்க மொழிகள்",
+    "cloud": "கிளவுட் உள்கட்டமைப்பு",
+    "search": "படிப்புகள் அல்லது தலைப்புகளைத் தேடுங்கள்",
+    "empty": "பொருந்தக்கூடிய படிப்புகள் இல்லை"
+  },
+  "tcy": {
+    "web": "ವೆಬ್ ಅಭಿವೃದ್ಧಿ",
+    "code": "ಪ್ರೋಗ್ರಾಮಿಂಗ್ ಭಾಷೆಲು",
+    "cloud": "ಮೋಡದ ಮೂಲಸೌಕರ್ಯ",
+    "search": "ಕೋರ್ಸ್ ಲೆನ್ ಅತ್ತಂದೆ ವಿಷಯೊಲೆನ್ ಸರ್ಚ್ ಮಲ್ಪುಲೆ",
+    "empty": "ಸರಿಹೊಂದುನ ಕೋರ್ಸ್ ಲು ಇಜ್ಜಿ"
+  },
+  "te": {
+    "web": "వెబ్ అభివృద్ధి",
+    "code": "ప్రోగ్రామింగ్ భాషలు",
+    "cloud": "క్లౌడ్ మౌలిక సదుపాయాలు",
+    "search": "కోర్సులు లేదా అంశాలను శోధించండి",
+    "empty": "సరిపోలే కోర్సులు లేవు"
+  },
+  "tet": {
+    "web": "Dezenvolvimentu web",
+    "code": "Lian programasaun sira",
+    "cloud": "Infraestrutura cloud",
+    "search": "Buka kursu ka tópiku sira",
+    "empty": "Laiha kursu sira ne'ebé hanesan"
+  },
+  "tg": {
+    "web": "Таҳияи веб",
+    "code": "Забонҳои барномасозӣ",
+    "cloud": "Инфрасохтори абрӣ",
+    "search": "Курсҳо ё мавзӯъҳоро ҷустуҷӯ кунед",
+    "empty": "Курсҳои мувофиқ нест"
+  },
+  "th": {
+    "web": "การพัฒนาเว็บ",
+    "code": "ภาษาโปรแกรม",
+    "cloud": "โครงสร้างพื้นฐานคลาวด์",
+    "search": "ค้นหาหลักสูตรหรือหัวข้อ",
+    "empty": "ไม่มีหลักสูตรที่ตรงกัน"
+  },
+  "ti": {
+    "web": "ምምዕባል መርበብ ሓበሬታ",
+    "code": "ቋንቋታት ፕሮግራሚንግ",
+    "cloud": "ትሕተ ቅርጺ ደበና",
+    "search": "ኮርሳት ወይ ኣርእስታት ድለዩ።",
+    "empty": "ዝሰማማዕ ኮርሳት የለን"
+  },
+  "tiv": {
+    "web": "Mzehemen u sha Intanet",
+    "code": "Ijô i eren porogeram",
+    "cloud": "Akaa a eren tom ken cloud",
+    "search": "Ker akaa a henen shin atineakaa .",
+    "empty": "Kwaghhenen u a zough sha kwagh ne ngu ga ."
+  },
+  "tk": {
+    "web": "Web ösüşi",
+    "code": "Programma dilleri",
+    "cloud": "Bulut infrastrukturasy",
+    "search": "Kurslary ýa-da mowzuklary gözläň",
+    "empty": "Gabat gelýän kurslar ýok"
+  },
+  "tn": {
+    "web": "Tlhabololo ya webo",
+    "code": "Dipuo tsa go dira diporokeramo",
+    "cloud": "Mafaratlhatlha a kwa marung",
+    "search": "Batla dikhoso kgotsa ditlhogo",
+    "empty": "Ga go na dikhoso tse di tshwanang"
+  },
+  "to": {
+    "web": "Fakalakalaka 'o e uepi",
+    "code": "Ngaahi lea fakapolokalama",
+    "cloud": "Ngaahi langa fakalakalaka 'o e 'ao",
+    "search": "Fekumi ki he ngaahi ako pe ngaahi kaveinga .",
+    "empty": "'Ikai ha ngaahi ako 'oku fe'unga"
+  },
+  "tpi": {
+    "web": "Divelopmen bilong web",
+    "code": "Ol tokples bilong programim",
+    "cloud": "Infrastraksa bilong klaut",
+    "search": "Painim ol kos o topik",
+    "empty": "Nogat wankain kos"
+  },
+  "trp": {
+    "web": "Web swnammung",
+    "code": "Program khwlaimani kokthai",
+    "cloud": "Chumui ni swnamjak manwi",
+    "search": "Course eba koktwma nai di",
+    "empty": "Kwlaijak course kwrwi"
+  },
+  "ts": {
+    "web": "Ku hluvukisiwa ka webu",
+    "code": "Tindzimi ta minongonoko",
+    "cloud": "Switirhisiwa swa le mapapa",
+    "search": "Ku lavisisa tikhoso kumbe tinhlokomhaka",
+    "empty": "Ku hava tikhoso leti fambelanaka"
+  },
+  "tt": {
+    "web": "Веб үсеше",
+    "code": "Программалаштыру телләре",
+    "cloud": "Болыт инфраструктурасы",
+    "search": "Курсларны яки темаларны эзләү",
+    "empty": "Бер-берсенә туры килгән курслар юк"
+  },
+  "tum": {
+    "web": "Kupanga webusayiti",
+    "code": "Viyowoyero vyakupanga mapulogalamu",
+    "cloud": "Vinthu vyakupangika na mtambo",
+    "search": "Penjani masambiro panji mitu",
+    "empty": "Palije masambiro ghakuyana"
+  },
+  "ty": {
+    "web": "Te faanahoraa i te Itenati",
+    "code": "Te mau reo faanahoraa",
+    "cloud": "Te mau rave'a no te Cloud",
+    "search": "A imi i te mau haapiiraa e aore râ, te mau tumu parau",
+    "empty": "Aita e haapiiraa e au i"
+  },
+  "tyv": {
+    "web": "Веб сайзырадылгазы",
+    "code": "Программалаашкын дылдары",
+    "cloud": "Булут инфраструктуразы",
+    "search": "Курстарны азы темаларны дилеп тывар",
+    "empty": "Таарыштырар курстар чок"
+  },
+  "udm": {
+    "web": "Веб-разработка",
+    "code": "Программированиея кылъёс",
+    "cloud": "Облачной инфраструктура",
+    "search": "Курсъёсты яке темаосты утчан",
+    "empty": "Ӧвӧл тупась курсъёс"
+  },
+  "ug": {
+    "web": "تور ئېچىش",
+    "code": "پروگرامما تىلى",
+    "cloud": "بۇلۇت ئۇل ئەسلىھەلىرى",
+    "search": "ئىزدەش دەرسلىكى ياكى تېما",
+    "empty": "ماس كېلىدىغان دەرسلەر يوق"
+  },
+  "ur": {
+    "web": "ویب ڈویلپمنٹ",
+    "code": "پروگرامنگ زبانیں۔",
+    "cloud": "کلاؤڈ انفراسٹرکچر",
+    "search": "کورسز یا عنوانات تلاش کریں۔",
+    "empty": "کوئی مماثل کورسز نہیں ہیں۔"
+  },
+  "uz": {
+    "web": "Veb ishlab chiqish",
+    "code": "Dasturlash tillari",
+    "cloud": "Bulutli infratuzilma",
+    "search": "Kurslar yoki mavzularni qidiring",
+    "empty": "Mos keladigan kurslar yo'q"
+  },
+  "ve": {
+    "web": "Mveledziso ya webusaithi",
+    "code": "Nyambo dza u phurogirema",
+    "cloud": "Themamveledziso ya gole",
+    "search": "Setshani khoso kana thoho",
+    "empty": "Ahuna khoso dzi tshimbilelanaho"
+  },
+  "vec": {
+    "web": "Sviłupo web",
+    "code": "Linguagi de programasion",
+    "cloud": "Infrastrutura cloud",
+    "search": "Serca corsi o argomenti",
+    "empty": "Nisun corso corispondente"
+  },
+  "war": {
+    "web": "Paghimo hin web",
+    "code": "Mga pinulongan ha pagprograma",
+    "cloud": "Mga imprastraktura sa dampog",
+    "search": "Pagbiling hin mga kurso o mga topiko .",
+    "empty": "Waray katugbang nga mga kurso ."
+  },
+  "wo": {
+    "web": "Defar web",
+    "code": "Làkku prograam",
+    "cloud": "Jariñu cloud",
+    "search": "Seetal njàngale wala topic",
+    "empty": "Amul njàngale yu méngoo"
+  },
+  "xh": {
+    "web": "Uphuhliso lwewebhu",
+    "code": "Iilwimi zokucwangcisa",
+    "cloud": "Isiseko selifu",
+    "search": "Khangela izifundo okanye izihloko",
+    "empty": "Akukho zifundo zihambelanayo"
+  },
+  "yi": {
+    "web": "וועב אַנטוויקלונג",
+    "code": "פּראָגראַממינג שפּראַכן",
+    "cloud": "וואָלקן ינפראַסטראַקטשער",
+    "search": "זוכן קאָרסאַז אָדער טעמעס",
+    "empty": "קיין קאָרסאַז וואָס ריכטן זיך"
+  },
+  "yo": {
+    "web": "Idagbasoke wẹẹbu",
+    "code": "Awọn ede siseto",
+    "cloud": "Awọsanma amayederun",
+    "search": "Wa courses tabi koko",
+    "empty": "Ko si awọn iṣẹ ikẹkọ ti o baamu"
+  },
+  "yua": {
+    "web": "Ma'alo'ob web",
+    "code": "T'aano'ob ti' programación",
+    "cloud": "Infraestructura ti' le múuyal",
+    "search": "Kaxant xook wa kaambalo'ob",
+    "empty": "Mina'an xook ku keetel"
+  },
+  "zap": {
+    "web": "Desarrollo web",
+    "code": "Ca diidxaʼ ni riquiiñeʼ para gaca programar .",
+    "cloud": "Infraestructura ni nuu lu nube",
+    "search": "Biyubi cursu o tema .",
+    "empty": "Cadi dxandíʼ diʼ cursu ."
+  },
+  "zu": {
+    "web": "Ukuthuthukiswa kwewebhu",
+    "code": "Izilimi zokuhlela",
+    "cloud": "Ingqalasizinda yamafu",
+    "search": "Sesha izifundo noma izihloko",
+    "empty": "Azikho izifundo ezifanayo"
   }
 }

@@ -45,7 +45,7 @@
 </section>
 <section class="topic-card" id="geolocation">
   <h2>Kama piny nitie kod yie</h2>
-  <p>The browser asks for permission before returning coordinates. These sample coordinates illustrate a success response.</p>
+  <p>Brausa kwayo ratiro kapok odwogo kodinet. Sampol mag koordinet gi nyiso duoko maber.</p>
   <div class="topic-example">
     <div class="topic-source"><h3>JavaScript</h3><pre dir="ltr"><code>navigator.geolocation.getCurrentPosition(
   p =&gt; draw(p.coords.latitude, p.coords.longitude),
@@ -56,7 +56,7 @@
 </section>
 <section class="topic-card" id="drag">
   <h2>Dwog kendo iwe</h2>
-  <p>Drag the star to the target or select it by clicking. The drop target cancels dragover so it can accept the drop.</p>
+  <p>Dwok sulweno nyaka e kama idwaro kata yiere kuom klik. Oboke mar ng’ado bura weyo ng’ado bura mondo onyalo yie gi ng’ado bura.</p>
   <div class="topic-example">
     <div class="topic-source"><h3>Kama HTML wuok</h3><pre dir="ltr"><code>&lt;button draggable=&quot;true&quot; id=&quot;star&quot;&gt;★&lt;/button&gt;
 &lt;button id=&quot;zone&quot;&gt;▢&lt;/button&gt;
@@ -71,7 +71,7 @@ star.onclick = () =&gt; zone.focus(); zone.onclick = () =&gt; zone.textContent=&
 </section>
 <section class="topic-card" id="popover">
   <h2>Yawo kendo golo oko mbui</h2>
-  <p>Open the note, then press Escape or click outside. A popover can be dismissed without a custom event handler.</p>
+  <p>Yar note, kae to idi Escape kata idi oko. Popover inyalo golo oko maonge ng’at ma rito gik ma timore.</p>
   <div class="topic-example">
     <div class="topic-source"><h3>Kama HTML wuok</h3><pre dir="ltr"><code>&lt;button popovertarget=&quot;note&quot;&gt;☾ ?&lt;/button&gt;
 &lt;div popover id=&quot;note&quot;&gt;☾　21:00 UTC&lt;/div&gt;</code></pre><div class="topic-editor" hidden data-edit="Loki HTML" data-run="Nyis duoko" data-retry="Tem kendo"><textarea aria-label="Loki HTML" dir="ltr" spellcheck="false" hidden></textarea><button type="button" data-edit-topic>Loki HTML</button><button type="button" data-reset-topic>Set kendo</button></div></div>
@@ -80,7 +80,7 @@ star.onclick = () =&gt; zone.focus(); zone.onclick = () =&gt; zone.textContent=&
 </section>
 <section class="topic-card" id="storage">
   <h2>Kar keno mar alwora kod mar seson</h2>
-  <p>Giduto girito string ka gitiyo gi kido. Gik ma oting’o e alwora nyalo dak kuom tab; ng’iewo mar seson en mar seson mar tabno. The boxes show a saved key and its returned value.</p>
+  <p>Giduto girito string ka gitiyo gi kido. &lt;2Zepa&gt; 10:10, 11. 10 Kinde mang’eny, ng’ato nyalo bedo gi ng’eyo matut kuom seche duto, ng’ato nyalo rito gik moko en mar seche ma sani nitie e tab. Chikno nyiso ndiko kod somo.</p>
   <div class="topic-example">
     <div class="topic-source"><h3>JavaScript</h3><pre dir="ltr"><code>localStorage.setItem(&quot;sky&quot;,&quot;Moon&quot;);
 localStorage.getItem(&quot;sky&quot;); // &quot;Moon&quot;
@@ -90,7 +90,7 @@ sessionStorage.setItem(&quot;step&quot;,&quot;2&quot;);</code></pre></div>
 </section>
 <section class="topic-card" id="worker">
   <h2>Ogolo tich oko mar thread maduong&#x27;</h2>
-  <p>Send a number to a worker and receive the result as a message. Jalno matiyo ok nyal loso obokeno achiel kachiel.</p>
+  <p>Thread maduong’ ooro namba, to thread ma tiyo ooro ote kendo bang’ ka osetieko kwano. &lt;2Zepa&gt; Jotich ok nyal loko DOM achiel kachiel.</p>
   <div class="topic-example">
     <div class="topic-source"><h3>JavaScript</h3><pre dir="ltr"><code>// main.js
 const w = new Worker(&quot;double.js&quot;);
