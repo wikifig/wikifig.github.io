@@ -1,0 +1,909 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="dark">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data:; style-src 'unsafe-inline'; font-src 'self'; script-src 'unsafe-inline'; media-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>洋葱恶霸 v0.9.16 · 特典集 | WikiFig</title>
+<meta name="description" content="回顾《洋葱恶霸》v0.9.16 的实机相册、夜市战帖、手柄指南和 24 首原声。支持中文和英文。">
+<meta name="robots" content="noindex,follow">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#060817">
+<link rel="canonical" href="https://wikifig.github.io/games/onion-bully/v0.9.16/">
+<link rel="icon" type="image/svg+xml" href="/shared/favicon.svg">
+<style>
+@font-face{font-family:Market;src:url(../media/b447d7e781f08bc95c4c9f23ba71ed2b.ttf) format('truetype');font-display:swap}
+@font-face{font-family:Block;src:url(../media/e1ed5d7e50c6a4498454d40509ce2362.ttf) format('truetype');font-display:swap}
+:root{--black:#060817;--ink:#090f23;--navy:#101b37;--line:#34415d;--soft:#bec9e2;--milk:#fff6df;--sun:#ffda36;--red:#ff4938;--aqua:#51ebd3;--rail:max(4.8vw,calc((100vw - 1640px)/2));--head:clamp(68px,8.2vh,92px)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--black);color:var(--milk);font:16px/1.48 "Microsoft YaHei UI",Arial,sans-serif}body,button{font-synthesis:none}a,button{color:inherit}a{text-decoration:none}button{border:0;background:none;cursor:pointer;padding:0;font:inherit;touch-action:manipulation}button:disabled{cursor:default}
+button:focus-visible,a:focus-visible,input:focus-visible,body.using-pad :focus{outline:3px solid var(--aqua);outline-offset:4px;z-index:5}
+img,video{display:block;max-width:100%}svg{width:1.3em;height:1.3em;stroke:currentColor;stroke-width:2;fill:none;stroke-linecap:round;stroke-linejoin:round;flex:none}
+[hidden]{display:none!important}::selection{background:var(--sun);color:#000}
+.display,button,.action,button h3,h1,h2,h3,strong{font-family:Market,sans-serif;font-weight:400}
+html:lang(en) :is(h1,h2,.main-link,.action,.brand small,.film-label,.cover-tab strong,.meta-title){font-family:Block,sans-serif;text-transform:uppercase}
+html:lang(en) :is(.desc,button:not(.main-link,.action),.summary){font-family:"Segoe UI",Arial,sans-serif;font-weight:600}
+.n{font:1em/1 Block,Impact,sans-serif;letter-spacing:.025em}
+header{height:var(--head);padding:0 var(--rail);display:flex;gap:3.5vw;align-items:center;background:var(--black);position:relative;z-index:3;border-bottom:1px solid #2c3755}
+.brand{display:flex;align-items:center;gap:12px;white-space:nowrap}
+.brand b{font:clamp(21px,2vw,36px)/1 Block;letter-spacing:.01em}
+.brand small,.tag{font:17px/1 Market,sans-serif;padding:6px 12px;background:var(--sun);color:var(--black);clip-path:polygon(6px 0,100% 0,calc(100% - 6px) 100%,0 100%);display:inline-block}
+.slashes{height:27px;display:inline-block;width:28px;transform:skew(-19deg);background:repeating-linear-gradient(90deg,var(--sun) 0 5px,transparent 5px 10px);flex:none}
+nav{display:flex;align-items:stretch;height:100%;gap:clamp(23px,3.6vw,66px);margin:auto}
+.main-link{font-size:clamp(18px,1.45vw,27px);color:var(--soft);position:relative;white-space:nowrap}
+.main-link[aria-current=true],.main-link:hover{color:var(--sun)}.main-link[aria-current=true]::after{content:"";position:absolute;bottom:0;left:-5px;right:-5px;height:5px;background:currentColor;transform:skew(-20deg)}
+.actions{display:flex;align-items:center;gap:22px;justify-content:flex-end}
+#language{display:flex;align-items:center;gap:7px;font:18px/1 Market,sans-serif;color:var(--soft)}
+#language svg{width:20px}#language:hover,#info:hover{color:var(--sun)}
+#info{width:30px;height:30px;display:grid;place-items:center}
+#info svg{width:26px;height:26px}
+main{min-height:calc(100svh - var(--head));position:relative;isolation:isolate;background:radial-gradient(circle at 75% -15%, #21335a,transparent 70%),var(--ink)}
+main:before{content:'';position:absolute;inset:0;z-index:-1;background-image:radial-gradient(#050c22 1px,transparent 1.6px);background-size:6px 6px;opacity:.65}
+.cover{position:relative;isolation:isolate;display:flex;flex-direction:column;min-height:calc(100svh - var(--head));background:#060817;overflow:hidden}
+.cover-art,.cover:before,.cover:after{position:absolute;inset:0 0 auto;height:100%;width:100%;z-index:-2;pointer-events:none}
+.cover-art{object-fit:cover;object-position:58% 40%}
+.cover:before,.cover:after{content:'';z-index:-1}
+.cover:before{background:linear-gradient(90deg,#060b20f5 0%,#040a20c8 24%,#060b2070 38%,transparent 62%),linear-gradient(0deg,#060817 0,#060817c9 14%,transparent 46%)}
+.cover[data-story="1"]:before,.cover[data-story="2"]:before,.cover[data-story="3"]:before{background:linear-gradient(90deg,#060b20f5 0,#040a20df 19%,#06091ab8 35%,transparent 70%),linear-gradient(0deg,#060817 0,#060817dc 19%,transparent 53%)}
+.cover:after{background-image:radial-gradient(#03132f75 1px,transparent 2px);background-size:5px 5px;mask-image:linear-gradient(90deg,#000,transparent 65%)}
+.cover-main{padding:clamp(26px,5.8vh,80px) var(--rail) 26px;flex:1;display:flex;align-items:flex-start;flex-direction:column;justify-content:center;gap:clamp(16px,2.7vh,36px)}
+.meta{display:flex;align-items:center;gap:12px;font-size:17px;color:var(--aqua)}
+.meta .n{font-size:20px}.meta .line{height:2px;width:46px;background:currentColor;transform:skew(-20deg)}.meta .display{font-size:19px;letter-spacing:.04em}
+.word{width:clamp(320px,min(43vw,57vh),718px);margin:-1.5vh 0 -1.2vh -.65vw;filter:drop-shadow(1px 5px 3px #070b20a8)}
+html:lang(en) .word{width:clamp(355px,44vw,720px);margin:.8vh 0}
+#story-heading{font:clamp(50px,7.6vw,120px)/1.06 Market,sans-serif;margin:.35em 0 0;color:var(--sun);text-shadow:5px 6px var(--black)}
+html:lang(en) #story-heading{font-family:Block;font-size:clamp(48px,6.4vw,114px);max-width:9em}
+.summary{max-width:min(41vw,625px);text-shadow:1px 1px 4px #000,0 0 12px #030615;color:var(--milk);font:clamp(22px,1.85vw,37px)/1.46 Market,sans-serif;margin:0;letter-spacing:.025em;text-wrap:balance}
+html:lang(en) .summary{font-size:clamp(17px,1.36vw,27px);line-height:1.45;max-width:min(45vw,630px);letter-spacing:0}
+.buttons{display:flex;gap:14px;align-items:center;flex-wrap:wrap;margin:.45vh 0}
+.action{display:flex;align-items:center;gap:.75em;justify-content:center;position:relative;padding:.74em 1.65em;font-size:clamp(20px,1.65vw,32px);line-height:1.24;color:var(--black);isolation:isolate}
+.action::before,.action::after,.boxy::before{content:'';position:absolute;inset:0;background:var(--sun);transform:skew(-10deg);z-index:-1}
+.action::after{background:#ed3b30;transform:skew(-10deg) translate(4px,5px);z-index:-2}.action:hover::before{background:#ffed85}
+.action.alt{color:var(--milk)}.action.alt::before{background:#081025e8;border:2px solid #f8f5e2}.action.alt::after{display:none}.action.alt:hover::before{background:var(--navy);border-color:var(--sun)}
+.action.alt:hover{color:var(--sun)}.action svg{width:1.2em;height:1.2em}
+.action .n{font-size:.84em;opacity:.78}.action:active{transform:translate(2px,2px)}
+.cover-end{position:relative;padding:0 var(--rail) clamp(19px,3.2vh,42px);margin-top:clamp(12px,5.2vh,110px)}
+.index-line,.hints,.deck-title{display:flex;align-items:center;gap:13px}
+.index-line{margin-bottom:13px}.index-line .n{font-size:18px;letter-spacing:.12em;color:var(--sun)}
+.index-line:after,.deck-title:after{content:'';height:1px;flex:1;background:linear-gradient(90deg,#f9eacb86,#a4afcc36)}
+.shelves{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.cover-tab{position:relative;text-align:left;isolation:isolate;min-height:clamp(78px,12.5vh,165px);width:100%;overflow:hidden;border:2px solid #c7d5fd54;display:flex;align-items:flex-end;gap:12px;padding:clamp(10px,1.1vw,24px)}
+.cover-tab img,.cover-tab:after{position:absolute;z-index:-2;inset:0;object-fit:cover;width:100%;height:100%;object-position:68% 38%}
+.cover-tab:after{content:'';background:linear-gradient(24deg,#070919 3%,#080e21cd 25%,#10193115 79%);z-index:-1}
+.cover-tab strong,.cover-tab .n{font-size:clamp(19px,1.55vw,31px);line-height:1.1;text-shadow:1px 2px 2px #0a1026}
+.cover-tab .n{font-size:clamp(20px,1.68vw,33px);color:var(--aqua)}
+.cover-tab[aria-pressed=true],.cover-tab:hover{border-color:var(--sun);box-shadow:0 3px 0 var(--red)}
+.cover-tab[aria-pressed=true] .n{color:var(--sun)}
+.cover-tab[aria-pressed=true]::before{content:'';position:absolute;top:-1px;left:-1px;border:10px solid transparent;border-top-color:var(--sun);border-left-color:var(--sun)}
+.deck{padding:clamp(20px,4.8vh,64px) var(--rail) clamp(34px,6vh,88px);max-width:2250px;margin:auto}
+.deck-title{margin:0 0 clamp(18px,3.4vh,50px);gap:18px}
+.deck-title h1,.deck-title h2{font-size:clamp(34px,3.5vw,76px);line-height:1.1;margin:0}
+.deck-title .slashes{height:38px}
+.deck-title small{font:clamp(18px,1.6vw,26px)/1 Block;letter-spacing:.045em;color:var(--aqua);white-space:nowrap}
+.media-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(275px,22.5vw);gap:clamp(22px,2.5vw,62px);align-items:start}
+.stage{min-width:0;position:relative}
+.media-frame{aspect-ratio:16/9;display:block;position:relative;width:100%;background:#030610;border:1px solid #969db547;box-shadow:7px 8px 0 #01050f;overflow:hidden}
+.media-frame img,.media-frame video{width:100%;height:100%;object-fit:contain}
+.media-frame:hover .expand{color:var(--sun)}
+.expand{position:absolute;right:15px;top:13px;display:grid;place-items:center;background:#060c1de0;padding:10px}
+.big-caption,.song-line{display:flex;gap:15px;align-items:center;margin:22px 0 7px}
+.big-caption strong{font-size:clamp(25px,2vw,34px);line-height:1.25}
+.big-caption>.n{font-size:26px;color:var(--sun)}
+.pagers{display:flex;gap:10px;margin-left:auto}
+.boxy{position:relative;width:46px;height:42px;display:grid;place-items:center;isolation:isolate;color:var(--milk)}
+.boxy:before{background:#1c2a49;border:1px solid #536587}
+.boxy:hover,.boxy.active{color:var(--black)}.boxy:hover:before,.boxy.active:before{background:var(--sun)}
+.desc{color:var(--soft);margin:0;max-width:54em;font-size:clamp(16px,1.1vw,21px);line-height:1.6}
+.list{overflow:auto;overscroll-behavior:contain;scrollbar-width:thin;scrollbar-color:#667899 #0c1125;max-height:max(395px,calc(100svh - var(--head) - 16vh - 78px));padding:4px 9px 8px 4px;scroll-padding:7px}
+.entry{display:flex;align-items:center;text-align:left;width:100%;gap:13px;min-height:57px;border-bottom:1px solid var(--line);padding:10px;color:#dce3f4;position:relative}
+.entry img{width:34%;aspect-ratio:16/9;object-fit:cover;max-width:122px;border:1px solid #78859b61}
+.entry strong{font:clamp(17px,1.3vw,23px)/1.25 Market,sans-serif}
+html:lang(en) .entry strong{font-family:"Segoe UI",Arial,sans-serif;font-size:clamp(15px,1vw,21px);font-weight:650}
+.entry .n{font-size:19px;color:#9aaccc}
+.entry:hover{background:#1c2943}.entry[aria-pressed=true]{background:var(--sun);color:var(--ink)}
+.entry[aria-pressed=true] .n{color:#352514}
+.entry:focus-visible,body.using-pad .entry:focus{outline-offset:-3px}
+#lessons .entry .n,#tracks .entry .length{margin-left:auto;white-space:nowrap}
+#lessons .entry{min-height:clamp(53px,6.15vh,86px)}
+#lessons .num{color:var(--aqua);font:20px/1 Block}
+#lessons [aria-pressed=true] .num{color:var(--black)}
+
+.disc-layout{display:grid;grid-template-columns: minmax(300px,43%) 1fr;gap:clamp(40px,6vw,124px);align-items:start}
+.record{display:flex;flex-direction:column;align-items:center;min-width:0}
+.jacket{width:100%;max-width:min(52vh,460px);position:relative;margin:0 0 22px -3.5vw;isolation:isolate}
+.jacket img{aspect-ratio:1;box-shadow:10px 12px 23px #01040caf;border:2px solid #f5d0a3}
+.jacket:before{content:"";position:absolute;width:97%;height:97%;top:1.5%;left:22%;border-radius:50%;box-shadow:6px 0 18px #010614e0;z-index:-1;background:radial-gradient(circle,#ffca32 0 26%,#fb3842 26.1% 34%,transparent 34.1%),conic-gradient(from 75deg,#4f4e5926 1%,#81bec954 3%,transparent 12%,#0a172e42 25%,#4467857d 50%,#35374ca3 79%,transparent 95%),repeating-radial-gradient(circle,#010511 0 1px,#2f3340 2px,#050815 3px);border:3px solid #000616}
+.album-controls{width:98%;max-width:570px}
+.song-line{margin:0 0 12px}.song-line b{font:19px/1 Block;color:var(--sun)}
+.song-line strong{font-size:clamp(25px,2.1vw,40px);line-height:1.15}.bpm{margin-left:auto;color:var(--aqua);font:19px Block;white-space:nowrap}
+.seek{display:grid;grid-template-columns:40px minmax(20px,1fr) 40px;gap:12px;align-items:center;color:var(--soft);font-size:18px}
+input[type=range]{cursor:pointer;accent-color:var(--sun);width:100%;margin:0;min-height:24px}
+.transport{margin:14px auto 0;display:flex;align-items:center;justify-content:center;gap:22px}
+.transport .action{font-size:21px;padding:.64em 1.6em}
+#tracks .entry{padding:13px 19px;gap:21px}#tracks .entry strong{font-size:clamp(19px,1.4vw,27px)}
+html:lang(en) #tracks .entry strong{font-size:clamp(16px,1.16vw,24px)}
+#tracks .entry .length{font-size:18px}
+.playing .jacket:before{animation:rotate 8s linear infinite}
+@keyframes rotate{to{transform:rotate(360deg)}}
+footer{display:flex;align-items:center;justify-content:space-between;gap:20px;min-height:58px;background:#040715;color:var(--soft);padding:14px var(--rail);font-size:14px}
+footer #manual{font:inherit;color:var(--sun);text-decoration:underline;text-underline-offset:4px}
+footer .n{font-size:17px}footer .status{margin-left:auto}
+dialog{width:min(calc(100% - 44px),1580px,156vh);background:#080f21;padding:0;color:var(--milk);border:1px solid #566889;max-height:calc(100svh - 18px);margin:auto;overflow:auto}
+dialog::backdrop{background:#010311ed}
+dialog header{height:auto;min-height:60px;padding:6px 14px 6px 24px;gap:15px}
+dialog header strong{font-size:23px;margin-right:auto}
+dialog header .boxy{width:39px;height:36px}
+dialog video,dialog img{width:100%;object-fit:contain;max-height:calc(100svh - 98px);background:#000}
+dialog img{aspect-ratio:16/9}
+.info-content{padding:28px clamp(20px,3vw,52px);font-size:17px;line-height:1.7}
+.info-content p{margin:0 0 18px}.info-content h3{color:var(--aqua);font-size:26px;margin:12px 0 6px;line-height:1.2}
+.info-content p:last-child{margin:0}.info-content a{color:var(--sun);text-decoration:underline}
+dialog[data-kind="about"]{max-width:760px}
+dialog[data-kind="manual"]{max-width:920px;scroll-behavior:auto}
+dialog:is([data-kind="manual"],[data-kind="about"]) header{position:sticky;top:0;z-index:6}
+#notes{padding:20px clamp(16px,4.5vw,54px) 32px}
+#notes .ribbon{display:flex;justify-content:space-between;align-items:center;color:var(--aqua);gap:8px;font-size:15px}
+#notes .ribbon .n{font-size:22px;white-space:nowrap}
+#notes h3{color:var(--sun);font-size:clamp(28px,3.2vw,42px);margin:18px 0 22px}
+html:lang(en) #notes h3{font-family:Block,Impact,sans-serif}
+#notes p{padding-left:1.15em;position:relative;overflow-wrap:anywhere;margin-bottom:14px;color:#f5f1e5}
+#notes p:before{content:'';position:absolute;left:0;top:.64em;background:var(--aqua);width:7px;height:8px;transform:skew(-15deg)}
+#notes table{width:100%;border-collapse:collapse;margin:16px 0 26px;font-size:clamp(14px,1.35vw,17px)}
+#notes :is(td,th){text-align:left;padding:9px 7px;border-bottom:1px solid var(--line)}
+#notes th{font-weight:700;color:var(--aqua)}
+#notes tr:nth-child(2n) td{background:#152443}
+#notes td:first-child{color:var(--sun)}
+@media(max-width:610px){
+ #notes th{display:none}
+ #notes tr{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
+ #notes td{padding:5px}
+ #notes td:first-child,#notes td:last-child{grid-column:1/-1}
+ #notes td:first-child{font-weight:700;padding-top:14px;font-size:16px}
+ #notes td:not(:first-child):before{content:attr(data-key);font-size:12px;color:var(--aqua);margin-right:.6em}
+ #notes .ribbon{font-size:13px}
+}
+body:has(dialog[open]){overflow:hidden}
+body.using-pad :focus{scroll-margin:15px}.red{color:#ff956b}
+@media(min-width:1920px){.deck{max-width:100%;padding-inline:var(--rail)}.media-grid{grid-template-columns:minmax(0,1fr) 372px}.deck-title h2{font-size:60px}.list{max-height:min(825px,calc(100vh - 230px))}.cover-art{object-position:55% 38%}.cover-main{padding-block:6vh 4vh}}
+@media(max-width:1000px){:root{--rail:4vw;--head:64px}.actions{gap:14px}.brand small{display:none}.main-link{font-size:18px}.meta .display{font-size:16px}.summary{max-width:46vw}.media-grid{grid-template-columns:minmax(0,1fr) minmax(230px,27vw);gap:19px}.jacket{max-width:85%}.entry{padding:9px;gap:8px}.entry .n{font-size:16px}.entry img{width:28%}.cover-main{gap:20px}.word{margin:0}.cover-tab{gap:8px}.cover-end{margin-top:30px}.cover:before{background:linear-gradient(90deg,#060b20df,transparent 75%),linear-gradient(0deg,#060817 0,#060817d9 18%,transparent 49%)}}
+@media(max-height:685px) and (min-width:810px){:root{--head:56px}.cover-main{gap:12px;padding-block:14px}.cover-end{margin-top:0}.meta .display,.meta .n,.index-line .n{font-size:15px}.word{width:min(37vw,53vh)}.summary{font-size:20px}.action{font-size:18px}.deck{padding-top:18px}.deck-title h2{font-size:32px}.deck-title{margin-bottom:14px}.list{max-height:calc(100vh - 156px)}.cover-tab{min-height:67px}}
+@media(max-width:780px){
+ :root{--rail:5vw;--head:109px}
+ header.site-top{display:grid;grid-template-columns:1fr auto;grid-template-rows:57px 52px;gap:0}
+ .brand small{display:inline-block;font-size:14px}.brand{gap:9px}.brand b{font-size:21px}.slashes{height:22px;width:24px}
+ nav{grid-column:1/-1;grid-row:2;width:100%;justify-content:space-between;gap:8px}
+ .actions{grid-row:1;grid-column:2;gap:14px}#language{font-size:16px}.main-link{font-size:17px}
+ .cover{justify-content:flex-end}
+ .cover-art{height:clamp(310px,68vh,685px);object-position:68% 30%}
+ .cover[data-story="1"] .cover-art{object-position:56% 36%}
+ .cover[data-story="2"] .cover-art{object-position:51% 34%}
+ .cover[data-story="3"] .cover-art{object-position:60% 37%}
+ .cover:before,.cover[data-story]:before{height:calc(clamp(310px,68vh,685px) + 4px);background:linear-gradient(180deg,transparent 22%,#070c1e49 43%,#060817e0 78%,#060817)}
+ .cover:after{display:none}
+ .cover-main{justify-content:flex-end;padding-top:clamp(138px,27vh,285px);padding-bottom:13px;gap:15px}
+ .word,html:lang(en) .word{width:clamp(200px,65vw,354px);order:-1;margin:0 0 0 -2vw}
+ .meta{margin-top:2px;gap:9px}.meta .display{font-size:16px}.meta .n{font-size:16px}.meta .line{width:28px}
+ .summary,html:lang(en) .summary{max-width:95%;font-size:21px;line-height:1.42;text-wrap:pretty}html:lang(en) .summary{font-size:16px}
+ .buttons{gap:11px;flex-wrap:nowrap;width:100%;padding-left:4px}.action{padding:.8em 1.1em;gap:.5em;white-space:nowrap;font-size:18px}
+ #story-heading{order:-1;margin-top:2.4em;font-size:52px}html:lang(en) #story-heading{font-size:48px;max-width:100%}
+ .shelves{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.index-line{margin-bottom:10px}.index-line .n{font-size:15px}
+ .cover-end{margin-top:16px;padding-bottom:22px}.cover-tab{min-height:87px;padding:11px 9px;gap:8px}.cover-tab .n,.cover-tab strong{font-size:19px}
+ .media-grid,.disc-layout{grid-template-columns:1fr;gap:18px}.deck-title .slashes{height:29px}.deck-title{gap:10px}.deck-title h2{font-size:31px}.deck-title small{font-size:16px}
+ .deck{padding-block:26px}.big-caption{margin-top:16px;gap:10px}.big-caption strong{font-size:23px}.pagers{gap:6px}.boxy{width:37px;height:34px}.big-caption .n{font-size:22px}
+ .stage .desc{font-size:15px}
+ .jacket{width:64%;margin-left:-9vw}.list{max-height:380px}.entry strong{font-size:19px}.entry img{width:31%}
+ .song-line strong{font-size:23px}.transport .action{font-size:18px}
+ footer{flex-wrap:wrap;justify-content:center;gap:12px;font-size:13px}footer .status{margin:0;text-align:center}
+ dialog{width:calc(100% - 12px)}dialog header{gap:10px;padding-left:12px}dialog header strong{font-size:19px}.info-content{font-size:15px}
+}
+@media(max-width:380px){.brand small{display:none}.action{font-size:16px;padding:.77em .93em}.buttons .n{display:none}.main-link{font-size:16px}.cover-tab strong{font-size:16px}.deck-title small{font-size:14px}.deck-title h2{font-size:28px}}
+@media(prefers-reduced-motion:reduce){*,*:after,*:before{animation:none!important;scroll-behavior:auto!important}}
+.deck-title.gallery-title{flex-wrap:wrap}
+#swap-collection{display:flex;align-items:center;gap:.5em;background:var(--aqua);color:var(--black);font-size:clamp(15px,1.2vw,22px);padding:.42em 1em;margin-left:14px;position:relative}
+#swap-collection:before{content:"";display:block;position:absolute;left:-.64em;top:0;height:100%;width:.39em;background:inherit;transform:skew(-13deg)}
+#swap-collection:hover{background:var(--sun)}
+#swap-collection .n{font-size:1.1em}
+#compare{display:flex;align-items:center;gap:.55em;color:var(--sun);font-size:clamp(15px,1.2vw,22px);padding:.35em .8em;border:1px solid currentColor}
+#compare:hover{color:var(--black);background:var(--sun);border-color:var(--sun)}
+#compare span:first-child{font:700 .8em/1.5 "Segoe UI",sans-serif}
+dialog[data-kind=match]{width:min(calc(100% - 20px),840px);scroll-behavior:auto}
+dialog[data-kind=match] header{position:sticky;top:0;z-index:8}
+#match{padding:clamp(12px,2.7vw,28px) clamp(10px,4vw,44px) 23px;background:radial-gradient(ellipse at top right,#203358,#0b1228 67%)}
+.split-top{display:flex;gap:14px;align-items:center;justify-content:space-between;flex-wrap:wrap;margin-bottom:10px}
+#match-title{margin:0;color:var(--milk);font:clamp(19px,3.5vw,29px)/1.2 Market,sans-serif}
+html:lang(en) #match-title{font-family:Block,Impact,sans-serif;text-transform:uppercase}
+#toggle-score{color:var(--ink);background:var(--sun);padding:.4em .9em;font-size:17px;line-height:1.35;min-width:8.5em}
+#toggle-score:hover{background:var(--aqua)}
+#match :is(p,small){font-size:clamp(13px,2vw,15px);color:var(--soft);margin:8px 0;line-height:1.45}
+#match #score-takeaway{color:var(--milk);font-size:clamp(14px,2vw,17px);background:#060a1d99;border-left:4px solid var(--aqua);padding:9px 13px;margin-block:15px 9px}
+#match table{border-collapse:collapse;font:600 clamp(13px,2.8vw,18px)/1.2 "Segoe UI",sans-serif;width:100%;font-variant-numeric:tabular-nums}
+#match :is(th,td){text-align:right;border-bottom:1px solid var(--line);padding:clamp(3px,.52vh,6px) clamp(2px,1.1vw,12px)}
+#match thead th{font-size:.91em;color:var(--soft);font-weight:500;padding-block:7px}
+#match tr :first-child{width:14%;text-align:left;color:var(--soft)}
+#match tr :nth-child(2){color:var(--sun)}
+#match tr :nth-child(3){color:var(--aqua)}
+#match tbody tr:nth-child(even){background:#1726427d}
+#match tbody tr.emphasis{background:#2c4365;box-shadow:inset 3px 0 var(--sun)}
+#match td.negative{color:#ffafa2}
+#match td.blank{color:#a4b1ca}
+#match-keys{display:flex;gap:12px;flex-wrap:wrap;margin:16px 0 6px}
+#match-keys span{display:flex;flex:auto;align-items:center;justify-content:space-between;gap:.45em;padding:8px 10px;background:var(--black);color:var(--sun);font-size:15px}
+#match-keys span+span{color:var(--aqua)}
+#match-keys code{color:var(--milk);font:700 clamp(14px,2.6vw,18px)/1.2 Consolas,monospace;user-select:all;cursor:text;white-space:nowrap}
+@media(max-width:560px){
+ #compare{font-size:14px;padding:.4em .65em}
+ #compare span:first-child{display:none}
+ dialog[data-kind=match] header{padding:6px 10px 6px 12px;gap:6px}
+ dialog[data-kind=match] header strong{font-size:19px}
+ #match .split-top{gap:9px}
+ #toggle-score{min-width:0;font-size:15px}
+ #match-keys span{font-size:13px}
+ #match table{font-size:clamp(12px,3.6vw,16px)}
+}
+#expand{container-type:inline-size}
+#expand.print-view{--foil:var(--aqua);background:linear-gradient(110deg,#253461,#090f27 70%);box-shadow:6px 8px 0 #020412}
+#expand.print-view:before{content:"";position:absolute;inset:0;pointer-events:none;background-image:radial-gradient(#535c92 1px,transparent 1.2px);background-size:7px 7px;mask-image:linear-gradient(116deg,transparent 58%,#0008)}
+#expand.print-view #photo{width:42.18%;position:relative}
+#expand.print-view .expand{top:2cqw;right:2cqw;padding:.75cqw;font-size:1.65cqw}
+#score-info{position:absolute;inset:0 0 0 42.2%;display:flex;flex-direction:column;justify-content:center;gap:1cqw;padding:3cqw 4cqw;text-align:left}
+#rank-no{display:flex;gap:1.4cqw;align-items:center;color:var(--foil);font-size:2.25cqw;line-height:1.2}
+#rank-no .n{letter-spacing:.09em}
+#rank-no .dash{height:1px;width:4cqw;background:currentColor}
+#rival-loadout{font:3.45cqw/1.18 Market,sans-serif}
+html:lang(en) #rival-loadout{font-family:Block;letter-spacing:.01em;text-transform:uppercase}
+.target-score{display:flex;align-items:flex-end;gap:2cqw}
+#target-score{font:8.4cqw/.95 Block;color:var(--foil)}
+#target-end{font-size:1.85cqw;color:var(--milk);padding-bottom:.6cqw}
+#score-plot{width:100%;height:auto;display:block;stroke:none;overflow:visible;margin-top:.6cqw}
+#score-key{display:flex;gap:2.6cqw;color:var(--soft);font-size:1.8cqw;line-height:1.35}
+#score-key span{display:flex;align-items:center;gap:.8cqw}
+#score-key span:before{content:"";width:1.18cqw;height:1.18cqw;display:block;background:var(--sun)}
+#score-key span:nth-child(2):before{background:var(--aqua);transform:rotate(45deg)}
+#score-key span.chosen{color:var(--milk)}
+#score-code{display:flex;align-items:center;gap:1cqw;white-space:nowrap;margin-top:.5cqw}
+#score-code b{font:700 3.6cqw/1.25 "Cascadia Mono",Consolas,monospace;color:var(--ink);background:var(--milk);letter-spacing:.16em;padding:.36cqw .6cqw .36cqw 1.1cqw}
+#score-code b:nth-child(2){background:var(--foil)}
+.entry.print-entry img{object-position:50% 34%}
+.entry.print-entry[aria-pressed=false] .n{color:var(--aqua)}
+dialog[data-kind=still].portrait{width:min(calc(100% - 18px),max(530px,calc(75svh - 54px)))}
+dialog.portrait #big-photo{aspect-ratio:3/4;object-fit:contain}
+@media(max-width:650px){
+ .deck-title.gallery-title{gap:10px}
+ #swap-collection{font-size:14px;padding:.45em .65em}
+ #swap-collection .n{display:none}
+}
+@media(max-width:445px){.gallery-title .slashes{display:none}.gallery-title small{display:none}.deck-title.gallery-title h2{font-size:26px}}
+@container(max-width:520px){
+ #expand.print-view #score-info{gap:2cqw;padding:3cqw}
+ #rank-no{font-size:3.35cqw}
+ #rival-loadout{font-size:4.35cqw;text-wrap:balance;word-break:keep-all}
+ #target-score{font-size:11cqw}
+ #target-end{font-size:3cqw}
+ #score-code b{font-size:4.2cqw;padding:.5cqw .8cqw}
+ #score-plot,#score-key{display:none}
+ #expand.print-view .expand{font-size:3cqw}
+}
+
+#editions:hover small,#editions:focus-visible small{background:var(--aqua)}
+#editions small{display:inline-flex;align-items:center;gap:.44rem;font:18px/1 Block,Impact,sans-serif;letter-spacing:.025em}
+#editions small:before{content:"";display:inline-block;width:11px;height:2px;background:currentColor;box-shadow:0 -4px currentColor,0 4px currentColor}
+@media(max-width:1090px){header.site-top{gap:1.8vw}#editions{gap:8px}#editions small{font-size:16px;padding:6px 9px}.site-top nav{gap:2.2vw}}
+@media(max-width:760px){header.site-top{gap:0}header.site-top nav{gap:3.3vw;justify-content:space-between;width:100%}#editions{max-width:max-content}}
+@media(max-width:440px){#editions .slashes{display:none}#editions b{font-size:19px}#editions small{font-size:15px}.site-top .actions{gap:8px}.site-top nav{gap:0}}
+@media(max-width:345px){#editions small:before{display:none}#editions b{font-size:17px}.site-top #language svg{display:none}}
+.info-content a{color:var(--sun);text-decoration:underline;text-underline-offset:3px}
+.sr-only{clip-path:inset(50%);width:1px;height:1px;overflow:hidden;position:absolute;white-space:nowrap}
+</style>
+</head>
+<body>
+<svg style="position:absolute;width:0;height:0;overflow:hidden" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+<defs>
+<symbol id="i-play" viewBox="0 0 24 24"><path d="m6 3 15 9-15 9Z" fill="currentColor" stroke-width="1"/></symbol>
+<symbol id="i-pause" viewBox="0 0 24 24"><path d="M7 4v16M17 4v16" stroke-width="5"/></symbol>
+<symbol id="i-prev" viewBox="0 0 24 24"><path d="M15 5 8 12l7 7" stroke-width="3"/></symbol>
+<symbol id="i-next" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7" stroke-width="3"/></symbol>
+<symbol id="i-exit" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19" stroke-width="3"/></symbol>
+<symbol id="i-pad" viewBox="0 0 24 24"><path d="M7 5h10q3 0 4 5l2 8q-1 4-4 1l-4-4H9l-4 4q-3 3-4-1l2-8q1-5 4-5Z" stroke-linejoin="round"/><path d="M5 10h5M7.5 7.5v5M15 11h.1M18 8h.1" stroke-width="2"/></symbol>
+<symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4" ry="10"/><path d="M2 12h20"/></symbol>
+<symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 11v6M12 7v.1"/></symbol>
+<symbol id="i-grow" viewBox="0 0 24 24"><path d="M4 9V4h5m6 0h5v5m0 6v5h-5m-6 0H4v-5"/></symbol>
+</defs>
+</svg>
+<header class="site-top">
+<a class="brand" id="editions" aria-label="更多版本" data-label="返回特典集版本目录|View all editions" href="../"><i class="slashes"></i><b>ONION BULLY</b><small>v0.9.16</small></a>
+<nav id="nav"></nav>
+<div class="actions">
+<button id="language"><svg><use href="#i-globe"/></svg><span>EN</span></button>
+<button id="info" data-label="打开特典说明|About these extras"><svg><use href="#i-info"/></svg></button>
+</div>
+</header>
+<main>
+<section id="home" class="cover">
+<img class="cover-art" id="scene" fetchpriority="high" alt="" src="../media/e833c90ff66387c40797f904d8791077.webp">
+<div class="cover-main">
+<div class="meta"><span class="n" id="story-no"></span><i class="line"></i><span class="display" id="meta"></span></div>
+<img class="word" id="word" alt="洋葱恶霸" src="../media/a7a1eaf74b35fdd60af2866f68d61f06.webp">
+<h1 class="sr-only" data-t="洋葱恶霸 v0.9.16 特典集|Onion Bully v0.9.16 Extras">洋葱恶霸 v0.9.16 特典集</h1><h2 id="story-heading" hidden></h2>
+<p class="summary" id="tagline"></p>
+<div class="buttons">
+<button id="trailer" class="action"><svg><use href="#i-play"/></svg><span data-t="观看实机|Play trailer"></span><span class="n">01:07</span></button>
+<button id="lesson-link" class="action alt"><svg><use href="#i-pad"/></svg><span data-t="手柄上手|Pad guide"></span></button>
+</div></div>
+<div class="cover-end">
+<div class="index-line"><span class="n">NIGHT MARKET &nbsp; / &nbsp; 01 — 04</span></div>
+<div id="shelves" class="shelves"></div>
+</div></section>
+<section class="deck" id="gallery" hidden>
+<div class="deck-title gallery-title"><i class="slashes"></i><h2 id="gallery-kind"></h2><small id="photo-no"></small><button id="swap-collection"><span id="swap-label"></span><span class="n" id="swap-count"></span></button>
+<button id="compare" hidden><span>□ / X</span><span data-t="逐波对照|Scores"></span></button></div>
+<div class="media-grid"><div class="stage">
+<button class="media-frame" id="expand" data-label="放大画面|Enlarge image"><img id="photo" alt="">
+<span id="score-info" hidden>
+<span id="rank-no"><span class="n" id="card-tier"></span><i class="dash"></i><span id="card-edition"></span></span>
+<strong id="rival-loadout"></strong>
+<span class="target-score"><b id="target-score"></b><span id="target-end"></span></span>
+<svg id="score-plot" viewBox="0 0 360 92" aria-hidden="true"></svg>
+<span id="score-key"><span data-t="招牌累计|House total"></span><span data-t="进阶累计|Rematch total"></span></span>
+<span id="score-code"></span>
+</span>
+<span class="expand"><svg><use href="#i-grow"/></svg></span></button>
+<div class="big-caption"><span class="n" id="sequence"></span><strong id="still-name"></strong><div class="pagers">
+<button class="boxy" id="prev" data-label="上一张|Previous image"><svg><use href="#i-prev"/></svg></button>
+<button class="boxy" id="next" data-label="下一张|Next image"><svg><use href="#i-next"/></svg></button></div></div>
+<p class="desc" id="still-text"></p>
+</div><div class="list" id="stills"></div></div></section>
+<section class="deck" id="guide" hidden>
+<div class="deck-title"><i class="slashes"></i><h2 data-t="手柄上手|Controller guide"></h2><small>PS5 &nbsp; / &nbsp; XBOX</small></div>
+<div class="media-grid">
+<div class="stage"><div class="media-frame"><video controls playsinline preload="none" id="guide-video" data-label="游戏手柄指南|Controller guide"></video></div>
+<div class="big-caption"><span class="n" id="chapter"></span><strong id="lesson-title"></strong><div class="pagers">
+<button class="boxy" id="lesson-prev" data-label="上一节|Previous chapter"><svg><use href="#i-prev"/></svg></button>
+<button class="boxy" id="lesson-next" data-label="下一节|Next chapter"><svg><use href="#i-next"/></svg></button></div></div>
+<p class="desc" id="lesson-description"></p></div>
+<div class="list" id="lessons"></div></div></section>
+<section class="deck" id="music" hidden>
+<div class="deck-title"><i class="slashes"></i><h2 data-t="留声机|The jukebox"></h2><small>24 TRACKS &nbsp; / &nbsp; 31:40</small></div>
+<div class="disc-layout"><div class="record">
+<div class="jacket"><img alt="Onion Bully Original Soundtrack" src="../media/fa4147fed470c2150017fbd2b35f6db6.webp" loading="lazy"></div>
+<div class="album-controls">
+<div class="song-line"><b id="song-id"></b><strong id="song-name"></strong><span class="bpm" id="song-bpm"></span></div>
+<div class="seek n"><span id="played">0:00</span><input id="seek" data-label="播放位置|Playback position" type="range" step="0.1" value="0" min="0" max="1"><span id="length"></span></div>
+<div class="transport">
+<button id="previous-song" class="boxy" data-label="上一首|Previous track"><svg><use href="#i-prev"/></svg></button>
+<button class="action" id="play-song"><svg><use id="play-icon" href="#i-play"/></svg><span id="play-label"></span></button>
+<button id="next-song" class="boxy" data-label="下一首|Next track"><svg><use href="#i-next"/></svg></button>
+</div>
+<audio id="player" preload="none"></audio></div></div>
+<div class="list" id="tracks"></div></div></section>
+</main>
+<footer><span class="n" id="build"></span><span class="status" id="status" aria-live="polite"></span><button id="manual" data-t="玩法手册|Player manual"></button></footer>
+<dialog id="viewer" aria-labelledby="viewer-title">
+<header>
+<strong id="viewer-title"></strong>
+<button class="boxy" id="big-prev" data-label="上一张|Previous image"><svg><use href="#i-prev"/></svg></button>
+<button class="boxy" id="big-next" data-label="下一张|Next image"><svg><use href="#i-next"/></svg></button>
+<button class="boxy" id="close" data-label="关闭|Close"><svg><use href="#i-exit"/></svg></button></header>
+<video id="footage" playsinline preload="none" controls hidden></video>
+<img id="big-photo" alt="" hidden>
+<section class="info-content" id="about" hidden></section>
+<section class="info-content" id="notes" hidden></section>
+<section id="match" hidden>
+<div class="split-top"><h3 id="match-title"></h3><button id="toggle-score"></button></div>
+<p data-t="左右或肩键换组，上下滚动，确认切换单波和累计。|Left, right or bumpers switch pairs. Scroll up or down. Confirm to switch between waves and totals."></p>
+<p id="score-takeaway"></p>
+<table aria-labelledby="viewer-title">
+<thead><tr><th scope="col" data-t="波次|Wave"></th><th scope="col" data-t="招牌|House"></th><th scope="col" data-t="进阶|Rematch"></th><th scope="col" data-t="进阶分差|Difference"></th></tr></thead>
+<tbody id="score-lines"></tbody></table>
+<div id="match-keys"><span><b data-t="招牌|House"></b><code id="house-code"></code></span><span><b data-t="进阶|Rematch"></b><code id="extra-code"></code></span></div>
+<small data-t="在游戏标题按 R2 或 RT，再按 □ 或 X 输入战帖码。键盘可选中上方代码复制。|Press R2 or RT on the title, then Square or X to enter a code. Select a code above to copy it with the keyboard."></small>
+</section>
+</dialog>
+<script>
+"use strict";
+const book={"version":"0.9.16","tunes":[["开摊大吉","Open for Business","Soundtrack/MP3/01 - Open for Business.mp3",73,112],["巷口一声锣","Lantern Lane","Soundtrack/MP3/02 - Lantern Lane.mp3",78,129],["趁潮出刀","Cut with the Tide","Soundtrack/MP3/03 - Cut with the Tide.mp3",74,136],["锅边起舞","Kitchen Heat","Soundtrack/MP3/04 - Kitchen Heat.mp3",80,150],["蜂后登场","Royal Sting","Soundtrack/MP3/05 - Royal Sting.mp3",73,164],["加点葱花","Scallions on Top","Soundtrack/MP3/06 - Scallions on Top.mp3",45,96],["天台晨练","Rooftop Drills","Soundtrack/MP3/07 - Rooftop Drills.mp3",59,106],["擂台见真章","Past Midnight","Soundtrack/MP3/08 - Past Midnight.mp3",79,152],["背靠背","Back to Back","Soundtrack/MP3/09 - Back to Back.mp3",82,146],["末班车","Last Train","Soundtrack/MP3/10 - Last Train.mp3",77,156],["河畔散步","By the River","Soundtrack/MP3/11 - By the River.mp3",93,88],["灯影游鱼","Koi in Lantern Light","Soundtrack/MP3/12 - Koi in Lantern Light.mp3",68,120],["乘龙赴宴","Dragon's Banquet","Soundtrack/MP3/13 - Dragon's Banquet.mp3",110,144],["打烊小雨","Closing Rain","Soundtrack/MP3/14 - Closing Rain.mp3",51,84],["早市第一碗","First Bowl at Dawn","Soundtrack/MP3/15 - First Bowl at Dawn.mp3",37,118],["千灯宴","A Thousand Lanterns","Soundtrack/MP3/16 - A Thousand Lanterns.mp3",52,120],["一壶听雨","Rain in a Teapot","Soundtrack/MP3/17 - Rain in a Teapot.mp3",126,126],["请君满杯","To the Brim","Soundtrack/MP3/18 - To the Brim.mp3",81,148],["水下开锣","Undersea Overture","Soundtrack/MP3/19 - Undersea Overture.mp3",120,132],["墨染双折","Diva in Two Acts","Soundtrack/MP3/20 - Diva in Two Acts.mp3",75,160],["拾级登月","Steps to the Moon","Soundtrack/MP3/21 - Steps to the Moon.mp3",106,150],["月刃当空","Silver Blades","Soundtrack/MP3/22 - Silver Blades.mp3",91,174],["云上加餐","Cloud Café","Soundtrack/MP3/23 - Cloud Café.mp3",89,92],["每月十五","Every Full Moon","Soundtrack/MP3/24 - Every Full Moon.mp3",82,100]],"gallery":["wok-quake","stove-flare","twin-strike","diva-ink","spice-stand","guardian","lantern-lane","railgun","night-express","full-moon","royal-sting","eclipse","moon-bridge","tasting","shared-tasting","return-trip","seed-salvo","starry-night"],"guides":["洋葱恶霸-手柄上手指南.mp4","Onion-Bully-Controller-Guide.mp4"],"rivals":[{"code":"P4DEV6FH7GQJ","points":7147,"cover":3,"waves":2,"ticks":5436,"totals":[2332,5231,7147],"files":["Rivals/schinese/01-P4DE-V6FH-7GQJ.png","Rivals/english/01-P4DE-V6FH-7GQJ.png"]},{"code":"P4DEV6FMJNB8","points":78404,"cover":1,"waves":12,"ticks":26467,"totals":[2596,5830,11552,13255,20208,27285,36233,39171,49288,60351,73806,78404],"files":["Rivals/schinese/02-P4DE-V6FM-JNB8.png","Rivals/english/02-P4DE-V6FM-JNB8.png"]},{"code":"P4DEVNZV5FZX","points":75359,"cover":1,"waves":12,"ticks":31550,"totals":[3275,7018,12098,15044,20968,28203,35811,39072,47617,58059,70464,75359],"files":["Rivals/schinese/03-P4DE-VNZV-5FZX.png","Rivals/english/03-P4DE-VNZV-5FZX.png"]},{"code":"P4DEVNZVFVMA","points":80697,"cover":2,"waves":12,"ticks":26539,"totals":[3481,7359,12958,15085,21258,29325,37782,40498,50741,62897,76473,80697],"files":["Rivals/schinese/04-P4DE-VNZV-FVMA.png","Rivals/english/04-P4DE-VNZV-FVMA.png"]},{"code":"P4DEXRW3FPTV","points":155228,"cover":2,"waves":12,"ticks":25938,"totals":[6485,16311,27243,31002,44253,58409,75223,79239,99436,123857,150028,155228],"files":["Rivals/schinese/05-P4DE-XRW3-FPTV.png","Rivals/english/05-P4DE-XRW3-FPTV.png"]},{"code":"P4DEXRW5279C","points":181075,"cover":3,"waves":12,"ticks":25175,"totals":[9102,20301,32788,37007,51280,70324,90920,96733,118367,145026,173661,181075],"files":["Rivals/schinese/06-P4DE-XRW5-279C.png","Rivals/english/06-P4DE-XRW5-279C.png"]}],"locales":["schinese","english"],"manual":[[["第一晚",["1 从「开始营业」选一位摊主。推荐阿霸配瓜子机炮，第一次可用 L1 / LB 调到微辣。第一局有走位、滑步、翻锅三项提示，提前完成的动作会跳过。可在设置关闭教学提示。想先练习就进「天台练习」。练习不会覆盖正式进度。","2 靠近敌人会自动开火。贴着敌群外侧移动，看到冲撞预警就横向滑步。红圈收满时会爆炸。粉色敌弹靠近时翻锅，亮起薄荷色标记能打出完美反击。","3 捡铜钱攒锅气。爆炒开始后第一次滑步能使出绝活。红色外卖盒可以回血。过关免费拿一份配料。先凑同系两枚印记，再试两系各三枚做秘制双拼。","4 撑过普通波，在第 4、8、12 波击败首领。赢下中辣后解锁地狱辣。"]],["默认按键",[["移动和导航","左摇杆 / 方向键","左摇杆 / 方向键","WASD / 方向键"],["确认和跳过","×","A","Enter / 空格"],["返回","○","B","Esc"],["滑步","L2 或 L1","LT 或 LB","Shift / 鼠标左键"],["翻锅，可长按","R2 或 R1","RT 或 RB","空格"],["接管瞄准","右摇杆","右摇杆","按住鼠标右键"],["暂停","Options","Menu","Esc / P"],["翻页","L1 / R1","LB / RB","Q / E"],["辅助操作","□","X","X"],["更多操作","△","Y","Y / Tab"]]],["小窍门",["默认只显示暴击。同一目标 0.12 秒内的普通连击和暴击分别累加。关闭伤害数字仍能看到自己掉血。","松开瞄准摇杆会恢复自动瞄准。翻锅能弹回子弹，也能打断部分蓄力。完美反击的反弹伤害翻倍，返还一秒冷却。滑步有两次储备，脚边小格会显示余量。","选角按 △ / Y 换武器。在任意十二波模式打赢第 4 波，出战的摊主都能解锁第三把武器。下局起可用，练习可以试全部九把。","在配料摊按 □ / X 换一批，R1 / RB 看数值，△ / Y 看搭配，L1 / LB 关注双拼。同系 2、4、6 枚印记各升一级。双拼一次只能生效一道，可以更换。","第 2、6、10 波替街坊点灯、护船、翻锅。加急单有时限和精英敌人。同一局完成三单并获胜，就能开千灯宴。手册的「街坊」页能重温。","商店操作、选项、手柄提示以画面底部为准。设置里的「显示」可选大字、减弱动效、调低镜头震动，或切换「战斗轮廓」让敌弹更醒目。F11 可快速切换全屏。","在「显示」页按 □ / X 试看，按 △ / Y 切换完美反击、受击和震锅拳。键盘用 X、Y。打击停顿选「标准」依招式决定，「短促」最多约 17 毫秒，「关闭」可保留其他特效。灰色和亮色的格子表示停顿长度，每一亮格约 17 毫秒。关闭动态效果会同时停用停顿和震屏。双人共用一套画面设置，请在进入大厅前调整。演示不改变战斗进度。"]],["拆招馆",["在天台练习选人页或武器架，按 R2 / RT 或键盘 T 进入。九把武器都能练，包含未解锁的。","L1、R1 / LB、RB 或 Q、E 换招。□ / X 看示范，△ / Y 在半速和原速之间切换。开启减少动态时不会自动播放。○ / B 或 Esc 回到进来时的位置。","按 × / A 自己试。沿虚线走向十字标记，武器自动开火。鱼镖飞出后横移，让它回来时打中另一只靶。用分身苦无时滑步，和分身一起打中靶。","移动、瞄准或主动出招后开始计时。没有倒计时。Options / Menu 或 P 可暂停、重来或结束试招。达标后看定格轨迹。金章只看亲手完成的用时，个人最佳单独保存，不会解锁武器或改写旅程进度。"]],["夜市战帖",["标题或每日挑战按 R2 / RT / T 进战帖。先从肉锤开始，再试瓜子和飞鱼。△ / Y 先练对手的武器。× / A 看开局，再确认一次才开打。左下角看分差。","接朋友的战帖，按 □ / X 打开键盘。用方向键选字，× / A 输入，□ / X 退格，△ / Y 清空。共十二位，没有 I、O、0、1。也可用键盘直接输入或按 Ctrl + V 粘贴一个战帖码。","开局的角色、武器、难度和种子相同。配料自己选。比最终分数，倒下也能赢。接战可借用未解锁的装备，不计入旅程、解锁或录像。中途离开后从第一波重来。","夜市、月宫或每日的单人结算按 R2 / RT，或从对应战报制作战帖。肩键换封面，□ / X 存入 photos/tickets，△ / Y 复制战帖码。结果页可重试原帖或让下一位接战。","肩键翻到最近六张接过的战帖。三张招牌战帖另存本机最高分。只有你才能把战帖分享出去。"]],["逐波得分",["在单人旅程的暂停、结算、战报或战帖结算按 L2 / LT / G。招牌战帖开打前也能查看。","左右选波次，肩键换街区。× / A 切换单波与累计。柱子是你，菱形是招牌对手。条纹表示本波未结束，叉号表示倒下的波次。没有对手分段时，图表只画你的得分。","□ / X 看单波落后最多的地方。没有单波落后时看得分最高的一波。例如第 4 波我拿 2127 分，对手拿 2946 分。单波输了 819 分，累计仍可能领先。","中辣下，无伤通关这波多拿 400 分，完美反击多拿 200 分。不同辣度的实际分值见图下提示。"]],["先试菜，再花小费",["单人配料摊选中一份配料，按 R2 / RT 或键盘 T 试菜。左边当前搭配，右边临时加料。","两边用同一套操作试打下一波的前十秒。伤害和击败数只算这次试打。","结束看「加料后」。总伤害只算敌人实际掉血。未打到首领、未爆炒等情况也有提示。","左右换配料，× / A 亲自试打。打完换配料，会重放你的操作。","□ / X 重播，△ / Y 切换演示和自己的动作，R1 / RB 切换原速与三倍速。","有街坊委托时按 L1 / LB 切换普通和加急。夜宵专列站台可按 R2 / RT 对比两条路线。","试打中按 Options / Menu 暂停，确认继续，返回结束。对比时按 ○ / B 回摊。","回摊再买，回站台再选路线。试打不扣费，不改存档，离开后清空这段操作。"]],["第二晚 · 月宫赴宴",["赢一次夜市或每日挑战。结算向右选请帖，或回到标题进入「选择旅程」。左右选票，× / A 继续或选摊主。已有进度时 □ / X 另开新局，出发前有确认。选月宫票按 △ / Y 看请帖。也能从夜市手册第一页按 △ / Y 提前查看。","在月宫选角按 □ / X「练接饼」。先发饼、滑步回击，再用满月打晕掌柜摘星，最后进星圈接两拍。漏掉的星或节拍可以原地补做。练习时暂停可换人或武器。练完可以带着原辣度返回月宫选角。","用翻锅打出月饼，等饼回来再用滑步接。它能弹墙、消弹。右摇杆可瞄准。每第三击是满月，能让首领眩晕 1.48 秒。趁机进攻，多打 50% 伤害。","第 2 波回击 5 次。第 6 波先翻锅回击，下一次用滑步接饼，成功 3 组。第 10 波每逢满月会落下月星，走过去捡 3 颗。每项奖励 18 小费及一枚月印。三印依次提供满月回血、滑步接饼冻敌、月饼伤害增加 40%。","穿过茶浪缺口。躲开 1 号幕再躲 2 号。站在月刃内圈或间隙。翻锅或飞出的月饼能熄灭机关灯。双环提示两轮弹幕，粉色弹丸也可翻锅反击。首领半血时跟着星圈走。倒数归零时站在圈里就能清弹和加分。赶不上可滑步躲避。","通关后，请帖页按 △ / Y 重温结局。带齐三枚月印获胜还能结识小兔星团。结算向右或在请帖按 □ / X 带上星团，也能在花灯巷切换伙伴。"]],["双人传月",["从标题按 □ / X「双人合锅」，上下选「双人传月」。无需先通关单人故事。","看头顶月饼标志。翻锅或贴近滑步发球。搭档在月饼进入翻锅范围后 1.5 秒内回传，两人之间就出现一道月桥，沿线伤敌，在原地挡弹 0.65 秒。错过快传，仍可接饼。","茶楼第 2、3 波留意脚下的热茶。一起做三项月印任务，双方都有奖励，谁捡落星都算。月食结束时有一人在星圈里即可保护两人。搭档倒下，月饼会自动找剩下的摊主。","两种十二波双人玩法都能分别购物。拿到外卖后 7 秒内碰头，各加 8 生命、9 小费。倒地后有 12 秒可救援。向搭档靠拢，按翻锅呼救，尤其是和电脑搭档的时候。","在手册的「战绩」按 △ / Y 看双人战绩，肩键切换玩法。电脑参与过的局归入电脑组。"]],["双人试菜",["在合伙开摊和双人传月的配料摊，用 R2 / RT 或 T 各自试菜，两个人可同时操作。","左右换配料，□ / X 切换加料前后，× / A 重播，△ / Y 两倍速，○ / B 回到柜台。","自动试打使用打开时的搭档装备。搭档可以照常选购。回到柜台再确认才会买下。"]],["双人调校",["组队时按 Options / Menu / P。战斗或配料摊先暂停，再按 △ / Y。另一人按确认加入调校。","各用各的方向键或左摇杆选择和调整。肩键换页。选中翻锅或滑步，按确认再按新键。冲突时两招对调。□ / X 试手感，Options / Menu / P 结束试用或取消录入。","在列表按 △ / Y 恢复继承，按返回放弃自己的更改，按 Options / Menu / P 保存。两人各有键鼠、PS5、Xbox 三套设置，没改的沿用全局。双人设置不影响单人。","两人完成后才会返回。失焦或断线会丢弃未保存的更改，战斗会保持暂停。"]],["标题快捷入口",["△ / Y 午夜擂台 选四位首领连战，或只和一位对手过招。","□ / X 双人合锅 上下切换四连战、合伙开摊和双人传月。左右选人物或武器。第二只手柄按 × / A 加入，或用空闲键盘按 Enter。两人各自确认。单人直接和电脑开打。□ / X 可切换电脑搭档，△ / Y 调整本人的图标。相隔 0.72 秒内翻锅能清弹合击。靠近倒地的搭档 1.28 秒或贴身翻锅救起。合伙开摊时，把外卖送到搭档身边。红色夹道可以躲开，也能合锅化解。","R1 / RB 夜宵专列 每四站迎战首领。普通线回血减压，快线多拿配料并提高分数和风险。翻锅把红餐车打回去，撞晕雷鸣车长。站台用 R1 / RB 调整双拼。","L1 / LB 花灯巷 左右逛街，肩键直达摊位。三摊各拿一星，挑战龙门夜宴。△ / Y 选择小伙伴。小伙伴只陪你出游，不影响战力。"]],["我的小摊",["攒到 1、4、8、12 颗心愿星可翻新小摊。用同一位摊主在任意十二波模式累计击败 450 个敌人","或赢一次，解锁这位摊主的新行头。双人结算按各自击败数统计，电脑搭档也算。同一位摊主合计。","肩键切换页面。留声机按确认试听，□ / X 设为标题音乐。","△ / Y 进入合影。左右选人物，□ / X 换动作，△ / Y 开关相框，× / A 保存到本机。"]],["手柄与回放",["「游戏设置 → 手柄」支持手动指定 PS5 / Xbox 图标、调整死区、扳机、震动、瞄准辅助和自动翻锅。按 □ / X 进入手柄方案，可分别保存两种手柄的设置。「改键」可交换战斗摇杆。","当手柄掉线，重新连接并确认后再继续。Steam Input 显示虚拟设备时可以手动切换图标。","想突然折返，拨向目标方向并按滑步，然后就能松杆。若出招前仍在推杆，按新方向滑步。没有移动输入时可用瞄准杆指定方向。使用换手、方向键或键盘同样能快速折返。","「操控微调」按 △ / Y 试手感。沿虚线滑过金环，试试翻锅范围。练习不限次数。双人调校按 □ / X 各练各的。按 Options / Menu / P 返回，穿环数仅本次练习有效。","失手时，结算向右选重练，可从最后 6 秒接管同版本录像，再按确认开练。没有完整 6 秒时从本波开头练。○ / B 可返回结算。","夜市、月宫和每日挑战结算后，R1 / RB 看战斗复盘，L1 / LB 看兼容的本机回放。左右跳三秒，上下变速，肩键切波，□ / X 找交锋，△ / Y 选择接管点，再按确认接管。接管前 □ / X 可切换原走位影子。练习不会改写战绩。"]],["本地数据",["夜市、月宫、每日、夜宵专列、合伙开摊、双人传月各有一个进度位。战斗中退出从当前波或站起点继续。","每日挑战依本机 UTC 日期刷新，即北京时间每天 08:00。夜市手册保存最近八局夜市、月宫和每日战报。","在文件资源管理器地址栏输入下方路径。先退出再备份整个目录。","%APPDATA%\\Godot\\app_userdata\\Onion Bully","market.cfg 为主存档，market.cfg.bak 为上次备份，playback 为本机回放，photos 为合影。","生成式 AI 辅助制作，插画由 OpenAI 图像工具生成。引擎、字体和第三方声明见 Licenses。"]]],[["YOUR FIRST SHIFT",["Start a run with Bully and the Seed Cannon. Choose Mild with LB / L1 for a gentler start.","The first shift helps you move, dash and flip. Completed steps count early. Turn off tips in Settings.","Training lets you try all nine weapons without changing a campaign save.","Keep moving. Fire is automatic. Dash sideways out of a charge and leave circles before impact.","Flip to reflect pink shots. A mint marker means a perfect counter is possible. Land it to double the return damage and get a second back on the cooldown.","Collect coins to build Heat. Your first dash during Sizzle triggers your signature move.","Grab a red takeout box to heal. Survive 12 waves, with bosses on 4, 8 and 12.","Beat Hot to unlock Inferno."]],["DEFAULTS",[["Move and navigate","Left stick or D-pad","Left stick or D-pad","WASD or arrows"],["Confirm / Skip","Cross","A","Enter or Space"],["Back","Circle","B","Esc"],["Dash","L2 or L1","LT or LB","Shift or left click"],["Flip (hold to repeat)","R2 or R1","RT or RB","Space"],["Manual aim","Right stick","Right stick","Hold right click"],["Pause","Options","Menu","Esc or P"],["Change tabs","L1 / R1","LB / RB","Q / E"],["Alternate","Square","X","X"],["More","Triangle","Y","Y or Tab"],"At hero select, Triangle / Y opens the Armory. Clear wave 4 in any 12-wave mode to unlock each active hero’s third weapon for future runs.","At the stand one ingredient is free. Square / X rerolls, R1 / RB compares, Triangle / Y shows your build. Use L1 / LB to pin a pairing.","Earn 2, 4 and 6 marks in one school to level it up, or 3 marks each in two schools to cook a pairing. Only one pairing can be active.","Light lanterns, escort a ferry and flip at three stoves on waves 2, 6 and 10.","Rush orders add a timer and elites. Win with all three orders for a Lantern Feast."]],["MOVE LAB",["Press R2 / RT or T in Training or the Armory. All nine weapons are available, including locked ones.","Change drills with L1 and R1, LB and RB, or Q and E. Square / X shows the demo. Triangle / Y switches between half speed and full speed. Reduced motion stops automatic demos.","Press Cross / A to play. Follow the line to the cross. Your weapon fires automatically.","Move across the Flying Fish throw to catch another target on its return. With Shadow Kunai, dash to leave a double. Land hits together.","Move, aim or use a skill to start the clock. There is no time limit. Options / Menu or P lets you pause, restart or stop. From the preview, Circle / B or Esc returns to the previous page.","Review your winning shot. Only hands-on attempts earn gold. Personal bests are saved separately and do not unlock weapons or change campaign progress."]],["NIGHT MARKET RIVALS",["On the title screen or Daily, press R2 / RT / T. Start with the mallet. Triangle / Y opens the rival's weapon drill. Cross / A previews the match. Confirm again to play.","To enter a friend's code, press Square / X. Pick a symbol with the D-pad. Cross / A types, Square / X erases and Triangle / Y clears. Enter all 12 symbols. No I, O, 0 or 1. You can also type on a keyboard or paste one code with Ctrl + V.","The same chef, gear, heat and seed. Choose your own upgrades. High score wins even if you fall. Check the gap at bottom left. Borrow locked gear. Your campaigns, unlocks and recordings stay safe. Leaving ends this attempt. Retry from wave one.","Press R2 / RT at solo Market, Moon or Daily results or in a matching report. Change the cover with the bumpers. Square / X saves to photos/tickets. Triangle / Y copies the code. After a match, retry or pass the pad. Browse six recent rivals with the bumpers. The three house records stay on this PC. Nothing is shared automatically."]],["SCORE SHEET",["Press L2 / LT / G at solo pauses, results, reports or after a duel. You can also check a house card before playing. Move left or right across waves. Bumpers skip districts. Cross / A switches between points for one wave and running totals.","Bars are yours. Stripes mark a wave in progress. Diamonds show house scores.","A cross shows the last wave of a loss. Codes sent by players carry only a total.","Press Square / X to find your biggest single-wave deficit, or the highest scoring wave if you never fell behind. On Hot, an untouched wave adds 400 points and a perfect flip adds 200. Tips show the bonuses at your heat level."]],["NIGHT TWO / MOON BANQUET",["Win a night market run or daily special. Go right on the results screen to open your invitation. Later, use Pick a night. Choose a ticket with Left / Right. Cross / A selects a hero or resumes a save. Square / X starts a fresh run. Confirm before replacing a save.","Triangle / Y reads the invitation on the moon ticket or the first Market Guide tab.","At moon hero select, use Square / X for Moon drills. Serve, dash to return, stun Bao and pick up the star, then stand inside a ring for two beats. Miss a step? Just try again.","Pause to switch heroes or weapons. Finishing keeps your heat selection and campaign save.","Flip to serve the cake. Dash close to it for a return. The cake bounces off walls, clears shots and homes back in. Aim with the right stick. Every third return is a full moon.","Hit a boss with it for a 1.48 second stun. Deal 50% more damage during the stun.","Wave 2 Make five returns. Each full moon now heals 1 HP.","Wave 6 Flip, then dash for the next return. Do three pairs to freeze foes on dash returns.","Wave 10 Collect three falling stars from full moons. The cake now hits 40% harder.","Each task gives a seal and 18 tips. Win with all three seals in one night to befriend Mochi.","Go right on the result or use Square / X in the invitation to bring Mochi along. After a win, Triangle / Y on the invitation plays the ending again.","Find gaps in tea ripples, dodge curtain 1 before 2, and step inside the crescent blades.","Hit stage lamps with a flip or an outbound cake. Two rings signal two volleys.","At half health, bosses call an eclipse. Stay inside the star ring when the timer hits zero to clear shots and score. If you are out of position, time a dash to avoid the hit."]],["TRY BEFORE YOU BUY",["Highlight a solo shop offer and press R2 / RT or T. Your current build plays on the left.","The right side includes that ingredient. Compare the same inputs over the next wave's opening ten seconds. Damage and KOs describe this sample only.","Check With item for effects that did not come into play. Damage excludes overkill.","Use Left / Right to switch ingredients. Press Cross / A to play both sides.","Finish the attempt and switch ingredients to try the same moves again.","Square / X replays. Triangle / Y switches between the demo and your input.","R1 / RB toggles triple speed. L1 / LB switches between regular and rush orders.","Press R2 / RT on the Express platform to compare the actual local and express routes.","Press Options / Menu to pause. Confirm to resume, Back to stop. Cancel to leave the comparison. Your inputs are discarded on exit. Buy or depart only after returning."]],["MOON RELAY",["Pick Twin Woks with Square / X, then choose Moon Relay with Up / Down. Available from the start.","Look for the cake above the next cook. Flip or dash close to serve. Once it enters flip range, return it within 1.5s to cast a Moon Bridge. The bridge hits nearby enemies and blocks shots for 0.65s along the line between your positions. Late returns still work.","Avoid falling tea on waves 2 and 3. Tackle all three seal tasks together. Both get the rewards.","Either player can collect stars. One cook in the ring protects both during an eclipse.","If one cook goes down, the cake returns to the other cook.","Both 12-wave co-op modes let you shop separately. Deliver an order to your partner within 7s to earn 8 HP and 9 tips each. When down, crawl and press Flip to call for help. You have 12s.","In the guide, go to Records and press Triangle / Y for co-op records. Bumpers switch modes.","Playing with the CPU for any part of a run puts it in the CPU class."]],["CO-OP TASTING",["In a co-op campaign shop, R2 / RT or T opens a preview on your own half of the screen.","Cycle ingredients with Left / Right. Square / X switches views. Cross / A replays.","Triangle / Y toggles double speed. Circle / B returns to your original selection.","Your partner's gear is fixed for this preview. They can shop or test at the same time.","Return to the counter to make a purchase."]],["CREW CONTROLS",["Press Options / Menu / P in the lobby, or Triangle / Y while paused in a fight or at the counter.","The other player can confirm to edit too. Use the D-pad or left stick to select and adjust.","Bumpers switch tabs. Confirm Flip or Dash, then press a button. Conflicting moves swap.","Square / X tests your controls. Options / Menu / P exits the test or cancels a remap.","In the list, Triangle / Y restores inherited controls, Back discards your edits and Options / Menu / P saves them. P1 and P2 each have separate keyboard, PS5 and Xbox settings.","Untouched options follow the global preset. Co-op edits leave solo play unchanged.","Finish both panels to return. Losing focus or a pad discards unsaved edits. Play stays paused."]],["ON THE MAIN MENU",["Triangle / Y Midnight Ring. Face a single boss or race all four.","Square / X Twin Woks. Up / Down picks Boss Rush, Market Shift or Moon Relay. Left / Right selects a hero or weapon. Press Cross / A on another pad or Enter on an unused keyboard to join. Both players confirm. To play solo, keep the CPU and confirm. Square / X changes its partner selection. Triangle / Y cycles controller labels for your own seat. Flip within 0.72 seconds of your teammate for a link. Stay near a downed teammate for 1.28 seconds or flip beside them for an instant rescue. In the market, pass takeout boxes and dodge the red strip or link to break it.","R1 / RB Night Express. A boss every fourth stop. Local heals and eases pressure. Express adds risk, ingredients and score. Flip carts back to stun Volt.","L1 / LB Lantern Row. Earn a star at each of the first three stalls to unlock Dragon's Banquet. Triangle / Y picks a companion.","My stall. Earn 1, 4, 8 and 12 goal stars to rebuild. Earn 450 KOs or a win with a hero in any 12-wave mode for an outfit. Each co-op player’s KOs count at the end, including CPU partners. Matching heroes share progress. Bumpers change tabs. In Jukebox, confirm to listen, Square / X to set title music. Triangle / Y opens photo mode.","Left / Right changes hero, Square / X poses, Triangle / Y toggles the frame.","Confirm to save a photo. Cosmetic unlocks never increase attack power."]],["SETTINGS AND SAVES",["Display offers larger HUD text, reduced motion and high contrast. F11 toggles fullscreen.","Press Square / X to play a sample or Triangle / Y to cycle perfect flips, hits and Wok Quake.","Keyboard players use X and Y. Hit pause can be Standard, Brief (at most 17 ms) or Off.","Each lit mark is about 17 ms. Turning Motion off also disables shake and hit pause.","Set shared visuals before entering the co-op lobby. Samples leave your run unchanged.","Damage numbers default to crits. Hits within 0.12 seconds on one foe add up, with normal and critical hits counted separately. You always see damage you take.","Under Gamepad, try Fine tuning to measure drift and test the sticks and triggers.","To reverse quickly, point and tap Dash. Release the stick as soon as you press.","Holding a new direction steers the dash before it starts. Aim can guide a standing dash.","The D-pad, keyboard and swapped sticks also work. In Fine tuning press Triangle / Y to try it on the roof. Dash through gold rings and try Flip. No cooldowns in the test.","In Crew controls, Square / X starts a lane for each player. Options / Menu / P ends your test. Ring counts are for practice only and disappear when you leave.","Check vibration, aim assist and auto flip. Square / X opens controller profiles.","Use the label override if Steam Input exposes a virtual device. Swap sticks in Bindings.","After a run, R1 / RB opens the report. Press L1 / LB for a compatible local replay.","Left / Right seeks three seconds, Up / Down changes speed, bumpers change waves.","Square / X finds the next clash. Triangle / Y lets you take control at that point.","Toggle your ghost with Square / X and confirm. Practice does not change your record.","If a defeat was recorded, go right on the results screen to practice the final six seconds or the whole wave if shorter. Confirm to take over. Circle / B goes back.","Night Market, Moon Banquet, Daily, Express, Market Shift and Moon Relay each have a save.","Mid-combat saves restart the wave or stop. The daily changes at midnight UTC.","Quit before backing up the whole folder in File Explorer.","%APPDATA%\\Godot\\app_userdata\\Onion Bully market.cfg and market.cfg.bak hold your profile and backup. The playback folder holds local replays. The photos folder holds your captures.","The game was developed with generative AI assistance. Illustrations were generated with OpenAI tools. See Licenses for engine, font and third-party notices."]]]]};
+const media={"Steam/schinese/trailer_schinese.mp4":"../media/f9f30783b4c52ce2bb8d77a40cea3a2a.mp4","洋葱恶霸-手柄上手指南.mp4":"../media/b6447233be22ddf94e1f0e716be7c002.mp4","Steam/english/trailer_english.mp4":"../media/47d3a6035229ec0ec4185e3bcf1ebcb0.mp4","Onion-Bully-Controller-Guide.mp4":"../media/0bc3305c28ad1e1adee24fdc022e2fde.mp4","Artbook/nightmarket.png":"../media/e833c90ff66387c40797f904d8791077.webp","Artbook/moon_invitation.png":"../media/316d6eea3bd703ddaa1333e25abae754.webp","Artbook/together.png":"../media/dbf360cdfbf359ec99cf9a65036253f5.webp","Artbook/post_lane.png":"../media/6be46e378a5108d973668eb16b94670f.webp","Artbook/SmileySans.ttf":"../media/b447d7e781f08bc95c4c9f23ba71ed2b.ttf","Artbook/BarlowCondensed-BlackItalic.ttf":"../media/e1ed5d7e50c6a4498454d40509ce2362.ttf","Artbook/Smiley-OFL.txt":"../media/9401f4050f1b66c26b6ccdc8b0e14a3c.txt","Artbook/Barlow-OFL.txt":"../media/186d750eb496a4c17a76385f82be6aea.txt","Steam/schinese/library_logo_schinese.png":"../media/a7a1eaf74b35fdd60af2866f68d61f06.webp","Steam/schinese/screens/01-wok-quake-schinese.png":"../media/a77ef03ac5939aea3a264f92b6e5ae98.webp","Steam/schinese/screens/02-stove-flare-schinese.png":"../media/c9a5353daf427f92ed4cc98fe967c0f1.webp","Steam/schinese/screens/03-twin-strike-schinese.png":"../media/756369151696e9b00835de3c82d53435.webp","Steam/schinese/screens/04-diva-ink-schinese.png":"../media/03cbbddd787a4a585ff060df263b812f.webp","Steam/schinese/screens/05-spice-stand-schinese.png":"../media/7f1dd29c8e1105da0b291f052cde322f.webp","Steam/schinese/screens/06-guardian-schinese.png":"../media/19b19dd50b4fb1d48d65ef8d550d8d77.webp","Steam/schinese/screens/07-lantern-lane-schinese.png":"../media/c411fab126660d729550190da597b292.webp","Steam/schinese/screens/08-railgun-schinese.png":"../media/dd6787795dba66e19fcb1b817a398ff0.webp","Steam/schinese/screens/09-night-express-schinese.png":"../media/ba452c0bea5c0c0efc71046babd1040c.webp","Steam/schinese/screens/10-full-moon-schinese.png":"../media/922e29960745f4fc340d1cb6733c206c.webp","Steam/schinese/screens/11-royal-sting-schinese.png":"../media/5e1b4307dd7b31ac372f5dbf79a81480.webp","Steam/schinese/screens/12-eclipse-schinese.png":"../media/ce6cd4c0cafb4a3399af1e2c6f66c6f5.webp","Steam/schinese/screens/13-moon-bridge-schinese.png":"../media/ed23277d1373e9a846bda5d3c1d5d572.webp","Steam/schinese/screens/14-tasting-schinese.png":"../media/442f6d97bca688ecd13a3e4e099a7ab7.webp","Steam/schinese/screens/15-shared-tasting-schinese.png":"../media/7a4e8dc71ad95f626af39dafa9e51100.webp","Steam/schinese/screens/16-return-trip-schinese.png":"../media/705737c097249b5b1eec2a18988f0fdc.webp","Steam/schinese/screens/17-seed-salvo-schinese.png":"../media/931126511a72144cc6a6cd764002b910.webp","Steam/schinese/screens/18-starry-night-schinese.png":"../media/aa393d51f23b3145ee951bf1478f6875.webp","Rivals/schinese/01-P4DE-V6FH-7GQJ.png":"../media/033d6b20a12455e04048399961faa26f.webp","Rivals/schinese/02-P4DE-V6FM-JNB8.png":"../media/1ddd5e018ca98e1f2466ef585d8fb117.webp","Rivals/schinese/03-P4DE-VNZV-5FZX.png":"../media/094fcd401671fbda3ed88ad6ddf116ee.webp","Rivals/schinese/04-P4DE-VNZV-FVMA.png":"../media/33b23d649ac7bf1b56bd0153a981aedc.webp","Rivals/schinese/05-P4DE-XRW3-FPTV.png":"../media/084c6219f134f0a2df196bca9b1b12bf.webp","Rivals/schinese/06-P4DE-XRW5-279C.png":"../media/94edd80c780bb64251c1ed40350bdbc9.webp","Steam/english/library_logo_english.png":"../media/1b2baecd95528c6efd7cf52623b9e9cd.webp","Steam/english/screens/01-wok-quake-english.png":"../media/93500efba1d8bc6daf911d7edfa7c675.webp","Steam/english/screens/02-stove-flare-english.png":"../media/64302775d3d4a1a28ea65556d66d1a09.webp","Steam/english/screens/03-twin-strike-english.png":"../media/504643d4602b8a1fb058dc201f572480.webp","Steam/english/screens/04-diva-ink-english.png":"../media/9682201a354d4e46d3dfd0dcb9a12831.webp","Steam/english/screens/05-spice-stand-english.png":"../media/b742087b0dc73c3c81bf2cecb2cdaccb.webp","Steam/english/screens/06-guardian-english.png":"../media/c3f27229aae2df7b566df7524edd39b1.webp","Steam/english/screens/07-lantern-lane-english.png":"../media/0caaad742688277ebfbe5aa855f867ce.webp","Steam/english/screens/08-railgun-english.png":"../media/ea6aec6460324e62cc2e1d43ac93bf58.webp","Steam/english/screens/09-night-express-english.png":"../media/132bbb49ce7143d56d60f67f91f2f325.webp","Steam/english/screens/10-full-moon-english.png":"../media/836c8001cdef82c9820d905edae08b7e.webp","Steam/english/screens/11-royal-sting-english.png":"../media/6f436430351be21add980ad37d7cc2b1.webp","Steam/english/screens/12-eclipse-english.png":"../media/0c7f4dca7948ddeaa65bc5447ed33ef4.webp","Steam/english/screens/13-moon-bridge-english.png":"../media/32dd474b05bf1e581f27ea866348d12f.webp","Steam/english/screens/14-tasting-english.png":"../media/d2bc3623627474539b594647b7e7d138.webp","Steam/english/screens/15-shared-tasting-english.png":"../media/f9673fd3c64d75860387fbf523d48efe.webp","Steam/english/screens/16-return-trip-english.png":"../media/68a35a051d790fff2fe5ad4516f84729.webp","Steam/english/screens/17-seed-salvo-english.png":"../media/4cc1b3bf58cf5a0cf7737665e9428084.webp","Steam/english/screens/18-starry-night-english.png":"../media/408a64e3212e82254b7632bd59bd40c5.webp","Rivals/english/01-P4DE-V6FH-7GQJ.png":"../media/bccece4a9eddade25749d1a88ac1db21.webp","Rivals/english/02-P4DE-V6FM-JNB8.png":"../media/44587634cd9fa1d24d98284a69d0ad68.webp","Rivals/english/03-P4DE-VNZV-5FZX.png":"../media/ac1503b54828764f91d3c4f2da9c1ae2.webp","Rivals/english/04-P4DE-VNZV-FVMA.png":"../media/8bedc06d03b65503a89967b08cfe2f9d.webp","Rivals/english/05-P4DE-XRW3-FPTV.png":"../media/66f17afce92647d92356fd7c3eab67bd.webp","Rivals/english/06-P4DE-XRW5-279C.png":"../media/d9dc984fd1f6a14db8b8c1e0affe0cfa.webp","Soundtrack/MP3/cover.png":"../media/fa4147fed470c2150017fbd2b35f6db6.webp","Soundtrack/MP3/01 - Open for Business.mp3":"../media/08b28f70366eb2a9a2cecf195ba1df46.m4a","Soundtrack/MP3/02 - Lantern Lane.mp3":"../media/3e741d86cf24d876a9e9cbbb8c38e9ac.m4a","Soundtrack/MP3/03 - Cut with the Tide.mp3":"../media/7954e87d030a7eb72c5c4438abc73db8.m4a","Soundtrack/MP3/04 - Kitchen Heat.mp3":"../media/83fc9efd04d69cbde727e8de59106d8f.m4a","Soundtrack/MP3/05 - Royal Sting.mp3":"../media/26a37867913a98d76bf246bb53a44ba9.m4a","Soundtrack/MP3/06 - Scallions on Top.mp3":"../media/57508c8e34755d3cb8f929ef858fd88a.m4a","Soundtrack/MP3/07 - Rooftop Drills.mp3":"../media/4dbfebaffbe00d8ede9516c6359e3362.m4a","Soundtrack/MP3/08 - Past Midnight.mp3":"../media/c8bacbb1a9410efd1952011ff9d271b6.m4a","Soundtrack/MP3/09 - Back to Back.mp3":"../media/78abbc6e63dfc47f1495529eef426aeb.m4a","Soundtrack/MP3/10 - Last Train.mp3":"../media/250ed27c90b6ae1b9ba6e88734c36c6d.m4a","Soundtrack/MP3/11 - By the River.mp3":"../media/36d96841d3cdd0986068e6a6664d2d46.m4a","Soundtrack/MP3/12 - Koi in Lantern Light.mp3":"../media/b1b9eb283db27012723d1abf47f69b6b.m4a","Soundtrack/MP3/13 - Dragon's Banquet.mp3":"../media/0b99c99062c7d55e66fe1b9f7a7d3675.m4a","Soundtrack/MP3/14 - Closing Rain.mp3":"../media/6599a3389a49c98c32f7386d1d6ad4c8.m4a","Soundtrack/MP3/15 - First Bowl at Dawn.mp3":"../media/7c29052acb525e13a4ed521db40786c4.m4a","Soundtrack/MP3/16 - A Thousand Lanterns.mp3":"../media/fb87f170da3e02171bff272ffcda71f1.m4a","Soundtrack/MP3/17 - Rain in a Teapot.mp3":"../media/8f89e3ce28d9b7e7325099f774be82e6.m4a","Soundtrack/MP3/18 - To the Brim.mp3":"../media/8cd77a6ca1047776e64d3ad883c9d5bf.m4a","Soundtrack/MP3/19 - Undersea Overture.mp3":"../media/c8a0f9f17ea4f23ac00ce37f6de626d5.m4a","Soundtrack/MP3/20 - Diva in Two Acts.mp3":"../media/7d7d6c83bba465ade64b6f34203394a1.m4a","Soundtrack/MP3/21 - Steps to the Moon.mp3":"../media/84d3f1097076e8c76301dc211f5dfdaf.m4a","Soundtrack/MP3/22 - Silver Blades.mp3":"../media/2a32207d4d83f0b3c32da307e04561be.m4a","Soundtrack/MP3/23 - Cloud Café.mp3":"../media/6fd65402d1bb2ac099c3be1c0f892296.m4a","Soundtrack/MP3/24 - Every Full Moon.mp3":"../media/21d104af7cefcc10fdb7f9a42e33c72c.m4a"};
+const tiles={"Artbook/nightmarket.png":"../media/0d57913fc86b8d33e639a257d7924d0a.webp","Artbook/moon_invitation.png":"../media/2197b9ef766ebf606191655737378aac.webp","Artbook/together.png":"../media/18bd88b25a12c73f46f872e45ebc3ea6.webp","Artbook/post_lane.png":"../media/cfa640115bd6f9dcbaf26fa7d1934d1b.webp","Steam/schinese/screens/01-wok-quake-schinese.png":"../media/09fc755e1088a9c0b37cc6bfafb24d7e.webp","Steam/schinese/screens/02-stove-flare-schinese.png":"../media/e48b97d64d1ca285da5d20b950d09465.webp","Steam/schinese/screens/03-twin-strike-schinese.png":"../media/a4898ce2f5d352b038ed27aa46806c8a.webp","Steam/schinese/screens/04-diva-ink-schinese.png":"../media/580108db11c66f81e360e76691111ee3.webp","Steam/schinese/screens/05-spice-stand-schinese.png":"../media/0aa7241c7a757cf5d7bb586ef2f86973.webp","Steam/schinese/screens/06-guardian-schinese.png":"../media/75f17bea4759333a4860147744c216f8.webp","Steam/schinese/screens/07-lantern-lane-schinese.png":"../media/8cf25c03f0bede6cc9bff9b0234fa5fc.webp","Steam/schinese/screens/08-railgun-schinese.png":"../media/09de83b2c009242e7ae5a3e60eabd359.webp","Steam/schinese/screens/09-night-express-schinese.png":"../media/38d95403aac4db620037e26042d8d8de.webp","Steam/schinese/screens/10-full-moon-schinese.png":"../media/f4959b1c3e23c38ca9f80aa127d62d14.webp","Steam/schinese/screens/11-royal-sting-schinese.png":"../media/25118c252587de2e528087044d9d48e2.webp","Steam/schinese/screens/12-eclipse-schinese.png":"../media/fe7a9e90a4e1b24f2484bd7970e42938.webp","Steam/schinese/screens/13-moon-bridge-schinese.png":"../media/5149e2e8963e9ce2771290dfc18a3a0e.webp","Steam/schinese/screens/14-tasting-schinese.png":"../media/d7f6f8e1a75da739c73ee4461cc56b96.webp","Steam/schinese/screens/15-shared-tasting-schinese.png":"../media/2e3001577240904c5bef1063f1800a6e.webp","Steam/schinese/screens/16-return-trip-schinese.png":"../media/a3e7d3a52e4cb4b93e16e6b4f61dd751.webp","Steam/schinese/screens/17-seed-salvo-schinese.png":"../media/663c12df54e0d1102fa1b5e0d02b8a95.webp","Steam/schinese/screens/18-starry-night-schinese.png":"../media/6a100d787b8f0c9b8078fa3852190f16.webp","Rivals/schinese/01-P4DE-V6FH-7GQJ.png":"../media/e38a9aa74583bec6c170ad34b24e5e53.webp","Rivals/schinese/02-P4DE-V6FM-JNB8.png":"../media/0ba40dc67616e48deee99695ab419eff.webp","Rivals/schinese/03-P4DE-VNZV-5FZX.png":"../media/c0a2916ed082000ab540238d668d1521.webp","Rivals/schinese/04-P4DE-VNZV-FVMA.png":"../media/6e21025ab49d3f35d04e8dddee1739e2.webp","Rivals/schinese/05-P4DE-XRW3-FPTV.png":"../media/08d13870d4e36eae0a8e044b59a67c67.webp","Rivals/schinese/06-P4DE-XRW5-279C.png":"../media/6787d0a7967b80eb1edb7a139cafb8ae.webp","Steam/english/screens/01-wok-quake-english.png":"../media/08ff92f3d295114f711084842d086389.webp","Steam/english/screens/02-stove-flare-english.png":"../media/57d4a2e710701ded3a0da2434292645a.webp","Steam/english/screens/03-twin-strike-english.png":"../media/c2cb50c9f722a05bc4022c7e3a7ebfde.webp","Steam/english/screens/04-diva-ink-english.png":"../media/52a24c0f718fa2c26a789e82080028c7.webp","Steam/english/screens/05-spice-stand-english.png":"../media/c60d874b854f8191cd7de2334712ff58.webp","Steam/english/screens/06-guardian-english.png":"../media/172a0b3229c3c188e79d5dc6a717b3ec.webp","Steam/english/screens/07-lantern-lane-english.png":"../media/81d61af2dc57570efae3f6e55e033a2c.webp","Steam/english/screens/08-railgun-english.png":"../media/4d391615266c471c5386df48e31e14a6.webp","Steam/english/screens/09-night-express-english.png":"../media/9d2a3acb5480cb75601494c7c922adcd.webp","Steam/english/screens/10-full-moon-english.png":"../media/32ad1b51cd113430aa74bdf9ec4efd43.webp","Steam/english/screens/11-royal-sting-english.png":"../media/a829473833853b3686dd7b196b73411c.webp","Steam/english/screens/12-eclipse-english.png":"../media/03f07778791dc6b31fac54c69d672893.webp","Steam/english/screens/13-moon-bridge-english.png":"../media/6d73837239793ff27bd5a993826fb4ac.webp","Steam/english/screens/14-tasting-english.png":"../media/e5d3251e6ae44f9b146915ee32a9f26f.webp","Steam/english/screens/15-shared-tasting-english.png":"../media/cfe4f004d207ebb32807279458d03fa2.webp","Steam/english/screens/16-return-trip-english.png":"../media/95fc2776250bf967c28c6289a50aecfe.webp","Steam/english/screens/17-seed-salvo-english.png":"../media/e80b5b7c6622c6e5f8f5a882bac4dafe.webp","Steam/english/screens/18-starry-night-english.png":"../media/fa2012edf56ab8615334ccbfecb60fab.webp","Rivals/english/01-P4DE-V6FH-7GQJ.png":"../media/ed4f64979c36c078213c7bd79e265de3.webp","Rivals/english/02-P4DE-V6FM-JNB8.png":"../media/4f2026234b1065c0223e991dcda45657.webp","Rivals/english/03-P4DE-VNZV-5FZX.png":"../media/a9c0f1aa960d438628cbbecd37435b61.webp","Rivals/english/04-P4DE-VNZV-FVMA.png":"../media/1e5d788898ffd5c7eefacf26caf85d4e.webp","Rivals/english/05-P4DE-XRW3-FPTV.png":"../media/72f49c03d0619f3a6a5814f1fe74f15e.webp","Rivals/english/06-P4DE-XRW5-279C.png":"../media/f1f298a03b97d4f61d95c3ba9bb8bc51.webp"};
+
+const $=id=>document.getElementById(id);
+const ui=Object.fromEntries([...document.querySelectorAll("[id]")].map(el=>[el.id,el]));
+const sections=["home","gallery","guide","music"];
+const labels=["封面|Cover","实机相册|In play","手柄上手|Pad guide","留声机|Jukebox"];
+const stories=[
+ ["nightmarket","开摊大吉|Night Market","第一晚   ·   灯笼街|Night one   /   Lantern Lane","虫帮砸了摊，还抢走了秘方。|They smashed your cart and stole your recipe.","带上瓜子机炮，今晚一路打到蜂后面前。|Grab a Seed Cannon. The Queen is waiting."],
+ ["moon_invitation","月宫赴宴|Moon Banquet","第二晚   ·   请帖到了|Night two   /   An invitation","把月饼打回去，第三下就是满月。|Send the mooncake back. On the third hit, it blazes.","趁月桂兔仙收招不及，抢回灶台。|Catch Chef Luna mid-swing and take back the kitchen."],
+ ["together","双人传月|Moon Relay","同屏双人   ·   标题按 □ 或 X|Couch co-op   /   Square or X at the title","你在这头翻锅，搭档在那头接饼。|One cook flips. The other volleys.","一秒半内回传，架起能挡弹的月桥。|Return it in 1.5 seconds to form a bridge that blocks shots."],
+ ["post_lane","街坊心愿|Market Wishes","小摊日记   ·   我的小摊|After hours   /   My stall","点亮街坊的灯，把推车修成金龙大酒楼。|Light lanterns for your neighbors. Turn a battered cart into the Golden Dragon.","收摊前，留一张合影。|Before you close, take a photo together."]
+];
+const shots=[
+ ["震锅拳|Wok Quake","金大厨爆炒时第一次滑步，会把落点周围的敌人震飞。|Chef Gold’s first dash during Sizzle launches nearby enemies on landing."],
+ ["沸腾后厨|Boiling Kitchen","脚下亮起红圈，先看清出口。把第二次滑步留给下一轮轰炸。|Look for the exit between red circles. Save a second dash for the next barrage."],
+ ["双锅合击|Double Flip","两个人在 0.72 秒内先后翻锅，就能合击清弹。|Flip within 0.72 seconds of each other to strike together and clear shots."],
+ ["墨彩花旦|Diva Ink","扇影会提前告诉你哪里危险。第一道幕落下后，再回到刚才的空位。|Watch the fan shadows. Step back into the first lane after the curtain drops."],
+ ["配料摊|Spice Stand","每次过关，先免费挑一份。攒两枚同系印记，就能使出一招新的攻击。|The first ingredient is free. Two stamps from the same family unlock an extra attack."],
+ ["龙门夜宴|Dragon’s Feast","在花灯巷的三个摊位各赢一颗星，再去找守门龙。|Win one star at each of the three Lantern Row stalls to challenge the Guardian."],
+ ["灯笼街|Lantern Lane","武器会自动开火。想先收拾远处的麻烦，推右摇杆接管瞄准。|Your weapon fires automatically. Move the right stick to pick a target."],
+ ["霓虹轨道炮|Neon Rail","先把追兵引到一条线上，再让轨道炮一击穿过整排。|Line up the pursuers and send a beam through the whole row."],
+ ["夜宵专列|Night Express","选普通线回血，或者走快线带两份配料。记得先看下一站的风险。|Travel local to heal or go express for two ingredients. Check the next hazard first."],
+ ["第三记满月|Full Moon","连着接回三次金月饼，在首领蓄力时把它打断。|Return the golden mooncake three times. Time the last volley to interrupt the boss."],
+ ["金针蜂后|Queen Sting","别急着远远躲开。等粉针进圈，翻锅把整排针弹送回去。|Let the pink stingers reach the ring. Flip to send the volley back."],
+ ["月桂兔仙|Chef Luna","交错的月刃逼近时收进内圈，别丢了金月饼。|Move inside the crossing blades and keep the golden mooncake in play."],
+ ["一座月桥|Moon Bridge","月饼划过的轨迹会短暂留在场上。让月桥穿过敌群，也能替搭档挡弹。|The mooncake leaves a bridge of light. Cut through a crowd or shield your partner."],
+ ["试菜台|Tasting","同一段操作，两套配料。自己试打十秒，再换配料重放。过量伤害不计入总数。|Play both builds for ten seconds. Swap an ingredient and replay your moves. Damage excludes overkill."],
+ ["各试各的|Two Tastings","在自己的半屏切换原搭配和试加后的实战演示。搭档可以继续挑菜。|Compare two builds on your half of the screen while your partner keeps shopping."],
+ ["有去有回|There and back","飞鱼抛出去时打中上面的靶，立刻向下跑。回程击中另一只，伤害多三成。|Hit the upper target on the way out, then run down. Catch the other one on the return for 30% more damage."],
+ ["飞籽连发|Seed Salvo","瓜子再战，第十一波。踩着预警圈边缘滑步，向右扫出 206 连击。这场最后拿下 80,697 分。|Wave 11 of the cannon rematch. Dash past the warning circles and rake the right flank. A 206-hit combo on the way to 80,697."],
+ ["差 1,656 分|1,656 to go","月宫第十一波，白夜已经打到 224 连击，离招牌分还差 1,656。下一次接饼要不要冒险滑步？|Wave 11 on the moon. Frost has a 224-hit combo, just 1,656 short of the house score. Would you risk a dash for the next return?"]
+];
+const loadouts=["金大厨　 /　 金牌肉锤　 /　 中辣|Chef Gold  /  Meat Mallet  /  Hot","阿霸　 /　 瓜子机炮　 /　 中辣|Bully  /  Seed Cannon  /  Hot","白夜　 /　 飞鱼回旋镖　 /　 特辣|Frost  /  Flying Fish  /  Extra Hot"];
+const rivalTitles=[
+ ["肉锤开道|Hammer time","第三波倒下前拿到 7,147 分。游戏标题按 R2 或 RT 就能直接接战。先把前三波打稳，试着见到铁角力士。|Beat 7,147 points before you meet the first boss. On the title screen press R2 or RT for the house cards."],
+ ["肉锤守擂|Hammer rematch","同样的开局，第二次打到了第十二波。标题按 R2 或 RT，再按 □ 或 X 输入战帖码。第三锤砸完就拉开。|Same opening, all twelve waves. Press R2 or RT on the title, then Square or X and enter the code. Pull away after the third slam."],
+ ["第六轮齐射|Sixth volley","这一局打到了最后，还能再快一点吗？让第六轮穿过一长排追兵。标题按 R2 或 RT，选第二张。|A full run with the Seed Cannon. Lead the crowd into your sixth volley. Press R2 or RT on the title and open the second card."],
+ ["瓜子再战|Cannon rematch","第四波只领先 41 分，收摊时领先 5,338 分。标题按 R2 或 RT，再按 □ 或 X 输入战帖码。手柄指南最后两章有逐波回顾。|A 41-point lead in wave four grew to 5,338. Use R2 or RT, then Square or X on the title to enter this code. See the last two guide chapters for the scores."],
+ ["飞鱼追月|Moonlit catch","特辣月宫，回击月饼 134 次，其中滑步接饼 15 次。标题按 R2 或 RT，选第三张就能借到飞鱼。|An Extra Hot clear with 134 mooncake returns, 15 by dash. Press R2 or RT at the title and take the third card to borrow the fish."],
+ ["月宫满贯|Lunar rematch","同一开局，回击 278 次，其中滑步接饼 181 次，三枚月印全部点亮。标题按 R2 或 RT，再按 □ 或 X 输入战帖码。|Same opening, 278 returns, 181 by dash and all three seals. Press R2 or RT at the title, then Square or X to enter the code."]
+];
+shots.push(...rivalTitles);
+function displayPrint(index){
+ const card=book.rivals[index],isCard=!!card;
+ ui.expand.classList.toggle("print-view",isCard);
+ viewer.classList.toggle("portrait",isCard);
+ ui["score-info"].hidden=!isCard;
+ ui.compare.hidden=!isCard;
+ label("gallery-kind",isCard?tr("夜市战帖|Rivals"):tr("实机相册|In play"));
+ label("swap-label",isCard?tr("看实机|Screens"):tr("看战帖|Rivals"));
+ label("swap-count","/ "+pad2(isCard?book.gallery.length:book.rivals.length));
+ ui.expand.setAttribute("aria-label",isCard?tr("放大战帖 |Enlarge card ")+tr(rivalTitles[index][0])+" "+card.code.match(/.{4}/g).join(" "):tr("放大实机画面|Enlarge screenshot"));
+ if(!isCard)return;
+ const j=index-index%2,isReply=index%2;
+ const first=book.rivals[j],second=book.rivals[j+1];
+ ui.expand.style.setProperty("--foil",isReply?"var(--aqua)":"var(--sun)");
+ label("card-tier","DUEL   "+pad2(1+j/2)+"  /  "+(isReply?"B":"A"));
+ label("card-edition",isReply?tr("进阶战帖|Rematch"):tr("招牌战帖|House score"));
+ ui["rival-loadout"].replaceChildren();
+ const pieces=tr(loadouts[j/2]).split("/").map(v=>v.trim());
+ pieces.forEach((piece,n)=>{
+  const bit=document.createElement("span");
+  bit.style.whiteSpace="nowrap";bit.textContent=piece;
+  if(n)ui["rival-loadout"].append("  /  ");
+  ui["rival-loadout"].append(bit)
+ });
+ label("target-score",card.points.toLocaleString("en-US"));
+ label("target-end",card.waves===12?tr("十二波通关|12 waves cleared"):tr("第三波倒下|Fell in wave 3"));
+ const scale=78/second.points;
+ const x=i=>16+i*29.8,y=v=>86-v*scale;
+ const backdrop=[8,34,60,86].map(k=>'<path d="M2 '+k+'H358" stroke="#60729475" stroke-width="0.8"/>').join("");
+ const columns=first.totals.map((v,i)=>'<rect x="'+(x(i)-9)+'" width="18" height="'+(86-y(v))+'" y="'+y(v)+'" fill="#ffda36" opacity="'+(isReply ? .72 : 1)+'"/>').join("");
+ const path='<polyline points="'+second.totals.map((v,i)=>[x(i),y(v)].join(",")).join(" ")+'" stroke="#51ebd3" stroke-width="2.5"/>';
+ const points=second.totals.map((v,i)=>'<path d="M'+x(i)+' '+y(v)+'m-5 0 5 -5 5 5 -5 5Z" stroke="#081024" stroke-width="1.3" fill="#51ebd3"/>').join("");
+ ui["score-plot"].innerHTML=backdrop+columns+path+points;
+ [...ui["score-key"].children].forEach((s,k)=>s.classList.toggle("chosen",k===isReply));
+ ui["score-code"].replaceChildren(...card.code.match(/.{4}/g).map(k=>{const b=document.createElement("b");b.textContent=k;return b}));
+}
+const lessons=[
+ [0,"天台第一课|Rooftop training","用左摇杆穿过几个标记。靠近目标后，武器自己会开火。|Walk through the markers with the left stick. Your weapon fires when a target is in range."],
+ [395,"反向滑步|Reverse dash","摇杆拨向身后，按 L2 或 LT 滑步。按下后就能松杆。|Flick behind you and press L2 or LT. Release the stick as soon as you dash."],
+ [789,"粉弹反击|Wok counter","粉色子弹进青圈时按 R2 或 RT。完美反击会让反弹伤害翻倍。|When a pink shot enters the ring, press R2 or RT. A perfect counter deals double return damage."],
+ [1184,"调打击手感|Tune hit pause","在显示设置里切换标准、短促或关闭。重播同一招，选你喜欢的节奏。|Replay the same move under Display. Choose Standard, Brief or Off for hit pause."],
+ [1578,"滑步穿环|Dash through rings","在操控微调里按 △ 或 Y。看准虚线尽头，让滑步穿过金环。|Press Triangle or Y in Fine tuning. Follow the dotted line and dash through a ring."],
+ [1973,"两人各练各的|Two practice lanes","在大厅打开双人调校，两个席位都可以单独试招、调死区、保存。|Open Crew controls in the lobby. Each seat can adjust its dead zones, practice and save."],
+ [2367,"双人传月|Moon Relay","注意头顶的月饼标记。轮到你时，翻锅或滑步回传。|Watch for the mooncake marker. Flip or dash to return it on your turn."],
+ [2762,"搭一座月桥|Moon Bridge","两人分开站，在 1.5 秒内把月饼送回来。月桥能打怪，也能挡弹。|Stand apart and volley back in 1.5 seconds. The bridge can strike foes and block shots."],
+ [3156,"双人试菜|Co-op tasting","在配料摊按右扳机打开自己一侧。按 □ 或 X 换画面，按 △ 或 Y 调速度。|Pull the right trigger to preview your pick. Square or X switches views. Triangle or Y changes speed."],
+ [3551,"先试再买|Try before you buy","单人配料摊按 R2 或 RT。左边是当前搭配，右边是加料后的效果。|At a solo shop, press R2 or RT. Your current build is on the left, the candidate on the right."],
+ [3945,"亲自试打|Play both sides","按 × 或 A 同时操控两边。试打只录十秒，不会动用正式局的生命或小费。|Press Cross or A to play both sides. The short recording leaves your run’s health and tips untouched."],
+ [4340,"换配料重放|Compare your moves","左右换配料，重放刚才的操作。按 R1 或 RB 加速。试完回摊再确认。|Switch ingredients to replay your input. Press R1 or RB to speed up. Go back to buy your pick."],
+ [4734,"拆招馆|Move lab","在练习选角或武器架按 R2 或 RT。未解锁的武器也能练。|Press R2 or RT in Training or the Armory. Try any weapon, even locked ones."],
+ [5006,"瓜子机炮|Seed Cannon","先排成一条直线，等第六轮齐射。一颗瓜子就能穿过三只靶。|Line up all three targets. On the sixth volley one seed can pierce the whole row."],
+ [5413,"爆米花铳|Popcorn Blaster","往前压到十字标记，让同一轮的五颗弹丸全部命中。|Get close to land all five pellets from a single volley."],
+ [5685,"月牙飞镖|Moon Shuriken","别追落单的，靠近右边这对靶，让飞镖在两者之间弹射。|Leave the lone target behind. Let a star bounce between the two on the right."],
+ [5957,"汽水火箭|Soda Rockets","先绕开左边那只。对准扎堆的目标，一瓶炸三靶。|Bypass the lone target. Catch all three on the right in one blast."],
+ [6228,"龙息喷灯|Dragon Torch","靠近一点就停下。扇面的外沿最宽，能同时扫到三只靶。|Stop just inside flame range. The wide end of the cone catches all three."],
+ [6500,"飞鱼回旋镖|Flying Fish","飞鱼出手就向下跑。它会追着你回来，回程伤害多三成。|Run down as the fish flies out. It follows you back for 30% more damage."],
+ [6908,"霓虹轨道炮|Neon Rail","斜着靠近虚线尽头，让一束激光穿过三只靶。|Step diagonally towards the cross. One beam can pierce all three targets."],
+ [7179,"金牌肉锤|Meat Mallet","靠近第一只靶再停下。第三锤落地，冲击波正好扫到第二只。|Stop close to the first target. The third slam has enough reach to hit both."],
+ [7587,"分身苦无|Shadow Kunai","滑步留下分身。两秒内，本体打中一次，分身再打中两次。|Dash to leave a double. In two seconds, land one hit yourself and two with it."],
+ [7994,"夜市战帖|House scores","标题按 R2 或 RT 看战帖。按 △ 或 Y 先试一试对手的武器。|Press R2 or RT on the title screen. Try the rival’s weapon with Triangle or Y."],
+ [8354,"换封面，发战帖|Make a card","单人结算按 R2 或 RT 制作战帖。肩键换封面，□ 或 X 保存海报。|At solo results, press R2 or RT. Change the cover with the bumpers. Square or X saves a PNG."],
+ [8714,"接朋友的战帖|Enter a code","在招牌战帖页按 □ 或 X，输入十二位战帖码。开打前先核对。|Press Square or X on House scores. Enter the 12 symbols. Check the match before you play."],
+ [9194,"比分决胜|Beat the score","配料自己挑。左下角看对手分数。接战不会改写旅程和解锁进度。|Pick your own upgrades. Check the rival score at bottom left. Campaign saves and unlocks stay safe."],
+ [9554,"逐波得分|Score sheet","在暂停、结算或战报按 L2 或 LT。柱子是你，菱形是招牌对手。|Press L2 or LT at pause, results or in a report. Bars are yours. Diamonds are the house score."],
+ [9974,"哪一波拉开了分差？|Find the gap","按 □ 或 X 跳到落后最多的一波。第四波少拿 819 分，累计仍领先 41 分。|Square or X finds your biggest setback. We lost wave four by 819 but still led by 41."]
+];
+const pad2=n=>String(n).padStart(2,"0"),time=s=>Math.floor(s/60)+":"+pad2(Math.floor(s%60));
+let lang=Number(new URLSearchParams(location.search).get("lang")==="en"),page=0,story=0,picture=0,song=0,lesson=0,front=null,lastModal="",pendingSeek=null;
+const tr=v=>v.split("|")[lang];
+const label=(id,v)=>ui[id].textContent=v;
+const steam=()=>("Steam/"+book.locales[lang]+"/");
+const shotSrc=i=>i>=book.gallery.length?book.rivals[i-book.gallery.length].files[lang]:steam()+"screens/"+pad2(i+1)+"-"+book.gallery[i]+"-"+book.locales[lang]+".png";
+const tip=()=>document.body.classList.contains("using-pad")
+ ?tr("× / A 确认　○ / B 返回　肩键翻页　□ / X 播放　△ / Y 手册|Cross / A selects, Circle / B goes back, bumpers browse, Square / X plays, Triangle / Y opens the manual")
+ :tr("特典集   /   方向键选择，回车确认，Esc 返回，M 手册|Extras   /   Arrows to move, Enter to select, Esc to go back, M for the manual");
+const notePages=[0,0];
+const film=ui.footage,guide=ui["guide-video"],music=ui.player,viewer=ui.viewer;
+function button(parent,cls,content,handler){
+ const b=document.createElement("button");b.className=cls;b.innerHTML=content;b.onclick=handler;parent.append(b);return b;
+}
+function pressed(list,idx,scroll=false){
+ const items=ui[list].children;
+ for(let i=0;i<items.length;i++) items[i].setAttribute("aria-pressed",String(i===idx));
+ if(scroll&&items[idx]){
+  const r=items[idx].getBoundingClientRect(),box=ui[list].getBoundingClientRect();
+  if(r.top<box.top+3||r.bottom>box.bottom-3)ui[list].scrollTop+=r.top-box.top-box.height*.3;
+ }
+}
+function storyAt(n){
+ story=(n+stories.length)%stories.length;
+ const row=stories[story];ui.home.dataset.story=story;
+ ui.scene.src=media["Artbook/"+row[0]+".png"];
+ label("story-no",pad2(story+1)+" / 04");label("meta",tr(row[2]));ui.word.hidden=!!story;
+ ui.word.alt=tr("洋葱恶霸|Onion Bully");ui.word.src=media[steam()+"library_logo_"+book.locales[lang]+".png"];
+ ui["story-heading"].hidden=!story;label("story-heading",tr(row[1]));
+ ui.tagline.replaceChildren(tr(row[3]),lang?" ":document.createElement("br"),tr(row[4]));
+ pressed("shelves",story);
+}
+function showPhoto(i,scroll=false){
+ picture=(i+shots.length)%shots.length;
+ const row=shots[picture],title=tr(row[0]);
+ displayPrint(picture-book.gallery.length);
+ ui.photo.src=media[shotSrc(picture)];ui.photo.alt=title;
+ label("still-name",title);label("still-text",tr(row[1]));label("sequence",pad2(picture+1));
+ label("photo-no",pad2(picture+1)+" / "+pad2(shots.length));
+ if(viewer.open&&lastModal==="still"){
+  ui["big-photo"].src=ui.photo.src;ui["big-photo"].alt=title;label("viewer-title",pad2(picture+1)+"  /  "+title);
+ }
+ pressed("stills",picture,scroll);
+}
+function halt(){film.pause();guide.pause();music.pause()}
+async function play(media){
+ try{await media.play()}catch(e){
+  if(e.name!=="AbortError")label("status",tr("播放失败，请检查网络或重试。|Playback failed. Check your connection or try again."));
+ }
+}
+function setGuide(){
+ guide.src=media[book.guides[lang]];guide.load();
+}
+function caption(i,scroll=false){
+ lesson=i;label("chapter",pad2(i+1));label("lesson-title",tr(lessons[i][1]));label("lesson-description",tr(lessons[i][2]));pressed("lessons",i,scroll);
+}
+function chapterAt(i,auto=true){
+ const v=(i+lessons.length)%lessons.length;caption(v,true);
+ const t=lessons[v][0]/60;pendingSeek=t;
+ if(guide.readyState>=1){guide.currentTime=t;pendingSeek=null}
+ if(auto)play(guide);
+}
+guide.addEventListener("loadedmetadata",()=>{if(pendingSeek!==null){guide.currentTime=pendingSeek;pendingSeek=null}});
+guide.addEventListener("timeupdate",()=>{
+ if(pendingSeek!==null||guide.seeking)return;
+ let i=lessons.length-1;
+ while(i>0&&guide.currentTime*60+.03<lessons[i][0])i--;
+ if(i!==lesson)caption(i,true);
+});
+function songImage(){
+ const on=!music.paused;ui.music.classList.toggle("playing",on);
+ ui["play-icon"].setAttribute("href",on?"#i-pause":"#i-play");
+ label("play-label",on?tr("暂停|Pause"):tr("播放|Play"));
+}
+function showSong(){
+ const t=book.tunes[song];label("song-id",pad2(song+1));label("song-name",t[lang]);label("song-bpm",t[4]+" BPM");
+ label("length",time(t[3]));pressed("tracks",song,true);songImage();
+}
+function selectSong(n,auto=true){
+ song=(n+book.tunes.length)%book.tunes.length;music.src=media[book.tunes[song][2]];
+ ui.seek.value=0;ui.seek.max=book.tunes[song][3];label("played","0:00");showSong();
+ if(auto)play(music);
+}
+music.addEventListener("timeupdate",()=>{ui.seek.value=music.currentTime;label("played",time(music.currentTime))});
+music.addEventListener("loadedmetadata",()=>{if(isFinite(music.duration))ui.seek.max=music.duration});
+music.addEventListener("ended",()=>{if(song+1<book.tunes.length)selectSong(song+1);else selectSong(0,false)});
+for(const name of ["play","pause"])music.addEventListener(name,songImage);
+ui.seek.oninput=()=>{music.currentTime=Number(ui.seek.value)};
+function toggle(m){if(m.paused)play(m);else m.pause()}
+function route(i){
+ if(page!==i)halt();
+ page=i;
+ sections.forEach((key,n)=>{ui[key].hidden=n!==i;ui.nav.children[n].setAttribute("aria-current",String(n===i))});
+ if(i===1)showPhoto(picture,true);
+ if(i===2){guide.preload="metadata";caption(lesson,true)}
+ if(i===3)showSong();
+ window.scrollTo(0,0);
+}
+function turnPage(step=0){
+ const pages=book.manual[lang],n=(notePages[lang]+step+pages.length)%pages.length;
+ notePages[lang]=n;
+ const [title,body]=pages[n],box=ui.notes;
+ label("viewer-title",tr("玩法手册|Player manual"));
+ box.replaceChildren();
+ const node=(parent,tag,text="",cls="")=>{
+  const el=document.createElement(tag);el.className=cls;el.textContent=text;parent.appendChild(el);return el;
+ };
+ const rail=node(box,"div","","ribbon");
+ node(rail,"span",pad2(n+1)+" / "+pad2(pages.length),"n");
+ node(rail,"span",tr("← → 或肩键翻页，上下滚动|← → or bumpers to turn pages, ↑ ↓ to scroll"));
+ node(box,"h3",title);
+ const heads=[tr("动作|Action"),"DualSense","Xbox",tr("键鼠|Keyboard / Mouse")];
+ let table=null;
+ for(const row of body){
+  if(!Array.isArray(row)){node(box,"p",row);continue}
+  if(!table){
+   table=node(box,"table");
+   const head=node(table,"tr");
+   for(const key of heads)node(head,"th",key).scope="col";
+  }
+  const line=node(table,"tr");
+  row.forEach((cell,i)=>node(line,"td",cell).dataset.key=heads[i]);
+ }
+ viewer.scrollTop=0;
+}
+let pairIndex=0,perWave=false;
+function drawMatch(step=0){
+ const pairs=book.rivals.length/2;
+ pairIndex=(pairIndex+step+pairs)%pairs;
+ const left=book.rivals[pairIndex*2],right=book.rivals[pairIndex*2+1];
+ label("viewer-title",perWave?tr("单波得分|Per wave"):tr("累计得分|Totals"));
+ label("match-title",pad2(pairIndex+1)+"  /  "+tr(loadouts[pairIndex]));
+ label("toggle-score",perWave?tr("看累计|Show totals"):tr("看单波|Show per wave"));
+ const highlights=[
+  [3,"第三波，招牌肉锤倒下，进阶肉锤再拿 5,722 分。横线表示未到达，之后不再算分差。|The house run ended in wave 3. The rematch scored 5,722 that wave. A dash marks a wave never reached, with no difference calculated."],
+  [4,"第四波，进阶机炮少拿了 819 分，还领先 41 分。切换单波和累计，看前面三波攒下的优势。|The rematch lost 819 points of its lead in wave 4 and stayed 41 ahead. Toggle the totals to see where that lead came from."],
+  [6,"第六波，进阶飞鱼比招牌多拿了 4,888 分。这一波把两边的总分差距拉到了一万以上。|In wave 6, the fish rematch gained 4,888 on the house score and pushed its total lead past 10,000."]
+ ];
+ const [wave,note]=highlights[pairIndex];
+ label("score-takeaway",tr(note));
+ label("house-code",left.code.match(/.{4}/g).join(" "));
+ label("extra-code",right.code.match(/.{4}/g).join(" "));
+ const lines=ui["score-lines"];
+ lines.replaceChildren();
+ function score(record,i){
+  if(i>=record.totals.length)return null;
+  return record.totals[i]-(perWave&&i?record.totals[i-1]:0);
+ }
+ for(let i=0;i<right.totals.length;i++){
+  const a=score(left,i),b=score(right,i);
+  const row=lines.insertRow(),index=document.createElement("th");
+  index.scope="row";index.textContent=pad2(i+1);row.append(index);
+  if(i+1===wave)row.className="emphasis";
+  for(const [column,n] of [a,b,a===null?null:b-a].entries()){
+   const cell=row.insertCell();
+   cell.className=n===null?"blank":n<0?"negative":"";
+   cell.textContent=n===null?"—":(column===2&&n>0?"+":"")+n.toLocaleString("en-US");
+  }
+ }
+}
+function flipScore(){
+ perWave=!perWave;drawMatch();
+}
+function openLayer(mode){
+ halt();lastModal=mode;front=document.activeElement;
+ viewer.dataset.kind=mode;
+ ui["big-prev"].hidden=ui["big-next"].hidden=!["still","manual","match"].includes(mode);
+ ui.match.hidden=mode!=="match";
+ ui.notes.hidden=mode!=="manual";
+ ui["big-prev"].setAttribute("aria-label",mode==="manual"?tr("上一页|Previous page"):tr("上一张|Previous image"));
+ ui["big-next"].setAttribute("aria-label",mode==="manual"?tr("下一页|Next page"):tr("下一张|Next image"));
+ if(mode==="manual")turnPage();
+ if(mode==="match"){
+  pairIndex=Math.floor((picture-book.gallery.length)/2);perWave=false;
+  ui["big-prev"].setAttribute("aria-label",tr("上一组|Previous pair"));
+  ui["big-next"].setAttribute("aria-label",tr("下一组|Next pair"));
+  drawMatch();
+ }
+ ui.about.hidden=mode!=="about";film.hidden=mode!=="film";ui["big-photo"].hidden=mode!=="still";
+ if(mode==="film"){
+  label("viewer-title",tr("洋葱恶霸   /   月宫赴宴  ·  实机片|Onion Bully   /   Moon Banquet  ·  Gameplay"));
+  film.src=media[steam()+"trailer_"+book.locales[lang]+".mp4"];
+ }else if(mode==="about"){
+  label("viewer-title",tr("特典说明|About these extras"));
+  ui.about.innerHTML="<h3>"+tr("本版特典|This edition")+"</h3><p>"+tr("这里收录了 v"+book.version+" 发布时的实机画面、音乐、手柄教学和玩法手册。点左上角的版本号可回到版本目录。|This collection preserves the gallery, music, controller guide and manual from v"+book.version+". Select the version number to see all editions.")+"</p>"+
+   "<h3>"+tr("翻阅特典|Explore this collection")+"</h3><p>"+tr("方向键选择，回车确认，Esc 返回。浏览器识别手柄后，方向键或左摇杆选择，× 或 A 确认，○ 或 B 返回，肩键翻页，□ 或 X 播放或暂停，△ 或 Y 打开玩法手册。键盘按 M 也能打开。|Use the arrows, Enter and Esc. In browsers that detect your gamepad, move with the D-pad or left stick. Cross or A selects, Circle or B returns, bumpers turn pages, Square or X toggles playback. Open the manual with Triangle, Y or M.")+"</p>"+
+   "<p>"+tr("在实机相册切换到夜市战帖，每两张是一组。柱子是招牌分数，菱形是进阶分数，均由电脑实战得到。按 □、X 或键盘 G 看逐波对照。游戏标题按 R2 或 RT，再按 □ 或 X 输入战帖码。选择海报即可放大查看。|Switch from In play to Rivals. Each pair compares two CPU runs. Bars show the house score. Diamonds show the rematch. Press Square, X or the G key for a breakdown by wave. Press R2 or RT on the title, then Square or X to enter a code. Select a poster to enlarge it.")+"</p>"+
+   "<p>"+tr("影片为游戏内模拟手柄操作录制。指南中两幅手柄图实时显示按键，双人部分各自显示一名玩家。|These recordings use simulated gamepad inputs. The two guide diagrams show the same action on both layouts in solo play and one player each in co-op.")+"</p>"+
+   "<p>"+tr("插画由 OpenAI 图像工具生成，游戏设计、编程和离线音乐制作有生成式 AI 辅助。|Illustrations were generated with OpenAI image tools. Game design, programming and offline music production used generative AI assistance.")+"</p>";
+  const credits=document.createElement("p");
+  for(const [file,name] of [["Smiley-OFL.txt","Smiley Sans"],["Barlow-OFL.txt","Barlow"]]){
+    const link=document.createElement("a");link.href=media["Artbook/"+file];link.textContent=name+" · OFL";link.target="_blank";link.rel="noopener";
+    credits.append(link,document.createTextNode("　"));
+  }
+  ui.about.append(credits);
+ }
+ viewer.showModal();viewer.scrollTop=0;
+ (mode==="match"?ui["toggle-score"]:ui.close).focus({preventScroll:true});
+ if(mode==="film")play(film);
+ if(mode==="still")showPhoto(picture);
+}
+viewer.onclose=()=>{
+ film.pause();film.removeAttribute("src");film.load();
+ if(front&&front.isConnected) front.focus({preventScroll:true});
+};
+viewer.onclick=e=>{
+ const rect=viewer.getBoundingClientRect();
+ if(e.target===viewer&&(e.clientY<rect.top||e.clientY>rect.bottom||e.clientX<rect.left||e.clientX>rect.right))viewer.close();
+};
+function render(){
+ document.documentElement.lang=lang?"en":"zh-Hans";
+ document.title=tr("洋葱恶霸 v0.9.16 · 特典集|Onion Bully v0.9.16 · Extras")+" · WikiFig";
+ ui.editions.href="../"+(location.protocol==="file:"?"index.html":"")+(lang?"?lang=en":"");
+ document.querySelectorAll("[data-t]").forEach(n=>n.textContent=tr(n.dataset.t));
+ document.querySelectorAll("[data-label]").forEach(n=>n.setAttribute("aria-label",tr(n.dataset.label)));
+ ui.language.querySelector("span").textContent=lang?"中文":"EN";
+ ui.language.setAttribute("aria-label",lang?"切换到中文":"Switch to English");
+ label("build","ONION BULLY   /   V"+book.version+"   /   WIKIFIG");
+ label("status",tip());
+ for(const key of ["nav","shelves","stills","lessons","tracks"])ui[key].replaceChildren();
+ labels.forEach((l,i)=>button(ui.nav,"main-link",tr(l),()=>route(i)));
+ stories.forEach((v,i)=>button(ui.shelves,"cover-tab",'<img alt="" src="'+tiles["Artbook/"+v[0]+".png"]+'"><span class="n">'+pad2(i+1)+'</span><strong>'+tr(v[1])+'</strong>',()=>storyAt(i)));
+ shots.forEach((v,i)=>button(ui.stills,i>=book.gallery.length?"entry print-entry":"entry",'<img loading="lazy" src="'+tiles[shotSrc(i)]+'" alt=""><span class="n">'+pad2(i+1)+'</span><strong>'+tr(v[0])+'</strong>',()=>showPhoto(i)));
+ lessons.forEach((v,i)=>button(ui.lessons,"entry",'<span class="num">'+pad2(i+1)+'</span><strong>'+tr(v[1])+'</strong><span class="n">'+time(v[0]/60)+'</span>',()=>chapterAt(i)));
+ book.tunes.forEach((v,i)=>button(ui.tracks,"entry",'<span class="n">'+pad2(i+1)+'</span><strong>'+v[lang]+'</strong><span class="n length">'+time(v[3])+'</span>',()=>selectSong(i)));
+ storyAt(story);showPhoto(picture);caption(lesson);showSong();route(page);
+}
+
+ui["swap-collection"].onclick=()=>{showPhoto(picture>=book.gallery.length?0:book.gallery.length,true);ui.expand.focus({preventScroll:true})};
+ui.compare.onclick=()=>openLayer("match");
+ui["toggle-score"].onclick=flipScore;
+ui.trailer.onclick=()=>openLayer("film");
+ui.info.onclick=()=>openLayer("about");
+ui.manual.onclick=()=>openLayer("manual");
+ui["lesson-link"].onclick=()=>{route(2);chapterAt(0);guide.focus({preventScroll:true})};
+ui.expand.onclick=()=>openLayer("still");ui.close.onclick=()=>viewer.close();
+ui.language.onclick=()=>{
+ const keep=pendingSeek??guide.currentTime,was=!guide.paused;
+ lang=1-lang;render();guide.pause();pendingSeek=keep;setGuide();
+ if(was)play(guide);
+};
+ui.prev.onclick=ui["big-prev"].onclick=()=>browse(-1);
+ui.next.onclick=ui["big-next"].onclick=()=>browse(1);
+ui["lesson-prev"].onclick=()=>chapterAt(lesson-1);
+ui["lesson-next"].onclick=()=>chapterAt(lesson+1);
+ui["play-song"].onclick=()=>toggle(music);
+ui["previous-song"].onclick=()=>selectSong(song-1);
+ui["next-song"].onclick=()=>selectSong(song+1);
+function back(){
+ if(viewer.open){viewer.close();return}
+ if(page!==0){route(0);ui.nav.children[0].focus()}
+ else ui.trailer.focus();
+}
+function browse(step){
+ if(viewer.open){
+  if(lastModal==="still")showPhoto(picture+step,true);
+  if(lastModal==="manual")turnPage(step);
+  if(lastModal==="match"){drawMatch(step);viewer.scrollTop=0}
+  if(lastModal==="film")film.currentTime=Math.max(0,Math.min(film.duration||67,film.currentTime+step*5));
+  return;
+ }
+ if(page===0)storyAt(story+step);
+ if(page===1)showPhoto(picture+step,true);
+ if(page===2)chapterAt(lesson+step);
+ if(page===3)selectSong(song+step);
+}
+function action(){
+ if(viewer.open){if(lastModal==="film")toggle(film);else if(lastModal==="match")flipScore();else viewer.close();return}
+ if(page===0)openLayer("film");
+ if(page===1)openLayer(ui.compare.hidden?"still":"match");
+ if(page===2)toggle(guide);
+ if(page===3)toggle(music);
+}
+function focusMove(dx,dy){
+ const active=document.activeElement;
+ if(viewer.open&&dx){browse(dx);return}
+ if(viewer.open&&["about","manual","match"].includes(lastModal)){
+  if(dy)viewer.scrollBy(0,dy*144);
+  return;
+ }
+ if(active===ui.seek&&dx){music.currentTime=Math.min(music.duration||0,Math.max(0,music.currentTime+dx*5));return}
+ const host=viewer.open?viewer:document.body;
+ const all=[...host.querySelectorAll("button, a[href], input[type=range], video[controls]")].filter(el=>el.offsetWidth>0&&el.offsetHeight>0&&!el.disabled);
+ if(!all.includes(active)){(viewer.open?ui.close:ui.nav.children[page]).focus();return}
+ const parent=active.parentElement;
+ if(parent.classList.contains("list")&&dy){
+  const next=dy>0?active.nextElementSibling:active.previousElementSibling;
+  if(next){next.focus();return}
+  if(dy<0){ui.nav.children[page].focus();return}
+ }
+ const top=[ui.editions,...ui.nav.children,ui.language,ui.info];
+ if(top.includes(active)&&dx){
+  top[(top.indexOf(active)+dx+top.length)%top.length].focus();return;
+ }
+ if(top.includes(active)&&dy>0){
+  const first=[ui.trailer,ui.expand,guide,ui["play-song"]][page];first.focus();return;
+ }
+ const controls=[ui.trailer,ui.expand,guide,ui["play-song"]];
+ const lists=[ui.shelves,ui.stills,ui.lessons,ui.tracks];
+ if(!viewer.open&&page===1&&active===ui.expand&&dx<0){ui["swap-collection"].focus();return}
+ if(!viewer.open&&page===1&&active===ui.expand&&dy>0&&!ui.compare.hidden){ui.compare.focus();return}
+ if(!viewer.open&&active===ui.compare){if(dx<0)ui["swap-collection"].focus();else if(dy<0)ui.nav.children[1].focus();else ui.expand.focus();return}
+ if(!viewer.open&&active===ui["swap-collection"]&&dx>0&&!ui.compare.hidden){ui.compare.focus();return}
+ if(!viewer.open&&active===ui["swap-collection"]){if(dy<0)ui.nav.children[1].focus();else ui.expand.focus();return}
+ if(!viewer.open&&active===controls[page]){
+  if(dy<0){ui.nav.children[page].focus();return}
+  if(page>0&&dx>0){lists[page].children[[story,picture,lesson,song][page]].focus();return}
+  if(active===guide&&dx<0){browse(-1);return}
+ }
+ if(parent.classList.contains("list")&&dx<0){controls[page].focus();return}
+ if(page===0&&parent===ui.shelves&&dx){
+  parent.children[([...parent.children].indexOf(active)+dx+stories.length)%stories.length].focus();return;
+ }
+ const center=el=>{const b=el.getBoundingClientRect();return [b.x+b.width/2,b.y+b.height/2]};
+ const [x,y]=center(active);let score=Infinity,best=null;
+ for(const cand of all){
+  if(cand===active)continue;
+  const [a,b]=center(cand),du=a-x,dv=b-y,dot=dx*du+dy*dv;
+  if(dot<6)continue;
+  const cross=Math.abs(du*dy-dv*dx);
+  if(cross>dot*3.1)continue;
+  let weight=dot+cross*2.7;
+  if(active.parentElement===cand.parentElement)weight*=.43;
+  if(weight<score){score=weight;best=cand}
+ }
+ if(best)best.focus();else if(dx)browse(dx);else if(dy<0&&!viewer.open)ui.nav.children[page].focus();
+}
+window.addEventListener("keydown",ev=>{
+ if(ev.altKey||ev.ctrlKey||ev.metaKey)return;
+ if((ev.key==="g"||ev.key==="G")&&page===1&&!ui.compare.hidden&&(!viewer.open||lastModal==="match")){
+  ev.preventDefault();if(!ev.repeat)action();return;
+ }
+ if(ev.key==="m"||ev.key==="M"){
+  ev.preventDefault();if(!ev.repeat){if(!viewer.open)openLayer("manual");else if(lastModal==="manual")viewer.close()}return;
+ }
+ if(ev.key==="Escape"&&!viewer.open){ev.preventDefault();back();return}
+ if(ev.target.tagName==="VIDEO"||ev.target.tagName==="INPUT")return;
+ if(ev.key==="PageDown"||ev.key==="PageUp"){ev.preventDefault();browse(ev.key==="PageDown"?1:-1);return}
+ const d={ArrowLeft:[-1,0],ArrowRight:[1,0],ArrowUp:[0,-1],ArrowDown:[0,1]}[ev.key];
+ if(d){ev.preventDefault();focusMove(...d)}
+});
+function inputStyle(usingPad){
+ if(document.body.classList.contains("using-pad")!==usingPad){
+  document.body.classList.toggle("using-pad",usingPad);label("status",tip());
+ }
+}
+window.addEventListener("pointerdown",()=>inputStyle(false));
+window.addEventListener("keydown",()=>inputStyle(false));
+function gamepadCommand(n){
+ if(n>=12&&n<=15){focusMove(n===14?-1:n===15?1:0,n===12?-1:n===13?1:0);return}
+ if(n===1){back();return}
+ if(n===2||n===9){action();return}
+ if(n===3){if(!viewer.open)openLayer("manual");else if(lastModal==="manual")viewer.close();return}
+ if(n===4||n===5){browse(n===4?-1:1);return}
+ if(n===0){
+  if(viewer.open&&lastModal==="match"){flipScore();return}
+  const target=document.activeElement;
+  if(target instanceof HTMLVideoElement||target===ui.seek)action();
+  else if((target instanceof HTMLButtonElement||target instanceof HTMLAnchorElement)&&target.offsetWidth)target.click();
+  else if(viewer.open)action();
+  else [ui.trailer,ui.expand,guide,ui["play-song"]][page].focus();
+ }
+}
+const pressedAt=new Map();
+function pollPad(now){
+ if(!document.hidden&&document.hasFocus()){
+  let pads;
+  try{pads=navigator.getGamepads?.()||[]}catch{pads=[]}
+  let acted=false,seen=new Set();
+  for(const pad of pads){
+   if(!pad||pad.mapping!=="standard")continue;
+   const x=pad.axes[0]||0,y=pad.axes[1]||0;
+   const stick=Math.max(Math.abs(x),Math.abs(y))<.6?-1:Math.abs(x)>Math.abs(y)?(x<0?14:15):(y<0?12:13);
+   for(const n of [0,1,2,3,4,5,9,12,13,14,15]){
+    if(!pad.buttons[n]?.pressed&&stick!==n)continue;
+    const k=pad.index+"/"+n;seen.add(k);
+    const wait=pressedAt.get(k);
+    if(!acted&&(wait===undefined||now>=wait)){
+      inputStyle(true);
+      gamepadCommand(n);acted=true;
+    }
+    if(n<12)pressedAt.set(k,Infinity);
+    else if(wait===undefined||now>=wait)pressedAt.set(k,now+(wait===undefined?430:132));
+   }
+  }
+  for(const k of pressedAt.keys())if(!seen.has(k))pressedAt.delete(k);
+ }
+ requestAnimationFrame(pollPad);
+}
+document.addEventListener("visibilitychange",()=>{if(document.hidden){guide.pause();film.pause()}});
+render();setGuide();selectSong(0,false);
+const startPage=["#cover","#gallery","#guide","#music"].indexOf(location.hash);
+if(startPage>0)route(startPage);
+if(typeof navigator.getGamepads==="function")requestAnimationFrame(pollPad);
+</script>
+</body>
+</html>
